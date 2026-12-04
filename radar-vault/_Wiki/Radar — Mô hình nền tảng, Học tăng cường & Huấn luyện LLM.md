@@ -23,7 +23,7 @@ updated: '2026-08-20'
 ## Điểm chính
 
 - slime là framework hậu huấn luyện (post-training) hiệu năng cao cho việc mở rộng học tăng cường (RL Scaling), đứng sau các mô hình dòng GLM.
-- TimesFM 2.5 là mô hình nền tảng chuyên biệt cho dự báo chuỗi thời gian (time-series forecasting) do Google Research phát triển.
+- TimesFM 2.5 là [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|mô hình nền]] tảng chuyên biệt cho dự báo chuỗi thời gian (time-series forecasting) do Google Research phát triển.
 - xAI phát hành mã nguồn mở mô hình Grok-1 với kiến trúc Mixture of Experts (MoE) khổng lồ lên tới 314 tỷ tham số.
 - RD-Agent tự động hóa quy trình nghiên cứu và phát triển (R&D) lượng tử trong đầu tư tài chính thông qua hệ thống đa agent.
 

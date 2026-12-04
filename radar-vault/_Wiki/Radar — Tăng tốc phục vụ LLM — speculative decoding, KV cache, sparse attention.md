@@ -1,10 +1,22 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["speculative decoding", "KV cache", "sparse attention", "NVFP4", "Trainium", "LinearSpec", "KV cache 4-bit", "MLP Cache"]
-updated: 2026-12-04
-status: draft
+aliases:
+- speculative decoding
+- KV cache
+- sparse attention
+- NVFP4
+- Trainium
+- LinearSpec
+- KV cache 4-bit
+- MLP Cache
 source_count: 16
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-04'
 ---
 
 # Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention
@@ -13,8 +25,8 @@ source_count: 16
 
 ## Điểm chính
 
-- Speculative decoding: drafter hạng thấp giữ phụ thuộc trong khối (Wavefront) [[2026-11-27_radar_Wavefront_Low-Rank_Drafting_wi|nguồn]]; dùng chung độ thưa của mô hình đích ngữ cảnh dài (DFly2) [[2026-11-28_radar_DFly2_Turbocharging_Long-Conte|nguồn]]; đưa đề xuất sao chép vào drafter (CoPyro) [[2026-11-24_radar_CoPyro_Feeding_Copy_Proposals_|nguồn]]; sửa lệch huấn luyện–suy luận của drafter MTP/EAGLE [[2026-11-28_radar_Improving_Tail-Augmented_Specu|nguồn]].
-- KV cache và ngữ cảnh dài: đuổi KV bằng PageRank trên đồ thị attention (PRKV) [[2026-11-21_radar_Global_Importance_Estimation_f|nguồn]]; probe vị trí tương lai từ token đầu tiên (FBQ) [[2026-11-28_radar_Faster_and_Better_Query_FBQ_Le|nguồn]]; đồng thiết kế tổ chức key và truy xuất (LongCat) [[2026-11-24_radar_LongCat_Recall_Sparse_Attentio|nguồn]]; NVIDIA sparse attention cho hàng trăm nghìn token [[2026-11-21_radar_Co-Designing_Sparse_Attention_|nguồn]].
+- Speculative decoding: drafter hạng thấp giữ phụ thuộc trong khối (Wavefront) [[2026-11-27_radar_Wavefront_Low-Rank_Drafting_wi|nguồn]]; dùng chung độ thưa của mô hình đích ngữ cảnh dài (DFly2) [[2026-11-28_radar_DFly2_Turbocharging_Long-Conte|nguồn]]; đưa đề xuất sao chép vào drafter (CoPyro) [[2026-11-24_radar_CoPyro_Feeding_Copy_Proposals_|nguồn]]; sửa lệch huấn luyện–suy luận của drafter [[Radar — Tối ưu hóa Phần cứng, Suy luận và Xử lý Tài liệu AI|MTP]]/EAGLE [[2026-11-28_radar_Improving_Tail-Augmented_Specu|nguồn]].
+- [[Radar — Tối ưu hóa & Nén dữ liệu cho LLM|KV cache]] và ngữ cảnh dài: đuổi KV bằng PageRank trên đồ thị attention (PRKV) [[2026-11-21_radar_Global_Importance_Estimation_f|nguồn]]; probe vị trí tương lai từ token đầu tiên (FBQ) [[2026-11-28_radar_Faster_and_Better_Query_FBQ_Le|nguồn]]; đồng thiết kế tổ chức key và truy xuất (LongCat) [[2026-11-24_radar_LongCat_Recall_Sparse_Attentio|nguồn]]; NVIDIA sparse attention cho hàng trăm nghìn token [[2026-11-21_radar_Co-Designing_Sparse_Attention_|nguồn]].
 - Kernel và engine: attention NVFP4 trên RTX Blackwell bằng tái sử dụng thanh ghi [[2026-11-26_radar_How_to_Optimize_NVFP4_Attentio|nguồn]]; TrnRT — engine suy luận mã nguồn mở cho AWS Trainium [[2026-11-21_radar_Show_HN_TrnRT_An_open-source_L|nguồn]]; dùng agent viết parser tool-calling bằng Rust [[2026-11-21_radar_Build_Tool-Calling_Parsers_in_|nguồn]].
 - Speculative decoding ngữ cảnh dài: tỉ lệ chấp nhận tụt chủ yếu vì khoảng cách tới thông tin [[2026-12-03_radar_Far_Not_Just_Long_What_Limits_|nguồn]]; LinearSpec dùng luôn bộ nhớ của VLM lai làm nguồn nháp [[2026-12-03_radar_LinearSpec_Drafting_from_the_T|nguồn]].
 - Lượng tử KV cache 4-bit hỏng ở một số mô hình do kênh lệch cố định ở key; đề xuất lượng tử affine cục bộ [[2026-12-03_radar_Local_Affine_Quantization_for_|nguồn]]; MLP Cache tái dùng tính toán MLP [[2026-12-03_radar_MLP_Cache_A_Post-Hoc_Memory-Co|nguồn]].
@@ -41,3 +53,8 @@ source_count: 16
 - [[2026-11-26_radar_How_to_Optimize_NVFP4_Attentio|How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling]] · [link](https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/) · 📅 2026-11-25T19:55:58Z
 - [[2026-11-21_radar_Build_Tool-Calling_Parsers_in_|Build Tool-Calling Parsers in Rust with AI Agents]] · [link](https://developer.nvidia.com/blog/build-tool-calling-parsers-in-rust-with-ai-agents/) · 📅 2026-11-19T16:31:21Z
 - [[2026-11-21_radar_Co-Designing_Sparse_Attention_|Co-Designing Sparse Attention for Efficient Long-Context Inference]] · [link](https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference/) · 📅 2026-11-17T00:45:30Z
+
+## Liên quan
+- [[Radar — Nén bộ nhớ KV-Cache tự động cho mô hình ngôn ngữ lớn]]
+- [[Radar — Tối ưu Phục vụ, Tinh chỉnh & Giải mã LLM]]
+- [[Radar — Tối ưu hóa kiến trúc và tăng tốc suy luận cho mô hình lớn]]

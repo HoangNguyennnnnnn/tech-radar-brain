@@ -16,7 +16,7 @@ updated: 2026-08-22
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Công nghệ Tạo Video và Đa phương tiện bằng AI|FastVideo]] (Hao AI Lab)**: Khung hậu huấn luyện (post-training) và suy luận thời gian thực thống nhất để tăng tốc tạo video. Hỗ trợ tinh chỉnh toàn phần và LoRA cho các mô hình video DiT tiên tiến. Đáng chú ý, framework hỗ trợ MLX trên Apple Silicon với dòng mô hình FastMetal-QAD (1.3B, 5B, 14B) tối ưu riêng cho Mac, và FastWan-QAD giúp tạo 5 giây video trong 1.8 giây end-to-end.
+- **[[Radar — Công nghệ Tạo Video và Đa phương tiện bằng AI|FastVideo]] (Hao AI Lab)**: Khung hậu huấn luyện ([[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|post-training]]) và suy luận thời gian thực thống nhất để tăng tốc tạo video. Hỗ trợ tinh chỉnh toàn phần và LoRA cho các mô hình video DiT tiên tiến. Đáng chú ý, framework hỗ trợ MLX trên Apple Silicon với dòng mô hình FastMetal-QAD (1.3B, 5B, 14B) tối ưu riêng cho Mac, và FastWan-QAD giúp tạo 5 giây video trong 1.8 giây end-to-end.
 - **Pixelle-Video**: Động cơ sản xuất video ngắn tự động. Người dùng chỉ cần nhập chủ đề, hệ thống sẽ tự động viết kịch bản, tạo hình ảnh/video minh họa (hỗ trợ WAN 2.1, ComfyUI, RunningHub), tổng hợp giọng nói (Edge-TTS, Index-TTS) và lồng nhạc nền. Các bản cập nhật năm 2026 bổ sung tính năng di chuyển động tác (motion transfer), "digital human" (người số) và "image-to-video" (hình ảnh thành video).
 - **Timeline Visualizer**: Ứng dụng di động (Android APK và iOS Web App chạy cục bộ) cho phép người dùng xuất file `Timeline.json` từ Google Maps để tạo video hành trình hoạt họa dạng MP4 mà không cần tải dữ liệu lên máy chủ, đảm bảo tính riêng tư.
 

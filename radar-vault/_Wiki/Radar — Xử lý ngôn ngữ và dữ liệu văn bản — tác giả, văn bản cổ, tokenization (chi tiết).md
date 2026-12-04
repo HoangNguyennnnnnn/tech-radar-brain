@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 14
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Xử lý ngôn ngữ và dữ liệu văn bản — tác giả, văn bản cổ, tokenization — Chi tiết
@@ -12,12 +16,12 @@ source_count: 14
 
 ## Tổng hợp đầy đủ
 
-10 bài arXiv về NLP, bộ dữ liệu văn bản và ngôn ngữ học tính toán.
+10 bài arXiv về NLP, [[Radar — Xử lý ngôn ngữ và dữ liệu văn bản — tác giả, văn bản cổ, tokenization|bộ dữ liệu văn bản]] và ngôn ngữ học tính toán.
 
 - Cải thiện phương pháp Delta (xác định tác giả dựa trên các từ phổ biến nhất) bằng kỹ thuật lấy mẫu lại. [[2026-11-28_radar_How_resampling_method_can_help|nguồn]]
-- Embedding câu kiểm chứng được nhưng không dự đoán được phân rã mệnh đề: biết mệnh đề có thuộc câu không, nhưng không đoán được câu có bao nhiêu mệnh đề. [[2026-11-27_radar_Verifiable_but_Not_Predictable|nguồn]]
+- [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|Embedding]] câu kiểm chứng được nhưng không dự đoán được phân rã mệnh đề: biết mệnh đề có thuộc câu không, nhưng không đoán được câu có bao nhiêu mệnh đề. [[2026-11-27_radar_Verifiable_but_Not_Predictable|nguồn]]
 - Bundesrat corpus: bộ dữ liệu diễn ngôn chính trị của Thượng viện Liên bang Đức. [[2026-11-27_radar_The_Bundesrat_corpus_A_dataset|nguồn]]
-- Auto-Features: kho dữ liệu nhận dạng tính năng tiêu chuẩn/tuỳ chọn của ô tô trong tin rao bán theo danh mục của đúng mẫu xe, có LLM hỗ trợ gán nhãn. [[2026-11-27_radar_Auto-Features_An_LLM-Assisted_|nguồn]]
+- Auto-Features: kho dữ liệu nhận dạng tính năng tiêu chuẩn/tuỳ chọn của ô tô trong tin rao bán theo danh mục của đúng mẫu xe, có LLM hỗ trợ [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|gán nhãn]]. [[2026-11-27_radar_Auto-Features_An_LLM-Assisted_|nguồn]]
 - NightmareDiscourseBench: bộ dữ liệu kiểm thử pipeline nhận diện lời thoại trực tiếp trong tiểu thuyết tiếng Anh. [[2026-11-24_radar_NightmareDiscourseBench_A_Benc|nguồn]]
 - Mô hình BPE đã 'thấy' bao nhiêu byte? Ước lượng mức tiếp xúc token byte trong pretraining của Qwen3.8 từ thống kê kho và chuẩn embedding. [[2026-11-24_radar_How_Many_Bytes_Has_a_BPE_Model|nguồn]]
 - Truy xuất trích dẫn các Giáo phụ và mô hình chủ đề trong thư từ thời Cải cách của Heinrich Bullinger (1504–1575). [[2026-11-21_radar_Retrieving_Patristic_Reference|nguồn]]

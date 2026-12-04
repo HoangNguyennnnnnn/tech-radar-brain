@@ -28,7 +28,7 @@ Dưới đây là bản cập nhật note tổng hợp tin công nghệ, tích h
 - **Chiến dịch quảng cáo của Google**: Google ra mắt một video quảng cáo hài hước giả định các nhà lập quốc Hoa Kỳ sử dụng bộ công cụ Google Workspace và trợ lý AI Gemini để cùng soạn thảo Bản Tuyên ngôn Độc lập vào năm 1776.
 - **Treo thưởng trích xuất dữ liệu Google Books**: Trang web lưu trữ Anna's Archive công bố mức tiền thưởng trị giá 200.000 USD cho bất kỳ ai tìm ra phương pháp khả thi để trích xuất toàn bộ kho sách quét khổng lồ của Google Books (vốn hiện chỉ hiển thị các đoạn trích nhỏ khi tìm kiếm) hoặc các bộ sưu tập sách hiếm tương tự của các công ty AI.
 - **Các dự án cộng đồng và công nghệ khác**: 
-  - Dự án OS9Map cho phép người dùng duyệt bản đồ OpenStreetMap trên hệ điều hành cổ Mac OS 9 chạy chip PowerPC. 
+  - Dự án OS9Map cho phép người dùng duyệt bản đồ [[Radar — Ứng dụng mã nguồn mở thú vị trên Show HN — desktop, bản đồ, giả lập|OpenStreetMap]] trên hệ điều hành cổ Mac OS 9 chạy chip PowerPC. 
   - Dự án "Hacker Trends" lập chỉ mục 18 năm bình luận trên Hacker News (hơn 45 triệu bài đăng) sử dụng Upstash Redis Search để trực quan hóa xu hướng công nghệ (ví dụ: so sánh mức độ quan tâm giữa OpenAI và [[Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ|Anthropic]]).
   - Giới thiệu phương pháp xây dựng Mô hình Giao dịch Nền tảng (Transaction Foundation Model) để khai thác dữ liệu giao dịch tài chính dạng bảng thay vì các bộ quy tắc thủ công cứng nhắc.
   - Giải pháp DAQIRI hỗ trợ AI thời gian thực cho các hệ thống thu thập dữ liệu tốc độ cao (high-speed data acquisition).

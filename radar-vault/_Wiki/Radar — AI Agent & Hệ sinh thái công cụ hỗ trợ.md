@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - MCP
 - Claude Code
@@ -12,6 +11,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-11-24'
 ---
 
@@ -21,7 +21,7 @@ updated: '2026-11-24'
 
 ## Điểm chính
 
-- Sự bùng nổ của các "harness" (khung điều phối) giúp [[AI Agent]] làm việc nhóm, tự học và phối hợp đa tác vụ.
+- Sự bùng nổ của các "[[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]]" (khung điều phối) giúp [[AI Agent]] làm việc nhóm, tự học và phối hợp đa tác vụ.
 - Xu hướng sử dụng chuẩn [[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &|MCP]] (Model Context Protocol) để kết nối AI với dữ liệu thực tế và công cụ bên ngoài.
 - Các công cụ chuyên biệt giúp tối ưu hóa chi phí token (như jCodeMunch) và quản trị an toàn ([[Radar — Quản trị, Bảo mật và Đánh giá mã nguồn bằng AI|Agent Governance]] Toolkit).
 - Xuất hiện các bộ khung tri thức chuyên sâu (như [[Radar — Hệ thống cộng tác đa Agent và Không gian làm việc tích hợp AI|AI Berkshire]] cho đầu tư, book-to-skill cho tài liệu).

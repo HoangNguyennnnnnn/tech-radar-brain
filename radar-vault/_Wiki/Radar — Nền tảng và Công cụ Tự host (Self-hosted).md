@@ -26,7 +26,7 @@ updated: '2026-08-19'
 
 - Openship là nền tảng triển khai ứng dụng tự vận hành (self-hosted) tích hợp sẵn CI/CD, hỗ trợ quản lý qua ứng dụng desktop hoặc CLI.
 - ConvertX hỗ trợ chuyển đổi tệp tin trực tuyến tự vận hành với khả năng xử lý hơn 1000 định dạng khác nhau.
-- Instatic tích hợp trình soạn thảo trực quan, công cụ quản lý nội dung và xuất bản vào trong một máy chủ [[Radar — Công cụ phát triển & Quản lý môi trường lập trình|Bun]] duy nhất chạy SQLite/Postgres.
+- Instatic tích hợp trình soạn thảo trực quan, công cụ quản lý nội dung và xuất bản vào trong một máy chủ [[Radar — Công cụ phát triển & Quản lý môi trường lập trình|Bun]] duy nhất chạy SQLite/[[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]].
 - [[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &|DBX]] là trình quản lý cơ sở dữ liệu siêu nhẹ (20 MB) hỗ trợ hơn 70 loại [[Radar — Nền tảng & Công cụ quản trị doanh nghiệp|database]], tích hợp sẵn AI và giao thức [[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &|MCP]].
 - [[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|Buzz]] xây dựng không gian làm việc cộng tác giữa người và AI dựa trên giao thức Nostr relay.
 

@@ -22,7 +22,7 @@ updated: '2026-10-21'
 
 ## Điểm chính
 
-- Xu hướng chạy AI cục bộ (local-first) để đảm bảo quyền riêng tư và không phụ thuộc vào cloud.
+- Xu hướng chạy [[Radar — Chạy LLM cục bộ — lượng tử ≤3-bit, MoE trên SSD, llama.cpp cho AMD|AI cục bộ]] (local-first) để đảm bảo quyền riêng tư và không phụ thuộc vào cloud.
 - *BitNet* (1-bit LLM) tối ưu hóa hiệu suất chạy mô hình trên CPU.
 - Các công cụ như *Umi-OCR*, *Mimi* (dịch thuật), và *Locally Uncensored* cung cấp giải pháp AI toàn diện (chat, ảnh, video, code) chạy trực tiếp trên máy tính cá nhân.
 - *Hy-MT2* của [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|Tencent]] giới thiệu mô hình [[Radar — Mô hình AI & Ứng dụng Chuyên biệt|dịch thuật đa ngôn ngữ]] hiệu suất cao với khả [[Radar — Hạ tầng, Phần cứng và Năng lượng|năng lượng]] tử hóa cực thấp.

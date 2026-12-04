@@ -23,7 +23,7 @@ updated: '2026-07-21'
 ## Điểm chính
 
 - Nghiên cứu trên 12.750 tài liệu arXiv chỉ ra khoảng 1/3 số bài báo khoa học mới có dấu hiệu được viết bằng AI.
-- SciForge giới thiệu một nền tảng làm việc AI-native đa phương thức hỗ trợ toàn diện cho các khám phá khoa học (phát hiện gen, thiết kế protein).
+- SciForge giới thiệu một nền tảng làm việc AI-native đa phương thức hỗ trợ toàn diện cho các khám phá khoa học (phát hiện gen, [[Radar — AI tạo kết quả khoa học — protein, hành tinh lùn, thuật toán lượng tử, vật liệu|thiết kế protein]]).
 - Nghiên cứu cấu trúc AlphaFold2 phát hiện mô hình tự mã hóa các bối cảnh cấu trúc protein vượt ngoài mục tiêu huấn luyện tĩnh ban đầu.
 - DiTango đề xuất giải pháp tăng tốc độ suy luận song song cho các mô hình Diffusion Transformer (DiT) lên tới 1.9 lần nhờ tái sử dụng trạng thái chú ý (attention state).
 - AnovaX phát triển trợ lý giọng nói chạy cục bộ đa tác nhân ([[Radar — Hệ thống cộng tác đa Agent và Không gian làm việc tích hợp AI|multi-agent]]) có khả năng tự phục hồi lỗi trên máy tính cá nhân.

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-08
-status: draft
 source_count: 16
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-10-08
 ---
 
 # Phát triển Web & Trình biên dịch Thế hệ mới — Chi tiết
@@ -25,7 +29,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
     *   **esp32-c3-adblock:** Giải pháp chặn quảng cáo DNS không cần bộ nhớ PSRAM đắt đỏ. Bằng cách chuyển đổi danh sách tên miền thành các mã hash 40-bit FNV-1a được sắp xếp và lưu trữ trên bộ nhớ flash, thiết bị có thể tra cứu nhị phân (binary search) trong khoảng 10ms, chứa được hơn 140.000 tên miền chỉ với 0.7 MB flash và 50 KB RAM.
 
 *   **Công cụ lập trình và Tiện ích hệ thống:**
-    *   **SQLFluff:** Bộ linter SQL hỗ trợ hàng loạt phương ngữ phổ biến (PostgreSQL, BigQuery, Snowflake, DuckDB, v.v.) và tự động sửa hầu hết các lỗi định dạng.
+    *   **SQLFluff:** Bộ linter SQL hỗ trợ hàng loạt phương ngữ phổ biến (PostgreSQL, BigQuery, Snowflake, [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|DuckDB]], v.v.) và tự động sửa hầu hết các lỗi định dạng.
     *   **hey:** Công cụ tạo tải HTTP siêu nhẹ viết bằng Go, thay thế cho ApacheBench (ab), hỗ trợ các endpoint HTTP2.
     *   **yoinks:** Tiện ích tải video từ terminal không quảng cáo, hỗ trợ hơn 1.800 trang web (YouTube, X, Instagram, TikTok) dựa trên yt-dlp và ffmpeg.
     *   **hftbacktest:** Khung kiểm thử lịch sử (backtesting) tần suất cao và bot giao dịch thực tế cho tiền mã hóa (Binance, Bybit), tối ưu hóa bằng Numba JIT.

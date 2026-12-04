@@ -24,7 +24,7 @@ updated: '2026-07-20'
 - Khung InfoDelphi đề xuất thiết lập sự "bất đối xứng thông tin có chủ đích" để ngăn chặn hiện tượng các tác tử AI đồng thuận bầy đàn (herding) khi dự báo.
 - Agent4cs giới thiệu hệ thống đa tác tử bottom-up giúp tóm tắt các kho mã nguồn phân cấp lớn, cải thiện tính nhất quán ngữ nghĩa thêm trung bình 8%.
 - Hệ thống Janus cung cấp môi trường thử nghiệm quản lý quyền hạn của tác tử AI có sự tham gia của người dùng, giúp giảm tải nhận thức và tăng cường bảo mật.
-- EO-Agents là quy trình đa tác tử kết hợp Đồ thị tri thức của NASA để tự động tạo ra các giả thuyết khoa học có cấu trúc trong lĩnh vực Quan sát Trái Đất.
+- EO-Agents là quy trình đa tác tử kết hợp Đồ thị tri thức của NASA để tự động tạo ra các [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị|giả thuyết khoa học]] có cấu trúc trong lĩnh vực Quan sát Trái Đất.
 
 ## Chi tiết
 

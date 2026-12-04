@@ -25,7 +25,7 @@ updated: '2026-08-02'
 
 ## Điểm chính
 
-- Turso thử nghiệm tích hợp frontend Postgres vào lõi cơ sở dữ liệu dựa trên SQLite viết bằng Rust.
+- Turso thử nghiệm tích hợp frontend [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] vào lõi cơ sở dữ liệu dựa trên SQLite viết bằng Rust.
 - SpacetimeDB loại bỏ tầng trung gian bằng cách cho phép tải trực tiếp logic ứng dụng vào trong cơ sở dữ liệu quan hệ.
 - Appwrite cung cấp giải pháp hạ tầng đám mây tất-cả-trong-một (BaaS) cho ứng dụng web, di động và AI.
 - Strapi và Directus dẫn đầu xu hướng headless CMS tích hợp các lớp tự động hóa bằng AI và giao thức MCP.

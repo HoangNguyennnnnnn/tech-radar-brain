@@ -1,10 +1,23 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Claude Code", "Codex", "MCP", "Headroom", "XERJ", "pstack", "Cursor", "MiMo-Code", "Zeron"]
-updated: 2026-12-03
-status: draft
+aliases:
+- Claude Code
+- Codex
+- MCP
+- Headroom
+- XERJ
+- pstack
+- Cursor
+- MiMo-Code
+- Zeron
 source_count: 24
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Công cụ hỗ trợ AI Coding & Agent Skills
@@ -14,7 +27,7 @@ source_count: 24
 ## Điểm chính
 
 - Hệ sinh thái "Agent Skills" đang bùng nổ, giúp tối ưu hóa hiệu suất cho các AI coding assistant (Claude Code, Cursor, Codex).
-- Các công cụ tập trung vào: giảm token ([[Radar — Tối ưu hóa và Mô hình AI chuyên biệt|Headroom]]), tối ưu hóa tìm kiếm code ([[Radar — Tối ưu hóa hiệu năng và Bộ nhớ cho AI Coding Agent|XERJ]]), quản lý bộ nhớ dài hạn (Obsidian Mind, OptMem) và điều phối đa tác nhân (oh-my-claudecode, pstack).
+- Các công cụ tập trung vào: giảm token ([[Radar — Tối ưu hóa và Mô hình AI chuyên biệt|Headroom]]), tối ưu hóa tìm kiếm code ([[Radar — Tối ưu hóa hiệu năng và Bộ nhớ cho AI Coding Agent|XERJ]]), quản lý bộ nhớ dài hạn ([[Radar — Tối ưu hóa hiệu năng và Bộ nhớ cho AI Coding Agent|Obsidian Mind]], OptMem) và điều phối đa tác nhân (oh-my-claudecode, pstack).
 - Sử dụng giao thức MCP (Model Context Protocol) để kết nối AI với dữ liệu thực tế.
 - Sự bùng nổ của các công cụ hỗ trợ [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI Coding Agent]] như Claude Code, Codex, Cursor với các giải pháp quản lý và tối ưu hóa hiệu năng.
 - Giao diện đồ họa đa công cụ (ccgui) và hệ thống điều khiển cục bộ (Zeron) giúp đơn giản hóa việc tương tác với các CLI coding.

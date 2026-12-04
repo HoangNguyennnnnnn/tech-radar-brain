@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Mô hình ngôn ngữ khuếch tán — giải mã song song, chưng cất, lượng tử hoá — Chi tiết
@@ -27,7 +31,7 @@ source_count: 10
 2 bài arXiv (3/12) về mô hình ngôn ngữ khuếch tán và thứ tự sinh.
 
 - Chưng cất kiến thức ngôn ngữ từ mô hình tự hồi quy sang mô hình ngôn ngữ khuếch tán, xử lý chỗ khác nhau giữa hai cách sinh [[2026-12-03_radar_Distilling_Language_Knowledge_|nguồn]]
-- Với mô hình tự hồi quy thứ tự bất kỳ, xác suất log của một chuỗi phụ thuộc nhiều vào thứ tự giải mã; đề xuất chấm điểm lấy biên theo thứ tự [[2026-12-03_radar_Order-Marginalized_Scoring_for|nguồn]]
+- Với mô hình tự hồi quy thứ tự bất kỳ, xác suất log của một chuỗi phụ thuộc nhiều vào [[Radar — Mô hình ngôn ngữ khuếch tán — giải mã song song, chưng cất, lượng tử hoá|thứ tự giải mã]]; đề xuất chấm điểm lấy biên theo thứ tự [[2026-12-03_radar_Order-Marginalized_Scoring_for|nguồn]]
 
 ## Nguồn (10)
 - [[2026-12-03_radar_Distilling_Language_Knowledge_|Distilling Language Knowledge Across Generative Processes]] · [link](https://arxiv.org/abs/2612.03006) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

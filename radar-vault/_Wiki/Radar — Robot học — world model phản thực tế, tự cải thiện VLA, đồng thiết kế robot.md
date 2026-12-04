@@ -1,10 +1,23 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["robot học", "VLA", "world model", "đồng thiết kế", "thao tác phối hợp", "diffusion policy", "CHORD", "UAV hạ cánh", "CoLSI"]
-updated: 2026-12-04
-status: draft
+aliases:
+- robot học
+- VLA
+- world model
+- đồng thiết kế
+- thao tác phối hợp
+- diffusion policy
+- CHORD
+- UAV hạ cánh
+- CoLSI
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-04'
 ---
 
 # Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot
@@ -14,7 +27,7 @@ source_count: 10
 ## Điểm chính
 
 - Đánh giá có thể đánh lừa: bộ kiểm thành công viết tay trong benchmark thao tác mô phỏng có thể chấm 'đạt' cho cách làm sai hoặc chấm trượt cách làm đúng [[2026-11-21_radar_Phantom_Success_Silent_Failure|nguồn]]; giám khảo nằm trong cùng vòng tự cải thiện thì bằng chứng không độc lập với chính sách (SealedLoop) [[2026-11-28_radar_Keep_or_Roll_Back_Out-of-Loop_|nguồn]].
-- World model cho quyết định: so kết quả các hành động trong cùng tình huống (WhatIf) [[2026-11-28_radar_WhatIf_Counterfactual_World_Mo|nguồn]]; dự đoán cả hành động đồng đội và tương lai vật lý chung (MAWAM) [[2026-11-21_radar_MAWAM_A_Multi-Agent_World-Acti|nguồn]].
+- [[Radar — World model — video dài hạn, 3D thời gian thực, lập kế hoạch, xã hội ảo|World model]] cho quyết định: so kết quả các hành động trong cùng tình huống (WhatIf) [[2026-11-28_radar_WhatIf_Counterfactual_World_Mo|nguồn]]; dự đoán cả hành động đồng đội và tương lai vật lý chung (MAWAM) [[2026-11-21_radar_MAWAM_A_Multi-Agent_World-Acti|nguồn]].
 - Coding agent đồng thiết kế phần cứng và chương trình robot, chế tạo thật và phản hồi bằng video (RoboBuilder) [[2026-11-21_radar_RoboBuilder_Agentic_Robot_Co-D|nguồn]].
 - Điều khiển: robot chân điều hướng ngoài thực địa nối VLM với điều khiển học được (ROAM) [[2026-11-21_radar_Bridging_vision-language_reaso|nguồn]]; điều khiển toàn thân bằng hàng trăm cơ nhanh hơn (SuperMimic) [[2026-11-27_radar_Fast_Muscle-Driven_Whole-Body_|nguồn]]; bộ nhớ thị giác cho nhiệm vụ phụ thuộc quá khứ (MemJev) [[2026-12-01_radar_MemJev_Training_Jev_for_Hierar|nguồn]].
 - Huấn luyện diffusion policy tiết kiệm mẫu bằng tái dùng chuỗi khử nhiễu (CHORD) [[2026-12-03_radar_CHORD_Rollout-Free_Off-Policy_|nguồn]]; benchmark UAV hạ cánh phối hợp trên mặt nghiêng (CoLSI) [[2026-12-03_radar_CoLSI_A_benchmark_for_cooperat|nguồn]].
@@ -34,3 +47,6 @@ source_count: 10
 - [[2026-11-21_radar_Phantom_Success_Silent_Failure|Phantom Success, Silent Failure: Auditing the Success Checkers of Simulated Manipulation Benchmarks]] · [link](https://arxiv.org/abs/2611.25179) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_MAWAM_A_Multi-Agent_World-Acti|MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation]] · [link](https://arxiv.org/abs/2611.25105) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Bridging_vision-language_reaso|Bridging vision-language reasoning and learned control for legged navigation in the wild]] · [link](https://arxiv.org/abs/2611.25215) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Robot, AI Thể hóa & Bộ nhớ Mô hình Thế giới]]

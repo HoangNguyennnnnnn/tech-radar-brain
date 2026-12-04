@@ -18,7 +18,7 @@ updated: 2026-11-30
 
 Mở rộng giao thức Model Context Protocol (MCP) và tự động hóa tác vụ:
 - **davinci-resolve-mcp**: MCP server cho phép AI điều phối quy trình dựng phim, quản lý Media Pool, đặt review marker, chỉnh màu (grading), xử lý âm thanh Fairlight và Fusion trong DaVinci Resolve Studio.
-- **ha-mcp**: Component tích hợp vào Home Assistant thông qua HACS, chạy server MCP trực tiếp in-process cho phép LLM điều khiển các công tắc, đèn, kịch bản tự động hóa trong gia đình.
+- **[[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ|ha-mcp]]**: Component tích hợp vào Home Assistant thông qua HACS, chạy server MCP trực tiếp in-process cho phép LLM điều khiển các công tắc, đèn, kịch bản tự động hóa trong gia đình.
 - **NyaTerm**: Remote terminal workspace viết bằng GPUI hỗ trợ SSH, Telnet, Serial, RDP, VNC. Tích hợp AI Assistant với 2 chế độ: Ask (giải thích output, lỗi) và Agent (vòng lặp observe-decide-run để tự chạy lệnh terminal có phân cấp độ rủi ro).
 - **[[Radar — Tự động hoá Terminal, Smart Home & Công cụ Hỗ trợ CLI với MCP|Microsoft Rewards Script]]**: Mã nguồn TypeScript/Playwright tự động chạy nhiệm vụ điểm thưởng hàng ngày, tìm kiếm di động/máy tính, điểm danh và gửi thông báo qua Discord/Telegram.
 

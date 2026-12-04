@@ -1,10 +1,18 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Agent Substrate", "Kubernetes", "NVIDIA Blueprint", "dữ liệu agentic"]
-updated: 2026-12-03
-status: draft
+aliases:
+- Agent Substrate
+- Kubernetes
+- NVIDIA Blueprint
+- dữ liệu agentic
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Hạ tầng triển khai AI agent cho doanh nghiệp và nhà máy
@@ -15,7 +23,7 @@ source_count: 3
 
 - Agent Substrate (hiến tặng cho cộng đồng Kubernetes) nhắm đặc điểm agent chủ yếu ở trạng thái chờ: 1 Pod/phiên phí bộ nhớ, còn xoá Pod thì cold start và mất trạng thái [[2026-12-03_radar_Agent_Substrate_Advancing_Kube|nguồn]].
 - NVIDIA Factory Operations Blueprint điều phối nhiều agent điều tra sự cố sản xuất; theo Siemens, dừng máy ngoài kế hoạch tốn trung bình 253 triệu USD/năm cho mỗi nhà máy lớn [[2026-12-03_radar_How_NVIDIA_Factory_Operations_|nguồn]].
-- Kiến trúc tham chiếu của NVIDIA cho xử lý dữ liệu tải agentic — agent tạo áp lực mới lên CSDL và lakehouse doanh nghiệp [[2026-12-02_radar_Scaling_Data_Processing_for_Ag|nguồn]].
+- Kiến trúc tham chiếu của [[NVIDIA]] cho xử lý dữ liệu tải agentic — agent tạo áp lực mới lên CSDL và lakehouse doanh nghiệp [[2026-12-02_radar_Scaling_Data_Processing_for_Ag|nguồn]].
 
 ## Chi tiết
 

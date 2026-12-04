@@ -26,7 +26,7 @@ updated: '2026-09-24'
 - [[NVIDIA]] nâng cấp TensorRT-LLM hỗ trợ tối ưu hóa cho [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|DeepSeek-V4]] trên kiến trúc Blackwell và tăng tốc sinh video qua lượng tử hóa GEMM/Attention.
 - mistral.rs hỗ trợ suy luận LLM linh hoạt bằng Rust, tích hợp mô hình Muse Glimmer 30B, DiffusionGemma và các kỹ năng tương thích OpenAI.
 - Higgsfield là khung điều phối GPU và ML mã nguồn mở, hỗ trợ huấn luyện các mô hình có quy mô từ hàng tỷ đến hàng nghìn tỷ tham số.
-- GLiNER2 giới thiệu mô hình trích xuất thông tin và phân loại văn bản cục bộ dựa trên schema, tối ưu hóa chạy trên CPU.
+- GLiNER2 giới thiệu mô hình trích xuất thông tin và [[Radar — Xử lý ngôn ngữ và dữ liệu văn bản — tác giả, văn bản cổ, tokenization|phân loại văn bản]] cục bộ dựa trên schema, tối ưu hóa chạy trên CPU.
 - [[Hugging Face]] phát triển thư viện tokenizers v1.0.0.rc.0 tối ưu hóa hiệu năng cho nghiên cứu và sản xuất.
 - Dự án "train-llm-from-scratch" cung cấp hướng dẫn và mã nguồn PyTorch thuần để huấn luyện LLM từ tiền huấn luyện đến căn chỉnh GRPO.
 

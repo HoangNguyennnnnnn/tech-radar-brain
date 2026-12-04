@@ -1,10 +1,23 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["computer use", "GUI agent", "MolmoWeb 2", "Nemotron", "PhoneWorld", "CUAnything", "SparseGUI", "UI-TARS", "OSWorld"]
-updated: 2026-12-04
-status: draft
+aliases:
+- computer use
+- GUI agent
+- MolmoWeb 2
+- Nemotron
+- PhoneWorld
+- CUAnything
+- SparseGUI
+- UI-TARS
+- OSWorld
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # Agent điều khiển máy tính, web và điện thoại
@@ -17,7 +30,7 @@ source_count: 10
 - Giao diện đổi trong lúc agent suy nghĩ: mô hình 4 'đồng hồ' giải thích vì sao chọn đúng hành động vẫn thất bại [[2026-11-27_radar_One_Step_Four_Clocks_How_GUI_A|nguồn]].
 - Nhanh và rẻ hơn: mô hình nhỏ nháp từng bước, biết khi nào tin bản nháp (Vanguard) [[2026-11-21_radar_Vanguard_Knowing_When_to_Trust|nguồn]]; giới hạn của test-time scaling trong GUI grounding [[2026-11-21_radar_ScaleDiag_Diagnosing_the_Limit|nguồn]]; can thiệp theo ứng viên cho agent chạy cục bộ (CANDID) [[2026-11-21_radar_CANDID_Candidate-Driven_Interv|nguồn]].
 - Môi trường huấn luyện: PhoneWorld dựng môi trường điện thoại kiểm chứng được từ quỹ đạo app thật [[2026-11-21_radar_PhoneWorld_From_Real-App_Traje|nguồn]].
-- Chạy trên máy cá nhân: đo UI-TARS trên OSWorld bằng độ trễ, token, VRAM cho thấy trạng thái phục vụ chiếm VRAM hơn cả trọng số [[2026-12-03_radar_Beyond_Binary_Benchmarks_Telem|nguồn]].
+- Chạy trên máy cá nhân: đo UI-TARS trên OSWorld bằng độ trễ, token, [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ|VRAM]] cho thấy trạng thái phục vụ chiếm VRAM hơn cả trọng số [[2026-12-03_radar_Beyond_Binary_Benchmarks_Telem|nguồn]].
 - SparseGUI dùng attention thưa học được để giữ chi tiết ảnh màn hình cũ với chi phí thấp [[2026-12-03_radar_SparseGUI_Accelerating_Long-Ho|nguồn]]; CUAnything biến bài thi agent dạng API thành môi trường giao diện đồ hoạ [[2026-12-03_radar_CUAnything_Turning_Programmati|nguồn]].
 
 ## Chi tiết

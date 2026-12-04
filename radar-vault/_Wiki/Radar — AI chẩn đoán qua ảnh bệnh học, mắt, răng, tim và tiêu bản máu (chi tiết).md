@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu — Chi tiết
@@ -14,19 +18,19 @@ source_count: 11
 
 8 bài arXiv về AI đọc ảnh bệnh học, mắt, răng, tim và tiêu bản.
 
-- Học nguyên mẫu tổn thương từ nhãn mức độ để chấm bệnh võng mạc tiểu đường tổng quát hoá sang miền ảnh chưa thấy. [[2026-11-27_radar_Look_at_What_Matters_Learning_|nguồn]]
+- Học nguyên mẫu tổn thương từ nhãn mức độ để chấm bệnh [[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu|võng mạc tiểu đường]] tổng quát hoá sang miền ảnh chưa thấy. [[2026-11-27_radar_Look_at_What_Matters_Learning_|nguồn]]
 - TRACE-Mal: học sâu giải thích được để phát hiện ký sinh trùng sốt rét và phân biệt P. falciparum với P. vivax (quyết định phác đồ) trên tiêu bản máu dày — nghiên cứu khả thi thí điểm. [[2026-11-27_radar_Explainable_Deep_Learning_for_|nguồn]]
 - DDxBasis: giải thích phân loại ảnh y khoa bằng chẩn đoán phân biệt chính xác (vài dấu hiệu tách chẩn đoán khỏi phương án khác) trên encoder nền đóng băng. [[2026-11-27_radar_DDxBasis_Explaining_Frozen_Fou|nguồn]]
 - CariesBench: benchmark đa góc nhìn, phân cấp cho sàng lọc sâu răng và suy luận chẩn đoán từ scan 3D trong miệng. [[2026-11-27_radar_CariesBench_A_Hierarchical_Mul|nguồn]]
 - OpenTME: bộ dữ liệu mở hồ sơ vi môi trường khối u định lượng, tạo bằng AI từ ảnh nhuộm H&E của TCGA. [[2026-11-21_radar_OpenTME_An_Open_Dataset_of_AI-|nguồn]]
 - MADJEPA: kiến trúc JEPA đa giai đoạn cho phát hiện bất thường ảnh y khoa chỉ học từ dữ liệu người khoẻ. [[2026-11-21_radar_MADJEPA_Enhanced_Multi-Stage_J|nguồn]]
 - LoC-Path: học nén cho MLLM bệnh học — ảnh tiêu bản gigapixel sinh hàng nghìn token thị giác dư thừa. [[2026-11-21_radar_LoC-Path_Learning_to_Compress_|nguồn]]
-- ECG được hướng dẫn bởi MRI tim cho phép phát hiện bệnh cơ tim có cơ sở sinh học — MRI tim đắt và khó tiếp cận, ECG thì phổ biến. [[2026-11-21_radar_Cardiac_MRI-informed_electroca|nguồn]]
+- ECG được hướng dẫn bởi [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI]] tim cho phép phát hiện bệnh cơ tim có cơ sở sinh học — MRI tim đắt và khó tiếp cận, ECG thì phổ biến. [[2026-11-21_radar_Cardiac_MRI-informed_electroca|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 3 bài arXiv (3/12) về AI cho tiêu bản bệnh học, điện tâm đồ và nha khoa.
 
-- DUET: phát hiện 2 kiểu hỏng ngoài phân phối của mô hình phân đoạn khối u trên tiêu bản số, dựa vào chính embedding của bộ mã hoá [[2026-12-03_radar_DUET_A_Dual_Horizon_Pipeline_f|nguồn]]
+- DUET: phát hiện 2 kiểu hỏng ngoài phân phối của mô hình phân đoạn khối u trên tiêu bản số, dựa vào chính [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|embedding]] của bộ mã hoá [[2026-12-03_radar_DUET_A_Dual_Horizon_Pipeline_f|nguồn]]
 - MCSP: sinh răng bị mất bằng mô hình khuếch tán có ràng buộc nhất quán nhiều góc nhìn và tiên nghiệm hình dạng [[2026-12-03_radar_MCSP_Incorporating_multi-view_|nguồn]]
 - Mô phỏng nhiễu ở từng điện cực và dựng lại điện tâm đồ 12 chuyển đạo bị nhiễu, có thử với nhiễu thật [[2026-12-03_radar_Electrode-level_artifact_simul|nguồn]]
 

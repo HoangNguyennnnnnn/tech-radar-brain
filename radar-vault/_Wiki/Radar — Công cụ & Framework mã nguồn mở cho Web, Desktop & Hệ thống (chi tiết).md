@@ -23,7 +23,7 @@ updated: 2026-08-03
   - *FingerprintJS*: Thư viện tạo dấu vân tay trình duyệt (browser fingerprinting) phía máy khách giúp xác định định danh khách truy cập ngay cả trong chế độ ẩn danh.
 - **Động cơ trình duyệt & Cơ sở dữ liệu**:
   - *Servo*: Dự án động cơ trình duyệt song song, gọn nhẹ viết bằng Rust, hiện hỗ trợ macOS, Linux, Windows, OpenHarmony và Android 64-bit.
-  - *Turso*: Cơ sở dữ liệu SQL viết bằng Rust tương thích với SQLite, hoạt động như một máy ảo biên dịch SQL thành bytecode. Turso đang thử nghiệm tích hợp frontend Postgres để hỗ trợ giao thức và phương ngữ của Postgres trên cùng một lõi.
+  - *Turso*: Cơ sở dữ liệu SQL viết bằng Rust tương thích với SQLite, hoạt động như một máy ảo biên dịch SQL thành bytecode. Turso đang thử nghiệm tích hợp frontend [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] để hỗ trợ giao thức và phương ngữ của Postgres trên cùng một lõi.
   - *Polkadot SDK*: Cung cấp các thành phần cần thiết (Substrate, FRAME, Cumulus, XCM) để xây dựng trên mạng lưới blockchain đa chuỗi Polkadot, hỗ trợ biên dịch WASM và PolkaVM.
 - **Hạ tầng & Máy chủ**:
   - *Stalwart*: Máy chủ email và cộng tác viết bằng Rust hỗ trợ đầy đủ các giao thức hiện đại (JMAP, IMAP4, POP3, SMTP, CalDAV, CardDAV, WebDAV) tích hợp sẵn các cơ chế xác thực thư (DMARC, DKIMv2, SPF, ARC).

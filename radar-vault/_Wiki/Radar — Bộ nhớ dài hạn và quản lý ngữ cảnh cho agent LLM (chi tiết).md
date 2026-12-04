@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Bộ nhớ dài hạn và quản lý ngữ cảnh cho agent LLM — Chi tiết
@@ -14,9 +18,9 @@ source_count: 15
 
 13 bài arXiv về bộ nhớ dài hạn, quản lý ngữ cảnh và học từ kinh nghiệm của agent LLM.
 
-- Bộ nhớ agent bền: khi sự kiện nguồn được sửa, các kết luận trung gian đã lưu vẫn có thể còn hiệu lực và làm sai câu trả lời sau; bài phân biệt phụ thuộc lịch sử, độ nhạy cập nhật và lỗi trạng thái lưu, xét có cần ghi đủ lineage để sửa hay không. [[2026-12-01_radar_When_Does_a_Memory_Descendant_|nguồn]]
+- [[Radar — Bộ nhớ dài hạn và quản lý ngữ cảnh cho agent LLM|Bộ nhớ agent]] bền: khi sự kiện nguồn được sửa, các kết luận trung gian đã lưu vẫn có thể còn hiệu lực và làm sai câu trả lời sau; bài phân biệt phụ thuộc lịch sử, độ nhạy cập nhật và lỗi trạng thái lưu, xét có cần ghi đủ lineage để sửa hay không. [[2026-12-01_radar_When_Does_a_Memory_Descendant_|nguồn]]
 - TIMA: nội hoá bộ nhớ agent ngay lúc chạy (latent memory) để tích luỹ, tái dùng kinh nghiệm qua chuỗi tương tác dài mà không tốn thêm ngữ cảnh. [[2026-12-01_radar_TIMA_Test-Time_Internalization|nguồn]]
-- FINDER: nghiên cứu và sửa những gì test-time learning (bài học bằng ngôn ngữ tự nhiên) thực sự thay đổi trong agent deep-research. [[2026-12-01_radar_FINDER_Studying_and_Repairing_|nguồn]]
+- FINDER: nghiên cứu và sửa những gì test-time learning (bài học bằng ngôn ngữ tự nhiên) thực sự thay đổi trong agent deep-[[Radar — Công cụ và Nền tảng Nghiên cứu & Phân tích|research]]. [[2026-12-01_radar_FINDER_Studying_and_Repairing_|nguồn]]
 - MetaDecomp: phân rã nhiệm vụ thích ứng nhờ bộ nhớ thủ tục học bằng meta-learning — agent phải biết thủ tục nào áp dụng được và còn việc gì khi đang thực thi. [[2026-11-28_radar_MetaDecomp_Adaptive_Task_Decom|nguồn]]
 - Để mô hình tự quản lý ngữ cảnh (tự quyết khi nào và nén gì qua context API) thay vì harness tự tóm tắt khi cửa sổ đầy — khảo sát hiện trạng. [[2026-11-28_radar_Letting_Models_Manage_Their_Ow|nguồn]]
 - 'Context Scaling': nhiều thất bại của AI khi triển khai không do suy luận yếu mà do ngữ cảnh lúc hành động lệch với trạng thái nhiệm vụ cần (trạng thái người dùng, phiên bản repo, vết tool, cảm biến) — đề xuất coi ngữ cảnh là một trục scaling mới. [[2026-11-28_radar_Context_Scaling_A_New_Frontier|nguồn]]
@@ -26,7 +30,7 @@ source_count: 15
 - 'Một số ký ức phải phai': sự bền và suy giảm của ký ức người dùng lưu thẳng trong tham số mô hình — bộ nhớ tham số là lựa chọn thay RAG nhưng khó triển khai. [[2026-11-21_radar_Some_Memories_Must_Fade_Persis|nguồn]]
 - MINTEval: đánh giá bộ nhớ agent dài hạn khi thông tin cập nhật liên tục và nhiễu lẫn nhau giữa nhiều mục tiêu. [[2026-11-21_radar_MINTEval_Evaluating_Memory_und|nguồn]]
 - 'Forget Freely, Grep Later': bộ nhớ không mất mát, không cần index cho agent dài hạn — thay vì tóm tắt, che hay bộ nhớ cấu trúc vốn buộc quyết định trước giữ gì. [[2026-11-21_radar_Forget_Freely_Grep_Later_Lossl|nguồn]]
-- ARISE: bộ nhớ tự tiến hoá thực dụng cho agent doanh nghiệp vừa chính xác vừa tiết kiệm chi phí khi mô hình và workflow thay đổi liên tục. [[2026-11-21_radar_ARISE_Practical_Self-Evolving_|nguồn]]
+- ARISE: bộ nhớ [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|tự tiến hoá]] thực dụng cho agent doanh nghiệp vừa chính xác vừa tiết kiệm chi phí khi mô hình và workflow thay đổi liên tục. [[2026-11-21_radar_ARISE_Practical_Self-Evolving_|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 2 bài arXiv (3/12) về bộ nhớ và ngữ cảnh của agent.

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 48
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Hệ sinh thái AI Agent & Công cụ lập trình — Chi tiết
@@ -28,7 +32,7 @@ Sự bùng nổ của [[AI Agent]] đang dẫn đến một hệ sinh thái phon
 **Kỹ năng và Công cụ Chuyên biệt cho Agent:**
 - Nhiều dự án phát triển "kỹ năng" (Agent Skills) để mở rộng khả năng của agent. Ví dụ, `SwiftUI-Agent-Skill` (8) giúp AI coding assistant viết code SwiftUI tốt hơn, `Video.js skill` (17) hỗ trợ phát triển trình phát media, và `video-shotcraft` (21) biến agent thành studio thiết kế chuyển động để tạo video sản phẩm điện ảnh với Remotion.
 - `pstack-claude` (49) là bản port của stack kỹ năng `pstack` (ban đầu cho Cursor) cho Claude Code, Codex, Pi và các agent khác, tập trung vào quy trình làm việc nghiêm ngặt.
-- `Agency Agents` (33) là ứng dụng native để duyệt, cài đặt và theo dõi các persona agent trên nhiều công cụ AI khác nhau (Claude Code, Codex, Cursor, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI, v.v.), giải quyết vấn đề thiếu cơ sở dữ liệu gói chung cho agent.
+- `Agency Agents` (33) là ứng dụng native để duyệt, cài đặt và theo dõi các [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|persona]] agent trên nhiều công cụ AI khác nhau (Claude Code, Codex, Cursor, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI, v.v.), giải quyết vấn đề thiếu cơ sở dữ liệu gói chung cho agent.
 - `Sentry-MCP` (57) cung cấp công cụ agentic cho Sentry, tối ưu hóa quy trình làm việc của nhà phát triển và gỡ lỗi, hoạt động như một dịch vụ MCP từ xa.
 **Bộ nhớ và Tối ưu hóa Context cho Agent:**
 - Để giải quyết vấn đề "quên" của LLM, các giải pháp bộ nhớ dài hạn đã xuất hiện. `OptMem` (46) cung cấp bộ nhớ vĩnh viễn cho AI agent chỉ với một prompt 426 token, cho phép ghi nhớ, hợp nhất và truy xuất thông tin.
@@ -49,8 +53,8 @@ Sự bùng nổ của [[AI Agent]] đang dẫn đến một hệ sinh thái phon
 - `Locally Uncensored` (9) và `Dyad` (19) là các studio AI cục bộ, mã nguồn mở, cho phép người dùng xây dựng ứng dụng AI (chat, tạo ảnh/video, coding agent) trên máy tính của mình mà không cần Docker hay cloud.
 ---
 Các công cụ này tập trung vào việc biến AI từ một chatbot đơn thuần thành một "cộng sự" có khả năng thực thi. Các thư viện như `Supabase Agent Skills` hay `SwiftUI Agent Skill` cung cấp các tập lệnh, tài liệu và hướng dẫn để AI hiểu sâu về cấu trúc dự án. Công nghệ nén ngữ cảnh (như `billion-context` hay `Headroom`) đang trở thành tiêu chuẩn để tiết kiệm chi phí API và tăng tốc độ phản hồi. Ngoài ra, các dự án như `cmux` hay `oh-my-claudecode` cho thấy xu hướng xây dựng môi trường làm việc "terminal-first", nơi AI có thể điều khiển trình duyệt, điện thoại (`phone-harness`) và các công cụ phát triển khác một cách liền mạch.
-Các dự án tập trung vào việc giải quyết "bệnh hay quên" của AI bằng cách cung cấp bộ nhớ bền vững (OptMem, Obsidian Mind) hoặc nén dữ liệu đầu vào ([[Radar — Công cụ hỗ trợ AI Coding & Agent Skills|Headroom]], [[Radar — Tối ưu hóa và Mô hình AI chuyên biệt|billion-context]]). Các công cụ như [[Radar — Công cụ lập trình & Tối ưu hóa hiệu năng|Repowise]] và XERJ giúp agent hiểu cấu trúc codebase mà không cần tiêu tốn quá nhiều token. Ngoài ra, các framework như `cmux` hay `FounderOS` đang định hình lại cách lập trình viên tương tác với AI thông qua giao diện dòng lệnh (CLI) và dashboard tập trung. Các dự án như `video-shotcraft` hay `rea` (Reverse Engineer Anything) cho thấy xu hướng mở rộng khả năng của agent sang các lĩnh vực chuyên sâu như thiết kế chuyển động và kỹ thuật đảo ngược.
-Các công cụ trong nhóm này tập trung vào việc tối ưu hóa hiệu suất làm việc của AI coding agents. Nổi bật là sự phổ biến của **Model Context Protocol (MCP)**, cho phép các agent kết nối với dữ liệu cục bộ (như Sentry, Windows OS, hoặc các kho lưu trữ code) một cách chuẩn hóa. Các dự án như **[[Radar — Tối ưu hóa hiệu năng và Bộ nhớ cho AI Coding Agent|XERJ]]** và **CodeGraph** thay đổi cách AI đọc code bằng cách lập chỉ mục (index) thay vì đọc file tuần tự, giúp giảm đáng kể lượng token tiêu thụ. Ngoài ra, các dự án như **iFixAi** và **pstack** tập trung vào việc kiểm soát chất lượng và "bộ não" (memory) cho agent, đảm bảo AI không quên các quyết định cũ và thực hiện đúng mục tiêu [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]].
+Các dự án tập trung vào việc giải quyết "bệnh hay quên" của AI bằng cách cung cấp bộ nhớ bền vững (OptMem, [[Radar — Tối ưu hóa hiệu năng và Bộ nhớ cho AI Coding Agent|Obsidian Mind]]) hoặc nén dữ liệu đầu vào ([[Radar — Công cụ hỗ trợ AI Coding & Agent Skills|Headroom]], [[Radar — Tối ưu hóa và Mô hình AI chuyên biệt|billion-context]]). Các công cụ như [[Radar — Công cụ lập trình & Tối ưu hóa hiệu năng|Repowise]] và XERJ giúp agent hiểu cấu trúc codebase mà không cần tiêu tốn quá nhiều token. Ngoài ra, các framework như `cmux` hay `FounderOS` đang định hình lại cách lập trình viên tương tác với AI thông qua giao diện dòng lệnh (CLI) và dashboard tập trung. Các dự án như `video-shotcraft` hay `rea` (Reverse Engineer Anything) cho thấy xu hướng mở rộng khả năng của agent sang các lĩnh vực chuyên sâu như thiết kế chuyển động và kỹ thuật đảo ngược.
+Các công cụ trong nhóm này tập trung vào việc tối ưu hóa hiệu suất làm việc của AI coding agents. Nổi bật là sự phổ biến của **Model Context Protocol (MCP)**, cho phép các agent kết nối với dữ liệu cục bộ (như Sentry, Windows OS, hoặc các kho lưu trữ code) một cách chuẩn hóa. Các dự án như **[[Radar — Tối ưu hóa hiệu năng và Bộ nhớ cho AI Coding Agent|XERJ]]** và **CodeGraph** thay đổi cách AI đọc code bằng cách lập chỉ mục (index) thay vì đọc file tuần tự, giúp giảm đáng kể lượng token tiêu thụ. Ngoài ra, các dự án như **iFixAi** và **pstack** tập trung vào việc kiểm soát chất lượng và "bộ não" (memory) cho agent, đảm bảo AI không [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|quên]] các quyết định cũ và thực hiện đúng mục tiêu [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]].
 
 ## Nguồn (48)
 - [[2026-10-01_radar_VoltAgentvoltagent|VoltAgent/voltagent]] · [link](https://github.com/VoltAgent/voltagent)

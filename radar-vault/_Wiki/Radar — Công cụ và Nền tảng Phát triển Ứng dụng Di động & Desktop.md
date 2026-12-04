@@ -35,7 +35,7 @@ updated: '2026-09-17'
 - Cool Retro Term là trình giả lập terminal cho Linux và macOS.
 - AndroidMic biến điện thoại Android thành micro cho PC.
 - Dioxus hỗ trợ xây dựng ứng dụng web, desktop và mobile từ một codebase.
-- [[Radar — Ứng dụng Tiện ích & Đa phương tiện cho Người dùng (Consumer Utilities & Media|iLoader]] giúp cài đặt ứng dụng trên thiết bị iOS.
+- [[Radar — Ứng dụng Tiện ích & Đa phương tiện cho Người dùng (Consumer Utilities & Media|iLoader]] giúp cài đặt ứng dụng trên thiết bị [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|iOS]].
 
 ## Chi tiết
 

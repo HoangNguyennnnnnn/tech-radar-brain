@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Bảo mật thông tin, Kiểm thử xâm nhập & An toàn dữ liệu — Chi tiết
@@ -24,7 +28,7 @@ Về mặt công cụ bổ trợ, thư viện Python chính thức của `Shodan
 - **ARES**: Nền tảng mô phỏng tấn công và xác thực bảo mật liên tục dành cho Red-team doanh nghiệp và MSSP. ARES kết hợp cơ chế thực thi ScopeGuard (ngăn chặn vượt phạm vi), hồ sơ tiếng ồn OPSEC thích ứng, bộ giải tấn công đồ thị có hướng không chu trình (DAG) và 66 mô-đun thực thi thực tế.
 - **GhostTrack**: Công cụ thu thập thông tin tình báo nguồn mở (OSINT) phiên bản 2.2. GhostTrack cho phép người dùng theo dõi vị trí qua IP (kết hợp với công cụ Seeker), tra cứu thông tin từ số điện thoại mục tiêu và quét tài khoản mạng xã hội qua username.
 - **Shodan Python**: Thư viện và CLI chính thức giúp nhà phát triển truy cập dữ liệu của Shodan (công cụ tìm kiếm thiết bị kết nối Internet). Hỗ trợ tra cứu IP hàng loạt, streaming API thời gian thực, cảnh báo mạng và tải xuống dữ liệu lớn.
-- **e2e**: Khung kiểm thử end-to-end thế hệ mới cho web và di động. Người viết chỉ cần mô tả mục tiêu bằng ngôn ngữ tự nhiên, [[AI Agent]] sẽ tự động điều khiển ứng dụng (qua Playwright cho web hoặc agent-device cho iOS/Android) để thực hiện các bước kiểm thử và xác thực kết quả.
+- **e2e**: Khung kiểm thử end-to-end thế hệ mới cho web và di động. Người viết chỉ cần mô tả mục tiêu bằng ngôn ngữ tự nhiên, [[AI Agent]] sẽ tự động điều khiển ứng dụng (qua Playwright cho web hoặc agent-device cho [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|iOS]]/Android) để thực hiện các bước kiểm thử và xác thực kết quả.
 
 ## Nguồn (8)
 - [[2026-10-02_radar_ifixai-aiiFixAi|ifixai-ai/iFixAi]] · [link](https://github.com/ifixai-ai/iFixAi)

@@ -33,7 +33,7 @@ updated: '2026-07-20'
 - [[2026-07-20_radar_TechCrunch_Mobility_The_battle|TechCrunch Mobility: The battle over robotaxi rules]] · [link](https://techcrunch.com/2026/07/19/techcrunch-mobility-the-battle-over-robotaxi-rules/) · 📅 Sun, 19 Jul 2026 16:05:00 +0000
 - [[2026-07-18_radar_All_the_EVs_that_were_disconti|All the EVs that were discontinued or killed off in the U.S. this year]] · [link](https://techcrunch.com/2026/07/18/all-the-evs-that-were-discontinued-or-killed-off-in-the-u-s-this-year/) · 📅 Sat, 18 Jul 2026 16:30:00 +0000
 - [[2026-07-18_radar_InCarEmo_A_Multimodal_Dataset_|InCarEmo: A Multimodal Dataset for In-Cabin Emotion Recognition and Driver State Monitoring]] · [link](https://arxiv.org/abs/2607.14683) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
-- [[2026-07-18_radar_teLLMe_Why_Aint_Nothing_but_a_|teLLMe Why (Ain't Nothing but a Jam): Exploratory Causal Analysis of Urban Driving Data]] · [link](https://arxiv.org/abs/2607.15254) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
+- [[2026-07-18_radar_teLLMe_Why_Aint_Nothing_but_a_|teLLMe Why (Ain't Nothing but a Jam): Exploratory Causal Analysis of Urban Driving Data]] · [link](https://arxiv.org/abs/2607.15254) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
 - [[Radar — Xe tự hành và Mô phỏng Giao thông thông minh (chi tiết)]]

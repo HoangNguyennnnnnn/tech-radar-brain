@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-04
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.03111
+published: "Thu, 03 Dec 2026 00:00:00 -0500"
+---
+
+# PercepT: Perceptual Uncertainty for Model-Specific Image Quality Estimation under Physical Capture Shifts
+
+> Nguồn: https://arxiv.org/abs/2612.03111 · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+
+arXiv:2612.03111v1 Announce Type: new 
+Abstract: People can often tell at a glance that a view is unclear before identifying its contents. Under changes in lighting or camera settings, a vision model can instead remain confident about a familiar subject it misclassifies. We find that strong local activations can coexist with broad regions of weak spatial detail, a distinction that pooling can obscure. We introduce PercepT, a model-specific image quality estimator that measures feature-level perceptual uncertainty through spatial flatness relative to low-pass reconstructions. Its quality score estimates whether a frozen classifier will recognize an image correctly, enabling comparison of different captures of the same scene. Across 13 classifiers on two physical capture benchmarks, ImageNet-ES Luminous and Diverse, PercepT recovers 35.68% of recoverable maximum softmax probability (MSP) failures while preserving 96.22% of MSP successes. Weighting these groups equally, it ranks first or tied first on selection accuracy, AUROC, AUPR, and AURC for every classifier at the reported precision. Scoring with the first 10% of blocks alone yields 72.29% selection accuracy on the observed scene mix, versus 71.12% for full-forward MSP, supporting early assessment of model-specific image quality.

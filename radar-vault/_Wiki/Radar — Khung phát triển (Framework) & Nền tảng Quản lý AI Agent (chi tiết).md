@@ -29,7 +29,7 @@ Sự phát triển của các tác nhân AI (AI Agents) đang chuyển dịch t�
 Vấn đề mất ngữ cảnh giữa các phiên làm việc của agent được giải quyết bằng nhiều cách tiếp cận:
 - **Cognee**: Nền tảng bộ nhớ mã nguồn mở miễn phí, chuyển đổi tài liệu, mã nguồn và hội thoại thành đồ thị tri thức cục bộ (knowledge graph) bằng các mô hình nhỏ chạy trên CPU mà không cần khóa API.
 - **OptMem**: Cung cấp bộ nhớ vĩnh viễn cho agent thông qua một prompt tối giản chỉ 426 token và một kịch bản Python siêu nhẹ (`~/.optmem/memo`). Hoạt động theo cơ chế ghi nhận và truy vấn cục bộ, không chạy ngầm, lưu trữ và truy hồi ký ức dạng cây phân cấp.
-- **Obsidian Mind**: Tận dụng cấu trúc thư mục của Obsidian vault để tạo "bộ não" ghi chép, liên kết và theo dõi tiến độ cho các agent như Claude Code hay [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]].
+- **[[Radar — Tối ưu hóa hiệu năng và Bộ nhớ cho AI Coding Agent|Obsidian Mind]]**: Tận dụng cấu trúc thư mục của Obsidian vault để tạo "bộ não" ghi chép, liên kết và theo dõi tiến độ cho các agent như Claude Code hay [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]].
 
 **Kiểm định và đánh giá:**
 Để đảm bảo các agent hoạt động đúng kỳ vọng của tổ chức:

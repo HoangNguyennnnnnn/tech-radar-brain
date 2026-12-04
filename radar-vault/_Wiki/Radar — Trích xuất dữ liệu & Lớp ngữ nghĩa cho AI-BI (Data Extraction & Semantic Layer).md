@@ -22,7 +22,7 @@ updated: '2026-09-21'
 
 ## Điểm chính
 
-- Unstract sử dụng LLM để trích xuất dữ liệu cấu trúc dạng JSON từ các tài liệu phi cấu trúc (PDF, hình ảnh, bản quét).
+- Unstract sử dụng LLM để trích xuất dữ liệu cấu trúc dạng JSON từ các tài liệu phi cấu trúc ([[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]], hình ảnh, bản quét).
 - Cube Core cung cấp lớp ngữ nghĩa (semantic layer) mã nguồn mở cho AI, BI và phân tích nhúng.
 - Cả hai giải pháp đều hướng tới việc chuẩn hóa dữ liệu đầu vào và đầu ra để các AI Agent và công cụ phân tích có thể tiêu thụ dễ dàng.
 

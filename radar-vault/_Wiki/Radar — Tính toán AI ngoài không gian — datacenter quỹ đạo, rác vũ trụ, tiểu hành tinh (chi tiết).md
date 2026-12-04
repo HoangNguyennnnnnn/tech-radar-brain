@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Tính toán AI ngoài không gian — datacenter quỹ đạo, rác vũ trụ, tiểu hành tinh — Chi tiết
@@ -14,10 +18,10 @@ source_count: 5
 
 Hai tin và 2 bài arXiv về đưa tính toán AI ra ngoài không gian.
 
-- Kiến trúc đa agent ngữ nghĩa kết hợp suy luận LLM với thuật toán bám vết cổ điển để hợp nhất dữ liệu nhiều cảm biến khi theo dõi rác vũ trụ. [[2026-12-01_radar_A_Semantic_Agent_Architecture_|nguồn]]
+- Kiến trúc đa agent ngữ nghĩa kết hợp [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|suy luận LLM]] với thuật toán bám vết cổ điển để hợp nhất dữ liệu nhiều cảm biến khi theo dõi [[Radar — Tính toán AI ngoài không gian — datacenter quỹ đạo, rác vũ trụ, tiểu hành tinh|rác vũ trụ]]. [[2026-12-01_radar_A_Semantic_Agent_Architecture_|nguồn]]
 - Cải thiện mô hình hình dạng 3D của tiểu hành tinh ngay trên tàu chỉ bằng dữ liệu che khuất từ cảm biến Mặt Trời giá rẻ và biểu diễn ngầm — cho sứ mệnh hạn chế tài nguyên. [[2026-11-21_radar_Improving_On-board_Shape_Model|nguồn]]
 - Nvidia hợp tác SpaceX đưa trung tâm dữ liệu lên quỹ đạo (The Next Platform). [[2026-12-03_radar_Nvidia_partners_with_SpaceX_to|nguồn]]
-- NVIDIA Space Computing Platform mở rộng tính toán AI trên quỹ đạo, tăng tốc agent địa không gian từ dữ liệu vệ tinh; McKinsey dự báo kinh tế vũ trụ đạt 1.800 tỷ USD vào 2035. [[2026-12-02_radar_NVIDIA_Space_Computing_Platfor|nguồn]]
+- [[NVIDIA]] Space Computing Platform mở rộng tính toán AI trên quỹ đạo, tăng tốc agent địa không gian từ dữ liệu vệ tinh; McKinsey dự báo kinh tế vũ trụ đạt 1.800 tỷ USD vào 2035. [[2026-12-02_radar_NVIDIA_Space_Computing_Platfor|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) về suy luận AI trên mạng vệ tinh.

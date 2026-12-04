@@ -1,10 +1,22 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["chấm bài tự động", "sinh đề toán", "mô phỏng học sinh", "Gaokao", "dạy đọc", "AI kèm học", "thi thích ứng", "wiki do LLM biên soạn"]
-updated: 2026-12-04
-status: draft
+aliases:
+- chấm bài tự động
+- sinh đề toán
+- mô phỏng học sinh
+- Gaokao
+- dạy đọc
+- AI kèm học
+- thi thích ứng
+- wiki do LLM biên soạn
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh
@@ -13,7 +25,7 @@ source_count: 11
 
 ## Điểm chính
 
-- Chấm bài: AI khiến nhiều trường quay lại thi giấy nên chấm bài viết tay bằng LLM đa phương thức thành nhu cầu [[2026-12-01_radar_Automated_Grading_of_Handwritt|nguồn]]; giải thích mô hình chấm bài viết theo đặc trưng [[2026-11-27_radar_Feature-Based_Explainability_o|nguồn]].
+- Chấm bài: AI khiến nhiều trường quay lại thi giấy nên chấm bài viết tay bằng LLM đa phương thức thành nhu cầu [[2026-12-01_radar_Automated_Grading_of_Handwritt|nguồn]]; giải thích mô hình chấm bài viết theo [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] [[2026-11-27_radar_Feature-Based_Explainability_o|nguồn]].
 - Sinh đề: VeriMath sinh và kiểm chứng câu hỏi toán theo chương trình, có giáo viên trong vòng lặp [[2026-11-21_radar_VeriMath_Human-in-the-Loop_Gen|nguồn]]; GaokaoMathGen điều khiển độ khó bài cuối đề Gaokao [[2026-11-27_radar_GaokaoMathGen_Chinese_Gaokao_M|nguồn]].
 - Mô phỏng học sinh bằng LLM bị 'rò năng lực' — thể hiện giỏi hơn vai được giao [[2026-11-28_radar_Too_Smart_for_Its_Own_Good_Cog|nguồn]].
 - Ngôn ngữ ít dữ liệu ở nước thu nhập thấp và trung bình: mô hình có đủ kiến thức để hỗ trợ dạy đọc lớp đầu không [[2026-11-28_radar_The_Linguistic_Knowledge_Bench|nguồn]].

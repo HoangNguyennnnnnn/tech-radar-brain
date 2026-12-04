@@ -27,7 +27,7 @@ updated: '2026-10-11'
 - Phát triển chuẩn kết nối MCP (Model Context Protocol) với SDK Python chính thức và các dịch vụ tích hợp hệ điều hành (Windows-MCP, [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent|Sentry MCP]]).
 - Sự bùng nổ của các ứng dụng tích hợp Agent trực tiếp vào môi trường desktop và terminal ([[Radar — Tối ưu hóa hiệu năng và Bộ nhớ cho AI Coding Agent|cmux]], pi-gui, [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|Dyad]]).
 - Xu hướng đóng gói kỹ năng (Agent Skills) cho các framework phổ biến như SwiftUI, Video.js, Remotion.
-- Giải pháp bộ nhớ bền vững (OptMem, Obsidian Mind) giải quyết triệt để hạn chế "quên bối cảnh" giữa các phiên làm việc của AI.
+- Giải pháp bộ nhớ bền vững (OptMem, [[Radar — Tối ưu hóa hiệu năng và Bộ nhớ cho AI Coding Agent|Obsidian Mind]]) giải quyết triệt để hạn chế "[[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|quên]] bối cảnh" giữa các phiên làm việc của AI.
 
 ## Chi tiết
 

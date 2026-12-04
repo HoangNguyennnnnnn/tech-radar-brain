@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 24
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Công cụ hỗ trợ AI Coding & Agent Skills — Chi tiết
@@ -12,7 +16,7 @@ source_count: 24
 
 ## Tổng hợp đầy đủ
 
-Đây là nhóm các công cụ bổ trợ giúp AI coding trở nên thông minh và tiết kiệm hơn. **[[Radar — Công cụ hỗ trợ AI Coding & Agent Skills|Headroom]]** giúp nén dữ liệu đầu vào để giảm chi phí token. **XERJ** và **Obsidian Mind** giải quyết bài toán "quên" của AI bằng cách cung cấp bộ nhớ ngữ cảnh và khả năng tìm kiếm code thông minh. Các dự án như **[[Radar — Công cụ hỗ trợ AI Coding & Agent Skills|pstack]]** hay **[[Radar — Mở rộng Hệ sinh thái & Skill cho Agent Lập trình|oh-my-claudecode]]** cung cấp các quy trình làm việc (workflow) chuẩn hóa, giúp AI thực hiện các tác vụ phức tạp với độ chính xác cao hơn thông qua các "skill" chuyên biệt.
+Đây là nhóm các công cụ bổ trợ giúp AI coding trở nên thông minh và tiết kiệm hơn. **[[Radar — Công cụ hỗ trợ AI Coding & Agent Skills|Headroom]]** giúp nén dữ liệu đầu vào để giảm chi phí token. **XERJ** và **[[Radar — Tối ưu hóa hiệu năng và Bộ nhớ cho AI Coding Agent|Obsidian Mind]]** giải quyết bài toán "[[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|quên]]" của AI bằng cách cung cấp bộ nhớ ngữ cảnh và khả năng tìm kiếm code thông minh. Các dự án như **[[Radar — Công cụ hỗ trợ AI Coding & Agent Skills|pstack]]** hay **[[Radar — Mở rộng Hệ sinh thái & Skill cho Agent Lập trình|oh-my-claudecode]]** cung cấp các quy trình làm việc (workflow) chuẩn hóa, giúp AI thực hiện các tác vụ phức tạp với độ chính xác cao hơn thông qua các "skill" chuyên biệt.
 - **Giao diện và Quản lý Agent**: `ccgui` (tin 1) là ứng dụng desktop nguồn mở (Tauri 2 + Rust) tích hợp nhiều CLI lập trình AI (Claude Code, Codex, Grok, DeepSeek Harness) vào một giao diện đồ họa trực quan. `Zeron` (tin 21) cung cấp một control plane cục bộ cho phép đồng bộ hóa phiên làm việc của các agent trên nhiều thiết bị. `OpenRig` (tin 3) cho phép điều phối đồng thời Claude Code và Codex dưới dạng một nhóm agent thông qua cấu hình YAML.
 - **Giám sát và Bộ nhớ**: `Claude Code Usage Monitor` (tin 5) là widget trên taskbar Windows giúp theo dõi giới hạn sử dụng và thời gian reset của các tài khoản AI. `Claude-Mem` (tin 30) giải quyết vấn đề mất ngữ cảnh bằng cách tự động nén và truyền tải thông tin quan trọng giữa các phiên làm việc của agent.
 - **Kỹ năng và Plugin**: Dự án `claude-skills` (tin 26) cung cấp hơn 380 kỹ năng sản xuất cho 13 [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)|công cụ lập trình AI]], bao gồm cả tối ưu hóa LLM (AEO) và các vai trò C-level. `Humanizer-zh` (tin 17) là một skill tiếng Trung giúp tinh chỉnh văn bản, loại bỏ các dấu vết do AI tạo ra mà vẫn giữ nguyên sự thật. Spotify phát hành `portal-ai-plugins` (tin 29) giúp tích hợp Portal CLI vào môi trường của agent để chẩn đoán và truy vấn danh mục phần mềm.

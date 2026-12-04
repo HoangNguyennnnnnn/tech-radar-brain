@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - DeepGEMM
 - TensorFold
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-10-11'
 ---
 
@@ -26,7 +26,7 @@ updated: '2026-10-11'
 - **DeepGEMM** của DeepSeek là thư viện nhân (kernel) BLAS hiệu năng cao cho GPU NVIDIA và Ascend, hỗ trợ FP8/FP4/BF16 và biên dịch runtime qua DeepJIT.
 - **TensorFold** hỗ trợ suy luận LLM tốc độ cao, chính xác trên Apple Silicon (MLX) và GPU [[NVIDIA]] thông qua API tương thích OpenAI và đầu MTP (Multi-Token Prediction).
 - **InferenceX** là nền tảng nghiên cứu suy luận mã nguồn mở cung cấp các bộ [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] hiệu năng [[Radar — An ninh, Kiểm thử và Đánh giá AI|e2e]], truyền thông mạng và mô hình hóa điện năng hệ thống.
-- **Chandra OCR 2** đạt độ chính xác cao trong việc chuyển đổi tài liệu phức tạp, bảng biểu, chữ viết tay thành HTML/[[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]]/[[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động|JSON]] bảo toàn bố cục.
+- **[[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|Chandra OCR 2]]** đạt độ chính xác cao trong việc chuyển đổi tài liệu phức tạp, bảng biểu, chữ viết tay thành HTML/[[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]]/[[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động|JSON]] bảo toàn bố cục.
 
 ## Chi tiết
 

@@ -1,5 +1,4 @@
 ---
-type: note
 source_count: 10
 status: draft
 tags:
@@ -7,6 +6,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-10-17'
 ---
 
@@ -18,7 +18,7 @@ updated: '2026-10-17'
 
 [[Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)|Xu hướng phát triển]] các ứng dụng và tiện ích chạy cục bộ, mã nguồn mở và tập trung vào quyền riêng tư đang ngày càng phổ biến, mang lại cho người dùng khả năng kiểm soát cao hơn đối với dữ liệu và trải nghiệm của họ.
 
-**Umi-OCR (13)** là một phần mềm OCR miễn phí, mã nguồn mở và chạy offline. Nó hỗ trợ nhận dạng văn bản từ ảnh chụp màn hình, nhập ảnh hàng loạt, tài liệu [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]], có khả năng loại trừ watermark/header/footer và quét/tạo mã QR. Umi-OCR tích hợp thư viện đa ngôn ngữ và có sẵn cho Windows và Linux.
+**Umi-OCR (13)** là một phần mềm OCR miễn phí, mã nguồn mở và chạy offline. Nó hỗ trợ nhận dạng văn bản từ ảnh chụp màn hình, nhập ảnh hàng loạt, tài liệu [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]], có khả năng loại trừ [[Radar — Backdoor, watermark và truy nguồn nội dung do AI tạo|watermark]]/header/footer và quét/tạo mã QR. Umi-OCR tích hợp thư viện đa ngôn ngữ và có sẵn cho Windows và Linux.
 
 **PlxNative (14)** là một client Plex không chính thức, nhanh chóng dành cho TV LG webOS. Nó cung cấp giao diện native 60 fps, hỗ trợ 4K HEVC/Dolby Vision mà không cần Chromium hay WebView. Được viết bằng Rust, PlxNative sử dụng bộ giải mã video của TV để mang lại trải nghiệm mượt mà.
 

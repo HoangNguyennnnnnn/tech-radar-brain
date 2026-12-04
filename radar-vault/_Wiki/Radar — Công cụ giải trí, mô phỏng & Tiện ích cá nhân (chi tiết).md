@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 15
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-10-22'
-status: draft
-source_count: 15
 ---
 
 # Công cụ giải trí, mô phỏng & Tiện ích cá nhân — Chi tiết
@@ -17,8 +17,8 @@ source_count: 15
 ## Tổng hợp đầy đủ
 
 - **Giả lập & Tương thích:** `ZLUDA` cho phép chạy ứng dụng CUDA trên phần cứng không phải NVIDIA. `ALVR` cho phép stream game VR qua Wi-Fi. `AnyPS5` hỗ trợ port các file thực thi PS5 sang Windows/Linux.
-- **Phân tích dữ liệu:** `ALEAPP` (phân tích log Android), `f1-race-replay` (phân tích dữ liệu F1), `Shodan-python` (truy vấn thiết bị IoT).
-- **Sáng tạo:** `ArtCraft` cung cấp môi trường làm việc trực quan cho AI tạo ảnh/video. `build123d` là thư viện Python cho thiết kế CAD tham số.
+- **Phân tích dữ liệu:** `ALEAPP` (phân tích log Android), `f1-race-replay` (phân tích dữ liệu F1), `Shodan-python` (truy vấn thiết bị [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|IoT]]).
+- **Sáng tạo:** `ArtCraft` cung cấp môi trường làm việc trực quan cho AI tạo ảnh/video. `build123d` là thư viện Python cho thiết kế [[Radar — AI cho thiết kế kỹ thuật — điện tử công suất, máy thuỷ lực, vật liệu in|CAD tham số]].
 
 ## Nguồn (15)
 - [[2026-10-16_radar_vosenZLUDA|vosen/ZLUDA]] · [link](https://github.com/vosen/ZLUDA)

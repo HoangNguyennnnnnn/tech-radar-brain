@@ -1,10 +1,22 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["document AI", "OCR", "Docling", "Nemotron Parse", "trích xuất có bằng chứng", "MultiChartNet", "OCR Bangla", "biểu đồ nhiều panel"]
-updated: 2026-12-04
-status: draft
+aliases:
+- document AI
+- OCR
+- Docling
+- Nemotron Parse
+- trích xuất có bằng chứng
+- MultiChartNet
+- OCR Bangla
+- biểu đồ nhiều panel
 source_count: 14
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # AI tài liệu — trích xuất, OCR, hiểu tài liệu dài và sinh slide
@@ -13,7 +25,7 @@ source_count: 14
 
 ## Điểm chính
 
-- Mô hình mới: IBM Granite Docling V2 [[2026-12-01_radar_Granite_Docling_V2_Compact_Vis|nguồn]], NVIDIA Nemotron 3.5 Parse cho RAG [[2026-11-27_radar_Building_on_Nemotron_35_Parse_|nguồn]], Cloudflare Clairic open-weight [[2026-12-01_radar_Cloudflare_Clairic_System_One_|nguồn]], Typhoon OCR 2 đa ngôn ngữ [[2026-11-24_radar_Typhoon_OCR_2_From_Thai_Docume|nguồn]].
+- Mô hình mới: IBM Granite Docling V2 [[2026-12-01_radar_Granite_Docling_V2_Compact_Vis|nguồn]], NVIDIA Nemotron 3.5 Parse cho RAG [[2026-11-27_radar_Building_on_Nemotron_35_Parse_|nguồn]], Cloudflare Clairic open-weight [[2026-12-01_radar_Cloudflare_Clairic_System_One_|nguồn]], Typhoon OCR 2 [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] [[2026-11-24_radar_Typhoon_OCR_2_From_Thai_Docume|nguồn]].
 - Tài liệu dài và nhiều trang: mã hoá xuyên trang (DocSEAM) [[2026-11-28_radar_DocSEAM_Bidirectional_Cross-Pa|nguồn]]; dựng cấu trúc theo mục lục (TETHER) [[2026-11-21_radar_TETHER_Training-Free_Elastic_T|nguồn]]; benchmark trích xuất theo schema cho các trường hợp khó (ExtractBench Pro) [[2026-11-28_radar_ExtractBench_Pro_The_Long_Tail|nguồn]].
 - Trích xuất kiểm chứng được: mô hình mở nhỏ trích số từ hồ sơ SEC kèm trang và trích dẫn nguyên văn [[2026-11-21_radar_Show_Your_Work_Can_Small_Open_|nguồn]]; khôi phục dữ liệu từ hình trong bài báo khoa học (SciFig2Data) [[2026-11-27_radar_SciFig2Data_A_Workflow_for_Rec|nguồn]]; sinh hộ chiếu sản phẩm số bắt buộc ở EU [[2026-11-21_radar_From_Industrial_Product_Docume|nguồn]].
 - Sinh tài liệu: KeyDeck sinh slide từ nhiều bài báo [[2026-11-28_radar_KeyDeck_Multi-Paper-to-Slide_G|nguồn]]; sinh code biểu đồ tương tác từ ảnh [[2026-11-27_radar_Beyond_Static_Charts_Benchmark|nguồn]].

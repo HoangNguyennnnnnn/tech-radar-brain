@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Kiểm chứng hình thức và bảo đảm có chứng minh cho hệ AI — Chi tiết
@@ -12,11 +16,11 @@ source_count: 10
 
 ## Tổng hợp đầy đủ
 
-10 bài arXiv về kiểm chứng hình thức có LLM tham gia và bảo đảm hình thức cho hệ AI.
+10 bài arXiv về [[Radar — Kiểm chứng hình thức và bảo đảm có chứng minh cho hệ AI|kiểm chứng hình thức]] có LLM tham gia và bảo đảm hình thức cho hệ AI.
 
 - DATUM: kiểm chứng hình thức suy luận không gian của LLM dưới dạng đồ thị có kiểu (nhân cú pháp + vỏ ngữ nghĩa), tương tự vai trò của Lean với chứng minh toán. [[2026-12-01_radar_DATUM_A_System_of_Syntactic_Ke|nguồn]]
 - Dùng chứng minh tương tác (interactive proofs) làm khung thống nhất để đánh giá và tận dụng khả năng sinh chứng minh kiểm chứng được của agent LLM. [[2026-11-28_radar_Interactive_Proofs_as_a_Unifie|nguồn]]
-- Tự động hình thức hoá an toàn: kiểm tra điều kiện đủ và cần bằng đồ thị kéo theo, vì đầu ra xác suất của LLM không có bảo đảm hình thức. [[2026-11-27_radar_Safe_Autoformalization_Suffici|nguồn]]
+- Tự động [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới|hình thức hoá]] an toàn: kiểm tra điều kiện đủ và cần bằng đồ thị kéo theo, vì đầu ra xác suất của LLM không có bảo đảm hình thức. [[2026-11-27_radar_Safe_Autoformalization_Suffici|nguồn]]
 - Diễn giải trừu tượng nhanh và mở rộng được để chứng nhận thuộc tính của mạng nơ-ron sâu. [[2026-11-27_radar_Fast_and_Scalable_Abstract_Int|nguồn]]
 - Casper: lớp neurosymbolic dựa trên phép chiếu, bảo đảm thoả ràng buộc chính xác mà vẫn mở rộng được — vốn phải đánh đổi giữa bảo đảm và quy mô. [[2026-11-27_radar_Casper_A_Projection-Based_Neur|nguồn]]
 - Agentic model checking: kiểm chứng phần mềm lớn bằng agent khi không có đặc tả hình thức và các giả định nằm ngầm ở nơi gọi hàm. [[2026-11-27_radar_Agentic_Model_Checking|nguồn]]

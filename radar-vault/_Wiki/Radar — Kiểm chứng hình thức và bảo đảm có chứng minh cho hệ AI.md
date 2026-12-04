@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["kiểm chứng hình thức", "Verus", "model checking", "neurosymbolic", "autoformalization"]
-updated: 2026-12-03
-status: draft
+aliases:
+- kiểm chứng hình thức
+- Verus
+- model checking
+- neurosymbolic
+- autoformalization
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Kiểm chứng hình thức và bảo đảm có chứng minh cho hệ AI
@@ -14,7 +23,7 @@ source_count: 10
 ## Điểm chính
 
 - LLM viết phần chứng minh: tác giả viết tay solver SDP bằng Rust rồi để Claude sinh toàn bộ chứng minh trong Verus [[2026-11-21_radar_Formally_Verified_Semidefinite|nguồn]]; agentic model checking cho phần mềm lớn không có đặc tả [[2026-11-27_radar_Agentic_Model_Checking|nguồn]].
-- Kiểm chứng đầu ra của LLM: suy luận không gian dạng đồ thị có kiểu (DATUM) [[2026-12-01_radar_DATUM_A_System_of_Syntactic_Ke|nguồn]]; hình thức hoá có kiểm điều kiện đủ và cần [[2026-11-27_radar_Safe_Autoformalization_Suffici|nguồn]]; chứng minh tương tác làm khung đánh giá [[2026-11-28_radar_Interactive_Proofs_as_a_Unifie|nguồn]].
+- Kiểm chứng đầu ra của LLM: [[Radar — VLM cho video và suy luận không gian|suy luận không gian]] dạng đồ thị có kiểu (DATUM) [[2026-12-01_radar_DATUM_A_System_of_Syntactic_Ke|nguồn]]; hình thức hoá có kiểm điều kiện đủ và cần [[2026-11-27_radar_Safe_Autoformalization_Suffici|nguồn]]; chứng minh tương tác làm khung đánh giá [[2026-11-28_radar_Interactive_Proofs_as_a_Unifie|nguồn]].
 - Bảo đảm cho hệ nơ-ron và agent: diễn giải trừu tượng nhanh cho DNN [[2026-11-27_radar_Fast_and_Scalable_Abstract_Int|nguồn]]; lớp neurosymbolic bảo đảm thoả ràng buộc mà vẫn mở rộng được (Casper) [[2026-11-27_radar_Casper_A_Projection-Based_Neur|nguồn]]; kiểm định phép dịch tool ẩn của agent (RefinementGuard) [[2026-11-21_radar_RefinementGuard_Counterexample|nguồn]]; tổng hợp GR(1) với mục tiêu LTL [[2026-11-21_radar_Scaling_GR1_Synthesis_via_a_Co|nguồn]].
 - Ngữ nghĩa học hình thức trên trợ lý chứng minh (Formal Atlas) [[2026-11-21_radar_Formalizing_Formal_Semantics_T|nguồn]].
 

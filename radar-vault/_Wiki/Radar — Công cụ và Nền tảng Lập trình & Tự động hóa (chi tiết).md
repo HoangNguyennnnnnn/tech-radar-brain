@@ -19,7 +19,7 @@ updated: '2026-09-17'
 Dưới đây là bản cập nhật tổng hợp tin công nghệ đã được tích hợp đầy đủ, đảm bảo giữ nguyên toàn bộ dữ liệu cũ, gộp các thông tin trùng lặp và bảo toàn các nguồn tham chiếu:
 
 *   **NestJS (3)**: Là một framework Node.js tiến bộ, được xây dựng với TypeScript, nhằm mục đích cung cấp kiến trúc ứng dụng sẵn có để tạo ra các ứng dụng dễ kiểm thử, có khả năng mở rộng và dễ bảo trì.
-*   **Hệ điều hành & Điều phối Agent (Agent OS & Orchestrator)**:
+*   **Hệ điều hành & [[Radar — Hệ đa agent — điều phối, quản trị, thông đồng và đánh giá|Điều phối Agent]] (Agent OS & Orchestrator)**:
     *   **[[Radar — Hệ sinh thái và Framework phát triển AI Agent|OpenFang]] (5)**: Tự định vị là một "Agent Operating System" mã nguồn mở, tập trung vào các agent tự động hoạt động 24/7.
     *   **Agent-Native (54)**: Là một framework TypeScript để xây dựng các ứng dụng agentic với giao diện người dùng tích hợp.
     *   **Orca (47)**: Là một "AI Orchestrator" cho phép chạy nhiều agent lập trình song song.
@@ -36,7 +36,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ đã được
 *   **Bảo mật & Kiểm thử**:
     *   **[[Radar — Bảo mật AI & Kiểm thử Xâm nhập Tự động (AI Security, Red-Teaming & Pentesting)|PentAGI]] (48)**: Hệ thống [[AI Agent]] tự động cho các tác vụ kiểm thử thâm nhập (penetration testing).
 *   **Phân tích & Tối ưu hóa AI**:
-    *   **[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|AI Engineer Coach]] (34)**: Đọc nhật ký phiên AI cục bộ và biến chúng thành thông tin chi tiết có thể hành động, giúp phân tích việc sử dụng trợ lý AI.
+    *   **[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|AI Engineer Coach]] (34)**: Đọc nhật ký phiên [[Radar — Chạy LLM cục bộ — lượng tử ≤3-bit, MoE trên SSD, llama.cpp cho AMD|AI cục bộ]] và biến chúng thành thông tin chi tiết có thể hành động, giúp phân tích việc sử dụng trợ lý AI.
 *   **Trợ lý AI & Kỹ năng**:
     *   **Gemini Skills (52)**: Cung cấp các kỹ năng cho API [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]], SDK và tương tác mô hình/agent.
     *   **ZeroClaw (30)**: Trợ lý AI cá nhân tự động, có thể triển khai ở bất kỳ đâu.

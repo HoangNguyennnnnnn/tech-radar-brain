@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Local LLM
 - llama.cpp
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-30'
+updated: '2026-12-04'
 ---
 
 # Trí tuệ nhân tạo ngoại tuyến và trích xuất dữ liệu cục bộ
@@ -46,6 +46,7 @@ updated: '2026-09-30'
 - [[2026-09-25_radar_AtomicBot-aiAtomic-Chat|AtomicBot-ai/Atomic-Chat]] · [link](https://github.com/AtomicBot-ai/Atomic-Chat)
 
 ## Liên quan
+- [[Radar — Tối ưu Phục vụ, Tinh chỉnh & Giải mã LLM]]
 - [[Radar — AI cục bộ (Local AI), Phân tích dữ liệu và Bảo mật trên thiết bị]]
 - [[Radar — Tối ưu hóa & Chạy suy luận LLM cục bộ]]
 - [[Radar — Trình chạy mô hình (Inference) và Thư viện AI cục bộ (chi tiết)]]

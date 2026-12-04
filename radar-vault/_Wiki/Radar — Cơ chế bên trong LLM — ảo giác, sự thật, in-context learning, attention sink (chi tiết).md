@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 12
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Cơ chế bên trong LLM — ảo giác, sự thật, in-context learning, attention sink — Chi tiết
@@ -21,9 +25,9 @@ source_count: 12
 - Các trục 'bán chính tắc' trong biểu diễn LLM: trục toạ độ riêng lẻ có mang nghĩa hay nghĩa chỉ nằm ở hướng. [[2026-11-24_radar_Partially_canonical_axes_in_la|nguồn]]
 - Mô hình ngôn ngữ nén và so sánh thế nào: 'bản đồ hiệp phương sai token' cho các tác vụ chọn giữa phương án có cấu trúc. [[2026-11-24_radar_How_Language_Models_Compress_a|nguồn]]
 - Mô hình hoá động lực suy luận của LLM bằng biểu diễn cấu trúc (hoạt động kéo dài xen thao tác cục bộ) để dự đoán tiếp nối và chi phí tính toán. [[2026-11-21_radar_Modeling_LLM_Reasoning_Dynamic|nguồn]]
-- Truy hồi sự thật theo hình học trong transformer — cách hiểu 'ma trận trọng số là bộ nhớ liên kết' đòi số tham số tăng tuyến tính theo số sự thật. [[2026-11-21_radar_Geometric_Factual_Recall_in_Tr|nguồn]]
+- Truy hồi sự thật theo hình học trong [[Radar — Lý thuyết, Tiền huấn luyện & Cơ chế Hoạt động của LLM|transformer]] — cách hiểu 'ma trận trọng số là bộ nhớ liên kết' đòi số tham số tăng tuyến tính theo số sự thật. [[2026-11-21_radar_Geometric_Factual_Recall_in_Tr|nguồn]]
 - Nắm động lực in-context learning bằng 'toán tử tác vụ' — giải thích cơ chế ICL và tránh phải xử lý lại toàn bộ ví dụ mỗi lần suy luận. [[2026-11-21_radar_Capturing_In-Context_Learning_|nguồn]]
-- 'BOS Summary': token đầu tiên quan trọng — hiện tượng attention sink dồn attention vào token BOS dưới mặt nạ nhân quả. [[2026-11-21_radar_BOS_Summary_The_First_Token_Ma|nguồn]]
+- 'BOS Summary': token đầu tiên quan trọng — hiện tượng [[Radar — Cơ chế bên trong LLM — ảo giác, sự thật, in-context learning, attention sink|attention sink]] dồn attention vào token BOS dưới mặt nạ nhân quả. [[2026-11-21_radar_BOS_Summary_The_First_Token_Ma|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 2 bài arXiv (3/12) về ảo giác và cách mô hình cập nhật niềm tin.

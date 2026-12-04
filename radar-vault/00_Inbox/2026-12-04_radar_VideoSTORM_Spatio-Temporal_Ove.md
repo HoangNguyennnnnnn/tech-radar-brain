@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-04
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.03139
+published: "Thu, 03 Dec 2026 00:00:00 -0500"
+---
+
+# VideoSTORM: Spatio-Temporal Overarching Retro-active Modulation for Action Recognition
+
+> Nguồn: https://arxiv.org/abs/2612.03139 · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+
+arXiv:2612.03139v1 Announce Type: new 
+Abstract: Current video recognition architectures rely mostly on bottom-up (feedforward), stimulus-driven processing, which extracts all local dynamics of a scene uniformly. This is essential for capturing fine-grained motion cues, but global context, whether obtained through attention or pooling, is rarely used to revisit the intermediate features that produced it, so local dynamics cannot be re-weighted once the action is understood. To address this, we present VideoSTORM, a hybrid architecture that draws on the strengths of both bottom-up (feedforward) and top-down (feedback) mechanisms. Rather than applying top-down guidance in the early layers, it first builds a rich spatio-temporal representation through robust bottom-up processing, using parallel temporal modeling that preserves the integrity of spatial features. It then applies a feedback modulation mechanism: a global spatio-temporal summary of the action is extracted and fed back to modulate, from the top down, the local representations it was computed from. This targeted interaction lets attention concentrate dynamically on the most relevant trajectories. VideoSTORM achieves state-of-the-art performance on six video recognition benchmarks: Kinetics-600, Kinetics-400, Diving48, HMDB51, UCF101, and EGTEA Gaze+. To the best of our knowledge, it is the first model to reach $91.52\%$ top-$1$ accuracy on Diving48, and the first to reach $89.7\%$ top-$1$ accuracy on Kinetics-600 with less than $10$ TFLOPs (only $6.19$ TFLOPs). Extensive ablations confirm our design choices and show consistent temporal scalability. Our code is included in the supplementary material and will be made publicly available.

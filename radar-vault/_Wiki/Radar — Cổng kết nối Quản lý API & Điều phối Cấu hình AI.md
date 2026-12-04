@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - OmniRoute
 - CC-Switch CLI
@@ -13,9 +7,15 @@ aliases:
 - Token Compression
 - Free Tier Aggregation
 - Context Caveman
-updated: '2026-12-02'
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-02'
 ---
 
 # Cổng kết nối Quản lý API & Điều phối Cấu hình AI
@@ -26,7 +26,7 @@ source_count: 2
 
 - OmniRoute cung cấp cổng kết nối AI Gateway miễn phí (chuẩn MIT), tích hợp 375 nhà cung cấp và 1.400+ mô hình AI.
 - Tính năng tự động chuyển đổi khi lỗi (quota-aware auto-fallback) và gom nhóm hạn mức miễn phí (free tiers) đạt ước tính ~1,62 tỷ token/tháng.
-- Nén ngữ cảnh RTK+Caveman giúp tiết kiệm từ 15% đến 95% lượng token tiêu thụ.
+- [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|Nén ngữ cảnh]] RTK+Caveman giúp tiết kiệm từ 15% đến 95% lượng token tiêu thụ.
 
 ## Chi tiết
 

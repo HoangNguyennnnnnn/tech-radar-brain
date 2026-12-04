@@ -23,10 +23,10 @@ updated: '2026-07-28'
 
 ## Điểm chính
 
-- **[[Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình|Genkit]]** (phát triển bởi Google/[[Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình|Firebase]]) cung cấp SDK đa ngôn ngữ (JS/TS, Go, Python) để xây dựng ứng dụng AI full-stack.
+- **[[Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình|Genkit]]** (phát triển bởi Google/[[Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình|Firebase]]) cung cấp SDK [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] (JS/TS, Go, Python) để xây dựng ứng dụng AI full-stack.
 - **[[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|Dify]]** và **[[Radar — Khung phát triển ứng dụng AI và Tự động hóa quy trình|n8n]]** là các nền tảng mã nguồn mở hàng đầu giúp xây dựng quy trình Agentic và RAG thông qua giao diện kéo thả trực quan.
 - **[[Radar — Giao diện điều khiển & Nền tảng quản lý AI Agent|Goose]]** (thuộc Linux Foundation) và **[[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)|OpenWorker]]** (phát triển từ aisuite của Andrew Ng) là các trợ lý AI chạy trực tiếp trên máy tính cá nhân.
-- **OpenHuman** hướng tới xây dựng một "siêu trí tuệ cá nhân" với bộ nhớ dài hạn cục bộ và khả năng điều phối các nhóm agent.
+- **OpenHuman** hướng tới xây dựng một "[[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người|siêu trí tuệ]] cá nhân" với bộ nhớ dài hạn cục bộ và khả năng điều phối các nhóm agent.
 
 ## Chi tiết
 

@@ -25,7 +25,7 @@ updated: '2026-11-23'
 - Cung cấp cổng API gộp ([[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent|API Gateway]]) giúp đại lý AI truy cập hàng trăm mô hình và tận dụng các gói miễn phí.
 - Tiêu chuẩn hóa các bộ kỹ năng (Agent Skills format) cho phép tích hợp trực tiếp kiến thức chuyên ngành vào các AI CLI.
 - Bộ nhớ chia sẻ giữa nhiều đại lý AI khác nhau thông qua các định dạng văn bản thuần ([[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]]/Obsidian).
-- Quản lý và nén ngữ cảnh giúp giảm chi phí token từ 15% đến 95%.
+- Quản lý và [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|nén ngữ cảnh]] giúp giảm chi phí token từ 15% đến 95%.
 
 ## Chi tiết
 

@@ -24,7 +24,7 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 
 ### Công cụ và Framework phát triển Agent
 - **Pi** (5) và **[[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ|oh-my-pi]]** (2): Cung cấp bộ công cụ [[AI Agent]] mạnh mẽ cho [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)|terminal]], với khả năng chỉnh sửa code được neo bằng hash, bộ công cụ tối ưu hóa, hỗ trợ LSP và tích hợp trình duyệt.
-- **jcode** (20): Harness agent thế hệ mới, tập trung vào hiệu suất và khả năng tùy chỉnh cho các quy trình làm việc đa phiên, tiêu thụ RAM thấp.
+- **jcode** (20): [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|Harness]] agent thế hệ mới, tập trung vào hiệu suất và khả năng tùy chỉnh cho các quy trình làm việc đa phiên, tiêu thụ RAM thấp.
 - **pi-web** (36): Cung cấp giao diện web cho Pi, giúp quản lý phiên làm việc, cấu hình model và xem trước dự án.
 - **[[Radar — Hệ sinh thái và Framework phát triển AI Agent|OpenFang]]** (5): "Agent Operating System" mã nguồn mở, tập trung vào các agent tự động hoạt động 24/7.
 - **Agent-Native** (54): Framework TypeScript để xây dựng các ứng dụng agentic với giao diện người dùng tích hợp.
@@ -50,7 +50,7 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **Orca** (8, 47): "AI Orchestrator" cho phép chạy song song các coding agent (Codex, ClaudeCode, [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer|OpenCode]], Pi) trong các worktree riêng biệt, tích hợp GitHub/Linear, ứng dụng di động và chế độ thiết kế UI.
 - **OpenRig** và **Zeron**: Đóng vai trò là lớp điều khiển cục bộ (control plane), cho phép chạy đồng thời Claude Code và Codex trong cùng một hệ thống để giải quyết vấn đề quản lý và vận hành; trong đó OpenRig hỗ trợ sử dụng YAML để định nghĩa đội ngũ agent.
 - **SkyPilot** (27): Nền tảng điện toán AI quản lý khối lượng công việc trên mọi hạ tầng, với SkyPilot Sandboxes chạy code trên Kubernetes.
-- **[[Radar — Hạ tầng và nền tảng vận hành AI Agent ở quy mô lớn|StarNet]]**: Công cụ điều phối agent (desktop harness) với giao diện trạm vũ trụ pixel-art sinh động giúp hình ảnh hóa trạng thái hoạt động và runtime của agent, hỗ trợ kết nối các mô hình qua OpenRouter hoặc tài khoản trực tiếp với khóa bảo mật lưu trong OS keychain.
+- **[[Radar — Hạ tầng và nền tảng vận hành AI Agent ở quy mô lớn|StarNet]]**: Công cụ [[Radar — Hệ đa agent — điều phối, quản trị, thông đồng và đánh giá|điều phối agent]] (desktop harness) với giao diện trạm vũ trụ pixel-art sinh động giúp hình ảnh hóa trạng thái hoạt động và runtime của agent, hỗ trợ kết nối các mô hình qua OpenRouter hoặc tài khoản trực tiếp với khóa bảo mật lưu trong OS keychain.
 - **AgentENV (AENV)**: Nền tảng phân tán huấn luyện học tăng cường (RL) quy mô lớn cho mô hình Kimi K3, hỗ trợ chạy hàng triệu môi trường Firecracker siêu nhanh và overlaybd để quản lý tới 1,5 triệu hình ảnh container.
 - **Windows-MCP** (34): Dự án mã nguồn mở cho phép AI agent tương tác liền mạch với Windows (điều hướng file, điều khiển ứng dụng, tương tác UI, kiểm thử QA) với mọi LLM mà không cần thị giác máy tính truyền thống.
 - **Herdr** (26): Runtime cho phép các [[AI Agent]] duy trì hoạt động liên tục ngay cả khi ngắt kết nối.
@@ -95,7 +95,7 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **Supabase Agent Skills** (2): Thư mục tài liệu/script giúp [[AI Agent]] sử dụng Supabase, tương thích 18+ agent (Claude Code, Copilot, Cursor).
 - **SwiftUI Agent Skill** (21): Kỹ năng giúp AI viết mã SwiftUI thông minh, hiện đại.
 - **Video Shotcraft** (31): Kỹ năng biến Claude Code/Codex thành studio thiết kế chuyển động với Remotion.
-- **[[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|Agency Agents]]** (45): Ứng dụng quản lý, cài đặt và theo dõi persona agent trên nhiều công cụ (Claude Code, Cursor, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI, v.v.).
+- **[[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|Agency Agents]]** (45): Ứng dụng quản lý, cài đặt và theo dõi [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|persona]] agent trên nhiều công cụ (Claude Code, Cursor, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI, v.v.).
 - **REA (Reverse Engineer Anything)** (46): MCP cho reverse engineering binary/ứng dụng, tích hợp Hopper và Ghidra.
 - **Decepticon** (22): Autonomous Hacking Agent cho Red Team, hỗ trợ đa nền tảng và tích hợp Claude Code/Codex.
 - **e2e** (57): Framework kiểm thử end-to-end (web/di động) ghi lại và phát lại hành động, hỗ trợ [[Radar — Các Dự Án Mã Nguồn Mở Lập Trình, Kiểm Thử & Giải Trí Khác|Playwright]] và simulators.
@@ -104,9 +104,9 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 
 ### Tài nguyên và Phân tích
 - **awesome-ai-agents** (29): Tổng hợp hơn 300 tài nguyên về [[AI Agent]].
-- **Hyperresearch** (56): Biến Claude Code thành agent nghiên cứu sâu, tổng hợp thông tin vào wiki.
+- **Hyperresearch** (56): Biến Claude Code thành [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị|agent nghiên cứu]] sâu, tổng hợp thông tin vào wiki.
 - **System Prompts Leaks** (55): Thu thập các prompt hệ thống bị rò rỉ.
-- **[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|AI Engineer Coach]]** (34): Phân tích việc sử dụng trợ lý AI để đưa ra đề xuất cải thiện.
+- **[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|AI Engineer Coach]]** (34): Phân tích việc sử dụng [[Radar — Niềm tin vào mô hình AI và tác hại trong đời sống|trợ lý AI]] để đưa ra đề xuất cải thiện.
 - **Dictionary of [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI Coding]]** (32): Giải thích thuật ngữ chuyên ngành [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]].
 
 ## Nguồn (73)

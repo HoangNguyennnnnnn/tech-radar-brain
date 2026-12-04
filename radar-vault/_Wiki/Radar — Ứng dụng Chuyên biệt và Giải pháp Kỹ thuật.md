@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - EdgeQuake
 - Open Intelligent UI
@@ -14,9 +8,15 @@ aliases:
 - ALEAPP
 - F1 Race Replay
 - cmux
-updated: '2026-10-15'
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-15'
 ---
 
 # Ứng dụng Chuyên biệt và Giải pháp Kỹ thuật
@@ -28,7 +28,7 @@ source_count: 15
 - Các giải pháp kỹ thuật độc đáo cho các vấn đề cụ thể, từ quản lý tri thức đến bảo mật và giải trí.
 - Phát triển các công cụ chuyên dụng cho phân tích dữ liệu, reverse engineering, và tự động hóa.
 - Ứng dụng AI để tạo giao diện người dùng tương tác và hỗ trợ sáng tạo nghệ thuật.
-- Các dự án liên quan đến phần cứng, từ firmware tùy chỉnh cho thiết bị chơi game đến streaming VR và porting game console.
+- Các dự án liên quan đến phần cứng, từ [[Radar — Năng lực mới của LLM — mã máy, code golf, FPGA, minh hoạ bằng code|firmware]] tùy chỉnh cho thiết bị chơi game đến [[Radar — VLM cho video và suy luận không gian|streaming]] VR và porting game console.
 
 ## Chi tiết
 

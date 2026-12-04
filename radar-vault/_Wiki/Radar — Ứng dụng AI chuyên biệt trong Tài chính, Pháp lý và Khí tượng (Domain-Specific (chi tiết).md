@@ -21,7 +21,7 @@ updated: '2026-08-13'
 *   **Lĩnh vực Khí tượng (Dự báo thời tiết):**
     *   Google DeepMind và Google Research đã phát triển **WeatherNext 2 (WN2)**, mô hình dự báo khí quyển trung hạn toàn cầu. 
     *   WN2 đạt được những bước tiến lớn trong việc dự báo bão nhiệt đới. Dữ liệu đầu ra của mô hình được cung cấp hàng ngày qua Google Cloud, WeatherLab và OpenMeteo API.
-    *   Dự án cũng lưu trữ mã nguồn của các mô hình thế hệ trước như GraphCast và GenCast.
+    *   Dự án cũng lưu trữ mã nguồn của các mô hình thế hệ trước như [[Radar — AI cho năng lượng, khí hậu và ô nhiễm — toà nhà, carbon, phát thải, thời tiết|GraphCast]] và GenCast.
 
 *   **Lĩnh vực Luật pháp:**
     *   [[Radar — Công cụ AI Tự động hóa Văn phòng, Bán hàng và Sáng tạo Nội dung|Harvey]] AI đã mở nguồn dự án **[[Radar — Ứng dụng AI chuyên biệt trong Tài chính, Pháp lý và Khí tượng (Domain-Specific|Harvey LAB]] (Legal Agent [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|Benchmark]])**. Đây là bộ công cụ [[Radar — Pháp lý, Đánh giá Tiêu chuẩn & Quản trị Công nghệ|đánh giá tiêu chuẩn]] giúp đo lường chính xác khả năng hỗ trợ công việc pháp lý của các [[AI Agent]], bao gồm hai phần:

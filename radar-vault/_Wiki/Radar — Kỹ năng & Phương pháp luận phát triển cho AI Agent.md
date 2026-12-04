@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - HyperFrames
 - Claude Ads
@@ -13,6 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-17'
 ---
 
@@ -25,7 +25,7 @@ updated: '2026-10-17'
 - HyperFrames cho phép [[AI Agent]] tạo video MP4 từ mã HTML, CSS và các hiệu ứng chuyển động một cách nhất quán.
 - Claude Ads cung cấp bộ kỹ năng chuyên biệt cho Claude Code để kiểm toán và lập kế hoạch quảng cáo trên 12 nền tảng lớn.
 - Superpowers định hình một phương pháp luận phát triển phần mềm hoàn chỉnh cho coding agent, nhấn mạnh vào TDD, YAGNI và DRY.
-- mattpocock-skills và career-ops cung cấp các kỹ năng thực tế, dễ tùy biến cho kỹ sư và quy trình tìm kiếm việc làm tự động bằng AI.
+- mattpocock-skills và career-ops cung cấp các kỹ năng thực tế, dễ tùy biến cho kỹ sư và quy trình tìm kiếm [[Radar — AI và việc làm — lập trình viên, freelancer, tổ chức|việc làm]] tự động bằng AI.
 
 ## Chi tiết
 

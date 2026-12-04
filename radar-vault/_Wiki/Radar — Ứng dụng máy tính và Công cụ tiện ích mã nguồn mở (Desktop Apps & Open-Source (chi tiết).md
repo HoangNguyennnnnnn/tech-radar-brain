@@ -18,7 +18,7 @@ updated: '2026-09-20'
 
 - **Xử lý âm thanh và giọng nói**:
   - **[[Radar — Ứng dụng máy tính và Công cụ tiện ích mã nguồn mở (Desktop Apps & Open-Source|Vibe]]** (bài 4) là ứng dụng gỡ băng (transcribe) âm thanh/video ngoại tuyến hoàn toàn trên thiết bị, hỗ trợ nhiều ngôn ngữ, tích hợp các mô hình Whisper, Nemotron 3.5, Parakeet TDT v3, hỗ trợ phân tách người nói (speaker diarization) và phân tích cục bộ qua Ollama.
-  - **OmniVoice** (bài 15) là mô hình TTS zero-shot đa ngôn ngữ hỗ trợ hơn 600 ngôn ngữ, cho phép nhân bản giọng nói chất lượng cao, thiết kế giọng nói qua thuộc tính (giới tính, tuổi, tông giọng) và đạt tốc độ suy luận cực nhanh (RTF ~0.025).
+  - **OmniVoice** (bài 15) là mô hình TTS zero-shot [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] hỗ trợ hơn 600 ngôn ngữ, cho phép nhân bản giọng nói chất lượng cao, thiết kế giọng nói qua thuộc tính (giới tính, tuổi, tông giọng) và đạt tốc độ suy luận cực nhanh (RTF ~0.025).
   - **MicYou** (bài 51) chuyển đổi thiết bị Android thành micro chất lượng cao cho máy tính qua Wi-Fi, USB hoặc Web, tích hợp bộ lọc nhiễu bằng AI và truyền âm thanh qua VB-CABLE (Windows), PipeWire (Linux) hoặc BlackHole (macOS).
 - **Tiện ích hệ thống và Phát triển**:
   - **Portless** (bài 54) giải quyết phiền toái về số cổng (port) trong phát triển local bằng cách thay thế chúng bằng các URL `.localhost` cố định (ví dụ: `https://myapp.localhost`), tự động cấu hình cổng cho các framework phổ biến.

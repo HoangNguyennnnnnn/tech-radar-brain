@@ -28,7 +28,7 @@ updated: '2026-09-19'
 - Các nền tảng như holaOS, Centaur và [[Radar — Hệ điều hành và Môi trường quản lý AI Agent|Omnigent]] cung cấp không gian làm việc hợp nhất, chia sẻ bộ nhớ và ngữ cảnh giữa nhiều Agent (Claude Code, Codex).
 - [[Radar — Hệ sinh thái AI Agent và Công cụ hỗ trợ lập trình|CLI-Anything]] giúp chuyển đổi mọi phần mềm thành giao diện dòng lệnh (CLI) để [[AI Agent]] dễ dàng tương tác.
 - [[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình|OpenHands]] Agent Canvas và Centaur hỗ trợ môi trường sandbox cô lập ([[Radar — Công cụ phát triển & Hạ tầng phần mềm|Docker]], Kubernetes) để chạy Agent an toàn.
-- [[Radar — Khung phát triển & Kỹ năng cho AI Agent|OpenMAIC]] mang đến trải nghiệm học tập tương tác đa Agent với khả năng xuất video MP4 và lưu trữ Postgres.
+- [[Radar — Khung phát triển & Kỹ năng cho AI Agent|OpenMAIC]] mang đến trải nghiệm học tập tương tác đa Agent với khả năng xuất video MP4 và lưu trữ [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]].
 
 ## Chi tiết
 

@@ -1,10 +1,22 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["ASPIRE", "Microduck", "V3R1T4S", "Marble Skill Taxonomy", "LLM Course", "LingBot-Map", "Robotics", "3D Reconstruction"]
-updated: 2026-12-03
-status: draft
+aliases:
+- ASPIRE
+- Microduck
+- V3R1T4S
+- Marble Skill Taxonomy
+- LLM Course
+- LingBot-Map
+- Robotics
+- 3D Reconstruction
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # AI trong Robot, Nghiên cứu Khoa học và Giáo dục
@@ -17,7 +29,7 @@ source_count: 6
 - Robot sinh học cỡ nhỏ ứng dụng chính sách học tăng cường (RL) để di chuyển, đứng dậy và thực hiện thao tác.
 - Ứng dụng Agent vào việc giải quyết các bài toán khoa học mở (phá mã, tối ưu nhân ma trận, lý thuyết số).
 - Số hóa chương trình giáo dục thành đồ thị phụ thuộc khái niệm chi tiết.
-- NVIDIA Labs ra mắt ASPIRE v1.0, đạt 99% tỷ lệ thành công trên 80 tác vụ LIBERO-Pro và giải thành công khối Rubik trong mô phỏng lẫn thực tế.
+- [[NVIDIA]] Labs ra mắt ASPIRE v1.0, đạt 99% tỷ lệ thành công trên 80 tác vụ LIBERO-Pro và giải thành công khối Rubik trong mô phỏng lẫn thực tế.
 - Microduck là dự án robot vịt hai chân nặng 800g, điều khiển bằng thuật toán học máy Reinforcement Learning trên chip Rockchip RK3566.
 - V3R1T4S huy động tài nguyên token chưa sử dụng từ các AI Agent để giải quyết các bài toán chưa có lời giải trong toán học và mật mã học.
 - LingBot-Map đề xuất mô hình nền tảng 3D dạng feed-forward, hỗ trợ tái tạo cảnh 3D luồng (streaming) tốc độ ~20 FPS.

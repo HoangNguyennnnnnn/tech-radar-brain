@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt — Chi tiết
@@ -14,7 +18,7 @@ source_count: 7
 
 Một tin và 5 bài arXiv về giảm chi phí chạy LLM và agent.
 
-- Hợp nhất expert gating, model cascade và điều phối agent thành một khung tính toán có điều kiện — không phải đầu vào nào cũng cần chạy toàn bộ mô hình/agent. [[2026-11-28_radar_Not_Every_Input_Needs_Everythi|nguồn]]
+- Hợp nhất expert gating, model [[Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt|cascade]] và điều phối agent thành một khung tính toán có điều kiện — không phải đầu vào nào cũng cần chạy toàn bộ mô hình/agent. [[2026-11-28_radar_Not_Every_Input_Needs_Everythi|nguồn]]
 - Partial routing: uỷ thác từng phần của tác vụ agentic cho mô hình rẻ hơn dựa trên vết thực thi — một tác vụ thường lẫn bước dễ và khó nên chọn một mô hình cho cả tác vụ là lãng phí. [[2026-11-27_radar_Partial_Routing_Trace-Tuned_De|nguồn]]
 - Không cấu hình cố định nào tốt nhất: tinh chỉnh theo ngữ cảnh và chi phí cho pipeline LLM nhiều tầng, áp dụng cho khớp và ánh xạ schema. [[2026-11-27_radar_No_Fixed_Configuration_Is_Best|nguồn]]
 - Một System-1 dùng chung cho mọi điểm quyết định trong workflow agent — gọi mô hình lớn ở mọi bước tốn chi phí và độ trễ dù nhiều bước chỉ chọn giữa vài ứng viên đã biết. [[2026-11-21_radar_Thinking_Fast_Anywhere_One_Sys|nguồn]]
@@ -24,7 +28,7 @@ Một tin và 5 bài arXiv về giảm chi phí chạy LLM và agent.
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) về tối ưu prompt.
 
-- DualBO: tối ưu prompt hộp đen bằng sinh ứng viên đa dạng và tối ưu Bayes gắn cả ngữ nghĩa lẫn hành vi [[2026-12-03_radar_DualBO_Diversity-Aware_Candida|nguồn]]
+- DualBO: tối ưu prompt hộp đen bằng sinh ứng viên đa dạng và [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu Bayes]] gắn cả ngữ nghĩa lẫn hành vi [[2026-12-03_radar_DualBO_Diversity-Aware_Candida|nguồn]]
 
 ## Nguồn (7)
 - [[2026-12-03_radar_DualBO_Diversity-Aware_Candida|DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search]] · [link](https://arxiv.org/abs/2612.02673) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

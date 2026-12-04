@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 16
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới — Chi tiết
@@ -25,7 +29,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, đã tích h
 - **Claude Code Usage Monitor**: Widget mã nguồn mở chạy trên khay hệ thống Windows (hỗ trợ Windows 10/11) giúp người dùng theo dõi giới hạn sử dụng và thời gian reset của các tài khoản Claude Code, Codex, Cursor, Grok Build, và Google Antigravity mà không thu thập bất kỳ dữ liệu chẩn đoán nào.
 - **Prompt Optimizer**: Công cụ tối ưu hóa prompt mạnh mẽ, hỗ trợ chuyển đổi các prompt vai trò tối giản thành các cấu trúc đánh giá chi tiết, đồng thời cho phép quản lý các biến số cho các kịch bản hội thoại khác nhau.
 - **pi-gui**: Lớp giao diện Electron trực quan cho `pi-coding-agent`, cho phép lập trình viên chạy song song nhiều tác vụ trên các git worktree riêng biệt, theo dõi thay đổi qua tab Review và kiểm thử trực tiếp trong terminal tích hợp.
-- **SQLFluff**: Công cụ linter và tự động sửa lỗi định dạng SQL hàng đầu, hỗ trợ một danh sách dài các phương ngữ từ ANSI, Postgres, BigQuery cho đến các công cụ hiện đại như DuckDB và dbt.
+- **SQLFluff**: Công cụ linter và tự động sửa lỗi định dạng SQL hàng đầu, hỗ trợ một danh sách dài các phương ngữ từ ANSI, [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]], BigQuery cho đến các công cụ hiện đại như DuckDB và dbt.
 Dưới đây là bản tổng hợp tin công nghệ đã được cập nhật và tích hợp đầy đủ:
 # TỔNG HỢP CÔNG CỤ LẬP TRÌNH AI VÀ MÔI TRƯỜNG DÒNG LỆNH (CLI)
 Sự phát triển của các [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)|công cụ lập trình AI]] dạng dòng lệnh (CLI) như Claude Code đã thúc đẩy việc ra đời các giao diện và tiện ích chuyên dụng để tối ưu hóa trải nghiệm của nhà phát triển.
@@ -37,7 +41,7 @@ Sự phát triển của các [[Radar — Công cụ lập trình AI & Đại l�
 - **terminal-browser**: Cho phép chạy một trình duyệt thực thụ ngay trong terminal, cung cấp plugin cho Claude Code để các tác nhân AI có thể duyệt web, xem trước các kế hoạch HTML ở chế độ chia màn hình (split pane) hoặc thực hiện yêu cầu mạng thông qua SSH [[AI Agent]].
 - **[[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới|Step-Code]] (từ StepFun)**: Mang đến khả năng thực thi tác vụ tự động trong terminal, tối ưu hóa hiệu quả sử dụng token và tích hợp sẵn tính năng xuất bản thư mục cục bộ thành một URL trang tĩnh (steppage) chỉ bằng một câu lệnh duy nhất.
 - **Agency Agents**: Ứng dụng native (giấy phép MIT, không thu thập dữ liệu) giúp duyệt, cài đặt và theo dõi các nhân vật agent chuyên biệt trên nhiều công cụ lập trình khác nhau (Claude Code, Cursor, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI, v.v.).
-- **[[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|pstack-claude]]**: Bản port của bộ kỹ năng [[Radar — Công cụ hỗ trợ AI Coding & Agent Skills|pstack]] (từ Cursor) dành cho Claude Code, Codex, Pi và các harness khác, hỗ trợ quản lý quy trình làm việc nghiêm ngặt và kiểm thử mô hình TLA+/Lean.
+- **[[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|pstack-claude]]**: Bản port của bộ kỹ năng [[Radar — Công cụ hỗ trợ AI Coding & Agent Skills|pstack]] (từ Cursor) dành cho Claude Code, Codex, Pi và các [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]] khác, hỗ trợ quản lý quy trình làm việc nghiêm ngặt và kiểm thử mô hình [[Radar — Công cụ lập trình mới — ty 1.0, TLA+ trên GPU, ZAR, font và GUI Rust|TLA+]]/Lean.
 ### Phân tích ngữ cảnh và Tối ưu hóa
 - **CodeGraph**: Nền tảng phân tích mã nguồn cục bộ chạy bằng nhân Rust. Công cụ tự động đồng bộ hóa khi mã nguồn thay đổi, tạo ra đồ thị tri thức ngữ nghĩa giúp các [[AI Agent]] hiểu sâu cấu trúc dự án (bao gồm cả định tuyến framework và cầu nối React Native/iOS) mà không tốn nhiều token.
 - **Obsidian Mind**: Kho lưu trữ Obsidian tự sắp xếp giúp cung cấp ngữ cảnh nhất quán cho Claude Code, Codex và Gemini CLI qua mỗi phiên làm việc.

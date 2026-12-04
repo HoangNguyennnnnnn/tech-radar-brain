@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-07-13
+updated: '2026-12-04'
 ---
 
 # Nghiên cứu Khoa học và Kỹ thuật AI mới — Chi tiết
@@ -16,7 +16,7 @@ updated: 2026-07-13
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn|Chưng cất]] mô hình nhỏ chạy trên thiết bị (On-Device Distillation)**: Nghiên cứu (arXiv:2607.08268v1) thực hiện chưng cất mô hình suy luận DeepSeek-R1 8B thành mô hình học sinh Qwen3-0.6B phục vụ tác vụ làm giàu văn bản cấu trúc. Kết quả cho thấy mô hình học sinh chỉ mất 0,8 giây để xử lý một bài báo (so với 39 giây của mô hình giáo viên) nhưng khôi phục được tới 58% khoảng cách chất lượng tóm tắt và vượt trội hơn các phương pháp few-shot hay giải mã ràng buộc truyền thống.
+- **[[Radar — Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn|Chưng cất]] [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|mô hình nhỏ]] chạy trên thiết bị (On-Device Distillation)**: Nghiên cứu (arXiv:2607.08268v1) thực hiện chưng cất mô hình suy luận DeepSeek-R1 8B thành mô hình học sinh Qwen3-0.6B phục vụ tác vụ làm giàu văn bản cấu trúc. Kết quả cho thấy mô hình học sinh chỉ mất 0,8 giây để xử lý một bài báo (so với 39 giây của mô hình giáo viên) nhưng khôi phục được tới 58% khoảng cách chất lượng tóm tắt và vượt trội hơn các phương pháp few-shot hay giải mã ràng buộc truyền thống.
 - **Đánh giá LLM trong y tế và dinh dưỡng**:
   * *Nghiên cứu "MentalHospital" (arXiv:2607.08257v1)* xây dựng môi trường ảo đánh giá các cuộc hội thoại lâm sàng tâm thần của LLM dựa trên quy trình S.O.A.P và 1.193 ca bệnh thực tế từ bệnh án điện tử (EHR). Đi kèm là bộ đánh giá "MentalEval" đạt độ tương đồng 0,944 QWK với chuyên gia y tế. Thử nghiệm cho thấy các LLM mạnh nhất hiện tại vẫn kém các bác sĩ lâm sàng thực tế tới 37,28 điểm phần trăm về năng lực chuyên môn khách quan.
   * *Nghiên cứu "OmniFood-Bench" (arXiv:2607.08423v1)* đánh giá các mô hình thị giác-ngôn ngữ ([[Radar — Đánh giá, Benchmark và Đo lường Năng lực LLM-MLLM|VLM]]) trong việc nhận diện dinh dưỡng và đưa ra lời khuyên sức khỏe. Kết quả chỉ ra "khoảng cách vật lý - ngữ nghĩa" lớn: dù các mô hình gọi tên món ăn rất tốt nhưng lại thất bại thảm hại trong việc ước tính khối lượng thực phẩm và thường xuyên đưa ra các lời khuyên sai lệch, nguy hiểm cho các bệnh nhân có bệnh lý đặc thù.
@@ -33,8 +33,8 @@ updated: 2026-07-13
   * *TMI (arXiv:2607.08201v1)*: Quy trình kết hợp tạo ảnh từ văn bản (T2I) và chỉnh sửa ảnh (I2I) thông qua công cụ VRAIN để tổng hợp dữ liệu huấn luyện chất lượng cao cho tác vụ phân vùng thực thể (instance segmentation) đối với các lớp đối tượng hiếm gặp.
   * *Cognitive-structured Multimodal Agent (arXiv:2607.08497v1)*: Kiến trúc agent đa phương thức sử dụng bộ nhớ thị giác tình huống (Epistemic Visual Memory) để giải quyết tình trạng bùng nổ token thị giác trong các cuộc hội thoại dài, giúp giảm một nửa thời gian suy luận và tăng độ chính xác truy xuất.
   * *ConOrd (arXiv:2607.08109v1)*: Khung học tương phản thứ tự cho các bài toán hồi quy thứ tự (như ước tính tuổi khuôn mặt, đánh giá chất lượng hình ảnh/video).
-  * *ASP Energised! ([[Radar — Các nghiên cứu khoa học nổi bật về AI (arXiv)|arXiv]]:2607.08136v1)*: Phương pháp lập luận và học tập neurosymbolic tích hợp lập trình tập câu trả lời (ASP) với các mô hình dựa trên năng lượng (Energy Based Models).
-  * *Causal-AIM (arXiv:2607.08122v1)*: Phương pháp tạo dữ liệu tổng hợp bảo mật vi phân (DP) bảo toàn các mô men nhân quả để phục vụ suy luận nhân quả chính xác mà không làm rò rỉ quyền riêng tư.
+  * *ASP Energised! ([[Radar — Các nghiên cứu khoa học nổi bật về AI (arXiv)|arXiv]]:2607.08136v1)*: Phương pháp lập luận và học tập [[Radar — Kiểm chứng hình thức và bảo đảm có chứng minh cho hệ AI|neurosymbolic]] tích hợp lập trình tập câu trả lời (ASP) với các mô hình dựa trên năng lượng (Energy Based Models).
+  * *Causal-AIM (arXiv:2607.08122v1)*: Phương pháp tạo [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|dữ liệu tổng hợp]] bảo mật vi phân (DP) bảo toàn các mô men nhân quả để phục vụ suy luận nhân quả chính xác mà không làm rò rỉ quyền riêng tư.
   * *VectorizationLLM (arXiv:2607.07846v1)*: Mô hình LLM chuyên biệt dựa trên RAG để hỗ trợ sinh viên học lập trình vector hóa, phân tích Fourier và phương trình vi phân trong MATLAB tại Viện Công nghệ New York.
   * *SHAP-Weighted Cross-Modal Expert Fusion (arXiv:2607.08573v1)*: Phương pháp kết hợp chuyên gia đa phương thức dựa trên TreeSHAP để nhận diện cảm xúc và thái độ.
 
@@ -56,3 +56,6 @@ updated: 2026-07-13
 - [[2026-07-11_radar_VectorizationLLM_Smart_Vectori|VectorizationLLM: Smart Vectorization Based AI Assistant]] · [link](https://arxiv.org/abs/2607.07846) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 - [[2026-07-11_radar_Answer_Set_Programming_Energis|Answer Set Programming Energised! End-to-End Neurosymbolic Reasoning and Learning with ASP and Energy Based Models]] · [link](https://arxiv.org/abs/2607.08136) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 - [[2026-07-11_radar_OmniFood-Bench_Evaluating_VLMs|OmniFood-Bench: Evaluating VLMs for Nutrient Reasoning and Personalized Health Advice]] · [link](https://arxiv.org/abs/2607.08423) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — 2. Tối ưu hóa & Hiệu suất mô hình AI]]

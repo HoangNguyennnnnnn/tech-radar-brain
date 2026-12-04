@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["lượng tử hoá", "tỉa MoE", "linear attention", "mô hình gợi ý", "mixed precision"]
-updated: 2026-12-03
-status: draft
+aliases:
+- lượng tử hoá
+- tỉa MoE
+- linear attention
+- mô hình gợi ý
+- mixed precision
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Nén mô hình — lượng tử hoá linh hoạt, tỉa expert và embedding
@@ -13,8 +22,8 @@ source_count: 5
 
 ## Điểm chính
 
-- Lượng tử hoá: một checkpoint cho nhiều mức bit theo bước nửa bit (Any-Rate) [[2026-11-28_radar_Any-Rate_Half-Bit_Multi-Precis|nguồn]]; CNN thị giác dưới 4-bit sụp độ chính xác và mixed precision chỉ cứu được tới một mức [[2026-11-21_radar_Why_Sub-4-Bit_Vision_CNNs_Coll|nguồn]]; trạng thái hồi quy của linear attention cần lượng tử hoá cẩn thận theo thời điểm, vị trí (STEPQuant) [[2026-11-21_radar_STEPQuant_When_and_Where_Error|nguồn]].
-- Tỉa: expert MoE không cần huấn luyện dựa trên nhiễu RMSNorm (FN-Prune) [[2026-11-27_radar_FN-Prune_Training-Free_Expert_|nguồn]]; embedding của mô hình gợi ý quy mô lớn ngay trong lúc huấn luyện [[2026-11-21_radar_Intelligent_Embedding_Pruning_|nguồn]].
+- Lượng tử hoá: một checkpoint cho nhiều mức bit theo bước nửa bit (Any-Rate) [[2026-11-28_radar_Any-Rate_Half-Bit_Multi-Precis|nguồn]]; CNN thị giác dưới 4-bit sụp độ chính xác và mixed precision chỉ cứu được tới một mức [[2026-11-21_radar_Why_Sub-4-Bit_Vision_CNNs_Coll|nguồn]]; trạng thái hồi quy của [[Radar — Kiến trúc mô hình ngôn ngữ — linear attention, bảng n-gram, RoPE, residual|linear attention]] cần lượng tử hoá cẩn thận theo thời điểm, vị trí (STEPQuant) [[2026-11-21_radar_STEPQuant_When_and_Where_Error|nguồn]].
+- Tỉa: expert MoE không cần huấn luyện dựa trên nhiễu RMSNorm (FN-Prune) [[2026-11-27_radar_FN-Prune_Training-Free_Expert_|nguồn]]; [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|embedding]] của mô hình gợi ý quy mô lớn ngay trong lúc huấn luyện [[2026-11-21_radar_Intelligent_Embedding_Pruning_|nguồn]].
 
 ## Chi tiết
 

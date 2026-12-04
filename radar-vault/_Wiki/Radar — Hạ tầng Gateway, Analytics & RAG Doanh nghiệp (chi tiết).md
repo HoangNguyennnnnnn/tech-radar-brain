@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Hạ tầng Gateway, Analytics & RAG Doanh nghiệp — Chi tiết
@@ -20,8 +24,8 @@ Hạ tầng quản lý, truy xuất và phân tích dữ liệu phục vụ cho 
 - **llm-course**: Khóa học mã nguồn mở của mlabonne cung cấp lộ trình bài bản từ cơ bản (Toán, Python) đến kỹ sư xây dựng ứng dụng và đóng gói mô hình LLM.
 ---
 - **[[Radar — Hạ tầng Gateway, Analytics & RAG Doanh nghiệp|Omnigraph]]**: Cơ sở dữ liệu đồ thị native trên object-storage cho phép nhiều Agent chia sẻ một mô hình thế giới có định kiểu (typed ontology). Hỗ trợ tìm kiếm kết hợp (Vector + BM25 + Traversal đồ thị), cơ chế phân nhánh/gộp (branch/merge) kiểu Git và chính sách bảo mật Cedar.
-- **EdgeQuake & MaxKB**: EdgeQuake triển khai GraphRAG viết bằng Rust (chạy trên Postgres), biến tài liệu thành đồ thị tri thức để đưa ra câu trả lời kèm nguồn dẫn chính xác. MaxKB (Max Knowledge Brain) là nền tảng Agent doanh nghiệp mã nguồn mở tích hợp đường ống RAG, xử lý tài liệu/website, quy trình Agentic và công cụ MCP.
-- **Phân tích Dữ liệu và Mã nguồn**: `nao` là framework Agent phân tích dữ liệu mở, cho phép dựng ngữ cảnh dữ liệu qua CLI và triển khai giao diện chat để người dùng truy vấn/trực quan hóa dữ liệu. `Repowise` đánh chỉ mục mã nguồn, đồ thị cuộc gọi (call graph), lịch sử Git và thiết kế kiến trúc tại máy cục bộ, giúp Agent nắm bắt codebase mà không mất chi phí LLM để tìm hiểu lại.
+- **EdgeQuake & MaxKB**: EdgeQuake triển khai GraphRAG viết bằng Rust (chạy trên [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]]), biến tài liệu thành đồ thị tri thức để đưa ra câu trả lời kèm nguồn dẫn chính xác. MaxKB (Max Knowledge Brain) là nền tảng Agent doanh nghiệp mã nguồn mở tích hợp đường ống RAG, xử lý tài liệu/website, quy trình Agentic và công cụ MCP.
+- **Phân tích Dữ liệu và Mã nguồn**: `nao` là framework Agent phân tích dữ liệu mở, cho phép dựng ngữ cảnh dữ liệu qua CLI và triển khai giao diện chat để người dùng truy vấn/trực quan hóa dữ liệu. `Repowise` đánh chỉ mục mã nguồn, đồ thị cuộc gọi (call graph), lịch sử Git và thiết kế kiến trúc tại máy cục bộ, giúp Agent nắm bắt codebase mà không mất [[Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt|chi phí LLM]] để tìm hiểu lại.
 Quản trị tri thức cho Agent đòi hỏi cấu trúc dữ liệu chính xác và khả năng truy xuất đa mô thức:
 - **Omnigraph (Bài 16):** Cơ sở dữ liệu đồ thị hoạt động trực tiếp trên [[Radar — Cơ sở dữ liệu và Bộ nhớ tối ưu cho AI|Object Storage]] (định dạng Lance), hỗ trợ phân nhánh (branching) kiểu Git và [[Radar — Cơ sở dữ liệu Đồ thị và Ontology|ontology]] có kiểu dữ liệu mạnh dành cho các agent chạy dài hạn.
 - **EdgeQuake (Bài 50):** Giải pháp GraphRAG viết bằng Rust (lấy cảm hứng từ LightRAG), chỉ cần 1 file binary và PostgreSQL để chuyển đổi tài liệu thành đồ thị tri thức thông minh.

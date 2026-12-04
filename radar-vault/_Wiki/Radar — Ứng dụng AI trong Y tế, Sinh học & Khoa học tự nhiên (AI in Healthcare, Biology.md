@@ -11,7 +11,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-21'
+updated: '2026-12-04'
 ---
 
 # Ứng dụng AI trong Y tế, Sinh học & Khoa học tự nhiên (AI in Healthcare, Biology 
@@ -23,7 +23,7 @@ updated: '2026-07-21'
 - Đề xuất "Pepti-drift", khung tinh chỉnh không gian ẩn nhận biết độc tính giúp thiết kế các peptide liên kết kháng nguyên đặc hiệu đồng thời đẩy lùi các đặc tính gây độc.
 - Giới thiệu "PerturbCellRL", khung [[Học tăng cường]] được hướng dẫn bởi các bộ xác thực giúp dự đoán chính xác phản ứng phiên mã của tế bào đơn lẻ.
 - Công bố bộ dữ liệu "GRAFT", benchmark đa phương thức đầu tiên liên kết hồ sơ biểu hiện gen với các phép đo kiểu hình ở loài thực vật mô hình Arabidopsis thaliana.
-- Ứng dụng bộ tự mã hóa lượng tử (Quantum Autoencoder - QAE) dựa trên nén dữ liệu để phát hiện bất thường (như khối u) trên ảnh chụp MRI não.
+- Ứng dụng bộ tự mã hóa lượng tử (Quantum Autoencoder - QAE) dựa trên nén dữ liệu để phát hiện bất thường (như khối u) trên ảnh chụp [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI não]].
 - Ra mắt bộ mô hình y tế đa phương thức "Aloe-Vision" (quy mô 7B và 72B) cùng bộ dữ liệu huấn luyện chất lượng cao "Aloe-Vision-Data".
 
 ## Chi tiết
@@ -40,6 +40,8 @@ updated: '2026-07-21'
 - [[2026-06-30_radar_Explainable_AI_for_Biodiversit|Explainable AI for Biodiversity Monitoring and Ecological Image Analysis]] · [link](https://arxiv.org/abs/2606.27667) · 📅 Mon, 29 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Ứng dụng AI trong Y tế, Sinh học và Chẩn đoán Bệnh lý]]
+- [[Radar — 6. Ứng dụng AI trong Khoa học & Y tế]]
 - [[Radar — Các nghiên cứu khoa học nổi bật về AI (arXiv)]]
 - [[Radar — AI trong Khoa học, Y tế và Đời sống]]
 - [[Radar — Ứng dụng AI trong Nông nghiệp và Nhận diện sinh học]]

@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["CellGemma", "CodonFM", "khám phá thuốc", "peptide vòng", "retrosynthesis"]
-updated: 2026-12-03
-status: draft
+aliases:
+- CellGemma
+- CodonFM
+- khám phá thuốc
+- peptide vòng
+- retrosynthesis
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Mô hình nền sinh học và AI cho khám phá thuốc
@@ -13,8 +22,8 @@ source_count: 7
 
 ## Điểm chính
 
-- Google DeepMind CellGemma: mô hình mở dự đoán phản ứng của tế bào với thuốc; đã giúp tìm thuốc làm tế bào u vốn kháng trở nên nhạy với liệu pháp CAR T, kiểm chứng trong phòng thí nghiệm [[2026-12-02_radar_CellGemma_Model_built_to_help_|nguồn]] [[2026-12-02_radar_CellGemma_Predicting_cell_resp|nguồn]].
-- NVIDIA CodonFM thêm hai mô hình RNA 5 tỷ tham số: chọn trình tự RNA để tăng biểu hiện protein, phân tích biến thể gen [[2026-12-02_radar_Boost_Protein_Expression_and_P|nguồn]].
+- Google DeepMind CellGemma: [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người|mô hình mở]] dự đoán phản ứng của tế bào với thuốc; đã giúp tìm thuốc làm tế bào u vốn kháng trở nên nhạy với liệu pháp CAR T, kiểm chứng trong phòng thí nghiệm [[2026-12-02_radar_CellGemma_Model_built_to_help_|nguồn]] [[2026-12-02_radar_CellGemma_Predicting_cell_resp|nguồn]].
+- [[NVIDIA]] CodonFM thêm hai mô hình RNA 5 tỷ tham số: chọn trình tự RNA để tăng biểu hiện protein, phân tích biến thể gen [[2026-12-02_radar_Boost_Protein_Expression_and_P|nguồn]].
 - Nghiên cứu: LLM xếp hạng đích thuốc — dự báo thật hay chỉ nhớ (dùng mốc thử nghiệm lâm sàng đầu tiên) [[2026-11-28_radar_Did_the_Model_Forecast_It_or_A|nguồn]]; benchmark peptide vòng PRETZEL [[2026-11-27_radar_PRETZEL_A_Benchmark_for_Cyclic|nguồn]]; retrosynthesis bằng ensemble diffusion [[2026-11-27_radar_DiffER2_Diffusion_Ensembles_fo|nguồn]]; thiết kế phân tử 3D bằng flow matching có RL [[2026-11-27_radar_Temporal_Selective_Exploration|nguồn]].
 
 ## Chi tiết

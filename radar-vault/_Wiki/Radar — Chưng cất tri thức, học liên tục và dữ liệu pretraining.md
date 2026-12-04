@@ -1,10 +1,22 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["chưng cất on-policy", "học liên tục", "quên", "search-native pretraining", "MoE", "chưng cất mạch suy luận", "LoRA", "học tăng dần"]
-updated: 2026-12-04
-status: draft
+aliases:
+- chưng cất on-policy
+- học liên tục
+- quên
+- search-native pretraining
+- MoE
+- chưng cất mạch suy luận
+- LoRA
+- học tăng dần
 source_count: 14
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # Chưng cất tri thức, học liên tục và dữ liệu pretraining
@@ -13,8 +25,8 @@ source_count: 14
 
 ## Điểm chính
 
-- Chưng cất: on-policy từ nhiều chuyên gia đa phương thức — khởi tạo học trò tốt là then chốt [[2026-11-28_radar_Strong_Starts_Simple_Recipes_U|nguồn]]; prefix replay cho agent dài hạn [[2026-11-28_radar_Collect_for_Coverage_Replay_wi|nguồn]]; chiếu vector CoT giữa hai mô hình đóng băng [[2026-11-28_radar_Lightweight_Reasoning_Transfer|nguồn]]; tách logit tránh chuyển giao âm xuyên phương thức [[2026-11-21_radar_TALD_Transferability-Aware_Log|nguồn]].
-- Quên khi fine-tune có hai thang thời gian: hành vi bị ức chế nhanh, biểu diễn trôi chậm [[2026-11-27_radar_Two_Timescales_of_Forgetting_i|nguồn]]; học tuần tự khái niệm cho học liên tục [[2026-11-27_radar_Sequentially_Acquiring_Concept|nguồn]].
+- Chưng cất: [[Radar — Huấn luyện agent bằng học tăng cường — phần thưởng, dữ liệu SFT, thời gian thực|on-policy]] từ nhiều chuyên gia đa phương thức — khởi tạo học trò tốt là then chốt [[2026-11-28_radar_Strong_Starts_Simple_Recipes_U|nguồn]]; prefix replay cho agent dài hạn [[2026-11-28_radar_Collect_for_Coverage_Replay_wi|nguồn]]; chiếu vector CoT giữa hai mô hình đóng băng [[2026-11-28_radar_Lightweight_Reasoning_Transfer|nguồn]]; tách logit tránh chuyển giao âm xuyên phương thức [[2026-11-21_radar_TALD_Transferability-Aware_Log|nguồn]].
+- Quên khi [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]] có hai thang thời gian: hành vi bị ức chế nhanh, biểu diễn trôi chậm [[2026-11-27_radar_Two_Timescales_of_Forgetting_i|nguồn]]; học tuần tự khái niệm cho [[Radar — Gộp mô hình và fine-tune tiết kiệm tham số|học liên tục]] [[2026-11-27_radar_Sequentially_Acquiring_Concept|nguồn]].
 - Dữ liệu: đưa năng lực dùng công cụ tìm kiếm vào ngay pretraining [[2026-11-24_radar_Search_From_the_Start_Search-N|nguồn]]; phân bổ dữ liệu theo lý thuyết trò chơi cho expert MoE [[2026-11-21_radar_Game-Theoretic_Data_Allocation|nguồn]]; sinh miền cho học liên kết một lượt [[2026-11-21_radar_Training-Free_Domain_Generatio|nguồn]].
 - Chưng cất mạch suy luận bên trong thay vì chỉ khớp đầu ra [[2026-12-03_radar_Distilling_Model-Inherent_Reas|nguồn]].
 - Quên khi học tiếp: kiểm tra lại chỉ báo quên khi fine-tune LoRA bằng cách đổi optimizer [[2026-12-03_radar_What_Predicts_Forgetting_in_Lo|nguồn]]; LoRA lõi tiến hoá cho học tăng dần lớp [[2026-12-03_radar_ECR-LoRA_Evolving_Core_LoRA_an|nguồn]]; trộn chuyên gia theo độ tự tin cho học liên tục đa phương thức [[2026-12-03_radar_Mixing_Expertise_with_Confiden|nguồn]].

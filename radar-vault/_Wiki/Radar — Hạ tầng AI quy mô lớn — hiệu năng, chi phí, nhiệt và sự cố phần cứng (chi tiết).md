@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Hạ tầng AI quy mô lớn — hiệu năng, chi phí, nhiệt và sự cố phần cứng — Chi tiết
@@ -15,9 +19,9 @@ source_count: 6
 Tin và nghiên cứu về datacenter AI: điểm chuẩn hiệu năng, vận hành, chi phí và độ bền phần cứng.
 
 - Năng lực bị bỏ phí trong hạ tầng suy luận AI: theo hạch toán đầy đủ, khấu hao vốn chiếm 87,3% chi phí mỗi token còn điện chỉ 3,7% — gom nhu cầu để thu hồi giá trị. [[2026-11-27_radar_Stranded_Compute_in_AI_Inferen|nguồn]]
-- GreenDynaMix: suy luận MoE LLM với độ chính xác hỗn hợp động nhận biết nhiệt — suy luận liên tục sinh nhiệt làm silicon lão hoá nhanh, giảm độ tin cậy GPU. [[2026-11-27_radar_GreenDynaMix_Thermal-Aware_Dyn|nguồn]]
+- GreenDynaMix: suy luận MoE LLM với độ chính xác hỗn hợp động nhận biết nhiệt — suy luận liên tục sinh nhiệt làm silicon lão hoá nhanh, giảm [[Radar — Hạ tầng AI quy mô lớn — hiệu năng, chi phí, nhiệt và sự cố phần cứng|độ tin cậy GPU]]. [[2026-11-27_radar_GreenDynaMix_Thermal-Aware_Dyn|nguồn]]
 - HardwareDx: hệ mô hình đồ thị nền cho sửa chữa máy trong datacenter — lỗi phần cứng ở cụm AI siêu lớn có thể làm đình trệ job huấn luyện trị giá hàng triệu USD. [[2026-11-21_radar_HardwareDx_A_Foundational_Grap|nguồn]]
-- NVIDIA Mission Control quản lý AI factory làm mát bằng chất lỏng (Vera Rubin NVL72): phối hợp tính toán, điện và làm mát; xử lý rò rỉ cần dừng tải, cô lập node, điều khiển mạch điện và van. [[2026-11-26_radar_Manage_Liquid-Cooled_AI_Factor|nguồn]]
+- [[NVIDIA]] Mission Control [[Radar — Chính sách và Quản lý AI|quản lý AI]] factory làm mát bằng chất lỏng (Vera Rubin NVL72): phối hợp tính toán, điện và làm mát; xử lý rò rỉ cần dừng tải, cô lập node, điều khiển mạch điện và van. [[2026-11-26_radar_Manage_Liquid-Cooled_AI_Factor|nguồn]]
 - MLPerf Training v6.1: kiến trúc NVIDIA Vera Rubin ra mắt và thắng cả 7 bài; Vera Rubin NVL72 nhanh tới 2 lần Blackwell Ultra. [[2026-11-21_radar_NVIDIA_Vera_Rubin_NVL72_Achiev|nguồn]]
 - MLPerf Endpoints v1.0 (đo suy luận agentic: coding, workflow doanh nghiệp): NVIDIA Vera Rubin NVL72 dẫn đầu. [[2026-11-21_radar_NVIDIA_Vera_Rubin_NVL72_Leads_|nguồn]]
 

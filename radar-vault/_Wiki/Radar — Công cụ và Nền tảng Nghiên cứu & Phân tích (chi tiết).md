@@ -24,7 +24,7 @@ Flowsint (20) là một nền tảng điều tra trực quan, linh hoạt và c�
 
 TradingAgents-Astock (36) là một framework đầu tư đa agent được tùy chỉnh sâu cho thị trường chứng khoán Trung Quốc, với 7 nhà phân tích AI và tuân thủ các quy tắc giao dịch A-share.
 
-Hyperresearch (56) biến Claude Code thành một agent nghiên cứu sâu, có khả năng thu thập, tìm kiếm và tổng hợp thông tin từ web vào một wiki có thể tìm kiếm, với quy trình 16 bước và kiểm toán nguồn.
+Hyperresearch (56) biến Claude Code thành một [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị|agent nghiên cứu]] sâu, có khả năng thu thập, tìm kiếm và tổng hợp thông tin từ web vào một wiki có thể tìm kiếm, với quy trình 16 bước và kiểm toán nguồn.
 
 ## Nguồn (5)
 - [[2026-09-17_radar_opengeosGeoLibre|opengeos/GeoLibre]] · [link](https://github.com/opengeos/GeoLibre)

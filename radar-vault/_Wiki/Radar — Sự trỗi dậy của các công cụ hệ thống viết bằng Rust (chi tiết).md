@@ -16,7 +16,7 @@ updated: '2026-09-19'
 
 ## Tổng hợp đầy đủ
 
-Ngôn ngữ lập trình Rust đang tiếp tục thay thế các công cụ hệ thống truyền thống nhờ ưu thế vượt trội về hiệu năng, an toàn bộ nhớ và khả năng xử lý song song:
+[[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|Ngôn ngữ lập trình]] Rust đang tiếp tục thay thế các công cụ hệ thống truyền thống nhờ ưu thế vượt trội về hiệu năng, an toàn bộ nhớ và khả năng xử lý song song:
 - **[[Radar — Sự trỗi dậy của các công cụ hệ thống viết bằng Rust|DORA]] 1.0 (Dataflow-Oriented Robotic Architecture)**: Khung phần mềm trung gian (middleware) viết bằng 100% Rust để xây dựng các ứng dụng robot và AI thời gian thực. DORA nhanh hơn ROS2 Python từ 10-17 lần nhờ cơ chế IPC bộ nhớ chia sẻ không sao chép (zero-copy shared memory) cho các gói dữ liệu lớn hơn 4KB, giảm 35% độ trễ nhờ mặt phẳng dữ liệu Zenoh SHM.
 - **uutils coreutils**: Dự án tái triển khai đa nền tảng các công cụ GNU [[Radar — Công cụ & Hạ tầng mã nguồn mở hiệu năng cao bằng Rust|coreutils]] bằng Rust, hướng tới mục tiêu thay thế hoàn toàn và tương thích tuyệt đối với GNU về cả đầu ra lẫn mã lỗi, đồng thời cải thiện thông báo lỗi và hiệu năng.
 - **OmnySSH**: Công cụ giao diện dòng lệnh đồ họa (TUI) viết bằng Rust giúp quản lý mọi máy chủ SSH trong một cửa sổ duy nhất. Nó tự động đọc cấu hình `~/ssh/config`, hiển thị dashboard trực quan về CPU, RAM, ổ đĩa, thời gian hoạt động và tích hợp trình duyệt SFTP hai bảng.

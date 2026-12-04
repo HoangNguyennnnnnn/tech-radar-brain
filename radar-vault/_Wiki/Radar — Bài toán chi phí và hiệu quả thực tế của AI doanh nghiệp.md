@@ -20,7 +20,7 @@ updated: '2026-07-14'
 ## Điểm chính
 
 - Đánh giá nội bộ của Databricks chỉ ra rằng chi phí AI nên được tính toán dựa trên tỷ lệ hoàn thành tác vụ (price-per-task) thay vì chỉ dựa trên chi phí token (price-per-token).
-- Các mô hình trọng số mở (open-weight) như [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|GLM 5.2]] của [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|Z.ai]] có khả năng cạnh tranh ngang ngửa với các mô hình hàng đầu như Anthropic Opus 4.8 nhưng chi phí theo tác vụ rẻ hơn đáng kể ($1.28 so với $1.94).
+- Các mô hình trọng số mở ([[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT|open-weight]]) như [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|GLM 5.2]] của [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|Z.ai]] có khả năng cạnh tranh ngang ngửa với các mô hình hàng đầu như Anthropic Opus 4.8 nhưng chi phí theo tác vụ rẻ hơn đáng kể ($1.28 so với $1.94).
 - Các nhà lãnh đạo doanh nghiệp đang đối mặt với tình trạng "sốc chi phí" khi các nhà cung cấp AI tăng giá dịch vụ sau khi doanh nghiệp đã trở nên phụ thuộc.
 - Sự hoài nghi về tính hiệu quả kinh tế của AI đang gia tăng khi chi phí vận hành thực tế quá cao so với giá trị mang lại.
 

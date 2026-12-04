@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh — Chi tiết
@@ -12,19 +16,19 @@ source_count: 15
 
 ## Tổng hợp đầy đủ
 
-11 bài arXiv về AI trong chẩn đoán hình ảnh.
+11 bài arXiv về AI trong [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|chẩn đoán hình ảnh]].
 
 - MLLM có học được từ chính lần bỏ sót để tìm di căn não nhỏ không — ở 384 px, tổn thương 0,1 mL chiếm chưa tới một phần tư token thị giác. [[2026-11-28_radar_Can_Its_Own_Misses_Teach_an_ML|nguồn]]
-- CHD-Bench: chẩn đoán bệnh tim bẩm sinh qua khám tương tác như bác sĩ (cuộn lát CT/MRI, xoay ảnh tái dựng 3D). [[2026-11-28_radar_CHD-Bench_Diagnosing_Congenita|nguồn]]
+- CHD-Bench: chẩn đoán bệnh tim bẩm sinh qua khám tương tác như bác sĩ (cuộn lát CT/MRI, xoay ảnh [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera|tái dựng 3D]]). [[2026-11-28_radar_CHD-Bench_Diagnosing_Congenita|nguồn]]
 - Siêu âm cơ: hình học khung lưu, cách ngoại suy bó cơ ra ngoài ảnh và việc overfit bảng xếp hạng công khai làm sai lệch số đo tự động. [[2026-11-27_radar_Frame_geometry_fascicle_extrap|nguồn]]
 - 'Đừng để tiên nghiệm chữa lành bất thường': tiên nghiệm sinh khôi phục ảnh y khoa từ đo đạc thiếu có thể xoá chính tổn thương cần phát hiện — đề xuất neo chọn lọc phần đo tin cậy. [[2026-11-27_radar_Do_Not_Let_the_Prior_Heal_the_|nguồn]]
 - CROSS-Calib: hiệu chuẩn kênh có chọn lọc cho tái tạo ảnh siêu âm, loại nhiễu thoáng qua mà vẫn giữ tiếng vọng hợp lệ. [[2026-11-27_radar_CROSS-Calib_Selective_Channel_|nguồn]]
 - BreathSplat: neo một chuyển động mượt vào pha thở cho chụp CT chùm nón 4D, khi mỗi pha chỉ được chụp từ vài góc. [[2026-11-27_radar_BreathSplat_Grounding_One_Smoo|nguồn]]
 - Mô phỏng thay đổi khe khớp thái dương hàm bằng biến đổi vật rắn trên mô hình ảo và bán ảo, tích hợp dữ liệu đa phương thức — nghiên cứu chứng minh khái niệm. [[2026-11-21_radar_Simulation_of_temporomandibula|nguồn]]
-- Mô hình nền phân đoạn khái quát tới đâu giữa ảnh y khoa cấu trúc (CT, MRI) và ảnh chức năng (PET). [[2026-11-21_radar_How_Well_Do_Segmentation_Found|nguồn]]
+- [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|Mô hình nền]] phân đoạn khái quát tới đâu giữa ảnh y khoa cấu trúc (CT, MRI) và ảnh chức năng (PET). [[2026-11-21_radar_How_Well_Do_Segmentation_Found|nguồn]]
 - Độ chính xác chẩn đoán và hành vi điều hướng ảnh của agent VLM khi đọc 100 ca CT/MRI cấp cứu (6 VLM, nghiên cứu hồi cứu). [[2026-11-21_radar_Diagnostic_Accuracy_and_Naviga|nguồn]]
 - Giám sát theo thành phần và theo từng tổn thương để phân đoạn cấu trúc nhỏ trong MRI não — mô hình đạt Dice cao vẫn có thể bỏ sót nhiều tổn thương nhỏ. [[2026-11-21_radar_Component-Adaptive_and_Lesion-|nguồn]]
-- CAG-VLM: fine-tune mô hình lớn để nhận diện ảnh chụp mạch vành, hướng tới hệ hỗ trợ chẩn đoán bệnh động mạch vành thế hệ mới. [[2026-11-21_radar_CAG-VLM_Fine-Tuning_of_a_Large|nguồn]]
+- CAG-VLM: [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]] mô hình lớn để nhận diện ảnh chụp mạch vành, hướng tới hệ hỗ trợ chẩn đoán bệnh động mạch vành thế hệ mới. [[2026-11-21_radar_CAG-VLM_Fine-Tuning_of_a_Large|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 4 bài arXiv (3/12) về AI cho ảnh MRI và X-quang.

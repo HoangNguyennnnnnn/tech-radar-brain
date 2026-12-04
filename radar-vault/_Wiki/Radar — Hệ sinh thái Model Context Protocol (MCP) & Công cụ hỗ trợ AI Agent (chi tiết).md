@@ -25,7 +25,7 @@ Dưới đây là bản tổng hợp tin công nghệ đã được cập nhật
     - CodeGraph xây dựng đồ thị tri thức mã nguồn cục bộ 100% bằng Rust để cung cấp ngữ cảnh chính xác cho Claude Code hay Gemini mà không tốn nhiều token.
     - Các nền tảng phát triển agent như `Agno` và `VoltAgent` đã tích hợp sâu MCP vào kiến trúc lõi để kết nối các tác nhân chuyên biệt mà không cần viết thêm mã keo (glue code).
 - **Giải quyết vấn đề mất ngữ cảnh của AI**:
-    - Obsidian Mind giải quyết điểm yếu "mất trí nhớ" của [[AI Agent]] sau mỗi phiên làm việc bằng cách lưu trữ ghi chú, quyết định và tiến độ vào một vault Obsidian.
+    - [[Radar — Tối ưu hóa hiệu năng và Bộ nhớ cho AI Coding Agent|Obsidian Mind]] giải quyết điểm yếu "mất trí nhớ" của [[AI Agent]] sau mỗi phiên làm việc bằng cách lưu trữ ghi chú, quyết định và tiến độ vào một vault Obsidian.
     - Cognee hỗ trợ tạo lập bộ nhớ dài hạn miễn phí bằng cách chạy các mô hình nhỏ trực tiếp trên CPU để xây dựng đồ thị tri thức từ tài liệu và mã nguồn.
 - **Mở rộng ứng dụng thực tế**: Các ứng dụng người dùng cuối như trình tải xuống `FluxDown` hay dịch vụ email `Mailflare` đã trang bị máy chủ MCP riêng, cho phép AI tự quản lý tiến trình tải tệp hoặc soạn thảo và tìm kiếm thư điện tử trực tiếp.
 - **[[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent|MCP Python SDK]]**: Bản triển khai chính thức của Model Context Protocol bằng Python (yêu cầu Python 3.10+). SDK hỗ trợ đầy đủ các phương thức truyền tải tiêu chuẩn bao gồm stdio, Streamable HTTP và SSE, giúp nhà phát triển / lập trình viên dễ dàng và nhanh chóng tạo máy chủ MCP chỉ với khoảng 15 dòng code.

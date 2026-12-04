@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["AI cục bộ", "llama.cpp", "lượng tử hoá", "Inkling 2 Mini", "AMD"]
-updated: 2026-12-03
-status: draft
+aliases:
+- AI cục bộ
+- llama.cpp
+- lượng tử hoá
+- Inkling 2 Mini
+- AMD
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Chạy LLM cục bộ — lượng tử ≤3-bit, MoE trên SSD, llama.cpp cho AMD
@@ -16,7 +25,7 @@ source_count: 6
 - Lượng tử sâu giữ chất lượng: NariQ đưa Qwen3.8-27B xuống ≤3-bit (~10 GB) gần chất lượng BF16; DeepSWE BF16 39,8 · 3-bit 41,0 · 2,5-bit 41,9 · 2-bit 28,6 [[2026-11-24_radar_NariQ_BF16-level_Qwen38-27B_in|nguồn]].
 - Mô hình lớn trên máy nhỏ: MoE 180B tham số chạy với 32 GB RAM bằng cách stream expert từ SSD, chỉ kém Strata 6% tốc độ sinh [[2026-11-21_radar_180B_Parameters_32GB_of_RAM_Pu|nguồn]]; tối ưu Inkling 2 Mini (~26B, 3B active, ngữ cảnh 1M) trên một RTX PRO 6000 [[2026-11-26_radar_Hill-climbing_Inkling_2_Mini_i|nguồn]].
 - GPU AMD: fork llama.cpp riêng tăng sinh token 35→55 tok/s, prefill 700→1.300 tok/s [[2026-11-27_radar_AMD-specific_fork_of_llamacpp|nguồn]]; dashboard benchmark llama.cpp cho Ryzen/Radeon [[2026-11-27_radar_Introducing_the_llamacpp_bench|nguồn]].
-- Hướng dẫn cho người mới dựng 'ChatGPT riêng' tại nhà với Inkling, Qwen, Unsloth [[2026-11-23_radar_A_Beginners_Guide_to_Local_AI_|nguồn]].
+- Hướng dẫn cho người mới dựng 'ChatGPT riêng' tại nhà với Inkling, [[Radar — Công cụ Sáng tạo & Biên tập Video tự động bằng AI|Qwen]], Unsloth [[2026-11-23_radar_A_Beginners_Guide_to_Local_AI_|nguồn]].
 
 ## Chi tiết
 

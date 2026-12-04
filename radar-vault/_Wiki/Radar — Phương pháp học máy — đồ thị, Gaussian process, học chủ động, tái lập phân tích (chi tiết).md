@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Phương pháp học máy — đồ thị, Gaussian process, học chủ động, tái lập phân tích — Chi tiết
@@ -16,7 +20,7 @@ source_count: 15
 
 - StrikeTwice: cache biểu diễn đồ thị (Edge-Vertex Transformer) để dự đoán thuộc tính đường đi, ứng dụng trong định tuyến mạng và sinh học. [[2026-12-01_radar_StrikeTwice_Reusable_Graph_Rep|nguồn]]
 - Suy luận hai giai đoạn (mẫu chung → bằng chứng riêng) cho thực thể mới xuất hiện trong đồ thị tri thức theo thời gian. [[2026-11-28_radar_From_Shared_Patterns_to_Indivi|nguồn]]
-- Nguy cơ của độ chính xác kép: độ chính xác tính toán là ràng buộc ẩn khi tối đa likelihood cho Gaussian process (ma trận hiệp phương sai thường điều kiện kém hơn mức double phân giải được). [[2026-11-27_radar_The_Danger_of_Double_Precision|nguồn]]
+- Nguy cơ của độ chính xác kép: độ chính xác tính toán là ràng buộc ẩn khi tối đa likelihood cho [[Radar — Phương pháp học máy — đồ thị, Gaussian process, học chủ động, tái lập phân tích|Gaussian process]] (ma trận hiệp phương sai thường điều kiện kém hơn mức double phân giải được). [[2026-11-27_radar_The_Danger_of_Double_Precision|nguồn]]
 - ProPolar: phân rã cực tiến dần cho biểu diễn nơ-ron ngầm (INR), khớp với hành vi học từ thô đến tinh. [[2026-11-27_radar_ProPolar_Progressive_Polar_Dec|nguồn]]
 - Tập thô mờ chồng lấn bảo thủ (COFRS) cho rút gọn thuộc tính trong hệ thông tin thiếu dữ liệu. [[2026-11-27_radar_Conservative_Overlap_Fuzzy_Rou|nguồn]]
 - Có code là chưa đủ: schema để ghi lại và mở rộng chuỗi quyết định trong phân tích dữ liệu (từ làm sạch tới đặc tả mô hình) cùng lý do của từng bước. [[2026-11-27_radar_Code_availability_is_not_enoug|nguồn]]
@@ -28,7 +32,7 @@ source_count: 15
 - Đánh giá huấn luyện bất biến cho bộ suy luận thuật toán đồ thị bằng đối chứng 'đổi đáp án' có chứng nhận — xem mô hình có mất độ nhạy với thay đổi quan trọng không. [[2026-11-21_radar_Evaluating_invariance_training|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
-3 bài arXiv (3/12) về độ bất định và học trên đồ thị.
+3 bài arXiv (3/12) về độ [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]] và học trên đồ thị.
 
 - NLED: khung hậu kiểm gắn phân phối dự đoán (độ bất định) cho mô hình hồi quy đã triển khai, không cần huấn luyện lại [[2026-12-03_radar_A_General_Framework_for_Post-H|nguồn]]
 - Dự đoán bảo giới (conformal) cho bộ phân loại đa phương thức thiếu đầu vào: hiệu chỉnh theo mặt nạ lồng nhau thay vì chia dữ liệu cho từng tổ hợp phương thức [[2026-12-03_radar_Conformal_Prediction_with_Nest|nguồn]]

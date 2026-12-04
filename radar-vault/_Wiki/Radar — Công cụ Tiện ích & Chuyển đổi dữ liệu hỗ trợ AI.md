@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Magika
 - MarkItDown
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-12-02'
 ---
 
@@ -25,7 +25,7 @@ updated: '2026-12-02'
 
 - Google Magika sử dụng AI siêu nhẹ (vài MB) để nhận diện chính xác loại tệp tin trong vài mili-giây, xử lý hàng trăm tỷ tệp hàng tuần tại Google.
 - Microsoft MarkItDown hỗ trợ chuyển đổi nhiều định dạng tài liệu phức tạp ([[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]], Word, Excel, YouTube URL) sang [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] để tối ưu hóa cho LLM tiêu thụ.
-- Koharu là công cụ dịch truyện tranh (manga) tự động chạy cục bộ bằng Rust, tích hợp phát hiện vật thể, [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)|OCR]] đa ngôn ngữ và inpainting để xóa chữ gốc.
+- Koharu là công cụ dịch truyện tranh (manga) tự động chạy cục bộ bằng Rust, tích hợp phát hiện vật thể, [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)|OCR]] [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] và [[Radar — Mô hình Sinh Ảnh-Video Dựa trên Diffusion & Autoregressive|inpainting]] để xóa chữ gốc.
 - [[Radar — Công cụ Sáng tạo, Thiết kế & Tiện ích Media hỗ trợ bởi AI|LogoCreator]] là trình tạo logo mã nguồn mở miễn phí chạy trên Together AI, sử dụng mô hình Flux.2 pro để thiết kế bộ nhận diện thương hiệu nhanh chóng.
 
 ## Chi tiết

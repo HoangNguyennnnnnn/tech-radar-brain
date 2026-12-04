@@ -1,10 +1,23 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["FreeVideo", "CalibRaw", "Kornia", "Concat", "Spektrafilm", "Motion", "Doop", "OpenScreen", "spektrafilm"]
-updated: 2026-12-03
-status: draft
+aliases:
+- FreeVideo
+- CalibRaw
+- Kornia
+- Concat
+- Spektrafilm
+- Motion
+- Doop
+- OpenScreen
+- spektrafilm
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Công Cụ Xử Lý Hình Ảnh, Video & Đồ Họa Cục Bộ
@@ -14,7 +27,7 @@ source_count: 8
 ## Điểm chính
 
 - FreeVideo cho phép tạo video bằng mô hình MiniMax H3 ngay trên máy tính cá nhân chỉ với 8 GB VRAM.
-- Xuất hiện phần mềm chỉnh sửa ảnh RAW (CalibRaw) và dựng video (Concat) mã nguồn mở, hoạt động cục bộ 100% không dính logo watermark hay thu phí.
+- Xuất hiện phần mềm chỉnh sửa ảnh RAW (CalibRaw) và dựng video (Concat) mã nguồn mở, hoạt động cục bộ 100% không dính logo [[Radar — Backdoor, watermark và truy nguồn nội dung do AI tạo|watermark]] hay thu phí.
 - Thư viện Kornia mở rộng tập hợp thuật toán thị giác máy tính vi phân trên PyTorch.
 - Spektrafilm mô phỏng vật lý quá trình chụp ảnh và tráng rửa phim analog dựa trên dữ liệu quang phổ.
 - Trình tạo video AI MiniMax H3 chạy trực tiếp trên máy tính cá nhân có từ 8 GB VRAM (FreeVideo).
@@ -25,7 +38,7 @@ source_count: 8
 - FreeVideo cho phép tạo video AI nội cục bằng mô hình MiniMax H3 trên phần cứng máy tính phổ thông chỉ cần từ 8 GB VRAM và 16 GB RAM.
 - CalibRaw và Concat cung cấp các giải pháp thay thế mã nguồn mở, chạy offline hoàn toàn cho xử lý ảnh RAW và dựng video (thay thế CapCut).
 - Kornia định hình lại thư viện thị giác máy tính vi phân (Differentiable Computer Vision) trên PyTorch với hơn 1.200 toán tử tính toán GPU.
-- Spektrafilm ứng dụng dữ liệu quang phổ thực tế từ nhà sản xuất để mô phỏng vật lý chính xác quá trình chụp, rửa và quét ảnh phim analog.
+- Spektrafilm ứng dụng dữ liệu quang phổ thực tế từ nhà sản xuất để [[Radar — Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý|mô phỏng vật lý]] chính xác quá trình chụp, rửa và quét ảnh phim analog.
 
 ## Chi tiết
 

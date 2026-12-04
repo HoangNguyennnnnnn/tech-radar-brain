@@ -1,10 +1,24 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["Claude Code", "Agenta", "Tutti", "Deep Agents", "gstack", "Luvus", "Agentgateway", "OpenWorker", "Codex", "OpenHands"]
-updated: 2026-12-03
-status: draft
+aliases:
+- Claude Code
+- Agenta
+- Tutti
+- Deep Agents
+- gstack
+- Luvus
+- Agentgateway
+- OpenWorker
+- Codex
+- OpenHands
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình
@@ -15,7 +29,7 @@ source_count: 15
 
 - Xu hướng chuyển dịch từ các công cụ AI đơn lẻ sang các nền tảng quản lý, điều phối và cộng tác đa Agent ([[Radar — Hệ thống cộng tác đa Agent và Không gian làm việc tích hợp AI|Multi-Agent]]).
 - [[Radar — Khung phát triển & Hệ điều hành cho AI Agent|Tutti]] và Luvus cung cấp không gian làm việc chung (workspace) thời gian thực để con người và các Agent (Claude Code, Codex) cùng phối hợp.
-- [[Radar — Khung phát triển & Hệ điều hành cho AI Agent|Agenta]] và Deep Agents cung cấp các bộ khung (harness/framework) mã nguồn mở, hỗ trợ tiêu chuẩn AGENTS.md và giao thức MCP để tự xây dựng Agent.
+- [[Radar — Khung phát triển & Hệ điều hành cho AI Agent|Agenta]] và Deep Agents cung cấp các bộ khung ([[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]]/framework) mã nguồn mở, hỗ trợ tiêu chuẩn AGENTS.md và giao thức MCP để tự xây dựng Agent.
 - Agentgateway giải quyết bài toán bảo mật, quản trị và định tuyến cuộc gọi giữa Agent-to-LLM, Agent-to-Tool và Agent-to-Agent.
 - gstack của Garry Tan (CEO Y Combinator) đóng gói 23 công cụ tối ưu hóa cho Claude Code, giúp tăng tốc độ phát triển phần mềm vượt trội.
 - [[Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)|Xu hướng phát triển]] các nền tảng điều phối ([[Radar — Hệ sinh thái Agent & Công cụ hỗ trợ (Frameworks & Orchestration)|orchestration]]) và không gian làm việc (workspace) cho phép chạy song song nhiều [[AI Agent]] như Claude Code, Codex, Pi.

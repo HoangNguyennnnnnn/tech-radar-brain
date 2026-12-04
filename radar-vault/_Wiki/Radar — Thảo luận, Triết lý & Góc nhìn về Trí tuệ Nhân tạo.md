@@ -13,7 +13,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-07-23'
+updated: '2026-12-04'
 ---
 
 # Thảo luận, Triết lý & Góc nhìn về Trí tuệ Nhân tạo
@@ -24,7 +24,7 @@ updated: '2026-07-23'
 
 - Tranh luận về hiện tượng "Pelicanmaxxing" - các phòng thí nghiệm AI có thể đang tối ưu hóa mô hình (benchmaxxing) theo các bài test không chính thức nổi tiếng như vẽ SVG chim bồ nông đi xe đạp.
 - Sự chia rẽ trong cộng đồng lập trình ("AI dev schism") giữa việc mất đi kỹ năng thủ công, tư duy giải quyết vấn đề cấp thấp và sự gia tăng hiệu suất giải quyết vấn đề cấp cao nhờ AI.
-- Cảnh báo về các hình thức lừa đảo tuyển dụng công nghệ tinh vi thông qua các dự án bài tập về nhà (take-home project) chứa mã độc hoặc bẫy khai thác.
+- Cảnh báo về các hình thức lừa đảo [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|tuyển dụng]] công nghệ tinh vi thông qua các dự án bài tập về nhà (take-home project) chứa mã độc hoặc bẫy khai thác.
 - Giáo sư toán học Terence Tao chia sẻ lịch sử trò chuyện với ChatGPT thảo luận về phản ví dụ cho Giả thuyết Jacobian.
 - Cuốn sách mã nguồn mở "Deep Understanding of AI Agents" của tác giả Li Bojie cung cấp cái nhìn toàn diện từ nguyên lý đến thực tiễn kỹ thuật của [[AI Agent]].
 
@@ -40,6 +40,7 @@ updated: '2026-07-23'
 - [[2026-07-23_radar_Making|Making]] · [link](https://beej.us/blog/data/ai-making/) · 📅 Wed, 22 Jul 2026 15:33:48 +0000
 
 ## Liên quan
+- [[Radar — 3. Đánh giá, Kiểm định & Rủi ro AI]]
 - [[Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng (chi tiết)]]
 - [[Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết)]]
 - [[Radar — Sự hoài nghi về AI và Hành vi của Bot trên Internet (chi tiết)]]

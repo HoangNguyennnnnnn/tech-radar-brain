@@ -1,10 +1,24 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["LLM-as-judge", "mô phỏng người dùng", "đánh giá agentic", "bất định", "AutoFA", "CrossExam", "giám khảo đa phương thức", "độ hợp lệ benchmark", "VideoQA", "look-ahead bias"]
-updated: 2026-12-04
-status: draft
+aliases:
+- LLM-as-judge
+- mô phỏng người dùng
+- đánh giá agentic
+- bất định
+- AutoFA
+- CrossExam
+- giám khảo đa phương thức
+- độ hợp lệ benchmark
+- VideoQA
+- look-ahead bias
 source_count: 17
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-04'
 ---
 
 # Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa
@@ -21,7 +35,7 @@ source_count: 17
 - Giám khảo LLM có thiên lệch: nhãn trong ví dụ mẫu lệch có hướng [[2026-11-24_radar_Your_Judge_Inherits_Your_Promp|nguồn]]; hoà nhãn người đắt với nhãn judge rẻ bằng ước lượng có ràng buộc [[2026-11-21_radar_Robust_LLM_Evaluation_with_Bou|nguồn]].
 - Mô phỏng người dùng để đánh giá trợ lý: bộ mô phỏng hay trôi mục tiêu khiến lỗi bị quy sai [[2026-11-28_radar_Reliable_User_Simulation_in_Co|nguồn]]; mô phỏng hành vi dài hạn (E2SIM) [[2026-11-27_radar_E2SIM_Long-Horizon_Simulation_|nguồn]]; kiến trúc nhận thức (COGENT) [[2026-11-27_radar_COGENT_A_Modular_Cognitive_Arc|nguồn]].
 - Đánh giá khi thiếu dữ liệu: không có đáp án chuẩn (tỉ lệ null) [[2026-11-27_radar_Agent_Evaluation_Without_Groun|nguồn]]; prior Beta từ số liệu công khai, cập nhật từ tối đa 31 kết quả [[2026-11-21_radar_Fast_Bayesian_Methods_for_Unce|nguồn]]; rate–distortion cho tóm tắt phân cấp [[2026-11-21_radar_Rate-distortion_Assessment_for|nguồn]].
-- Thực hành: Hugging Face hướng dẫn xây và duy trì bộ đánh giá agentic [[2026-11-24_radar_How_to_build_and_maintain_an_a|nguồn]]; NVIDIA AutoFA hướng tới cải thiện mô hình có mục tiêu [[2026-12-01_radar_AutoFA_Towards_Targeted_AI_Imp|nguồn]].
+- Thực hành: [[Hugging Face]] hướng dẫn xây và duy trì bộ đánh giá agentic [[2026-11-24_radar_How_to_build_and_maintain_an_a|nguồn]]; NVIDIA AutoFA hướng tới cải thiện mô hình có mục tiêu [[2026-12-01_radar_AutoFA_Towards_Targeted_AI_Imp|nguồn]].
 - CrossExam (5.713 bộ): 11 giám khảo mở và 4 đóng chấm sai 37–84%; đọc trạng thái nội bộ của giám khảo rồi gộp vào điểm cải thiện cả 6 giám khảo thử 5,5–29,1 điểm [[2026-12-03_radar_Seen_but_Overruled_Why_Multimo|nguồn]].
 - Đo lại độ hợp lệ của thước đo: lọc bài toán olympic đoán được đáp số [[2026-12-03_radar_Answer-Only_Accuracy_Measures_|nguồn]], kiểm tra benchmark VideoQA theo phương châm hội thoại của Grice [[2026-12-03_radar_Auditing_VideoQA_Benchmarks|nguồn]], 19.269 câu hỏi tài chính kiểm chứng được để xem giám khảo thật sự đo gì [[2026-12-03_radar_What_the_Judge_Sees_Decides_Wh|nguồn]].
 - Giám khảo LLM thay nhãn chuẩn: xếp hạng hệ thống phân cụm văn bản không cần nhãn (AutoRankCS) [[2026-12-03_radar_AutoRankCS_Automatic_Ranking_o|nguồn]].
@@ -49,3 +63,6 @@ source_count: 17
 - [[2026-11-21_radar_Fast_Bayesian_Methods_for_Unce|Fast Bayesian Methods for Uncertainty Quantification in Sparse AI Evaluation]] · [link](https://arxiv.org/abs/2611.24159) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-12-01_radar_AutoFA_Towards_Targeted_AI_Imp|AutoFA: Towards Targeted AI Improvement]] · [link](https://huggingface.co/blog/nvidia/autofa) · 📅 Mon, 30 Nov 2026 13:56:10 GMT
 - [[2026-11-24_radar_How_to_build_and_maintain_an_a|How to build and maintain an agentic evaluation]] · [link](https://huggingface.co/blog/agentic-evals) · 📅 Mon, 23 Nov 2026 00:00:00 GMT
+
+## Liên quan
+- [[Radar — Hạn chế và sai số tồn tại trong đánh giá và thực thi của LLM]]

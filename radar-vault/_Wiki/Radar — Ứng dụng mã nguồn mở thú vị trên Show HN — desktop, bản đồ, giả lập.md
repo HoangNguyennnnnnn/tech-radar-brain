@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Show HN", "mã nguồn mở", "Wayland", "OpenStreetMap", "WASM"]
-updated: 2026-12-03
-status: draft
+aliases:
+- Show HN
+- mã nguồn mở
+- Wayland
+- OpenStreetMap
+- WASM
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Ứng dụng mã nguồn mở thú vị trên Show HN — desktop, bản đồ, giả lập
@@ -15,7 +24,7 @@ source_count: 11
 
 - Desktop và hệ thống: RediWM — môi trường desktop Zig ~300 nghìn dòng tự vẽ toàn bộ shell [[2026-11-30_radar_Show_HN_A_300k-line_Zig_deskto|nguồn]]; Loudness Equalization của Windows dịch ngược sang PipeWire [[2026-11-26_radar_Windows_Loudness_Equalization_|nguồn]]; Rchive lập danh mục mọi ổ đĩa từng dùng [[2026-11-27_radar_Show_HN_Rchive_Every_drive_Ive|nguồn]].
 - Chạy mọi thứ trong trình duyệt: ứng dụng Android không cần Android (Winedroid) [[2026-11-21_radar_Winedroid_run_Android_apps_wit|nguồn]]; ba máy ảo Linux trong một tab [[2026-11-27_radar_Show_HN_Three_Linux_VMs_in_a_b|nguồn]]; bản sao sân bay SFO với máy bay và ATC thật [[2026-11-29_radar_Show_HN_I_made_a_tiny_live_rep|nguồn]].
-- Ứng dụng: HippoMaps bản đồ OpenStreetMap tìm kiếm ngôn ngữ tự nhiên nhanh [[2026-11-21_radar_Show_HN_Fast_deterministic_nat|nguồn]]; Pryzmera xem PDF bản vẽ CAD bằng GPU [[2026-12-03_radar_Show_HN_Pryzmera_Fast_PDF_view|nguồn]]; bouncemarket [[2026-11-28_radar_Show_HN_bouncemarket_a_live_pr|nguồn]].
+- Ứng dụng: HippoMaps bản đồ OpenStreetMap tìm kiếm ngôn ngữ tự nhiên nhanh [[2026-11-21_radar_Show_HN_Fast_deterministic_nat|nguồn]]; Pryzmera xem [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] bản vẽ CAD bằng GPU [[2026-12-03_radar_Show_HN_Pryzmera_Fast_PDF_view|nguồn]]; bouncemarket [[2026-11-28_radar_Show_HN_bouncemarket_a_live_pr|nguồn]].
 - Hoài cổ và khoa học: khôi phục thiết bị cuối cùng của Palm, đưa webOS lên nền tảng khác [[2026-11-28_radar_Show_HN_I_restored_Palms_last_|nguồn]]; tháo rời Voyager 1 tới từng chip nhớ [[2026-11-21_radar_Show_HN_Take_Voyager_1_apart_d|nguồn]].
 
 ## Chi tiết

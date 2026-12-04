@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-11-04
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-11-04
 ---
 
 # Công cụ phát triển & Hạ tầng AI — Chi tiết
@@ -15,7 +19,7 @@ source_count: 15
 - `OmniRoute` tổng hợp hàng trăm tier miễn phí từ các nhà cung cấp, giúp tiết kiệm đáng kể chi phí cho người dùng cá nhân và lập trình viên.
 - `FreeToken` tối ưu hóa việc chạy các mô hình MoE (Mixture-of-Experts) quy mô lớn trên phần cứng tiêu dùng thông qua quản lý bộ nhớ linh hoạt.
 - `Anthropic Sandbox Runtime (srt)` và `AiSOC` nhấn mạnh vào khía cạnh bảo mật, cho phép cô lập các tiến trình của agent ở cấp độ OS mà không cần container phức tạp.
-- `Bend` là bước tiến trong việc tạo ra ngôn ngữ lập trình "không lỗi" (ambiguity-free), cho phép con người giao tiếp ý định với AI một cách chính xác tuyệt đối.
+- `Bend` là bước tiến trong việc tạo ra [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|ngôn ngữ lập trình]] "không lỗi" (ambiguity-free), cho phép con người giao tiếp ý định với AI một cách chính xác tuyệt đối.
 
 ## Nguồn (15)
 - [[2026-11-04_radar_cheaper-inferenceOmniRoute|cheaper-inference/OmniRoute]] · [link](https://github.com/cheaper-inference/OmniRoute)

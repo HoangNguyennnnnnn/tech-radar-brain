@@ -17,7 +17,7 @@ updated: 2026-08-30
 ## Tổng hợp đầy đủ
 
 - **[[Radar — Cơ sở dữ liệu, Xử lý dữ liệu & Hạ tầng lưu trữ|dbt Core]] v2.0**: Bước chuyển dịch lớn từ Python sang Rust giúp cải thiện đáng kể thời gian parse và compile trên các dự án dbt lớn. Phiên bản mới áp dụng đặc tả ngôn ngữ chặt chẽ hơn và xuất ra các artifact định dạng Parquet dễ dàng truy vấn.
-- **Lance**: Định dạng tối ưu cho hồ dữ liệu (lakehouse) phục vụ AI đa phương tiện (multimodal). Hỗ trợ lưu trữ đồng thời hình ảnh, video, âm thanh, văn bản và vector embeddings trong một định dạng thống nhất. Tương thích tốt với Pandas, DuckDB, Polars và PyTorch.
+- **Lance**: Định dạng tối ưu cho hồ dữ liệu (lakehouse) phục vụ AI đa phương tiện (multimodal). Hỗ trợ lưu trữ đồng thời hình ảnh, video, âm thanh, văn bản và vector embeddings trong một định dạng thống nhất. Tương thích tốt với Pandas, [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|DuckDB]], Polars và PyTorch.
 - **Apache OpenDAL**: Lớp trừu tượng hóa dữ liệu viết bằng Rust (zero-cost core), giúp ứng dụng truy cập đồng nhất vào object storage, file storage, cloud SaaS và database mà chỉ cần bật các tính năng thực sự sử dụng.
 - **Directus**: Nền tảng backend bọc ngoài các cơ sở dữ liệu SQL (Postgres, MySQL, SQLite...), tự động tạo REST/GraphQL API và cung cấp giao diện quản lý trực quan. Tích hợp sẵn AI Assistant và máy chủ MCP để Agent (Claude, Cursor) tương tác trực tiếp với dữ liệu dưới quyền hạn được phân tách chi tiết (RBAC).
 - **Qdrant**: Cơ sở dữ liệu và công cụ tìm kiếm tương tự vector (vector similarity search) viết bằng Rust, tối ưu cho các ứng dụng AI thế hệ mới.

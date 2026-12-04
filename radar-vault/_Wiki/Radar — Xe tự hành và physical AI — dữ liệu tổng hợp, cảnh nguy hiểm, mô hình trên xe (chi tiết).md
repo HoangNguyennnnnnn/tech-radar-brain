@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 16
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Xe tự hành và physical AI — dữ liệu tổng hợp, cảnh nguy hiểm, mô hình trên xe — Chi tiết
@@ -23,7 +27,7 @@ Ba tin của NVIDIA và 7 bài arXiv về lái tự động và physical AI.
 - 'Attention không phải là mức liên quan': thách thức việc dùng attention để giải thích quyết định của xe tự hành, vì nó không nắm tác động nhân quả của từng đầu vào. [[2026-11-21_radar_Attention_Is_Not_Relevance_Cha|nguồn]]
 - NVIDIA hướng dẫn chạy Cosmos 3 Nano — world foundation model sinh video cho physical AI — trên thiết bị cục bộ bằng Hugging Face Diffusers khi VRAM không đủ. [[2026-11-25_radar_How_to_Run_NVIDIA_Cosmos_3_on_|nguồn]]
 - NVIDIA Cosmos: tạo bộ dữ liệu physical AI sẵn sàng huấn luyện chỉ với hai prompt, gồm cả cảnh hiếm (lỗi, sự cố ban đêm) vốn tốn kém để thu thập. [[2026-11-21_radar_Build_Training-Ready_Physical_|nguồn]]
-- NVIDIA Alpamayo 2: đưa mô hình suy luận cho xe tự hành vào giới hạn tính toán và độ trễ trên xe — thu nhỏ, giữ khả năng suy luận, kiểm chứng trên phần cứng đích. [[2026-11-21_radar_Running_AV_Reasoning_Models_Wi|nguồn]]
+- [[NVIDIA]] [[Radar — Xe tự hành và physical AI — dữ liệu tổng hợp, cảnh nguy hiểm, mô hình trên xe|Alpamayo 2]]: đưa mô hình suy luận cho xe tự hành vào giới hạn tính toán và độ trễ trên xe — thu nhỏ, giữ khả năng suy luận, kiểm chứng trên phần cứng đích. [[2026-11-21_radar_Running_AV_Reasoning_Models_Wi|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 5 bài arXiv và 1 bài blog NVIDIA (3/12) về xe tự hành và physical AI.
@@ -32,7 +36,7 @@ Ba tin của NVIDIA và 7 bài arXiv về lái tự động và physical AI.
 - VLA lái xe mã nguồn mở mắc lỗi có hệ thống ở cảnh khó, và huấn luyện có giám sát thêm có thể làm lỗi nặng hơn; bài dùng tự chưng cất với thông tin đặc quyền lúc huấn luyện để cải thiện chính sách khi chạy thật [[2026-12-03_radar_Learning_from_Failures_via_Pri|nguồn]]
 - Loop2Scenic: agent tự sửa nhờ phản hồi hình ảnh vòng kín để sinh kịch bản thử nghiệm nguy hiểm cho xe tự hành bằng ngôn ngữ Scenic [[2026-12-03_radar_Loop2Scenic_A_Self-Refining_Ag|nguồn]]
 - CuLaG-Net: một mạng phát hiện cùng lúc lề đường, vạch kẻ và mặt đường đi được từ một lần quét LiDAR, chạy rất nhanh [[2026-12-03_radar_CuLaG-Net_An_Ultra_Fast_Physic|nguồn]]
-- Dựng lại cảnh lái xe 4D tự giám sát, khái quát và tách được thành phần, thay cho tối ưu từng cảnh chậm, nhiều lỗi ở góc nhìn mới và cần gán nhãn tay [[2026-12-03_radar_Towards_Self-Supervised_Genera|nguồn]]
+- Dựng lại cảnh lái xe 4D tự giám sát, khái quát và tách được thành phần, thay cho tối ưu từng cảnh chậm, nhiều lỗi ở góc nhìn mới và cần [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|gán nhãn]] tay [[2026-12-03_radar_Towards_Self-Supervised_Genera|nguồn]]
 - NVIDIA mở rộng Alpamayo (mô hình suy luận cho xe tự hành) sang robot hình người, xe công nghiệp và robot di động tự hành (AMR) [[2026-12-03_radar_Enable_Reasoning-Based_Robotic|nguồn]]
 
 ## Nguồn (16)

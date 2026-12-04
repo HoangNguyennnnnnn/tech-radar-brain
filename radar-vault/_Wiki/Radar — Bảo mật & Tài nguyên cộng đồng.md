@@ -22,7 +22,7 @@ updated: '2026-08-31'
 ## Điểm chính
 
 - Các kho lưu trữ tài nguyên miễn phí (free-for.dev, [[Radar — Tài nguyên học tập và Danh mục dịch vụ miễn phí cho lập trình viên|libros-programacion-gratis]]) hỗ trợ cộng đồng lập trình viên.
-- Các công cụ bảo mật và [[Radar — Công cụ OSINT & Kiểm thử Bảo mật Tự động|pentest]] ([[Radar — Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống|PayloadsAllTheThings]]) cung cấp kiến thức về lỗ hổng web.
+- Các công cụ bảo mật và [[Radar — Công cụ OSINT & Kiểm thử Bảo mật Tự động|pentest]] ([[Radar — Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống|PayloadsAllTheThings]]) cung cấp kiến thức về [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point|lỗ hổng]] web.
 - Các giải pháp tự lưu trữ ([[Radar — Giải pháp tự lưu trữ (Self-hosted), Bảo mật và Giám sát hệ thống|Vaultwarden]], VoiceStudio) giúp người dùng kiểm soát dữ liệu cá nhân và tránh phụ thuộc vào dịch vụ đám mây.
 - [[Radar — Cổng kết nối API AI và tối ưu hóa chi phí Token|Sub2API]] cảnh báo về các rủi ro tuân thủ khi sử dụng dịch vụ trung gian cho API AI.
 

@@ -28,7 +28,7 @@ updated: '2026-07-31'
 - AG-UI Protocol chuẩn hóa cách [[AI Agent]] kết nối với các ứng dụng frontend thông qua giao thức hướng sự kiện gọn nhẹ.
 - [[Radar — Hệ sinh thái Tiện ích, Kỹ năng và Chợ Plugin cho Claude Code & AI Agents|Composio]] cung cấp hơn 1000 bộ công cụ được xác thực sẵn và môi trường [[Radar — Môi trường Sandbox & Bảo mật cho AI Agent|sandbox]] cho [[AI Agent]] hoạt động.
 - [[Radar — Khung phát triển và Cổng kết nối Agent (Agent Frameworks & Gateways)|Agentgateway]] đóng vai trò là [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống|proxy]] thế hệ mới hỗ trợ bảo mật, giám sát và quản trị cho giao tiếp Agent-to-LLM, Agent-to-Tool và Agent-to-Agent.
-- BAML là ngôn ngữ lập trình chuyên biệt cho [[AI Agent]] với hệ thống kiểu dữ liệu tĩnh tương tự Rust nhưng biên dịch nhanh hơn Go.
+- BAML là [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|ngôn ngữ lập trình]] chuyên biệt cho [[AI Agent]] với hệ thống kiểu dữ liệu tĩnh tương tự Rust nhưng biên dịch nhanh hơn Go.
 - Model Context Protocol (MCP) có SDK chính thức bằng Rust (RMCP) hỗ trợ runtime bất đồng bộ [[Radar — Hệ sinh thái lập trình và Thư viện hiệu năng cao bằng Rust|tokio]] và đặc tả MCP 2026-07-28.
 
 ## Chi tiết

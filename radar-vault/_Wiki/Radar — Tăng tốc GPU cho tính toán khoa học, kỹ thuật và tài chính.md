@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["cuDSS", "VASP", "DFT", "Megatron Core", "ma trận thưa"]
-updated: 2026-12-03
-status: draft
+aliases:
+- cuDSS
+- VASP
+- DFT
+- Megatron Core
+- ma trận thưa
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Tăng tốc GPU cho tính toán khoa học, kỹ thuật và tài chính
@@ -13,9 +22,9 @@ source_count: 3
 
 ## Điểm chính
 
-- NVIDIA cuDSS 1.0 giải trực tiếp hệ tuyến tính thưa trên GPU cho mô phỏng kết cấu, CFD, mạch, lưới điện [[2026-11-24_radar_Accelerating_Direct_Sparse_Sol|nguồn]].
+- [[NVIDIA]] cuDSS 1.0 giải trực tiếp hệ tuyến tính thưa trên GPU cho mô phỏng kết cấu, CFD, mạch, lưới điện [[2026-11-24_radar_Accelerating_Direct_Sparse_Sol|nguồn]].
 - Tăng tốc DFT sóng phẳng (VASP) — khâu tạo hàng chục tới hàng trăm triệu tính toán để huấn luyện thế năng liên nguyên tử học máy [[2026-11-21_radar_Tackling_GPU_Bottlenecks_in_Pl|nguồn]].
-- Chuẩn bị dữ liệu thị trường tần suất micro giây cho mô hình dự báo bằng Megatron Core [[2026-11-25_radar_Prepare_Market_Data_for_Foreca|nguồn]].
+- Chuẩn bị dữ liệu thị trường tần suất micro giây cho mô hình dự báo bằng [[Radar — Nghiên cứu & Huấn luyện mô hình nền tảng (Foundation Models)|Megatron Core]] [[2026-11-25_radar_Prepare_Market_Data_for_Foreca|nguồn]].
 
 ## Chi tiết
 

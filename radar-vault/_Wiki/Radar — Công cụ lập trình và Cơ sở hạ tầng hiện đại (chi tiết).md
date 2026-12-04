@@ -26,7 +26,7 @@ updated: 2026-09-24
   - *Typst*: Hệ thống soạn thảo văn bản dựa trên markup, biên dịch nhanh nhờ cơ chế incremental compilation.
   - *Vitest*: Khung kiểm thử thế hệ mới tích hợp sâu với Vite, hỗ trợ ESM, TypeScript và chế độ chạy thử nghiệm trực tiếp trên trình duyệt.
   - *[[Radar — Công cụ Lập trình & Hạ tầng hiệu năng cao bằng Rust|Makepad]]*: Nền tảng phát triển phần mềm sáng tạo bằng Rust, tích hợp sẵn các backend AI để chạy mô hình trực tiếp trên phần cứng cục bộ.
-  - *GitDiagram*: Dịch vụ chuyển đổi cấu trúc kho mã nguồn GitHub thành sơ đồ kiến trúc tương tác trực quan sử dụng Next.js và OpenAI/OpenRouter.
+  - *GitDiagram*: Dịch vụ chuyển đổi cấu trúc kho mã nguồn GitHub thành sơ đồ kiến trúc tương tác trực quan sử dụng Next.js và OpenAI/[[Radar — Gateway và dịch vụ suy luận LLM giá rẻ, mã nguồn mở|OpenRouter]].
 
 ---
 

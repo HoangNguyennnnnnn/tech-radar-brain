@@ -1,8 +1,19 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["khôi phục ảnh", "siêu phân giải", "phơi sáng", "video diffusion", "camera SPAD", "tô màu video", "VAE"]
-updated: 2026-12-04
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- khôi phục ảnh
+- siêu phân giải
+- phơi sáng
+- video diffusion
+- camera SPAD
+- tô màu video
+- VAE
+updated: '2026-12-04'
 status: draft
 source_count: 9
 ---
@@ -32,3 +43,6 @@ source_count: 9
 - [[2026-11-27_radar_A_3D_Simulator_for_Passive_SPA|A 3D Simulator for Passive SPAD Imaging]] · [link](https://arxiv.org/abs/2611.33498) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Zero-Shot_Video_Restoration_an|Zero-Shot Video Restoration and Enhancement with Assistance of Video Diffusion Models]] · [link](https://arxiv.org/abs/2601.21922) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Rethinking_Exposure_Correction|Rethinking Exposure Correction for Spatially Non-uniform Degradation]] · [link](https://arxiv.org/abs/2604.04136) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Mô hình Sinh Ảnh-Video Dựa trên Diffusion & Autoregressive]]

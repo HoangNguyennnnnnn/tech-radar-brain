@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Tấn công đối kháng lên mô hình thị giác và sinh trắc khuôn mặt — Chi tiết
@@ -12,11 +16,11 @@ source_count: 8
 
 ## Tổng hợp đầy đủ
 
-7 bài arXiv về tấn công đối kháng: tăng tốc và tăng chuyển giao tấn công, sinh trắc khuôn mặt, ảnh hưởng của nén, và bộ phát hiện.
+7 bài arXiv về [[Radar — Tấn công đối kháng lên mô hình thị giác và sinh trắc khuôn mặt|tấn công đối kháng]]: tăng tốc và tăng chuyển giao tấn công, sinh trắc khuôn mặt, ảnh hưởng của nén, và bộ phát hiện.
 
 - Khởi tạo khấu hao cho tấn công đối kháng chuyển giao lên VLM hộp đen — bớt hàng trăm bước tối ưu cho mỗi cặp ảnh. [[2026-11-27_radar_Beyond_Random_Starts_Amortized|nguồn]]
 - Khảo sát toàn diện tấn công đối kháng và chiến lược phòng thủ cho hệ xác minh khuôn mặt (dùng trong xác thực, thanh toán di động). [[2026-11-27_radar_A_comprehensive_survey_of_deep|nguồn]]
-- Ảnh hưởng của các kỹ thuật giảm đặc trưng tới tấn công đối kháng lên mô hình học máy. [[2026-11-21_radar_On_the_Impact_of_Feature_Reduc|nguồn]]
+- Ảnh hưởng của các kỹ thuật giảm [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] tới tấn công đối kháng lên mô hình học máy. [[2026-11-21_radar_On_the_Impact_of_Feature_Reduc|nguồn]]
 - Nén mô hình và độ bền đối kháng: nghiên cứu thực nghiệm trên mô hình ngôn ngữ cho code. [[2026-11-21_radar_Model_Compression_vs_Adversari|nguồn]]
 - Benchmark phát hiện tấn công trình diện khuôn mặt (giả mạo) ở tầm xa 1–100 m với hai loại cảm biến — cho kiểm soát biên giới, giám sát sân bay. [[2026-11-21_radar_Long-Range_Video_Presentation_|nguồn]]
 - 'Learning to Verify': huấn luyện bộ kiểm riêng dẫn bằng chữ ký để phát hiện ví dụ đối kháng thích ứng, giữ nguyên bộ phân loại gốc. [[2026-11-21_radar_Learning_to_Verify_Signature-G|nguồn]]

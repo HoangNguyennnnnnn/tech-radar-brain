@@ -24,7 +24,7 @@ updated: '2026-08-12'
 ## Điểm chính
 
 - Ngôn ngữ Rust tiếp tục khẳng định ưu thế trong việc xây dựng các công cụ hệ thống, đồ họa, trình duyệt và cơ sở dữ liệu hiệu năng cao.
-- Turso Database là cơ sở dữ liệu SQL viết bằng Rust, tương thích với SQLite và đang thử nghiệm hỗ trợ giao thức đầu trước (frontend) của Postgres.
+- Turso Database là cơ sở dữ liệu SQL viết bằng Rust, tương thích với SQLite và đang thử nghiệm hỗ trợ giao thức đầu trước (frontend) của [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]].
 - Servo tiếp tục phát triển công cụ trình duyệt song song, gọn nhẹ, hỗ trợ chạy trên macOS, Linux, Windows, OpenHarmony và Android.
 - RapidRAW (trình chỉnh sửa ảnh RAW dưới 20MB) và forge3d (trình kết xuất 3D WebGPU cho Python) tận dụng tối đa sức mạnh đồ họa và tính toán song song của Rust.
 - Các công cụ phát triển như Turborepo (hệ thống build cho JS/TS) và Clippy (bộ kiểm tra lỗi tĩnh với hơn 800 lints) giúp tối ưu hóa quy trình lập trình.

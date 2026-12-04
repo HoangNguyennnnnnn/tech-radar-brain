@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Nghiên cứu học thuật
 - Kỹ thuật tối ưu hóa AI
@@ -10,6 +9,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-10-12'
 ---
 
@@ -23,7 +23,7 @@ updated: '2026-10-12'
 - Mô hình DharmaOCR chuyên biệt hóa cho tiếng Bồ Đào Nha (Brazil) vượt qua các mô hình OCR đa ngôn ngữ lớn hơn nhờ kỹ thuật tối ưu hóa Direct Preference Optimization (DPO).
 - Giới thiệu OvisOCR2, mô hình phân tích tài liệu nội dung đầu-cuối (end-to-end) quy mô 0.8B đạt điểm số kỷ lục 96,58 trên OmniDocBench.
 - Nghiên cứu đề xuất phương pháp Weight Feedback (WF-Act-PC) giúp loại bỏ bước lan truyền ngược (backpropagation) truyền thống trong mạng thần kinh sâu.
-- Hệ thống OriginBlame (ob) giúp truy vết nguồn gốc dữ liệu huấn luyện AI ở cấp độ bản ghi và token để phục vụ yêu cầu xóa dữ liệu (unlearning).
+- Hệ thống OriginBlame (ob) giúp truy vết nguồn gốc dữ liệu huấn luyện AI ở cấp độ bản ghi và token để phục vụ yêu cầu xóa dữ liệu ([[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|unlearning]]).
 
 ## Chi tiết
 

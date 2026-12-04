@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - CloddsBot
 - Prime Agent
@@ -15,6 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-10-05'
 ---
 
@@ -28,7 +28,7 @@ updated: '2026-10-05'
 - `Prime Agent` giới thiệu mô hình ngôn ngữ đệ quy (RLM) giúp tác nhân tự cải thiện các kỹ năng lập trình thông qua môi trường REPL Python bền vững.
 - `PI-Desktop` là không gian làm việc cục bộ độc lập (Electron + Rust) dành riêng cho các tác nhân lập trình AI mà không phụ thuộc vào trình soạn thảo.
 - Các công cụ bổ trợ như `git-ai` giúp theo dõi nguồn gốc dòng mã do AI tạo ra, trong khi `herdr-reviewr` cung cấp bảng duyệt mã và gửi phản hồi cho tác nhân ngay trong terminal.
-- Dự án `learn-claude-code` hướng dẫn xây dựng một khung tác nhân (harness) tối giản bằng Bash để hiểu sâu về cơ chế vận hành của AI Agent.
+- Dự án `learn-claude-code` hướng dẫn xây dựng một khung tác nhân ([[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]]) tối giản bằng Bash để hiểu sâu về cơ chế vận hành của AI Agent.
 
 ## Chi tiết
 

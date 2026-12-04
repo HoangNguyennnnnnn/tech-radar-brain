@@ -25,7 +25,7 @@ updated: '2026-09-04'
 
 - Dự án [[Radar — Huấn luyện, tinh chỉnh và triển khai LLM cục bộ|MiniMind]] hướng dẫn huấn luyện một LLM siêu nhỏ 64M từ con số 0 chỉ trong 2 giờ với chi phí GPU khoảng 3 USD trên một card NVIDIA 3090.
 - PageIndex giới thiệu giải pháp RAG không cần cơ sở dữ liệu vector (vectorless), tập trung vào khả năng suy luận ngữ cảnh trên tài liệu dài.
-- WebLLM mang lại khả năng suy luận LLM hiệu năng cao trực tiếp trên trình duyệt web nhờ tăng tốc phần cứng WebGPU.
+- WebLLM mang lại khả năng [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|suy luận LLM]] hiệu năng cao trực tiếp trên trình duyệt web nhờ tăng tốc phần cứng WebGPU.
 - Code-Graph-RAG kết hợp Tree-sitter và Memgraph để xây dựng đồ thị tri thức cho việc truy vấn và chỉnh sửa mã nguồn trong monorepo.
 - A2UI (Agent-to-User Interface) đề xuất chuẩn JSON khai báo giúp [[AI Agent]] tự động tạo và hiển thị giao diện người dùng tương tác an toàn.
 

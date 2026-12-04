@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # AI cho năng lượng, khí hậu và ô nhiễm — toà nhà, carbon, phát thải, thời tiết — Chi tiết
@@ -15,10 +19,10 @@ source_count: 6
 5 bài arXiv dùng AI cho các bài toán năng lượng, khí hậu và môi trường đô thị.
 
 - Nên vô hướng hoá hay ràng buộc yêu cầu dịch vụ (SLA, dải tiện nghi, biên an toàn) khi tối thiểu chi phí? Nghiên cứu điển hình trên điều khiển HVAC. [[2026-11-28_radar_Should_Service_Requirements_Be|nguồn]]
-- World model môi trường trong nhà kèm học thích ứng phản thực tế để tăng hiệu quả năng lượng toà nhà (SDG 11, 13) — RL thường gặp khó vì quán tính nhiệt và quan sát không đầy đủ. [[2026-11-28_radar_Improving_Building_Energy_Effi|nguồn]]
+- World model môi trường trong nhà kèm học thích ứng phản thực tế để tăng [[Radar — AI cho năng lượng, khí hậu và ô nhiễm — toà nhà, carbon, phát thải, thời tiết|hiệu quả năng lượng]] toà nhà (SDG 11, 13) — RL thường gặp khó vì quán tính nhiệt và quan sát không đầy đủ. [[2026-11-28_radar_Improving_Building_Energy_Effi|nguồn]]
 - FlowersBench: bộ dữ liệu (theo thí nghiệm FluidFlower) để đánh giá mô hình thay thế cho lưu trữ carbon địa chất qua nhiều cấu trúc địa chất khác nhau. [[2026-11-27_radar_FlowersBench_A_FluidFlower-Ins|nguồn]]
 - Mô hình phát thải giao thông mức trung mô bằng học sâu, dung hoà mô hình vĩ mô (nhanh nhưng sai hệ thống) và vi mô (chính xác nhưng nặng) — phát thải giao thông là nguồn ô nhiễm không khí đô thị lớn. [[2026-11-27_radar_Deep_Learning-Based_Mesoscopic|nguồn]]
-- Kiểm toán động lực học được trong mô hình thời tiết: dùng đặc trưng sparse autoencoder của GraphCast (DeepMind) để kiểm tra các khái niệm vật lý bên trong. [[2026-11-21_radar_Auditing_Learned_Dynamics_in_W|nguồn]]
+- Kiểm toán động lực học được trong mô hình thời tiết: dùng [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] sparse autoencoder của GraphCast (DeepMind) để kiểm tra các khái niệm vật lý bên trong. [[2026-11-21_radar_Auditing_Learned_Dynamics_in_W|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) về diễn giải dự báo thời tiết bằng LLM.

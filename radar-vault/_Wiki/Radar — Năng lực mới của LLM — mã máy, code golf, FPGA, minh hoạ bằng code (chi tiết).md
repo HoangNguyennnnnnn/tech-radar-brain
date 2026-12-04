@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Năng lực mới của LLM — mã máy, code golf, FPGA, minh hoạ bằng code — Chi tiết
@@ -12,7 +16,7 @@ source_count: 5
 
 ## Tổng hợp đầy đủ
 
-Năm tin cho thấy LLM bắt đầu làm được việc ở tầng mã máy, phần cứng và đồ hoạ bằng code.
+Năm tin cho thấy LLM bắt đầu làm được việc ở tầng [[Radar — Năng lực mới của LLM — mã máy, code golf, FPGA, minh hoạ bằng code|mã máy]], phần cứng và đồ hoạ bằng code.
 
 - Simon Willison: LLM tiên phong ra nửa cuối 2026 vẽ minh hoạ bằng code hữu ích hơn ảnh từ các mô hình sinh ảnh chuyên dụng. [[2026-12-02_radar_Code-driven_AI_illustrations_a|nguồn]]
 - Port firmware Rockbox lên máy MP3 'YP3' giá 9 USD không có tài liệu (AliExpress) nhờ LLM. [[2026-11-26_radar_Porting_Rockbox_to_an_undocume|nguồn]]

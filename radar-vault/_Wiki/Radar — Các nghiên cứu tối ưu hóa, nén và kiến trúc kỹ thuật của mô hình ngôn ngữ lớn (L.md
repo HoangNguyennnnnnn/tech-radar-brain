@@ -22,7 +22,7 @@ updated: '2026-07-19'
 - LACE-SVD đề xuất giải pháp nén LLM bằng phân rã giá trị suy rộng (SVD) có khả năng sửa lỗi tích lũy trên dòng dư (residual stream).
 - Nghiên cứu "Rethinking Neural Nonlinearity as Gating" chứng minh tính phi tuyến tính của mạng thần kinh có thể được thay thế hoàn toàn bằng cơ chế cổng ngưỡng (Threshold Gating).
 - Nghiên cứu chỉ ra cơ chế hoạt động của "Induction Heads" thực chất là sự nội suy các N-Grams tương tự như các phương pháp làm mượt thống kê cổ điển.
-- Đề xuất thuật toán IsoLoCo cải tiến hiệu năng của phương pháp học phân tán truyền thông hiệu quả DiLoCo thông qua kỹ thuật gộp mô hình (model merging).
+- Đề xuất thuật toán IsoLoCo cải tiến hiệu năng của phương pháp học phân tán truyền thông hiệu quả DiLoCo thông qua kỹ thuật gộp mô hình ([[Radar — Gộp mô hình và fine-tune tiết kiệm tham số|model merging]]).
 
 ## Chi tiết
 

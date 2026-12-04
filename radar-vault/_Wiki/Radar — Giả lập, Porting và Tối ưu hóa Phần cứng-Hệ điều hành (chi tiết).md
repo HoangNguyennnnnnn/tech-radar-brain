@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-10-11'
+updated: '2026-12-04'
 status: draft
 source_count: 6
 ---
@@ -29,4 +29,5 @@ Khả năng tương thích ngược và tối ưu hóa phần cứng cũ đang n
 - [[2026-10-04_radar_touchHLEtouchHLE|touchHLE/touchHLE]] · [link](https://github.com/touchHLE/touchHLE)
 
 ## Liên quan
+- [[Radar — 5. Hệ thống macOS & Quyền riêng tư]]
 - [[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính]]

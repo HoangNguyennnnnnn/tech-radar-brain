@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-04
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.03124
+published: "Thu, 03 Dec 2026 00:00:00 -0500"
+---
+
+# ChartAlign: Decoder-Free Visual Adaptation for Pictorial Chart Understanding in Large MLLMs
+
+> Nguồn: https://arxiv.org/abs/2612.03124 · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+
+arXiv:2612.03124v1 Announce Type: new 
+Abstract: Despite significant advances in Multimodal Large Language Models (MLLMs) for standard chart understanding, existing models experience substantial performance degradation when presented with semantically equivalent variants of the standard chart, such as standard charts without numerical data labels or pictorial charts with complex visual elements. This suggests that existing MLLMs rely heavily on textual cues and standard shapes, motivating adaptation of their visual representations. To address this issue, we first introduce ChartPairs, a novel dataset consisting of pairs of standard charts and their visually diverse yet semantically equivalent variants. Leveraging this dataset, we propose ChartAlign, a lightweight instance-level alignment method that adapts the vision tower and projector without loading or fine-tuning the LLM backbone. Unlike QA-supervised fine-tuning, ChartAlign requires only paired images. It aligns spatial features between equivalent standard and pictorial charts, using the frozen original model as a reference for feature retention. Across eight MLLMs, ChartAlign improves pictorial chart QA accuracy by 9.3-22.7 percentage points while largely preserving standard-chart performance. The gains also extend to real-world pictorial charts and chart-to-table extraction. On Qwen3.5-9B, ChartAlign outperforms QA-supervised fine-tuning on unlabeled WildPictorials while reducing GPU-hours by a factor of 11.9.

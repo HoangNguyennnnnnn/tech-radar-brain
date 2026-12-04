@@ -1,5 +1,6 @@
 ---
-aliases: ["định vị không gian"]
+aliases:
+- định vị không gian
 source_count: 10
 status: archived
 tags:
@@ -18,7 +19,7 @@ updated: '2026-07-14'
 ## Điểm chính
 
 - Evita giới thiệu kiến trúc mạng xương sống (backbone) thống nhất đầu tiên cho việc phân tích kết hợp khung hình RGB và luồng sự kiện [[Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng|bất đồng bộ]] (RGB-Event parsing).
-- Khung AnythingReality hỗ trợ tái tạo [[Gaussian Splatting]] 3D trực tuyến và định vị SLAM thời gian thực trong môi trường VR bằng giọng nói.
+- Khung AnythingReality hỗ trợ tái tạo [[Gaussian Splatting]] 3D trực tuyến và định vị [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera|SLAM]] thời gian thực trong môi trường VR bằng giọng nói.
 - StereoSplat+ cho phép tái tạo cảnh 3D Gaussian Splatting chất lượng cao chỉ từ một cặp ảnh stereo duy nhất nhờ sự hỗ trợ của mô hình khuếch tán (diffusion).
 - Nghiên cứu về tính cục bộ (locality) trong suy luận thị giác chứng minh các chính sách thị giác tuần hoàn dựa trên nhận thức cục bộ giúp mô hình tổng quát hóa tốt hơn theo chiều dài và độ phức tạp của tác vụ.
 - REBASE đề xuất phương pháp loại bỏ không gian con nền tham chiếu để cải thiện độ chính xác của phân vùng ảnh theo ngữ cảnh không cần huấn luyện (In-Context Segmentation).

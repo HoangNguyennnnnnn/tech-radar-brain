@@ -1,10 +1,22 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["riêng tư", "unlearning", "mã hoá đồng cấu", "riêng tư vi phân", "rò rỉ dữ liệu", "Teacher Replay", "federated learning", "ẩn danh khuôn mặt"]
-updated: 2026-12-04
-status: draft
+aliases:
+- riêng tư
+- unlearning
+- mã hoá đồng cấu
+- riêng tư vi phân
+- rò rỉ dữ liệu
+- Teacher Replay
+- federated learning
+- ẩn danh khuôn mặt
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá
@@ -14,7 +26,7 @@ source_count: 11
 ## Điểm chính
 
 - Rò rỉ qua agent: agent deep research vừa đọc tài liệu nội bộ vừa truy vấn web có thể làm lộ thông tin nhạy cảm qua truy vấn, hiệu ứng ghép mảnh làm rủi ro tăng (MosaicLeaks) [[2026-11-21_radar_MosaicLeaks_Privacy_Risks_in_Q|nguồn]].
-- Kiểm toán việc quên: điểm suy luận thành viên ~0,5 chỉ có nghĩa nếu tập so sánh đúng [[2026-11-27_radar_Deletion_You_Can_Check_Auditin|nguồn]]; unlearning ở mô hình ngôn ngữ khuếch tán [[2026-11-24_radar_Auditing_Post-Training_Unlearn|nguồn]]; quên theo lớp trong học liên kết chia tách [[2026-11-21_radar_SplitReAlign_Partition-Aware_R|nguồn]]; ghi nhớ thông tin xuất hiện nhiều lần khi fine-tune [[2026-11-27_radar_Frequency-Conditioned_Privacy_|nguồn]].
+- Kiểm toán việc quên: điểm suy luận thành viên ~0,5 chỉ có nghĩa nếu tập so sánh đúng [[2026-11-27_radar_Deletion_You_Can_Check_Auditin|nguồn]]; unlearning ở mô hình ngôn ngữ khuếch tán [[2026-11-24_radar_Auditing_Post-Training_Unlearn|nguồn]]; [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|quên]] theo lớp trong học liên kết chia tách [[2026-11-21_radar_SplitReAlign_Partition-Aware_R|nguồn]]; ghi nhớ thông tin xuất hiện nhiều lần khi fine-tune [[2026-11-27_radar_Frequency-Conditioned_Privacy_|nguồn]].
 - Kỹ thuật bảo vệ: Bel chạy Llama 3.1 8B trên dữ liệu mã hoá đồng cấu ở 1,7 token/giây (bản thử nghiệm) [[2026-12-01_radar_Homomorphic_encrypted_Llama_31|nguồn]]; in-context learning dạng bảng có riêng tư vi phân [[2026-11-21_radar_PriTabICL_Differentially_Priva|nguồn]]; tối ưu chính sách riêng tư vi phân [[2026-11-27_radar_Differentially_Private_Policy_|nguồn]].
 - Người đóng góp prompt khó kiểm tra mô hình chưng cất có dùng prompt của mình không: các cách kiểm tra chỉ dựa vào prompt gần như ngang đoán mò; Teacher Replay đề xuất cách kiểm toán kiểm chứng được [[2026-12-03_radar_Teacher_Replay_Effective_and_V|nguồn]].
 - Cá nhân hoá LLM kiểu liên kết không gom dữ liệu [[2026-12-03_radar_Federated_LLM_Personalization_|nguồn]]; bộ công cụ thu dữ liệu hoạt động người có làm mờ khuôn mặt (Track-It) [[2026-12-03_radar_Track-It_An_Open-Source_Toolki|nguồn]].

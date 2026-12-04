@@ -26,10 +26,10 @@ Dưới đây là bản ghi chú đã được cập nhật, tích hợp đầy 
     * **Kiro Crew** và **OpenBot** tập trung vào việc tạo ra không gian làm việc bền bỉ, nơi các agent có thể duy trì ngữ cảnh và cộng tác lâu dài.
 * **Điều phối luồng công việc và ủy quyền tác vụ:**
     * **CrewAI:** Nổi bật với khả năng điều phối các nhóm Agent thực hiện các tác vụ phức tạp thông qua các luồng công việc (flows) được lập trình sẵn.
-    * **Ủy quyền phân cấp:** Các công cụ như **CLI Agent Orchestrator (CAO)** và **pi-subagents** cho phép Agent chính (supervisor) ủy quyền công việc cho các Agent con (subagents) để thực hiện các tác vụ song song hoặc tuần tự.
+    * **Ủy quyền phân cấp:** Các công cụ như **CLI Agent Orchestrator (CAO)** và **[[Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent|pi-subagents]]** cho phép Agent chính (supervisor) ủy quyền công việc cho các Agent con (subagents) để thực hiện các tác vụ song song hoặc tuần tự.
 * **Hạ tầng kết nối và chuẩn hóa giao thức:**
     * Các công cụ như **CLI Agent Orchestrator (CAO)** và **HarnessRouter** đóng vai trò là lớp hạ tầng trung gian, giúp kết nối nhiều loại CLI agent khác nhau (Claude Code, Codex, Kimi, Hermes, v.v.) vào một quy trình thống nhất thông qua các giao thức mở.
-    * **HarnessRouter** đánh dấu nỗ lực chuẩn hóa giao thức (*Unified Harness Protocol*), giúp các nhà phát triển xây dựng sản phẩm trên nền tảng nhiều agent (multi-agent) mà không cần tự xử lý các kỹ thuật hạ tầng phức tạp.
+    * **HarnessRouter** đánh dấu nỗ lực chuẩn hóa giao thức (*Unified [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|Harness]] Protocol*), giúp các nhà phát triển xây dựng sản phẩm trên nền tảng nhiều agent (multi-agent) mà không cần tự xử lý các kỹ thuật hạ tầng phức tạp.
 * **Khả năng tự vận hành và tính "persistent" (bền bỉ):**
     * Các dự án giúp AI có khả năng tự quản lý tác vụ, ghi nhớ ngữ cảnh và phối hợp với nhau mà không cần sự can thiệp liên tục của con người.
     * Nhấn mạnh vào tính "persistent" (bền bỉ) — các Agent không chỉ hoạt động giới hạn trong một phiên chat ngắn hạn mà sở hữu bộ nhớ, lưu trữ lịch sử công việc và có khả năng tự cải thiện qua thời gian.

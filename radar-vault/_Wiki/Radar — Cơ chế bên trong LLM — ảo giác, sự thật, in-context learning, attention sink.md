@@ -1,10 +1,21 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["diễn giải cơ chế", "ảo giác", "in-context learning", "attention sink", "biểu diễn Platonic", "UnCommit", "sửa niềm tin"]
-updated: 2026-12-04
-status: draft
+aliases:
+- diễn giải cơ chế
+- ảo giác
+- in-context learning
+- attention sink
+- biểu diễn Platonic
+- UnCommit
+- sửa niềm tin
 source_count: 12
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # Cơ chế bên trong LLM — ảo giác, sự thật, in-context learning, attention sink
@@ -14,7 +25,7 @@ source_count: 12
 ## Điểm chính
 
 - Sáng tạo và ảo giác dùng chung cơ chế — chứng minh bằng can thiệp nội bộ, không chỉ tương quan [[2026-12-01_radar_Creativity_and_Hallucinations_|nguồn]].
-- Cách mô hình lưu và dùng tri thức: truy hồi sự thật theo hình học thay cho 'bộ nhớ liên kết' [[2026-11-21_radar_Geometric_Factual_Recall_in_Tr|nguồn]]; toán tử tác vụ giải thích in-context learning [[2026-11-21_radar_Capturing_In-Context_Learning_|nguồn]]; bản đồ hiệp phương sai token cho tác vụ lựa chọn [[2026-11-24_radar_How_Language_Models_Compress_a|nguồn]].
+- Cách mô hình lưu và dùng tri thức: truy hồi sự thật theo hình học thay cho 'bộ nhớ liên kết' [[2026-11-21_radar_Geometric_Factual_Recall_in_Tr|nguồn]]; toán tử tác vụ giải thích [[Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt|in-context learning]] [[2026-11-21_radar_Capturing_In-Context_Learning_|nguồn]]; bản đồ hiệp phương sai token cho tác vụ lựa chọn [[2026-11-24_radar_How_Language_Models_Compress_a|nguồn]].
 - Cấu trúc biểu diễn: ngôn ngữ và thị giác thống nhất tới một phép quay trong không gian Jacobian [[2026-11-27_radar_The_Platonic_Representation_Hy|nguồn]]; trục toạ độ 'bán chính tắc' [[2026-11-24_radar_Partially_canonical_axes_in_la|nguồn]]; 'cột sống chức năng' mỗi lớp [[2026-11-27_radar_Compressible_Representations_F|nguồn]]; vector khái niệm chỉ phản ánh phần đối xứng [[2026-12-01_radar_Concept_vectors_reflect_only_t|nguồn]].
 - Attention sink ở token BOS [[2026-11-21_radar_BOS_Summary_The_First_Token_Ma|nguồn]]; động lực suy luận dạng cấu trúc [[2026-11-21_radar_Modeling_LLM_Reasoning_Dynamic|nguồn]].
 - Gỡ thói 'cam kết quá mức' để giảm ảo giác (UnCommit) [[2026-12-03_radar_UnCommit_Unlearning_Overcommit|nguồn]]; ở mô hình 8B, lan truyền bằng chứng và đọc ra kết luận bị tách rời khi sửa niềm tin, một token có thể lật phán quyết [[2026-12-03_radar_One_Token_Flips_the_Verdict_Hy|nguồn]].

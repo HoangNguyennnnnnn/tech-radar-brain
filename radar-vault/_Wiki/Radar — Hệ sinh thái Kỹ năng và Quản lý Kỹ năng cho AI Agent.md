@@ -31,7 +31,7 @@ updated: 2026-12-03
 - Công cụ quản lý kỹ năng tập trung [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|Skills Manager]] hỗ trợ đồng bộ và kích hoạt nhanh các gói kỹ năng trên hơn 50 công cụ lập trình.
 - Các bộ kỹ năng đa dạng từ thiết kế slide (open-slide, garden-skills), tối ưu hóa SEO (claude-seo), vẽ sơ đồ kiến trúc (archify), đến tối giản hóa mã nguồn (ponytail).
 - Xu hướng đóng gói kỹ năng thành các plugin mã nguồn mở giúp lập trình viên AI thực hiện các tác vụ phức tạp chỉ bằng câu lệnh tự nhiên.
-- Xu hướng đóng gói tri thức chuyên ngành thành các "Skill bundle" (định dạng Markdown/SKILL.md) cho [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI coding agent]] (Claude Code, Cursor, Codex).
+- Xu hướng đóng gói tri thức chuyên ngành thành các "Skill bundle" (định dạng [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]]/SKILL.md) cho [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI coding agent]] (Claude Code, Cursor, Codex).
 - Mở rộng năng lực agent sang các mảng: An ninh mạng, Thiết kế đồ họa/UI, Game dev, Phát triển app Expo/React Native, và Tạo nội dung đa phương tiện.
 - Cung cấp hàng trăm quy trình chuẩn hóa, lệnh slash và liên kết MCP (Model Context Protocol).
 - ScrapeCreators phát hành bộ kỹ năng nghiên cứu mạng xã hội cho agent trên TikTok, YouTube, Reddit, X, LinkedIn.
@@ -42,7 +42,7 @@ updated: 2026-12-03
 - Xu hướng chuyển dịch từ chatbot đơn lẻ sang mô hình "đội ngũ" (multi-agent) với phân cấp quản lý (như Claude Code Game Studios).
 - Các công cụ quản lý workspace ([[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống|Kiro Crew]], OpenBot, herdr) tập trung vào tính bền bỉ, khả năng cộng tác giữa các agent và lưu trữ bộ nhớ dùng chung.
 - Các dự án tập trung vào việc "chống AI slop" (thiết kế/nội dung trông giống máy làm) thông qua các bộ lọc kiểm soát chất lượng (Hallmark, Huashu Design).
-- Xu hướng chuyển dịch từ prompt đơn lẻ sang "Agent Harness" (khung vận hành) để tối ưu hóa khả năng tự chủ của LLM.
+- Xu hướng chuyển dịch từ prompt đơn lẻ sang "[[Radar — Harness và công cụ quanh coding agent (Show HN, Hugging Face)|Agent Harness]]" (khung vận hành) để tối ưu hóa khả năng tự chủ của LLM.
 - Ra mắt các công cụ quản lý kỹ năng tiêu chuẩn hóa như `skills` CLI của Vercel và kho lưu trữ `skill` tự động cập nhật.
 - Giải pháp quản lý agent cấp doanh nghiệp xuất hiện với `teamai-cli` của Tencent, giúp đồng bộ hóa kỹ năng và quy tắc cho toàn đội ngũ.
 - Tích hợp bộ nhớ dài hạn (durable [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|memory]]) xuyên suốt các phiên làm việc thông qua `funes` ([[Hugging Face]]).
@@ -58,7 +58,7 @@ updated: 2026-12-03
 - [[Radar — Công cụ sáng tạo nội dung & Đồ họa AI|Higgsfield AI]] cung cấp kỹ năng cho Agent phục vụ tạo hình ảnh, video 3D và hệ thống nhận diện thương hiệu.
 - Định dạng chuẩn "Agent Skills" mở rộng năng lực xử lý cho các agent phổ biến như Claude Code, Cursor, Codex, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI.
 - ScrapeCreators phát hành bộ kỹ năng nghiên cứu dữ liệu truyền thông xã hội toàn diện trên TikTok, Instagram, YouTube, Reddit, X.
-- Supabase cung cấp bộ kỹ năng mã nguồn mở hỗ trợ thao tác Database, Auth, Edge Functions và Postgres best practices.
+- Supabase cung cấp bộ kỹ năng mã nguồn mở hỗ trợ thao tác Database, Auth, Edge Functions và [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] best practices.
 - [[Radar — Mở rộng Hệ sinh thái & Skill cho Agent Lập trình|SwiftUI Agent Skill]] hướng dẫn agent tạo giao diện SwiftUI chuẩn hóa, sửa các lỗi lập trình phổ biến của LLM.
 - [[Radar — Mở rộng Hệ sinh thái & Skill cho Agent Lập trình|video-shotcraft]] biến AI agent thành studio dựng video promo sản phẩm cinematic dựa trên Remotion.
 

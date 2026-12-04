@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 12
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # LLM cho tác vụ kỹ nghệ phần mềm — PLC công nghiệp, refactor, di chuyển API — Chi tiết
@@ -15,11 +19,11 @@ source_count: 12
 10 bài arXiv về LLM cho các tác vụ kỹ nghệ phần mềm cụ thể.
 
 - RepoEviAgent: tổng hợp quy mô lớn tác vụ hỏi đáp mức repository có bằng chứng, để huấn luyện và đánh giá agent kỹ thuật phần mềm. [[2026-11-27_radar_RepoEviAgent_Scalable_Synthesi|nguồn]]
-- 'Đúng package, sai bộ điều khiển': kiểm toán tĩnh lệch nhà cung cấp–giao thức trong code PLC công nghiệp do LLM sinh — package có thật nhưng không hợp thiết bị đích. [[2026-11-27_radar_Real_Package_Wrong_Controller_|nguồn]]
+- 'Đúng package, sai bộ điều khiển': kiểm toán tĩnh lệch nhà cung cấp–giao thức trong code [[Radar — LLM cho tác vụ kỹ nghệ phần mềm — PLC công nghiệp, refactor, di chuyển API|PLC]] công nghiệp do LLM sinh — package có thật nhưng không hợp thiết bị đích. [[2026-11-27_radar_Real_Package_Wrong_Controller_|nguồn]]
 - Refactor mức phương thức cho code Rust bằng nhiều agent phối hợp, kiểm tra lại bằng chẩn đoán của compiler và test. [[2026-11-27_radar_Multi-Agent_Coordinated_Method|nguồn]]
 - GhostAPI-V: đánh giá chẩn đoán đã được người kiểm cho việc sửa lỗi khi di chuyển API nội bộ (nghĩa vụ biểu diễn bằng hợp đồng theo thời gian). [[2026-11-27_radar_GhostAPI-V_Evaluating_Audited_|nguồn]]
 - DRAFT: dùng LLM soạn hồ sơ quyết định kiến trúc (ADR) — ADR hữu ích nhưng ít được dùng vì tốn công viết tay. [[2026-11-27_radar_DRAFT-ing_Architectural_Design|nguồn]]
-- Đặc trưng hoá xuyên tầng và chẩn đoán có AI hỗ trợ về hiệu năng khi chuyển code C sang Rust (kiểm tra an toàn lúc chạy, tối ưu compiler, vi kiến trúc). [[2026-11-27_radar_Cross-Layer_Characterization_a|nguồn]]
+- Đặc trưng hoá xuyên tầng và chẩn đoán có AI hỗ trợ về hiệu năng khi chuyển code C sang Rust (kiểm tra an toàn lúc chạy, tối ưu [[Radar — Ngôn ngữ Lập trình và Biên dịch|compiler]], vi kiến trúc). [[2026-11-27_radar_Cross-Layer_Characterization_a|nguồn]]
 - Xây mô hình chỉnh sửa code inline hợp nhất cho GitHub Copilot — dự đoán lần sửa tiếp theo của lập trình viên, có thể ở con trỏ, dòng gần đó hay chỗ xa hơn. [[2026-11-27_radar_Building_a_Unified_Inline_Code|nguồn]]
 - Trace2ST: khôi phục mã Structured Text của PLC từ log vào/ra bằng LLM sinh rồi kiểm chứng — nhiều PLC vận hành nhà máy điện, nhà máy quy trình đang chạy chương trình đã mất mã nguồn. [[2026-11-21_radar_Trace2ST_Recovering_PLC_Struct|nguồn]]
 - Bản thể học (ontology) về bảo trì phần mềm, thống nhất khái niệm và thuật ngữ cho giai đoạn dài và tốn kém nhất của vòng đời phần mềm. [[2026-11-21_radar_Ontology_of_Software_Maintenan|nguồn]]

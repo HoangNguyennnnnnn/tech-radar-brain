@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - LLM Gateway
 - RTK
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-11-29'
 ---
 
@@ -27,7 +27,7 @@ updated: '2026-11-29'
 - OmniRoute (bài 43) và [[Radar — Tối ưu hóa & Nén dữ liệu cho LLM|LLM Gateway]] (bài 8) cung cấp giải pháp hợp nhất hàng trăm nhà cung cấp LLM vào một endpoint duy nhất, hỗ trợ tự động chuyển đổi dự phòng (fallback) và theo dõi chi phí.
 - SkyPilot (bài 39) ra mắt tính năng Sandboxes cho phép chạy mã độc hại do LLM tạo ra một cách an toàn trên cụm Kubernetes hiện có.
 - Outlines (bài 41) đảm bảo đầu ra của LLM luôn tuân thủ cấu trúc định sẵn (JSON, XML, Regex) ngay trong quá trình tạo, thay vì sửa lỗi sau khi tạo.
-- Danh sách Free LLM API Resources (bài 31) tổng hợp các nguồn cung cấp tài nguyên API LLM miễn phí hợp pháp từ các ông lớn công nghệ.
+- Danh sách Free [[Radar — Kiểm toán độc lập cơ chế truy vấn web trên API của các LLM lớn|LLM API]] Resources (bài 31) tổng hợp các nguồn cung cấp tài nguyên API LLM miễn phí hợp pháp từ các ông lớn công nghệ.
 
 ## Chi tiết
 

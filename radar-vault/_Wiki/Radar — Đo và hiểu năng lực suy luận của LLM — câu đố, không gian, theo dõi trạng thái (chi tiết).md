@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái — Chi tiết
@@ -16,7 +20,7 @@ source_count: 15
 
 - Suy luận tương tự chuỗi chữ cái trên bảng chữ cái xáo trộn: so sánh 5 mô hình tiên phong qua 6 kiểu biến đổi. [[2026-12-01_radar_Alphabet-Sequence_Analogical_R|nguồn]]
 - 'Tưởng tượng hình học không cần ảnh': phương pháp mới cho LLM hiểu không gian liên tục thay vì phải đoán hình học bằng lời. [[2026-11-28_radar_The_Missing_Root_Geometric_Ima|nguồn]]
-- Puzzling-Bench: 23.777 câu đố do người viết (Puzzling Stack Exchange 2014–2026) có đáp án được cộng đồng xác minh, một phần ba kèm hình ảnh. [[2026-11-28_radar_Puzzling-Bench_Evaluating_Lang|nguồn]]
+- [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|Puzzling-Bench]]: 23.777 câu đố do người viết (Puzzling Stack Exchange 2014–2026) có đáp án được cộng đồng xác minh, một phần ba kèm hình ảnh. [[2026-11-28_radar_Puzzling-Bench_Evaluating_Lang|nguồn]]
 - Chấm điểm có ràng buộc lúc chạy để chọn ứng viên của LLM/VLM — câu trả lời có thể trôi chảy nhưng không an toàn, hợp lý về toán nhưng bất khả thi về vật lý. [[2026-11-28_radar_Constraint-Aware_Test-Time_Sco|nguồn]]
 - LimoBench: LLM 'khôn đường phố' tới đâu — năng lực địa không gian cho hỏi đáp bản đồ và dịch vụ vị trí. [[2026-11-27_radar_LimoBench_How_Street_Smart_Are|nguồn]]
 - 'Tải nhận thức ngoại lai' trong LLM: giống con người, riêng cách trình bày thông tin đã đủ làm đổi hiệu năng giải bài. [[2026-11-27_radar_Extraneous_Cognitive_Load_in_L|nguồn]]

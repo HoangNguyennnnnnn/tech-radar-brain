@@ -28,7 +28,7 @@ updated: '2026-10-19'
 - Dyad và SuperDesign hỗ trợ thiết kế UI/UX và dựng ứng dụng AI trực tiếp trên máy tính hoặc ngay trong môi trường IDE.
 - MaxKB cung cấp nền tảng doanh nghiệp mã nguồn mở tích hợp RAG pipeline, workflow phức tạp và công cụ MCP.
 - Open Intelligent UI (CopilotKit) biến các câu trả lời chat thành các thành phần giao diện UI tương tác 3D, so sánh và công cụ tính toán.
-- nao ra mắt framework analytics agent cho phép đội ngũ dữ liệu dựng giao diện trò chuyện phân tích dữ liệu doanh nghiệp.
+- nao ra mắt framework [[Radar — Nền Tảng AI Doanh Nghiệp & Giao Diện Tương Tác Sinh Tạo|analytics agent]] cho phép đội ngũ dữ liệu dựng giao diện trò chuyện phân tích dữ liệu doanh nghiệp.
 - [[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP|MCP for Blender]] cho phép điều khiển phần mềm thiết kế 3D [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent|Blender]] thông qua bất kỳ mô hình LLM nào.
 - OpenClaude cung cấp giao diện CLI/[[Radar — Công cụ phân tích và Thuật ngữ AI Coding|VS Code]] nhất quán để chạy agent trên cả Cloud API và Local LLM.
 

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Sinh video, chuyển động và nội dung 3D — Chi tiết
@@ -12,12 +16,12 @@ source_count: 11
 
 ## Tổng hợp đầy đủ
 
-Một tin và 9 bài arXiv về sinh video, chuyển động và nội dung 3D.
+Một tin và 9 bài arXiv về [[Radar — Sinh video, chuyển động và nội dung 3D|sinh video]], chuyển động và nội dung 3D.
 
 - PoVi: benchmark và khung agentic sinh video từ thơ, có tri thức văn hoá–lịch sử và hiểu ẩn dụ. [[2026-11-28_radar_PoVi_Agentic_Poetry-to-Video_G|nguồn]]
 - NeurCo (Neural Rendering Compiler): biến mô hình sinh video thành renderer lập trình được, với giao diện điều khiển dự đoán được như HTML/CSS hay Blender. [[2026-11-28_radar_Neural_Rendering_Compiler_Gene|nguồn]]
 - LLMVC: nén video sinh tạo có LLM dẫn đường, tách ngữ nghĩa cấp cao khỏi chi tiết hình ảnh dày. [[2026-11-27_radar_LLMVC_Large_Language_Model-Gui|nguồn]]
-- JetDiffusion: đẩy tốc độ sinh video bằng sparse attention lượng tử NVFP4 huấn luyện được (VSQA) cùng kernel suy luận riêng. [[2026-11-27_radar_JetDiffusion_Pushing_the_Speed|nguồn]]
+- JetDiffusion: đẩy tốc độ sinh video bằng [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention|sparse attention]] lượng tử NVFP4 huấn luyện được (VSQA) cùng kernel suy luận riêng. [[2026-11-27_radar_JetDiffusion_Pushing_the_Speed|nguồn]]
 - OMINI: thao tác vật thể 3D nhất quán từ một ảnh tĩnh (chỉnh hình học tới hoạt hình) bằng texturing sinh và chiếu sáng thích ứng. [[2026-11-21_radar_OMINI_Towards_Consistent_3D_Ob|nguồn]]
 - MotionGrounder: chuyển chuyển động của nhiều vật thể có định vị bằng diffusion transformer để sinh video có điều khiển. [[2026-11-21_radar_MotionGrounder_Grounded_Multi-|nguồn]]
 - Make-It-Poseable: mô hình tạo dáng tiềm ẩn feed-forward cho nhân vật 3D, tránh lỗi trọng số skinning và topology mesh cố định. [[2026-11-21_radar_Make-It-Poseable_Feed-forward_|nguồn]]

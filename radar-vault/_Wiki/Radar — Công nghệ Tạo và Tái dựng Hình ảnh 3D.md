@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Công nghệ Tạo
 - Tái dựng Hình ảnh 3D
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-07-11'
+updated: '2026-12-04'
 ---
 
 # Công nghệ Tạo và Tái dựng Hình ảnh 3D
@@ -33,6 +33,7 @@ updated: '2026-07-11'
 - [[2026-06-24_radar_Deep_Learning_Approaches_for_3|Deep Learning Approaches for 3D Medical Scene Completion: From Geometric Modeling to Generative Paradigms]] · [link](https://arxiv.org/abs/2606.24180) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Vision 3D, Hình học & Tái tạo Hình ảnh]]
 - [[Radar — AI đa phương tiện (Multimodal), xử lý hình ảnh, video và đồ họa 3D-4D]]
 - [[Radar — Công nghệ Tái tạo 3D-4D, Đồ họa Máy tính và Thị giác Máy tính]]
 - [[Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần]]

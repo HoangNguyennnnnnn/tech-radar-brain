@@ -1,0 +1,26 @@
+---
+source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-04
+---
+
+# Nhận dạng tiếng nói rối âm trên CPU và dự báo ô nhiễm không khí PM2.5 — Chi tiết
+
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Nhận dạng tiếng nói rối âm trên CPU và dự báo ô nhiễm không khí PM2.5]] · 2 nguồn · 🗓 2026-12-04
+
+## Tổng hợp đầy đủ
+
+- **[[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói|ASR]] cho tiếng nói rối âm (Bài 6):** Xử lý bài toán nhận dạng giọng nói bị rối loạn phát âm dưới giới hạn độ trễ CPU khắt khe. Hệ thống fine-tune [[Radar — Nhận dạng tiếng nói rối âm trên CPU và dự báo ô nhiễm không khí PM2.5|Zipformer]] 66.1M tham số với dữ liệu tổng hợp từ Qwen/Kokoro TTS, đạt độ trễ token đầu tiên 1.38 giây và độ trễ token cuối 117 ms.
+- **Dự báo ô nhiễm MULTIAIR (Bài 17):** Giải quyết 3 thách thức trong dự báo PM2.5: phân bố trạm đo không đều, dữ liệu ô nhiễm cực đoan bị mất cân bằng và độ khó tăng theo thời gian dự báo. MULTIAIR áp dụng chuẩn hóa học được (learnable normalization) và học theo giáo trình (curriculum learning) kết hợp ảnh vệ tinh để đưa ra dự báo chính xác.
+
+---
+
+## Nguồn (2)
+- [[2026-12-04_radar_Beyond_Recognition_Accuracy_Ef|Beyond Recognition Accuracy: Efficient CPU Streaming ASR for Dysarthric Speech]] · [link](https://arxiv.org/abs/2612.03556) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-04_radar_Air_Pollution_Nowcasting_via_M|Air Pollution Nowcasting via Multimodal Learning with Temporal and Visual Data]] · [link](https://arxiv.org/abs/2612.03109) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

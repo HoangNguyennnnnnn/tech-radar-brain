@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Mô hình tiên phong viết lại trọng số (weight-space programming) và sửa tri thức — Chi tiết
@@ -18,7 +22,7 @@ source_count: 8
 - Temporal Weight Surgery: LLM đa dụng đọc trọng số và kích hoạt để sửa lỗi gán thời điểm của mô hình video–ngôn ngữ (tìm đúng khoảnh khắc nhưng ghi sai thời gian). [[2026-11-27_radar_Temporal_Weight_Surgery_Repair|nguồn]]
 - 'Scalpel and Brush': một agent LLM tự cắt tỉa và chỉnh trọng số có mục tiêu cho mô hình ngôn ngữ nhỏ — tách phần đóng góp của agent so với chỉnh ngẫu nhiên cùng dạng. [[2026-11-27_radar_Scalpel_and_Brush_Pruning_and_|nguồn]]
 - Xét lại 'locate-then-edit' tuần tự: tính tối ưu và độ ổn định khi cập nhật tri thức liên tục cho LLM. [[2026-11-27_radar_Rethinking_Sequential_Locate-T|nguồn]]
-- Fine-tune không cần gradient? LLM viết bộ phân loại dạng đóng đọc encoder đóng băng qua prompt kiểu cloze (weight-space programming). [[2026-11-27_radar_Fine-Tuning_Without_Gradients_|nguồn]]
+- [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|Fine-tune]] không cần gradient? LLM viết bộ phân loại dạng đóng đọc encoder đóng băng qua prompt kiểu cloze (weight-space programming). [[2026-11-27_radar_Fine-Tuning_Without_Gradients_|nguồn]]
 - Weight-space programming viết ra được in-context learning và sánh ngang fine-tune: mô hình tiên phong đọc, viết lại trọng số mạng khác không cần gradient descent. [[2026-11-24_radar_Weight-Space_Programming_Write|nguồn]]
 - 'Language Models Can Rewrite Their Own Weights' (16/11/2026): mô hình ngôn ngữ tự viết lại được trọng số của chính mình. [[2026-11-21_radar_Language_Models_Can_Rewrite_Th|nguồn]]
 - Keel: mô hình tiên phong 'dạy' VLM bằng cách viết lại trọng số — sửa lỗi VLM suy luận nhỏ (Qwen3.5) hay lặp vô tận ở chế độ thinking tới hết giới hạn token. [[2026-11-21_radar_Keel_A_Frontier_Model_Teaches_|nguồn]]

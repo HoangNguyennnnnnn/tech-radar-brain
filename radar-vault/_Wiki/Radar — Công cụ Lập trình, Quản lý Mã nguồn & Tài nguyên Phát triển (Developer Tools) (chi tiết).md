@@ -20,7 +20,7 @@ updated: '2026-09-17'
   - `ast-grep` là công cụ CLI viết bằng Rust cho phép tìm kiếm cấu trúc mã nguồn bằng cách khớp các nút AST thay vì văn bản thuần túy, hỗ trợ viết pattern bằng mã thông thường và sử dụng ký tự đại diện (wildcard) dạng `$MATCH`.
   - `herdr-reviewr` là một bảng review code và xem file tích hợp cho công cụ `herdr`. Khi agent viết mã, người dùng có thể xem diff, bình luận trực tiếp trên từng dòng và gửi phản hồi lại cho agent ngay trong terminal.
 - **Hạ tầng giao diện & Workspace**:
-  - `navop` là không gian làm việc đa năng (all-in-one) cho cơ sở dữ liệu (MySQL, PostgreSQL, SQLite, DuckDB, v.v.), SSH, SFTP, terminal và AI agent, được xây dựng bằng Rust và GPUI với khả năng tăng tốc phần cứng bằng GPU (không dùng WebView).
+  - `navop` là không gian làm việc đa năng (all-in-one) cho cơ sở dữ liệu (MySQL, PostgreSQL, SQLite, [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|DuckDB]], v.v.), SSH, SFTP, terminal và AI agent, được xây dựng bằng Rust và GPUI với khả năng tăng tốc phần cứng bằng GPU (không dùng WebView).
   - `gpuix` cung cấp các React bindings cho GPUI của Zed, cho phép xây dựng ứng dụng desktop native hiệu năng cao, kết xuất trực tiếp qua Metal, DirectX hoặc Vulkan bằng React và TypeScript mà không cần Electron.
 - **Bảo mật thực thi mã**: Microsoft giới thiệu `mxc` (eXecution Container), một hệ thống sandbox giúp chạy mã không đáng tin cậy (như code do LLM tạo ra hoặc plugin) trên Windows, Linux và macOS với nhiều backend chứa (OS-native process sandboxes, MicroVM, Hyperlight, v.v.).
 - **Tài nguyên & Thư viện**:

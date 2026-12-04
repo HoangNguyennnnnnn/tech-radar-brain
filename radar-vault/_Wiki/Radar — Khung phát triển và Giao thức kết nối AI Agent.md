@@ -27,7 +27,7 @@ updated: '2026-08-25'
 - Giao thức Model Context Protocol (MCP) phát triển mạnh với kho máy chủ tham chiếu (`modelcontextprotocol/servers`) do nhóm điều hành MCP duy trì.
 - [[Radar — Hệ thống bộ nhớ & Cơ sở dữ liệu vector cho AI Agent|RuVector]] cung cấp giải pháp lưu trữ bộ nhớ vector GNN tự học, hiệu năng cao bằng Rust cho [[AI Agent]] mà không cần API key hay máy chủ DB.
 - [[Radar — Khung phát triển (Framework) & Nền tảng triển khai AI Agent|OpenSRE]] ra mắt phiên bản v0.1 Alpha, cung cấp khung làm việc nguồn mở cho AI SRE Agent để giải quyết các sự cố vận hành hệ thống.
-- LangChain phát triển Open Deep Research, một agent nghiên cứu chuyên sâu nguồn mở đạt thứ hạng cao trên bảng xếp hạng [[Radar — Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI|Deep Research]] Bench.
+- LangChain phát triển Open Deep Research, một [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị|agent nghiên cứu]] chuyên sâu nguồn mở đạt thứ hạng cao trên bảng xếp hạng [[Radar — Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI|Deep Research]] Bench.
 
 ## Chi tiết
 

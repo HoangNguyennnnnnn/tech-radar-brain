@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026 — Chi tiết
@@ -12,7 +16,7 @@ source_count: 4
 
 ## Tổng hợp đầy đủ
 
-Bốn tin về ngôn ngữ lập trình và lập trình giải trí.
+Bốn tin về [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|ngôn ngữ lập trình]] và lập trình giải trí.
 
 - Truss: ngôn ngữ lập trình tối ưu cho phần mềm do agent viết — giả định code do AI viết, nhắm độ tin cậy, an toàn, hiệu năng thay vì sự tiện lợi cho người viết. [[2026-12-03_radar_Truss_A_programming_language_o|nguồn]]
 - Type-C (Show HN): thêm variant, option, generic, pattern matching cho C mà không phải đổi sang ngôn ngữ khác. [[2026-11-26_radar_Show_HN_Type-C_variants_option|nguồn]]

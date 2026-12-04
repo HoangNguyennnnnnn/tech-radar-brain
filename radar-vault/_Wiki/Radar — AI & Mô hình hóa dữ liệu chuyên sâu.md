@@ -24,7 +24,7 @@ updated: '2026-10-10'
 
 - Các thư viện nhân (kernel) như **DeepGEMM** đang tối ưu hóa hiệu năng tính toán cho LLM trên GPU [[NVIDIA]].
 - Ứng dụng AI trong các lĩnh vực ngách: từ phân tích dữ liệu F1, tài chính (HFTBacktest), đến hoạt hình hóa nhân vật (UniMate).
-- Xu hướng xây dựng "Hệ điều hành cho doanh nghiệp cá nhân" (FounderOS) tích hợp AI vào mọi phòng ban.
+- Xu hướng xây dựng "Hệ điều hành cho doanh nghiệp cá nhân" ([[Radar — Ứng dụng Tự lưu trữ (Self-hosted) và Quản trị Cá nhân|FounderOS]]) tích hợp AI vào mọi phòng ban.
 
 ## Chi tiết
 

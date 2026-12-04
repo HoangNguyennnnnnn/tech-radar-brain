@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ — Chi tiết
@@ -17,13 +21,13 @@ source_count: 15
 - IRTIQA: khả năng tự tiến hoá của agent học bằng tiếng Anh có chuyển sang tiếng Urdu và đầu vào trộn mã Anh–Urdu không (benchmark song song DROP, SNIPS…). [[2026-11-28_radar_IRTIQA_Evolving_in_English_Eva|nguồn]]
 - Dạy mô hình dịch MADLAD-400-3B các biến thể vùng — Tây Ban Nha Castilla và Mỹ Latinh, tiếng Asturias, Aragon, Aran — bằng LoRA. [[2026-11-27_radar_Teaching_a_Multilingual_Transl|nguồn]]
 - Bố cục bàn phím FUTO mã nguồn mở và từ điển gõ đoán cho 5 ngôn ngữ Ural đang nguy cấp: Erzya, Moksha, Komi-Zyrian, Livonia, Skolt Sami. [[2026-11-27_radar_Open-Source_FUTO_Keyboard_Layo|nguồn]]
-- Benchmark và hiệu chỉnh decision model đa ngôn ngữ: 25 mô hình open-weight trên 17 ngôn ngữ — vốn được xếp hạng gần như chỉ bằng tiếng Anh dù router và guardrail dùng ngưỡng xác suất trực tiếp. [[2026-11-27_radar_Lost_in_Translation_Not_in_Con|nguồn]]
+- Benchmark và hiệu chỉnh decision model [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]]: 25 mô hình open-weight trên 17 ngôn ngữ — vốn được xếp hạng gần như chỉ bằng tiếng Anh dù router và guardrail dùng ngưỡng xác suất trực tiếp. [[2026-11-27_radar_Lost_in_Translation_Not_in_Con|nguồn]]
 - Đánh giá năng lực ngữ pháp tiếng Ukraina chuẩn của 19 mô hình: đo bằng xác suất so với prompting, bộ dữ liệu 1.444 mục công bố kèm. [[2026-11-27_radar_Evaluating_Ukrainian_Grammatic|nguồn]]
-- Persona trợ lý khác nhau giữa các ngôn ngữ trong không gian kích hoạt — giải thích cơ chế vì sao LLM kém an toàn hơn ở ngôn ngữ ít tài nguyên. [[2026-11-24_radar_The_Assistant_Persona_Differs_|nguồn]]
+- [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|Persona]] trợ lý khác nhau giữa các ngôn ngữ trong không gian kích hoạt — giải thích cơ chế vì sao LLM kém an toàn hơn ở ngôn ngữ ít tài nguyên. [[2026-11-24_radar_The_Assistant_Persona_Differs_|nguồn]]
 - ORBIT: lái kích hoạt theo độ lệch cho kiểm chứng sự thật đa phương thức xuyên ngôn ngữ — VLM nhỏ sụt độ chính xác mạnh ở ngôn ngữ ít tài nguyên. [[2026-11-24_radar_ORBIT_Offset-based_Activation_|nguồn]]
 - Tách 'vỏ ngôn ngữ': nghiên cứu kiểm soát nội dung về ngôn ngữ trình bày suy luận của mô hình thầy khi chưng cất suy luận đa ngôn ngữ. [[2026-11-24_radar_Isolating_the_Language_Shell_A|nguồn]]
 - Hy-MT3 (Hunyuan): thế hệ 3 mô hình dịch đa ngôn ngữ — 1.8B, 7B và 30B-A3B MoE — dịch chính xác, đầy đủ, trung thành hơn Hy-MT2. [[2026-11-24_radar_Hy-MT3_More_Accurate_Robust_an|nguồn]]
-- Căn chỉnh mà không chuyển giao: cách tokenization định hình biểu diễn xuyên ngôn ngữ khi pretraining đa ngôn ngữ — tokenizer thường cấp quá ít từ vựng cho ngôn ngữ ít tài nguyên. [[2026-11-24_radar_Alignment_without_Transfer_Tok|nguồn]]
+- Căn chỉnh mà không chuyển giao: cách [[Radar — Xử lý ngôn ngữ và dữ liệu văn bản — tác giả, văn bản cổ, tokenization|tokenization]] định hình biểu diễn xuyên ngôn ngữ khi pretraining đa ngôn ngữ — tokenizer thường cấp quá ít từ vựng cho ngôn ngữ ít tài nguyên. [[2026-11-24_radar_Alignment_without_Transfer_Tok|nguồn]]
 - 'Nghĩ đa ngôn ngữ thay vì nghĩ nhiều hơn': khung phân tích và dạy suy luận trộn mã (code-switching) trong mô hình suy luận. [[2026-11-21_radar_Think_Multilingual_Not_Harder_|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**

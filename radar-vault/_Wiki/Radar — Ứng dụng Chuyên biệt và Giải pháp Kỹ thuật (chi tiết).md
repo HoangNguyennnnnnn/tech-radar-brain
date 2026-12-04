@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 15
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-10-19'
-status: draft
-source_count: 15
 ---
 
 # Ứng dụng Chuyên biệt và Giải pháp Kỹ thuật — Chi tiết
@@ -18,7 +18,7 @@ source_count: 15
 
 Phần này tổng hợp các dự án và ứng dụng chuyên biệt, thể hiện sự đa dạng trong việc áp dụng công nghệ để giải quyết các vấn đề cụ thể hoặc tạo ra trải nghiệm mới.
 
-Trong lĩnh vực quản lý tri thức, **EdgeQuake (3)** là một hệ thống Graph-RAG hiệu suất cao được viết bằng Rust. Nó chuyển đổi tài liệu thành đồ thị tri thức để cải thiện khả năng truy xuất và tạo sinh thông tin. EdgeQuake chạy với Docker, Postgres và bất kỳ LLM nào (đám mây hoặc cục bộ). **Open Ontologies (41)** là một công cụ được viết bằng Rust, giúp lập kế hoạch, áp dụng và hoàn tác các thay đổi đối với một ontology sản xuất, cung cấp báo cáo phạm vi ảnh hưởng và bằng chứng có thể kiểm tra lại.
+Trong lĩnh vực quản lý tri thức, **EdgeQuake (3)** là một hệ thống Graph-RAG hiệu suất cao được viết bằng Rust. Nó chuyển đổi tài liệu thành đồ thị tri thức để cải thiện khả năng truy xuất và tạo sinh thông tin. EdgeQuake chạy với Docker, [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] và bất kỳ LLM nào (đám mây hoặc cục bộ). **Open Ontologies (41)** là một công cụ được viết bằng Rust, giúp lập kế hoạch, áp dụng và hoàn tác các thay đổi đối với một ontology sản xuất, cung cấp báo cáo phạm vi ảnh hưởng và bằng chứng có thể kiểm tra lại.
 
 Về giao diện người dùng và sáng tạo, **Open Intelligent UI (11)** là một framework UI tạo sinh mã nguồn mở. Giao diện chat của nó biến câu hỏi thành giải thích, so sánh và các công cụ làm việc tương tác. Được xây dựng với CopilotKit và AG-UI, agent có thể chọn giữa câu trả lời văn bản, thành phần native hoặc UI tương tác tùy chỉnh. **Anatomy (27)** là một trình khám phá giải phẫu người 3D tương tác, được xây dựng bằng Three.js với GPT 5.6 Sol. **ArtCraft (48)** là một IDE cho các nghệ sĩ, cung cấp engine tạo hình có chủ đích cho việc tạo hình ảnh và video AI tương tác, với các công cụ trực quan để đạt được kết quả chính xác và lặp lại.
 

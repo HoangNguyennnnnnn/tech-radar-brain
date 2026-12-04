@@ -1,10 +1,22 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Bend", "Trilium", "Agent Skills", "Redlib", "Mailu", "PriceAI", "All software sucks", "Hacker News"]
-updated: 2026-12-04
-status: draft
+aliases:
+- Bend
+- Trilium
+- Agent Skills
+- Redlib
+- Mailu
+- PriceAI
+- All software sucks
+- Hacker News
 source_count: 16
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # Tài nguyên & Kiến thức cộng đồng
@@ -13,7 +25,7 @@ source_count: 16
 
 ## Điểm chính
 
-- Các kho lưu trữ kiến thức, công cụ tối ưu hóa (Brotli), và các ngôn ngữ lập trình mới (Bend).
+- Các kho lưu trữ kiến thức, công cụ tối ưu hóa (Brotli), và các [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|ngôn ngữ lập trình]] mới (Bend).
 - Các dự án mã nguồn mở phục vụ nhu cầu cá nhân: quản lý ghi chú (Trilium), phân tích dữ liệu (Umami), tải tệp (LinkSwift), và học thuật (LLM Course).
 - Chuẩn hóa kỹ năng cho Agent (Agent Skills) để tăng tính tương thích giữa các hệ thống.
 - Trang tổng hợp năm 2007 các câu nói nổi tiếng chê phần mềm lên lại Hacker News [[2026-12-03_radar_All_software_sucks_2007|nguồn]].

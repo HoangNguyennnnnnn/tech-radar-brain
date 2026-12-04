@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Bảo mật & Kiểm soát AI Agent — Chi tiết
@@ -17,7 +21,7 @@ Khi [[AI Agent]] ngày càng có quyền truy cập sâu vào hệ thống, vấ
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) về rào chắn an toàn của agent theo ngữ cảnh.
 
-- Đánh giá rào chắn an toàn của agent trong đúng ngữ cảnh triển khai, vì kết quả benchmark tĩnh không chuyển được sang môi trường sản xuất [[2026-12-03_radar_Guardrailing_in_Context_How_Ag|nguồn]]
+- Đánh giá rào chắn an toàn của agent trong đúng [[Radar — Bảo mật & Kiểm soát AI Agent|ngữ cảnh triển khai]], vì kết quả benchmark tĩnh không chuyển được sang môi trường sản xuất [[2026-12-03_radar_Guardrailing_in_Context_How_Ag|nguồn]]
 
 ## Nguồn (6)
 - [[2026-12-03_radar_Guardrailing_in_Context_How_Ag|Guardrailing in Context: How Agentic Behavior with Policy Design Protects Users in Context]] · [link](https://arxiv.org/abs/2612.02844) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

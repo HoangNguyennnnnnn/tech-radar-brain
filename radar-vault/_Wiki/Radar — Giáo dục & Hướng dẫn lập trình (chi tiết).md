@@ -16,7 +16,7 @@ updated: 2026-08-05
 
 ## Tổng hợp đầy đủ
 
-- **Build your own X**: Giúp lập trình viên hiểu sâu bản chất công nghệ thông qua thực hành tự viết lại các công cụ bằng nhiều ngôn ngữ lập trình khác nhau (C++, C#, Java, JavaScript, v.v.).
+- **Build your own X**: Giúp lập trình viên hiểu sâu bản chất công nghệ thông qua thực hành tự viết lại các công cụ bằng nhiều [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|ngôn ngữ lập trình]] khác nhau (C++, C#, Java, JavaScript, v.v.).
 - **System Design Primer**: Bao gồm các sơ đồ, giải pháp mẫu cho các câu hỏi phỏng vấn thiết kế hệ thống phổ biến và thẻ ghi nhớ Anki đi kèm để ôn luyện.
 - **Production Agentic RAG Course**: Tập trung vào việc xây dựng hạ tầng hoàn chỉnh với Docker, FastAPI, PostgreSQL, OpenSearch và Airflow, kết hợp tìm kiếm từ khóa BM25 truyền thống với tìm kiếm vector lai (hybrid search).
 - **Anki**: Phần mềm mã nguồn mở hỗ trợ học tập hiệu quả, phiên bản máy tính được lưu trữ mã nguồn công khai để cộng đồng cùng đóng góp phát triển.

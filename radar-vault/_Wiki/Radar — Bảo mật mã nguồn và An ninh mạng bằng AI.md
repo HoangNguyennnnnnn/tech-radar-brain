@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Claude Security
 - Anthropic
@@ -13,6 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-12-02'
 ---
 
@@ -22,7 +22,7 @@ updated: '2026-12-02'
 
 ## Điểm chính
 
-- Anthropic phát hành khung tham chiếu (Defending Code Reference Harness) giúp tự động phát hiện và khắc phục lỗ hổng bảo mật bằng Claude.
+- Anthropic phát hành khung tham chiếu (Defending Code Reference [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|Harness]]) giúp tự động phát hiện và khắc phục [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point|lỗ hổng]] bảo mật bằng Claude.
 - Thư viện nguồn mở "[[Radar — Bảo mật mã nguồn & Pentest tự động bằng AI|Anthropic Cybersecurity Skills]]" cung cấp 817 kỹ năng bảo mật chuẩn hóa cho AI Agent.
 - Vercel giới thiệu `deepsec`, một công cụ quét lỗ hổng bảo mật tự động chạy trên hạ tầng riêng của người dùng, tối ưu hóa cho các kho mã nguồn lớn.
 

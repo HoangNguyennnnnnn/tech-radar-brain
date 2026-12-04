@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Ứng dụng mã nguồn mở thú vị trên Show HN — desktop, bản đồ, giả lập — Chi tiết
@@ -14,9 +18,9 @@ source_count: 11
 
 11 dự án mã nguồn mở và ứng dụng cá nhân nổi bật trên Hacker News.
 
-- RediWM (Show HN): môi trường desktop viết bằng Zig khoảng 300 nghìn dòng — compositor Wayland (wlroots) tự vẽ toàn bộ shell (taskbar, menu, cài đặt, khoá màn hình, thông báo) trong một tiến trình. [[2026-11-30_radar_Show_HN_A_300k-line_Zig_deskto|nguồn]]
+- RediWM (Show HN): môi trường desktop viết bằng Zig khoảng 300 nghìn dòng — compositor [[Radar — Ứng dụng mã nguồn mở thú vị trên Show HN — desktop, bản đồ, giả lập|Wayland]] (wlroots) tự vẽ toàn bộ shell (taskbar, menu, cài đặt, khoá màn hình, thông báo) trong một tiến trình. [[2026-11-30_radar_Show_HN_A_300k-line_Zig_deskto|nguồn]]
 - pw-loudness-eq: tính năng Loudness Equalization của Windows được dịch ngược từ WMALFXGFXDSP.dll và port sang PipeWire — cân bằng âm lượng từng ứng dụng. [[2026-11-26_radar_Windows_Loudness_Equalization_|nguồn]]
-- Pryzmera (Show HN): trình xem PDF render hoàn toàn trên GPU cho bản vẽ CAD hàng triệu đường vector, sau 5 năm phát triển. [[2026-12-03_radar_Show_HN_Pryzmera_Fast_PDF_view|nguồn]]
+- Pryzmera (Show HN): trình xem [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] render hoàn toàn trên GPU cho bản vẽ CAD hàng triệu đường vector, sau 5 năm phát triển. [[2026-12-03_radar_Show_HN_Pryzmera_Fast_PDF_view|nguồn]]
 - Show HN: bản sao thu nhỏ sân bay SFO chạy trong trình duyệt — máy bay trực tiếp, liên lạc ATC thật, AirTrain, BART. [[2026-11-29_radar_Show_HN_I_made_a_tiny_live_rep|nguồn]]
 - bouncemarket (Show HN): game thị trường dự đoán nơi quả bóng rơi, mô phỏng tất định phía server, phát qua server-sent events. [[2026-11-28_radar_Show_HN_bouncemarket_a_live_pr|nguồn]]
 - Show HN: khôi phục thiết bị cuối cùng của Palm và đưa hệ điều hành webOS lên các nền tảng khác. [[2026-11-28_radar_Show_HN_I_restored_Palms_last_|nguồn]]

@@ -1,10 +1,21 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["PAC learning", "product quantization", "Johnson–Lindenstrauss", "độ phức tạp tính toán", "định danh LLaMA", "top-p", "ràng buộc đầu ra"]
-updated: 2026-12-04
-status: draft
+aliases:
+- PAC learning
+- product quantization
+- Johnson–Lindenstrauss
+- độ phức tạp tính toán
+- định danh LLaMA
+- top-p
+- ràng buộc đầu ra
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # Lý thuyết học máy — PAC, lượng tử vector, độ phức tạp của LLM
@@ -13,7 +24,7 @@ source_count: 11
 
 ## Điểm chính
 
-- Sinh ngôn ngữ: PAC học cách lấy mẫu trong mô hình 'generation in the limit' [[2026-11-28_radar_PAC_Learning_to_Sample_On_Comp|nguồn]]; nhìn suy luận LLM qua lý thuyết độ phức tạp [[2026-11-21_radar_LLM_Complexity_Towards_a_Compu|nguồn]].
+- Sinh ngôn ngữ: PAC học cách lấy mẫu trong mô hình 'generation in the limit' [[2026-11-28_radar_PAC_Learning_to_Sample_On_Comp|nguồn]]; nhìn [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|suy luận LLM]] qua lý thuyết độ phức tạp [[2026-11-21_radar_LLM_Complexity_Towards_a_Compu|nguồn]].
 - Nén vector có chứng minh: SVD là phép quay tối ưu cho product quantization [[2026-11-27_radar_Provably_Near-Optimal_PQ_in_th|nguồn]]; ước lượng một-bit qua biến đổi JL nhanh [[2026-12-01_radar_One-Bit_Estimators_via_the_Bal|nguồn]].
 - Bảo đảm và chứng chỉ: học tham số mạch xác suất [[2026-12-01_radar_Statistical_Guarantees_for_Pro|nguồn]]; phân cấp chứng chỉ rủi ro cho dự đoán dựa trên biểu diễn [[2026-11-27_radar_A_Hierarchy_of_Risk_Certificat|nguồn]]; tổng quan định lý xấp xỉ phổ quát [[2026-11-21_radar_DL101_The_Representation_Capab|nguồn]].
 - Bộ giải mã kiểu LLaMA được xác định bởi hàm nó tính, sai khác một nhóm đối xứng [[2026-12-03_radar_Identifiability_of_LLaMA-style|nguồn]]; giữ nhiều đáp án trong top-p phân cấp có thể giảm độ chính xác một lần rút [[2026-12-03_radar_Keeping_More_Answers_Can_Lower|nguồn]].

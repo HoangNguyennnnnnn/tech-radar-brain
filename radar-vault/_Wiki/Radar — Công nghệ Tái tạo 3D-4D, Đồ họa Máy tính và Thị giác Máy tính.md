@@ -10,7 +10,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-14'
+updated: '2026-12-04'
 ---
 
 # Công nghệ Tái tạo 3D/4D, Đồ họa Máy tính và Thị giác Máy tính
@@ -22,7 +22,7 @@ updated: '2026-07-14'
 - Nghiên cứu chỉ ra các đánh giá [[Gaussian Splatting|3D Gaussian Splatting]] (3DGS) tiêu chuẩn hiện nay chủ yếu đo lường khả năng nội suy gần quỹ đạo thay vì khả năng tổng quát hóa không gian.
 - Khung CamoNAS ứng dụng tìm kiếm kiến trúc thần kinh (NAS) đa độ phân giải, nhận diện tần số để tối ưu hóa việc phát hiện vật thể ngụy trang (COD).
 - Hệ thống MIBE cung cấp bộ tiêu chuẩn và công cụ đánh giá chất lượng tạo ảnh cá nhân hóa chứa nhiều đối tượng tương tác phức tạp.
-- Mô-đun chuyên gia thích ứng không gian - thời gian giúp nâng cao khả năng khai thác đặc trưng chi tiết trong bài toán định danh lại người qua video (Video Re-ID).
+- Mô-đun chuyên gia thích ứng không gian - thời gian giúp nâng cao khả năng khai thác [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] chi tiết trong bài toán định danh lại người qua video (Video Re-ID).
 
 ## Chi tiết
 
@@ -57,6 +57,7 @@ updated: '2026-07-14'
 - [[2026-07-02_radar_Thinking_Before_Retrieving_Rob|Thinking Before Retrieving: Robust Zero-Shot Composed Image Retrieval via Strategic Planning and Self-Criticism]] · [link](https://arxiv.org/abs/2606.31222) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Vision 3D, Hình học & Tái tạo Hình ảnh]]
 - [[Radar — Nghiên cứu AI- Thị giác máy tính, Gaussian Splatting và định vị không gian]]
 - [[Radar — AI đa phương tiện (Multimodal), xử lý hình ảnh, video và đồ họa 3D-4D]]
 - [[Radar — An ninh mạng, Quản trị rủi ro & Bảo mật thông tin (chi tiết)]]

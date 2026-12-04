@@ -9,7 +9,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-07-18'
+updated: '2026-12-04'
 ---
 
 # Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn
@@ -20,7 +20,7 @@ updated: '2026-07-18'
 
 - Khung NeuroBridge tích hợp học tự giám sát quy mô lớn để cải thiện độ chính xác trong chẩn đoán bệnh Alzheimer và suy giảm nhận thức nhẹ (MCI) qua ảnh MRI.
 - Mô hình mạng tích chập đồ thị (GCN) dựa trên tri thức y khoa PRQST đạt điểm F1 trung bình 88,1% trong nhận diện điện tâm đồ (ECG).
-- Khung làm việc hai nhánh hướng dẫn bằng thuộc tính (attribute-guided) giúp nâng cao độ chính xác và tính giải thích cho phân loại ảnh siêu âm.
+- Khung làm việc hai nhánh hướng dẫn bằng thuộc tính (attribute-guided) giúp nâng cao độ chính xác và tính giải thích cho phân loại ảnh [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|siêu âm]].
 - Hệ thống VLM tinh chỉnh nhỏ gọn hỗ trợ đánh giá mức độ an toàn của các điểm giao cắt đường sắt dựa trên hình ảnh và báo cáo tai nạn lịch sử.
 - Quy trình học máy hai giai đoạn giúp máy bay không người lái (quadrotor) tự ước lượng và thích ứng với gió lớn và nhiễu động khí quyển.
 
@@ -43,6 +43,7 @@ updated: '2026-07-18'
 - [[2026-07-04_radar_Itextsuperscript2RiMA_Spectral|I\textsuperscript{2}RiMA: Spectral Riemannian Representation with Temporal Attention for Mental Stress Detection based on EEG Signals]] · [link](https://arxiv.org/abs/2607.01279) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Ứng dụng AI trong Y tế, Tín hiệu Sinh học & Tâm thần học]]
 - [[Radar — Ứng dụng AI trong Y tế và Chăm sóc sức khỏe]]
 - [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe]]
 - [[Radar — AI trong Pháp luật và Quản trị Doanh nghiệp (chi tiết)]]

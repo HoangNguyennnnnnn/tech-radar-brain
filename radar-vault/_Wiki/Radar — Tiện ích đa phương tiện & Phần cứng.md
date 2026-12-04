@@ -1,10 +1,24 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["LosslessCut", "ZLUDA", "OCR", "Emulator", "3D Reconstruction", "Bloom", "Redlib", "PriceAI", "OpenTerminal", "Xtool"]
-updated: 2026-12-03
-status: draft
+aliases:
+- LosslessCut
+- ZLUDA
+- OCR
+- Emulator
+- 3D Reconstruction
+- Bloom
+- Redlib
+- PriceAI
+- OpenTerminal
+- Xtool
 source_count: 18
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Tiện ích đa phương tiện & Phần cứng
@@ -18,7 +32,7 @@ source_count: 18
 - Ứng dụng AI trong mô phỏng phần cứng và tái tạo 3D.
 - Hàng loạt công cụ mã nguồn mở giúp tùy biến giao diện desktop, xử lý đa phương tiện và tài chính.
 - Bloom mang giao diện động (Dynamic Island) và Taskbar mới lên Windows bằng Rust.
-- Xtool thay thế [[Radar — Công cụ Phát triển & Nền tảng Hệ thống|Xcode]] để build app iOS trên Linux/Windows; ZLUDA hỗ trợ chạy [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]] trên GPU non-[[NVIDIA]].
+- Xtool thay thế [[Radar — Công cụ Phát triển & Nền tảng Hệ thống|Xcode]] để build app [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|iOS]] trên Linux/Windows; ZLUDA hỗ trợ chạy [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]] trên GPU non-[[NVIDIA]].
 
 ## Chi tiết
 

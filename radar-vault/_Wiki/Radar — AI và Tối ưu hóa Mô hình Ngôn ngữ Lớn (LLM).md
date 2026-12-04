@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Context7
 - SGLang
@@ -13,6 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-15'
 ---
 
@@ -25,7 +25,7 @@ updated: '2026-10-15'
 - Các dự án tập trung vào việc tối ưu hóa việc sử dụng và triển khai các Mô hình Ngôn ngữ Lớn (LLM).
 - **Context7 (3)**: Cung cấp tài liệu code cập nhật cho LLM.
 - **SGLang (8)**: Framework phục vụ hiệu năng cao cho LLM.
-- **Miles (19)**: Framework reinforcement learning cho post-training LLM.
+- **Miles (19)**: Framework reinforcement learning cho [[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|post-training]] LLM.
 - **[[Radar — Ứng dụng AI trong Đời sống, Giáo dục và Dịch thuật|NotebookLM]] (41)**: API cho Google [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] Notebook, cho phép truy cập LLM programmatically.
 - **SIE (56)**: Máy chủ inference cho các mô hình AI, bao gồm LLM.
 

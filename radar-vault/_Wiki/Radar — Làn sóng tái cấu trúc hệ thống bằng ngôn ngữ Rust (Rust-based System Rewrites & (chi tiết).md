@@ -20,12 +20,12 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
 *   **Xu hướng tái cấu trúc hệ thống bằng Rust**: Ngôn ngữ Rust tiếp tục củng cố vị thế vững chắc trong việc tái cấu trúc các hạ tầng phần mềm cốt lõi nhờ vào các đặc tính vượt trội về an toàn bộ nhớ, hiệu năng cao và khả năng xử lý song song.
 *   **[[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &|pgrust]]**:
     *   Dự án viết lại PostgreSQL bằng Rust nhằm trình diễn kiến trúc cơ sở dữ liệu hiện đại của năm 2026.
-    *   Khắc phục triệt để các điểm yếu của Postgres về quản lý bộ nhớ (OOM) và lập lịch truy vấn.
+    *   Khắc phục triệt để các điểm yếu của [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] về quản lý bộ nhớ (OOM) và lập lịch truy vấn.
     *   Tương thích hoàn toàn với giao thức và cú pháp SQL của Postgres, vượt qua toàn bộ 46.066 bài kiểm tra hồi quy của Postgres.
     *   Vượt trội về tốc độ nhờ vào bộ thực thi vectorized push-based biên dịch JIT, mô hình luồng (thread-based concurrency) và bộ kiểm soát tràn bộ nhớ (OOM killer) tích hợp sẵn.
 *   **[[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &|SurrealDB]]**:
     *   Cơ sở dữ liệu đa mô hình phân tán (hỗ trợ tài liệu, đồ thị, quan hệ, vector) viết bằng Rust.
-    *   Có khả năng chạy nhúng (in-app), trong trình duyệt (qua WASM), tại biên (edge) hoặc trên các cụm đám mây.
+    *   Có khả năng chạy nhúng (in-app), trong trình duyệt (qua [[Radar — Ứng dụng mã nguồn mở thú vị trên Show HN — desktop, bản đồ, giả lập|WASM]]), tại biên (edge) hoặc trên các cụm đám mây.
     *   Đơn giản hóa hạ tầng API và cơ sở dữ liệu cho các ứng dụng thời gian thực và AI agent bằng cách loại bỏ hầu hết các thành phần phía máy chủ.
 *   **LanceDB**:
     *   Thư viện truy xuất nhúng mã nguồn mở tối ưu cho AI đa phương thức (multimodal).
@@ -33,7 +33,7 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
 *   **uutils coreutils**:
     *   Dự án viết lại các công cụ cốt lõi của GNU bằng Rust nhằm đảm bảo tính đa nền tảng (Linux, macOS, Windows, WASI) và cải thiện hiệu năng.
     *   Dự án đã đạt độ chín muồi và được tích hợp, phân phối mặc định trên Ubuntu từ phiên bản 25.10.
-*   **RustPython**:
+*   **[[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &|RustPython]]**:
     *   Trình thông dịch Python-3 viết bằng Rust.
     *   Cho phép thực thi mã Python-3 trực tiếp trong môi trường Rust hoặc biên dịch sang WebAssembly (WASM) để chạy trực tiếp trên trình duyệt.
 *   **Himalaya**:

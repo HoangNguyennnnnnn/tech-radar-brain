@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - umbrelOS
 - Nginx Proxy Manager
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-14'
 ---
 
@@ -24,7 +24,7 @@ updated: '2026-10-14'
 ## Điểm chính
 
 - Hệ sinh thái tự lưu trữ (self-hosted) phát triển mạnh với các hệ điều hành gia đình (umbrelOS) và công cụ quản lý proxy (Nginx Proxy Manager).
-- Các công cụ hỗ trợ lập trình hệ thống (Reth, Toasty, Fearless SIMD) tập trung vào hiệu năng và tính an toàn của ngôn ngữ Rust.
+- Các công cụ hỗ trợ lập trình hệ thống (Reth, Toasty, [[Radar — Hệ sinh thái Lập trình Hệ thống & Ngôn ngữ Rust|Fearless SIMD]]) tập trung vào hiệu năng và tính an toàn của ngôn ngữ Rust.
 - Các ứng dụng thay thế dịch vụ đám mây (PipePipe cho YouTube, Lap cho ảnh, [[Radar — Ứng dụng tự lưu trữ (Self-hosted) & Hệ điều hành máy chủ gia đình|Mealie]] cho công thức nấu ăn) nhấn mạnh vào quyền sở hữu dữ liệu cá nhân.
 
 ## Chi tiết

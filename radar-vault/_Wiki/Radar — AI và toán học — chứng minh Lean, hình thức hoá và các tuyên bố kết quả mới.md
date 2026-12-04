@@ -1,10 +1,20 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["Lean 4", "Giả thuyết Riemann", "hình thức hoá", "AlphaGeometry", "Kochen-Specker", "văn bản toán"]
-updated: 2026-12-04
-status: draft
+aliases:
+- Lean 4
+- Giả thuyết Riemann
+- hình thức hoá
+- AlphaGeometry
+- Kochen-Specker
+- văn bản toán
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-12-04'
 ---
 
 # AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới
@@ -15,8 +25,8 @@ source_count: 10
 
 - Kho artifact của Anthropic công bố bản ngắn hơn nhiều của chứng minh Lean 4 cho Giả thuyết Riemann và GRH với hàm L Dirichlet, theo chứng minh của Levent Alpöge làm cùng Claude (theo mô tả của kho) [[2026-11-26_radar_Much_shorter_version_of_GRH_Le|nguồn]].
 - Các tuyên bố khác đăng dạng PDF trên GitHub: giả thuyết Hirsch đa thức là sai [[2026-11-26_radar_The_polynomial_Hirsch_conjectu|nguồn]]; độ phức tạp nhân ma trận là Θ(n^2.25) [[2026-11-25_radar_Matrix_Multiplication_is_Θn225|nguồn]].
-- Agent dẫn dắt nghiên cứu: SkyLadder đạt cận dưới có chứng nhận 25 cho tập Kochen–Specker trong R³ [[2026-12-01_radar_Climbing_the_SkyLadder_A_Certi|nguồn]]; PatternMiner để LLM huấn luyện và diễn giải mô hình nhỏ [[2026-11-28_radar_PatternMiner_Automated_Mathema|nguồn]].
-- Hình thức hoá: AutoformBench cho toán cao cấp [[2026-11-28_radar_AutoformBench_A_Lean_Formaliza|nguồn]], NL2AGBench cho hình học AlphaGeometry [[2026-11-21_radar_NL2AGBench_Benchmarking_LLM_Au|nguồn]], refactor chứng minh Lean bằng Codex CLI + Qwen [[2026-11-27_radar_Verified_Proof_Refactoring_wit|nguồn]], bản đồ tiến độ hình thức hoá bản thảo của Alessandro Masullo [[2026-11-23_radar_Progress_map_for_the_Lean_form|nguồn]].
+- Agent dẫn dắt nghiên cứu: SkyLadder đạt cận dưới có chứng nhận 25 cho tập Kochen–Specker trong R³ [[2026-12-01_radar_Climbing_the_SkyLadder_A_Certi|nguồn]]; PatternMiner để LLM huấn luyện và diễn giải [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|mô hình nhỏ]] [[2026-11-28_radar_PatternMiner_Automated_Mathema|nguồn]].
+- Hình thức hoá: AutoformBench cho toán cao cấp [[2026-11-28_radar_AutoformBench_A_Lean_Formaliza|nguồn]], NL2AGBench cho hình học AlphaGeometry [[2026-11-21_radar_NL2AGBench_Benchmarking_LLM_Au|nguồn]], [[Radar — LLM cho tác vụ kỹ nghệ phần mềm — PLC công nghiệp, refactor, di chuyển API|refactor]] chứng minh Lean bằng Codex CLI + Qwen [[2026-11-27_radar_Verified_Proof_Refactoring_wit|nguồn]], bản đồ tiến độ hình thức hoá bản thảo của Alessandro Masullo [[2026-11-23_radar_Progress_map_for_the_Lean_form|nguồn]].
 - Kiểm tra liên kết giữa văn bản toán ngôn ngữ tự nhiên và bản hình thức hoá khi hình thức hoá cả sách, bài báo [[2026-12-03_radar_Bipartite_Edge_Recovery_in_For|nguồn]].
 
 ## Chi tiết
@@ -34,3 +44,6 @@ source_count: 10
 - [[2026-11-26_radar_The_polynomial_Hirsch_conjectu|The polynomial Hirsch conjecture is false [pdf]]] · [link](https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf) · 📅 Wed, 25 Nov 2026 17:34:34 +0000
 - [[2026-11-25_radar_Matrix_Multiplication_is_Θn225|Matrix Multiplication is Θ(n^2.25) [pdf]]] · [link](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf) · 📅 Wed, 25 Nov 2026 01:19:26 +0000
 - [[2026-11-23_radar_Progress_map_for_the_Lean_form|Progress map for the Lean formalization of Alessandro Masullo's manuscript]] · [link](https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3) · 📅 Sun, 22 Nov 2026 23:12:10 +0000
+
+## Liên quan
+- [[Radar — Thuật toán chuỗi thời gian động và lý thuyết tự động chứng minh toán học]]

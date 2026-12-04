@@ -1,10 +1,21 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["nhân hoá AI", "triết học ngôn ngữ", "diễn giải cơ chế", "đạo đức hành vi ngôn ngữ", "tri thức", "đa thế giới", "người bạn của Wigner"]
-updated: 2026-12-04
-status: draft
+aliases:
+- nhân hoá AI
+- triết học ngôn ngữ
+- diễn giải cơ chế
+- đạo đức hành vi ngôn ngữ
+- tri thức
+- đa thế giới
+- người bạn của Wigner
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # Triết học về ngôn ngữ nhận thức và diễn giải AI
@@ -14,9 +25,9 @@ source_count: 6
 ## Điểm chính
 
 - Có nên nói AI 'hiểu', 'tin'? Đề xuất 'nhân hoá có kỷ luật' thay cho tranh cãi AI có thuộc khái niệm của người hay không [[2026-11-28_radar_Disciplined_Anthropomorphism_H|nguồn]]; mở rộng từ vựng về tâm trí sang LLM tách rời quy ước hoá và hiệu chỉnh nghĩa [[2026-11-28_radar_Familiar_Words_Unfamiliar_Mind|nguồn]].
-- Diễn giải cơ chế cần soi lại các giả định nền của chính nó [[2026-11-21_radar_Mechanistic_Interpretability_N|nguồn]].
+- [[Radar — Cơ chế bên trong LLM — ảo giác, sự thật, in-context learning, attention sink|Diễn giải cơ chế]] cần soi lại các giả định nền của chính nó [[2026-11-21_radar_Mechanistic_Interpretability_N|nguồn]].
 - 'Trung thực mà sai': hình thức hoá nghĩa vụ rút lại khẳng định sai trong đạo đức hành vi ngôn ngữ [[2026-11-28_radar_Honest_but_Wrong_Formalizing_R|nguồn]].
-- Định nghĩa tri thức là sự 'bám theo' thế giới cho hệ vật lý [[2026-12-03_radar_Weighing_the_World_How_Physica|nguồn]]; lấy mô hình ngôn ngữ làm 'người bạn của Wigner' để lập luận rằng suy luận cần quên [[2026-12-03_radar_Thinking_Needs_Forgetting_A_Qu|nguồn]].
+- Định nghĩa tri thức là sự 'bám theo' thế giới cho hệ vật lý [[2026-12-03_radar_Weighing_the_World_How_Physica|nguồn]]; lấy mô hình ngôn ngữ làm 'người bạn của Wigner' để lập luận rằng suy luận cần [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|quên]] [[2026-12-03_radar_Thinking_Needs_Forgetting_A_Qu|nguồn]].
 
 ## Chi tiết
 

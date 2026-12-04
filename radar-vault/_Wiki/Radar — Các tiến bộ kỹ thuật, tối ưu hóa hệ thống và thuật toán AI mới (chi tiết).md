@@ -1,5 +1,4 @@
 ---
-type: note
 source_count: 15
 status: archived
 tags:
@@ -7,6 +6,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
+type: note
 updated: '2026-10-24'
 ---
 
@@ -25,7 +25,7 @@ updated: '2026-10-24'
   - *Einstein World Models (EWM)*: Đóng vai trò như một hệ thống lập luận trực quan, cho phép LLM gọi một mô-đun thế giới để tạo ra các đoạn mô phỏng hình ảnh ngắn về các kịch bản giả định, giúp LLM kiểm chứng giả thuyết trực quan trước khi đưa ra kết luận bằng văn bản.
   - *[[Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent|AgentX]]*: Hệ thống đa agent tự tiến hóa áp dụng cho các hệ thống gợi ý công nghiệp, tự động hóa toàn bộ chu trình từ lên ý tưởng, viết mã nguồn, triển khai thử nghiệm A/B trực tuyến đến tích lũy tri thức từ thất bại/thành công mà không cần kỹ sư con người can thiệp trực tiếp.
   - *LiMoDE*: Kiến trúc hỗn hợp chuyên gia động (MoE) hai giai đoạn dành cho robot thao tác liên tục, giúp học kỹ năng mới và chuyển giao tri thức mà không bị quên các kỹ năng đã học trước đó.
-- **AI biên (Edge AI) và IoT**:
+- **AI biên ([[Radar — Edge AI — kính AI, tinyML, suy luận trên Jetson|Edge AI]]) và [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|IoT]]**:
   - *Dot-Flik*: Hệ thống giám sát côn trùng phân tán sử dụng thuật toán lọc khung hình dựa trên phân tích mật độ chuyển động tại biên, giảm 60-80% lượng khung hình cần truyền tải và tiết kiệm 22.6% năng lượng trên phần cứng giá rẻ.
   - *VMTAD*: Mô hình Transformer video kèm bộ nhớ không giám sát, giúp robot nông nghiệp Grillion phát hiện vật cản nằm dưới tán cây (nơi LiDAR không quét được) bằng cách học các mô hình thị giác bình thường của môi trường mà không cần nhãn dữ liệu.
   - *NEST-V1*: Khung dịch từ giọng nói tiếng Nepal sang avatar ngôn ngữ ký hiệu biểu cảm cảm xúc với kiến trúc siêu nhẹ chỉ 22.1 triệu tham số, đạt độ chính xác nhận dạng giọng nói 81.1% và nhận dạng cảm xúc 79.21%.
@@ -35,7 +35,7 @@ updated: '2026-10-24'
   - *Geo-FairFed*: Hệ thống định tuyến công bằng hình học cho mạng biên 6G, tích hợp mạng thần kinh đồ hyperbolic (HGNN) để tối ưu hóa hiệu suất định tuyến đồng đều giữa các nút mạng, giảm 20% độ trễ trung bình và 17% năng lượng tiêu thụ.
 
 ## Nguồn (15)
-- [[2026-06-28_radar_DSpark_Speculative_decoding_ac|DSpark: Speculative decoding accelerates LLM inference [pdf]]] · [link](https://github.com/deepseek-ai/DeepSpec/blob/main/DSpark_paper.pdf) · 📅 Sat, 27 Jun 2026 09:18:52 +0000
+- [[2026-06-28_radar_DSpark_Speculative_decoding_ac|DSpark: Speculative decoding accelerates LLM inference [pdf]]] · [link](https://github.com/deepseek-ai/DeepSpec/blob/main/DSpark_paper.pdf) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 27 Jun 2026 09:18:52 +0000
 - [[2026-06-28_radar_AgentX_Towards_Agent-Driven_Se|AgentX: Towards Agent-Driven Self-Iteration of Industrial Recommender Systems]] · [link](https://arxiv.org/abs/2606.26859) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_LCAi_Life_Cycle_Assessment_wit|LCAi: Life Cycle Assessment with big data fusion and retrieval-augmented generation-assisted interpretation]] · [link](https://arxiv.org/abs/2606.26857) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_EO-WM_A_Physically_Informed_Wo|EO-WM: A Physically Informed World Model for Probabilistic Earth Observation Forecasting]] · [link](https://arxiv.org/abs/2606.27277) · 📅 Sat, 27 Jun 2026 00:00:00 -0400

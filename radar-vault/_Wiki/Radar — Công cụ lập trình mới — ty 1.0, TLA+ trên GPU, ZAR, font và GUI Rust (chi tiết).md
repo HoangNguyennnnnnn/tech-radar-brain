@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 13
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Công cụ lập trình mới — ty 1.0, TLA+ trên GPU, ZAR, font và GUI Rust — Chi tiết
@@ -17,7 +21,7 @@ Các công cụ và tài nguyên cho lập trình viên xuất hiện trên Hack
 - ZAR (Show HN): định dạng lưu trữ thay tar/zip/7z — nén zstd song song, truy cập ngẫu nhiên tức thì, lịch sử theo commit, khử trùng lặp, mã hoá, mount FUSE; viết bằng Rust, có CLI, GUI và thư viện. [[2026-12-03_radar_Show_HN_ZAR_A_new_archive_form|nguồn]]
 - SimDrop (Show HN): tiện ích macOS đưa các iOS simulator đang chạy vào sidebar Finder để kéo-thả file vào ra. [[2026-11-28_radar_Show_HN_SimDrop_Running_iOS_si|nguồn]]
 - rvoip: bộ thư viện VoIP viết bằng Rust — SIP, RTP, WebRTC, QUIC/WebTransport, Media over QUIC và agent giọng nói AI dùng chung một mô hình cuộc gọi, không cần SIP/media server bên ngoài. [[2026-11-27_radar_Rvoip_VoIP_stack_in_Rust|nguồn]]
-- Intel One Mono (2023): font monospace mã nguồn mở cho lập trình viên, thiết kế (Frere-Jones Type) chú trọng người thị lực kém. [[2026-11-27_radar_Intel_One_Mono_font_2023|nguồn]]
+- Intel One Mono (2023): [[Radar — Công cụ lập trình mới — ty 1.0, TLA+ trên GPU, ZAR, font và GUI Rust|font monospace]] mã nguồn mở cho lập trình viên, thiết kế (Frere-Jones Type) chú trọng người thị lực kém. [[2026-11-27_radar_Intel_One_Mono_font_2023|nguồn]]
 - Emittr (Show HN): biến điện thoại Android đã root thành bàn phím/chuột USB HID thật (USB gadget ConfigFS) để thao tác máy bị khoá USB, không cần cài gì lên máy đích. [[2026-11-21_radar_Show_HN_Nobody_blocks_a_keyboa|nguồn]]
 - Unref (Show HN): công cụ tìm code chết cho Python dựng trên parser của Ruff, viết bằng Rust. [[2026-11-21_radar_Show_HN_Unref_A_Python_dead_co|nguồn]]
 - Warpspec (Show HN): model checking TLA+ trên GPU nhanh hơn TLC 4.600 lần (PaxosCommit trong 3,65 giây), viết bằng CUDA/Rust. [[2026-12-03_radar_Show_HN_Warpspec_TLA_model_che|nguồn]]

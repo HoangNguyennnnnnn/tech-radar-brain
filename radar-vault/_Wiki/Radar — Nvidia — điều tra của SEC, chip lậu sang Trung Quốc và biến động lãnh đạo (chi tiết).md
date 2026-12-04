@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo — Chi tiết
@@ -14,7 +18,7 @@ source_count: 4
 
 Tin về Nvidia và Thung lũng Silicon trong hai tuần qua.
 
-- Bốn vụ án liên bang lần ra 974 triệu USD chip và máy chủ Nvidia bị cấm chuyển sang Trung Quốc: công ty vỏ bọc mua, giấy tờ giả che người mua, trung chuyển qua cảng Đông Nam Á; vi phạm có thể tới 20 năm tù. [[2026-11-30_radar_Four_federal_cases_trace_974M_|nguồn]]
+- Bốn vụ án liên bang lần ra 974 triệu USD chip và máy chủ [[NVIDIA]] bị cấm chuyển sang [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]]: công ty vỏ bọc mua, giấy tờ giả che người mua, trung chuyển qua cảng Đông Nam Á; vi phạm có thể tới 20 năm tù. [[2026-11-30_radar_Four_federal_cases_trace_974M_|nguồn]]
 - Nvidia phục chức CEO cho Jensen Huang (từ chức 13/11 sau tin về quan hệ ngoài hôn nhân); HĐQT cho biết có ý kiến từ cấp cao chính phủ Mỹ (CNBC). [[2026-11-24_radar_Nvidia_Reinstates_Jensen_Huang|nguồn]]
 - Bài O'Reilly 'What Happened to Silicon Valley?' nhìn lại sự thay đổi của Thung lũng Silicon. [[2026-11-23_radar_What_Happened_to_Silicon_Valle|nguồn]]
 - SEC Mỹ điều tra Nvidia, đang xem xét khả năng có vấn đề kế toán (nguồn tin qua MarketScreener; 252 điểm HN). [[2026-11-21_radar_US_SECs_Nvidia_probe_is_examin|nguồn]]

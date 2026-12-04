@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 17
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-12-04'
 ---
 
 # Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera — Chi tiết
@@ -14,9 +18,9 @@ source_count: 17
 
 12 bài arXiv về tái dựng và biểu diễn 3D.
 
-- VersionGS: Gaussian Splatting động gọn và chịu chuyển động nhanh nhờ 'Gaussian có phiên bản' — các phương pháp hiện có tụt 1,1–4,0 dB PSNR ở cảnh múa nhanh. [[2026-11-27_radar_VersionGS_Compact_and_Motion-R|nguồn]]
+- VersionGS: [[Gaussian Splatting]] động gọn và chịu chuyển động nhanh nhờ 'Gaussian có phiên bản' — các phương pháp hiện có tụt 1,1–4,0 dB PSNR ở cảnh múa nhanh. [[2026-11-27_radar_VersionGS_Compact_and_Motion-R|nguồn]]
 - Đồng bộ nhiều video quay cùng một sự kiện động qua quan hệ giữa các vật thể 3D thay vì bằng chứng mức pixel. [[2026-11-27_radar_Synchronizing_Cameras_via_3D_O|nguồn]]
-- Recall4D: trên video dài, chính sự quên chứ không phải lệch căn chỉnh giữa cửa sổ giới hạn tái dựng 4D feed-forward. [[2026-11-27_radar_Recall4D_Forgetting_Not_Misali|nguồn]]
+- Recall4D: trên video dài, chính sự quên chứ không phải lệch căn chỉnh giữa cửa sổ giới hạn [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera|tái dựng 4D]] feed-forward. [[2026-11-27_radar_Recall4D_Forgetting_Not_Misali|nguồn]]
 - Transformer hình học thị giác trực tuyến, thời gian tuyến tính, kiến trúc lai cho tái dựng 3D từ video (StreamVGGT phải cache mọi token cũ nên chi phí tăng bậc hai). [[2026-11-27_radar_Linear-Time_Online_Visual_Geom|nguồn]]
 - FoamSurf: biểu diễn Voronoi-surfel cho render khả vi cảnh nằm trong môi trường tán xạ (nước, sương mù, khói). [[2026-11-27_radar_FoamSurf_A_Voronoi-Surfel_Repr|nguồn]]
 - ArtTet: tái dựng vật có khớp thành mesh kín cho từng phần cứng kèm các khớp, từ quan sát đa góc ở hai trạng thái. [[2026-11-27_radar_ArtTet_Watertight_Part_Meshes_|nguồn]]
@@ -31,7 +35,7 @@ source_count: 17
 5 bài arXiv (3/12) về dựng và sửa cảnh 3D.
 
 - AGPO tối ưu dần theo điểm neo để sửa chi tiết hỏng, lỗi hình học và màu không ổn định giữa các góc nhìn của biểu diễn 3D Gaussian [[2026-12-03_radar_AGPO_Anchor-guided_progressive|nguồn]]
-- ARC3D: agent LLM dựng lại cảnh đường phố ngoài trời từ video nhiều góc và LiDAR thành mô hình 3D đầy đủ (cả phần bị che) và tách được từng vật [[2026-12-03_radar_ARC3D_Agentic_Reconstruction_o|nguồn]]
+- ARC3D: agent LLM dựng lại cảnh đường phố ngoài trời từ video nhiều góc và [[Radar — Xe tự hành và physical AI — dữ liệu tổng hợp, cảnh nguy hiểm, mô hình trên xe|LiDAR]] thành mô hình 3D đầy đủ (cả phần bị che) và tách được từng vật [[2026-12-03_radar_ARC3D_Agentic_Reconstruction_o|nguồn]]
 - PHT: 3 chỉ số không cần nhãn để chọn cách sinh lỗi giả (cố định, định hình hay thích ứng) khi huấn luyện bộ phát hiện bất thường 3D [[2026-12-03_radar_A_Label-Free_Rule_for_Choosing|nguồn]]
 - ExRaGS: dựng cảnh và mô phỏng cảm biến radar cho xe tự hành bằng Gaussian Splatting, tách hình học cảnh khỏi hiệu ứng tạo ảnh [[2026-12-03_radar_ExRaGS_Explaining_Radar_Observ|nguồn]]
 - GRACE: mô hình dựng 3D một lượt khái quát được cho nhiều loại camera (cả góc rộng) và nhiều môi trường [[2026-12-03_radar_GRACE_Generalizable_Reconstruc|nguồn]]
@@ -54,3 +58,6 @@ source_count: 17
 - [[2026-11-21_radar_HDR-GS_Efficient_High_Dynamic_|HDR-GS: Efficient High Dynamic Range Novel View Synthesis at 1000x Speed via Gaussian Splatting]] · [link](https://arxiv.org/abs/2405.15125) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Do_Deep_Stereo_Models_Learn_Sh|Do Deep Stereo Models Learn Shape Priors?]] · [link](https://arxiv.org/abs/2611.25113) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Accord_Universal_Online_Metric|Accord: Universal Online Metric Localization and Dense Mapping from one Camera and an IMU]] · [link](https://arxiv.org/abs/2611.25279) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — 4. Đồ họa 3D & Gaussian Splatting]]

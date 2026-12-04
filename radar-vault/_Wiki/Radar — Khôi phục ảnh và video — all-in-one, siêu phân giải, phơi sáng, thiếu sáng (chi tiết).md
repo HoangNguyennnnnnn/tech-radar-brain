@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng — Chi tiết
@@ -14,7 +18,7 @@ source_count: 9
 
 6 bài arXiv về khôi phục và tăng cường chất lượng ảnh, video.
 
-- Thiết kế attention và feed-forward hiệu quả cho khôi phục ảnh all-in-one ở các tầng độ phân giải cao vốn tốn tính toán. [[2026-11-27_radar_What_Is_Redundant_at_High_Reso|nguồn]]
+- Thiết kế attention và feed-forward hiệu quả cho [[Radar — Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng|khôi phục ảnh]] all-in-one ở các tầng độ phân giải cao vốn tốn tính toán. [[2026-11-27_radar_What_Is_Redundant_at_High_Reso|nguồn]]
 - Tách dịch chuyển môi trường/cảm biến khỏi giao thức thu thập trong benchmark thị giác vật lý (chọn tham số camera theo môi trường). [[2026-11-27_radar_Separating_Environment_and_Sen|nguồn]]
 - Siêu phân giải dựa trên ảnh tham chiếu chính xác hơn: chỉ chuyển phần chi tiết tin cậy, tránh chi tiết trông thuyết phục nhưng sai nội dung. [[2026-11-27_radar_Recovering_What_Matters_Transf|nguồn]]
 - Trình mô phỏng 3D sinh dữ liệu có nhãn cho camera SPAD thụ động (photon đơn, phơi sáng ngắn cho thiếu sáng) vốn khan hiếm dữ liệu. [[2026-11-27_radar_A_3D_Simulator_for_Passive_SPA|nguồn]]

@@ -27,8 +27,8 @@ updated: 2026-09-19
 
 ## Điểm chính
 
-- pgrust tái triển khai PostgreSQL bằng Rust, đạt tốc độ xử lý phân tích nhanh hơn cả Postgres nguyên bản và ClickHouse nhờ cơ chế JIT và SIMD.
-- SurrealDB tận dụng Rust để hợp nhất nhiều mô hình dữ liệu (tài liệu, đồ thị, quan hệ, chuỗi thời gian) vào một công cụ duy nhất chạy được từ trình duyệt đến đám mây.
+- pgrust tái triển khai PostgreSQL bằng Rust, đạt tốc độ xử lý phân tích nhanh hơn cả [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] nguyên bản và ClickHouse nhờ cơ chế JIT và SIMD.
+- SurrealDB tận dụng Rust để hợp nhất nhiều mô hình dữ liệu (tài liệu, đồ thị, quan hệ, [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|chuỗi thời gian]]) vào một công cụ duy nhất chạy được từ trình duyệt đến đám mây.
 - [[Radar — Làn sóng Viết lại Công cụ Hệ thống và Hạ tầng bằng Ngôn ngữ Rust|uutils coreutils]] và [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở|RustPython]] tiếp tục mục tiêu thay thế các công cụ GNU cơ bản và trình thông dịch CPython bằng các phiên bản viết hoàn toàn bằng Rust.
 - OpenCADStudio và rhwp đưa các ứng dụng CAD 2D/3D và trình soạn thảo tài liệu văn phòng HWP lên môi trường web thông qua WebAssembly (WASM).
 - pgrust tái triển khai cơ sở dữ liệu Postgres bằng Rust, hướng tới hiệu năng phân tích nhanh hơn cả Postgres gốc và ClickHouse.

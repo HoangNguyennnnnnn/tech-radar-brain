@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - LingBot-Map
 - 3D Reconstruction
 - Geometric Context Transformer
 - ECCV
-updated: '2026-10-18'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-10-18'
 ---
 
 # Thị giác Máy tính và Tái tạo Không gian 3D
@@ -22,7 +22,7 @@ source_count: 1
 ## Điểm chính
 
 - LingBot-Map đề xuất mô hình nền tảng 3D dạng feed-forward cho phép tái tạo không gian 3D dạng luồng (streaming) đạt tốc độ ~20 FPS.
-- Ứng dụng kiến trúc Geometric Context Transformer để xử lý định vị tọa độ và sửa lỗi trôi (drift correction) trên chuỗi video dài.
+- Ứng dụng kiến trúc Geometric Context Transformer để xử lý định vị tọa độ và sửa lỗi trôi (drift correction) trên chuỗi [[Radar — VLM cho video và suy luận không gian|video dài]].
 
 ## Chi tiết
 

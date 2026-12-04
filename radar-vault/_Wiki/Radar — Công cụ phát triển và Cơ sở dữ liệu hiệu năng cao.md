@@ -26,7 +26,7 @@ updated: '2026-09-09'
 - Xu hướng viết lại các công cụ phát triển và cơ sở dữ liệu bằng Rust để đạt tốc độ vượt trội (10x - 100x).
 - Sự trỗi dậy của các runtime và toolkit hợp nhất (Bun, Nitro) giúp đơn giản hóa quy trình phát triển JavaScript/TypeScript.
 - Các giải pháp quản lý môi trường phát triển có tính tái lập cao dựa trên Nix (Devenv).
-- Dự án tái cấu trúc cơ sở dữ liệu kinh điển (Postgres) bằng Rust nhằm tối ưu hóa hiệu năng phân tích và quản lý bộ nhớ.
+- Dự án tái cấu trúc cơ sở dữ liệu kinh điển ([[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]]) bằng Rust nhằm tối ưu hóa hiệu năng phân tích và quản lý bộ nhớ.
 
 ## Chi tiết
 

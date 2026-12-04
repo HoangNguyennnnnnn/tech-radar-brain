@@ -16,7 +16,7 @@ updated: 2026-09-22
 
 ## Tổng hợp đầy đủ
 
-- **Giáo dục & Học tập**: freeCodeCamp hoạt động như một tổ chức từ thiện được tài trợ bởi cộng đồng, cung cấp các khóa học tự học về Web Design, Python, Relational Databases. Stanford University chia sẻ các bài tập cho khóa học CS146S (The Modern Software Developer) học kỳ Thu 2025/2026 sử dụng Python 3.12 và Poetry.
+- **Giáo dục & [[Radar — Học tập, lưu trữ web và cộng đồng trên Show HN|Học tập]]**: freeCodeCamp hoạt động như một tổ chức từ thiện được tài trợ bởi cộng đồng, cung cấp các khóa học tự học về Web Design, Python, Relational Databases. Stanford University chia sẻ các bài tập cho khóa học CS146S (The Modern Software Developer) học kỳ Thu 2025/2026 sử dụng Python 3.12 và Poetry.
 - **Tiện ích gia đình & Cá nhân**:
   - *Actual Budget*: Ứng dụng tài chính mã nguồn mở hỗ trợ phương pháp ngân sách phong bì (Envelope budgeting), có thể triển khai qua Docker, Fly.io, PikaPods hoặc chạy ứng dụng cục bộ trên Windows/Mac/Linux.
   - *EchoMuse*: Thay thế firmware Alexa bằng máy chủ Go siêu nhẹ và bộ điều khiển Python chạy mô hình openwakeword, hỗ trợ tính năng ngắt lời (barge-in) bằng bộ khử tiếng vang speexdsp và điều khiển đa phòng thông minh.

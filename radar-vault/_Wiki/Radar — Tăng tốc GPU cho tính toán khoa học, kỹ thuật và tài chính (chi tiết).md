@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Tăng tốc GPU cho tính toán khoa học, kỹ thuật và tài chính — Chi tiết
@@ -12,10 +16,10 @@ source_count: 3
 
 ## Tổng hợp đầy đủ
 
-Ba bài hướng dẫn của NVIDIA về đưa tính toán khoa học và tài chính lên GPU.
+Ba bài hướng dẫn của [[NVIDIA]] về đưa tính toán khoa học và tài chính lên GPU.
 
 - NVIDIA hướng dẫn chuẩn bị dữ liệu thị trường (trade, quote theo micro giây) thành bar cho mô hình dự báo bằng Megatron Core. [[2026-11-25_radar_Prepare_Market_Data_for_Foreca|nguồn]]
-- NVIDIA cuDSS 1.0: bộ giải trực tiếp hệ tuyến tính thưa trên GPU cho mô phỏng kỹ thuật (kết cấu, CFD, mạch, lưới điện). [[2026-11-24_radar_Accelerating_Direct_Sparse_Sol|nguồn]]
+- NVIDIA [[Radar — Tăng tốc GPU cho tính toán khoa học, kỹ thuật và tài chính|cuDSS]] 1.0: bộ giải trực tiếp hệ tuyến tính thưa trên GPU cho mô phỏng kỹ thuật (kết cấu, CFD, mạch, lưới điện). [[2026-11-24_radar_Accelerating_Direct_Sparse_Sol|nguồn]]
 - NVIDIA tăng tốc DFT sóng phẳng (VASP) bằng gộp k-point và độ chính xác hỗn hợp — khâu tạo hàng chục–trăm triệu tính toán DFT để huấn luyện thế năng liên nguyên tử học máy (MLIP). [[2026-11-21_radar_Tackling_GPU_Bottlenecks_in_Pl|nguồn]]
 
 ## Nguồn (3)

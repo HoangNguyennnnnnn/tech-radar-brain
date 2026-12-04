@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["agent skill", "SkillsBench", "SCAFFOLD", "AGL-SKILL", "federated skill"]
-updated: 2026-12-03
-status: draft
+aliases:
+- agent skill
+- SkillsBench
+- SCAFFOLD
+- AGL-SKILL
+- federated skill
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Agent skill — hiệu quả thật, ghép nối và tái dùng an toàn
@@ -15,7 +24,7 @@ source_count: 7
 
 - Skill do người viết nâng tỉ lệ đạt trung bình ~16,6 điểm phần trăm trên SkillsBench nhưng làm giảm ở một số tác vụ — kiểm toán lại có tính nhiễu [[2026-11-27_radar_What_Does_Skill_Lift_Actually_|nguồn]].
 - Skill không tự ghép được: kỹ năng học riêng khó kết hợp và khó giữ [[2026-11-28_radar_When_Skills_Fail_to_Compose_Co|nguồn]]; skill chạy được hôm qua chưa chắc còn đủ căn cứ để dùng hôm nay (SCAFFOLD) [[2026-11-21_radar_SCAFFOLD_Toward_Warrant-Preser|nguồn]].
-- Sinh và mở rộng skill/tool: harness làm bộ tối ưu sinh skill (AGL-SKILL) [[2026-11-27_radar_AGL-SKILL_Coding_Harnesses_as_|nguồn]], đưa mô hình thị giác chuyên gia vào agent đã huấn luyện [[2026-11-21_radar_Continual_Tool-Space_Extension|nguồn]], học skill liên kết bảo vệ quỹ đạo nhạy cảm [[2026-11-28_radar_P-FedSkill_A_Personalized_Fede|nguồn]].
+- Sinh và mở rộng skill/tool: [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]] làm bộ tối ưu sinh skill (AGL-SKILL) [[2026-11-27_radar_AGL-SKILL_Coding_Harnesses_as_|nguồn]], đưa mô hình thị giác chuyên gia vào agent đã huấn luyện [[2026-11-21_radar_Continual_Tool-Space_Extension|nguồn]], học skill liên kết bảo vệ quỹ đạo nhạy cảm [[2026-11-28_radar_P-FedSkill_A_Personalized_Fede|nguồn]].
 - Skill viết cho mô hình tiên phong khi chạy với mô hình open-weight trong một science gateway [[2026-11-27_radar_Evaluating_Frontier-Model_Agen|nguồn]].
 
 ## Chi tiết

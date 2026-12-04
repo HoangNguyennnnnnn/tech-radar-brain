@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Học tập, lưu trữ web và cộng đồng trên Show HN — Chi tiết
@@ -12,7 +16,7 @@ source_count: 8
 
 ## Tổng hợp đầy đủ
 
-Tám dự án và tin về học tập, lưu trữ và cộng đồng trên Hacker News.
+Tám dự án và tin về [[Radar — Học tập, lưu trữ web và cộng đồng trên Show HN|học tập]], lưu trữ và cộng đồng trên Hacker News.
 
 - Show HN: web học kanji tiếng Nhật bằng cách hiểu các thành phần cấu tạo chữ. [[2026-12-02_radar_Show_HN_Learn_Japanese_kanji_b|nguồn]]
 - Venndetta (Show HN): trò đố Venn hằng ngày dựa trên số liệu thật (Pew, Gallup, CDC…). [[2026-11-30_radar_Show_HN_Venndetta_daily_Venn_d|nguồn]]

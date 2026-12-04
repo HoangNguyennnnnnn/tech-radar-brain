@@ -48,8 +48,8 @@ updated: '2026-08-02'
     - **MetaNCA**: Khung tự tổ chức trọng số mạng thần kinh nhân tạo (MLP, CNN, ResNet) thông qua các quy luật cục bộ được học bởi Weight Transformer mà không cần lan truyền ngược (backpropagation).
     - **Định luật về tính bền vững (Law of robustness)**: Chứng minh giả thuyết của Bubeck, Li và Nagaraj về hằng số Lipschitz tối thiểu đối với mạng thần kinh hai lớp có trọng số tùy ý (bao gồm mạng ReLU) khi khớp dữ liệu nhiễu.
     - **VectorizationLLM**: Trợ lý AI dựa trên LLM mã nguồn mở của Google kết hợp RAG để hướng dẫn sinh viên học lập trình vector hóa và phân tích Fourier trong MATLAB tại NYIT.
-    - **Học liên tục (Continual Learning)**: Nghiên cứu phân rã sự thay đổi của thế giới theo không gian (tên miền mới) và thời gian (trôi lệch dữ liệu), so sánh các phương pháp từ prompt-based, SFT, học tăng cường ([[Radar — Kỹ thuật Huấn luyện, Tinh chỉnh và Tối ưu hóa LLM|GRPO]]) đến nén ngữ cảnh.
-    - **Neurosymbolic Reasoning**: Tích hợp lập trình tập câu trả lời (ASP) với mô hình dựa trên năng lượng (Energy Based Models) cho phép tối ưu hóa liên tục trong không gian ẩn mà vẫn tuân thủ các ràng buộc logic cứng.
+    - **Học liên tục (Continual Learning)**: Nghiên cứu phân rã sự thay đổi của thế giới theo không gian (tên miền mới) và thời gian (trôi lệch dữ liệu), so sánh các phương pháp từ prompt-based, SFT, học tăng cường ([[Radar — Kỹ thuật Huấn luyện, Tinh chỉnh và Tối ưu hóa LLM|GRPO]]) đến [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|nén ngữ cảnh]].
+    - **[[Radar — Kiểm chứng hình thức và bảo đảm có chứng minh cho hệ AI|Neurosymbolic]] Reasoning**: Tích hợp lập trình tập câu trả lời (ASP) với mô hình dựa trên năng lượng (Energy Based Models) cho phép tối ưu hóa liên tục trong không gian ẩn mà vẫn tuân thủ các ràng buộc logic cứng.
 
 ## Nguồn (31)
 - [[2026-07-11_radar_GPT-56_Sol_Ultra_produces_proo|GPT-5.6 Sol Ultra produces proof of the Cycle Double Cover Conjecture [pdf]]] · [link](https://cdn.openai.com/pdf/04d1d1e4-bc75-476a-97cf-49055cd98d31/cdc_proof.pdf) · 📅 Fri, 10 Jul 2026 18:29:19 +0000

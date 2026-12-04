@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 14
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic — Chi tiết
@@ -14,7 +18,7 @@ source_count: 14
 
 8 bài arXiv về tối ưu hoá, lập kế hoạch và vai trò của LLM trong đó.
 
-- EvoScore: tìm kiếm chương trình tiến hoá có LLM dẫn đường để sinh heuristic xếp hình chữ nhật 2D trực tuyến. [[2026-12-01_radar_EvoScore_LLM-Guided_Evolutiona|nguồn]]
+- EvoScore: tìm kiếm chương trình tiến hoá có LLM dẫn đường để sinh [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|heuristic]] xếp hình chữ nhật 2D trực tuyến. [[2026-12-01_radar_EvoScore_LLM-Guided_Evolutiona|nguồn]]
 - Hồi sinh CuDPlan — bộ lập kế hoạch cổ điển tối ưu chi phí chạy trên GPU — sau thời gian dài không biên dịch được trên phần cứng mới, và mở rộng thêm. [[2026-12-01_radar_After_15_Years_of_a_Sleeping_B|nguồn]]
 - Mô hình quyết định đa dụng dẫn đường tinh chỉnh cấu hình hệ AI với ngân sách hạn chế. [[2026-11-28_radar_General-Purpose_Decision_Model|nguồn]]
 - Các mẫu lỗi khi LLM mô hình hoá bài toán tối ưu công nghiệp từ ngôn ngữ tự nhiên — hay sinh mô hình không chạy được hoặc sai ràng buộc. [[2026-11-27_radar_Understanding_Failure_Patterns|nguồn]]
@@ -30,7 +34,7 @@ source_count: 14
 - Thiết kế thí nghiệm Bayes trên đồ thị tìm kiếm: chứng nhận hành động đầu tiên là tối ưu mà không cần biết hết các bước tiếp theo [[2026-12-03_radar_Certify_the_decision_not_the_o|nguồn]]
 - Logic vị từ lạc quan (OPL) cho tối ưu Bayes đa mục tiêu khi các mục tiêu được đánh giá đồng thời ở những điểm khác nhau [[2026-12-03_radar_Optimistic_Predicate_Logic_Ret|nguồn]]
 - Phân tích nền tảng của bộ giải SAT dựa trên gradient: tương tác giữa quá trình tối ưu, cấu trúc bài toán, phép biến đổi công thức và mạng nơ-ron [[2026-12-03_radar_On_the_fundamentals_of_gradien|nguồn]]
-- Học cách giải bất đẳng thức biến phân không thế năng (cân bằng nhiều bên trong thị trường năng lượng, đấu giá, giao thông) bằng extragradient khấu hao, thay vì giải lại mỗi khi đổi tham số [[2026-12-03_radar_Learning_to_Solve_Non-Potentia|nguồn]]
+- Học cách giải bất đẳng thức biến phân không thế năng (cân bằng nhiều bên trong thị trường năng lượng, đấu giá, [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]]) bằng extragradient khấu hao, thay vì giải lại mỗi khi đổi tham số [[2026-12-03_radar_Learning_to_Solve_Non-Potentia|nguồn]]
 - Kiểm chứng và tinh chỉnh kết hợp nơ-ron–ký hiệu khi LLM dịch bài toán thực tế thành mô hình tối ưu, vì kiểm tra cả mô hình bằng tay rất khó [[2026-12-03_radar_Neuro-Symbolic_Verification_an|nguồn]]
 
 ## Nguồn (14)

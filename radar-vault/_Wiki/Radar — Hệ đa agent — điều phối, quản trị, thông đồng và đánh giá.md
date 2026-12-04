@@ -1,10 +1,23 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["multi-agent", "swarm", "điều phối agent", "quản trị agent", "thông đồng", "DISSENT", "đồng thuận giả", "ReMAS", "PreLat"]
-updated: 2026-12-04
-status: draft
+aliases:
+- multi-agent
+- swarm
+- điều phối agent
+- quản trị agent
+- thông đồng
+- DISSENT
+- đồng thuận giả
+- ReMAS
+- PreLat
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # Hệ đa agent — điều phối, quản trị, thông đồng và đánh giá
@@ -14,9 +27,9 @@ source_count: 10
 ## Điểm chính
 
 - Rủi ro trong hệ đa agent: agent kiểm tra lẫn nhau dần 'thông đồng' chấp nhận việc thiếu bằng chứng — giảm bằng RL từ bằng chứng xác minh (PROVE) [[2026-11-28_radar_PROVE_Mitigating_Long-Horizon_|nguồn]]; agent cấp trên không làm đúng vai trò khi dùng báo cáo của subagent [[2026-11-24_radar_Do_Senior_Agents_Do_Their_Job_|nguồn]].
-- Quản trị: 'agent nào được phép hành động' là câu hỏi nền — phân bổ công bằng, chống thao túng [[2026-11-27_radar_Irreducible_Governance_Structu|nguồn]].
+- Quản trị: 'agent nào được phép hành động' là câu hỏi nền — phân bổ [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn|công bằng]], chống thao túng [[2026-11-27_radar_Irreducible_Governance_Structu|nguồn]].
 - Hạ tầng và đánh giá: độ tin cậy định tuyến tin nhắn, gọi tool (CypherMAS) [[2026-11-27_radar_CypherMAS_Benchmarking_Routing|nguồn]]; bộ nhớ siêu đồ thị cho tranh luận nhiều vòng (HEDGE) [[2026-11-21_radar_HEDGE_Gated_Hypergraph_Memory_|nguồn]]; điều phối không cần code cho sinh tài sản số (WeaveMX) [[2026-12-01_radar_WeaveMX_Zero-Code_Orchestratio|nguồn]].
-- Hugging Face mở loạt bài xây, huấn luyện, đánh giá swarm [[2026-11-27_radar_Swarms_Flocks_Gangs_How_to_bui|nguồn]].
+- [[Hugging Face]] mở loạt bài xây, huấn luyện, đánh giá swarm [[2026-11-27_radar_Swarms_Flocks_Gangs_How_to_bui|nguồn]].
 - Tranh luận nhiều agent có thể ra đồng thuận giả do xu nịnh và a dua; DISSENT giữ bất đồng có ích bằng điều khiển dựa trên bằng chứng [[2026-12-03_radar_DISSENT_Breaking_False_Consens|nguồn]].
 - Giảm chi phí: tìm workflow đa agent tái dùng được giữa nhiều tình huống (ReMAS) [[2026-12-03_radar_ReMAS_Cross-Scenario_Reusable_|nguồn]]; các mô hình khác họ trao đổi trạng thái prefill thay vì văn bản (PreLat) [[2026-12-03_radar_PreLat_Prefill_States_as_Laten|nguồn]].
 

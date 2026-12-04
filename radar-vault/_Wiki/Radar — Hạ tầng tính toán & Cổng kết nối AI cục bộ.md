@@ -22,7 +22,7 @@ updated: '2026-07-26'
 
 ## Điểm chính
 
-- [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ|Rapid-MLX]] tối ưu hóa tốc độ chạy AI cục bộ trên [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ|Apple Silicon]], đạt hiệu năng nhanh gấp 2-4 lần so với [[Radar — Tiến bộ Kỹ thuật, Tối ưu hóa và Mã nguồn mở trong AI|Ollama]].
+- [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ|Rapid-MLX]] tối ưu hóa tốc độ chạy [[Radar — Chạy LLM cục bộ — lượng tử ≤3-bit, MoE trên SSD, llama.cpp cho AMD|AI cục bộ]] trên [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ|Apple Silicon]], đạt hiệu năng nhanh gấp 2-4 lần so với [[Radar — Tiến bộ Kỹ thuật, Tối ưu hóa và Mã nguồn mở trong AI|Ollama]].
 - OmniRoute cung cấp cổng kết nối AI ([[Radar — Cổng kết nối Quản lý API & Điều phối Cấu hình AI|AI Gateway]]) miễn phí theo giấy phép MIT, tổng hợp tài nguyên từ hơn 290 nhà cung cấp.
 - [[Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways|SkyPilot]] ra mắt tính năng "SkyPilot Sandboxes" cho phép chạy mã không đáng tin cậy do LLM tạo ra trên cụm Kubernetes có sẵn.
 - LLMfit hỗ trợ người dùng đo lường hiệu năng phần cứng thực tế (RAM, CPU, GPU) và đề xuất mô hình LLM phù hợp nhất để vận hành cục bộ.

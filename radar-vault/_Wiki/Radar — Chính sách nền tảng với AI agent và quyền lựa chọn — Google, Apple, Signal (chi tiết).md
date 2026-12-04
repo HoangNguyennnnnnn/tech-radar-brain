@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Chính sách nền tảng với AI agent và quyền lựa chọn — Google, Apple, Signal — Chi tiết
@@ -15,7 +19,7 @@ source_count: 3
 Ba tin về cách các nền tảng lớn kiểm soát đường đi của agent, ứng dụng và dữ liệu.
 
 - Google đưa 8 MCP server Workspace vào GA và thêm điều khoản API: từ 1/2/2027 mọi công cụ 'là hoặc được điều khiển bởi AI Agent' phải vào Gmail, Drive, Calendar qua các server này — nhưng server Gmail không gửi được email (chỉ tìm, đọc, tạo nháp, sắp xếp). [[2026-11-27_radar_Google_Will_Make_AI_Agents_Use|nguồn]]
-- Mozilla: vì sao iOS vẫn chưa có trình duyệt không dùng WebKit — dù Đạo luật DMA của EU từ 2024 buộc Apple cho chọn trình duyệt mặc định và lượng dùng Firefox hằng ngày trên iOS đã tăng gấp đôi. [[2026-11-22_radar_Why_there_are_still_no_non-Web|nguồn]]
+- Mozilla: vì sao iOS vẫn chưa có trình duyệt không dùng [[Radar — Chính sách nền tảng với AI agent và quyền lựa chọn — Google, Apple, Signal|WebKit]] — dù Đạo luật DMA của EU từ 2024 buộc Apple cho chọn trình duyệt mặc định và lượng dùng Firefox hằng ngày trên iOS đã tăng gấp đôi. [[2026-11-22_radar_Why_there_are_still_no_non-Web|nguồn]]
 - Signal (Meredith Whittaker) chặn các AI agent tích hợp sẵn trong hệ điều hành di động thu thập, lưu dữ liệu Signal; trước đó từng phải làm tương tự với Windows. [[2026-11-21_radar_Restricting_AI_agents_in_mobil|nguồn]]
 
 ## Nguồn (3)

@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Claude Code
 - Codex
@@ -15,6 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-10-14'
 ---
 
@@ -27,7 +27,7 @@ updated: '2026-10-14'
 - Sự bùng nổ của các công cụ tối ưu hóa token và bộ nhớ đệm cho AI Agent như `jCodeMunch MCP` (giảm 95%+ token) và `Context Mode` (giảm 98% dung lượng phản hồi thô).
 - Xu hướng chuyển đổi tài liệu tĩnh thành kỹ năng thực thi trực tiếp qua `book-to-skill` (giảm 24x-51x lượng token tiêu thụ).
 - Các bộ khung hướng dẫn thiết kế giao diện và phương pháp luận lập trình chuyên biệt cho Agent như `Impeccable` và `Superpowers`.
-- Hệ thống vận hành đa nền tảng `ECC` giúp tối ưu hóa bản năng, bộ nhớ và bảo mật cho các Agent harness phổ biến.
+- Hệ thống vận hành đa nền tảng `ECC` giúp tối ưu hóa bản năng, bộ nhớ và bảo mật cho các [[Radar — Harness và công cụ quanh coding agent (Show HN, Hugging Face)|Agent harness]] phổ biến.
 - `buildwithclaude` đóng vai trò là trung tâm khám phá kỹ năng và plugin cho hệ sinh thái Claude Code với hơn 20.000 plugin cộng đồng.
 
 ## Chi tiết

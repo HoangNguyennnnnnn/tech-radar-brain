@@ -17,7 +17,7 @@ updated: '2026-07-11'
 ## Điểm chính
 
 - Khảo sát 78 công trình nghiên cứu (giai đoạn 2021-2026) về tối ưu hóa chung dạng sóng OFDM và cấu hình bề mặt phản xạ thông minh (RIS) trong mạng 6G.
-- Phân loại các nghiên cứu thành 4 thế hệ giải pháp: tối ưu lồi, tìm kiếm heuristic, [[Học tăng cường]] sâu (DRL) và các phương pháp mới nổi (mô hình nền tảng, mô hình khuếch tán).
+- Phân loại các nghiên cứu thành 4 thế hệ giải pháp: tối ưu lồi, tìm kiếm [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|heuristic]], [[Học tăng cường]] sâu (DRL) và các phương pháp mới nổi (mô hình nền tảng, mô hình khuếch tán).
 - Các phương pháp dựa trên học máy (ML) đạt 95-99% hiệu quả phổ của các bộ giải dựa trên mô hình toán học, nhưng có tốc độ suy luận nhanh hơn từ $10^2$ đến $10^4$ lần.
 - Phát hiện thuộc tính quy mô quan trọng: suy luận mạng nơ-ron trên GPU có thời gian xử lý không đổi (N-invariant) khi số lượng phần tử tăng từ N=16 lên N=128.
 

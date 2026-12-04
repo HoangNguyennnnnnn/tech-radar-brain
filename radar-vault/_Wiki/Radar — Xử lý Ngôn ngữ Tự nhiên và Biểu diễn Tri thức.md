@@ -22,7 +22,7 @@ updated: '2026-07-02'
 - Đánh giá độ trung thực của việc dịch ngôn ngữ tự nhiên sang mã chứng minh Lean, chỉ ra khoảng cách lớn giữa tỷ lệ biên dịch thành công (89,5%) và độ trung thực ngữ nghĩa (60.5%).
 - Giới thiệu HistoriQA-ThirdRepublic, bộ dữ liệu câu hỏi-đáp đa bước (multi-hop QA) bằng tiếng Pháp phục vụ nghiên cứu lịch sử từ các cuộc tranh luận nghị viện (1870-1940).
 - Mô hình NBS-RASN kết hợp mạng nơ-ron nông, suy luận Bayes và ký hiệu học để đánh giá rủi ro an ninh mạng có thể giải thích được (explainable).
-- Đề xuất surrogate khả vi cho giao điểm cạnh giúp tìm kiếm các góc nhìn 2D tối ưu để trực quan hóa các nhúng đồ thị cao chiều (high-dimensional graph embeddings).
+- Đề xuất surrogate khả vi cho giao điểm cạnh giúp tìm kiếm các góc nhìn 2D tối ưu để trực quan hóa các nhúng đồ thị cao chiều (high-dimensional [[Radar — Biểu diễn Đồ thị Không chắc chắn|graph embeddings]]).
 
 ## Chi tiết
 

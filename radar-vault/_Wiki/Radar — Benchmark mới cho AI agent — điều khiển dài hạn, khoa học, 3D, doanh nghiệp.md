@@ -1,10 +1,23 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["benchmark agent", "LongBusBench", "DeltaScience", "GUITAR-Bench", "MKA", "ρ-bench", "tính chủ động", "Hugging Face Hub", "Physical-Engineering's Last Exam"]
-updated: 2026-12-04
-status: draft
+aliases:
+- benchmark agent
+- LongBusBench
+- DeltaScience
+- GUITAR-Bench
+- MKA
+- ρ-bench
+- tính chủ động
+- Hugging Face Hub
+- Physical-Engineering's Last Exam
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-04'
 ---
 
 # Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp
@@ -13,12 +26,12 @@ source_count: 9
 
 ## Điểm chính
 
-- Tác vụ dài hạn có hệ quả trễ: điều khiển xe buýt (LongBusBench) [[2026-12-01_radar_LongBusBench_Benchmarking_LLM_|nguồn]], dự báo trong thế giới mô phỏng (ForecastBench-Sim) [[2026-12-01_radar_ForecastBench-Sim_Forecasting_|nguồn]].
-- Nghiệm thu như công việc thật: vấn đề khoa học (DeltaScience) [[2026-12-01_radar_DeltaScience_Benchmarking_AI_A|nguồn]], công việc tri thức đa phương thức (MKA) [[2026-11-21_radar_MKA_Evaluating_Multimodal_Know|nguồn]], tái dựng 3D/4D trong Blender (Asset4D-Bench) [[2026-11-28_radar_Asset4D-Bench_Benchmarking_Cod|nguồn]].
+- Tác vụ dài hạn có hệ quả trễ: điều khiển xe buýt (LongBusBench) [[2026-12-01_radar_LongBusBench_Benchmarking_LLM_|nguồn]], dự báo trong thế giới mô phỏng (ForecastBench-[[Radar — Hệ điều hành và Khung quản lý AI Agent|Sim]]) [[2026-12-01_radar_ForecastBench-Sim_Forecasting_|nguồn]].
+- Nghiệm thu như công việc thật: vấn đề khoa học (DeltaScience) [[2026-12-01_radar_DeltaScience_Benchmarking_AI_A|nguồn]], công việc tri thức đa phương thức (MKA) [[2026-11-21_radar_MKA_Evaluating_Multimodal_Know|nguồn]], [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera|tái dựng 3D]]/4D trong Blender (Asset4D-Bench) [[2026-11-28_radar_Asset4D-Bench_Benchmarking_Cod|nguồn]].
 - Khi agent đã viết được app, nút thắt chuyển sang kiểm chứng: GUITAR-Bench kiểm thử GUI không cần oracle [[2026-12-01_radar_GUITAR-Bench_Benchmarking_GUI_|nguồn]].
 - Doanh nghiệp mua nền tảng agentic nhanh hơn khả năng đo lường — đề xuất khung năng lực cho ngành chịu quản lý [[2026-11-21_radar_A_Capability_Framework_for_Eva|nguồn]].
-- ρ-bench đo tính chủ động hướng mục tiêu của agent theo vai ở 150 họ nhiệm vụ kinh doanh: Claude Opus 5.5 dẫn đầu (45,1%), DeepSeek 4.1 Flash 37,8%; thứ hạng đổi khi mục tiêu được nói rõ [[2026-12-03_radar_rho-bench_Evaluating_Goal-Dire|nguồn]].
-- Hugging Face chạy đánh giá agent dài hạn trọn trên Hub (6 mô hình mở, Physical-Engineering's Last Exam) [[2026-12-03_radar_Evaluating_agents_entirely_on_|nguồn]].
+- ρ-bench đo tính chủ động hướng mục tiêu của agent theo vai ở 150 họ nhiệm vụ kinh doanh: [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent|Claude Opus 5.5]] dẫn đầu (45,1%), DeepSeek 4.1 Flash 37,8%; thứ hạng đổi khi mục tiêu được nói rõ [[2026-12-03_radar_rho-bench_Evaluating_Goal-Dire|nguồn]].
+- Hugging Face chạy đánh giá agent dài hạn trọn trên Hub (6 [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người|mô hình mở]], Physical-Engineering's Last Exam) [[2026-12-03_radar_Evaluating_agents_entirely_on_|nguồn]].
 
 ## Chi tiết
 
@@ -34,3 +47,6 @@ source_count: 9
 - [[2026-11-28_radar_Asset4D-Bench_Benchmarking_Cod|Asset4D-Bench: Benchmarking Coding Agents for Editable 3D and 4D Reconstruction]] · [link](https://arxiv.org/abs/2611.33728) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_MKA_Evaluating_Multimodal_Know|MKA: Evaluating Multimodal Knowledge Agents on end-to-end professional tasks]] · [link](https://arxiv.org/abs/2611.25228) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_A_Capability_Framework_for_Eva|A Capability Framework for Evaluating Agentic AI Platforms in Regulated Enterprises]] · [link](https://arxiv.org/abs/2611.24039) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Chuẩn hóa Bộ Đánh giá (Benchmark) cho AI Agent và Mô hình Chuyên biệt]]

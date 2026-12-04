@@ -1,10 +1,21 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["hiệu quả năng lượng", "lưu trữ carbon", "phát thải giao thông", "GraphCast", "HVAC", "Axolotl", "dự báo thời tiết AI"]
-updated: 2026-12-04
-status: draft
+aliases:
+- hiệu quả năng lượng
+- lưu trữ carbon
+- phát thải giao thông
+- GraphCast
+- HVAC
+- Axolotl
+- dự báo thời tiết AI
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # AI cho năng lượng, khí hậu và ô nhiễm — toà nhà, carbon, phát thải, thời tiết
@@ -16,7 +27,7 @@ source_count: 6
 - Toà nhà: world model môi trường trong nhà giúp RL vượt quán tính nhiệt để tiết kiệm năng lượng (SDG 11, 13) [[2026-11-28_radar_Improving_Building_Energy_Effi|nguồn]]; nên ràng buộc hay vô hướng hoá yêu cầu tiện nghi khi tối thiểu chi phí điều khiển HVAC [[2026-11-28_radar_Should_Service_Requirements_Be|nguồn]].
 - Lưu trữ carbon địa chất: FlowersBench đánh giá mô hình thay thế qua nhiều cấu trúc địa chất [[2026-11-27_radar_FlowersBench_A_FluidFlower-Ins|nguồn]].
 - Ô nhiễm không khí đô thị: mô hình phát thải giao thông mức trung mô dung hoà tốc độ và độ chính xác [[2026-11-27_radar_Deep_Learning-Based_Mesoscopic|nguồn]].
-- Thời tiết: kiểm toán động lực học được bên trong GraphCast bằng sparse autoencoder [[2026-11-21_radar_Auditing_Learned_Dynamics_in_W|nguồn]].
+- Thời tiết: [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|kiểm toán]] động lực học được bên trong GraphCast bằng [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|sparse autoencoder]] [[2026-11-21_radar_Auditing_Learned_Dynamics_in_W|nguồn]].
 - Axolotl nối mô hình thời tiết AI với LLM qua trạng thái ẩn để viết bản nhận định dự báo theo vùng [[2026-12-03_radar_Axolotl_Generation_of_Area_For|nguồn]].
 
 ## Chi tiết

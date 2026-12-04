@@ -21,7 +21,7 @@ updated: '2026-07-22'
 
 - Đề xuất khung Transformer hai giai đoạn dựa trên GPT-2 để chẩn đoán lỗi vòng bi trong công nghiệp với lượng dữ liệu gán nhãn hạn chế (chỉ 10%).
 - Nghiên cứu giới hạn của các phép thử cấu trúc gộp (như xen kẽ Laplacian) trong việc tăng tốc khớp đồ thị con liên tục (CSM) trên đồ thị động.
-- EMRFormer ứng dụng mạng thần kinh spiking (SNN) hướng sự kiện để nhận dạng điều chế radar và truyền thông trên phần cứng neuromorphic tiết kiệm năng lượng.
+- EMRFormer ứng dụng mạng thần kinh spiking (SNN) hướng sự kiện để nhận dạng điều chế radar và truyền thông trên phần cứng [[Radar — Phần cứng AI tiết kiệm năng lượng — memristor, spiking, in-memory search|neuromorphic]] tiết kiệm năng lượng.
 - Xây dựng mạng lưới đồng xuất hiện thuật toán quy mô lớn đầu tiên dựa trên toàn văn các bài báo khoa học trong lĩnh vực [[Radar — Xử lý Ngôn ngữ Tự nhiên và Biểu diễn Tri thức|xử lý ngôn ngữ tự nhiên]] (NLP).
 
 ## Chi tiết

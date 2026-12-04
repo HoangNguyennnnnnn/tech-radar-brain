@@ -24,7 +24,7 @@ Dưới đây là bản tổng hợp tin công nghệ đã được tích hợp 
   - **ccgui (Desktop CC GUI)** là ứng dụng máy tính mã nguồn mở xây dựng bằng Tauri 2, React 18 và Rust. Công cụ này cung cấp giao diện đồ họa trực quan cho các runtime AI coding dạng dòng lệnh như Claude Code, Codex CLI, Kimi CLI, Grok CLI, DeepSeek Harness (DSH), và OpenCode. Người dùng có thể theo dõi luồng suy nghĩ (thinking traces), gọi công cụ (tool calls) và lượng token tiêu thụ trực tiếp trên GUI.
   - **Zeron** đóng vai trò là một control plane bản địa chạy ngầm (daemon) trên máy cục bộ để quản lý các tác nhân lập trình (Claude Code, Codex, Cursor, Devin, v.v.). Zeron hỗ trợ chế độ ngoại tuyến mặc định và cho phép đồng bộ hóa đa thiết bị (như điều khiển tác nhân chạy trên VPS từ laptop).
   - **OpenRig** cung cấp một khung quản lý (harness) chạy bằng Node.js và tmux, cho phép kết hợp Claude Code và Codex vào cùng một hệ thống để phối hợp làm việc nhóm theo cấu trúc YAML định nghĩa sẵn.
-  - **StarNet** là khung quản lý đa tác nhân (multi-agent harness) sử dụng giao diện pixel-art để mô phỏng trực quan các luồng công việc của agent.
+  - **StarNet** là khung quản lý đa tác nhân (multi-agent [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]]) sử dụng giao diện pixel-art để mô phỏng trực quan các luồng công việc của agent.
 
 - **Trợ lý lập trình thế hệ mới**:
   - **[[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới|Step-Code]]** của StepFun là trợ lý lập trình chạy trên terminal, tối ưu hóa hiệu suất token và hỗ trợ MCP, Agent Skills. Điểm nổi bật là tính năng tích hợp plugin `steppage` giúp xuất bản thư mục cục bộ thành một trang web tĩnh có thể chia sẻ chỉ bằng một câu lệnh. Công cụ này hỗ trợ phân rã tác vụ dài hạn.

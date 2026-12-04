@@ -1,10 +1,24 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["UniMate", "Chandra OCR", "CCF-Deadlines", "UIUC Coursebook", "Free Programming Books", "coursebook", "free-programming-books", "Life Advancement Guide", "CS341 Coursebook", "Han Xiankai"]
-updated: 2026-12-03
-status: draft
+aliases:
+- UniMate
+- Chandra OCR
+- CCF-Deadlines
+- UIUC Coursebook
+- Free Programming Books
+- coursebook
+- free-programming-books
+- Life Advancement Guide
+- CS341 Coursebook
+- Han Xiankai
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Tài liệu học tập, Nghiên cứu & Phát triển bản thân
@@ -17,7 +31,7 @@ source_count: 6
 - **Chandra OCR 2** ra mắt mô hình nhận diện ký tự quang học tiên tiến, xử lý tốt các bảng biểu phức tạp, chữ viết tay và công thức toán học.
 - **ccf-deadlines** hỗ trợ các nhà nghiên cứu theo dõi thời hạn nộp bài của các hội nghị khoa học máy tính xếp hạng CCF trên toàn thế giới.
 - **"人生进阶指南" (Hành trình tiến bước cuộc đời)** của tác giả Hàn Tiên Khải chia sẻ phương pháp học tập suốt đời kết hợp với AI.
-- **UIUC Coursebook** và **Free Programming Books** cung cấp kho tài liệu học tập lập trình hệ thống và [[Radar — Nghiên cứu tối ưu hóa thuật toán, Đánh giá mô hình và Khoa học máy tính|khoa học máy tính]] miễn phí.
+- **UIUC Coursebook** và **Free Programming Books** cung cấp kho tài liệu [[Radar — Học tập, lưu trữ web và cộng đồng trên Show HN|học tập]] lập trình hệ thống và [[Radar — Nghiên cứu tối ưu hóa thuật toán, Đánh giá mô hình và Khoa học máy tính|khoa học máy tính]] miễn phí.
 - Các dự án cộng đồng cung cấp tài nguyên học tập lập trình và theo dõi hạn nộp bài báo khoa học hoàn toàn miễn phí.
 - CCF-Deadlines giúp các nhà nghiên cứu theo dõi thời hạn nộp bài của các hội nghị khoa học máy tính xếp hạng CCF trên toàn thế giới.
 - "Nhân sinh tiến giai chỉ nam" (Life Advancement Guide) của tác giả Hàn Tiên Khải chia sẻ phương pháp học tập suốt đời trong kỷ nguyên AI.

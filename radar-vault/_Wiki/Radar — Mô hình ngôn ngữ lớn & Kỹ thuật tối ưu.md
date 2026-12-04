@@ -22,10 +22,10 @@ updated: '2026-08-31'
 
 ## Điểm chính
 
-- Thư viện Flash Linear Attention (fla) cung cấp các khối phần cứng tối ưu cho các kiến trúc mô hình mới như Mamba3, Gated DeltaNet 2 và YOCO.
+- Thư viện Flash Linear Attention (fla) cung cấp các khối phần cứng tối ưu cho các kiến trúc mô hình mới như Mamba3, [[Radar — Kiến trúc mô hình ngôn ngữ — linear attention, bảng n-gram, RoPE, residual|Gated DeltaNet]] 2 và YOCO.
 - Soup cho phép tinh chỉnh (fine-tune) và hậu huấn luyện LLM chỉ với một file cấu hình YAML, hỗ trợ huấn luyện mô hình 8B trên GPU laptop 4GB.
-- Dự án Heretic phát triển công cụ tự động loại bỏ rào cản kiểm duyệt (safety alignment) của LLM mà không cần huấn luyện lại tốn kém.
-- [[Radar — Trích xuất Dữ liệu, Tìm kiếm và Quản lý Tri thức bằng AI|Hyper-Extract]] hỗ trợ chuyển đổi văn bản phi cấu trúc thành đồ thị tri thức và hypergraph bằng LLM thông qua một câu lệnh duy nhất.
+- Dự án Heretic phát triển công cụ tự động loại bỏ rào cản kiểm duyệt (safety [[Radar — Căn chỉnh và an toàn mô hình — giám sát, reward hacking, chuẩn mực văn hoá|alignment]]) của LLM mà không cần huấn luyện lại tốn kém.
+- [[Radar — Trích xuất Dữ liệu, Tìm kiếm và Quản lý Tri thức bằng AI|Hyper-Extract]] hỗ trợ chuyển đổi văn bản phi cấu trúc thành [[Radar — Sáng tác bằng LLM — đa dạng đầu ra và văn phong cá nhân|đồ thị tri thức]] và hypergraph bằng LLM thông qua một câu lệnh duy nhất.
 
 ## Chi tiết
 

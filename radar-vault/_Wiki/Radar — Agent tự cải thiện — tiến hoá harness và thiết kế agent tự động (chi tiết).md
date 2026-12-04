@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động — Chi tiết
@@ -12,7 +16,7 @@ source_count: 6
 
 ## Tổng hợp đầy đủ
 
-4 bài arXiv về agent tự cải thiện harness, evaluator và kiến trúc của chính mình.
+4 bài arXiv về agent tự cải thiện [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]], evaluator và kiến trúc của chính mình.
 
 - TransHarness: tiến hoá harness cho coding agent sao cho cải thiện chuyển giao được sang tác vụ mới, thay vì overfit benchmark dùng để tiến hoá. [[2026-11-28_radar_TransHarness_From_Benchmark_Ov|nguồn]]
 - GUARD: ổn định tự cải thiện đệ quy bằng dẫn hướng regret — agent tự sửa harness (prompt, skill, luật tool, bộ nhớ) từ kinh nghiệm mà không có chấm điểm ngoài thường bị thoái lui. [[2026-11-21_radar_GUARD_Stabilizing_Recursive_Se|nguồn]]
@@ -22,7 +26,7 @@ source_count: 6
 **🔄 Bổ sung 2026-12-04:**
 2 bài arXiv (3/12) về mô hình và agent tự cải thiện.
 
-- CogArch: nhóm mô hình nhỏ mô phỏng cách người giải bài; fine-tune lặp trên đáp án đúng có thể giỏi bài này nhưng mất khả năng giải bài khác [[2026-12-03_radar_CogArch_An_Empirical_Study_of_|nguồn]]
+- CogArch: nhóm mô hình nhỏ mô phỏng cách người giải bài; [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]] lặp trên đáp án đúng có thể giỏi bài này nhưng mất khả năng giải bài khác [[2026-12-03_radar_CogArch_An_Empirical_Study_of_|nguồn]]
 - SC2SE: tích kinh nghiệm tự sửa lỗi thành kỹ năng dùng lại để agent tự tiến hoá lúc giải toán [[2026-12-03_radar_From_Self-Correction_to_Self-E|nguồn]]
 
 ## Nguồn (6)

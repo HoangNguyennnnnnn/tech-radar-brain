@@ -1,5 +1,4 @@
 ---
-type: note
 source_count: 15
 status: draft
 tags:
@@ -7,6 +6,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-11-01'
 ---
 
@@ -29,11 +29,11 @@ updated: '2026-11-01'
   - `midday`: Trợ lý kinh doanh tích hợp AI dành cho người làm việc tự do (freelancer), hỗ trợ theo dõi thời gian, xuất hóa đơn, tự động đối chiếu biên lai và quản lý tài chính.
   - `asciimoo/hister`: Công cụ tìm kiếm cá nhân bảo mật, lập chỉ mục toàn bộ nội dung các trang web đã truy cập và tệp tin cục bộ, hỗ trợ truy vấn qua giao diện web, terminal hoặc MCP.
   - `evolution-api`: API tích hợp WhatsApp mã nguồn mở, hỗ trợ cả WhatsApp Web (dựa trên Baileys) và WhatsApp Cloud API chính thức, kết nối với nhiều nền tảng như Typebot, Dify, OpenAI.
-  - `googleworkspace/cli` (gws): Công cụ dòng lệnh hợp nhất cho Google Workspace, tự động cập nhật lệnh từ Google Discovery Service và tích hợp sẵn 40+ kỹ năng cho AI agent.
+  - `googleworkspace/cli` (gws): Công cụ dòng lệnh hợp nhất cho [[Radar — Chính sách nền tảng với AI agent và quyền lựa chọn — Google, Apple, Signal|Google Workspace]], tự động cập nhật lệnh từ Google Discovery Service và tích hợp sẵn 40+ kỹ năng cho AI agent.
   - `tonhowtf/omniget`: Ứng dụng desktop mã nguồn mở tải khóa học, video, nhạc và sách từ hơn 1,800 trang web mà không cần dòng lệnh.
-  - `home-assistant/core`: Hệ thống tự động hóa nhà thông minh mã nguồn mở, ưu tiên kiểm soát cục bộ và quyền riêng tư.
+  - `home-assistant/core`: Hệ thống tự động hóa [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|nhà thông minh]] mã nguồn mở, ưu tiên kiểm soát cục bộ và quyền riêng tư.
   - `yashmulgaonkar/FlightScnr_Pi`: Thiết bị theo dõi radar chuyến bay và tàu biển thời gian thực chạy trên Raspberry Pi với màn hình tròn 4 inch.
-  - `htdt/godogen`: Công cụ phát triển game tự trị cho Godot, Bevy và Babylon.js sử dụng Claude Code và Codex.
+  - `htdt/godogen`: Công cụ [[Radar — Coding agent làm game và AI chơi thử game|phát triển game]] tự trị cho Godot, Bevy và Babylon.js sử dụng Claude Code và Codex.
   - `seerr-team/seerr`: Trình quản lý yêu cầu và khám phá phương tiện truyền thông mã nguồn mở cho Jellyfin, Plex và Emby.
 
 ## Nguồn (15)

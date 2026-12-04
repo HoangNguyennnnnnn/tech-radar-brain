@@ -23,7 +23,7 @@ updated: '2026-07-06'
 - Nghiên cứu tinh chỉnh mô hình TrOCR cho tác vụ nhận dạng văn bản viết tay (HTR) trên các bản thảo trung cổ thế kỷ 13.
 - Đề xuất RetiSEM, khung mô hình hóa phương trình cấu trúc ràng buộc miền để khôi phục biểu đồ nhân quả từ dữ liệu y sinh phân mảnh.
 - Ra mắt ATRIA, hệ thống báo cáo điện tâm đồ (ECG) đa tác nhân mô phỏng quy trình làm việc lặp đi lặp lại của bác sĩ lâm sàng.
-- Phát triển khung giải mã tín hiệu não (EEG) zero-shot xuyên đối tượng và xuyên tác vụ trên tập dữ liệu Healthy Brain Network.
+- Phát triển khung giải mã tín hiệu não ([[Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI|EEG]]) zero-shot xuyên đối tượng và xuyên tác vụ trên tập dữ liệu Healthy Brain Network.
 
 ## Chi tiết
 

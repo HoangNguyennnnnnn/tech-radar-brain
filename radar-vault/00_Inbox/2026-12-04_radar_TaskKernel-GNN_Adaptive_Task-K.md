@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-04
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.03404
+published: "Thu, 03 Dec 2026 00:00:00 -0500"
+---
+
+# TaskKernel-GNN: Adaptive Task-Kernel Graph Neural Networks for Scientific Dynamics
+
+> Nguồn: https://arxiv.org/abs/2612.03404 · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+
+arXiv:2612.03404v1 Announce Type: new 
+Abstract: Scientific dynamical systems often contain mechanisms that are partly known, such as diffusion, local reactions, and particle interactions, while their relative contributions and unmodeled components must be learned from data. We propose TaskKernel-GNN, which represents known local mechanisms as parameterized candidate task kernels and adds neural kernels to compensate for dynamics outside the prior library. Independent mixture weights are learned for message generation and node update, separating inter-node interactions from local responses. Candidate analytical kernels are calibrated using fixed root-mean-square scales estimated from training data. We evaluate the model on two-dimensional reaction--diffusion dynamics, three-dimensional cardiac electrophysiology, and molecular energy and force prediction. In the in-distribution PDEBench test, relative to the strongest baseline for each structural metric, TaskKernel-GNN reduces the deviations of the final-step amplitude and gradient-norm ratios from the ideal value of one by 69.3\% and 83.9\%, respectively. In openCARP fine-mesh extrapolation, it reduces local-activation-time mean absolute error by about 85\% relative to MeshGraphNet on jointly activated nodes. On entirely unseen ISO17 molecules, it reduces mean absolute error in atomic force components by 11.3\% relative to PaiNN. Controlled ablations further show that neural completion lowers rollout error when candidate mechanisms are incomplete and 4, 16, or 64 training trajectories are available, whereas error increases with only one trajectory. TaskKernel-GNN therefore provides a unified framework for grey-box scientific dynamics in which useful but incomplete priors can be combined with data-driven compensation.Code is available at https://github.com/CXY0112/TaskKernel-GNN.

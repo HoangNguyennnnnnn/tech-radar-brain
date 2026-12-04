@@ -27,7 +27,7 @@ updated: '2026-09-04'
 - Unsloth ra mắt ứng dụng desktop hỗ trợ chạy, huấn luyện cục bộ các mô hình lớn (Qwen, Kimi K3, Gemma 4) và tích hợp gọi công cụ cho các agent.
 - Fizgig 5.0 cho phép tinh chỉnh toàn phần (full fine-tuning) các mô hình cơ sở như MiniMax H3 và Krea 2 trên GPU tiêu dùng từ 16GB VRAM.
 - Heretic tự động loại bỏ bộ lọc an toàn (censorship) của LLM bằng kỹ thuật triệt tiêu định hướng (abliteration) kết hợp tối ưu hóa tham số qua Optuna.
-- Cộng đồng Club-3090 chia sẻ các cấu hình Docker Compose tối ưu để chạy các mô hình lớn (Qwen3.6, [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|Gemma 4]]) trên card [[Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)|đồ họa]] RTX 3090/4090/5090 tại nhà.
+- Cộng đồng Club-3090 chia sẻ các cấu hình Docker Compose tối ưu để chạy các mô hình lớn ([[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|Qwen3]].6, [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|Gemma 4]]) trên card [[Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)|đồ họa]] RTX 3090/4090/5090 tại nhà.
 
 ## Chi tiết
 

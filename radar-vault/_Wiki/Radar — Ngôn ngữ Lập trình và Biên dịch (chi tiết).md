@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 2
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
+type: note
 updated: '2026-11-03'
-status: draft
-source_count: 2
 ---
 
 # Ngôn ngữ Lập trình và Biên dịch — Chi tiết
@@ -16,7 +16,7 @@ source_count: 2
 
 ## Tổng hợp đầy đủ
 
-- **Ngôn ngữ Lập trình Mới:** Bend (31) là một ngôn ngữ lập trình nhanh, ngăn chặn lỗi AI thông qua chứng minh, với mục tiêu đạt hiệu suất cao và khả năng xác minh mạnh mẽ.
+- **[[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|Ngôn ngữ Lập trình]] Mới:** Bend (31) là một ngôn ngữ lập trình nhanh, ngăn chặn lỗi AI thông qua chứng minh, với mục tiêu đạt hiệu suất cao và khả năng xác minh mạnh mẽ.
 - **Ngôn ngữ Lập trình Phổ biến:** PHP (43) là một ngôn ngữ kịch bản phổ biến cho phát triển web.
 
 ## Nguồn (2)

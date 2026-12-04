@@ -1,5 +1,4 @@
 ---
-type: note
 source_count: 14
 status: draft
 tags:
@@ -7,6 +6,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-10-13'
 ---
 
@@ -42,7 +42,7 @@ updated: '2026-10-13'
 - [[2026-07-18_radar_What_AI_did_to_stackoverflow_i|What AI did to stackoverflow in a graph]] · [link](https://data.stackexchange.com/stackoverflow/query/1953768#graph) · 📅 Sat, 18 Jul 2026 11:12:46 +0000
 - [[2026-07-18_radar_LG_monitors_silently_install_s|LG monitors silently install software through Windows Update without consent]] · [link](https://videocardz.com/newz/lg-monitors-silently-install-software-through-windows-update-without-user-consent) · 📅 Sat, 18 Jul 2026 10:21:19 +0000
 - [[2026-07-18_radar_NextBSD_returns_to_dollop_Appl|NextBSD returns to dollop Apple source on FreeBSD]] · [link](https://www.theregister.com/os-platforms/2026/07/18/nextbsd-returns-to-dollop-apple-source-on-freebsd/5273788) · 📅 Sat, 18 Jul 2026 09:45:00 +0200
-- [[2026-07-18_radar_Explaining_Process_Control_Opt|Explaining Process Control Optimisation Recommendations via GradientSHAP and Implicit Differentiation]] · [link](https://arxiv.org/abs/2607.14970) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
+- [[2026-07-18_radar_Explaining_Process_Control_Opt|Explaining Process Control Optimisation Recommendations via GradientSHAP and Implicit Differentiation]] · [link](https://arxiv.org/abs/2607.14970) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_All_Polarized_but_Still_Differ|All Polarized but Still Different: a Multi-factorial Metric to Discriminate between Polarization Behaviors on Social Media]] · [link](https://arxiv.org/abs/2312.04603) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_T5-CSBoost_Adversarial_Perturb|T5-CSBoost: Adversarial Perturbation Resistant LLM Fingerprinting]] · [link](https://arxiv.org/abs/2607.14113) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_Contextualized_Early_Detection|Contextualized Early Detection of Online Firestorms: A Sequential LLM-Based Approach]] · [link](https://arxiv.org/abs/2607.14957) · 📅 Sat, 18 Jul 2026 00:00:00 -0400

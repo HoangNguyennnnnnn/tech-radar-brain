@@ -33,7 +33,7 @@ updated: 2026-12-03
 - Các thư viện kỹ năng ([[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]]) mở rộng khả năng thực thi của AI trong các tác vụ chuyên biệt từ C-level đến DevOps.
 - Sự phát triển mạnh mẽ của các nền tảng và công cụ [[AI Agent]], tập trung vào khả năng tự động hóa và tương tác đa nhiệm.
 - Nhiều dự án cung cấp giải pháp [[Radar — Hệ sinh thái Agent & Công cụ hỗ trợ (Frameworks & Orchestration)|orchestration]] (điều phối) cho các agent như `oh-my-claudecode`, `Cindy`, `Agno`, hỗ trợ đa mô hình và môi trường.
-- Các "kỹ năng" (Agent Skills) chuyên biệt giúp agent thực hiện tác vụ phức tạp hơn, từ viết code (SwiftUI, Video.js, [[Radar — Công cụ hỗ trợ AI Coding & Agent Skills|pstack]]) đến tạo video (video-shotcraft) và gỡ lỗi ([[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent|Sentry MCP]]).
+- Các "kỹ năng" (Agent Skills) chuyên biệt giúp agent thực hiện tác vụ phức tạp hơn, từ viết code (SwiftUI, Video.js, [[Radar — Công cụ hỗ trợ AI Coding & Agent Skills|pstack]]) đến tạo video ([[Radar — Mở rộng Hệ sinh thái & Skill cho Agent Lập trình|video-shotcraft]]) và gỡ lỗi ([[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent|Sentry MCP]]).
 - Giải pháp bộ nhớ dài hạn (`OptMem`, `Obsidian Mind`, `Xerj`) và tối ưu hóa token (`Headroom`) đang được phát triển để cải thiện hiệu quả và tính liên tục của agent.
 - Xu hướng [[AI Agent]] cục bộ (`Locally Uncensored`, `Dyad`) và các ứng dụng chuyên biệt (hacking `Decepticon`, tương tác Windows `Windows-MCP`, kiểm thử `e2e`, quản lý doanh nghiệp `FounderOS`).
 - Giao thức MCP (Model Context Protocol) trở thành tiêu chuẩn để các agent tương tác với dữ liệu và chức năng một cách an toàn, có SDK Python chính thức.

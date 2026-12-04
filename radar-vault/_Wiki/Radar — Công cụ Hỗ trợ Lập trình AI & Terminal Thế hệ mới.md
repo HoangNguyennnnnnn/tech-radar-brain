@@ -39,7 +39,7 @@ updated: 2026-12-03
 - **Prompt Optimizer** hỗ trợ tối ưu hóa, thử nghiệm và quản lý tài sản prompt AI dưới dạng ứng dụng web, desktop hoặc tiện ích mở rộng Chrome.
 - Xu hướng chuyển dịch từ giao diện dòng lệnh (CLI) sang giao diện đồ họa (GUI) trực quan cho các [[AI Agent]] hỗ trợ lập trình.
 - pi-gui và desktop-cc-gui cung cấp giao diện đồ họa giúp chạy song song các tác vụ, quản lý Git và theo dõi quá trình suy nghĩ của AI trực quan hơn.
-- Obsidian Mind và CodeGraph giải quyết vấn đề "mất trí nhớ" của [[AI Agent]] bằng cách cung cấp bộ nhớ dài hạn và đồ thị tri thức mã nguồn cục bộ.
+- [[Radar — Tối ưu hóa hiệu năng và Bộ nhớ cho AI Coding Agent|Obsidian Mind]] và CodeGraph giải quyết vấn đề "mất trí nhớ" của [[AI Agent]] bằng cách cung cấp bộ nhớ dài hạn và đồ thị tri thức mã nguồn cục bộ.
 - Kaku và terminal-browser tối ưu hóa môi trường terminal trên macOS, tích hợp trình duyệt trực tiếp trong terminal để AI Agent có thể duyệt web và tương tác.
 
 ## Chi tiết

@@ -28,11 +28,11 @@ updated: 2026-12-03
 ## Điểm chính
 
 - AiSOC cung cấp trung tâm vận hành an ninh mạng (SOC) mã nguồn mở, tự động hóa quy trình điều tra sự cố bằng [[AI Agent]] với sổ nhật ký minh bạch (decision ledger).
-- Bộ sưu tập Jailbreaks tổng hợp 32 cấu hình prompt, định dạng AGENTS.md và chính sách không gian làm việc dùng để nghiên cứu cơ chế phòng thủ prompt injection cho các mô hình AI.
+- Bộ sưu tập Jailbreaks tổng hợp 32 cấu hình prompt, định dạng AGENTS.md và chính sách không gian làm việc dùng để nghiên cứu cơ chế phòng thủ [[Radar — Prompt injection và tấn công nhắm agent dùng tool|prompt injection]] cho các mô hình AI.
 - AIVPN thử nghiệm phương pháp kết hợp mã hóa đường ống UDP và ngụy trang lưu lượng giao thức để chống kiểm tra gói tin sâu (DPI).
 - Ứng dụng AI vào vận hành an ninh mạng (SOC) và nghiên cứu cấu trúc prompt/jailbreak cho các mô hình ngôn ngữ.
 - [[Radar — Suy luận LLM Cục bộ, Bảo mật AI và Môi trường Sandbox|AiSOC]] là Trung tâm Vận hành An ninh mạng AI mã nguồn mở, tự động chuẩn hóa dữ liệu cảnh báo, phân loại sự cố bằng agent AI và theo dõi theo khung MITRE ATT&CK.
-- Dự án jailbreaks tổng hợp 32 system prompt, định nghĩa nhân vật (persona lock) và chính sách không gian làm việc của 26+ mô hình AI phục vụ mục đích [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn|nghiên cứu an toàn]] AI.
+- Dự án jailbreaks tổng hợp 32 system prompt, định nghĩa nhân vật ([[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|persona]] lock) và chính sách không gian làm việc của 26+ mô hình AI phục vụ mục đích [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn|nghiên cứu an toàn]] AI.
 - Claude-BugHunter cung cấp bộ 83 kỹ năng và 15 câu lệnh slash cho Claude Code phục vụ công tác red-team và săn lỗi nhận thưởng (bug hunting).
 - AiSOC là Trung tâm Điều hành An ninh (SOC) mã nguồn mở tự host, tích hợp [[AI Agent]] để phân tích sự cố theo khuôn mẫu MITRE ATT&CK.
 - Kho lưu trữ `jailbreaks` tổng hợp 32 prompt hệ thống và chính sách đè (policy overrides) áp dụng trên 26+ mô hình AI phục vụ [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn|nghiên cứu an toàn]] AI.

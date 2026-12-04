@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Phát triển & Tối ưu hóa mô hình AI — Chi tiết
@@ -12,7 +16,7 @@ source_count: 6
 
 ## Tổng hợp đầy đủ
 
-Nhóm tin này tập trung vào tầng hạ tầng cốt lõi của AI. Các dự án như `BitNet` đang định nghĩa lại cách lưu trữ trọng số mô hình (1-bit), giúp giảm tài nguyên phần cứng đáng kể. `DeepGEMM` tập trung vào việc tối ưu hóa các phép toán ma trận (GEMM) – trái tim của các mô hình Transformer – giúp tăng tốc độ huấn luyện và suy luận. `Hy-MT2` cho thấy xu hướng mô hình nhỏ nhưng hiệu năng cao (1.8B) có thể vượt qua các API thương mại lớn nhờ kỹ thuật lượng tử hóa cực đoan.
+Nhóm tin này tập trung vào tầng hạ tầng cốt lõi của AI. Các dự án như `BitNet` đang định nghĩa lại cách lưu trữ trọng số mô hình (1-bit), giúp giảm tài nguyên phần cứng đáng kể. `DeepGEMM` tập trung vào việc tối ưu hóa các phép toán ma trận (GEMM) – trái tim của các mô hình Transformer – giúp tăng tốc độ huấn luyện và suy luận. `Hy-MT2` cho thấy xu hướng [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|mô hình nhỏ]] nhưng hiệu năng cao (1.8B) có thể vượt qua các API thương mại lớn nhờ kỹ thuật lượng tử hóa cực đoan.
 Ngành công nghiệp đang chuyển dịch mạnh mẽ sang việc tối ưu hóa suy luận (inference) để giảm chi phí và yêu cầu phần cứng. Microsoft với BitNet đang dẫn đầu trong việc chuẩn hóa LLM 1-bit, giúp tăng tốc độ đáng kể trên CPU. Tencent với Hy-MT2 giới thiệu các mô hình dịch thuật "fast-thinking" với khả năng nén cực cao (1.25-bit). DeepGEMM cung cấp thư viện nhân tính toán hiệu năng cao cho GPU, giúp các mô hình hiện đại chạy nhanh hơn. Đặc biệt, dự án `esp32-c3-adblock` chứng minh rằng với thuật toán thông minh (băm FNV-1a và tìm kiếm nhị phân), AI/logic phức tạp có thể chạy trên phần cứng cực kỳ hạn chế.
 - **Microsoft BitNet (Bài 19):** Framework suy luận chính thức cho LLM 1-bit. Phát hành VibeASR.cpp đạt RTF < 1 trên CPU x86/ARM; ra mắt các mô hình nhúng BitNet-embedding-0.6B và 270M (2-bit mỗi weight), tăng tốc từ 1.32x đến 2.28x so với FP16.
 - **Tencent Hy-MT2 (Bài 33):** Dòng mô hình dịch thuật tư duy nhanh hỗ trợ 33 ngôn ngữ với các kích thước 1.8B, 7B và 30B-A3B (MoE). Bản 1.8B qua lượng tử hóa AngelSlim 1.25-bit thu gọn còn 440 MB, chạy mượt trên thiết bị di động. Đi kèm bộ benchmark IFMTBench đánh giá khả năng tuân thủ lệnh dịch.

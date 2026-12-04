@@ -53,7 +53,7 @@ updated: '2026-09-30'
 - Atlas cung cấp hệ thống kiểm soát phiên bản cho các agent lập trình.
 - ZeroClaw là một trợ lý AI cá nhân tự động.
 - PentAGI là hệ thống [[AI Agent]] tự động cho kiểm thử thâm nhập.
-- Hyperresearch biến Claude Code thành agent nghiên cứu sâu.
+- Hyperresearch biến Claude Code thành [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị|agent nghiên cứu]] sâu.
 - AI Engineer Coach phân tích việc sử dụng trợ lý AI để cải thiện hiệu suất.
 
 ## Chi tiết

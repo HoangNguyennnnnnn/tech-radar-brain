@@ -17,7 +17,7 @@ updated: '2026-08-16'
 ## Tổng hợp đầy đủ
 
 - **[[Radar — Hạ tầng dữ liệu thời gian thực và Quản lý đám mây|RisingWave]]:** Nền tảng truyền phát sự kiện được thiết kế riêng cho các ứng dụng thời gian thực và AI Agent cần dữ liệu luôn mới với độ trễ truy vấn thấp. RisingWave hợp nhất các công đoạn thu nhận (từ CDC cơ sở dữ liệu, webhook, Kafka), xử lý lũy tiến và lưu trữ phục vụ truy vấn vào một hệ thống duy nhất, loại bỏ sự phức tạp của việc vận hành chuỗi Debezium + Kafka + Flink + DB.
-- **Neon:** Nền tảng Postgres không máy chủ nguồn mở. Kiến trúc của Neon phân tách lớp tính toán (compute nodes - các node PostgreSQL không trạng thái) và lớp lưu trữ (Neon storage engine bao gồm Pageserver và Safekeepers). Thiết kế này cho phép Neon tự động co giãn quy mô (autoscaling), phân nhánh cơ sở dữ liệu nhanh như phân nhánh code (database branching) và giảm quy mô về 0 khi không sử dụng.
+- **Neon:** Nền tảng [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] không máy chủ nguồn mở. Kiến trúc của Neon phân tách lớp tính toán (compute nodes - các node PostgreSQL không trạng thái) và lớp lưu trữ (Neon storage engine bao gồm Pageserver và Safekeepers). Thiết kế này cho phép Neon tự động co giãn quy mô (autoscaling), phân nhánh cơ sở dữ liệu nhanh như phân nhánh code (database branching) và giảm quy mô về 0 khi không sử dụng.
 - **Meshery:** Dự án thuộc Cloud Native Computing Foundation (CNCF), cung cấp nền tảng kỹ thuật tự phục vụ (self-service engineering platform) để quản lý hạ tầng đa đám mây và đa cụm Kubernetes. Meshery hỗ trợ GitOps trực quan, cho phép chạy thử nghiệm (dry-run) các cấu hình triển khai để tránh lỗi trước khi áp dụng thực tế.
 
 ---

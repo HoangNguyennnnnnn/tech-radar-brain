@@ -28,7 +28,7 @@ updated: '2026-10-03'
 - shadcn-admin cung cấp giao diện quản trị (Admin Dashboard UI) xây dựng trên Shadcn và Vite, hỗ trợ chế độ sáng/tối và hiển thị từ phải sang trái (RTL).
 - Element Plus, thư viện UI cho Vue.js 3 viết bằng TypeScript, cung cấp công cụ chuyển đổi tự động từ Element UI cũ.
 - Zola là trình tạo trang tĩnh (Static Site Generator) siêu nhanh viết bằng Rust, đóng gói trong một file thực thi duy nhất tích hợp sẵn mọi tính năng cần thiết.
-- [[Radar — Công cụ Phát triển Phần mềm & Tiện ích Mã nguồn mở|Expo]] tiếp tục là nền tảng mã nguồn mở hàng đầu để xây dựng ứng dụng di động universal (Android, iOS, Web) bằng [[Radar — Framework & Công cụ phát triển phần mềm|React]] và JavaScript.
+- [[Radar — Công cụ Phát triển Phần mềm & Tiện ích Mã nguồn mở|Expo]] tiếp tục là nền tảng mã nguồn mở hàng đầu để xây dựng ứng dụng di động universal (Android, [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|iOS]], Web) bằng [[Radar — Framework & Công cụ phát triển phần mềm|React]] và JavaScript.
 
 ## Chi tiết
 

@@ -26,7 +26,7 @@ updated: '2026-07-19'
 - Phim tài liệu "The [[Radar — Phát triển Phần mềm, Phần cứng truyền thống và An ninh mạng|Java Story]]" tiết lộ lịch sử suýt bị khai tử của ngôn ngữ Java vào năm 1994 tại Sun Microsystems.
 - Màn hình LG tự động cài đặt phần mềm quảng cáo McAfee thông qua Windows Update mà không cần sự đồng ý của người dùng.
 - Dự án NextBSD được hồi sinh nhằm đưa các thành phần mã nguồn mở Darwin của Apple lên hệ điều hành FreeBSD.
-- Khung GNDR tích hợp mạng thần kinh sâu vào các phân phối xác suất cổ điển để định lượng độ bất định chính xác.
+- Khung GNDR tích hợp mạng thần kinh sâu vào các phân phối xác suất cổ điển để định lượng độ [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]] chính xác.
 - [[Radar — AI trong Điện ảnh, Nghệ thuật và Giải trí|ITGPT]] là [[Kiến trúc Transformer]] mới giúp tự động tạo biểu đồ bước nhảy cho các trò chơi nhịp điệu như DDR và ITG.
 
 ## Chi tiết
@@ -43,7 +43,7 @@ updated: '2026-07-19'
 - [[2026-07-18_radar_NeuralChaos_Optimal_Adapted_Ap|NeuralChaos: Optimal Adapted Approximation of Square Integrable Predictable Processes]] · [link](https://arxiv.org/abs/2607.14361) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_CrimeNER_Demo_Named-Entity_Rec|CrimeNER Demo: Named-Entity Recognition in the Crime Domain]] · [link](https://arxiv.org/abs/2607.14800) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_Spectral_Concentration_and_Rec|Spectral Concentration and Recovery in Sparse High-Dimensional Random Geometric Graphs]] · [link](https://arxiv.org/abs/2607.14304) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
-- [[2026-07-18_radar_Generalized_Neural_Distributio|Generalized Neural Distributional Regression]] · [link](https://arxiv.org/abs/2607.14122) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
+- [[2026-07-18_radar_Generalized_Neural_Distributio|Generalized Neural Distributional Regression]] · [link](https://arxiv.org/abs/2607.14122) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]

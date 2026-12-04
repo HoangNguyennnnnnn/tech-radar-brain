@@ -1,10 +1,24 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["vLLM Ascend", "torchtitan", "OpenVINO", "FreeToken", "OmniRoute", "Jan AI", "TorchTitan", "nanochat", "Jan", "MoE"]
-updated: 2026-12-04
-status: draft
+aliases:
+- vLLM Ascend
+- torchtitan
+- OpenVINO
+- FreeToken
+- OmniRoute
+- Jan AI
+- TorchTitan
+- nanochat
+- Jan
+- MoE
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway
@@ -40,7 +54,7 @@ source_count: 9
 - Huấn luyện mô hình quy mô GPT-2 với chi phí cực thấp (~48 USD) nhờ khung tối ưu tối giản (nanochat).
 - Tền tảng huấn luyện PyTorch-native (TorchTitan) hỗ trợ song song hóa đa chiều (N-D parallelism) từ tiền huấn luyện đến RL.
 - Suy luận mô hình MoE kích thước cực lớn (290B+) trực tiếp trên phần cứng máy tính cá nhân (FreeToken).
-- Bộ công cụ tối ưu hóa phần cứng đa dạng từ Intel (OpenVINO) đến Huawei [[Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education &|Ascend]] (vLLM Ascend Plugin).
+- Bộ công cụ tối ưu hóa phần cứng đa dạng từ Intel (OpenVINO) đến Huawei [[Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education &|Ascend]] ([[Radar — Nghiên cứu & Phát triển mô hình AI|vLLM Ascend]] Plugin).
 - TorchTitan cung cấp nền tảng mã nguồn mở thuần PyTorch cho việc đào tạo mô hình GenAI quy mô lớn (FSDP2, TP, PP, TitanRL).
 - OpenVINO tiếp tục tối ưu hóa suy luận AI đa nền tảng phần cứng từ CPU, GPU đến NPU của Intel và ARM.
 - vLLM Ascend Plugin cập nhật các phiên bản v0.13.0 đến v0.30.0 hỗ trợ tăng tốc mô hình MoE và RL trên chip Huawei Ascend.
@@ -56,7 +70,7 @@ source_count: 9
 - Tối ưu hóa phần cứng cho AI: `vLLM-ascend` hỗ trợ chip Huawei Ascend, `OpenVINO` tối ưu hóa trên chip Intel.
 - `torchtitan` và `nanochat` cung cấp nền tảng huấn luyện mô hình quy mô lớn với mã nguồn mở, dễ tiếp cận cho nghiên cứu.
 - `FreeToken` cho phép chạy các mô hình Mixture-of-Experts (MoE) khổng lồ trên phần cứng tiêu dùng cá nhân.
-- NVIDIA Mokka kiểm tra phần mềm GPU khi chưa có phần cứng, rồi chạy trên nền mô phỏng DSX Air để nghiệm thu 'nhà máy AI' trước khi giao máy [[2026-12-03_radar_How_to_Validate_an_AI_Factory_|nguồn]].
+- [[NVIDIA]] Mokka kiểm tra phần mềm GPU khi chưa có phần cứng, rồi chạy trên nền mô phỏng DSX Air để nghiệm thu 'nhà máy AI' trước khi giao máy [[2026-12-03_radar_How_to_Validate_an_AI_Factory_|nguồn]].
 
 ## Chi tiết
 

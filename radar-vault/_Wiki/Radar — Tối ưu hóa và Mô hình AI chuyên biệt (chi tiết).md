@@ -1,5 +1,4 @@
 ---
-type: note
 source_count: 11
 status: draft
 tags:
@@ -7,6 +6,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-10-20'
 ---
 
@@ -20,7 +20,7 @@ Lĩnh vực AI đang chứng kiến nhiều tiến bộ trong việc tối ưu h
 
 **billion-context (6)** là một plugin nén ngữ cảnh giúp tiết kiệm token (gấp 5 lần) và hỗ trợ các phiên làm việc dài (hàng tỷ token) cho coding agent. Nó sử dụng nén phân cấp tăng dần và duy trì tỷ lệ hit cache tiền tố cao (95-97%).
 
-**BitNet (8)** là framework inference chính thức cho LLM 1-bit, mang lại hiệu suất đáng kể. Nó bao gồm **VibeASR.cpp**, một engine inference ASR đa ngôn ngữ thời gian thực trên CPU, và **BitNet-embedding**, các mô hình embedding 1-bit đầu tiên cung cấp chất lượng embedding cạnh tranh với inference CPU nhanh hơn 1.42 đến 2.28 lần. BitNet cũng đã phát hành kernel inference GPU chính thức và mô hình BitNet b1.58 với 2 tỷ tham số được huấn luyện trên 4T token.
+**BitNet (8)** là framework inference chính thức cho LLM 1-bit, mang lại hiệu suất đáng kể. Nó bao gồm **VibeASR.cpp**, một engine inference [[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói|ASR]] [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] thời gian thực trên CPU, và **BitNet-embedding**, các mô hình embedding 1-bit đầu tiên cung cấp chất lượng embedding cạnh tranh với inference CPU nhanh hơn 1.42 đến 2.28 lần. BitNet cũng đã phát hành kernel inference GPU chính thức và mô hình BitNet b1.58 với 2 tỷ tham số được huấn luyện trên 4T token.
 
 **Headroom (16)** là một công cụ nén ngữ cảnh cho LLM, giúp giảm 20% token cho coding agent và 60-95% token cho JSON bằng cách nén đầu ra công cụ, log, file và RAG chunk trước khi chúng đến LLM, mà vẫn giữ nguyên câu trả lời. Nó cung cấp thư viện, proxy, MCP server và bộ nhớ cross-agent.
 
@@ -30,7 +30,7 @@ Trong lĩnh vực tái tạo 3D, **LingBot-Map (30)** là một mô hình nền 
 
 **G0DM0D3 (38)** là một giao diện chat đa mô hình mã nguồn mở, tập trung vào quyền riêng tư, đẩy giới hạn của lớp hậu huấn luyện cho red teaming và nghiên cứu nhận thức. Nó hỗ trợ 60 mô hình OpenRouter, 44 mô hình Venice và các mô hình cục bộ (Ollama, LM Studio, llama.cpp, vLLM). Các tính năng nổi bật bao gồm GODMODE CLASSIC (5 combo prompt/mô hình chạy song song) và ULTRAPLINIAN (engine đánh giá đa mô hình).
 
-**olmOCR (40)** là bộ công cụ của AllenAI để chuyển đổi [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] và các định dạng tài liệu hình ảnh khác thành văn bản thuần túy, sạch, dễ đọc (Markdown) cho tập dữ liệu/huấn luyện LLM. Nó hỗ trợ công thức, bảng, chữ viết tay, loại bỏ header/footer và tạo ra văn bản với thứ tự đọc tự nhiên. Công cụ này hiệu quả về chi phí (<200 USD/triệu trang) và yêu cầu GPU.
+**[[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|olmOCR]] (40)** là bộ công cụ của AllenAI để chuyển đổi [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] và các định dạng tài liệu hình ảnh khác thành văn bản thuần túy, sạch, dễ đọc (Markdown) cho tập dữ liệu/huấn luyện LLM. Nó hỗ trợ công thức, bảng, chữ viết tay, loại bỏ header/footer và tạo ra văn bản với thứ tự đọc tự nhiên. Công cụ này hiệu quả về chi phí (<200 USD/triệu trang) và yêu cầu GPU.
 
 **gpt-instruct (42)** cung cấp gói prompt và công cụ kiểm thử "jailbreak" cho dòng GPT của Codex. Dự án này tập trung vào việc cải thiện hiệu suất của mô hình trong các tác vụ phức tạp, tính liên tục, xác minh artifact và khả năng rollback, đồng thời nhấn mạnh vào an toàn AI.
 

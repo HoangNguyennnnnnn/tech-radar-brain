@@ -21,7 +21,7 @@ updated: '2026-07-16'
 - Phát hiện phân tử đường erythrulose (chứa 4 nguyên tử carbon) ở vùng trung tâm dải Ngân Hà bằng kính viễn vọng vô tuyến nhạy cao.
 - Khung EHR-MPC sử dụng mô hình bệnh án điện tử tạo sinh để làm "bệnh nhân số song sinh" (digital twin), hỗ trợ tối ưu hóa phác đồ điều trị nhiễm trùng huyết (sepsis).
 - Đề xuất kiến trúc mạng thần kinh lượng tử tích chập song song (QCNN) mới cho phép mô phỏng hiệu quả mô hình 128-qubit trên máy tính cổ điển.
-- Khung Neuro-Agentic Control kết hợp LLM với mô hình nền tảng chuỗi thời gian ([[Radar — Mô hình nền tảng và Khung huấn luyện AI|TimesFM]]) để tự động phòng thủ hạ tầng công nghiệp IoT (SWaT).
+- Khung Neuro-Agentic Control kết hợp LLM với [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|mô hình nền]] tảng chuỗi thời gian ([[Radar — Mô hình nền tảng và Khung huấn luyện AI|TimesFM]]) để tự động phòng thủ hạ tầng công nghiệp [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|IoT]] (SWaT).
 - Thuật toán ATR (Adaptive Multi-Teacher Routing) giúp lọc và tạo nhãn giả chất lượng cao để huấn luyện các thế năng tương tác nguyên tử học máy (uMLIPs).
 
 ## Chi tiết

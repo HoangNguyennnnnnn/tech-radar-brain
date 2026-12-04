@@ -30,7 +30,7 @@ updated: '2026-09-13'
 - `Diagram Design` cung cấp 38 kiểu sơ đồ biên tập tự chứa (HTML + SVG) chất lượng cao, không dùng Mermaid, tương thích với các AI Agent.
 - `GameFactory-3A` là khung tạo tài nguyên và mã nguồn game 3A mã nguồn mở hỗ trợ UE5, Unity, Godot 4 và Blender thông qua các tác nhân AI.
 - Các dự án lớn như Tailwind CSS, Expo, SolidJS, Ultralytics YOLO (YOLO26, YOLO11, YOLOv8) tiếp tục cập nhật tài liệu và mã nguồn.
-- Nhiều công cụ mã nguồn mở hữu ích khác được nâng cấp như `Quickwit` (công cụ tìm kiếm log/trace), `navop` (không gian quản trị cơ sở dữ liệu/[[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)|terminal]]), và `voicebox` (studio giọng nói AI cục bộ).
+- Nhiều công cụ mã nguồn mở hữu ích khác được nâng cấp như `Quickwit` (công cụ tìm kiếm log/trace), `navop` (không gian quản trị cơ sở dữ liệu/[[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)|terminal]]), và `voicebox` (studio giọng nói [[Radar — Chạy LLM cục bộ — lượng tử ≤3-bit, MoE trên SSD, llama.cpp cho AMD|AI cục bộ]]).
 
 ## Chi tiết
 

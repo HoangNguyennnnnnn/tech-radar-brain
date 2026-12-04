@@ -22,7 +22,7 @@ updated: '2026-07-11'
 - Công bố **OmniFood-Bench** đánh giá mô hình thị giác - ngôn ngữ (VLM) trong tư vấn dinh dưỡng, phát hiện "Khoảng cách Ngữ nghĩa - Vật lý" nghiêm trọng khi ước lượng khối lượng thức ăn.
 - Đề xuất khung pháp lý **Alignment Plausibility** (Sự hợp lý về căn chỉnh) nhằm kiểm soát an toàn cấu trúc của LLM trong hỗ trợ sức khỏe tâm thần.
 - Phát hiện sự thiếu nhất quán nghiêm trọng trong đánh giá phân tách polyp đại tràng qua cuộc kiểm toán 27 bài báo khoa học (25/27 bài bỏ qua chỉ số khoảng cách Hausdorff).
-- Ứng dụng cơ chế chú ý (BAM, CBAM) kết hợp Attention U-Net giúp phân tách tổn thương chất trắng (WMHs) và phân biệt bệnh lý mạch máu với mất myelin trên ảnh MRI não.
+- Ứng dụng cơ chế chú ý (BAM, CBAM) kết hợp Attention U-Net giúp phân tách tổn thương chất trắng (WMHs) và phân biệt bệnh lý mạch máu với mất myelin trên ảnh [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI não]].
 
 ## Chi tiết
 
@@ -48,7 +48,7 @@ updated: '2026-07-11'
 - [[2026-07-02_radar_Teaching_LLMs_to_Recommend_and|Teaching LLMs to Recommend and Defer in Underrepresented Epilepsy Care]] · [link](https://arxiv.org/abs/2606.31036) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 - [[2026-06-28_radar_The_fittest_founder_in_the_roo|The fittest founder in the room got cancer. Here’s how he used AI to fight back.]] · [link](https://techcrunch.com/2026/06/27/the-fittest-founder-in-the-room-got-cancer-heres-how-he-used-ai-to-fight-back/) · 📅 Sat, 27 Jun 2026 14:00:00 +0000
 - [[2026-06-28_radar_NASA_tests_AI_medic_for_astron|NASA tests AI medic for astronauts too far from Earth to call a doctor]] · [link](https://www.theregister.com/ai-and-ml/2026/06/27/nasa-tests-ai-medic-for-astronauts-too-far-from-earth-to-call-a-doctor/5262828) · 📅 Sat, 27 Jun 2026 11:20:00 +0200
-- [[2026-06-28_radar_A_Pipeline_for_Generating_Long|A Pipeline for Generating Longitudinal Synthetic Clinical Notes Using Large Language Models]] · [link](https://arxiv.org/abs/2606.26879) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
+- [[2026-06-28_radar_A_Pipeline_for_Generating_Long|A Pipeline for Generating Longitudinal Synthetic Clinical Notes Using Large Language Models]] · [link](https://arxiv.org/abs/2606.26879) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_TAVR-VLM_Risk-Conditioned_Caus|TAVR-VLM: Risk-Conditioned Causal Grounding for Hallucination-Resistant Report Generation]] · [link](https://arxiv.org/abs/2606.26874) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_Reducing_Redundancy_in_Whole-S|Reducing Redundancy in Whole-Slide Image Patching for Scalable Indexing and Retrieval]] · [link](https://arxiv.org/abs/2606.26157) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_Language-Based_Digital_Twins_f|Language-Based Digital Twins for Elderly Cognitive Assistance]] · [link](https://arxiv.org/abs/2606.27334) · 📅 Sat, 27 Jun 2026 00:00:00 -0400

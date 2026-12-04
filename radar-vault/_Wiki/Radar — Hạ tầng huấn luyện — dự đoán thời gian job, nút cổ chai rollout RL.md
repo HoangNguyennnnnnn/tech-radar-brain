@@ -1,10 +1,22 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["hạ tầng huấn luyện", "rollout RL", "NVIDIA Dynamo", "fine-tune", "ước lượng thời gian", "thời gian fine-tune", "TorchTangents", "Muon"]
-updated: 2026-12-04
-status: draft
+aliases:
+- hạ tầng huấn luyện
+- rollout RL
+- NVIDIA Dynamo
+- fine-tune
+- ước lượng thời gian
+- thời gian fine-tune
+- TorchTangents
+- Muon
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL
@@ -13,7 +25,7 @@ source_count: 5
 
 ## Điểm chính
 
-- Ước lượng trước khi chạy: vì sao job fine-tune chạy lâu hơn ước tính theo FLOPs và cách dự đoán thời gian end-to-end [[2026-11-21_radar_Why_your_fine-tuning_job_takes|nguồn]]; PreRun — benchmark xem LLM có dự đoán đủ tin thời gian chạy job deep learning không [[2026-11-24_radar_How_Long_Will_My_Language_Mode|nguồn]].
+- Ước lượng trước khi chạy: vì sao job fine-tune chạy lâu hơn ước tính theo FLOPs và cách dự đoán thời gian end-to-end [[2026-11-21_radar_Why_your_fine-tuning_job_takes|nguồn]]; PreRun — benchmark xem LLM có dự đoán đủ tin thời gian chạy job [[Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education &|deep learning]] không [[2026-11-24_radar_How_Long_Will_My_Language_Mode|nguồn]].
 - RL quy mô lớn: phần sinh rollout chiếm phần lớn thời gian, NVIDIA Dynamo giảm nút cổ chai này [[2026-11-21_radar_Reducing_Rollout_Bottlenecks_i|nguồn]].
 - Dự đoán thời gian fine-tune trọn vòng trong 'nhà máy AI' [[2026-12-03_radar_Predicting_End-to-End_Fine-Tun|nguồn]]; TorchTangents đưa bộ tối ưu kiểu Muon vào PyTorch dễ dùng [[2026-12-03_radar_TorchTangents_An_Accessible_Br|nguồn]].
 

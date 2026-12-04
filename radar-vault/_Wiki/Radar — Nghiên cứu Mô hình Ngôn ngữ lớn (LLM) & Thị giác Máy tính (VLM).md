@@ -21,7 +21,7 @@ updated: '2026-07-19'
 
 - [[NVIDIA]] giới thiệu thư viện NeMo AutoModel giúp tăng tốc độ tinh chỉnh (fine-tuning) các mô hình Mixture-of-Experts (MoE) lên 3,4 - 3,7 lần.
 - Đề xuất PointVG-R, mô hình ngôn ngữ lớn đa phương thức (MLLM) tích hợp suy luận hình học cho tác vụ định vị điểm chỉ tay.
-- Xây dựng khung đánh giá độ diễn giải của Sparse Autoencoders (SAEs) thông qua các tập dữ liệu tổng hợp synCUB và synCOCO.
+- Xây dựng khung đánh giá độ diễn giải của Sparse Autoencoders (SAEs) thông qua các tập [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|dữ liệu tổng hợp]] synCUB và synCOCO.
 - Đề xuất XConv, giải pháp thay thế cho các lớp tích chập 2D/3D giúp giảm bộ nhớ kích hoạt (activation memory) từ 2 lần trở lên khi huấn luyện CNN.
 - Đánh giá 12 mô hình VLM nguồn mở trên bộ dữ liệu Metric VQA, phát hiện các mô hình lớn vẫn chưa biết cách tận dụng hình học không gian toàn cục.
 - Đề xuất mô hình dự đoán Koopman kết hợp khối bộ nhớ không chú ý (AFT) giúp giảm tích tụ sai số trong các dự báo dài hạn.

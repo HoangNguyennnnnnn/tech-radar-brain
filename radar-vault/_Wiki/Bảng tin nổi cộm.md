@@ -49,6 +49,7 @@ updated: 2026-12-04
 - [[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]] — 15 nguồn · 1 ngày trước · *xu hướng*
 - [[Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình]] — 17 nguồn · 3 ngày trước · *thông tin*
 - [[Radar — Phần mềm Mã nguồn Mở, Trình duyệt & Tiện ích Hệ thống]] — 15 nguồn · 2 ngày trước · *thông tin*
+- [[Radar — 3. Đánh giá, Kiểm định & Rủi ro AI]] — 13 nguồn · mới hôm nay · *vấn đề*
 - [[Radar — Kiến trúc mô hình ngôn ngữ — linear attention, bảng n-gram, RoPE, residual]] — 13 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — Công cụ lập trình mới — ty 1.0, TLA+ trên GPU, ZAR, font và GUI Rust]] — 13 nguồn · 1 ngày trước · *thông tin*
 - [[Radar — Khung đa agent và hệ thống điều phối AI tự động]] — 13 nguồn · 1 ngày trước · *xu hướng*
@@ -58,6 +59,7 @@ updated: 2026-12-04
 - [[Radar — Cơ chế bên trong LLM — ảo giác, sự thật, in-context learning, attention sink]] — 12 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — Dữ liệu lâm sàng và AI điều trị — xạ trị, insulin, hồ sơ bệnh án]] — 12 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — LLM cho tác vụ kỹ nghệ phần mềm — PLC công nghiệp, refactor, di chuyển API]] — 12 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Nghiên cứu Lý thuyết Mô hình AI và Khoa học Hành vi]] — 12 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — Công cụ đồ họa, Video & Tiện ích hệ thống]] — 15 nguồn · 4 ngày trước · *thông tin*
 - [[Radar — Công Cụ Lập Trình, Tự Động Hóa Vận Hành & Trình Duyệt Desktop]] — 13 nguồn · 2 ngày trước · *thông tin*
 - [[Radar — Bộ Kỹ Năng Agent Skills & Tích Hợp Protocol MCP Cho Tự Động Hóa Chuyên Ngành]] — 12 nguồn · 1 ngày trước · *thông tin*
@@ -70,11 +72,13 @@ updated: 2026-12-04
 - [[Radar — Phương pháp diễn giải AI — influence function, quy kết, nhân quả]] — 11 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá]] — 11 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — Sinh video, chuyển động và nội dung 3D]] — 11 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Thị giác Máy tính, Xử lý Video và Tái tạo Hình ảnh]] — 11 nguồn · mới hôm nay · *thông tin*
 - [[Radar — Viễn thám, nông nghiệp và hệ sinh thái — dữ liệu và mô hình]] — 11 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — Công cụ năng suất & Tiện ích Desktop]] — 15 nguồn · 5 ngày trước · *thông tin*
 - [[Radar — Giả lập, Đồ họa và Đa phương tiện]] — 11 nguồn · 1 ngày trước · *thông tin*
 - [[Radar — Khung Phát triển Ứng dụng, Giả lập & Công cụ Lập trình]] — 11 nguồn · 1 ngày trước · *thông tin*
 - [[Radar — Ứng dụng mã nguồn mở thú vị trên Show HN — desktop, bản đồ, giả lập]] — 11 nguồn · 1 ngày trước · *thông tin*
+- [[Radar — 2. Tối ưu hóa & Hiệu suất mô hình AI]] — 10 nguồn · mới hôm nay · *thông tin*
 - [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới]] — 10 nguồn · mới hôm nay · *xu hướng*
 - [[Radar — Agent điều khiển máy tính, web và điện thoại]] — 10 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — Backdoor, watermark và truy nguồn nội dung do AI tạo]] — 10 nguồn · mới hôm nay · *nghiên cứu*
@@ -98,6 +102,7 @@ updated: 2026-12-04
 - [[Radar — Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng]] — 9 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT]] — 9 nguồn · mới hôm nay · *xu hướng*
 - [[Radar — Phương pháp học tăng cường — an toàn khi triển khai, bất định, lý thuyết hội tụ]] — 9 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Trí tuệ Nhân tạo Tương tác, Robot và Hệ thống Multi-Agent]] — 9 nguồn · mới hôm nay · *thông tin*
 - [[Radar — Công cụ Phát triển Phần mềm, Hạ tầng Hệ thống & Trực quan hóa Dữ liệu]] — 14 nguồn · 7 ngày trước · *thông tin*
 - [[Radar — Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent]] — 9 nguồn · 1 ngày trước · *xu hướng*
 - [[Radar — Công cụ Phát triển & Nền tảng Hệ thống]] — 9 nguồn · 1 ngày trước · *xu hướng*
@@ -105,6 +110,7 @@ updated: 2026-12-04
 - [[Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở]] — 9 nguồn · 1 ngày trước · *thông tin*
 - [[Radar — Tài liệu học tập và Cơ sở hạ tầng nguồn mở]] — 9 nguồn · 1 ngày trước · *thông tin*
 - [[Radar — Độ tin cậy của VLM — ảo giác thị giác, biết từ chối, cảm nhận số]] — 9 nguồn · 1 ngày trước · *nghiên cứu*
+- [[Radar — 1. Hệ thống AI cho Robot & Điều khiển thực tế]] — 8 nguồn · mới hôm nay · *thông tin*
 - [[Radar — LLM trong tài chính, đấu giá quảng cáo và thẩm định doanh nghiệp]] — 8 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — Mô hình looped và recurrent-depth — lặp lớp để suy luận nhiều hơn mỗi token]] — 8 nguồn · mới hôm nay · *xu hướng*
 - [[Radar — Tấn công đối kháng lên mô hình thị giác và sinh trắc khuôn mặt]] — 8 nguồn · mới hôm nay · *vấn đề*
@@ -133,10 +139,13 @@ updated: 2026-12-04
 - [[Radar — Tiện ích dòng lệnh & Quản lý kết nối (CLI & Network Utilities)]] — 7 nguồn · 1 ngày trước · *thông tin*
 - [[Radar — Hệ sinh thái Agent & Công cụ hỗ trợ (Frameworks & Orchestration)]] — 15 nguồn · 12 ngày trước · *thông tin*
 - [[Radar — Nghiên cứu & Phát triển mô hình AI]] — 8 nguồn · 3 ngày trước · *nghiên cứu*
+- [[Radar — 6. Ứng dụng AI trong Khoa học & Y tế]] — 6 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — AI cho năng lượng, khí hậu và ô nhiễm — toà nhà, carbon, phát thải, thời tiết]] — 6 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động]] — 6 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — Bảo mật & Kiểm soát AI Agent]] — 6 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Chuẩn hóa Bộ Đánh giá (Benchmark) cho AI Agent và Mô hình Chuyên biệt]] — 6 nguồn · mới hôm nay · *thông tin*
 - [[Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI]] — 6 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Hạn chế và sai số tồn tại trong đánh giá và thực thi của LLM]] — 6 nguồn · mới hôm nay · *vấn đề*
 - [[Radar — Sáng tác bằng LLM — đa dạng đầu ra và văn phong cá nhân]] — 6 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — Triết học về ngôn ngữ nhận thức và diễn giải AI]] — 6 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — AI trong Robot, Nghiên cứu Khoa học và Giáo dục]] — 6 nguồn · 1 ngày trước · *nghiên cứu*
@@ -158,8 +167,12 @@ updated: 2026-12-04
 - [[Radar — Agent tìm kiếm và deep research — huấn luyện, đánh giá, đa phương thức]] — 5 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — Công cụ mã nguồn mở thay thế ứng dụng phổ biến]] — 5 nguồn · mới hôm nay · *thông tin*
 - [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL]] — 5 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Lý thuyết, Tiền huấn luyện & Cơ chế Hoạt động của LLM]] — 5 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent]] — 5 nguồn · mới hôm nay · *vấn đề*
+- [[Radar — Robot, AI Thể hóa & Bộ nhớ Mô hình Thế giới]] — 5 nguồn · mới hôm nay · *thông tin*
 - [[Radar — Tính toán AI ngoài không gian — datacenter quỹ đạo, rác vũ trụ, tiểu hành tinh]] — 5 nguồn · mới hôm nay · *xu hướng*
 - [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU]] — 5 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Vision 3D, Hình học & Tái tạo Hình ảnh]] — 5 nguồn · mới hôm nay · *thông tin*
 - [[Radar — AI và việc làm — lập trình viên, freelancer, tổ chức]] — 5 nguồn · 1 ngày trước · *vấn đề*
 - [[Radar — Gateway và dịch vụ suy luận LLM giá rẻ, mã nguồn mở]] — 5 nguồn · 1 ngày trước · *thông tin*
 - [[Radar — LLM trong pháp lý — thẩm phán AI, hợp đồng, tuyển dụng, M&A]] — 5 nguồn · 1 ngày trước · *nghiên cứu*
@@ -173,8 +186,15 @@ updated: 2026-12-04
 - [[Radar — Tiện ích Máy tính, Đồ họa Máy tính, Trò chơi và Cơ sở Tri thức]] — 11 nguồn · 13 ngày trước · *thông tin*
 - [[Radar — Công cụ điều khiển phần cứng & Robot]] — 6 nguồn · 5 ngày trước · *thông tin*
 - [[Radar — Cổng kết nối, Tối ưu hóa Token và Quản lý Hạ tầng Tính toán LLM (LLM Gateways]] — 6 nguồn · 5 ngày trước · *thông tin*
+- [[Radar — 4. Đồ họa 3D & Gaussian Splatting]] — 4 nguồn · mới hôm nay · *thông tin*
 - [[Radar — AI trong mạng viễn thông — cảm biến 5G và network slicing Open RAN]] — 4 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Agent AI Thực thi Tác vụ & Đánh giá Benchmark]] — 4 nguồn · mới hôm nay · *xu hướng*
 - [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI]] — 4 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Mô hình Sinh Ảnh-Video Dựa trên Diffusion & Autoregressive]] — 4 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Mô hình Đa phương thức (MLLM) & Đọc hiểu Hình ảnh Chuyên sâu]] — 4 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Tối ưu Phục vụ, Tinh chỉnh & Giải mã LLM]] — 4 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Tối ưu hóa kiến trúc và tăng tốc suy luận cho mô hình lớn]] — 4 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Đột phá trong kỹ thuật Fine-Tuning, Merging và Chỉnh sửa Trọng số Mô hình]] — 4 nguồn · mới hôm nay · *thông tin*
 - [[Radar — Ứng dụng AI cục bộ, cổng kết nối và công cụ bảo mật thông tin]] — 6 nguồn · 6 ngày trước · *thông tin*
 - [[Radar — Hạ tầng Mạng, Tiện ích Hệ thống & Proxy Cục bộ]] — 5 nguồn · 4 ngày trước · *thông tin*
 - [[Radar — AI Studio & Trợ lý Cá nhân Chạy Cục bộ (Local AI Desktop Applications)]] — 4 nguồn · 1 ngày trước · *xu hướng*
@@ -196,6 +216,12 @@ updated: 2026-12-04
 - [[Radar — Nghiên cứu & Khung phát triển AI Agent]] — 6 nguồn · 9 ngày trước · *nghiên cứu*
 - [[Radar — Tự động hoá Terminal, Smart Home & Công cụ Hỗ trợ CLI với MCP]] — 4 nguồn · 4 ngày trước · *thông tin*
 - [[Radar — AI cho cộng đồng — sơ tán cháy rừng và hỗ trợ an ninh lương thực]] — 3 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Bảo mật Edge, Giám sát OOD & Dịch chuyển Cảm biến]] — 3 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Học Tăng cường Thuận-Nghịch & Phân bổ Tài nguyên]] — 3 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Thuật toán chuỗi thời gian động và lý thuyết tự động chứng minh toán học]] — 3 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Xử lý Video Đa phương thức & Hệ thống Video-RAG]] — 3 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Xử lý Đa ngôn ngữ & Nén Mô hình]] — 3 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Ứng dụng AI trong Y tế, Sinh học và Chẩn đoán Bệnh lý]] — 3 nguồn · mới hôm nay · *thông tin*
 - [[Radar — AI cho ngôn ngữ ký hiệu — sinh chuyển động và avatar ký hiệu]] — 3 nguồn · 1 ngày trước · *nghiên cứu*
 - [[Radar — An ninh, Kiểm thử và Đánh giá AI]] — 6 nguồn · 11 ngày trước · *thông tin*
 - [[Radar — Châm biếm và trò chơi về văn hoá AI trên Show HN]] — 3 nguồn · 1 ngày trước · *thông tin*
@@ -215,6 +241,20 @@ updated: 2026-12-04
 - [[Radar — Công cụ Điều phối Workflow & Đo đạc - Quay phim Màn hình]] — 3 nguồn · 4 ngày trước · *thông tin*
 - [[Radar — Nền tảng Huấn luyện AI & Tự động hoá Viết Báo cáo Khoa học]] — 3 nguồn · 4 ngày trước · *nghiên cứu*
 - [[Radar — AI kiểm tra hạ tầng và thiết bị — vạch kẻ đường, hỏng ổ lăn]] — 2 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — AI Địa không gian & Quan sát Trái đất]] — 2 nguồn · mới hôm nay · *thông tin*
+- [[Radar — An toàn AI, Khả năng Giám sát & Độ Tin cậy Lý giải]] — 2 nguồn · mới hôm nay · *vấn đề*
+- [[Radar — Chuỗi Thời gian & Phát hiện Bất thường]] — 2 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Học Máy Liên kết & Bảo mật Quyền Riêng tư]] — 2 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Khung quản trị và an toàn chính sách cho AI Agent]] — 2 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Mô hình Sinh Flow Matching trong Khoa học Tự nhiên & Vũ trụ]] — 2 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Mô hình hóa vật lý C-PHAST và tương tác 3D Gaussian Splatting (3DGS)]] — 2 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Nhận dạng tiếng nói rối âm trên CPU và dự báo ô nhiễm không khí PM2.5]] — 2 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Sinh ảnh trực tiếp và sửa lỗi trực quan trong mô hình thị giác-ngôn ngữ (VLM)]] — 2 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Tìm kiếm ảnh phức hợp và ghép mở rộng trường thị giác (FoVE)]] — 2 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Tăng tốc và tối ưu hóa kiến trúc Transformer và Diffusion Language Models]] — 2 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Tự động hóa trích xuất dữ liệu chính trị và tạo bài kiểm tra trí tuệ WAIS-IV]] — 2 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Đánh giá quyết định đa phương thức và phân tích kỹ năng đa góc nhìn]] — 2 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Ứng dụng AI trong Y tế, Tín hiệu Sinh học & Tâm thần học]] — 2 nguồn · mới hôm nay · *thông tin*
 - [[Radar — Bộ Kỹ năng (Skills), Bộ nhớ chung & Quản lý Cổng API cho Đại lý AI]] — 4 nguồn · 11 ngày trước · *thông tin*
 - [[Radar — Công cụ Phát triển và Triển khai Ứng dụng]] — 4 nguồn · 11 ngày trước · *xu hướng*
 - [[Radar — Cộng đồng mã nguồn mở đặt ranh giới với đóng góp dùng AI]] — 2 nguồn · 1 ngày trước · *xu hướng*
@@ -223,19 +263,34 @@ updated: 2026-12-04
 - [[Radar — Bảo mật, Mạng & Công cụ tiện ích]] — 4 nguồn · 13 ngày trước · *thông tin*
 - [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng]] — 2 nguồn · 4 ngày trước · *thông tin*
 - [[Radar — Tài nguyên học tập & Jailbreak]] — 2 nguồn · 8 ngày trước · *nghiên cứu*
+- [[Radar — 5. Hệ thống macOS & Quyền riêng tư]] — 1 nguồn · mới hôm nay · *vấn đề*
+- [[Radar — Biểu diễn Đồ thị Không chắc chắn]] — 1 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Hạn chế về ảo giác và xung đột tri thức ở mô hình Video-LLM]] — 1 nguồn · mới hôm nay · *vấn đề*
+- [[Radar — Kiểm toán độc lập cơ chế truy vấn web trên API của các LLM lớn]] — 1 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Nhận diện Ảnh Sinh bởi AI]] — 1 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Nén bộ nhớ KV-Cache tự động cho mô hình ngôn ngữ lớn]] — 1 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Thiên vị Thông tin trong Hệ thống RAG]] — 1 nguồn · mới hôm nay · *vấn đề*
+- [[Radar — Tìm kiếm Ảnh Hợp thành Điều khiển Điều kiện]] — 1 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Tối ưu hóa Biên dịch Lượng tử]] — 1 nguồn · mới hôm nay · *nghiên cứu*
+- [[Radar — Xây dựng ngữ liệu tiền huấn luyện đa phương thức y sinh từ PubMed Central]] — 1 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Định tuyến tối ưu hóa trong tinh chỉnh mô hình ngôn ngữ lớn]] — 1 nguồn · mới hôm nay · *thông tin*
 - [[Radar — AI Agent Tự động hoá Bán hàng và Tìm kiếm Khách hàng]] — 1 nguồn · 4 ngày trước · *thông tin*
 - [[Radar — Plugin Nâng cấp Trí tuệ Nhân tạo cho Bot Game]] — 1 nguồn · 4 ngày trước · *thông tin*
 
 ## ⚠️ Vấn đề & xu hướng đáng chú ý
 
+- [[Radar — 3. Đánh giá, Kiểm định & Rủi ro AI]] — *vấn đề*
+- [[Radar — 5. Hệ thống macOS & Quyền riêng tư]] — *vấn đề*
 - [[Radar — AI Agent Chuyên biệt cho Thiết kế, Game, Bán hàng & Tự động hóa Dịch vụ]] — *xu hướng*
 - [[Radar — AI Studio & Trợ lý Cá nhân Chạy Cục bộ (Local AI Desktop Applications)]] — *xu hướng*
 - [[Radar — AI Tạo Nội dung và Thiết kế]] — *xu hướng*
 - [[Radar — AI tạo kết quả khoa học — protein, hành tinh lùn, thuật toán lượng tử, vật liệu]] — *xu hướng*
 - [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới]] — *xu hướng*
 - [[Radar — AI và việc làm — lập trình viên, freelancer, tổ chức]] — *vấn đề*
+- [[Radar — Agent AI Thực thi Tác vụ & Đánh giá Benchmark]] — *xu hướng*
 - [[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn]] — *xu hướng*
 - [[Radar — Agent và LLM y khoa — hỏi đáp, kỹ năng, an toàn và kiểm toán]] — *vấn đề*
+- [[Radar — An toàn AI, Khả năng Giám sát & Độ Tin cậy Lý giải]] — *vấn đề*
 - [[Radar — Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent]] — *xu hướng*
 - [[Radar — Chính sách nền tảng với AI agent và quyền lựa chọn — Google, Apple, Signal]] — *vấn đề*
 - [[Radar — Chạy LLM cục bộ — lượng tử ≤3-bit, MoE trên SSD, llama.cpp cho AMD]] — *xu hướng*
@@ -244,6 +299,8 @@ updated: 2026-12-04
 - [[Radar — Công cụ Phát triển và Triển khai Ứng dụng]] — *xu hướng*
 - [[Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống]] — *xu hướng*
 - [[Radar — Cộng đồng mã nguồn mở đặt ranh giới với đóng góp dùng AI]] — *xu hướng*
+- [[Radar — Hạn chế và sai số tồn tại trong đánh giá và thực thi của LLM]] — *vấn đề*
+- [[Radar — Hạn chế về ảo giác và xung đột tri thức ở mô hình Video-LLM]] — *vấn đề*
 - [[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]] — *xu hướng*
 - [[Radar — Hệ sinh thái AI Coding Agent và Khung điều phối (Orchestration & Harnesses)]] — *xu hướng*
 - [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]] — *xu hướng*
@@ -252,6 +309,7 @@ updated: 2026-12-04
 - [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)]] — *xu hướng*
 - [[Radar — Khung đa agent và hệ thống điều phối AI tự động]] — *xu hướng*
 - [[Radar — LLM và sức khoẻ tâm thần — lệ thuộc cảm xúc, an toàn trong hỗ trợ tâm lý]] — *vấn đề*
+- [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent]] — *vấn đề*
 - [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point]] — *vấn đề*
 - [[Radar — Mô hình looped và recurrent-depth — lặp lớp để suy luận nhiều hơn mỗi token]] — *xu hướng*
 - [[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT]] — *xu hướng*
@@ -267,6 +325,7 @@ updated: 2026-12-04
 - [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa]] — *vấn đề*
 - [[Radar — Prompt injection và tấn công nhắm agent dùng tool]] — *vấn đề*
 - [[Radar — Rủi ro chuỗi cung ứng và giám sát AI agent — mô hình tải về, skill, runtime]] — *vấn đề*
+- [[Radar — Thiên vị Thông tin trong Hệ thống RAG]] — *vấn đề*
 - [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người]] — *vấn đề*
 - [[Radar — Tính toán AI ngoài không gian — datacenter quỹ đạo, rác vũ trụ, tiểu hành tinh]] — *xu hướng*
 - [[Radar — Tấn công đối kháng lên mô hình thị giác và sinh trắc khuôn mặt]] — *vấn đề*
@@ -277,28 +336,28 @@ updated: 2026-12-04
 
 ## 🔤 Từ khoá nổi bật (21 ngày · định lượng, 0 LLM)
 
-- **Models** · 147×
-- **Language** · 104×
-- **Learning** · 89×
-- **Agents** · 85×
-- **Language Models** · 73×
-- **Model** · 72×
-- **AI** · 63×
+- **Models** · 172×
+- **Language** · 116×
+- **Learning** · 111×
+- **Agents** · 98×
+- **Model** · 85×
+- **Language Models** · 82×
+- **AI** · 70×
+- **LLM** · 60×
+- **Reasoning** · 52×
 - **HN** · 50×
-- **LLM** · 49×
-- **Reasoning** · 43×
-- **Generation** · 38×
+- **Generation** · 50×
+- **Benchmark** · 39×
+- **Multimodal** · 37×
 - **NVIDIA** · 36×
-- **Multimodal** · 31×
-- **Benchmark** · 31×
-- **Agentic** · 30×
+- **Agent** · 36×
+- **Agentic** · 35×
+- **Diffusion** · 32×
+- **Video** · 32×
+- **Framework** · 31×
+- **Data** · 31×
+- **Large** · 30×
 - **microsoft** · 30×
-- **Agent** · 29×
-- **Framework** · 27×
-- **Diffusion** · 27×
-- **Video** · 26×
-- **Data** · 26×
-- **Evaluating** · 25×
-- **Large** · 24×
-- **Large Language** · 23×
-- **Evaluation** · 22×
+- **Detection** · 27×
+- **Evaluating** · 27×
+- **World** · 25×

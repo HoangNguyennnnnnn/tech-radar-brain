@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway — Chi tiết
@@ -37,7 +41,7 @@ Xu hướng đưa mô hình AI dung lượng lớn về chạy trực tiếp tr�
 - **FreeToken**: Engine phục vụ mô hình MoE dành cho phần cứng tiêu dùng. Công cụ sử dụng chính sách co-execution CPU-GPU ($q^\star$), bộ đệm kép layer streaming, lưu trữ expert cache toàn cục theo LRU và quản lý VRAM động giữa expert cache và bộ nhớ KV cache. Hỗ trợ các mô hình như DeepSeek-V4-Flash, Qwen3.6-35B-A3B.
 - **OpenVINO Toolkit**: Bộ công cụ mã nguồn mở của Intel tối ưu hóa mô hình học sâu từ PyTorch, TensorFlow, ONNX để chạy trên x86, ARM, Intel GPU và NPU với hiệu năng cao.
 - **vLLM Ascend Plugin**: Bản phát hành cộng đồng hỗ trợ triển khai vLLM trên dòng chip AI Huawei Ascend, tương thích với các framework LLaMA-Factory, verl, TRL và GPUStack.
-- **nanochat**: Khung mã nguồn tối giản của Andrej Karpathy giúp tìm hiểu và thực hiện toàn bộ quy trình của LLM (tokenization, pretraining, finetuning, eval, inference). Thiết lập tự động tính toán các siêu tham số tối ưu dựa trên độ sâu layer (`--depth`).
+- **nanochat**: Khung mã nguồn tối giản của Andrej Karpathy giúp tìm hiểu và thực hiện toàn bộ quy trình của LLM ([[Radar — Xử lý ngôn ngữ và dữ liệu văn bản — tác giả, văn bản cổ, tokenization|tokenization]], pretraining, finetuning, eval, inference). Thiết lập tự động tính toán các siêu tham số tối ưu dựa trên độ sâu layer (`--depth`).
 Sự tiến bộ trong công nghệ phục vụ mô hình AI tập trung vào việc giảm chi phí phần cứng và tối ưu năng suất:
 - **pytorch/torchtitan**: Framework nguyên bản trên PyTorch hỗ trợ tiền huấn luyện (pretraining) và sau huấn luyện (post-training/RL) cho các mô hình lớn (DeepSeek, Qwen, Llama...). Tích hợp cơ chế phân tách song song song (FSDP2, TP, PP, CP, EP) thông qua DeviceMesh và DTensor.
 - **FreeToken**: Engine phục vụ kiến trúc MoE dành cho thiết bị biên/PC người dùng. Cho phép chạy các mô hình MoE biên giới (như DeepSeek-V4-Flash, Qwen3.6-35B-A3B) nhờ kỹ thuật phối hợp CPU-GPU ($q^\star$ policy), bộ nhớ đệm KV ngữ cảnh thông minh và quản lý VRAM động.
@@ -60,7 +64,7 @@ Về mặt hỗ trợ phần cứng chuyên dụng, Intel duy trì cập nhật 
 Các dự án này tập trung vào việc dân chủ hóa khả năng huấn luyện và chạy mô hình AI. Việc tối ưu hóa để chạy các mô hình "frontier" (như DeepSeek, Qwen) trên phần cứng cá nhân (gaming PC) đang trở thành xu hướng chủ đạo, giúp giảm phụ thuộc vào hạ tầng đám mây đắt đỏ.
 
 **🔄 Bổ sung 2026-12-04:**
-1 bài blog NVIDIA (3/12) về kiểm tra hạ tầng AI trước khi có phần cứng.
+1 bài blog [[NVIDIA]] (3/12) về kiểm tra hạ tầng AI trước khi có phần cứng.
 
 - NVIDIA Mokka cho kiểm tra phần mềm GPU khi chưa có phần cứng, rồi chạy trên nền mô phỏng DSX Air, để nghiệm thu 'nhà máy AI' trước khi giao máy [[2026-12-03_radar_How_to_Validate_an_AI_Factory_|nguồn]]
 

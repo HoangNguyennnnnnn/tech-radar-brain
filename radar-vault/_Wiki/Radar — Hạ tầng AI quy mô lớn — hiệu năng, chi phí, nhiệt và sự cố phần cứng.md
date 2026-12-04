@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Vera Rubin NVL72", "MLPerf", "AI factory", "chi phí suy luận", "độ tin cậy GPU"]
-updated: 2026-12-03
-status: draft
+aliases:
+- Vera Rubin NVL72
+- MLPerf
+- AI factory
+- chi phí suy luận
+- độ tin cậy GPU
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Hạ tầng AI quy mô lớn — hiệu năng, chi phí, nhiệt và sự cố phần cứng
@@ -14,7 +23,7 @@ source_count: 6
 ## Điểm chính
 
 - MLPerf: kiến trúc Vera Rubin ra mắt ở Training v6.1, thắng cả 7 bài, NVL72 nhanh tới 2 lần Blackwell Ultra [[2026-11-21_radar_NVIDIA_Vera_Rubin_NVL72_Achiev|nguồn]]; dẫn đầu MLPerf Endpoints v1.0 đo suy luận agentic [[2026-11-21_radar_NVIDIA_Vera_Rubin_NVL72_Leads_|nguồn]].
-- Vận hành AI factory: NVIDIA Mission Control phối hợp tính toán, điện, làm mát chất lỏng và xử lý rò rỉ [[2026-11-26_radar_Manage_Liquid-Cooled_AI_Factor|nguồn]]; HardwareDx dùng mô hình đồ thị để sửa máy — một máy hỏng có thể làm đình trệ job huấn luyện hàng triệu USD [[2026-11-21_radar_HardwareDx_A_Foundational_Grap|nguồn]].
+- Vận hành AI factory: [[NVIDIA]] Mission Control phối hợp tính toán, điện, [[Radar — Hạ tầng bán dẫn, Làm mát & Trung tâm dữ liệu (Semiconductor, Cooling & Data Cent|làm mát]] chất lỏng và xử lý rò rỉ [[2026-11-26_radar_Manage_Liquid-Cooled_AI_Factor|nguồn]]; HardwareDx dùng mô hình đồ thị để sửa máy — một máy hỏng có thể làm đình trệ job huấn luyện hàng triệu USD [[2026-11-21_radar_HardwareDx_A_Foundational_Grap|nguồn]].
 - Kinh tế suy luận: khấu hao vốn chiếm 87,3% chi phí mỗi token, điện chỉ 3,7% — gom nhu cầu để không bỏ phí năng lực [[2026-11-27_radar_Stranded_Compute_in_AI_Inferen|nguồn]].
 - Nhiệt và tuổi thọ: GreenDynaMix điều chỉnh độ chính xác theo nhiệt độ GPU khi suy luận MoE liên tục [[2026-11-27_radar_GreenDynaMix_Thermal-Aware_Dyn|nguồn]].
 

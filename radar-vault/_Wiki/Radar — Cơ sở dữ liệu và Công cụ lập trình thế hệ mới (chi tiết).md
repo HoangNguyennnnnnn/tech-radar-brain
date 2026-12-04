@@ -17,7 +17,7 @@ updated: 2026-08-12
 ## Tổng hợp đầy đủ
 
 - **Cơ sở dữ liệu hiệu năng cao**:
-  - `pgrust` tương thích hoàn toàn với giao thức wire và cú pháp SQL của Postgres, vượt qua tất cả 46,066 bài kiểm tra hồi quy của Postgres. Dự án tích hợp bộ thực thi vectorized push-based JIT, mô hình đồng thời dựa trên luồng (thread-based), bộ lập lịch truy vấn an toàn và cơ chế OOM killer tích hợp để ngăn ngừa sập hệ thống do cạn kiệt bộ nhớ.
+  - `pgrust` tương thích hoàn toàn với giao thức wire và cú pháp SQL của [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]], vượt qua tất cả 46,066 bài kiểm tra hồi quy của Postgres. Dự án tích hợp bộ thực thi vectorized push-based JIT, mô hình đồng thời dựa trên luồng (thread-based), bộ lập lịch truy vấn an toàn và cơ chế OOM killer tích hợp để ngăn ngừa sập hệ thống do cạn kiệt bộ nhớ.
   - `SurrealDB` hợp nhất nhiều mô hình dữ liệu vào một công cụ duy nhất, có thể chạy nhúng (embedded), trong trình duyệt (qua WebAssembly), hoặc phân tán trên đám mây, đóng vai trò là lớp dữ liệu lý tưởng cho các ứng dụng chuyên sâu về AI và đồ thị tri thức.
 - **Môi trường và Công cụ phát triển**:
   - `Bun` được viết bằng Rust và vận hành trên JavaScriptCore, tích hợp sẵn trình chạy thử nghiệm (test runner), trình đóng gói (bundler) và trình quản lý gói tương thích Node.js, giúp giảm thiểu thời gian khởi động và dung lượng bộ nhớ.

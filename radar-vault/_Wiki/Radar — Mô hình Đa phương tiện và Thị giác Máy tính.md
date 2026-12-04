@@ -20,7 +20,7 @@ updated: '2026-07-11'
 
 - Đề xuất HieDG, khung theo dõi đa động vật dựa trên hình học rời rạc phân cấp giúp ổn định việc nhận diện danh tính.
 - MG-SpaIR giới thiệu giải pháp khôi phục ảnh không cần dữ liệu huấn luyện, vượt trội hơn phương pháp Deep Image Prior truyền thống.
-- DroneFINE đề xuất cơ chế tinh chỉnh hiệu quả tham số (PEFT) thích ứng riêng cho các mô hình phát hiện vật thể từ thiết bị bay không người lái (UAV).
+- DroneFINE đề xuất cơ chế tinh chỉnh hiệu quả tham số ([[Radar — Gộp mô hình và fine-tune tiết kiệm tham số|PEFT]]) thích ứng riêng cho các mô hình phát hiện vật thể từ thiết bị bay không người lái (UAV).
 - VideoSearch-R1 giới thiệu khung tác nhân tìm kiếm và suy luận video lặp lại thông qua tinh chỉnh truy vấn mềm (Soft Query Refinement).
 - PixelEyes giải quyết lỗi định vị của mô hình đa phương thức (MLLM) bằng cách tách biệt hoàn toàn quá trình suy luận và nhận thức thị giác.
 

@@ -16,7 +16,7 @@ updated: 2026-09-25
 
 ## Tổng hợp đầy đủ
 
-Việc chạy AI cục bộ đang trở nên dễ dàng hơn nhờ các engine suy luận (inference engine) tối ưu. **TensorRT-LLM** của [[NVIDIA]] cung cấp các kernel tối ưu cho GPU, trong khi **mistral.rs** hỗ trợ đa phương thức (text, image, video). Đáng chú ý, **GLiNER2** cung cấp khả năng trích xuất thông tin dựa trên schema mà không cần GPU mạnh. **Spirula Studio** là một bước tiến trong việc dân chủ hóa công nghệ 3D Gaussian Splatting, cho phép huấn luyện mô hình 3D từ video ngay trên máy tính cá nhân.
+Việc chạy [[Radar — Chạy LLM cục bộ — lượng tử ≤3-bit, MoE trên SSD, llama.cpp cho AMD|AI cục bộ]] đang trở nên dễ dàng hơn nhờ các engine suy luận (inference engine) tối ưu. **TensorRT-LLM** của [[NVIDIA]] cung cấp các kernel tối ưu cho GPU, trong khi **mistral.rs** hỗ trợ đa phương thức (text, image, video). Đáng chú ý, **GLiNER2** cung cấp khả năng trích xuất thông tin dựa trên schema mà không cần GPU mạnh. **Spirula Studio** là một bước tiến trong việc dân chủ hóa công nghệ 3D Gaussian Splatting, cho phép huấn luyện mô hình 3D từ video ngay trên máy tính cá nhân.
 
 ## Nguồn (7)
 - [[2026-09-25_radar_AtomicBot-aiAtomic-Chat|AtomicBot-ai/Atomic-Chat]] · [link](https://github.com/AtomicBot-ai/Atomic-Chat)

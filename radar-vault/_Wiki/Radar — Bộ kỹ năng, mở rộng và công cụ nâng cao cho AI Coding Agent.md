@@ -1,10 +1,24 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["Claude Code", "CC-Switch CLI", "SWE-agent", "PR Agent", "Skill Recorder", "Obsidian Second Brain", "mini-swe-agent", "Claude-BugHunter", "PR-Agent", "Expo Skills"]
-updated: 2026-12-03
-status: draft
+aliases:
+- Claude Code
+- CC-Switch CLI
+- SWE-agent
+- PR Agent
+- Skill Recorder
+- Obsidian Second Brain
+- mini-swe-agent
+- Claude-BugHunter
+- PR-Agent
+- Expo Skills
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent
@@ -15,7 +29,7 @@ source_count: 9
 
 - CC-Switch CLI hỗ trợ chuyển đổi linh hoạt các CLI agent như Claude Code, Codex, Gemini CLI.
 - Claude-BugHunter nạp 83 kỹ năng bảo mật và 681 mẫu lỗ hổng cho Claude Code phục vụ red-teaming.
-- Claude Code Game Studios biến một phiên AI thành studio phát triển game với 49 agent chuyên biệt.
+- Claude Code Game Studios biến một phiên AI thành studio [[Radar — Coding agent làm game và AI chơi thử game|phát triển game]] với 49 agent chuyên biệt.
 - mini-swe-agent đạt trên 74% điểm số SWE-bench verified chỉ với khoảng 100 dòng mã Python.
 - Microsoft ra mắt Skill Recorder tự động ghi lại thao tác màn hình để tạo thành AI Skill cho Copilot.
 - Các bộ kỹ năng (skills) và agent tối giản giúp nâng cao hiệu suất làm việc cho lập trình viên.

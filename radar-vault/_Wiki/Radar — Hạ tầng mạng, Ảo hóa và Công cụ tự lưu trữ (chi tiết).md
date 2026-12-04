@@ -24,7 +24,7 @@ updated: '2026-09-19'
   - *BookOrbit*: Nền tảng đọc sách và quản lý thư viện tự lưu trữ ([[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|self-hosted]]), hỗ trợ đồng bộ hóa tiến trình đọc và ghi chú 3 chiều giữa thiết bị Kobo, KOReader và trình duyệt web.
   - *OpenLogi*: Công cụ viết bằng Rust giúp cấu hình chuột, bàn phím Logitech qua giao thức HID++ mà không cần tài khoản hay gửi dữ liệu telemetry như phần mềm Options+ chính hãng.
   - *Scrapy*: Khung cào và trích xuất dữ liệu web cấu trúc cao nổi tiếng dành cho Python (yêu cầu Python 3.10+).
-  - *Prettymaps*: Thư viện Python vẽ bản đồ nghệ thuật từ dữ liệu OpenStreetMap. Tác giả bày tỏ quan điểm phản đối NFT và ngừng mở nguồn các dự án nghệ thuật tạo sinh khác để tránh bị lạm dụng.
+  - *Prettymaps*: Thư viện Python vẽ bản đồ nghệ thuật từ dữ liệu [[Radar — Ứng dụng mã nguồn mở thú vị trên Show HN — desktop, bản đồ, giả lập|OpenStreetMap]]. Tác giả bày tỏ quan điểm phản đối NFT và ngừng mở nguồn các dự án nghệ thuật tạo sinh khác để tránh bị lạm dụng.
   - *Amadeus Node & GenLayer*: Amadeus là node giao thức chạy hợp đồng thông minh AssemblyScript. GenLayer cung cấp boilerplate cho các "hợp đồng thông minh thông minh" (intelligent contracts) tích hợp trực tiếp khả năng kết nối web và LLM.
 - **Mạng & Proxy**:
   - *Neko Master*: Giao diện trực quan hóa và phân tích lưu lượng mạng thời gian thực cho môi trường gateway cục bộ.

@@ -36,7 +36,7 @@ updated: '2026-07-20'
 - [[2026-07-20_radar_Netflix_paid_587M_for_Ben_Affl|Netflix paid $587M for Ben Affleck’s AI filmmaking startup]] · [link](https://techcrunch.com/2026/07/19/netflix-paid-587m-for-ben-afflecks-ai-filmmaking-startup/) · 📅 Sun, 19 Jul 2026 21:45:00 +0000
 - [[2026-07-20_radar_Odyssey_director_Christopher_N|‘Odyssey’ director Christopher Nolan calls AI an obvious ‘Trojan horse’]] · [link](https://techcrunch.com/2026/07/19/odyssey-director-christopher-nolan-calls-ai-an-obvious-trojan-horse/) · 📅 Sun, 19 Jul 2026 14:52:08 +0000
 - [[2026-07-18_radar_Man_Machine_and_Masterpiece_Ar|Man, Machine, and Masterpiece: Artistic Ownership in the AI Era]] · [link](https://arxiv.org/abs/2607.15027) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
-- [[2026-07-18_radar_ITGPT_A_Transformer_Based_Arch|ITGPT: A Transformer Based Architecture for the Generation of Dance Dance Revolution and In the Groove Charts]] · [link](https://arxiv.org/abs/2607.14148) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
+- [[2026-07-18_radar_ITGPT_A_Transformer_Based_Arch|ITGPT: A Transformer Based Architecture for the Generation of Dance Dance Revolution and In the Groove Charts]] · [link](https://arxiv.org/abs/2607.14148) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
 - [[Radar — AI trong Sáng tạo, Bản quyền và Kinh tế (chi tiết)]]

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # AI cho cộng đồng — sơ tán cháy rừng và hỗ trợ an ninh lương thực — Chi tiết
@@ -14,7 +18,7 @@ source_count: 3
 
 2 bài arXiv dùng AI cho tình huống khẩn cấp và dịch vụ xã hội.
 
-- Học đồ thị dự đoán lưu lượng giao thông toàn mạng theo thời gian thực khi sơ tán cháy rừng, trong điều kiện thiếu dữ liệu sơ tán thực tế. [[2026-12-01_radar_A_Graph_Learning_Approach_for_|nguồn]]
+- Học đồ thị dự đoán lưu lượng [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]] toàn mạng theo thời gian thực khi [[Radar — AI cho cộng đồng — sơ tán cháy rừng và hỗ trợ an ninh lương thực|sơ tán cháy rừng]], trong điều kiện thiếu dữ liệu sơ tán thực tế. [[2026-12-01_radar_A_Graph_Learning_Approach_for_|nguồn]]
 - Làm rõ có điều kiện theo người nhận cho hệ đa agent hỗ trợ thực phẩm — mất an ninh lương thực đòi hướng dẫn nối điều kiện hưởng trợ cấp, ràng buộc tiếp cận và nhu cầu dinh dưỡng của từng hộ. [[2026-11-21_radar_Receiver-Conditioned_Clarifica|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # AI tạo kết quả khoa học — protein, hành tinh lùn, thuật toán lượng tử, vật liệu — Chi tiết
@@ -18,7 +22,7 @@ Bốn tin và 3 bài arXiv về các kết quả khoa học có AI tham gia tr�
 - Dùng AI kiến tạo cơ chế vật lý — một cơ chế (vd phương trình nhiệt cũng tả khuếch tán phân tử) hiếm khi nằm gọn trong một phương trình mà rải qua các bước dẫn xuất. [[2026-11-27_radar_Constructing_physical_mechanis|nguồn]]
 - ChemDeduce: benchmark LLM nhận diện hoá chất chưa biết bằng cách tự làm thí nghiệm mô phỏng tương tác, thay vì chỉ trả lời từ kiến thức. [[2026-11-27_radar_ChemDeduce_Benchmarking_LLMs_f|nguồn]]
 - Google Quantum AI dùng đội agent kết hợp kiểm chứng hình thức để tìm thuật toán lượng tử nhanh hơn cho mô phỏng nhiệt hạch, hoá học và enzyme. [[2026-12-03_radar_Finding_faster_quantum_algorit|nguồn]]
-- Nhà thiên văn nghiệp dư cùng Claude tìm ra ứng viên hành tinh lùn — khoảng vật thể lớn thứ ~50 Hệ Mặt Trời — từ dữ liệu Đài quan sát Rubin. [[2026-11-30_radar_Claude_and_I_found_a_dwarf_pla|nguồn]]
+- Nhà [[Radar — Ứng dụng AI và Khoa học- Y tế, Vật lý, Thiên văn, Game và IoT|thiên văn]] nghiệp dư cùng Claude tìm ra ứng viên hành tinh lùn — khoảng vật thể lớn thứ ~50 Hệ Mặt Trời — từ dữ liệu Đài quan sát Rubin. [[2026-11-30_radar_Claude_and_I_found_a_dwarf_pla|nguồn]]
 - GPT 6.2 Astra giải được một bí ẩn lịch sử (Generative History, 371 điểm HN). [[2026-11-28_radar_GPT_62_Astra_Solves_a_Historic|nguồn]]
 - OpenAI: các mô hình GPT-6 tự thiết kế được hình dạng protein mới và chuỗi axit amin chỉ bằng suy luận và code, không gọi mô hình sinh học chuyên dụng (có paper). [[2026-11-25_radar_GPT-6_models_demonstrate_intri|nguồn]]
 

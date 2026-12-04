@@ -24,7 +24,7 @@ updated: '2026-10-02'
 
 - Các công cụ chuyên dụng hỗ trợ kiểm tra bảo mật mạng không dây và phân tích pháp y thiết bị di động để phát hiện mã độc.
 - wifit3 là công cụ kiểm tra bảo mật Wi-Fi qua USB độc lập, chạy đa nền tảng mà không phụ thuộc vào driver nhân hệ điều hành hay các công cụ như aircrack-ng.
-- Mobile Verification Toolkit (MVT) do Amnesty International duy trì cập nhật phiên bản v3 với các thay đổi lớn trong việc phân tích dấu vết phần mềm gián điệp (như Pegasus) trên Android và iOS.
+- Mobile Verification Toolkit (MVT) do Amnesty International duy trì cập nhật phiên bản v3 với các thay đổi lớn trong việc phân tích dấu vết phần mềm gián điệp (như Pegasus) trên Android và [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|iOS]].
 
 ## Chi tiết
 

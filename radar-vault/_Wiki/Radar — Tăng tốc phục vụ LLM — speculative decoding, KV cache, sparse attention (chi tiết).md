@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 16
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-12-04'
 ---
 
 # Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention — Chi tiết
@@ -12,13 +16,13 @@ source_count: 16
 
 ## Tổng hợp đầy đủ
 
-Tin và nghiên cứu về tăng tốc suy luận LLM ở tầng serving.
+Tin và nghiên cứu về tăng tốc [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|suy luận LLM]] ở tầng serving.
 
-- Cải thiện drafter speculative (MTP, kiểu EAGLE) bằng trộn hidden state và tách gradient — sửa lệch giữa lúc huấn luyện và lúc suy luận tự hồi quy. [[2026-11-28_radar_Improving_Tail-Augmented_Specu|nguồn]]
-- FBQ: học probe vị trí tương lai từ embedding của token sinh đầu tiên để quyết định giữ KV nào khi đuổi bớt cache sau prefill. [[2026-11-28_radar_Faster_and_Better_Query_FBQ_Le|nguồn]]
+- Cải thiện drafter speculative ([[Radar — Tối ưu hóa Phần cứng, Suy luận và Xử lý Tài liệu AI|MTP]], kiểu EAGLE) bằng trộn hidden state và tách gradient — sửa lệch giữa lúc huấn luyện và lúc suy luận tự hồi quy. [[2026-11-28_radar_Improving_Tail-Augmented_Specu|nguồn]]
+- FBQ: học probe vị trí tương lai từ [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|embedding]] của token sinh đầu tiên để quyết định giữ KV nào khi đuổi bớt cache sau prefill. [[2026-11-28_radar_Faster_and_Better_Query_FBQ_Le|nguồn]]
 - DFly2: tăng tốc speculative decoding ngữ cảnh dài bằng dùng chung độ thưa của mô hình đích (như DeepSeek-V4, Hy4 vốn thưa sẵn) thay vì drafter giữ cache ngữ cảnh riêng. [[2026-11-28_radar_DFly2_Turbocharging_Long-Conte|nguồn]]
 - Wavefront: drafter hạng thấp với tinh chỉnh nhân quả song song cho speculative decoding — drafter khối song song (DFlash, P-EAGLE) mất phụ thuộc giữa các token trong khối. [[2026-11-27_radar_Wavefront_Low-Rank_Drafting_wi|nguồn]]
-- LongCat Recall Sparse Attention: đồng thiết kế cách tổ chức key và truy xuất cho suy luận ngữ cảnh dài — như DeepSeek Sparse Attention, chọn KV vẫn phải quét cả lịch sử. [[2026-11-24_radar_LongCat_Recall_Sparse_Attentio|nguồn]]
+- LongCat Recall [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention|Sparse Attention]]: đồng thiết kế cách tổ chức key và truy xuất cho suy luận ngữ cảnh dài — như DeepSeek Sparse Attention, chọn KV vẫn phải quét cả lịch sử. [[2026-11-24_radar_LongCat_Recall_Sparse_Attentio|nguồn]]
 - CoPyro: đưa đề xuất sao chép (copy) vào drafter song song để tăng tốc speculative decoding. [[2026-11-24_radar_CoPyro_Feeding_Copy_Proposals_|nguồn]]
 - PRKV: đuổi KV cache không cần huấn luyện bằng Personalized PageRank trên đồ thị attention để ước lượng tầm quan trọng toàn cục nhiều bước của token. [[2026-11-21_radar_Global_Importance_Estimation_f|nguồn]]
 - TrnRT (Show HN, RunAnywhere): engine suy luận LLM mã nguồn mở cho AWS Trainium, đang phục vụ GLM-5.3 flash FP8 trên trn2.48xlarge sau 3 tuần phát triển. [[2026-11-21_radar_Show_HN_TrnRT_An_open-source_L|nguồn]]
@@ -27,12 +31,12 @@ Tin và nghiên cứu về tăng tốc suy luận LLM ở tầng serving.
 - NVIDIA đồng thiết kế sparse attention cho suy luận ngữ cảnh dài (hàng trăm nghìn token) — ở 128K token, attention dày có thể chiếm phần lớn thời gian prefill. [[2026-11-21_radar_Co-Designing_Sparse_Attention_|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
-5 bài arXiv (3/12) về tăng tốc và giám sát khi phục vụ LLM.
+5 bài arXiv (3/12) về tăng tốc và giám sát khi [[LLM Serving|phục vụ LLM]].
 
 - Speculative decoding trên ngữ cảnh dài: tỉ lệ chấp nhận của mô hình nháp tụt chủ yếu vì khoảng cách tới thông tin cần dùng, không chỉ vì độ dài [[2026-12-03_radar_Far_Not_Just_Long_What_Limits_|nguồn]]
 - LinearSpec: mô hình nháp dùng luôn bộ nhớ của mô hình đích (VLM lai) cho speculative decoding ngữ cảnh dài, khỏi giữ KV cache riêng [[2026-12-03_radar_LinearSpec_Drafting_from_the_T|nguồn]]
 - Lượng tử hoá KV cache 4-bit cục bộ ổn ở mô hình này nhưng hỏng nặng ở mô hình khác; trên 8 mô hình, độ nhạy nằm ở key do các kênh lệch cố định chiếm dải giá trị chung; đề xuất lượng tử affine cục bộ [[2026-12-03_radar_Local_Affine_Quantization_for_|nguồn]]
-- MLP Cache: bộ đệm gắn sau lưu kết quả MLP cục bộ để tái dùng khi đầu vào quay lại vùng cũ, đổi bộ nhớ lấy tính toán khi suy luận transformer [[2026-12-03_radar_MLP_Cache_A_Post-Hoc_Memory-Co|nguồn]]
+- MLP Cache: bộ đệm gắn sau lưu kết quả MLP cục bộ để tái dùng khi đầu vào quay lại vùng cũ, đổi bộ nhớ lấy tính toán khi suy luận [[Radar — Lý thuyết, Tiền huấn luyện & Cơ chế Hoạt động của LLM|transformer]] [[2026-12-03_radar_MLP_Cache_A_Post-Hoc_Memory-Co|nguồn]]
 - Chạy nhiều đầu dò trạng thái nội bộ cùng lúc trong máy phục vụ LLM để bắt ảo giác, đầu ra không an toàn, prompt injection ngay khi đang sinh, rẻ hơn dùng giám khảo văn bản [[2026-12-03_radar_Multi-Signal_Internal-State_On|nguồn]]
 
 ## Nguồn (16)
@@ -52,3 +56,6 @@ Tin và nghiên cứu về tăng tốc suy luận LLM ở tầng serving.
 - [[2026-11-26_radar_How_to_Optimize_NVFP4_Attentio|How to Optimize NVFP4 Attention on NVIDIA RTX Blackwell Through Register Recycling]] · [link](https://developer.nvidia.com/blog/how-to-optimize-nvfp4-attention-on-nvidia-rtx-blackwell-through-register-recycling/) · 📅 2026-11-25T19:55:58Z
 - [[2026-11-21_radar_Build_Tool-Calling_Parsers_in_|Build Tool-Calling Parsers in Rust with AI Agents]] · [link](https://developer.nvidia.com/blog/build-tool-calling-parsers-in-rust-with-ai-agents/) · 📅 2026-11-19T16:31:21Z
 - [[2026-11-21_radar_Co-Designing_Sparse_Attention_|Co-Designing Sparse Attention for Efficient Long-Context Inference]] · [link](https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference/) · 📅 2026-11-17T00:45:30Z
+
+## Liên quan
+- [[Radar — Tối ưu Phục vụ, Tinh chỉnh & Giải mã LLM]]

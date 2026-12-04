@@ -22,7 +22,7 @@ updated: 2026-07-17
 - **Khả năng tư duy chiến lược của [[Radar — Đánh giá, Benchmark và Đo lường Năng lực LLM-MLLM|VLM]]**: [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|Benchmark]] SportD sử dụng 478 tình huống quyết định bóng (sút hoặc chuyền) từ FIFA World Cup 2022 để đánh giá các mô hình thị giác-ngôn ngữ lớn. Kết quả cho thấy mô hình tốt nhất chỉ chọn đúng hành động tối ưu trong 31,4% trường hợp (so với 38,9% của cầu thủ chuyên nghiệp) và có xu hướng chọn các phương án an toàn, ít biến động và ít đột phá hơn thực tế.
 - **Các nghiên cứu thuật toán nổi bật khác**:
   - *C3R*: Lớp kiểm soát drop-in giúp chứng nhận hạn mức nhiễm bẩn tên miền chéo trong truy xuất đa miền mà không cần nhãn thời gian truy vấn.
-  - *LDMR*: Khung giải quyết chu kỳ tự suy thoái và quên kiến thức cũ trong phát hiện vật thể 3D tăng dần (incremental 3D object detection).
+  - *LDMR*: Khung giải quyết chu kỳ tự suy thoái và [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|quên]] kiến thức cũ trong phát hiện vật thể 3D tăng dần (incremental 3D object detection).
   - *Contrastive Policy Optimization (CPO)*: Phương pháp định hình lợi thế nhận biết tính đúng đắn (correctness-aware advantage shaping) trong [[Học tăng cường]] với phần thưởng có thể kiểm chứng (RLVR).
   - *Tăng tốc thử nghiệm A/B*: Đề xuất giao thức tận dụng sự trùng lặp chính sách (policy overlap) để giảm nhiễu và tăng tốc độ thử nghiệm A/B trực tuyến.
   - *DINOv3 và bản đồ khuôn mặt*: Thử nghiệm cho thấy các đặc trưng tự giám sát đóng băng của DINOv3 có khả năng tự định hình hệ tọa độ khuôn mặt cấp vùng mà không cần huấn luyện chuyên biệt.

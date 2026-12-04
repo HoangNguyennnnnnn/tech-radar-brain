@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["ty 1.0", "Python", "Rust", "TLA+", "font monospace"]
-updated: 2026-12-03
-status: draft
+aliases:
+- ty 1.0
+- Python
+- Rust
+- TLA+
+- font monospace
 source_count: 13
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Công cụ lập trình mới — ty 1.0, TLA+ trên GPU, ZAR, font và GUI Rust
@@ -17,7 +26,7 @@ source_count: 13
 - Kiểm chứng: Warpspec chạy model checking TLA+ trên GPU nhanh hơn TLC 4.600 lần [[2026-12-03_radar_Show_HN_Warpspec_TLA_model_che|nguồn]].
 - Rust: định dạng lưu trữ ZAR thay tar/zip/7z [[2026-12-03_radar_Show_HN_ZAR_A_new_archive_form|nguồn]]; bộ VoIP rvoip gồm cả agent giọng nói [[2026-11-27_radar_Rvoip_VoIP_stack_in_Rust|nguồn]]; Raph Levien tổng kết ~20 bộ GUI Rust trong 4,5 năm [[2026-11-22_radar_Advice_for_the_next_100_Rust_G|nguồn]].
 - Font và giao diện: OpenMono cho OpenCode [[2026-12-02_radar_OpenMono_The_open-source_mono_|nguồn]], Intel One Mono [[2026-11-27_radar_Intel_One_Mono_font_2023|nguồn]], Alloy CSS chạy khi tắt JavaScript [[2026-11-21_radar_Show_HN_Alloy_CSS_dialogs_menu|nguồn]], 'SSH là GUI framework' [[2026-11-26_radar_SSH_is_a_GUI_framework|nguồn]].
-- Tiện ích: SimDrop cho iOS simulator [[2026-11-28_radar_Show_HN_SimDrop_Running_iOS_si|nguồn]], Emittr biến Android thành bàn phím USB [[2026-11-21_radar_Show_HN_Nobody_blocks_a_keyboa|nguồn]], sách 'Learning to Play Vim' [[2026-11-27_radar_Show_HN_I_wrote_an_entire_Vim_|nguồn]].
+- Tiện ích: SimDrop cho [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|iOS]] simulator [[2026-11-28_radar_Show_HN_SimDrop_Running_iOS_si|nguồn]], Emittr biến Android thành bàn phím USB [[2026-11-21_radar_Show_HN_Nobody_blocks_a_keyboa|nguồn]], sách 'Learning to Play Vim' [[2026-11-27_radar_Show_HN_I_wrote_an_entire_Vim_|nguồn]].
 
 ## Chi tiết
 

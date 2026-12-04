@@ -1,10 +1,23 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["EdgeEver", "Doop", "AiSOC", "anarlog", "Jan", "Obsidian", "obsidian-second-brain", "Cloudflare", "Local-first"]
-updated: 2026-12-03
-status: draft
+aliases:
+- EdgeEver
+- Doop
+- AiSOC
+- anarlog
+- Jan
+- Obsidian
+- obsidian-second-brain
+- Cloudflare
+- Local-first
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Công cụ quản lý tri thức & Năng suất cá nhân
@@ -18,7 +31,7 @@ source_count: 6
 - `Jan` và `anarlog` nhấn mạnh vào tính riêng tư, chạy hoàn toàn offline trên máy tính cá nhân.
 - EdgeEver là ứng dụng ghi chú AI-native thay thế Evernote/Obsidian, hỗ trợ chạy 100% miễn phí trên Serverless Cloudflare hoặc Docker.
 - anarlog cung cấp giải pháp ghi chú họp riêng tư cục bộ (thay thế Granola), thu âm trực tiếp từ thiết bị không cần bot tham gia cuộc gọi.
-- obsidian-second-brain mở rộng bộ nhớ dài hạn cho 8 loại [[AI Agent]] (Claude Code, Codex, Cursor, Grok...) ngay trong Obsidian vault dạng tệp [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]].
+- obsidian-second-brain mở rộng bộ nhớ dài hạn cho 8 loại [[AI Agent]] (Claude Code, Codex, Cursor, Grok...) ngay trong [[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent|Obsidian]] vault dạng tệp [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]].
 
 ## Chi tiết
 

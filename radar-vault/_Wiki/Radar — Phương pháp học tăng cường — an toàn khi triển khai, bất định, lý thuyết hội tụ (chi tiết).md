@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Phương pháp học tăng cường — an toàn khi triển khai, bất định, lý thuyết hội tụ — Chi tiết
@@ -16,7 +20,7 @@ source_count: 9
 
 - Sửa cục bộ chứng chỉ rào cản để giữ an toàn khi triển khai hệ điều khiển bằng mạng nơ-ron, lúc xuất hiện chướng ngại hay ràng buộc mới. [[2026-11-28_radar_Ensuring_Deployment-Time_Safet|nguồn]]
 - EXPOSURE: giải thích nguồn bất định trong học tăng cường — đặc trưng quan sát nào ảnh hưởng tới từng nguồn bất định của phần thưởng (mở rộng giá trị Shapley). [[2026-11-28_radar_EXPOSURE_Explaining_Sources_of|nguồn]]
-- φTD: học tăng cường phân phối dùng hàm đặc trưng, tính loss trong miền tần số để học được nhiều lớp phân phối phần thưởng hơn. [[2026-11-21_radar_phiTD_Distributional_Reinforce|nguồn]]
+- φTD: học tăng cường phân phối dùng hàm [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]], tính loss trong miền tần số để học được nhiều lớp phân phối phần thưởng hơn. [[2026-11-21_radar_phiTD_Distributional_Reinforce|nguồn]]
 - UCB thích ứng phương sai cho bandit nhiều tay khi phần thưởng là xác suất sống tại một mốc thời gian, ước lượng bằng Kaplan–Meier từ dữ liệu bị kiểm duyệt phải. [[2026-11-21_radar_Variance-Adaptive_Upper_Confid|nguồn]]
 - κ-Explorer dạng Bayes cho khám phá chủ động nhằm ước lượng mô hình chuyển trạng thái minimax trong MDP chưa biết. [[2026-11-21_radar_Bayesian_kappa-Explorer_for_Mi|nguồn]]
 - Tốc độ hội tụ hầu chắc chắn và bất đẳng thức tập trung đuôi sub-Weibull cho xấp xỉ ngẫu nhiên và RL với nhiễu Markov. [[2026-11-21_radar_Almost_Sure_Convergence_Rates_|nguồn]]
@@ -24,7 +28,7 @@ source_count: 9
 **🔄 Bổ sung 2026-12-04:**
 3 bài arXiv (3/12) về lý thuyết và phương pháp học tăng cường.
 
-- Học chính sách không mô hình cho MDP thưởng trung bình với số mẫu gần tối ưu và bộ nhớ O(SA) [[2026-12-03_radar_Optimal_Model-Free_Learning_in|nguồn]]
+- Học chính sách không mô hình cho [[Radar — Phương pháp học tăng cường — an toàn khi triển khai, bất định, lý thuyết hội tụ|MDP thưởng trung bình]] với số mẫu gần tối ưu và bộ nhớ O(SA) [[2026-12-03_radar_Optimal_Model-Free_Learning_in|nguồn]]
 - Q-Map Fusion: gộp các hàm giá trị học riêng từng nhiệm vụ để khôi phục mô hình chuyển trạng thái chung, phục vụ lập kế hoạch cho mục tiêu mới [[2026-12-03_radar_Q-Map_Fusion_Recovering_Shared|nguồn]]
 - Thuật toán hiệu quả cho học biểu diễn suốt đời trong bandit tuyến tính mà không cần giả định nhiệm vụ đa dạng [[2026-12-03_radar_Efficient_Algorithms_for_Lifel|nguồn]]
 

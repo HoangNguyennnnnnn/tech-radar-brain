@@ -21,7 +21,7 @@ updated: '2026-08-21'
 - **VideoLingo**: Công cụ dịch thuật và lồng tiếng video một click thông qua giao diện Streamlit. Hệ thống tải video qua yt-dlp, nhận dạng giọng nói bằng WhisperX, phân đoạn phụ đề bằng NLP và dịch thuật theo quy trình 3 bước (Dịch - Phản hồi - Thích ứng) để đạt chất lượng điện ảnh, chỉ sử dụng phụ đề một dòng chuẩn Netflix. Lồng tiếng được thực hiện qua GPT-SoVITS, Azure hoặc OpenAI.
 - **Voice-Pro**: Ứng dụng web Gradio tích hợp tải video YouTube, tách giọng ca sĩ (Demucs), nhận dạng giọng nói (Whisper, Faster-Whisper), dịch thuật hơn 100 ngôn ngữ và nhân bản giọng nói zero-shot (F5-TTS, E2-TTS, CosyVoice).
 - **Voicebox (voicebox.sh)**: Studio giọng nói AI cục bộ, thay thế cho ElevenLabs và WisprFlow. Hỗ trợ nhân bản giọng nói từ vài giây âm thanh mẫu, phát âm 23 ngôn ngữ trên 7 công cụ TTS (Qwen3-TTS, Kokoro, HumeAI TADA...) và tích hợp các hiệu ứng hậu kỳ (pitch shift, reverb, delay, compression).
-- **LibreTranslate**: API dịch máy mã nguồn mở, tự lưu trữ và hoạt động ngoại tuyến, được cung cấp bởi thư viện Argos Translate mà không phụ thuộc vào các dịch vụ độc quyền của Google hay Azure.
+- **LibreTranslate**: API [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|dịch máy]] mã nguồn mở, tự lưu trữ và hoạt động ngoại tuyến, được cung cấp bởi thư viện Argos Translate mà không phụ thuộc vào các dịch vụ độc quyền của Google hay Azure.
 
 ---
 

@@ -24,7 +24,7 @@ updated: '2026-08-08'
   - **Tile Language (Bài 46)**: Ngôn ngữ đặc tả miền (DSL) dựa trên TVM giúp đơn giản hóa việc viết các nhân tính toán (kernels) hiệu năng cao cho GPU/CPU (như FlashAttention, GEMM).
   - **Zed (Bài 39)**: Trình biên tập mã nguồn siêu nhanh, hỗ trợ làm việc nhóm thời gian thực (multiplayer), được phát triển bởi những người tạo ra Atom và Tree-sitter.
   - **Topcoat (Bài 51)**: Khung phát triển web full-stack bằng Rust, hỗ trợ render phía máy chủ (SSR) kết hợp phản ứng phía máy khách (client reactivity) mà không cần sinh mã JS phức tạp hay bundle WASM.
-  - **rustup (Bài 14)**: Trình cài đặt và quản lý chuỗi công cụ (toolchain) chính thức của ngôn ngữ lập trình Rust.
+  - **rustup (Bài 14)**: Trình cài đặt và quản lý chuỗi công cụ (toolchain) chính thức của [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|ngôn ngữ lập trình]] Rust.
 
 ## Nguồn (7)
 - [[2026-07-27_radar_astral-shuv|astral-sh/uv]] · [link](https://github.com/astral-sh/uv)

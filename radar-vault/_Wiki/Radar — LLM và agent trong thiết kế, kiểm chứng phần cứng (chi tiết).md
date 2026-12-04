@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # LLM và agent trong thiết kế, kiểm chứng phần cứng — Chi tiết
@@ -14,7 +18,7 @@ source_count: 5
 
 5 bài arXiv về LLM và agent cho thiết kế, kiểm chứng phần cứng.
 
-- Đưa chứng minh RTL từ có giới hạn sang không giới hạn nhờ agent xây helper assertion — có thuộc tính đích chạy engine hàng tháng vẫn chưa giải được. [[2026-12-01_radar_From_Bounded_to_Unbounded_RTL_|nguồn]]
+- Đưa chứng minh [[Radar — LLM và agent trong thiết kế, kiểm chứng phần cứng|RTL]] từ có giới hạn sang không giới hạn nhờ agent xây helper assertion — có thuộc tính đích chạy engine hàng tháng vẫn chưa giải được. [[2026-12-01_radar_From_Bounded_to_Unbounded_RTL_|nguồn]]
 - SpecRead: benchmark đo LLM có hiểu đặc tả phần cứng không, tách lỗi đọc sai đặc tả khỏi lỗi viết RTL. [[2026-11-27_radar_SpecRead_A_Benchmark_for_Measu|nguồn]]
 - REFORGE: sửa lỗi RTL có LLM hỗ trợ với ngữ cảnh có cấu trúc và phản hồi kiểm chứng — biên dịch hay qua testbench chưa chứng minh lỗi đã được gỡ. [[2026-11-27_radar_REFORGE_LLM-Assisted_RTL_Bug_R|nguồn]]
 - RFBench: benchmark đa phương thức dựa trên mô phỏng cho thiết kế và hiểu layout RF thụ động — nối ý đồ thiết kế, hình học layout và hành vi điện từ. [[2026-11-21_radar_RFBench_A_Simulator-Grounded_M|nguồn]]

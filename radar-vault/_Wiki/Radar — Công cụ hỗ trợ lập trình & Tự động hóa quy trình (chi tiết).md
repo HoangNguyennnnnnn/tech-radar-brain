@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-01
-status: draft
 source_count: 17
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-01
 ---
 
 # Công cụ hỗ trợ lập trình & Tự động hóa quy trình — Chi tiết
@@ -18,7 +22,7 @@ source_count: 17
 *   Hệ sinh thái AI coding đang chuyển dịch sang mô hình "Skill-based" và phát triển mạnh mẽ với các bộ kỹ năng (skill bundles) chuyên sâu. Các dự án như `Claude-BugHunter` (cung cấp kỹ năng săn lỗi bảo mật), `PR-Agent` (tiêu chuẩn cho việc tự động hóa review code), và `Huashu Design` (thiết kế) cung cấp các tập lệnh chuyên sâu giúp agent thực hiện công việc đạt chuẩn chuyên gia.
 *   Đáng chú ý là `Skill Recorder` của Microsoft và `Expo Skills` cho phép người dùng ghi lại thao tác thực tế trên màn hình hoặc quy trình làm việc để AI học và tái tạo thành một quy trình (Skill/Automation) có thể tái sử dụng.
 *   Các công cụ như `AiSOC` và `obsidian-second-brain` tập trung vào việc tạo ra "bộ nhớ" và "tư duy bảo mật" cho agent, giúp chúng duy trì ngữ cảnh và thực hiện các quyết định có trách nhiệm trong môi trường doanh nghiệp.
-*   Mô hình tổ chức agent đang mở rộng với `Claude Code Game Studios` (tổ chức các agent theo cấu trúc studio để phát triển game) và các dự án hạ tầng như `torchtitan` (PyTorch-native) hỗ trợ huấn luyện mô hình quy mô lớn.
+*   Mô hình tổ chức agent đang mở rộng với `Claude Code Game Studios` (tổ chức các agent theo cấu trúc studio để [[Radar — Coding agent làm game và AI chơi thử game|phát triển game]]) và các dự án hạ tầng như `torchtitan` (PyTorch-native) hỗ trợ huấn luyện mô hình quy mô lớn.
 
 ## Nguồn (17)
 - [[2026-11-27_radar_samuelgurskydavinci-resolve-mc|samuelgursky/davinci-resolve-mcp]] · [link](https://github.com/samuelgursky/davinci-resolve-mcp)

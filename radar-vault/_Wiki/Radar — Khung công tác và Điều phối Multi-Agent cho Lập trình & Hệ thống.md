@@ -1,10 +1,24 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["Claude Code", "Codex", "CLI Agent Orchestrator", "AgentScope", "HarnessRouter", "mini-swe-agent", "Multi-Agent", "Herdr", "CrewAI", "ThinkRail"]
-updated: 2026-12-03
-status: draft
+aliases:
+- Claude Code
+- Codex
+- CLI Agent Orchestrator
+- AgentScope
+- HarnessRouter
+- mini-swe-agent
+- Multi-Agent
+- Herdr
+- CrewAI
+- ThinkRail
 source_count: 21
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống
@@ -17,7 +31,7 @@ source_count: 21
 - Trình agent tương tác trực tiếp với thiết bị thực qua giao diện màn hình ([[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn|agent-desktop]]) và điều khiển điện thoại ([[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP|phone-harness]]) không cần jailbreak.
 - Xu hướng tối giản hóa agent lập trình như mini-swe-agent (chỉ ~100 dòng Python) nhưng đạt hiệu suất >74% trên SWE-bench verified.
 - Tự động hóa quy trình làm việc bằng cách ghi lại thao tác màn hình của con người và chuyển đổi thành Skill/Automation cho AI (Skill Recorder).
-- Khung chuẩn hóa HarnessRouter đề xuất chuẩn giao thức Unified Harness Protocol (UHP) để chuyển đổi linh hoạt giữa 30 nền tảng agent.
+- Khung chuẩn hóa HarnessRouter đề xuất chuẩn giao thức Unified [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|Harness]] Protocol (UHP) để chuyển đổi linh hoạt giữa 30 nền tảng agent.
 - Giao thức Unified Harness Protocol (UHP) và công cụ HarnessRouter giúp hợp nhất các agent backend như Codex, Claude Code, Hermes qua một API duy nhất.
 - Sự bùng nổ của các môi trường làm việc đa agent (Multi-agent workspace) cho phép phân công công việc giữa Chỉ huy (Commander) và các Agent chuyên trách.
 - Runtime chuyên biệt như [[Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent|Herdr]] giúp duy trì phiên làm việc của agent dưới dạng server chạy ngầm, không bị gián đoạn khi ngắt kết nối SSH hay đóng ứng dụng.
@@ -32,7 +46,7 @@ source_count: 21
 - Các giải pháp như Orkas, Kiro Crew và Claude Code Game Studios hiện thực hóa mô hình làm việc theo nhóm AI chuyên biệt (phân vai chỉ huy, lập trình viên, thiết kế, kiểm thử).
 - [[Radar — Mô hình AI tạo sinh & Công nghệ đa phương tiện|Google Research]] ra mắt PaperOrchestra – hệ thống đa agent tự động hóa quá trình tổng hợp tài liệu, vẽ biểu đồ và soạn thảo bài báo khoa học chuẩn LaTeX.
 - Sự bùng nổ của các môi trường cho phép nhiều [[AI Agent]] (Claude Code, Codex, Grok, OpenCode...) hợp tác và chia sẻ ngữ cảnh.
-- Giao thức chuẩn hóa HarnessRouter (UHP) hỗ trợ điều phối hơn 30 loại agent harness khác nhau qua một API duy nhất.
+- Giao thức chuẩn hóa HarnessRouter (UHP) hỗ trợ điều phối hơn 30 loại [[Radar — Harness và công cụ quanh coding agent (Show HN, Hugging Face)|agent harness]] khác nhau qua một API duy nhất.
 - Khả năng lưu trữ bộ nhớ dài hạn liên agent thông qua hệ thống tệp tin Markdown local (Obsidian Vault).
 - Công cụ điều phối hàng đợi tác vụ, môi trường ảo và phiên làm việc song song trên máy tính cá nhân.
 - Các giải pháp hạ tầng và desktop workspace mở rộng khả năng điều phối nhiều [[AI Agent]] cùng lúc.

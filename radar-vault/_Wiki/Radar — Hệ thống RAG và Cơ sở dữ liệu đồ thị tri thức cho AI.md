@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - FalkorDB
 - Code-Graph-RAG
@@ -13,6 +12,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-10-24'
 ---
 
@@ -22,9 +22,9 @@ updated: '2026-10-24'
 
 ## Điểm chính
 
-- **[[Radar — -Hạ tầng dữ liệu & RAG cho AI-|FalkorDB]]** là cơ sở dữ liệu đồ thị cực nhanh sử dụng ma trận thưa (sparse matrices) và đại số tuyến tính, tối ưu cho GraphRAG.
-- **[[Radar — -Hạ tầng dữ liệu & RAG cho AI-|Code-Graph-RAG]]** phân tích cú pháp mã nguồn đa ngôn ngữ bằng Tree-sitter và xây dựng đồ thị cấu trúc trong Memgraph để truy vấn bằng tiếng Anh.
-- **Graphify** chuyển đổi toàn bộ mã nguồn, tài liệu, cấu hình và file [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] thành đồ thị tri thức mà không cần đến cơ sở dữ liệu vector.
+- **[[Radar — -Hạ tầng dữ liệu & RAG cho AI-|FalkorDB]]** là cơ sở dữ liệu đồ thị cực nhanh sử dụng [[Radar — Tăng tốc GPU cho tính toán khoa học, kỹ thuật và tài chính|ma trận thưa]] (sparse matrices) và đại số tuyến tính, tối ưu cho GraphRAG.
+- **[[Radar — -Hạ tầng dữ liệu & RAG cho AI-|Code-Graph-RAG]]** phân tích cú pháp mã nguồn [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] bằng Tree-sitter và xây dựng đồ thị cấu trúc trong Memgraph để truy vấn bằng tiếng Anh.
+- **[[Radar — Kỹ năng, Bộ nhớ & Tiện ích mở rộng cho AI Agent|Graphify]]** chuyển đổi toàn bộ mã nguồn, tài liệu, cấu hình và file [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] thành đồ thị tri thức mà không cần đến cơ sở dữ liệu vector.
 - Khóa học **Production [[Radar — Nền tảng RAG và Trợ lý AI tự lưu trữ (Self-hosted)|Agentic RAG]]** hướng dẫn xây dựng hệ thống RAG thực tế (arXiv Paper Curator) kết hợp tìm kiếm từ khóa BM25 và [[Radar — Công cụ giám sát và Quan sát hệ thống (Observability)|vector]].
 
 ## Chi tiết

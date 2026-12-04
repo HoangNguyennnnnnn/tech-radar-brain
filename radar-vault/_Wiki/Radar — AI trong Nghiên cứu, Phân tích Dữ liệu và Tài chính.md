@@ -22,7 +22,7 @@ updated: '2026-09-26'
 
 ## Điểm chính
 
-- [[Radar — Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI|Hyperresearch]] biến Claude Code thành agent nghiên cứu chuyên sâu với quy trình 16 bước thích ứng, dẫn đầu bảng xếp hạng DeepResearch-Bench.
+- [[Radar — Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI|Hyperresearch]] biến Claude Code thành [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị|agent nghiên cứu]] chuyên sâu với quy trình 16 bước thích ứng, dẫn đầu bảng xếp hạng DeepResearch-Bench.
 - [[Radar — Ứng dụng AI và Công cụ phân tích trong thị trường tài chính|TradingAgents-Astock]] là khung nghiên cứu đầu tư đa Agent được tối ưu hóa riêng cho thị trường chứng khoán Trung Quốc (A-share).
 - CZSC chuyển đổi thuật toán cốt lõi của lý thuyết Thiền (Chan theory) sang Rust để tối ưu hóa giao dịch định lượng.
 - DataHub ra mắt Analytics Agent mã nguồn mở cho phép truy vấn dữ liệu bằng ngôn ngữ tự nhiên.

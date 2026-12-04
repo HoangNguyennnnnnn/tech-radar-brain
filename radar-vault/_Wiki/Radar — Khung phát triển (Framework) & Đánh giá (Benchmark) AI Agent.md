@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Pydantic AI
 - Agno
@@ -15,6 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-10-07'
 ---
 
@@ -24,7 +24,7 @@ updated: '2026-10-07'
 
 ## Điểm chính
 
-- **Pydantic AI** cung cấp khung phát triển Agent hướng đối tượng (typed) cho Python, hỗ trợ kiểm soát luồng dữ liệu chặt chẽ và giám sát chi phí thời gian thực.
+- **Pydantic AI** cung cấp khung phát triển Agent hướng đối tượng (typed) cho Python, hỗ trợ kiểm soát [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|luồng dữ liệu]] chặt chẽ và giám sát chi phí thời gian thực.
 - **[[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|Agno]]** và **VoltAgent** ra mắt các nền tảng kỹ nghệ Agent toàn diện từ SDK phát triển đến bảng điều khiển vận hành (Ops Console).
 - **InferenceX** công bố **AgentX**, bảng [[Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng|đánh giá hiệu năng]] Agent mã nguồn mở đầu tiên trên thế giới hỗ trợ ngữ cảnh dài hơn 1 triệu token.
 - **iFixAi** giới thiệu công cụ kiểm toán độc lập cho AI Agent, đánh giá dựa trên KPI doanh nghiệp thay vì chỉ đo lường kỹ thuật.

@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Coolify
 - Medusa
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-11-04'
 ---
 
@@ -25,7 +25,7 @@ updated: '2026-11-04'
 
 - Các giải pháp tự lưu trữ (self-hosted) thay thế cho dịch vụ đám mây (PaaS) đang phát triển mạnh (Coolify, Mailu, [[Radar — Bảo mật, Quyền riêng tư và Mạng|Umami]]).
 - Tập trung vào bảo mật và cô lập quy trình ([[Radar — Bảo mật & Kiểm soát AI Agent|Sandbox Runtime]]) cho các tác nhân AI.
-- Ngôn ngữ lập trình mới (Bend) tối ưu hóa hiệu năng GPU và khả năng kiểm chứng lỗi.
+- [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|Ngôn ngữ lập trình]] mới (Bend) tối ưu hóa hiệu năng GPU và khả năng kiểm chứng lỗi.
 - Hạ tầng xác thực ([[Radar — Hạ Tầng Bảo Mật, Xác Thực Auth & CMS Mã Nguồn Mở|Logto]]) và thương mại điện tử ([[Radar — Tự động hóa & Công cụ hỗ trợ công việc|Medusa]]) được thiết kế để tích hợp sẵn với kiến trúc AI.
 
 ## Chi tiết

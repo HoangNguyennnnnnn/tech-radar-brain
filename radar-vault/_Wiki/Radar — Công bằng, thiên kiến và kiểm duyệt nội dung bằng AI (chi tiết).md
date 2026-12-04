@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI — Chi tiết
@@ -12,7 +16,7 @@ source_count: 10
 
 ## Tổng hợp đầy đủ
 
-7 bài arXiv về đo lường thiên kiến và dùng AI trong kiểm duyệt.
+7 bài arXiv về đo lường [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|thiên kiến]] và dùng AI trong kiểm duyệt.
 
 - Kiểm toán công bằng theo từng tầng của pipeline kiểm duyệt video ngắn đa phương thức (hình, tiếng, chữ trên màn hình): một điểm chính xác chung có thể che lỗi dồn vào một số cộng đồng ngôn ngữ. [[2026-11-28_radar_Where_Does_the_Asymmetry_Enter|nguồn]]
 - 'Từ chối không được chấm': kiểm toán thiên kiến thường loại câu từ chối trước khi chấm — quyết định đo lường này giới hạn những gì cuộc kiểm toán đánh giá được. [[2026-11-27_radar_Refusal_Is_Not_Scored_A_Covera|nguồn]]

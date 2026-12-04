@@ -1,10 +1,21 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["chi phí LLM", "model routing", "cascade", "in-context learning", "DoorDash", "DualBO", "tối ưu prompt"]
-updated: 2026-12-04
-status: draft
+aliases:
+- chi phí LLM
+- model routing
+- cascade
+- in-context learning
+- DoorDash
+- DualBO
+- tối ưu prompt
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt
@@ -14,9 +25,9 @@ source_count: 7
 ## Điểm chính
 
 - DoorDash giảm 98% chi phí tìm kiếm dùng LLM mà không mất độ chính xác [[2026-12-01_radar_DoorDash_reduced_LLM_search_co|nguồn]].
-- Không cần mô hình lớn cho mọi bước: uỷ thác từng phần tác vụ cho mô hình rẻ theo vết thực thi (partial routing) [[2026-11-27_radar_Partial_Routing_Trace-Tuned_De|nguồn]]; một System-1 dùng chung cho các điểm quyết định của workflow agent [[2026-11-21_radar_Thinking_Fast_Anywhere_One_Sys|nguồn]]; hợp nhất expert gating, cascade và điều phối agent [[2026-11-28_radar_Not_Every_Input_Needs_Everythi|nguồn]].
+- Không cần mô hình lớn cho mọi bước: uỷ thác từng phần tác vụ cho mô hình rẻ theo vết thực thi (partial routing) [[2026-11-27_radar_Partial_Routing_Trace-Tuned_De|nguồn]]; một System-1 dùng chung cho các điểm quyết định của workflow agent [[2026-11-21_radar_Thinking_Fast_Anywhere_One_Sys|nguồn]]; hợp nhất expert gating, cascade và [[Radar — Hệ đa agent — điều phối, quản trị, thông đồng và đánh giá|điều phối agent]] [[2026-11-28_radar_Not_Every_Input_Needs_Everythi|nguồn]].
 - Tối ưu theo ngân sách: chọn ví dụ in-context dưới ngân sách token [[2026-11-21_radar_The_ROI_of_Small_Examples_Opti|nguồn]]; tinh chỉnh pipeline LLM nhiều tầng theo ngữ cảnh và chi phí [[2026-11-27_radar_No_Fixed_Configuration_Is_Best|nguồn]].
-- DualBO tối ưu prompt hộp đen bằng sinh ứng viên đa dạng và tối ưu Bayes gắn ngữ nghĩa với hành vi [[2026-12-03_radar_DualBO_Diversity-Aware_Candida|nguồn]].
+- DualBO tối ưu prompt hộp đen bằng sinh ứng viên đa dạng và [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu Bayes]] gắn ngữ nghĩa với hành vi [[2026-12-03_radar_DualBO_Diversity-Aware_Candida|nguồn]].
 
 ## Chi tiết
 

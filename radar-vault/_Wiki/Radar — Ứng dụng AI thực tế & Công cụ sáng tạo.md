@@ -26,7 +26,7 @@ updated: '2026-08-02'
 - `Voicebox` là studio âm thanh AI chạy cục bộ, hỗ trợ nhân bản giọng nói (voice cloning) từ vài giây âm thanh mẫu và chuyển văn bản thành giọng nói (TTS) với 7 công cụ.
 - `OpenPencil` là công cụ thiết kế vector AI-native mã nguồn mở đầu tiên hỗ trợ các nhóm Agent hoạt động đồng thời (Concurrent [[Radar — Hệ thống cộng tác đa Agent và Không gian làm việc tích hợp AI|Agent Teams]]).
 - `OpenSEO` là giải pháp thay thế mã nguồn mở cho Semrush và Ahrefs, tích hợp máy chủ MCP và kỹ năng AI cho các agent như Claude Code.
-- `Cloudflare Temp Email` cung cấp dịch vụ tạo email tên miền tạm thời miễn phí, tích hợp Rust WASM để phân tích thư nhanh và hỗ trợ [[AI Agent]].
+- `Cloudflare Temp Email` cung cấp dịch vụ tạo email tên miền tạm thời miễn phí, tích hợp Rust [[Radar — Ứng dụng mã nguồn mở thú vị trên Show HN — desktop, bản đồ, giả lập|WASM]] để phân tích thư nhanh và hỗ trợ [[AI Agent]].
 
 ## Chi tiết
 

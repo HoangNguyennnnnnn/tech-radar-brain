@@ -1,17 +1,17 @@
 ---
-type: note
+aliases:
+- ASPIRE
+- Marble
+- Ziwei-Doushu
+source_count: 3
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-aliases:
-- ASPIRE
-- Marble
-- Ziwei-Doushu
+type: note
 updated: '2026-10-28'
-status: draft
-source_count: 3
 ---
 
 # Nghiên cứu & Dữ liệu đặc thù
@@ -21,7 +21,7 @@ source_count: 3
 ## Điểm chính
 
 - Nghiên cứu về học máy trong robotics (ASPIRE) tập trung vào việc tinh chỉnh kỹ năng thay vì chỉ huấn luyện gradient.
-- Xây dựng cơ sở dữ liệu tri thức có cấu trúc (Marble Taxonomy) cho giáo dục tiểu học.
+- Xây dựng cơ sở dữ liệu tri thức có cấu trúc (Marble [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|Taxonomy]]) cho giáo dục tiểu học.
 - Số hóa và thuật toán hóa các tri thức truyền thống (Tử vi Đẩu số).
 
 ## Chi tiết

@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - MCP
 - Claude Code
@@ -17,6 +16,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-28'
 ---
 
@@ -32,7 +32,7 @@ updated: '2026-10-28'
 - Chuyển dịch từ các prompt đơn lẻ sang các bộ kỹ năng (Skills) có thể tái sử dụng và chia sẻ trong cộng đồng.
 - Agenta cung cấp không gian làm việc mã nguồn mở để xây dựng, chạy và tự động hóa các agent bằng cách trò chuyện và kết nối ứng dụng.
 - Agentgateway đóng vai trò là [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống|proxy]] kết nối thế hệ mới cho [[AI Agent]], hỗ trợ các giao thức MCP và A2A (Agent-to-Agent).
-- [[Radar — Hạ tầng điều phối, Cổng kết nối và Giám sát AI Agent|LiveKit Agents]] là framework xây dựng các agent giọng nói đa phương thức thời gian thực, hỗ trợ WebRTC và tích hợp sẵn MCP.
+- [[Radar — Hạ tầng điều phối, Cổng kết nối và Giám sát AI Agent|LiveKit Agents]] là framework xây dựng các [[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói|agent giọng nói]] đa phương thức thời gian thực, hỗ trợ WebRTC và tích hợp sẵn MCP.
 - Microsoft giới thiệu HVE Core, một thư viện prompt và quy trình AI được chuẩn hóa cho GitHub Copilot.
 - OpenWorker (phát triển từ [[Radar — Nền tảng phát triển ứng dụng AI và Điều phối Agent (Agent Orchestration)|aisuite]] của Andrew Ng) và Deep Agents Code cung cấp các trợ lý AI chạy trực tiếp trên máy tính để thực hiện tác vụ văn phòng và lập trình.
 - Giao thức Model Context Protocol (MCP) bùng nổ với kho lưu trữ `awesome-mcp-servers` tổng hợp hàng loạt máy chủ kết nối LLM với tài nguyên cục bộ.

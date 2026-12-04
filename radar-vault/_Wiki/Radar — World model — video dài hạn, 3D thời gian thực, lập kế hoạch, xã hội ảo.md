@@ -1,10 +1,21 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["world model", "world action model", "Gaussian 3D", "lập kế hoạch dài hạn", "UnboundRun", "EnterCity", "thế giới sinh tương tác"]
-updated: 2026-12-04
-status: draft
+aliases:
+- world model
+- world action model
+- Gaussian 3D
+- lập kế hoạch dài hạn
+- UnboundRun
+- EnterCity
+- thế giới sinh tương tác
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # World model — video dài hạn, 3D thời gian thực, lập kế hoạch, xã hội ảo
@@ -13,7 +24,7 @@ source_count: 8
 
 ## Điểm chính
 
-- Nhất quán và điều khiển: world model video dài hạn với tiền nghiệm 3D giữ hình học, điều khiển camera chính xác (VivaWorld) [[2026-11-27_radar_VivaWorld_Long-Horizon_Video_W|nguồn]]; sinh tour camera từ một ảnh đúng hướng và quãng đường (DreamTour) [[2026-11-27_radar_DreamTour_Layout_Steering_for_|nguồn]].
+- Nhất quán và điều khiển: [[Radar — Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot|world model]] video dài hạn với tiền nghiệm 3D giữ hình học, điều khiển camera chính xác (VivaWorld) [[2026-11-27_radar_VivaWorld_Long-Horizon_Video_W|nguồn]]; sinh tour camera từ một ảnh đúng hướng và quãng đường (DreamTour) [[2026-11-27_radar_DreamTour_Layout_Steering_for_|nguồn]].
 - Hành động: học động lực có điều kiện hành động trực tiếp trên Gaussian 3D, 'tưởng tượng 3D' thời gian thực (SplatWAM) [[2026-11-27_radar_SplatWAM_Splatting_World_Actio|nguồn]].
 - Lập kế hoạch dài hạn: bộ nhớ sinh và kinh nghiệm cho lập kế hoạch theo mục tiêu con (GEMS) [[2026-11-21_radar_GEMS_Generation_and_Experience|nguồn]]; world model quan hệ dạng đồ thị cho môi trường embodied và web [[2026-11-21_radar_Embodied_Graph_A_Relational_Wo|nguồn]].
 - 'Social world model': xã hội ảo bền vững với nhân vật tự trị, đòi giữ nhân quả xã hội giữa các sự kiện [[2026-12-01_radar_Toward_Social_World_Models_Eme|nguồn]].

@@ -1,10 +1,23 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["bệnh học số", "sốt rét", "võng mạc tiểu đường", "sâu răng", "ECG", "DUET", "phân đoạn khối u", "điện tâm đồ", "sinh răng"]
-updated: 2026-12-04
-status: draft
+aliases:
+- bệnh học số
+- sốt rét
+- võng mạc tiểu đường
+- sâu răng
+- ECG
+- DUET
+- phân đoạn khối u
+- điện tâm đồ
+- sinh răng
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu
@@ -14,8 +27,8 @@ source_count: 11
 ## Điểm chính
 
 - Bệnh truyền nhiễm: phát hiện ký sinh trùng sốt rét và phân biệt P. falciparum với P. vivax trên tiêu bản máu dày — thí điểm khả thi [[2026-11-27_radar_Explainable_Deep_Learning_for_|nguồn]].
-- Ung thư và bệnh học: bộ dữ liệu mở vi môi trường khối u từ ảnh H&E của TCGA (OpenTME) [[2026-11-21_radar_OpenTME_An_Open_Dataset_of_AI-|nguồn]]; nén token cho MLLM đọc tiêu bản gigapixel [[2026-11-21_radar_LoC-Path_Learning_to_Compress_|nguồn]].
-- Tiếp cận rẻ hơn: ECG được 'dạy' bằng MRI tim để phát hiện bệnh cơ tim — MRI đắt, ECG phổ biến [[2026-11-21_radar_Cardiac_MRI-informed_electroca|nguồn]]; chấm võng mạc tiểu đường tổng quát sang miền ảnh mới [[2026-11-27_radar_Look_at_What_Matters_Learning_|nguồn]]; sàng lọc sâu răng từ scan 3D [[2026-11-27_radar_CariesBench_A_Hierarchical_Mul|nguồn]].
+- Ung thư và bệnh học: bộ dữ liệu mở vi môi trường khối u từ ảnh H&E của TCGA (OpenTME) [[2026-11-21_radar_OpenTME_An_Open_Dataset_of_AI-|nguồn]]; [[Radar — Nghiên cứu AI- Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving &|nén token]] cho MLLM đọc tiêu bản gigapixel [[2026-11-21_radar_LoC-Path_Learning_to_Compress_|nguồn]].
+- Tiếp cận rẻ hơn: ECG được 'dạy' bằng [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI]] tim để phát hiện bệnh cơ tim — MRI đắt, ECG phổ biến [[2026-11-21_radar_Cardiac_MRI-informed_electroca|nguồn]]; chấm võng mạc tiểu đường tổng quát sang miền ảnh mới [[2026-11-27_radar_Look_at_What_Matters_Learning_|nguồn]]; sàng lọc sâu răng từ scan 3D [[2026-11-27_radar_CariesBench_A_Hierarchical_Mul|nguồn]].
 - Giải thích và phát hiện bất thường: chẩn đoán phân biệt chính xác (DDxBasis) [[2026-11-27_radar_DDxBasis_Explaining_Frozen_Fou|nguồn]]; học chỉ từ dữ liệu người khoẻ (MADJEPA) [[2026-11-21_radar_MADJEPA_Enhanced_Multi-Stage_J|nguồn]].
 - Phát hiện khi mô hình phân đoạn khối u trên tiêu bản số gặp dữ liệu lạ (DUET) [[2026-12-03_radar_DUET_A_Dual_Horizon_Pipeline_f|nguồn]]; dựng lại điện tâm đồ 12 chuyển đạo bị nhiễu [[2026-12-03_radar_Electrode-level_artifact_simul|nguồn]]; sinh răng bị mất bằng mô hình khuếch tán (MCSP) [[2026-12-03_radar_MCSP_Incorporating_multi-view_|nguồn]].
 

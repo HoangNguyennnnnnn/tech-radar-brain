@@ -26,7 +26,7 @@ updated: '2026-10-24'
 - Các phần mềm cắt dựng và khôi phục video tập trung vào tốc độ xử lý không mất chất lượng (lossless) và vận hành trực tiếp bằng phần cứng GPU.
 - Trình xem truyền hình/phim ảnh tự triển khai (self-hosted) hỗ trợ tìm kiếm hợp nhất và phát luồng HLS/IPTV.
 - Xu hướng loại bỏ trình duyệt nhúng (Chromium/WebView) trên TV thông minh để vẽ giao diện trực tiếp bằng GPU giúp đạt tốc độ 60 fps.
-- Công cụ OCR ngoại tuyến (offline) hỗ trợ trích xuất văn bản đa ngôn ngữ và xử lý tài liệu [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]].
+- Công cụ OCR ngoại tuyến (offline) hỗ trợ trích xuất văn bản [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] và xử lý tài liệu [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]].
 
 ## Chi tiết
 

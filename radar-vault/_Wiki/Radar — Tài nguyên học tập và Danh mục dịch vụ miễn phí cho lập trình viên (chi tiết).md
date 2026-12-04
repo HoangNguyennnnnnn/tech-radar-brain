@@ -19,7 +19,7 @@ updated: 2026-08-23
 - **Danh mục dịch vụ đám mây miễn phí**:
   - `free-for-dev` (19) là danh sách được đóng góp bởi hơn 1600 người, tổng hợp các dịch vụ đám mây (SaaS, PaaS, IaaS) có gói miễn phí dài hạn (tối thiểu 1 năm) hữu ích cho các kỹ sư DevOps và hạ tầng. Danh sách loại trừ các dịch vụ chỉ cho dùng thử ngắn hạn hoặc hạn chế bảo mật TLS ở gói miễn phí.
 - **Tài liệu học tập**:
-  - `libros-programacion-gratis` (37) là thư viện sống lưu trữ 115 tài nguyên sách và hướng dẫn lập trình miễn phí bằng tiếng Tây Ban Nha, chia thành 32 phần bao gồm các chủ đề từ thuật toán, ngôn ngữ lập trình (JavaScript, Python, Rust, C++...) đến Docker, Git và Trí tuệ nhân tạo.
+  - `libros-programacion-gratis` (37) là thư viện sống lưu trữ 115 tài nguyên sách và hướng dẫn lập trình miễn phí bằng tiếng Tây Ban Nha, chia thành 32 phần bao gồm các chủ đề từ thuật toán, [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|ngôn ngữ lập trình]] (JavaScript, Python, Rust, C++...) đến Docker, Git và Trí tuệ nhân tạo.
 
 ## Nguồn (2)
 - [[2026-08-23_radar_ripienaarfree-for-dev|ripienaar/free-for-dev]] · [link](https://github.com/ripienaar/free-for-dev)

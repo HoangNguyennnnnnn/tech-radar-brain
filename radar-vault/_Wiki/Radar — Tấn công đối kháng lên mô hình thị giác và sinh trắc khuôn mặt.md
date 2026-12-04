@@ -1,10 +1,23 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["tấn công đối kháng", "VLM", "xác minh khuôn mặt", "presentation attack", "nén mô hình", "miếng dán đối kháng", "xe tự hành", "RAFT", "Depth-Anything-v2"]
-updated: 2026-12-04
-status: draft
+aliases:
+- tấn công đối kháng
+- VLM
+- xác minh khuôn mặt
+- presentation attack
+- nén mô hình
+- miếng dán đối kháng
+- xe tự hành
+- RAFT
+- Depth-Anything-v2
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # Tấn công đối kháng lên mô hình thị giác và sinh trắc khuôn mặt
@@ -19,7 +32,7 @@ source_count: 8
 
 - Tấn công chuyển giao lên VLM hộp đen được tăng tốc nhờ khởi tạo khấu hao, bớt hàng trăm bước tối ưu cho mỗi cặp ảnh [[2026-11-27_radar_Beyond_Random_Starts_Amortized|nguồn]]; điều khiển mật độ giúp tấn công thưa chuyển giao tốt hơn [[2026-11-21_radar_Density_Feedback_Control_for_T|nguồn]].
 - Sinh trắc khuôn mặt: khảo sát tấn công và phòng thủ cho xác minh khuôn mặt [[2026-11-27_radar_A_comprehensive_survey_of_deep|nguồn]]; benchmark phát hiện giả mạo ở tầm xa 1–100 m cho biên giới, sân bay [[2026-11-21_radar_Long-Range_Video_Presentation_|nguồn]].
-- Nén mô hình [[2026-11-21_radar_Model_Compression_vs_Adversari|nguồn]] và giảm đặc trưng [[2026-11-21_radar_On_the_Impact_of_Feature_Reduc|nguồn]] đều làm thay đổi độ bền đối kháng.
+- Nén mô hình [[2026-11-21_radar_Model_Compression_vs_Adversari|nguồn]] và giảm [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] [[2026-11-21_radar_On_the_Impact_of_Feature_Reduc|nguồn]] đều làm thay đổi độ bền đối kháng.
 - Phòng thủ: bộ kiểm riêng học theo 'chữ ký' phát hiện ví dụ đối kháng thích ứng mà không sửa bộ phân loại gốc [[2026-11-21_radar_Learning_to_Verify_Signature-G|nguồn]].
 - Miếng dán tối ưu trong không gian latent của mô hình khuếch tán, trông tự nhiên và in được, phá cùng lúc RAFT, Depth-Anything-v2 và PSPNet; demo bằng xe robot [[2026-12-03_radar_Investigating_the_Robustness_o|nguồn]].
 

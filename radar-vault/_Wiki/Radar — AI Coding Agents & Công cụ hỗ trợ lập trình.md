@@ -23,7 +23,7 @@ updated: '2026-09-08'
 
 ## Điểm chính
 
-- Sự bùng nổ của các "Agent harness" (Claude Code, OpenCode, Codex) giúp tự động hóa quy trình lập trình.
+- Sự bùng nổ của các "[[Radar — Harness và công cụ quanh coding agent (Show HN, Hugging Face)|Agent harness]]" (Claude Code, OpenCode, Codex) giúp tự động hóa quy trình lập trình.
 - Giao thức MCP (Model Context Protocol) trở thành tiêu chuẩn kết nối AI với dữ liệu và công cụ cục bộ.
 - Xu hướng "Loop Engineering": thiết kế các vòng lặp tự động thay vì chỉ ra lệnh thủ công.
 - Các công cụ quản lý cấu hình (AI Toolbox, codex-lb) giúp tối ưu hóa chi phí và quản lý nhiều tài khoản/mô hình.

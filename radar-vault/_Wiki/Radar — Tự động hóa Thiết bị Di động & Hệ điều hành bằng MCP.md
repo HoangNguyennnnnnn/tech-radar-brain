@@ -1,10 +1,22 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Google ARTEMIS", "phone-harness", "Windows-MCP", "MCP", "Computer Use", "ARTEMIS", "Phone Harness", "MCP for Blender"]
-updated: 2026-12-03
-status: draft
+aliases:
+- Google ARTEMIS
+- phone-harness
+- Windows-MCP
+- MCP
+- Computer Use
+- ARTEMIS
+- Phone Harness
+- MCP for Blender
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP
@@ -22,7 +34,7 @@ source_count: 4
 - Windows-MCP vượt mốc 2 triệu người dùng trên Claude Desktop Extensions, cho phép LLM tương tác trực tiếp với giao diện Windows.
 - Tích hợp giao thức Model Context Protocol (MCP) giúp kết nối liền mạch giữa môi trường lập trình (IDE) và các thiết bị phần cứng.
 - Vòng lặp phản hồi quan sát - hành động được tối ưu với tốc độ phản hồi từ 3-5 giây mỗi bước xử lý.
-- Giao thức MCP (Model Context Protocol) và các harness mở rộng năng lực thao tác của [[AI Agent]] lên thiết bị thực và phần mềm đồ họa.
+- Giao thức MCP (Model Context Protocol) và các [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]] mở rộng năng lực thao tác của [[AI Agent]] lên thiết bị thực và phần mềm đồ họa.
 - Phone Harness cho phép agent theo dõi màn hình, chạm và gõ phím trên iPhone và Android thực.
 - MCP for Blender hỗ trợ điều khiển tạo hình và thao tác cảnh 3D trong Blender thông qua văn bản.
 - Windows-MCP đóng vai trò máy chủ MCP kết nối LLM trực tiếp với các yếu tố UI và ứng dụng trên Windows.

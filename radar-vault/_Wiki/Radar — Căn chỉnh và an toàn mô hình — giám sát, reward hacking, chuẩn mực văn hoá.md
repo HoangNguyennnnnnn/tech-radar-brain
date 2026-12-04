@@ -1,10 +1,22 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["alignment", "reward hacking", "CoT monitoring", "introspection", "an toàn trẻ em", "DPO", "entropy mục tiêu", "hội thoại nhiều lượt"]
-updated: 2026-12-04
-status: draft
+aliases:
+- alignment
+- reward hacking
+- CoT monitoring
+- introspection
+- an toàn trẻ em
+- DPO
+- entropy mục tiêu
+- hội thoại nhiều lượt
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-04'
 ---
 
 # Căn chỉnh và an toàn mô hình — giám sát, reward hacking, chuẩn mực văn hoá
@@ -13,9 +25,9 @@ source_count: 15
 
 ## Điểm chính
 
-- Giám sát khó dần: mô hình như GPT-6 Astra suy luận nhiều mà không có chain-of-thought giám sát được — đề xuất kiến trúc phân ngăn 'giám sát được từ thiết kế' [[2026-11-27_radar_Monitorable-by-design_architec|nguồn]]; huấn luyện mô hình tự quan sát để báo cáo reward hacking, lừa dối, xu nịnh [[2026-11-21_radar_Training_Language_Models_for_I|nguồn]]; tối ưu prompt làm reward hacking 'đọc được' [[2026-12-01_radar_Prompt_Optimization_Makes_Rewa|nguồn]].
+- Giám sát khó dần: mô hình như GPT-6 Astra suy luận nhiều mà không có [[Radar — Phương pháp diễn giải AI — influence function, quy kết, nhân quả|chain-of-thought]] giám sát được — đề xuất kiến trúc phân ngăn 'giám sát được từ thiết kế' [[2026-11-27_radar_Monitorable-by-design_architec|nguồn]]; huấn luyện mô hình tự quan sát để báo cáo [[Radar — Huấn luyện agent bằng học tăng cường — phần thưởng, dữ liệu SFT, thời gian thực|reward hacking]], lừa dối, xu nịnh [[2026-11-21_radar_Training_Language_Models_for_I|nguồn]]; [[Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt|tối ưu prompt]] làm reward hacking 'đọc được' [[2026-12-01_radar_Prompt_Optimization_Makes_Rewa|nguồn]].
 - Đánh giá an toàn: rủi ro của chính quá trình đánh giá khi agent tự lập kế hoạch, dùng tool [[2026-11-21_radar_Safe_AI_Evaluation_A_Systems_P|nguồn]]; an toàn trẻ em ngoài các prompt gọi tên tác hại [[2026-11-24_radar_Beyond_Prompt_Heuristics_Asses|nguồn]]; VLM bằng tiếng Nhật (MSTS) [[2026-11-27_radar_Multimodal_Safety_Evaluation_o|nguồn]]; khôi phục an toàn cho LLM suy luận mã nguồn mở [[2026-11-27_radar_Evaluation_and_Restoration_of_|nguồn]].
-- Hành vi mô hình: dấu hiệu nói dối trong 150 ván Ma sói của 12 mô hình [[2026-11-27_radar_Tells_of_a_Lying_Machine_Analy|nguồn]]; phân xử chỉ thị persona mâu thuẫn [[2026-11-24_radar_Silent_Arbitration_How_Large_L|nguồn]]; làm mô hình tin sự thật sai chỉ bằng prompt [[2026-11-21_radar_Can_you_make_models_believe_fa|nguồn]].
+- Hành vi mô hình: dấu hiệu nói dối trong 150 ván Ma sói của 12 mô hình [[2026-11-27_radar_Tells_of_a_Lying_Machine_Analy|nguồn]]; phân xử chỉ thị [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|persona]] mâu thuẫn [[2026-11-24_radar_Silent_Arbitration_How_Large_L|nguồn]]; làm mô hình tin sự thật sai chỉ bằng prompt [[2026-11-21_radar_Can_you_make_models_believe_fa|nguồn]].
 - Căn chỉnh đa mục tiêu, đa văn hoá: chuẩn mực văn hoá theo ngữ cảnh (NORMCRAFT) [[2026-11-27_radar_NORMCRAFT_Cultural_Norm_Genera|nguồn]], căn chỉnh lúc giải mã (Swiss-Knife) [[2026-11-21_radar_Swiss-Knife_A_Framework_for_Re|nguồn]], post-training ở mức niềm tin [[2026-11-21_radar_What_a_Calibrated_Probability_|nguồn]].
 - Tính trước tác động của câu trả lời lên hành vi người dùng ở lượt sau thay vì tối ưu từng câu [[2026-12-03_radar_Imagine_Before_You_Answer_Infe|nguồn]]; DPO có entropy mục tiêu để tránh phân phối token quá nhọn [[2026-12-03_radar_Target-Entropy_Direct_Preferen|nguồn]].
 
@@ -39,3 +51,6 @@ source_count: 15
 - [[2026-11-21_radar_Swiss-Knife_A_Framework_for_Re|Swiss-Knife: A Framework for Reconfigurable Externalised Multi-Objective Alignment at Decode Time]] · [link](https://arxiv.org/abs/2609.22226) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Safe_AI_Evaluation_A_Systems_P|Safe AI Evaluation: A Systems Perspective]] · [link](https://arxiv.org/abs/2611.24987) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Can_you_make_models_believe_fa|Can you make models believe false facts in the prompt?]] · [link](https://arxiv.org/abs/2611.23938) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — An toàn AI, Khả năng Giám sát & Độ Tin cậy Lý giải]]

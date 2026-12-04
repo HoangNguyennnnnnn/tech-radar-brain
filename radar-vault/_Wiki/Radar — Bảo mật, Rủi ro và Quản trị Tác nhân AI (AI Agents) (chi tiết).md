@@ -23,7 +23,7 @@ updated: '2026-08-06'
   - **PRISM**: Một đầu dò logistic chính quy hóa L2 hoạt động trên các trạng thái ẩn của LLM. PRISM đạt độ chính xác 86,2% - 87,7% trên SafeAgentBench và 99,6% trên PhysicalSafetyBench-1K trong việc phát hiện các chỉ dẫn ngôn ngữ có vẻ lành tính nhưng lại gây nguy hiểm khi thực thi trong thế giới vật lý (ví dụ: robot làm hỏng đồ vật).
 - **Tối ưu hóa hiệu suất tác nhân**:
   - **SearchOS**: Khung cộng tác đa tác nhân giải quyết tình trạng lặp vô hạn khi tìm kiếm web bằng cách chuyển đổi tiến trình tìm kiếm ngầm định thành trạng thái chia sẻ rõ ràng (SOCM), giúp tối ưu hóa ngân sách tìm kiếm.
-  - **NexForge**: Khung tổng hợp dữ liệu huấn luyện tác nhân theo phương pháp "yêu cầu trước" (requirement-first), giúp cải thiện điểm số của mô hình Qwen3.5-35B trên Terminal-Bench 2.1 lên 75,3% và đạt 1585 Elo trên GDPval, vượt qua Claude Opus 4.6.
+  - **NexForge**: Khung tổng hợp dữ liệu huấn luyện tác nhân theo phương pháp "yêu cầu trước" (requirement-first), giúp cải thiện điểm số của mô hình [[Radar — Xây dựng ngữ liệu tiền huấn luyện đa phương thức y sinh từ PubMed Central|Qwen3.5]]-35B trên Terminal-Bench 2.1 lên 75,3% và đạt 1585 Elo trên GDPval, vượt qua Claude Opus 4.6.
   - **[[Radar — AI trong Khoa học, Y tế và Đời sống|BrainPilot]]**: Hệ thống đa tác nhân mã nguồn mở hỗ trợ nghiên cứu khoa học não bộ. Hệ thống sử dụng tác nhân PI để điều phối các tác nhân chuyên gia, ghi lại mọi bước đi trong "Graph of Trace" và tích hợp tác nhân Auditor để kiểm tra tính xác thực của các tuyên bố khoa học.
 
 ---
@@ -35,7 +35,7 @@ updated: '2026-08-06'
 - [[2026-07-18_radar_Falsifiable_Release_Gates_for_|Falsifiable Release Gates for Self-Improving Systems]] · [link](https://arxiv.org/abs/2607.13070) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_When_Words_Are_Safe_But_Action|When Words Are Safe But Actions Kill: Probing Physical Danger Beyond Text Safety in Hidden-State Risk Space]] · [link](https://arxiv.org/abs/2607.15218) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_NexForge_Scaling_Executable_Ag|NexForge: Scaling Executable Agent Tasks via Requirement-First Synthesis]] · [link](https://arxiv.org/abs/2607.14186) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
-- [[2026-07-18_radar_SearchOS-V1_Towards_Robust_Ope|SearchOS-V1: Towards Robust Open-Domain Information-Seeking Agent Collaboration]] · [link](https://arxiv.org/abs/2607.15257) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
+- [[2026-07-18_radar_SearchOS-V1_Towards_Robust_Ope|SearchOS-V1: Towards Robust Open-Domain Information-Seeking Agent Collaboration]] · [link](https://arxiv.org/abs/2607.15257) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
 - [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp]]

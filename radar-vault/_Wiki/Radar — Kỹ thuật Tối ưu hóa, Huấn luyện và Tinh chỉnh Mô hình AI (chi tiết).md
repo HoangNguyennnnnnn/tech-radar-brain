@@ -34,7 +34,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
     - WiolaRMSNorm ngăn chặn sụp đổ biểu diễn.
   - **Độ bền vững và phục hồi trong huấn luyện:**
     - **DeadPool** giải quyết bài toán lỗi phần cứng khi huấn luyện LLM quy mô lớn (hàng chục nghìn GPU). Thay vì dừng toàn bộ tiến trình để khôi phục từ ổ cứng, DeadPool sử dụng cơ chế checkpoint trong bộ nhớ (in-memory checkpointing) chạy song song với tính toán và giao thức tái cấu trúc bộ truyền thông để thay thế nóng (hot-swap) các node bị lỗi vĩnh viễn bằng node dự phòng mà không làm gián đoạn công việc.
-    - **WARP** giới thiệu khả năng khôi phục tỷ lệ dữ liệu huấn luyện (domain mixture weights) trực tiếp từ trọng số của mô hình đã fine-tune bằng cách nội suy không gian trọng số để tạo ra các checkpoint giả định.
+    - **WARP** giới thiệu khả năng khôi phục tỷ lệ dữ liệu huấn luyện (domain mixture weights) trực tiếp từ trọng số của mô hình đã [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]] bằng cách nội suy không gian trọng số để tạo ra các checkpoint giả định.
   - **[[Học tăng cường]] (RL) và Hậu huấn luyện (Post-Training):**
     - **FADE** phân tích các hàm lợi thế (advantage functions) trong RL sau huấn luyện của LLM, tự động điều phối trọng số gradient dựa trên động lực huấn luyện, giúp đạt hiệu suất tối ưu sớm hơn đáng kể so với các phương pháp tĩnh.
     - Nghiên cứu về **SDPO (Self-Distillation Policy Optimization)** cảnh báo rằng việc tự chưng cất on-policy quá dày đặc (dense) có thể gây ra hiện tượng quên kiến thức cũ nghiêm trọng hơn và dễ bị sụp đổ mô hình do khuếch đại các lỗi định dạng (formatting artifacts) trong vòng lặp phản hồi giữa giáo viên và học sinh.

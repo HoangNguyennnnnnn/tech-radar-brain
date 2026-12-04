@@ -1,10 +1,22 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["agentic RL", "reward hacking", "text-to-SQL", "tool use", "on-policy", "CRISP", "dữ liệu quỹ đạo", "coding agent"]
-updated: 2026-12-04
-status: draft
+aliases:
+- agentic RL
+- reward hacking
+- text-to-SQL
+- tool use
+- on-policy
+- CRISP
+- dữ liệu quỹ đạo
+- coding agent
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # Huấn luyện agent bằng học tăng cường — phần thưởng, dữ liệu SFT, thời gian thực
@@ -13,12 +25,12 @@ source_count: 9
 
 ## Điểm chính
 
-- Phần thưởng dễ bị lách: RL text-to-SQL thưởng theo một CSDL bị 'hack' — đề xuất chạy thêm trên bản sao CSDL ẩn [[2026-11-28_radar_Single-Database_Rewards_Are_Ha|nguồn]]; ~1/4 khẳng định trong câu trả lời mẫu của nhân viên CSKH thiếu căn cứ, nên thưởng theo từng khẳng định [[2026-11-28_radar_Learning_from_Unreliable_Opera|nguồn]].
-- Dữ liệu SFT ảnh hưởng RL sau đó: lập luận trước khi gọi tool giúp giữ kỹ năng dùng tool [[2026-11-27_radar_PRIOR_Pre-Call_Reasoning_in_SF|nguồn]]; tách năng lực nhiệm vụ khỏi năng lực dùng harness [[2026-11-27_radar_Learning_What_vs_Learning_How_|nguồn]].
-- Bổ sung cho RL: tinh chỉnh 'bằng lời' lúc chạy (vSFT) [[2026-11-28_radar_vSFT_Learning_to_Verbally_Tune|nguồn]]; phân bổ ngân sách rollout công bằng (FEAST) [[2026-11-27_radar_FEAST_Fair_and_Efficient_Adapt|nguồn]].
+- Phần thưởng dễ bị lách: RL [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|text-to-SQL]] thưởng theo một CSDL bị 'hack' — đề xuất chạy thêm trên bản sao CSDL ẩn [[2026-11-28_radar_Single-Database_Rewards_Are_Ha|nguồn]]; ~1/4 khẳng định trong câu trả lời mẫu của nhân viên CSKH thiếu căn cứ, nên thưởng theo từng khẳng định [[2026-11-28_radar_Learning_from_Unreliable_Opera|nguồn]].
+- Dữ liệu SFT ảnh hưởng RL sau đó: lập luận trước khi gọi tool giúp giữ kỹ năng dùng tool [[2026-11-27_radar_PRIOR_Pre-Call_Reasoning_in_SF|nguồn]]; tách năng lực nhiệm vụ khỏi năng lực dùng [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]] [[2026-11-27_radar_Learning_What_vs_Learning_How_|nguồn]].
+- Bổ sung cho RL: tinh chỉnh 'bằng lời' lúc chạy (vSFT) [[2026-11-28_radar_vSFT_Learning_to_Verbally_Tune|nguồn]]; phân bổ ngân sách rollout [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn|công bằng]] (FEAST) [[2026-11-27_radar_FEAST_Fair_and_Efficient_Adapt|nguồn]].
 - Thế giới thật không đứng chờ agent: học suy luận thời gian thực [[2026-11-28_radar_Learning_to_Reason_in_Real-Tim|nguồn]].
 - Trong 20.000 phiên coding agent thật, hơn 82% lượt không kèm suy luận; tổng hợp lại lý do từ hành động để làm dữ liệu huấn luyện [[2026-12-03_radar_Actions_Without_Reasons_Fillin|nguồn]].
-- CRISP dùng các lượt chạy cũ làm tham chiếu để chia điểm thưởng từng bước [[2026-12-03_radar_Beyond_the_Rollout_Group_Train|nguồn]].
+- [[Radar — AI Đa phương tiện & Thị giác Máy tính|CRISP]] dùng các lượt chạy cũ làm tham chiếu để chia điểm thưởng từng bước [[2026-12-03_radar_Beyond_the_Rollout_Group_Train|nguồn]].
 
 ## Chi tiết
 

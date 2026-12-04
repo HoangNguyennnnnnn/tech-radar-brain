@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh — Chi tiết
@@ -15,13 +19,13 @@ source_count: 11
 8 bài arXiv về AI trong dạy học, chấm bài và tài liệu giảng dạy.
 
 - Chấm bài viết tay bằng LLM đa phương thức: phương pháp và đánh giá thực nghiệm — AI khiến nhiều trường quay lại thi giấy, chấm số lượng lớn trở thành nút thắt. [[2026-12-01_radar_Automated_Grading_of_Handwritt|nguồn]]
-- LLM mô phỏng học sinh nhỏ tuổi bị 'rò năng lực' (thể hiện giỏi hơn vai được giao) — mất trung thực về kiến thức và quan niệm sai cần đóng vai. [[2026-11-28_radar_Too_Smart_for_Its_Own_Good_Cog|nguồn]]
+- LLM [[Radar — AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh|mô phỏng học sinh]] nhỏ tuổi bị 'rò năng lực' (thể hiện giỏi hơn vai được giao) — mất trung thực về kiến thức và quan niệm sai cần đóng vai. [[2026-11-28_radar_Too_Smart_for_Its_Own_Good_Cog|nguồn]]
 - Linguistic Knowledge Benchmark: mô hình ngôn ngữ có nắm nền tảng ngôn ngữ cần cho dạy đọc lớp đầu ở các ngôn ngữ ít dữ liệu của nước thu nhập thấp và trung bình không. [[2026-11-28_radar_The_Linguistic_Knowledge_Bench|nguồn]]
 - GaokaoMathGen: sinh bài toán cuối đề thi đại học Gaokao (Trung Quốc) có điều khiển bằng cấu trúc suy luận tiềm ẩn, không chỉ đặc tả bề mặt. [[2026-11-27_radar_GaokaoMathGen_Chinese_Gaokao_M|nguồn]]
-- Giải thích dựa trên đặc trưng, ưu tiên độ trung thực, cho mô hình chấm bài viết tự động dùng transformer. [[2026-11-27_radar_Feature-Based_Explainability_o|nguồn]]
+- Giải thích dựa trên [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]], ưu tiên độ trung thực, cho mô hình chấm bài viết tự động dùng transformer. [[2026-11-27_radar_Feature-Based_Explainability_o|nguồn]]
 - Thiết kế hệ sinh thái học Python nhập môn tích hợp cho 16 bài lab: giải bài có giàn giáo, điều hướng kiểu tablet và trợ giúp AI. [[2026-11-27_radar_Designing_an_Integrated_Learni|nguồn]]
 - VeriMath: sinh và kiểm chứng câu hỏi đánh giá toán theo chương trình học, có giáo viên trong vòng lặp (đúng toán, khớp chương trình, phù hợp lớp học). [[2026-11-21_radar_VeriMath_Human-in-the-Loop_Gen|nguồn]]
-- Giáo trình thực hành nghiên cứu NLP có hệ thống: từ tách token, biểu diễn vector, học máy cổ điển tới transformer, LLM, hệ đa phương thức và agentic. [[2026-11-21_radar_Natural_Language_Processing_An|nguồn]]
+- Giáo trình thực hành nghiên cứu NLP có hệ thống: từ tách token, biểu diễn vector, học máy cổ điển tới [[Radar — Lý thuyết, Tiền huấn luyện & Cơ chế Hoạt động của LLM|transformer]], LLM, hệ đa phương thức và agentic. [[2026-11-21_radar_Natural_Language_Processing_An|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 3 bài arXiv (3/12) về AI kèm học, trợ giảng và thi thích ứng.

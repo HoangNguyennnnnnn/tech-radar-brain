@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Image-to-3D
 - Digital Human
@@ -11,6 +10,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-11-01'
 ---
 
@@ -21,7 +21,7 @@ updated: '2026-11-01'
 ## Điểm chính
 
 - Các dự án sử dụng AI để tạo ra nội dung đa phương tiện, bao gồm mô hình 3D từ hình ảnh, [[Radar — Nghiên cứu và Phát triển Mô hình AI|digital human]] thời gian thực và deepfake video.
-- **[[Radar — Nghiên cứu và Phát triển Mô hình AI|Image-to-3D]] (43)**: Công cụ tạo mô hình 3D từ ảnh hoặc prompt bằng AI cục bộ.
+- **[[Radar — Nghiên cứu và Phát triển Mô hình AI|Image-to-3D]] (43)**: Công cụ tạo mô hình 3D từ ảnh hoặc prompt bằng [[Radar — Chạy LLM cục bộ — lượng tử ≤3-bit, MoE trên SSD, llama.cpp cho AMD|AI cục bộ]].
 - **[[Radar — Nghiên cứu và Phát triển Mô hình AI|Digital Human]] (53)**: Engine [[Radar — Nghiên cứu và Phát triển Mô hình AI|digital human]] tương tác thời gian thực.
 - **Deepfake (58)**: Phần mềm deepfake video thời gian thực.
 

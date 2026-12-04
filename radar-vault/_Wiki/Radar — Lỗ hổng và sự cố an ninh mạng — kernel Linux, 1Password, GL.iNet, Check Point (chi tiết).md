@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point — Chi tiết
@@ -12,9 +16,9 @@ source_count: 8
 
 ## Tổng hợp đầy đủ
 
-Bảy tin về lỗ hổng, sự cố và một nghiên cứu về phát hiện–phản ứng.
+Bảy tin về [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point|lỗ hổng]], sự cố và một nghiên cứu về phát hiện–phản ứng.
 
-- Nghiên cứu thực nghiệm phát hiện–phản ứng thế hệ mới: so phân loại tĩnh, hợp nhất tín hiệu đồ thị và agent LLM phân loại cảnh báo dưới giới hạn thời gian của analyst (56 kịch bản tái lập), kèm thử né tránh đối kháng. [[2026-11-28_radar_Dynamic_Reasoning_in_Next-Gen_|nguồn]]
+- Nghiên cứu thực nghiệm phát hiện–phản ứng thế hệ mới: so phân loại tĩnh, hợp nhất tín hiệu đồ thị và agent LLM phân loại cảnh báo dưới giới hạn thời gian của analyst (56 kịch bản [[Radar — Phương pháp học máy — đồ thị, Gaussian process, học chủ động, tái lập phân tích|tái lập]]), kèm thử né tránh đối kháng. [[2026-11-28_radar_Dynamic_Reasoning_in_Next-Gen_|nguồn]]
 - usb2shell: lỗ hổng chiếm root Linux chỉ bằng cắm thiết bị USB (Cynthion) vào kernel Debian 6.12.22 bản chuẩn; lần thử thứ ba chạy lệnh dưới quyền root. [[2026-12-01_radar_Usb2shell_Root_on_Linux_from_a|nguồn]]
 - Gần 2 tỷ thông tin đăng nhập lộ trong CSDL công khai (Jeremiah Fowler, công bố qua ExpressVPN), có thể từ chợ đen ngầm hoặc một bộ dữ liệu nghiên cứu. [[2026-11-30_radar_Nearly_2B_credentials_exposed_|nguồn]]
 - Thảo luận trên oss-security (Openwall) về thời gian phản hồi bản vá bảo mật chậm của Ubuntu. [[2026-11-26_radar_Slow_Ubuntu_security_response_|nguồn]]

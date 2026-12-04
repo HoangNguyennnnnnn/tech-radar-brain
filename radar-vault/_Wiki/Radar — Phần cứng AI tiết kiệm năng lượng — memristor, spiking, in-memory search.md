@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["memristor", "spiking neural network", "in-memory search", "vi điều khiển", "neuromorphic"]
-updated: 2026-12-03
-status: draft
+aliases:
+- memristor
+- spiking neural network
+- in-memory search
+- vi điều khiển
+- neuromorphic
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Phần cứng AI tiết kiệm năng lượng — memristor, spiking, in-memory search
@@ -15,7 +24,7 @@ source_count: 4
 
 - Dùng chính nhiễu của thiết bị memristive để sinh xung ngẫu nhiên, bớt mạch ngoại vi đắt [[2026-12-01_radar_Noise-Enabled_Event-Domain_Com|nguồn]].
 - Mạng nơ-ron thời gian mỗi nơ-ron spike một lần cho phân loại audio-visual độ chính xác thấp [[2026-11-27_radar_HEAR_SEE_SPIKE_ONCE_Highly_Eff|nguồn]].
-- Tìm kiếm top-k ngay trong bộ nhớ xuyên nhiều mảng (CAIMS) [[2026-11-21_radar_CAIMS_Scalable_Cross-Array_In-|nguồn]]; chạy mạng cảm biến chuỗi thời gian trên vi điều khiển bằng hàm kích hoạt Bernstein (BeFit) [[2026-11-21_radar_BeFit_Shifting_Complexity_from|nguồn]].
+- Tìm kiếm top-k ngay trong bộ nhớ xuyên nhiều mảng (CAIMS) [[2026-11-21_radar_CAIMS_Scalable_Cross-Array_In-|nguồn]]; chạy mạng cảm biến [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|chuỗi thời gian]] trên vi điều khiển bằng hàm kích hoạt Bernstein (BeFit) [[2026-11-21_radar_BeFit_Shifting_Complexity_from|nguồn]].
 
 ## Chi tiết
 

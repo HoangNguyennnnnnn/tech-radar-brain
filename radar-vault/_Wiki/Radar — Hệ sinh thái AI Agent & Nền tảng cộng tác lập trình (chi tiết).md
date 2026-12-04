@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình — Chi tiết
@@ -22,9 +26,9 @@ source_count: 15
 - **aisuite & OpenWorker (Andrew Ng)**: Thư viện `aisuite` cung cấp giao diện lập trình thống nhất cho nhiều nhà cung cấp LLM. Dự án OpenWorker (đã tách ra repo riêng) là một trợ lý ảo chạy trên máy tính, hỗ trợ đọc file, kết nối Slack/Email và chạy tự động hóa.
 ---
 - **pacifio/[[Radar — Hệ điều hành và Khung điều phối AI Agent|atlas]]**: Công cụ kiểm soát mã nguồn (source control) dành riêng cho các coding agent. Cho phép chạy song song nhiều agent (Claude Code, Codex), theo dõi các thay đổi trên codebase và chia sẻ bộ nhớ/ngữ cảnh cục bộ (local-first) để tránh tình trạng agent bị quên thông tin khi chuyển đổi tab.
-- **OpenHands Agent Canvas**: Trung tâm điều khiển nhà phát triển tự lưu trữ (self-hosted) dành cho các coding agent và tự động hóa. Hỗ trợ chạy OpenHands, Claude Code, Codex, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] trên các môi trường cục bộ, [[Radar — Công cụ phát triển & Hạ tầng phần mềm|Docker]], VM hoặc đám mây, đồng thời tích hợp tự động hóa với Slack, GitHub, Linear.
+- **OpenHands Agent Canvas**: Trung tâm điều khiển nhà phát triển tự lưu trữ (self-hosted) dành cho các coding agent và tự động hóa. Hỗ trợ chạy OpenHands, Claude Code, Codex, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] trên các môi trường cục bộ, [[Radar — Công cụ phát triển & Hạ tầng phần mềm|Docker]], VM hoặc đám mây, đồng thời tích hợp tự động hóa với [[Radar — Tự host dịch vụ và rời bỏ SaaS lớn|Slack]], GitHub, Linear.
 - **paradigmxyz/centaur**: Hạ tầng agent dùng chung cho các đội ngũ công nghệ, hoạt động trực tiếp trên Slack. Mỗi cuộc hội thoại chạy trong một sandbox Kubernetes (hoặc k3s cục bộ) cô lập, hỗ trợ các công cụ CLI như Claude Code, Codex và cho phép chia sẻ plugin công cụ bằng Python.
-- **omnigent-ai/[[Radar — Hệ điều hành và Môi trường quản lý AI Agent|omnigent]]**: Khung điều phối (meta-harness) mã nguồn mở cho phép quản lý đồng thời Claude Code, Codex, Cursor, Pi. Hỗ trợ đồng bộ hóa phiên làm việc theo thời gian thực trên nhiều thiết bị (terminal, trình duyệt, điện thoại).
+- **omnigent-ai/[[Radar — Hệ điều hành và Môi trường quản lý AI Agent|omnigent]]**: Khung điều phối (meta-[[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]]) mã nguồn mở cho phép quản lý đồng thời Claude Code, Codex, Cursor, Pi. Hỗ trợ đồng bộ hóa phiên làm việc theo thời gian thực trên nhiều thiết bị (terminal, trình duyệt, điện thoại).
 - **holaboss-ai/holaOS**: Không gian làm việc [[AI Agent]] cục bộ (local-first), cho phép chạy song song Claude Code, Codex và holaOS trên cùng một tệp dữ liệu, bộ nhớ chia sẻ và hơn 100 công cụ tích hợp.
 - **stablyai/orca**: Môi trường phát triển agent (ADE) hỗ trợ chạy song song các agent trên các nhánh làm việc (worktree) Git cô lập để so sánh kết quả. Tích hợp terminal WebGL, chế độ thiết kế (Design Mode) để gửi trực tiếp HTML/CSS/ảnh chụp màn hình vào prompt của agent, và ứng dụng đồng hành trên di động.
 - **garrytan/gbrain**: Lớp xử lý tri thức do Garry Tan (CEO Y Combinator) phát triển cho các agent OpenClaw và Hermes của mình. Hệ thống tự động tổng hợp thông tin, duyệt đồ thị và phân tích khoảng trống dữ liệu từ các nguồn như cuộc họp, email, tweet, cuộc gọi; hỗ trợ phân quyền truy cập dữ liệu theo tài khoản người dùng trong doanh nghiệp.

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Game — DLSS 5, demo đồ hoạ cũ và game tự làm cùng AI — Chi tiết
@@ -14,7 +18,7 @@ source_count: 7
 
 Bảy tin về công nghệ đồ hoạ game và game do cá nhân tự làm.
 
-- NVIDIA cập nhật cho nhà phát triển game (hoạt ảnh AI, công cụ RTX); Gaijin tích hợp DLSS 5 với 3D-Guided Neural Rendering vào Dagor Engine của War Thunder. [[2026-12-02_radar_Whats_New_for_Game_Developers_|nguồn]]
+- [[NVIDIA]] cập nhật cho nhà phát triển game (hoạt ảnh AI, công cụ RTX); Gaijin tích hợp [[Radar — Game — DLSS 5, demo đồ hoạ cũ và game tự làm cùng AI|DLSS 5]] với 3D-Guided Neural Rendering vào Dagor Engine của War Thunder. [[2026-12-02_radar_Whats_New_for_Game_Developers_|nguồn]]
 - Show HN: chạy lại trong trình duyệt các demo công nghệ cũ của 3dfx, NVIDIA, ATI (1998–2000…). [[2026-11-26_radar_Show_HN_Old_Nvidia_and_ATI_tec|nguồn]]
 - Everstone Studio dùng NVIDIA DLSS 5 cho Where Winds Meet: ánh sáng và vật liệu chân thực hơn mà vẫn giữ thẩm mỹ võ hiệp. [[2026-11-25_radar_QA_How_Everstone_Brings_Where_|nguồn]]
 - (Đăng lại) NVIDIA cập nhật tháng cho nhà phát triển game: hoạt ảnh AI, công cụ RTX, DLSS 5 trong War Thunder. [[2026-11-25_radar_Whats_New_for_Game_Developers_|nguồn]]

@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Directus
 - Ant Design
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-22'
 ---
 
@@ -26,7 +26,7 @@ updated: '2026-10-22'
 - Sự phát triển của các công cụ hỗ trợ lập trình web, quản trị hệ thống và tự động hóa quy trình doanh nghiệp.
 - `Directus` giúp chuyển đổi cơ sở dữ liệu SQL thành headless CMS và API tức thì, tích hợp sẵn máy chủ MCP cho AI agent.
 - Thư viện UI doanh nghiệp `Ant Design` tiếp tục cập nhật với phiên bản Ant Design X hướng tới trải nghiệm AI.
-- Các ứng dụng tiện ích phục vụ đời sống và công việc như trợ lý tài chính `Midday`, công cụ tìm kiếm cá nhân `Hister`, và hệ thống quản lý nhà thông minh `Home Assistant`.
+- Các ứng dụng tiện ích phục vụ đời sống và công việc như trợ lý tài chính `Midday`, công cụ tìm kiếm cá nhân `Hister`, và hệ thống quản lý [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|nhà thông minh]] `Home Assistant`.
 
 ## Chi tiết
 

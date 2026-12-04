@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 19
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý — Chi tiết
@@ -14,7 +18,7 @@ source_count: 19
 
 14 bài arXiv về học máy cho mô phỏng và tính toán khoa học, kỹ thuật.
 
-- PINN-Slicer: tận dụng đối xứng quay để giải phương trình quỹ đạo photon quanh hố đen bằng mạng nơ-ron có ràng buộc vật lý trên miền dài mà không phải huấn luyện lại. [[2026-11-27_radar_PINN-Slicer_Exploiting_Rotatio|nguồn]]
+- [[Radar — Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý|PINN]]-Slicer: tận dụng đối xứng quay để giải phương trình quỹ đạo photon quanh hố đen bằng mạng nơ-ron có ràng buộc vật lý trên miền dài mà không phải huấn luyện lại. [[2026-11-27_radar_PINN-Slicer_Exploiting_Rotatio|nguồn]]
 - Hệ đa agent tự khám phá meta-solver tối ưu Pareto cho phương trình đạo hàm riêng — đề xuất, phản biện, cài đặt, đánh giá tổ hợp Krylov, tiền điều kiện… [[2026-11-27_radar_Multi-agent_System_for_Automat|nguồn]]
 - Mạng toán tử khả nghịch có ràng buộc địa vật lý cho nghịch đảo địa vật lý kiểu Bayes, thay MCMC vốn tốn quá nhiều mô phỏng thuận. [[2026-11-27_radar_Geophysics-informed_invertible|nguồn]]
 - Huấn luyện trình mô phỏng vật lý lai qua các 'công tắc cứng' (đường dây điện ngắt, ô lưới bốc cháy, mô não khử cực) — nơi hàm mất mát gián đoạn. [[2026-11-27_radar_Flipping_the_Coins_Training_Ph|nguồn]]
@@ -33,7 +37,7 @@ source_count: 19
 5 bài arXiv (3/12) về học máy cho vật lý, hoá học và kỹ thuật.
 
 - HELIOS: mô hình sinh flow-matching tự giám sát điền tín hiệu chẩn đoán bị thiếu trong plasma nhiệt hạch mà vẫn giữ dấu hiệu bất ổn rối [[2026-12-03_radar_HELIOS_Generative_Multi-modal_|nguồn]]
-- Đóng mô men bằng mạng nơ-ron cho phương trình truyền bức xạ, bảo đảm tính hyperbolic và tốc độ đặc trưng không vượt tốc độ ánh sáng [[2026-12-03_radar_Machine_Learning_Moment_Closur|nguồn]]
+- Đóng mô men bằng mạng nơ-ron cho phương trình truyền bức xạ, bảo đảm tính hyperbolic và tốc độ [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] không vượt tốc độ ánh sáng [[2026-12-03_radar_Machine_Learning_Moment_Closur|nguồn]]
 - SympNO: toán tử nơ-ron bảo toàn cấu trúc symplectic nội tại để học ánh xạ dòng của PDE Hamilton [[2026-12-03_radar_SympNO_Intrinsic_structure-pre|nguồn]]
 - Tính điểm hoà vốn: PINN/PINO phải được dùng lại bao nhiêu lần mới đáng thay mô phỏng phần tử hữu hạn khi tối ưu chu trình đóng rắn tấm composite carbon-epoxy hàng không [[2026-12-03_radar_What_Parameter_and_Boundary-Op|nguồn]]
 - Dự đoán tính chất hỗn hợp nhiều thành phần (điện giải pin, chất lỏng ion, dung môi eutectic sâu) bằng học biểu diễn phân cấp, không cố định vai trò dung môi hay muối [[2026-12-03_radar_Predicting_Multicomponent_Mixt|nguồn]]

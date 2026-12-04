@@ -1,17 +1,17 @@
 ---
-type: note
+aliases:
+- Programming Language
+- Compiler
+- Proof Verification
+source_count: 2
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-aliases:
-- Programming Language
-- Compiler
-- Proof Verification
+type: note
 updated: '2026-11-03'
-status: draft
-source_count: 2
 ---
 
 # Ngôn ngữ Lập trình và Biên dịch
@@ -20,7 +20,7 @@ source_count: 2
 
 ## Điểm chính
 
-- Các ngôn ngữ lập trình mới đang được phát triển với mục tiêu cải thiện hiệu suất, độ tin cậy và khả năng xác minh.
+- Các [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|ngôn ngữ lập trình]] mới đang được phát triển với mục tiêu cải thiện hiệu suất, độ tin cậy và khả năng xác minh.
 - Các ngôn ngữ này tập trung vào việc ngăn chặn lỗi AI thông qua chứng minh và biên dịch nhanh.
 
 ## Chi tiết

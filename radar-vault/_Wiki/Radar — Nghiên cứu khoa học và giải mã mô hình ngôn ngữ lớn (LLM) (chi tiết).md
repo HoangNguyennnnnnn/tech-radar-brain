@@ -25,7 +25,7 @@ updated: '2026-08-23'
 ## Nguồn (3)
 - [[2026-07-07_radar_Enhancing_Goodput_in_Large-Sca|Enhancing Goodput in Large-Scale LLM Training with Nonuniform Tensor Parallelism]] · [link](https://developer.nvidia.com/blog/enhancing-goodput-in-large-scale-llm-training-with-nonuniform-tensor-parallelism/feed/) · 📅 2026-07-06T21:44:35Z
 - [[2026-07-07_radar_A_global_workspace_in_language|A global workspace in language models]] · [link](https://www.anthropic.com/research/global-workspace) · 📅 Mon, 06 Jul 2026 17:44:08 +0000
-- [[2026-07-05_radar_GPT-55_Codex_reasoning-token_c|GPT-5.5 Codex reasoning-token clustering may be leading to degraded performance]] · [link](https://github.com/openai/codex/issues/30364) · 📅 Sat, 04 Jul 2026 21:51:09 +0000
+- [[2026-07-05_radar_GPT-55_Codex_reasoning-token_c|GPT-5.5 Codex reasoning-token clustering may be leading to degraded performance]] · [link](https://github.com/openai/codex/issues/30364) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 04 Jul 2026 21:51:09 +0000
 
 ## Liên quan
 - [[Radar — Nghiên cứu loại bỏ hành vi từ chối của mô hình ngôn ngữ lớn]]

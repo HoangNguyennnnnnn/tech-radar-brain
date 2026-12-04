@@ -38,7 +38,7 @@ Claude Code (6, 17, 55, 56) và các dự án liên quan như [[Radar — Khung 
 Atlas (10) cung cấp hệ thống kiểm soát phiên bản cho các agent lập trình, theo dõi thay đổi và truy vấn chúng.
 ZeroClaw (30) là một trợ lý AI cá nhân tự động, có thể triển khai ở bất kỳ đâu.
 [[Radar — Bảo mật AI & Kiểm thử Xâm nhập Tự động (AI Security, Red-Teaming & Pentesting)|PentAGI]] (48) là hệ thống [[AI Agent]] tự động cho các tác vụ kiểm thử thâm nhập.
-[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|AI Engineer Coach]] (34) đọc nhật ký phiên AI cục bộ và biến chúng thành thông tin chi tiết có thể hành động, giúp phân tích việc sử dụng trợ lý AI.
+[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|AI Engineer Coach]] (34) đọc nhật ký phiên [[Radar — Chạy LLM cục bộ — lượng tử ≤3-bit, MoE trên SSD, llama.cpp cho AMD|AI cục bộ]] và biến chúng thành thông tin chi tiết có thể hành động, giúp phân tích việc sử dụng trợ lý AI.
 Orca (47) là một "AI Orchestrator" cho phép chạy nhiều agent lập trình song song.
 Agent-Native (54) là một framework TypeScript để xây dựng các ứng dụng agentic với giao diện người dùng tích hợp.
 OpenCodeReview (40) là công cụ đánh giá mã nguồn AI, có khả năng tạo bình luận chi tiết ở cấp độ dòng mã.

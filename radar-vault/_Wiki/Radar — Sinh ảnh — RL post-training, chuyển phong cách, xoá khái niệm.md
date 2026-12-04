@@ -1,10 +1,23 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["text-to-image", "Flow-GRPO", "FLUX", "chuyển phong cách", "xoá khái niệm", "fwDiT", "diffusion caching", "linked flow", "gỡ học đặc trưng"]
-updated: 2026-12-04
-status: draft
+aliases:
+- text-to-image
+- Flow-GRPO
+- FLUX
+- chuyển phong cách
+- xoá khái niệm
+- fwDiT
+- diffusion caching
+- linked flow
+- gỡ học đặc trưng
 source_count: 17
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # Sinh ảnh — RL post-training, chuyển phong cách, xoá khái niệm
@@ -16,8 +29,8 @@ source_count: 17
 - RL cho text-to-image dạy được gì: Flow-GRPO nâng GenEval của SD3.5-M từ 0,63 lên 0,95, bài đo phần nào đã có sẵn trong mẫu của mô hình gốc [[2026-11-27_radar_What_Does_RL_Post-Training_Tea|nguồn]]; so best-of-N với RL theo số mẫu [[2026-11-27_radar_How_Many_Samples_Is_RL_Worth_B|nguồn]].
 - Chuyển phong cách không cần huấn luyện: StyleID++ [[2026-11-27_radar_StyleID_Position-Decoupled_and|nguồn]], MotifFlow cho FLUX [[2026-11-27_radar_MotifFlow_Training-Free_Self-C|nguồn]]; LoRA chỉnh sửa đa phong cách ít mẫu [[2026-11-21_radar_StyleQoRA_Quality-Aware_Low-Ra|nguồn]].
 - An toàn: xoá khái niệm cho diffusion transformer một luồng (Z-Erase) [[2026-11-21_radar_Z-Erase_Enabling_Concept_Erasu|nguồn]]; phát hiện và sửa nội dung thù ghét thay vì lọc đầu cuối (TIDIER) [[2026-12-01_radar_TIDIER_Text-to-Image_Alignment|nguồn]].
-- Cơ chế và tốc độ: mode collapse dưới classifier-free guidance [[2026-11-27_radar_Understanding_Mode_Collapse_in|nguồn]]; suy luận tiềm ẩn ngay trong lúc sinh [[2026-11-21_radar_Show_Dont_Tell_Morphing_Latent|nguồn]]; chọn token ảnh bằng MAP [[2026-11-27_radar_Same_Tokenizer_Better_Tokens_C|nguồn]]; hiệu chỉnh cache tăng tốc [[2026-11-21_radar_CalibCache_Cache-to-Full_Featu|nguồn]].
-- Tăng tốc sinh: chuyển tiếp đặc trưng giữa các bước của diffusion transformer (fwDiT) [[2026-12-03_radar_fwDiT_Boosting_Diffusion_Trans|nguồn]]; bỏ bước rồi bù sai cho bộ đệm khuếch tán [[2026-12-03_radar_Skip_Now_Correct_Later_Hindsig|nguồn]]; flow matching sinh một bước (linked flow) [[2026-12-03_radar_Linked_flows_-_accelerating_fl|nguồn]].
+- Cơ chế và tốc độ: mode collapse dưới classifier-free guidance [[2026-11-27_radar_Understanding_Mode_Collapse_in|nguồn]]; [[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|suy luận tiềm ẩn]] ngay trong lúc sinh [[2026-11-21_radar_Show_Dont_Tell_Morphing_Latent|nguồn]]; chọn token ảnh bằng MAP [[2026-11-27_radar_Same_Tokenizer_Better_Tokens_C|nguồn]]; hiệu chỉnh cache tăng tốc [[2026-11-21_radar_CalibCache_Cache-to-Full_Featu|nguồn]].
+- Tăng tốc sinh: chuyển tiếp [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] giữa các bước của diffusion [[Radar — Lý thuyết, Tiền huấn luyện & Cơ chế Hoạt động của LLM|transformer]] (fwDiT) [[2026-12-03_radar_fwDiT_Boosting_Diffusion_Trans|nguồn]]; bỏ bước rồi bù sai cho bộ đệm khuếch tán [[2026-12-03_radar_Skip_Now_Correct_Later_Hindsig|nguồn]]; flow matching sinh một bước (linked flow) [[2026-12-03_radar_Linked_flows_-_accelerating_fl|nguồn]].
 - Gỡ học đặc trưng thị giác chi tiết như biểu cảm, màu, kết cấu [[2026-12-03_radar_What_Where_and_How_Understandi|nguồn]]; huấn luyện khuếch tán trên đa tạp cong [[2026-12-03_radar_Enabling_Denoising_Score_Match|nguồn]]; một khung chung cho hiểu nguồn sáng và chiếu sáng lại ảnh (HoliLight) [[2026-12-03_radar_HoliLight_Holistic_Lighting_Un|nguồn]].
 
 ## Chi tiết

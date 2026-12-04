@@ -1,10 +1,22 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["dữ liệu lâm sàng", "xạ trị", "hồ sơ bệnh án điện tử", "thiên lệch quan sát", "HealthBench", "nhiễm khuẩn huyết", "SEER", "MIMIC-IV-ED"]
-updated: 2026-12-04
-status: draft
+aliases:
+- dữ liệu lâm sàng
+- xạ trị
+- hồ sơ bệnh án điện tử
+- thiên lệch quan sát
+- HealthBench
+- nhiễm khuẩn huyết
+- SEER
+- MIMIC-IV-ED
 source_count: 12
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # Dữ liệu lâm sàng và AI điều trị — xạ trị, insulin, hồ sơ bệnh án
@@ -15,7 +27,7 @@ source_count: 12
 
 - Chất lượng dữ liệu và đánh giá: biến đau ngực trong bộ dữ liệu Bệnh tim UCI bị lưu ngược với mô tả ở cả 4 cơ sở [[2026-11-27_radar_Typical_Angina_Reversed_A_Long|nguồn]]; hồ sơ y tế chỉ ghi điều bác sĩ nhận thấy và thiên lệch này lan vào đánh giá AI lâm sàng [[2026-11-24_radar_Observed_Curated_Reused_Observ|nguồn]]; tiêu chí HealthBench phải bản địa hoá cho Nhật Bản [[2026-11-27_radar_JHealthBench-L_Clinician-Revie|nguồn]].
 - Điều trị: agent tối ưu liều xạ trị thoả ràng buộc vật lý (RadOncGym) [[2026-11-28_radar_RadOncGym_An_Agent-Based_Frame|nguồn]]; lái mô hình dự đoán liều về mục tiêu lâm sàng (DoseSteer) [[2026-11-27_radar_DoseSteer_Steering_diffusion-b|nguồn]]; giải thích RL định liều insulin cho tiểu đường type 1 [[2026-11-27_radar_XRL4T1D_A_Post-hoc_Explainabil|nguồn]].
-- Dữ liệu và văn bản y khoa: sinh hồ sơ bệnh án tổng hợp theo mô tả (InterGenEHR+) [[2026-11-28_radar_InterGenEHR_An_Interactive_Fra|nguồn]]; ghi chú lâm sàng tổng hợp tiếng Bồ Đào Nha [[2026-11-21_radar_LusoClin_A_Synthetic_Clinical_|nguồn]]; liên kết thực thể y sinh toàn tài liệu [[2026-11-21_radar_LongBEL_Long-Context_and_Docum|nguồn]]; gán nhãn giao tiếp bệnh nhân–nhân viên y tế [[2026-11-28_radar_EPPC-CARE_Staged_Hierarchical_|nguồn]]; xử lý biến thiếu trong nghiên cứu Alzheimer [[2026-11-21_radar_Statistical_Machine_Learning_a|nguồn]].
+- Dữ liệu và văn bản y khoa: sinh hồ sơ bệnh án tổng hợp theo mô tả (InterGenEHR+) [[2026-11-28_radar_InterGenEHR_An_Interactive_Fra|nguồn]]; ghi chú lâm sàng tổng hợp tiếng Bồ Đào Nha [[2026-11-21_radar_LusoClin_A_Synthetic_Clinical_|nguồn]]; liên kết thực thể y sinh toàn tài liệu [[2026-11-21_radar_LongBEL_Long-Context_and_Docum|nguồn]]; [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|gán nhãn]] giao tiếp bệnh nhân–nhân viên y tế [[2026-11-28_radar_EPPC-CARE_Staged_Hierarchical_|nguồn]]; xử lý biến thiếu trong nghiên cứu Alzheimer [[2026-11-21_radar_Statistical_Machine_Learning_a|nguồn]].
 - SEER đoán nhiễm khuẩn huyết trong 30 phút đầu tới cấp cứu chỉ từ sinh hiệu và lý do vào viện, nhắm nơi thiếu xét nghiệm: AUROC 0,909 trên tập kiểm tra mù MIMIC-IV, thử thêm trên MC-MED và eICU [[2026-12-03_radar_Predicting_Sepsis_in_Low-Resou|nguồn]].
 
 ## Chi tiết

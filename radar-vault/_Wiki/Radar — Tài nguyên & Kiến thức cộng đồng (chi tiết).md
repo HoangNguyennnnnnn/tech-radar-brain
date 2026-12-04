@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 16
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Tài nguyên & Kiến thức cộng đồng — Chi tiết
@@ -12,7 +16,7 @@ source_count: 16
 
 ## Tổng hợp đầy đủ
 
-Đây là nhóm các dự án hỗ trợ hạ tầng và kiến thức. **Bend** giới thiệu một ngôn ngữ lập trình mới tập trung vào hiệu suất và khả năng kiểm chứng lỗi. **Agent Skills** cung cấp một chuẩn chung để các Agent có thể chia sẻ kỹ năng và kiến thức. Các dự án như **Trilium** (ghi chú) hay **Redlib** (giao diện Reddit riêng tư) phục vụ nhu cầu quản lý thông tin cá nhân và bảo mật. Ngoài ra, các công cụ như **Mailu** (server email) hay **Umami** (phân tích web) cung cấp các giải pháp thay thế mã nguồn mở cho các dịch vụ thương mại phổ biến.
+Đây là nhóm các dự án hỗ trợ hạ tầng và kiến thức. **Bend** giới thiệu một [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|ngôn ngữ lập trình]] mới tập trung vào hiệu suất và khả năng kiểm chứng lỗi. **Agent Skills** cung cấp một chuẩn chung để các Agent có thể chia sẻ kỹ năng và kiến thức. Các dự án như **Trilium** (ghi chú) hay **Redlib** (giao diện Reddit riêng tư) phục vụ nhu cầu quản lý thông tin cá nhân và bảo mật. Ngoài ra, các công cụ như **Mailu** (server email) hay **Umami** (phân tích web) cung cấp các giải pháp thay thế mã nguồn mở cho các dịch vụ thương mại phổ biến.
 
 **🔄 Bổ sung 2026-12-04:**
 1 tin Hacker News (3/12).

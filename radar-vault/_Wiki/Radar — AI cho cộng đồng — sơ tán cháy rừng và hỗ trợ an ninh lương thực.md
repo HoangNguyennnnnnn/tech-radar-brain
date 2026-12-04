@@ -1,10 +1,21 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["sơ tán cháy rừng", "an ninh lương thực", "hỗ trợ xã hội", "dự báo giao thông", "India-Agri-KG", "nông dân", "dữ liệu công"]
-updated: 2026-12-04
-status: draft
+aliases:
+- sơ tán cháy rừng
+- an ninh lương thực
+- hỗ trợ xã hội
+- dự báo giao thông
+- India-Agri-KG
+- nông dân
+- dữ liệu công
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # AI cho cộng đồng — sơ tán cháy rừng và hỗ trợ an ninh lương thực
@@ -13,7 +24,7 @@ source_count: 3
 
 ## Điểm chính
 
-- Dự báo lưu lượng giao thông toàn mạng theo thời gian thực khi sơ tán cháy rừng, dù thiếu dữ liệu sơ tán thực tế [[2026-12-01_radar_A_Graph_Learning_Approach_for_|nguồn]].
+- Dự báo lưu lượng [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]] toàn mạng theo thời gian thực khi sơ tán cháy rừng, dù thiếu dữ liệu sơ tán thực tế [[2026-12-01_radar_A_Graph_Learning_Approach_for_|nguồn]].
 - Hệ đa agent hỗ trợ thực phẩm cho hộ mất an ninh lương thực: nối điều kiện hưởng trợ cấp, khả năng tiếp cận và nhu cầu dinh dưỡng [[2026-11-21_radar_Receiver-Conditioned_Clarifica|nguồn]].
 - Nông dân dùng trợ lý LLM cho quyết định canh tác dù hệ thống có thể bịa và không ghi nguồn; India-Agri-KG gom dữ liệu công cho 784 huyện và mọi quan hệ được kiểm đều truy về nguồn đã đăng ký [[2026-12-03_radar_Navigate_Dont_Generate_Making_|nguồn]].
 

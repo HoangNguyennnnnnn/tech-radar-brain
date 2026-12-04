@@ -1,5 +1,4 @@
 ---
-type: note
 source_count: 7
 status: archived
 tags:
@@ -7,6 +6,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
+type: note
 updated: '2026-11-21'
 ---
 
@@ -16,7 +16,7 @@ updated: '2026-11-21'
 
 ## Tổng hợp đầy đủ
 
-- **T3 Code**: Một "agent harness control surface" mã nguồn mở, hỗ trợ điều khiển các agent trên máy của người dùng (Claude Code, Codex, Cursor, Grok Build, OpenCode) thông qua ứng dụng di động (iOS, Android), web và desktop (Electron). Dự án hướng tới sự hiệu quả, khả năng hoạt động từ xa và hoàn toàn mở để người dùng có thể fork.
+- **T3 Code**: Một "[[Radar — Harness và công cụ quanh coding agent (Show HN, Hugging Face)|agent harness]] control surface" mã nguồn mở, hỗ trợ điều khiển các agent trên máy của người dùng (Claude Code, Codex, Cursor, Grok Build, OpenCode) thông qua ứng dụng di động (iOS, Android), web và desktop (Electron). Dự án hướng tới sự hiệu quả, khả năng hoạt động từ xa và hoàn toàn mở để người dùng có thể fork.
 - **Desktop Commander**: Cung cấp máy chủ MCP cho Claude để thực thi lệnh terminal, tìm kiếm file và chỉnh sửa diff. Phiên bản ứng dụng Beta (macOS & Windows) hỗ trợ mọi mô hình (Claude, GPT-4.5, Gemini 2.5) và hiển thị thay đổi file trực quan theo thời gian thực.
 - **Letta Code**: Công cụ tạo stateful agent có bộ nhớ dài hạn, khả năng tự sửa đổi prompt, kỹ năng và cấu hình thông qua các lệnh tương tác hoặc tích hợp tin nhắn (Telegram, Slack, Discord).
 - **nodeterm**: Trình quản lý terminal dạng node trên canvas vô cực, tích hợp các phiên làm việc của Claude Code chạy trên tmux, giải quyết vấn đề mất ngữ cảnh khi dùng tab terminal truyền thống.

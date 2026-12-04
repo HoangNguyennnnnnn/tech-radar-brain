@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Prisma
 - Apollo Client
@@ -13,6 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-01'
 ---
 
@@ -24,7 +24,7 @@ updated: '2026-10-01'
 
 - `OpenMetadata` đóng vai trò là lớp ngữ cảnh mở (Open Context Layer) kết nối siêu dữ liệu kỹ thuật, chất lượng dữ liệu và phác đồ dữ liệu thành một đồ thị tri thức thống nhất cho AI.
 - `Lance` giới thiệu định dạng hồ dữ liệu mở (Open Lakehouse Format) tối ưu cho AI đa phương tiện, hỗ trợ tìm kiếm vector và truy cập ngẫu nhiên nhanh hơn 100x so với Parquet.
-- `Prisma` cập nhật ORM thế hệ mới cho Node.js & TS, hỗ trợ Prisma Postgres và cung cấp máy chủ MCP riêng.
+- `Prisma` cập nhật ORM thế hệ mới cho Node.js & TS, hỗ trợ Prisma [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] và cung cấp máy chủ MCP riêng.
 - `Apollo Client` tích hợp tính năng "Apollo Client Skill" giúp cung cấp kiến thức chuyên sâu về GraphQL cho các AI Agent.
 - `Apache Superset` cung cấp nền tảng khám phá và trực quan hóa dữ liệu cấp doanh nghiệp, hỗ trợ hầu hết các cơ sở dữ liệu SQL.
 

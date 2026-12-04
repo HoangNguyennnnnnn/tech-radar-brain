@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Triết học về ngôn ngữ nhận thức và diễn giải AI — Chi tiết
@@ -14,7 +18,7 @@ source_count: 6
 
 4 bài arXiv mang tính triết học về cách nói và cách hiểu AI.
 
-- 'Trung thực mà sai': hình thức hoá nghĩa vụ rút lại khẳng định sai trong đạo đức hành vi ngôn ngữ (performative disconfirm của FIPA-ACL). [[2026-11-28_radar_Honest_but_Wrong_Formalizing_R|nguồn]]
+- 'Trung thực mà sai': hình thức hoá nghĩa vụ rút lại khẳng định sai trong [[Radar — Triết học về ngôn ngữ nhận thức và diễn giải AI|đạo đức hành vi ngôn ngữ]] (performative disconfirm của FIPA-ACL). [[2026-11-28_radar_Honest_but_Wrong_Formalizing_R|nguồn]]
 - 'Từ quen, tâm trí lạ': việc mở rộng từ vựng về tâm trí sang mô hình ngôn ngữ tách rời hai quá trình quy ước hoá và hiệu chỉnh nghĩa. [[2026-11-28_radar_Familiar_Words_Unfamiliar_Mind|nguồn]]
 - 'Nhân hoá có kỷ luật': đề xuất cách mở rộng ngôn ngữ nhận thức ('hiểu', 'tin') sang AI, thay vì tranh luận AI có thuộc các khái niệm vốn làm cho con người hay không. [[2026-11-28_radar_Disciplined_Anthropomorphism_H|nguồn]]
 - 'Mechanistic Interpretability Needs Philosophy': diễn giải cơ chế cần soi lại các giả định, khái niệm nền của chính lĩnh vực khi ảnh hưởng ngày càng lớn. [[2026-11-21_radar_Mechanistic_Interpretability_N|nguồn]]

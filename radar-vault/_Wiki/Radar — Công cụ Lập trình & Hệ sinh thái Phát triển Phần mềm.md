@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Hệ sinh thái Phát triển Phần mềm
 source_count: 17
@@ -9,6 +8,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-09-21'
 ---
 
@@ -21,7 +21,7 @@ updated: '2026-09-21'
 - Cuộc thi viết mã nguồn C khó đọc nhất thế giới (IOCCC 2025) công bố 23 tác phẩm đoạt giải sau thời gian gián đoạn.
 - Giáo sư Douglas Thain (Đại học Notre Dame) phát hành miễn phí sách giáo khoa về thiết kế trình biên dịch và ngôn ngữ lập trình.
 - Alibaba cấm nhân viên sử dụng công cụ lập trình Claude Code của Anthropic từ ngày 10/7/2026, yêu cầu chuyển sang công cụ nội bộ Qoder.
-- Ngôn ngữ lập trình Zig chuyển toàn bộ tính năng quản lý gói từ trình biên dịch sang hệ thống build (build system).
+- [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|Ngôn ngữ lập trình]] Zig chuyển toàn bộ tính năng quản lý gói từ trình biên dịch sang hệ thống build (build system).
 - Databricks tuyên bố hợp nhất OLTP và OLAP thông qua công cụ Reyden và Lakebase mà không cần sao chép dữ liệu.
 - Hướng dẫn tự thiết lập phần cứng chạy các mô hình ngôn ngữ lớn (LLM) cục bộ với chi phí từ 2.000 đến 40.000 USD.
 

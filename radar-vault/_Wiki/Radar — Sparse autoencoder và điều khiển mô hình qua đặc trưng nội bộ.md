@@ -1,10 +1,22 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["sparse autoencoder", "activation steering", "introspection", "đặc trưng", "diễn giải", "Jacobian steering", "Qwen3", "chế độ suy nghĩ"]
-updated: 2026-12-04
-status: draft
+aliases:
+- sparse autoencoder
+- activation steering
+- introspection
+- đặc trưng
+- diễn giải
+- Jacobian steering
+- Qwen3
+- chế độ suy nghĩ
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ
@@ -13,9 +25,9 @@ source_count: 10
 
 ## Điểm chính
 
-- Độ tin cậy của đặc trưng SAE: mức 'chen chúc láng giềng' dự đoán đặc trưng nào ổn định thật [[2026-11-27_radar_Neighbor_Crowding_Predicts_Fea|nguồn]]; tách vai trò diễn giải khỏi tái tạo [[2026-11-21_radar_Separating_Interpretability_an|nguồn]]; học thưa-sang-thưa xuyên lớp [[2026-11-27_radar_Sparse-to-Sparse_Feature_Learn|nguồn]]; học đặc trưng có mục tiêu bằng gradient và kích hoạt [[2026-11-21_radar_Gradients_for_Interventions_an|nguồn]].
+- Độ tin cậy của đặc trưng SAE: mức 'chen chúc láng giềng' dự đoán đặc trưng nào ổn định thật [[2026-11-27_radar_Neighbor_Crowding_Predicts_Fea|nguồn]]; tách vai trò [[Radar — Phương pháp diễn giải AI — influence function, quy kết, nhân quả|diễn giải]] khỏi tái tạo [[2026-11-21_radar_Separating_Interpretability_an|nguồn]]; học thưa-sang-thưa xuyên lớp [[2026-11-27_radar_Sparse-to-Sparse_Feature_Learn|nguồn]]; học đặc trưng có mục tiêu bằng gradient và kích hoạt [[2026-11-21_radar_Gradients_for_Interventions_an|nguồn]].
 - Điều khiển: steering trực giao với key để không làm hỏng suy luận và truy xuất [[2026-11-21_radar_Dont_Lose_Focus_Activation_Ste|nguồn]]; vùng năng lực còn là đích can thiệp sau lượng tử, tỉa không [[2026-11-24_radar_Structurally_Different_Functio|nguồn]].
-- Tự diễn giải: tách đặc trưng thành khái niệm (MonoQPM) [[2026-11-27_radar_MonoQPM_Splitting_Features_int|nguồn]]; huấn luyện năng lực tự quan sát bền vững (WaXup) [[2026-11-24_radar_WaXup_Weight_Averaging_of_Expe|nguồn]]; fine-tune chỉ bằng hình học biểu diễn [[2026-11-24_radar_Neural_Geometry_as_a_Learning_|nguồn]].
+- Tự diễn giải: tách đặc trưng thành khái niệm (MonoQPM) [[2026-11-27_radar_MonoQPM_Splitting_Features_int|nguồn]]; huấn luyện năng lực tự quan sát bền vững (WaXup) [[2026-11-24_radar_WaXup_Weight_Averaging_of_Expe|nguồn]]; [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]] chỉ bằng hình học biểu diễn [[2026-11-24_radar_Neural_Geometry_as_a_Learning_|nguồn]].
 - Can thiệp kích hoạt ngắn ở một lớp (Jacobian steering, 25 hướng) khiến Qwen3 ở chế độ không suy nghĩ chuyển sang suy luận kéo dài [[2026-12-03_radar_A_Brief_Write_Induces_Sustaine|nguồn]].
 
 ## Chi tiết

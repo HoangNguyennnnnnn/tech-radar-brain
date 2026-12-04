@@ -24,7 +24,7 @@ updated: '2026-08-22'
 ## Điểm chính
 
 - [[Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)|Xu hướng phát triển]] mạnh mẽ của các [[AI Agent]] chuyên dụng cho việc lập trình trực tiếp trên giao diện dòng lệnh (CLI/TUI).
-- [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ|oh-my-pi]] (omp.sh) và [[Radar — Trợ lý lập trình AI & Công cụ phát triển trên Terminal|CodeWhale]] cung cấp các khung làm việc (harness) mã nguồn mở, hỗ trợ hơn 40 nhà cung cấp mô hình và chạy trực tiếp trên máy cục bộ.
+- [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ|oh-my-pi]] (omp.sh) và [[Radar — Trợ lý lập trình AI & Công cụ phát triển trên Terminal|CodeWhale]] cung cấp các khung làm việc ([[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]]) mã nguồn mở, hỗ trợ hơn 40 nhà cung cấp mô hình và chạy trực tiếp trên máy cục bộ.
 - DeepSeek-Reasonix tối ưu hóa chi phí token thông qua cơ chế duy trì ngữ cảnh ổn định dựa trên bộ đệm tiền tố (prefix-cache) của DeepSeek.
 - CC Switch đóng vai trò là trình quản lý All-in-One trên máy tính để chuyển đổi nhanh giữa các agent lập trình như Claude Code, Codex, OpenClaw.
 - Garry Tan (CEO của Y Combinator) chia sẻ bộ công cụ "gstack" gồm 23 công cụ giúp ông đạt hiệu suất lập trình năm 2026 gấp 810 lần so với năm 2013 nhờ Claude Code.

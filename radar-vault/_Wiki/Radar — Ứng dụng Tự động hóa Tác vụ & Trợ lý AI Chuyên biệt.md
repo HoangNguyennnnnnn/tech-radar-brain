@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - DaVinci Resolve MCP
 - Doop
@@ -12,9 +6,15 @@ aliases:
 - Anarlog
 - Home Assistant MCP
 - ScanRuler
-updated: '2026-11-30'
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-11-30'
 ---
 
 # Ứng dụng Tự động hóa Tác vụ & Trợ lý AI Chuyên biệt
@@ -24,7 +24,7 @@ source_count: 6
 ## Điểm chính
 
 - Giao thức MCP (Model Context Protocol) tiếp tục mở rộng tầm ảnh hưởng, giúp AI tương tác trực tiếp với phần mềm dựng phim, thiết kế và nhà thông minh.
-- davinci-resolve-mcp và ha-mcp cho phép agent AI điều khiển toàn bộ chức năng dựng ảnh, chỉnh màu trong DaVinci Resolve Studio và điều khiển thiết bị Home Assistant qua câu lệnh tự nhiên.
+- davinci-resolve-mcp và [[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ|ha-mcp]] cho phép agent AI điều khiển toàn bộ chức năng dựng ảnh, chỉnh màu trong DaVinci Resolve Studio và điều khiển thiết bị Home Assistant qua câu lệnh tự nhiên.
 - Harvey phát triển mô hình agent bán hàng tự động, chạy trực tiếp trên tài khoản đăng ký Claude Pro/Codex có sẵn mà không tốn phí API token.
 - Doop và Anarlog cung cấp các nền tảng cộng tác thiết kế và ghi chú cuộc họp ưu tiên tính riêng tư (local-first), lưu trữ dữ liệu hoàn toàn trên máy người dùng.
 - ScanRuler hỗ trợ đo đạc tệp quét 3D và tự động dựng ngược mô hình CAD STEP ngay trên trình duyệt mà không cần cài đặt.

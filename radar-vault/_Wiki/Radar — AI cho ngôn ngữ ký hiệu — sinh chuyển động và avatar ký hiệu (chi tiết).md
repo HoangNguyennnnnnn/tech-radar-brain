@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # AI cho ngôn ngữ ký hiệu — sinh chuyển động và avatar ký hiệu — Chi tiết
@@ -12,7 +16,7 @@ source_count: 3
 
 ## Tổng hợp đầy đủ
 
-3 bài arXiv trong cùng tháng về công nghệ ngôn ngữ ký hiệu cho người khiếm thính.
+3 bài arXiv trong cùng tháng về công nghệ [[Radar — AI cho ngôn ngữ ký hiệu — sinh chuyển động và avatar ký hiệu|ngôn ngữ ký hiệu]] cho người khiếm thính.
 
 - Optimal transport phổ cho sinh ngôn ngữ ký hiệu có nhận biết động học (từ văn bản sang chuỗi tư thế). [[2026-11-28_radar_Spectral_Optimal_Transport_for|nguồn]]
 - SEEL: sinh ngôn ngữ ký hiệu 3D end-to-end bằng mô hình ngôn ngữ, thay cho quy trình hai giai đoạn tokenizer chuyển động + mô hình ngôn ngữ. [[2026-11-27_radar_SEEL_Towards_End-to-End_3D_Sig|nguồn]]

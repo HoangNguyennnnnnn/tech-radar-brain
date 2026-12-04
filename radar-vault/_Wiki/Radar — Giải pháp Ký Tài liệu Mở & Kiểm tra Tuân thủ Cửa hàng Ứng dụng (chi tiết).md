@@ -17,7 +17,7 @@ updated: 2026-11-30
 ## Tổng hợp đầy đủ
 
 - **SignuDoc**: Thay thế các dịch vụ ký số đắt đỏ như DocuSign. Đăng ký tự động trên các gói free tier của Vercel, Neon Postgres và Resend (xử lý ~250 tài liệu/tháng với giá $0). Dữ liệu nằm hoàn toàn trong tài khoản cá nhân, tài liệu hoàn tất được đóng dấu PAdES kiểm tra chỉnh sửa và chuỗi hash-chain bảo vệ tính toàn vẹn của nhật ký audit.
-- **[[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|App Store Compliance Playbook]]**: Cung cấp cơ sở dữ liệu về 117 nguyên nhân từ chối ứng dụng trên iOS/Android, kiểm tra Data Safety / Privacy Manifest và theo dõi 95 mốc pháp lý (EU AI Act, DSA, COPPA). Tích hợp lệnh CLI quét nhanh trong 2 phút và skill tương thích với các [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI coding agent]].
+- **[[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|App Store Compliance Playbook]]**: Cung cấp cơ sở dữ liệu về 117 nguyên nhân từ chối ứng dụng trên [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|iOS]]/Android, kiểm tra Data Safety / Privacy Manifest và theo dõi 95 mốc pháp lý (EU AI Act, DSA, COPPA). Tích hợp lệnh CLI quét nhanh trong 2 phút và skill tương thích với các [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI coding agent]].
 
 ---
 

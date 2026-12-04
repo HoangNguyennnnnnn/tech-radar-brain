@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI — Chi tiết
@@ -12,7 +16,7 @@ source_count: 4
 
 ## Tổng hợp đầy đủ
 
-3 bài arXiv về cách chọn, sinh và gán nhãn dữ liệu huấn luyện.
+3 bài arXiv về cách chọn, sinh và [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|gán nhãn]] dữ liệu huấn luyện.
 
 - Bandit hiệu chỉnh sai lệch khi mô hình proxy nhỏ xếp hạng dữ liệu khác mô hình đích lớn trong việc chọn dữ liệu huấn luyện. [[2026-11-28_radar_When_the_Proxy_Is_Wrong_Mismat|nguồn]]
 - PersonaFactory: tăng cường prompt người dùng tổng hợp theo phong cách nhờ ngân hàng persona — prompt tổng hợp mặc định thường đơn ngữ và phẳng phong cách. [[2026-11-28_radar_PersonaFactory_Stylistic_User_|nguồn]]

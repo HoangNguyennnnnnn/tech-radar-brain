@@ -22,7 +22,7 @@ updated: 2026-08-28
   - `NVIDIA/Megatron-LM`: Thư viện tối ưu hóa GPU để huấn luyện các mô hình Transformer quy mô lớn, cung cấp các khối xây dựng và chiến lược song song hóa tiên tiến (TP, PP, DP, EP, CP) cùng khả năng chuyển đổi checkpoint hai chiều với [[Hugging Face]].
 - **Tái tạo 3D và Giọng nói**:
   - `ArthurBrussee/brush`: Công cụ tái tạo 3D sử dụng kỹ thuật [[Gaussian Splatting]], hoạt động trên nhiều hệ điều hành và trình duyệt nhờ công nghệ WebGPU và framework học máy Burn, tạo ra các tệp thực thi độc lập không phụ thuộc vào thư viện CUDA cồng kềnh.
-  - `RVC-Boss/GPT-SoVITS`: Giao diện WebUI hỗ trợ chuyển đổi văn bản thành giọng nói (TTS) và nhân bản giọng nói chỉ với 5 giây mẫu thử (zero-shot) hoặc 1 phút dữ liệu huấn luyện (few-shot), hỗ trợ đa ngôn ngữ và tích hợp sẵn các công cụ tách nhạc nền, phân đoạn dữ liệu tự động.
+  - `RVC-Boss/GPT-SoVITS`: Giao diện WebUI hỗ trợ chuyển đổi văn bản thành giọng nói (TTS) và nhân bản giọng nói chỉ với 5 giây mẫu thử (zero-shot) hoặc 1 phút dữ liệu huấn luyện (few-shot), hỗ trợ [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] và tích hợp sẵn các công cụ tách nhạc nền, phân đoạn dữ liệu tự động.
 
 ---
 

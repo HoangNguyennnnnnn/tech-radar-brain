@@ -20,7 +20,7 @@ updated: '2026-07-16'
 
 - Neko Health, startup quét cơ thể bằng AI do nhà sáng lập Spotify Daniel Ek đồng sáng lập, gọi vốn thành công 700 triệu USD vòng Series C.
 - Công nghệ của Neko Health kết hợp quét cơ thể chuyên sâu với xét nghiệm máu và dữ liệu Apple Health để đánh giá sức khỏe toàn diện, đã giúp phát hiện sớm nốt ruồi ác tính cho người dùng.
-- Nghiên cứu y khoa giới thiệu COJEPA, khung học tự giám sát cho ảnh chụp MRI não 3D, kết hợp kiến trúc dự đoán nhúng chung (JEPA) và tổn thất tương phản (contrastive loss).
+- Nghiên cứu y khoa giới thiệu COJEPA, khung học tự giám sát cho ảnh chụp [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI não]] 3D, kết hợp kiến trúc dự đoán nhúng chung (JEPA) và tổn thất tương phản (contrastive loss).
 - Một nghiên cứu cảnh báo các mô hình thị giác-ngôn ngữ (VLM) trong bệnh học kỹ thuật số đang bị thổi phồng hiệu suất do rò rỉ dữ liệu nghiêm trọng ở cấp độ bệnh nhân và tổ chức trong các bộ dữ liệu thử nghiệm.
 
 ## Chi tiết

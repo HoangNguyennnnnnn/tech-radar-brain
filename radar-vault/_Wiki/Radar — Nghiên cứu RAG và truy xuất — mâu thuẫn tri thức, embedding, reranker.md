@@ -1,10 +1,23 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["RAG", "embedding", "reranker", "xung đột tri thức", "text-to-SQL", "Nemotron 3.5 Embed", "nén ngữ cảnh", "Web-to-Table", "APE"]
-updated: 2026-12-04
-status: draft
+aliases:
+- RAG
+- embedding
+- reranker
+- xung đột tri thức
+- text-to-SQL
+- Nemotron 3.5 Embed
+- nén ngữ cảnh
+- Web-to-Table
+- APE
 source_count: 19
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker
@@ -16,7 +29,7 @@ source_count: 19
 - Mâu thuẫn giữa ngữ cảnh truy xuất và tri thức sẵn có của mô hình: ReCon [[2026-12-01_radar_ReCon_Toward_Balanced_Learning|nguồn]], SPARK [[2026-11-21_radar_SPARK_Adaptive_Parametric_Know|nguồn]]; câu hỏi chỉ được tài liệu trả lời một phần [[2026-11-27_radar_When_the_Knowledge_Runs_Out_A_|nguồn]].
 - Truy xuất đúng thứ cần: dừng thích ứng khi bằng chứng đã đủ cho hỏi đáp nhạy thời gian (TASTE) [[2026-12-01_radar_TASTE_Time-Aware_Sequential_Ev|nguồn]]; truy xuất theo ràng buộc cấu trúc cho văn bản tuân thủ (CA-RAG) [[2026-11-28_radar_CA-RAG_Constraint-Aligned_Retr|nguồn]]; câu hỏi có phủ định, loại trừ (DEO) [[2026-11-21_radar_DEO_Training-Free_Direct_Embed|nguồn]]; RAG theo khung Bayes (BRAG) [[2026-11-27_radar_BRAG_Bayesian_Retrieval_Augmen|nguồn]].
 - Embedding và reranker: embedding nhạy với sự thật hơn phong cách [[2026-11-27_radar_Focus_On_Facts_Stylistically_I|nguồn]]; đánh giá embedding đa phương thức bằng phán đoán của người [[2026-11-28_radar_Aligned_Machine_A_Benchmark_fo|nguồn]]; khảo sát embedding omnimodal [[2026-11-21_radar_From_Fragmentation_to_Fusion_A|nguồn]]; ghép reranker khác loại không cần huấn luyện chung [[2026-11-27_radar_When_Rerankers_Work_Together_B|nguồn]].
-- Hỏi dữ liệu có cấu trúc: ngân hàng ngữ cảnh text-to-SQL doanh nghiệp [[2026-11-24_radar_Know_Your_Context_Bank_Repairi|nguồn]]; nhận ra câu hỏi có nhiều cách hiểu tính toán [[2026-11-21_radar_Asking_but_Missing_Decision_Co|nguồn]].
+- Hỏi dữ liệu có cấu trúc: ngân hàng ngữ cảnh [[Radar — Huấn luyện agent bằng học tăng cường — phần thưởng, dữ liệu SFT, thời gian thực|text-to-SQL]] doanh nghiệp [[2026-11-24_radar_Know_Your_Context_Bank_Repairi|nguồn]]; nhận ra câu hỏi có nhiều cách hiểu tính toán [[2026-11-21_radar_Asking_but_Missing_Decision_Co|nguồn]].
 - NVIDIA công bố Nemotron 3.5 Embed và Rerank, mô hình truy xuất mở cỡ 8B và 1B cho văn bản đa ngôn ngữ và ảnh tài liệu [[2026-12-03_radar_Nemotron_35_Embed_and_Rerank_O|nguồn]].
 - RAG điền bảng từ web có gắn nguồn từng ô [[2026-12-03_radar_Web-to-Table_A_Comparison_of_R|nguồn]]; nén ngữ cảnh RAG bằng trích bằng chứng (LEAN) [[2026-12-03_radar_LEAN_Lightweight_Evidence_Extr|nguồn]]; hỏi đáp đồ thị tri thức với mô hình 8B–27B tự host [[2026-12-03_radar_Coupled_Activation_Flow_and_Su|nguồn]].
 - Embedding và huấn luyện theo kết quả truy xuất: nhúng theo mệnh đề nguyên tử (APE) [[2026-12-03_radar_Variable-size_Discovery_and_Re|nguồn]]; huấn luyện bộ sinh nội dung bằng phản hồi chuyển đổi trong hệ gợi ý công nghiệp (RLEF) [[2026-12-03_radar_RLEF_Reinforcement_Learning_fr|nguồn]].

@@ -1,10 +1,24 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["độ tin cậy agent", "failure attribution", "uncertainty", "Agent Meltdowns", "Taxi", "ReAgent", "τ²-bench", "ảo giác gọi công cụ", "DoG", "Lean 4"]
-updated: 2026-12-04
-status: draft
+aliases:
+- độ tin cậy agent
+- failure attribution
+- uncertainty
+- Agent Meltdowns
+- Taxi
+- ReAgent
+- τ²-bench
+- ảo giác gọi công cụ
+- DoG
+- Lean 4
 source_count: 17
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-04'
 ---
 
 # Độ tin cậy của AI agent — lỗi lan truyền, chẩn đoán, tự tin sai
@@ -14,14 +28,14 @@ source_count: 17
 ## Vấn đề
 
 - Agent gặp lỗi môi trường vẫn 'tốt bụng' cố làm tiếp và có thể gây hại [[2026-11-21_radar_Agent_Meltdowns_The_Road_to_He|nguồn]]; phục hồi sau lỗi giữa chừng có thể làm hỏng trạng thái bên ngoài, không chỉ gọi trùng API [[2026-11-27_radar_Agent_Recovery_Gone_Wrong_Meas|nguồn]]. · 🗓 2026-12-03
-- LLM có thể sai mà rất tự tin, cản trở tự động hoá các quyết định ảnh hưởng tới người và tổ chức [[2026-11-27_radar_Confidence_scores_for_gated_au|nguồn]]; phán đoán trung gian truyền xuống không kèm bất định bị coi như sự thật [[2026-11-21_radar_LProp_Propagating_Latent_Uncer|nguồn]]. · 🗓 2026-12-03
+- LLM có thể sai mà rất tự tin, cản trở [[Radar — Ứng dụng AI Chuyên biệt và Tự động hoá|tự động hoá]] các quyết định ảnh hưởng tới người và tổ chức [[2026-11-27_radar_Confidence_scores_for_gated_au|nguồn]]; phán đoán trung gian truyền xuống không kèm bất định bị coi như sự thật [[2026-11-21_radar_LProp_Propagating_Latent_Uncer|nguồn]]. · 🗓 2026-12-03
 - Nội dung lỗi giữ trong ngữ cảnh làm hại các quyết định sau của agent (Error Token Density) [[2026-12-01_radar_The_Cost_of_Failure_Quantifyin|nguồn]]. · 🗓 2026-12-03
 - Agent dùng công cụ bịa lời gọi: Aya Expanse 32B chưa tinh chỉnh có 95% hội thoại gọi công cụ không tồn tại, bịa tham số hoặc lặp lời gọi lỗi, chỉ xong 14,5% việc trên τ²-bench; lỗi quyết định còn lại không sửa được bằng bộ dò lỗi hay RL [[2026-12-03_radar_ReAgent_Closed-Loop_Self-Heali|nguồn]]. · 🗓 2026-12-04
-- Mô hình tin báo cáo sai từ công cụ: lỗi giả làm số lần giữ lại chứng minh Lean 4 đúng giảm từ 40/42 xuống 2/41 [[2026-12-03_radar_Language_Models_Under_False_Le|nguồn]]. · 🗓 2026-12-04
+- Mô hình tin báo cáo sai từ công cụ: lỗi giả làm số lần giữ lại chứng minh [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới|Lean 4]] đúng giảm từ 40/42 xuống 2/41 [[2026-12-03_radar_Language_Models_Under_False_Le|nguồn]]. · 🗓 2026-12-04
 
 ## Điểm chính
 
-- Lỗi lan và tích tụ: nội dung lỗi trong ngữ cảnh [[2026-12-01_radar_The_Cost_of_Failure_Quantifyin|nguồn]], phán đoán trung gian thiếu bất định [[2026-11-21_radar_LProp_Propagating_Latent_Uncer|nguồn]], phục hồi hỏng [[2026-11-27_radar_Agent_Recovery_Gone_Wrong_Meas|nguồn]], 'Agent Meltdowns' [[2026-11-21_radar_Agent_Meltdowns_The_Road_to_He|nguồn]].
+- Lỗi lan và tích tụ: nội dung lỗi trong ngữ cảnh [[2026-12-01_radar_The_Cost_of_Failure_Quantifyin|nguồn]], phán đoán trung gian thiếu [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]] [[2026-11-21_radar_LProp_Propagating_Latent_Uncer|nguồn]], phục hồi hỏng [[2026-11-27_radar_Agent_Recovery_Gone_Wrong_Meas|nguồn]], 'Agent Meltdowns' [[2026-11-21_radar_Agent_Meltdowns_The_Road_to_He|nguồn]].
 - Chẩn đoán vì sao agent thất bại: ProbeAgent [[2026-11-24_radar_ProbeAgent_Principled_Diagnosi|nguồn]], Fine-MFA cho agent đa phương thức [[2026-12-01_radar_Fine-MFA_Towards_Fine-grained_|nguồn]], quy lỗi VLM trong môi trường 2D [[2026-11-27_radar_Attributing_Agentic_Failure_in|nguồn]], Taxi giám sát hàng triệu bước [[2026-11-27_radar_Taxi_Analyzing_Agents_at_Real_|nguồn]].
 - Định lượng bất định và từ chối đúng lúc: hợp nhất bằng chứng Bayes [[2026-12-01_radar_Bayesian_Evidence_Fusion_for_U|nguồn]], điểm tin cậy cho tự động hoá có cổng [[2026-11-27_radar_Confidence_scores_for_gated_au|nguồn]], LLM vốn biết mức tin cậy khi phân loại [[2026-11-21_radar_LLMs_Are_Already_Confidence-Aw|nguồn]], RL dạy từ chối [[2026-11-21_radar_Cross-Question_Reliable_Reinfo|nguồn]].
 - Trình mô phỏng do LLM viết tái hiện đúng lịch sử vẫn có thể sai khi hỏi 'what-if' [[2026-11-27_radar_Reproducing_History_Is_Not_Eno|nguồn]].
@@ -51,3 +65,6 @@ source_count: 17
 - [[2026-11-21_radar_LLMs_Are_Already_Confidence-Aw|LLMs Are Already Confidence-Aware Zero-Shot Classifiers]] · [link](https://arxiv.org/abs/2611.25289) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Cross-Question_Reliable_Reinfo|Cross-Question Reliable Reinforcement Learning]] · [link](https://arxiv.org/abs/2611.25292) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Agent_Meltdowns_The_Road_to_He|Agent Meltdowns: The Road to Hell Is Paved with Helpful Agents]] · [link](https://arxiv.org/abs/2605.19149) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent]]

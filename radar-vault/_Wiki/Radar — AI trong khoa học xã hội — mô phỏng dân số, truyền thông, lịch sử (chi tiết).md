@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 12
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # AI trong khoa học xã hội — mô phỏng dân số, truyền thông, lịch sử — Chi tiết
@@ -14,7 +18,7 @@ source_count: 12
 
 10 bài arXiv dùng LLM để đo lường, mô phỏng hoặc can thiệp vào hiện tượng xã hội.
 
-- Nội dung viết bằng AI trên mạng xã hội gắn với mức tương tác và năng suất cao hơn — phân tích quy mô lớn về lan truyền thời AI tạo sinh. [[2026-12-01_radar_AI_writing_on_social_media_is_|nguồn]]
+- Nội dung viết bằng AI trên mạng xã hội gắn với mức tương tác và năng suất cao hơn — phân tích quy mô lớn về lan truyền thời [[Radar — Tiến bộ trong Mô hình ngôn ngữ lớn (LLM) và AI tạo sinh|AI tạo sinh]]. [[2026-12-01_radar_AI_writing_on_social_media_is_|nguồn]]
 - Phân tích gần 50.000 tục ngữ tiếng Anh bằng LLM (đối chiếu đánh giá của người) để định lượng các 'lời khuyên tập thể' mà tục ngữ mã hoá. [[2026-11-28_radar_Proverbs_As_A_Window_On_Collec|nguồn]]
 - PeerReveal: phân biệt bản review hoàn toàn do AI viết với bản chỉ dùng AI viết lại nhận định của người, khái quát được qua nhiều mô hình và lĩnh vực. [[2026-11-28_radar_PeerReveal_Learning_to_General|nguồn]]
 - Dùng AI mô phỏng cách các nhóm dân số châu Âu trả lời khảo sát, học từ thống kê đã công bố mà không cần phỏng vấn hay bản ghi cá nhân. [[2026-11-27_radar_Using_AI_to_Simulate_the_Behav|nguồn]]

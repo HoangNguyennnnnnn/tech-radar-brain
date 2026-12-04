@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - PaaS
 - Web Development
 - Deployment
 - CMS
 - Serverless
-updated: '2026-11-23'
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-11-23'
 ---
 
 # Công cụ Phát triển và Triển khai Ứng dụng
@@ -23,7 +23,7 @@ source_count: 4
 ## Điểm chính
 
 - Các nền tảng và công cụ giúp đơn giản hóa việc triển khai và quản lý ứng dụng web và dịch vụ.
-- Các giải pháp bao gồm các nền tảng PaaS tự lưu trữ, framework CMS hiện đại và các công cụ phát triển ngôn ngữ lập trình.
+- Các giải pháp bao gồm các nền tảng PaaS tự lưu trữ, framework CMS hiện đại và các công cụ phát triển [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|ngôn ngữ lập trình]].
 
 ## Chi tiết
 

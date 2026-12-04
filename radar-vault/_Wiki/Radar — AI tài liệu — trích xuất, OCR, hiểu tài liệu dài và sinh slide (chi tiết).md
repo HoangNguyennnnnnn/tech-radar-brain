@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 14
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # AI tài liệu — trích xuất, OCR, hiểu tài liệu dài và sinh slide — Chi tiết
@@ -19,18 +23,18 @@ Tin và nghiên cứu về mô hình đọc, trích xuất và sinh tài liệu.
 - DocSEAM: mã hoá xuyên trang hai chiều cho hiểu tài liệu nhiều trang — VLM hiện mã hoá từng trang riêng nên đứt mạch ở ranh giới trang. [[2026-11-28_radar_DocSEAM_Bidirectional_Cross-Pa|nguồn]]
 - SciFig2Data: workflow khôi phục dữ liệu có cấu trúc từ hình ghép trong bài báo khoa học ở quy mô cả kho tài liệu. [[2026-11-27_radar_SciFig2Data_A_Workflow_for_Rec|nguồn]]
 - Benchmark sinh code biểu đồ tương tác (không chỉ biểu đồ tĩnh) từ ảnh cho mô hình đa phương thức lớn. [[2026-11-27_radar_Beyond_Static_Charts_Benchmark|nguồn]]
-- Typhoon OCR 2: từ chép tài liệu tiếng Thái lên OCR đa ngôn ngữ, đa tác vụ — trích thông tin và giữ cấu trúc trang trong một mô hình theo prompt. [[2026-11-24_radar_Typhoon_OCR_2_From_Thai_Docume|nguồn]]
+- Typhoon OCR 2: từ chép tài liệu tiếng Thái lên OCR [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]], đa tác vụ — trích thông tin và giữ cấu trúc trang trong một mô hình theo prompt. [[2026-11-24_radar_Typhoon_OCR_2_From_Thai_Docume|nguồn]]
 - TETHER: trích xuất và khôi phục cấu trúc phân cấp neo theo mục lục cho tài liệu dài thiết kế phức tạp, không cần huấn luyện. [[2026-11-21_radar_TETHER_Training-Free_Elastic_T|nguồn]]
-- 'Show Your Work': mô hình mở nhỏ chạy trên một GPU phổ thông có trích số liệu từ hồ sơ SEC kèm bằng chứng máy kiểm được (số trang + trích nguyên văn chứa con số) không. [[2026-11-21_radar_Show_Your_Work_Can_Small_Open_|nguồn]]
+- 'Show Your Work': [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người|mô hình mở]] nhỏ chạy trên một GPU phổ thông có trích số liệu từ hồ sơ SEC kèm bằng chứng máy kiểm được (số trang + trích nguyên văn chứa con số) không. [[2026-11-21_radar_Show_Your_Work_Can_Small_Open_|nguồn]]
 - Từ tài liệu sản phẩm công nghiệp tới tự động sinh 'hộ chiếu sản phẩm số' (DPP) bắt buộc khi bán ở EU bằng LLM — nghiên cứu thực nghiệm. [[2026-11-21_radar_From_Industrial_Product_Docume|nguồn]]
-- Cloudflare tự nhận là 'neolab' tự xây mô hình: phát hành open-weight Clairic bản cập nhật (trích xuất tài liệu phức tạp gồm ảnh, PDF; xử lý bảng, danh sách, ngày tốt hơn) cùng System One. [[2026-12-01_radar_Cloudflare_Clairic_System_One_|nguồn]]
+- Cloudflare tự nhận là 'neolab' tự xây mô hình: phát hành open-weight Clairic bản cập nhật (trích xuất tài liệu phức tạp gồm ảnh, [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]]; xử lý bảng, danh sách, ngày tốt hơn) cùng System One. [[2026-12-01_radar_Cloudflare_Clairic_System_One_|nguồn]]
 - IBM Granite Docling V2: VLM nhỏ chuyển đổi tài liệu end-to-end, giữ nghĩa của bảng, công thức, code, danh sách, hình và thứ tự đọc. [[2026-12-01_radar_Granite_Docling_V2_Compact_Vis|nguồn]]
 - NVIDIA Nemotron 3.5 Parse: mô hình tài liệu nhỏ chuyển ảnh trang thành dữ liệu có cấu trúc cho RAG; bài mới công bố dữ liệu mở, cách fine-tune và suy luận nhanh hơn. [[2026-11-27_radar_Building_on_Nemotron_35_Parse_|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 2 bài arXiv (3/12) về hiểu biểu đồ và OCR.
 
-- MultiChartNet: sinh dữ liệu lớn có căn cứ để dạy VLM hiểu biểu đồ nhiều panel và suy luận xuyên panel [[2026-12-03_radar_MultiChartNet_Task-Aware_Data_|nguồn]]
+- [[Radar — AI tài liệu — trích xuất, OCR, hiểu tài liệu dài và sinh slide|MultiChartNet]]: sinh dữ liệu lớn có căn cứ để dạy VLM hiểu biểu đồ nhiều panel và suy luận xuyên panel [[2026-12-03_radar_MultiChartNet_Task-Aware_Data_|nguồn]]
 - So sánh Tesseract và EasyOCR cho nhận dạng chữ Bangla trên bộ dữ liệu mới Bangla-CrossHair [[2026-12-03_radar_Performance_Analysis_of_Tesser|nguồn]]
 
 ## Nguồn (14)

@@ -23,7 +23,7 @@ updated: '2026-08-06'
 ## Điểm chính
 
 - **RisingWave** là nền tảng truyền phát sự kiện (event streaming) dành cho AI Agent, thay thế toàn bộ stack truyền thống (Kafka, Flink, DB).
-- **Neon** cung cấp nền tảng cơ sở dữ liệu Postgres không máy chủ (Serverless Postgres) phân tách hoàn toàn giữa lưu trữ và tính toán.
+- **Neon** cung cấp nền tảng cơ sở dữ liệu [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] không máy chủ (Serverless Postgres) phân tách hoàn toàn giữa lưu trữ và tính toán.
 - **Meshery** là nền tảng quản lý đám mây nguồn mở hỗ trợ thiết kế và vận hành hạ tầng dựa trên Kubernetes với hơn 380 tích hợp.
 
 ## Chi tiết

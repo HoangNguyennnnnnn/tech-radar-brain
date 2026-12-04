@@ -16,13 +16,13 @@ updated: 2026-09-04
 
 ## Tổng hợp đầy đủ
 
-- **Huấn luyện và Suy luận LLM**:
+- **Huấn luyện và [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|Suy luận LLM]]**:
   - **MiniMind**: Dự án mã nguồn mở cung cấp toàn bộ chuỗi huấn luyện cực kỳ gọn nhẹ (MoE, Pretrain, SFT, LoRA, RLHF, DPO, PPO/GRPO) để người dùng tự huấn luyện một mô hình 64M từ đầu bằng PyTorch nguyên bản.
   - **WebLLM**: Trình suy luận LLM trực tiếp trong trình duyệt sử dụng WebGPU để tăng tốc phần cứng, tương thích hoàn toàn với API của OpenAI (hỗ trợ streaming, JSON-mode, function-calling).
   - **Superlinked Inference Engine (SIE)**: Máy chủ suy luận tự lưu trữ (self-hosted) dành cho các tác vụ của Agent (tìm kiếm, chuyển đổi tài liệu sang markdown, lọc an toàn), hỗ trợ phục vụ đồng thời hơn 100 mô hình.
 - **Công nghệ RAG và Trích xuất dữ liệu**:
   - **PageIndex**: Giải pháp RAG dựa trên suy luận ngữ cảnh thay vì tìm kiếm tương đồng vector truyền thống. PageIndex SDK hỗ trợ chế độ chạy cục bộ và tính năng PageIndex Flash giúp trích xuất cấu trúc cây từ [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] trong vài giây.
-  - **Code-Graph-RAG**: Công cụ phân tích mã nguồn đa ngôn ngữ bằng Tree-sitter, xây dựng đồ thị tri thức cấu trúc mã nguồn trong Memgraph để hỗ trợ truy vấn, chỉnh sửa và tối ưu hóa mã nguồn bằng ngôn ngữ tự nhiên.
+  - **Code-Graph-RAG**: Công cụ phân tích mã nguồn [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] bằng Tree-sitter, xây dựng đồ thị tri thức cấu trúc mã nguồn trong Memgraph để hỗ trợ truy vấn, chỉnh sửa và tối ưu hóa mã nguồn bằng ngôn ngữ tự nhiên.
   - **Scrapegraph-ai**: Thư viện Python cào dữ liệu web sử dụng LLM và logic đồ thị trực tiếp để tự động trích xuất thông tin theo yêu cầu từ các trang web hoặc tài liệu cục bộ.
 - **Nền tảng và Giao diện Agent**:
   - **Dify**: Nền tảng phát triển ứng dụng LLM mã nguồn mở hỗ trợ xây dựng quy trình Agentic, đường ống RAG, quản lý mô hình và giám sát vận hành.

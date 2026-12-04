@@ -21,7 +21,7 @@ updated: '2026-09-27'
 
 ## Điểm chính
 
-- Xu hướng chạy mô hình AI cục bộ (offline) để đảm bảo quyền riêng tư và giảm chi phí API.
+- Xu hướng chạy mô hình [[Radar — Chạy LLM cục bộ — lượng tử ≤3-bit, MoE trên SSD, llama.cpp cho AMD|AI cục bộ]] (offline) để đảm bảo quyền riêng tư và giảm chi phí API.
 - Các công cụ như `AtomicBot` và `mistral.rs` hỗ trợ chạy LLM trên máy cá nhân với hiệu suất cao.
 - `Spirula Studio` mang đến khả năng huấn luyện 3D Gaussian Splatting trên phần cứng tiêu dùng.
 

@@ -23,7 +23,7 @@ updated: '2026-08-13'
 
 ## Điểm chính
 
-- `pgrust` thực hiện viết lại hoàn toàn PostgreSQL bằng ngôn ngữ Rust, đạt tốc độ truy vấn phân tích nhanh hơn cả Postgres gốc và ClickHouse.
+- `pgrust` thực hiện viết lại hoàn toàn PostgreSQL bằng ngôn ngữ Rust, đạt tốc độ truy vấn phân tích nhanh hơn cả [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] gốc và ClickHouse.
 - `SurrealDB` là cơ sở dữ liệu đa mô hình (document, graph, relational) viết bằng Rust, hỗ trợ tìm kiếm vector và thời gian thực cho các tác nhân AI.
 - `Bun` tiếp tục khẳng định vị thế là bộ công cụ JavaScript/TypeScript "tất cả trong một" siêu nhanh, thay thế trực tiếp cho Node.js.
 - `devenv` sử dụng Nix để tạo môi trường phát triển nhanh, có tính khai báo, có thể tái tạo và độc lập với hệ điều hành.

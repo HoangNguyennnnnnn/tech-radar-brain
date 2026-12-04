@@ -25,7 +25,7 @@ updated: '2026-09-04'
 - Mindwtr là ứng dụng quản lý công việc mã nguồn mở, miễn phí được thiết kế theo phương pháp GTD (Getting Things Done) nổi tiếng.
 - Readest là trình đọc sách điện tử hiện đại, đa nền tảng được viết lại từ Foliate, sử dụng Next.js 16 và Tauri v2.
 - TypeWords kết hợp việc luyện gõ phím với học từ vựng và ghi nhớ bài viết tiếng Anh theo đường cong trí nhớ.
-- Thử thách "30 Days of Python" cung cấp lộ trình từng bước toàn diện để học ngôn ngữ lập trình Python từ cơ bản đến nâng cao.
+- Thử thách "30 Days of Python" cung cấp lộ trình từng bước toàn diện để học [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|ngôn ngữ lập trình]] Python từ cơ bản đến nâng cao.
 
 ## Chi tiết
 

@@ -1,8 +1,19 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["deep research", "agent tìm kiếm", "BrowseComp-Plus", "DRBench Pro", "credit assignment", "DR Tulu 2", "môi trường mô phỏng"]
-updated: 2026-12-04
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- deep research
+- agent tìm kiếm
+- BrowseComp-Plus
+- DRBench Pro
+- credit assignment
+- DR Tulu 2
+- môi trường mô phỏng
+updated: '2026-12-04'
 status: draft
 source_count: 5
 ---
@@ -28,3 +39,6 @@ source_count: 5
 - [[2026-12-01_radar_A_Preregistered_Replication_of|A Preregistered Replication of TreeOPSD on Qwen3-4B]] · [link](https://arxiv.org/abs/2611.35156) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_DRBench_Pro_A_Knowledge-Centri|DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents]] · [link](https://arxiv.org/abs/2611.34852) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Evidence-Based_Credit_Assignme|Evidence-Based Credit Assignment for Search-Augmented Language Models]] · [link](https://arxiv.org/abs/2611.23824) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Chuẩn hóa Bộ Đánh giá (Benchmark) cho AI Agent và Mô hình Chuyên biệt]]

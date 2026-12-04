@@ -17,7 +17,7 @@ updated: 2026-09-18
 ## Tổng hợp đầy đủ
 
 Các công nghệ phát triển ứng dụng web, di động và hệ thống đang hướng tới sự tối ưu hóa trải nghiệm lập trình viên và hiệu năng runtime:
-- **[[Radar — Nền tảng phát triển Web, Di động và Giao diện người dùng|Supabase]]**: Nền tảng phát triển dựa trên Postgres, cung cấp các tính năng tương tự Firebase như cơ sở dữ liệu, xác thực, API tự động tạo (REST/GraphQL), Realtime, Storage, Edge Functions và đặc biệt là bộ công cụ AI + Vector/Embeddings.
+- **[[Radar — Nền tảng phát triển Web, Di động và Giao diện người dùng|Supabase]]**: Nền tảng phát triển dựa trên [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]], cung cấp các tính năng tương tự Firebase như cơ sở dữ liệu, xác thực, API tự động tạo (REST/GraphQL), Realtime, Storage, Edge Functions và đặc biệt là bộ công cụ AI + Vector/Embeddings.
 - **NestJS**: Framework Node.js sử dụng TypeScript, kết hợp các yếu tố của OOP (Lập trình hướng đối tượng), FP (Lập trình chức năng) và FRP (Lập trình phản ứng chức năng), giúp xây dựng các ứng dụng phía máy chủ dễ kiểm thử và có tính mở rộng cao.
 - **GeoLibre**: Nền tảng GIS mã nguồn mở gọn nhẹ, chạy trực tiếp trên trình duyệt, desktop, di động và Jupyter notebook. GeoLibre tích hợp hơn 1.000 công cụ xử lý địa lý chạy hoàn toàn trên trình duyệt thông qua WebAssembly (sử dụng Tauri v2, React, MapLibre GL JS, DuckDB-WASM Spatial).
 - **BrewUI**: Giao diện người dùng đồ họa (GUI) chính thức của Homebrew dành cho macOS, viết bằng SwiftUI và Swift 6.0, giúp người dùng ngại dòng lệnh dễ dàng cài đặt và quản lý các gói phần mềm một cách minh bạch.

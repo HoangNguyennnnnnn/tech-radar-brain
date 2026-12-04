@@ -24,7 +24,7 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
     *   Nghiên cứu mới nhất như GEPA (tháng 7/2025) chỉ ra rằng việc tiến hóa prompt phản xạ (reflective prompt evolution) có thể mang lại hiệu quả vượt trội hơn so với học tăng cường (RL).
 
 ### **Lưu trữ, Quản lý Ngữ cảnh và Truy xuất**
-*   **[[Radar — Khung phát triển, Bộ nhớ và Kỹ năng cho AI Agent (Agent Frameworks, Memory &|Hindsight]]**: Hệ thống bộ nhớ Agent giải quyết triệt để điểm nghẽn của RAG truyền thống và [[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI|Knowledge Graph]]. 
+*   **[[Radar — Khung phát triển, Bộ nhớ và Kỹ năng cho AI Agent (Agent Frameworks, Memory &|Hindsight]]**: Hệ thống [[Radar — Bộ nhớ dài hạn và quản lý ngữ cảnh cho agent LLM|bộ nhớ Agent]] giải quyết triệt để điểm nghẽn của RAG truyền thống và [[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI|Knowledge Graph]]. 
     *   Tập trung vào việc giúp Agent tự học hỏi theo thời gian thay vì chỉ ghi nhớ lịch sử trò chuyện đơn thuần.
     *   Đạt điểm số tối ưu trên [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] [[Radar — Bộ nhớ bền vững cho AI|LongMemEval]] và đã được kiểm chứng độc lập bởi Đại học Virginia Tech và The Washington Post.
 *   **Semantica**: Hạ tầng đồ thị gốc (graph-native) và đồ thị ngữ nghĩa (Context Graph) đóng vai trò như một lớp xác định tính minh bạch bên dưới LLM.

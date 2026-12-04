@@ -25,7 +25,7 @@ updated: '2026-08-19'
 
 - Kibana và Grafana tiếp tục là hai nền tảng mã nguồn mở hàng đầu trong việc truy vấn, phân tích và trực quan hóa dữ liệu giám sát.
 - Kibana đóng vai trò là giao diện chính để quản lý và phân tích dữ liệu lưu trữ trong Elasticsearch.
-- Grafana cung cấp khả năng kết hợp nhiều nguồn dữ liệu (Prometheus, Loki, InfluxDB, Postgres) trên cùng một biểu đồ.
+- Grafana cung cấp khả năng kết hợp nhiều nguồn dữ liệu (Prometheus, Loki, InfluxDB, [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]]) trên cùng một biểu đồ.
 
 ## Chi tiết
 

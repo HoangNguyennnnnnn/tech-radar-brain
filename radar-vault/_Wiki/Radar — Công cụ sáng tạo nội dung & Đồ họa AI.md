@@ -38,7 +38,7 @@ updated: 2026-12-03
 - Các công cụ AI hỗ trợ tạo nội dung đa phương tiện: video, thiết kế 3D, sprite game, và viết báo cáo khoa học.
 - Xu hướng chạy mô hình cục bộ (local-first) để đảm bảo quyền riêng tư và giảm chi phí API.
 - Tích hợp sâu vào quy trình làm việc của người dùng thông qua MCP (Model Context Protocol).
-- Các tập kỹ năng (Skill bundles) biến AI Agent chuẩn văn bản thành studio sáng tạo đa phương tiện hoàn chỉnh.
+- Các tập kỹ năng (Skill bundles) biến [[AI Agent]] chuẩn văn bản thành studio sáng tạo đa phương tiện hoàn chỉnh.
 - Claude Code Game Studios tổ chức 49 agent chuyên biệt theo cấu trúc nhân sự studio game thực tế.
 - Huashu Design 3.0 và Doop mở rộng khả năng thiết kế giao diện HTML, slide, infographic và UI canvas trực tiếp qua MCP.
 - Phát sinh giải pháp tạo video, ảnh 2D sprite game local (FreeVideo, Agent Sprite Forge) và tích hợp công cụ chuyên nghiệp (Scenario, Higgsfield).

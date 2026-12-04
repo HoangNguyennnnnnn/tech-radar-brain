@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 12
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling — Chi tiết
@@ -12,16 +16,16 @@ source_count: 12
 
 ## Tổng hợp đầy đủ
 
-9 bài arXiv về dự báo chuỗi thời gian và học trên luồng dữ liệu.
+9 bài arXiv về dự báo [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|chuỗi thời gian]] và học trên luồng dữ liệu.
 
 - Benchmark có nguyên tắc cho bộ phát hiện concept drift trong học luồng dữ liệu — thay giao thức lỏng, ngữ nghĩa cảnh báo mơ hồ. [[2026-11-27_radar_Yet_Another_Concept_Drift_Benc|nguồn]]
-- Thích ứng thưa cho in-context learning trên luồng dữ liệu IoT với mô hình nền dạng bảng. [[2026-11-27_radar_Sparse_Adaptation_for_In-Conte|nguồn]]
+- Thích ứng thưa cho in-context learning trên luồng dữ liệu [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|IoT]] với mô hình nền dạng bảng. [[2026-11-27_radar_Sparse_Adaptation_for_In-Conte|nguồn]]
 - Kiểm định tuần tự và phát hiện điểm thay đổi trên luồng dữ liệu phức tạp nhiều chiều (vd metadata lưu lượng mạng) dựa trên lỗi của mô hình không giám sát. [[2026-11-27_radar_Sequential_Testing_on_Complex_|nguồn]]
-- Pretraining cho dự báo trên CSDL quan hệ (log giao dịch bất đồng bộ) thay vì huấn luyện riêng mô hình cho từng mục tiêu dự báo. [[2026-11-27_radar_Pretraining_for_Forecasting_in|nguồn]]
+- Pretraining cho dự báo trên CSDL quan hệ (log giao dịch [[Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng|bất đồng bộ]]) thay vì huấn luyện riêng mô hình cho từng mục tiêu dự báo. [[2026-11-27_radar_Pretraining_for_Forecasting_in|nguồn]]
 - Hệ dự báo chuỗi thời gian trực tuyến cho autoscaling chủ động trong hệ phân tán lớn — ưu tiên dự báo ngắn hạn chính xác, độ trễ thấp. [[2026-11-27_radar_Online_Prediction_System_for_P|nguồn]]
 - FERRETS: biến đổi ký hiệu không cần nhãn, mở rộng được cho phân loại chuỗi thời gian (dựa trên WEASEL 2). [[2026-11-27_radar_FERRETS_A_Scalable_Symbolic_Tr|nguồn]]
 - CovNovBench: benchmark mô hình nền chuỗi thời gian có biến đồng hành khi giá trị biến đồng hành mới lạ (dự báo theo can thiệp). [[2026-11-27_radar_CovNovBench_A_Benchmark_for_Ev|nguồn]]
-- Thích ứng tăng dần theo miền có hồi quy cho mô hình nền chuỗi thời gian khi điều kiện vận hành thay đổi, không quên điều kiện cũ. [[2026-11-21_radar_Recurrent_Domain_Incremental_A|nguồn]]
+- Thích ứng tăng dần theo miền có hồi quy cho mô hình nền chuỗi thời gian khi điều kiện vận hành thay đổi, không [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|quên]] điều kiện cũ. [[2026-11-21_radar_Recurrent_Domain_Incremental_A|nguồn]]
 - FlexTSF: mô hình dự báo chuỗi thời gian linh hoạt cho dữ liệu lấy mẫu không đều, không phụ thuộc nội suy. [[2026-11-21_radar_FlexTSF_A_Flexible_Forecasting|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**

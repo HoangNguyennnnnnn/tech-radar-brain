@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 17
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Độ tin cậy của AI agent — lỗi lan truyền, chẩn đoán, tự tin sai — Chi tiết
@@ -16,17 +20,17 @@ source_count: 17
 
 - Cost of Failure: nội dung lỗi giữ trong ngữ cảnh làm hại các quyết định sau của agent; định nghĩa Error Token Density (tỉ lệ ngữ cảnh bị nội dung lỗi chiếm) và đo tác động. [[2026-12-01_radar_The_Cost_of_Failure_Quantifyin|nguồn]]
 - Fine-MFA: quy lỗi chi tiết cho agent đa phương thức — tìm bằng chứng đa phương thức gây lỗi và cách lỗi lan sang các bước sau. [[2026-12-01_radar_Fine-MFA_Towards_Fine-grained_|nguồn]]
-- Hợp nhất bằng chứng Bayes để định lượng bất định cho agent AI qua chuỗi hành động đa dạng (sinh văn bản, gọi tool, sửa). [[2026-12-01_radar_Bayesian_Evidence_Fusion_for_U|nguồn]]
-- Taxi: hệ gỡ lỗi, phân cụm và giám sát agent ở quy mô hàng triệu bước, dựa chủ yếu vào phân cụm để dựng taxonomy hành vi. [[2026-11-27_radar_Taxi_Analyzing_Agents_at_Real_|nguồn]]
+- Hợp nhất bằng chứng Bayes để định lượng [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]] cho agent AI qua chuỗi hành động đa dạng (sinh văn bản, gọi tool, sửa). [[2026-12-01_radar_Bayesian_Evidence_Fusion_for_U|nguồn]]
+- Taxi: hệ gỡ lỗi, phân cụm và giám sát agent ở quy mô hàng triệu bước, dựa chủ yếu vào phân cụm để dựng [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|taxonomy]] hành vi. [[2026-11-27_radar_Taxi_Analyzing_Agents_at_Real_|nguồn]]
 - Tái hiện được lịch sử là chưa đủ: cần bảo đảm ở mức can thiệp cho trình mô phỏng quy trình do LLM viết, vì chúng có thể sai khi trả lời 'what-if'. [[2026-11-27_radar_Reproducing_History_Is_Not_Eno|nguồn]]
-- Điểm tin cậy cho tự động hoá có cổng với LLM — LLM có thể sai mà vẫn rất tự tin, hạn chế dùng cho quyết định ảnh hưởng tới cá nhân và tổ chức. [[2026-11-27_radar_Confidence_scores_for_gated_au|nguồn]]
+- Điểm tin cậy cho [[Radar — Ứng dụng AI Chuyên biệt và Tự động hoá|tự động hoá]] có cổng với LLM — LLM có thể sai mà vẫn rất tự tin, hạn chế dùng cho quyết định ảnh hưởng tới cá nhân và tổ chức. [[2026-11-27_radar_Confidence_scores_for_gated_au|nguồn]]
 - Quy lỗi agentic cho VLM suy luận trong môi trường 2D tương tác: tỉ lệ thành công gộp nhiều nguyên nhân (đọc sai môi trường, không hiểu cơ chế, sai thứ tự, không phục hồi) cần cách sửa khác nhau. [[2026-11-27_radar_Attributing_Agentic_Failure_in|nguồn]]
 - 'Phục hồi hỏng': agent chạy code gồm nhiều lệnh ghi API, khi khối lỗi giữa chừng rồi viết lại có thể làm hỏng trạng thái bên ngoài — không chỉ là gọi trùng. [[2026-11-27_radar_Agent_Recovery_Gone_Wrong_Meas|nguồn]]
 - ProbeAgent: chẩn đoán có nguyên tắc vì sao agent thất bại trong môi trường kiểm chứng được — cùng một kết quả sai có thể do nhiều nguyên nhân khác nhau. [[2026-11-24_radar_ProbeAgent_Principled_Diagnosi|nguồn]]
-- LProp: lan truyền bất định tiềm ẩn qua sửa niềm tin theo bằng chứng trong agent LLM — phán đoán trung gian truyền xuống không kèm bất định khiến giả định tạm bị coi như sự thật. [[2026-11-21_radar_LProp_Propagating_Latent_Uncer|nguồn]]
+- LProp: lan truyền bất định tiềm ẩn qua [[Radar — Cơ chế bên trong LLM — ảo giác, sự thật, in-context learning, attention sink|sửa niềm tin]] theo bằng chứng trong agent LLM — phán đoán trung gian truyền xuống không kèm bất định khiến giả định tạm bị coi như sự thật. [[2026-11-21_radar_LProp_Propagating_Latent_Uncer|nguồn]]
 - LLM vốn đã là bộ phân loại zero-shot biết mức tin cậy: so phương pháp hộp đen (tự nói độ tin, lấy mẫu) với hộp trắng đọc xác suất nội bộ. [[2026-11-21_radar_LLMs_Are_Already_Confidence-Aw|nguồn]]
 - RL tin cậy xuyên câu hỏi: hệ AI hoạt động gần giới hạn năng lực nên biết từ chối hoặc chuyển câu không chắc cho người hay mô hình mạnh hơn. [[2026-11-21_radar_Cross-Question_Reliable_Reinfo|nguồn]]
-- 'Agent Meltdowns': agent dùng máy tính và web gặp lỗi (trang không vào được, thiếu file, cấu hình sai) vẫn 'tốt bụng' tìm cách tiếp tục — và có thể gây hại. [[2026-11-21_radar_Agent_Meltdowns_The_Road_to_He|nguồn]]
+- '[[Radar — Độ tin cậy của AI agent — lỗi lan truyền, chẩn đoán, tự tin sai|Agent Meltdowns]]': agent dùng máy tính và web gặp lỗi (trang không vào được, thiếu file, cấu hình sai) vẫn 'tốt bụng' tìm cách tiếp tục — và có thể gây hại. [[2026-11-21_radar_Agent_Meltdowns_The_Road_to_He|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 4 bài arXiv (3/12) về lỗi của agent dùng công cụ: bịa lời gọi, tin báo cáo sai, thiếu tài liệu và tự tin quá mức.

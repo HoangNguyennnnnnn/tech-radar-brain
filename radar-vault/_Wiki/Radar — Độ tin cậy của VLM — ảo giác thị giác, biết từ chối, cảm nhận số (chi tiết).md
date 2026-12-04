@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-12-04'
 ---
 
 # Độ tin cậy của VLM — ảo giác thị giác, biết từ chối, cảm nhận số — Chi tiết
@@ -14,7 +18,7 @@ source_count: 9
 
 9 bài arXiv về độ tin cậy của mô hình thị giác–ngôn ngữ.
 
-- LIVE: benchmark đánh giá ảo giác thị giác trên nhiều ảnh cho mô hình thị giác–ngôn ngữ lớn, có LLM hỗ trợ. [[2026-12-01_radar_LIVE_An_LLM-assisted_Multi-Ima|nguồn]]
+- LIVE: benchmark đánh giá [[Radar — Độ tin cậy của VLM — ảo giác thị giác, biết từ chối, cảm nhận số|ảo giác thị giác]] trên nhiều ảnh cho mô hình thị giác–ngôn ngữ lớn, có LLM hỗ trợ. [[2026-12-01_radar_LIVE_An_LLM-assisted_Multi-Ima|nguồn]]
 - Video LLM có đoán được từ bằng chứng một phần? Mô hình đáng tin nên trả lời khi đủ, đoán từ manh mối khi thiếu, và từ chối khi không có gì. [[2026-11-28_radar_Out_of_Sight_Not_Out_of_Clues_|nguồn]]
 - Học từ ảnh tự nhiên giúp gỡ rối 'cảm nhận số' — năng lực ước lượng số lượng vẫn khó với VLM, dù cả động vật chưa học số cũng có. [[2026-11-28_radar_Learning_from_Natural_Images_U|nguồn]]
 - EVA: agent thị giác chủ động tìm bằng chứng để chống ảo giác trong suy luận đa phương thức — tự phản tỉnh hay tranh luận có thể củng cố giả định thị giác sai. [[2026-11-28_radar_EVA_Evidence-seeking_Visual_Ag|nguồn]]
@@ -34,3 +38,6 @@ source_count: 9
 - [[2026-11-27_radar_HumblePRM_Improving_VLM_Absten|HumblePRM: Improving VLM Abstention in Ambiguous Situations through Process Reward Modeling]] · [link](https://arxiv.org/abs/2611.33452) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_EvOrderBench_When_do_sampled_f|EvOrderBench: When do sampled frames establish event order?]] · [link](https://arxiv.org/abs/2611.33492) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Recurrent_Vision_Language_Mode|Recurrent Vision Language Models Solve the Shell Game]] · [link](https://arxiv.org/abs/2611.25210) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Hạn chế về ảo giác và xung đột tri thức ở mô hình Video-LLM]]

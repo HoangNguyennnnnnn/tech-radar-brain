@@ -1,10 +1,24 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["viễn thám", "rừng ngập mặn", "bệnh đạo ôn lúa", "SAR", "phát hiện thay đổi", "phenotyping", "drone", "ảnh vệ tinh", "siêu phổ", "nước ngầm"]
-updated: 2026-12-04
-status: draft
+aliases:
+- viễn thám
+- rừng ngập mặn
+- bệnh đạo ôn lúa
+- SAR
+- phát hiện thay đổi
+- phenotyping
+- drone
+- ảnh vệ tinh
+- siêu phổ
+- nước ngầm
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # Viễn thám, nông nghiệp và hệ sinh thái — dữ liệu và mô hình
@@ -15,9 +29,9 @@ source_count: 11
 
 - Hệ sinh thái và lương thực: lập bản đồ rừng ngập mặn quy mô lớn từ Sentinel-1/2 thay ảnh siêu phân giải đắt tiền [[2026-11-27_radar_Benchmarking_Segmentation_Mode|nguồn]]; dự báo sớm bệnh đạo ôn lúa bằng mô hình tiết kiệm tài nguyên [[2026-11-27_radar_Resource-Efficient_Multimodal_|nguồn]].
 - Dữ liệu và benchmark viễn thám: đăng ký ảnh SAR đa góc nhìn (MOVR-SAR) [[2026-11-27_radar_MOVR-SAR_A_Multi-resolution_SA|nguồn]]; suy luận thị giác–ngôn ngữ cho viễn thám (VLRS-Bench) [[2026-11-21_radar_VLRS-Bench_A_Vision-Language_R|nguồn]].
-- Phương pháp: phát hiện thay đổi với nhãn dị loại [[2026-11-21_radar_Bridging_Supervision_Gaps_A_Un|nguồn]]; đánh giá siêu phân giải qua tác vụ giám sát thật [[2026-11-21_radar_Beyond_Visual_Fidelity_Benchma|nguồn]].
+- Phương pháp: phát hiện thay đổi với nhãn dị loại [[2026-11-21_radar_Bridging_Supervision_Gaps_A_Un|nguồn]]; đánh giá [[Radar — Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng|siêu phân giải]] qua tác vụ giám sát thật [[2026-11-21_radar_Beyond_Visual_Fidelity_Benchma|nguồn]].
 - Nông nghiệp: dựng 3D cây đậu ngoài đồng bằng drone và camera 360, ảnh dựng đẹp không phản ánh đúng hình học [[2026-12-03_radar_3D_reconstruction_and_phenotyp|nguồn]]; dự báo thoát nước ngầm và mực nước ở ruộng [[2026-12-03_radar_Short-Term_Forecasting_of_Subs|nguồn]].
-- Viễn thám: tiền huấn luyện mô hình nền tiết kiệm tính toán [[2026-12-03_radar_Pale_Blue_Dot_on_a_Dime_Comput|nguồn]]; thăm dò khoáng sản bằng ảnh siêu phổ [[2026-12-03_radar_SOM-Gold_Comparative_Represent|nguồn]]; định vị ảnh đường phố trên ảnh vệ tinh khi thời tiết, ánh sáng thay đổi [[2026-12-03_radar_Rethinking_Cross-View_Geo-Loca|nguồn]].
+- Viễn thám: tiền huấn luyện [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|mô hình nền]] tiết kiệm tính toán [[2026-12-03_radar_Pale_Blue_Dot_on_a_Dime_Comput|nguồn]]; thăm dò khoáng sản bằng ảnh siêu phổ [[2026-12-03_radar_SOM-Gold_Comparative_Represent|nguồn]]; định vị ảnh đường phố trên ảnh vệ tinh khi thời tiết, ánh sáng thay đổi [[2026-12-03_radar_Rethinking_Cross-View_Geo-Loca|nguồn]].
 
 ## Chi tiết
 

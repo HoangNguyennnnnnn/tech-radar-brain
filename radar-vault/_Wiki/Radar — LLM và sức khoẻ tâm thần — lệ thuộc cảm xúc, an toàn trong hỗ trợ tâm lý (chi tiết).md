@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # LLM và sức khoẻ tâm thần — lệ thuộc cảm xúc, an toàn trong hỗ trợ tâm lý — Chi tiết
@@ -14,7 +18,7 @@ source_count: 6
 
 6 bài arXiv về rủi ro và an toàn khi LLM tham gia hỗ trợ cảm xúc, tâm lý.
 
-- Đánh giá tác hại có cấu trúc (Cái gì, Ai, Khi nào) cho an toàn sức khoẻ tâm thần bằng suy luận ngắn — guard model hiện chỉ phân loại nội dung, thiếu ngữ cảnh để phản hồi đúng. [[2026-11-28_radar_What_Who_and_When_Structured_H|nguồn]]
+- Đánh giá tác hại có cấu trúc (Cái gì, Ai, Khi nào) cho an toàn [[Radar — LLM và sức khoẻ tâm thần — lệ thuộc cảm xúc, an toàn trong hỗ trợ tâm lý|sức khoẻ tâm thần]] bằng suy luận ngắn — guard model hiện chỉ phân loại nội dung, thiếu ngữ cảnh để phản hồi đúng. [[2026-11-28_radar_What_Who_and_When_Structured_H|nguồn]]
 - VulnSafe: đo 'an toàn quan hệ' của LLM trong hội thoại hỗ trợ cảm xúc — nhận ra rủi ro với người dễ tổn thương, giữ quyền tự quyết của người dùng. [[2026-11-28_radar_VulnSafe_Measuring_Vulnerabili|nguồn]]
 - Ai gán tâm trí cho ai? Thuyết tâm trí hai chiều trong hội thoại người dùng–trợ lý mô phỏng; người dùng gán trạng thái tâm lý cho chatbot dễ lệ thuộc quá mức, lệ thuộc cảm xúc và có thể bị tổn hại tâm lý. [[2026-11-27_radar_Who_Attributes_a_Mind_to_Whom_|nguồn]]
 - Mô hình hoá phong cách quy kết ở quy mô lớn: bộ dữ liệu và phân tích để đánh giá, tái khung cách quy kết tâm lý (theo thuyết bất lực tập nhiễm, liên quan nguy cơ trầm cảm). [[2026-11-24_radar_Modeling_Attributional_Style_a|nguồn]]

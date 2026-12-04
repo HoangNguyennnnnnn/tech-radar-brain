@@ -1,8 +1,20 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["PINN", "toán tử nơ-ron", "mô phỏng vật lý", "CFD", "địa vật lý", "HELIOS", "plasma nhiệt hạch", "toán tử symplectic"]
-updated: 2026-12-04
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- PINN
+- toán tử nơ-ron
+- mô phỏng vật lý
+- CFD
+- địa vật lý
+- HELIOS
+- plasma nhiệt hạch
+- toán tử symplectic
+updated: '2026-12-04'
 status: draft
 source_count: 19
 ---
@@ -45,3 +57,6 @@ source_count: 19
 - [[2026-11-21_radar_Federated_Learning_of_Car_Aero|Federated Learning of Car Aerodynamics Surrogates with Spectral Optimizers]] · [link](https://arxiv.org/abs/2611.25300) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_DS3M_Deep_structured_state_spa|DS3M: Deep structured state space models for nonlinear system identification on modern hardware]] · [link](https://arxiv.org/abs/2611.25274) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Breaking_the_Discretization_Ba|Breaking the Discretization Barrier of Continuous Physics Simulation Learning]] · [link](https://arxiv.org/abs/2509.17955) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Nghiên cứu Lý thuyết Mô hình AI và Khoa học Hành vi]]

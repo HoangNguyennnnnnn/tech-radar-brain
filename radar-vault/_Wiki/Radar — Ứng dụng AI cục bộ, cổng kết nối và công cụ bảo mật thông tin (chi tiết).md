@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-11-28
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-11-28
 ---
 
 # Ứng dụng AI cục bộ, cổng kết nối và công cụ bảo mật thông tin — Chi tiết
@@ -16,7 +20,7 @@ Các ứng dụng hướng tới việc đưa trí tuệ nhân tạo về lưu t
 
 Về hạ tầng kết nối API và cổng dịch vụ: OmniRoute (Bài 21) là một AI Gateway mã nguồn mở hỗ trợ định tuyến đến 375 nhà cung cấp mô hình, tự động tận dụng các gói free-tier và áp dụng công nghệ nén token (RTK+Caveman) giúp tiết kiệm 15–95% chi phí token.
 
-Đối với quản trị hệ thống và bảo mật: NyaTerm (Bài 42) tích hợp AI Assistant vào ứng dụng terminal native (GPUI), hỗ trợ giải thích đầu ra terminal và đề xuất lệnh SSH/RDP an toàn. Trong lĩnh vực an ninh mạng, AiSOC (Bài 30) là giải pháp AI SOC tự host, chuẩn hóa dữ liệu cảnh báo, phân loại bằng LLM và lưu trữ mọi bước suy luận của agent vào sổ nhật ký có thể kiểm toán.
+Đối với quản trị hệ thống và bảo mật: NyaTerm (Bài 42) tích hợp AI Assistant vào ứng dụng terminal native (GPUI), hỗ trợ giải thích đầu ra terminal và đề xuất lệnh SSH/RDP an toàn. Trong lĩnh vực an ninh mạng, AiSOC (Bài 30) là giải pháp AI SOC tự host, chuẩn hóa dữ liệu cảnh báo, phân loại bằng LLM và lưu trữ mọi bước suy luận của agent vào sổ nhật ký có thể [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|kiểm toán]].
 
 ---
 

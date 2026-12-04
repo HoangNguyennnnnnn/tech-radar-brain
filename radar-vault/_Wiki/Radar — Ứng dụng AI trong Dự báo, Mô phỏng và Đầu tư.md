@@ -23,7 +23,7 @@ updated: '2026-08-19'
 ## Điểm chính
 
 - Microsoft tích hợp RD-Agent vào nền tảng đầu tư định lượng Qlib để tự động hóa khai thác nhân tố và tối ưu hóa mô hình.
-- Google Research phát hành TimesFM 2.5, mô hình nền tảng chuyên biệt cho dự báo chuỗi thời gian (Time Series Forecasting).
+- Google Research phát hành TimesFM 2.5, mô hình nền tảng chuyên biệt cho dự báo [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|chuỗi thời gian]] (Time Series Forecasting).
 - Newton là công cụ mô phỏng vật lý tăng tốc bằng GPU dành cho nghiên cứu robot, xây dựng trên nền tảng NVIDIA Warp.
 - Bonsai cung cấp triển khai Behavior Trees (Cây hành vi) bằng Rust và Python cho các hệ thống AI xác định và robot.
 

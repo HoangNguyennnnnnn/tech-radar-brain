@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - Local LLM
 - Rizzo-PII
@@ -13,9 +7,15 @@ aliases:
 - Laya
 - AgenticSeek
 - Data Formulator
-updated: '2026-10-17'
-status: draft
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-10-17'
 ---
 
 # AI cục bộ (Local AI), Phân tích dữ liệu và Bảo mật trên thiết bị
@@ -28,7 +28,7 @@ source_count: 8
 - Các công cụ bảo vệ dữ liệu cá nhân (PII) như rizzo-pii giúp ẩn danh hóa tài liệu nhạy cảm trước khi gửi lên các LLM đám mây.
 - Trình thông dịch Python an toàn (Monty) viết bằng Rust giúp chạy mã do AI tạo ra trong môi trường sandbox siêu nhanh (<1ms).
 - Các nền tảng phân tích dữ liệu (Data Formulator của Microsoft) và trung tâm thông báo (Laya) tích hợp AI cục bộ để tự động hóa quy trình làm việc.
-- Giải pháp thay thế ngoại tuyến cho các trợ lý AI thương mại (như Manus AI) xuất hiện dưới dạng mã nguồn mở (agenticSeek).
+- Giải pháp thay thế ngoại tuyến cho các [[Radar — Niềm tin vào mô hình AI và tác hại trong đời sống|trợ lý AI]] thương mại (như Manus AI) xuất hiện dưới dạng mã nguồn mở (agenticSeek).
 
 ## Chi tiết
 

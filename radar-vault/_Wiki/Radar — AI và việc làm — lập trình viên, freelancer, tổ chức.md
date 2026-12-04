@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["việc làm", "freelancer", "vibe coding", "thất nghiệp", "thiết kế tổ chức"]
-updated: 2026-12-03
-status: draft
+aliases:
+- việc làm
+- freelancer
+- vibe coding
+- thất nghiệp
+- thiết kế tổ chức
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # AI và việc làm — lập trình viên, freelancer, tổ chức
@@ -20,7 +29,7 @@ source_count: 5
 ## Điểm chính
 
 - Mất việc: freelancer web [[2026-12-03_radar_The_end_of_freelance_web_devel|nguồn]]; kỹ sư 15 năm thất nghiệp 2 năm [[2026-11-22_radar_Ask_HN_I_have_been_unemployed_|nguồn]].
-- Vai trò thay đổi: lập trình viên thành 'kiến trúc sư' bất đắc dĩ khi vibe coding [[2026-11-21_radar_We_promoted_developers_into_ar|nguồn]].
+- Vai trò thay đổi: lập trình viên thành 'kiến trúc sư' bất đắc dĩ khi [[Radar — Châm biếm và trò chơi về văn hoá AI trên Show HN|vibe coding]] [[2026-11-21_radar_We_promoted_developers_into_ar|nguồn]].
 - Tổ chức: triển khai AI là bài toán thiết kế tổ chức (vụ Proton) [[2026-12-03_radar_AI_adoption_is_an_org_design_p|nguồn]]; mỗi workflow AI bị mô hình kế tiếp làm lỗi thời ('Bitter Lesson') [[2026-12-02_radar_The_Bitter_Lesson_Ate_Your_AI_|nguồn]].
 
 ## Chi tiết

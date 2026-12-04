@@ -25,7 +25,7 @@ updated: '2026-08-09'
 - ComfyUI-KJNodes cập nhật phiên bản mới (19/03/2026), viết lại hoàn toàn các node Set/Get hỗ trợ cấu trúc đồ thị con (subgraph).
 - Giáo trình Machine Learning Systems (CS249r) của Harvard Edge chuẩn bị xuất bản sách giấy thông qua MIT Press vào năm 2026.
 - SuperSplat Editor cung cấp công cụ chỉnh sửa và tối ưu hóa mô hình 3D Gaussian Splats trực tiếp trên trình duyệt web mà không cần cài đặt.
-- Dự án ChinaTextbook số hóa và chia sẻ miễn phí toàn bộ sách giáo khoa từ tiểu học đến đại học của Trung Quốc dưới dạng [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]].
+- Dự án [[Radar — Tài nguyên Giáo dục Mở (Open Educational Resources)|ChinaTextbook]] số hóa và chia sẻ miễn phí toàn bộ sách giáo khoa từ tiểu học đến đại học của [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]] dưới dạng [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]].
 
 ## Chi tiết
 

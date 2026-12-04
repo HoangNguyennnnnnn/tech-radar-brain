@@ -1,10 +1,23 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Red Team", "ARES", "RedAmon", "OpenCTI", "rizzo-pii", "GhostTrack", "Shodan", "OSINT", "e2e testing"]
-updated: 2026-12-03
-status: draft
+aliases:
+- Red Team
+- ARES
+- RedAmon
+- OpenCTI
+- rizzo-pii
+- GhostTrack
+- Shodan
+- OSINT
+- e2e testing
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Bảo mật thông tin, Kiểm thử xâm nhập & An toàn dữ liệu
@@ -15,7 +28,7 @@ source_count: 8
 
 - **[[Radar — An ninh mạng và Kiểm thử Bảo mật|ARES]]** là nền tảng tự động hóa Red Team hướng người dùng, tích hợp 66 mô đun thực thi và cơ chế kiểm soát phạm vi an toàn (ScopeGuard).
 - **rizzo-pii** ra mắt mô hình phân loại token 0.3B siêu nhẹ chạy trên CPU, chuyên ẩn danh thông tin cá nhân (PII) trong văn bản pháp lý Ý trước khi gửi lên LLM đám mây.
-- **OpenCTI** cập nhật nền tảng quản lý tri thức đe dọa an ninh mạng dựa trên tiêu chuẩn STIX2 và tích hợp khung MITRE ATT&CK.
+- **OpenCTI** cập nhật nền tảng quản lý tri thức đe dọa an ninh mạng dựa trên tiêu chuẩn STIX2 và tích hợp khung [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak|MITRE ATT&CK]].
 - **GhostTrack** cập nhật phiên bản 2.2 hỗ trợ thu thập thông tin tình báo nguồn mở (OSINT) qua IP, số điện thoại và tên người dùng.
 - RedAmon là framework Red Team tự động bằng AI, giải quyết thành công 97.1% bài kiểm thử bảo mật web XBOW hoàn toàn black-box và tự động tạo pull request sửa lỗi.
 - Nền tảng ARES cung cấp khả năng tự động hóa chiến dịch Red Team có kiểm soát, tích hợp cơ chế ScopeGuard chống tràn phạm vi và trình giải quyết tấn công dạng DAG.

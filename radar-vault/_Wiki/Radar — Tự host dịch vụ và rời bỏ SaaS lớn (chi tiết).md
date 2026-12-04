@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Tự host dịch vụ và rời bỏ SaaS lớn — Chi tiết
@@ -15,7 +19,7 @@ source_count: 2
 Hai tin về xu hướng tự host thay cho dịch vụ đám mây lớn.
 
 - Blog 'AI made self-hosting fun again': nhờ AI, việc tự host dịch vụ cá nhân trở lại hứng thú sau thời gian chán nản. [[2026-11-27_radar_AI_made_self-hosting_fun_again|nguồn]]
-- ExitPath (Show HN): hướng dẫn rời Slack, Notion và Microsoft 365 sang giải pháp mã nguồn mở (250 điểm HN). [[2026-11-21_radar_Show_HN_ExitPath_Open-source_w|nguồn]]
+- ExitPath (Show HN): hướng dẫn rời Slack, [[Radar — Tự host dịch vụ và rời bỏ SaaS lớn|Notion]] và Microsoft 365 sang giải pháp mã nguồn mở (250 điểm HN). [[2026-11-21_radar_Show_HN_ExitPath_Open-source_w|nguồn]]
 
 ## Nguồn (2)
 - [[2026-11-27_radar_AI_made_self-hosting_fun_again|AI made self-hosting fun again]] · [link](https://janlukas.blog/posts/ai-self-hosting) · 📅 Thu, 26 Nov 2026 21:47:45 +0000

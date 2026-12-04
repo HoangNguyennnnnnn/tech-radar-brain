@@ -23,7 +23,7 @@ updated: 2026-10-23
   - Giải pháp `TencentDB-Agent-Memory` kết hợp cùng `Agent-Skills` cung cấp cơ sở hạ tầng giúp Agent sở hữu bộ nhớ dài hạn và các kỹ năng đã được kiểm chứng thực tế.
   - *DeepSWE* cung cấp [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] để đo lường khả năng thực tế của các agent trên các tác vụ kỹ thuật dài hạn.
   - Xu hướng "[[Radar — Công cụ quản lý và Môi trường làm việc cho AI Agent|Agent Workspace]]" (như *Ghostex*, *Cindy*) cho phép quản lý nhiều agent cùng lúc, chia sẻ bộ nhớ và thực hiện các tác vụ phức tạp.
-  - Các dự án như `oh-my-claudecode` hay `Codync` cho phép điều phối agent qua giao diện dòng lệnh hoặc tin nhắn, giúp việc quản lý agent trở nên giống như làm việc với đồng nghiệp.
+  - Các dự án như `oh-my-claudecode` hay `Codync` cho phép [[Radar — Hệ đa agent — điều phối, quản trị, thông đồng và đánh giá|điều phối agent]] qua giao diện dòng lệnh hoặc tin nhắn, giúp việc quản lý agent trở nên giống như làm việc với đồng nghiệp.
 - **Hạ tầng & Môi trường:** 
   - *[[Radar — Trình duyệt Agentic và Tự động hóa tương tác giao diện|BrowserOS]]* tạo ra một trình duyệt riêng biệt cho agent để thực hiện các tác vụ web mà không ảnh hưởng đến người dùng. 
   - *ArcBox* cung cấp môi trường sandbox cô lập (kernel, filesystem) với tốc độ khởi động cực nhanh (<100ms) bằng Rust. 

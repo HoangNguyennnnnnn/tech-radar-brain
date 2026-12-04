@@ -22,7 +22,7 @@ updated: '2026-09-24'
 
 ## Điểm chính
 
-- Gigatoken đạt tốc độ mã hóa (tokenization) nhanh gấp ~1000 lần so với HuggingFace Tokenizers nhờ tối ưu hóa đa luồng trên Rust.
+- Gigatoken đạt tốc độ mã hóa ([[Radar — Xử lý ngôn ngữ và dữ liệu văn bản — tác giả, văn bản cổ, tokenization|tokenization]]) nhanh gấp ~1000 lần so với HuggingFace Tokenizers nhờ tối ưu hóa đa luồng trên Rust.
 - [[NVIDIA]] Model Optimizer (ModelOpt) cung cấp các [[Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI|kỹ thuật tối ưu hóa]] SOTA như [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|quantization]], pruning, và [[Radar — Tối ưu hóa chi phí và hiệu năng LLM|speculative decoding]] để tăng tốc độ suy luận.
 - Thư viện [[Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ|Outlines]] đảm bảo cấu trúc đầu ra ([[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động|JSON]], XML, v.v.) của LLM ngay trong quá trình tạo mẫu thay vì sửa lỗi sau khi tạo.
 - [[Radar — Tối ưu hóa LLM & Triển khai mô hình cục bộ|llmfit]] giúp người dùng đo lường và tìm kiếm mô hình LLM phù hợp nhất với cấu hình phần cứng (RAM, CPU, GPU) thực tế của họ.

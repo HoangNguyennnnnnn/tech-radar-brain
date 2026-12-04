@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - CAISI
 - EU AI Act
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-07-21'
+updated: '2026-12-04'
 ---
 
 # Thay đổi nhân sự và chính sách quản lý công nghệ của các chính phủ
@@ -40,6 +40,7 @@ updated: '2026-07-21'
 - [[2026-07-21_radar_Auditors_tell_UK_government_to|Auditors tell UK government to do the math before banking on £45B AI savings]] · [link](https://www.theregister.com/public-sector/2026/07/20/auditors-tell-uk-government-to-do-the-math-before-banking-on-45b-ai-savings/5274194) · 📅 Mon, 20 Jul 2026 10:30:00 +0200
 
 ## Liên quan
+- [[Radar — Khung quản trị và an toàn chính sách cho AI Agent]]
 - [[Radar — Đề xuất thành lập cơ quan quản lý và tiêu chuẩn an toàn cho AI thế hệ mới]]
 - [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization]]
 - [[Radar — Đề xuất thành lập cơ quan quản lý và tiêu chuẩn an toàn cho AI thế hệ mới (chi tiết)]]

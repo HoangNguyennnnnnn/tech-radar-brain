@@ -25,7 +25,7 @@ updated: '2026-11-04'
 
 - Hạ tầng AI đang hướng tới sự tự chủ: chạy [[Radar — Tranh luận về triết lý phát triển AI và mô hình cục bộ|mô hình cục bộ]] (Jan, FreeToken) và sử dụng các gateway miễn phí (OmniRoute) để tối ưu chi phí token.
 - Giao thức MCP (Model Context Protocol) trở thành tiêu chuẩn kết nối giữa các ứng dụng (Firebase, Home Assistant, Umami) và AI agent.
-- Ngôn ngữ lập trình mới (Bend) tập trung vào hiệu năng cao (tương đương C/CUDA) và khả năng kiểm chứng lỗi bằng toán học.
+- [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|Ngôn ngữ lập trình]] mới (Bend) tập trung vào hiệu năng cao (tương đương C/CUDA) và khả năng kiểm chứng lỗi bằng toán học.
 - Các giải pháp PaaS tự host (Coolify) và hạ tầng xác thực (Logto) giúp đơn giản hóa việc triển khai ứng dụng AI/SaaS.
 
 ## Chi tiết

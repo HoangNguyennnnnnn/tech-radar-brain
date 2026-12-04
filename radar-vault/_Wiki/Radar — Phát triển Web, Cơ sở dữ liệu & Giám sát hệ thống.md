@@ -28,7 +28,7 @@ updated: '2026-09-22'
 - Các giải pháp giám sát ([[Radar — Hệ thống Giám sát, Quan sát và Phân tích Dữ liệu|observability]]), cơ sở dữ liệu và công cụ hỗ trợ nhà phát triển web tập trung vào tính mở, hiệu năng và khả năng tự lưu trữ.
 - OpenObserve nổi lên như một giải pháp thay thế Datadog mã nguồn mở, giúp giảm chi phí lưu trữ tới 140 lần nhờ định dạng Parquet và thiết kế S3-native.
 - Deno giới thiệu celld, daemon mã nguồn mở cho phép tự chạy các ứng dụng Cloudflare Workers (Durable Objects, KV, D1, R2) trên hạ tầng riêng.
-- Supabase cung cấp nền tảng phát triển Postgres mã nguồn mở thay thế Firebase, tích hợp sẵn bộ công cụ Vector/Embeddings cho AI.
+- Supabase cung cấp nền tảng phát triển [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] mã nguồn mở thay thế Firebase, tích hợp sẵn bộ công cụ Vector/Embeddings cho AI.
 - Cube Core đóng vai trò lớp ngữ nghĩa (semantic layer) mã nguồn mở không giao diện (headless) cho AI, BI và phân tích nhúng.
 
 ## Chi tiết

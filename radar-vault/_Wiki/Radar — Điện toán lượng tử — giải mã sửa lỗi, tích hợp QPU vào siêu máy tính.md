@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["điện toán lượng tử", "QEC", "QPU", "Slurm", "Groq 3 LPX"]
-updated: 2026-12-03
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- điện toán lượng tử
+- QEC
+- QPU
+- Slurm
+- Groq 3 LPX
+updated: '2026-12-04'
 status: draft
 source_count: 3
 ---
@@ -25,3 +34,6 @@ source_count: 3
 - [[2026-11-27_radar_Quantum_Machine_Learning_for_S|Quantum Machine Learning for Signature Forgery Detection]] · [link](https://arxiv.org/abs/2611.33163) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-12-02_radar_Run_Low-Latency_Quantum_Worklo|Run Low-Latency Quantum Workloads on NVIDIA Groq 3 LPX]] · [link](https://developer.nvidia.com/blog/run-low-latency-quantum-workloads-on-nvidia-groq-3-lpx/) · 📅 2026-12-02T15:15:05Z
 - [[2026-11-21_radar_Integrating_QPUs_into_Supercom|Integrating QPUs into Supercomputing Centers Using Slurm HRES Plugins]] · [link](https://developer.nvidia.com/blog/integrating-qpus-into-supercomputing-centers-using-slurm-hres-plugins/) · 📅 2026-11-16T21:00:42Z
+
+## Liên quan
+- [[Radar — Tối ưu hóa Biên dịch Lượng tử]]

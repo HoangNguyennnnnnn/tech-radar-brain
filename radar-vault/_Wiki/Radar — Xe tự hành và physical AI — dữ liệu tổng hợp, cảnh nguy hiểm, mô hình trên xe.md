@@ -1,10 +1,24 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["xe tự hành", "physical AI", "NVIDIA Cosmos", "Alpamayo 2", "kịch bản nguy hiểm", "Alpamayo", "VLA lái xe", "Scenic", "LiDAR", "cảnh tai nạn"]
-updated: 2026-12-04
-status: draft
+aliases:
+- xe tự hành
+- physical AI
+- NVIDIA Cosmos
+- Alpamayo 2
+- kịch bản nguy hiểm
+- Alpamayo
+- VLA lái xe
+- Scenic
+- LiDAR
+- cảnh tai nạn
 source_count: 16
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # Xe tự hành và physical AI — dữ liệu tổng hợp, cảnh nguy hiểm, mô hình trên xe
@@ -14,7 +28,7 @@ source_count: 16
 ## Điểm chính
 
 - Dữ liệu cho tình huống hiếm: NVIDIA Cosmos tạo bộ dữ liệu physical AI chỉ với hai prompt, gồm cả cảnh lỗi, sự cố ban đêm [[2026-11-21_radar_Build_Training-Ready_Physical_|nguồn]]; CriticalScenes sinh kịch bản lái nguy hiểm chân thực quy mô lớn [[2026-11-27_radar_CriticalScenes_Scalable_Photor|nguồn]]; agent mô phỏng xe do người lái có tương tác nguy cơ cao [[2026-11-27_radar_A_Generative_AI_Agent_to_Emula|nguồn]].
-- Đưa mô hình lên xe: NVIDIA Alpamayo 2 thu nhỏ mô hình suy luận vừa giới hạn tính toán và độ trễ trên xe [[2026-11-21_radar_Running_AV_Reasoning_Models_Wi|nguồn]]; chạy Cosmos 3 Nano trên thiết bị cục bộ [[2026-11-25_radar_How_to_Run_NVIDIA_Cosmos_3_on_|nguồn]].
+- Đưa mô hình lên xe: [[NVIDIA]] Alpamayo 2 thu nhỏ mô hình suy luận vừa giới hạn tính toán và độ trễ trên xe [[2026-11-21_radar_Running_AV_Reasoning_Models_Wi|nguồn]]; chạy Cosmos 3 Nano trên thiết bị cục bộ [[2026-11-25_radar_How_to_Run_NVIDIA_Cosmos_3_on_|nguồn]].
 - Kiểm chứng và giải thích: attention không phản ánh tác động nhân quả của đầu vào lên quyết định lái [[2026-11-21_radar_Attention_Is_Not_Relevance_Cha|nguồn]]; chưng cất chính sách RL tự chơi thành bộ điều khiển có ràng buộc (DiffMPC) [[2026-11-21_radar_From_Self-Play_RL_to_Constrain|nguồn]]; khảo sát an ninh của RL cho lái tự động [[2026-11-21_radar_Security_of_Deep_Reinforcement|nguồn]].
 - Nhận thức: dự đoán thực thể dạng BEV [[2026-11-21_radar_BEVPredFormer_Spatio-temporal_|nguồn]]; nhận dạng hành động của xe từ video lái [[2026-11-27_radar_Fine-Grained_Ego-Vehicle_Actio|nguồn]].
 - Cảnh nguy hiểm: suy luận ngược từ tai nạn thật để học lái phòng thủ [[2026-12-03_radar_Abductive_Real-Crash_Elicitati|nguồn]]; agent sinh kịch bản thử nghiệm bằng ngôn ngữ Scenic (Loop2Scenic) [[2026-12-03_radar_Loop2Scenic_A_Self-Refining_Ag|nguồn]].

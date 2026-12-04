@@ -21,16 +21,16 @@ updated: '2026-07-24'
 ## Điểm chính
 
 - DeepSeek giới thiệu DSpark sử dụng giải mã suy đoán ([[Radar — Tối ưu hóa chi phí và hiệu năng LLM|speculative decoding]]) để tăng tốc độ suy luận của LLM.
-- Einstein World Models (EWM) đề xuất tích hợp các đoạn mô phỏng hình ảnh-thời gian ngắn vào chuỗi suy luận của LLM để thực hiện các "thí nghiệm tư duy trực quan".
+- Einstein World Models (EWM) đề xuất tích hợp các đoạn mô phỏng hình ảnh-thời gian ngắn vào [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|chuỗi suy luận]] của LLM để thực hiện các "thí nghiệm tư duy trực quan".
 - Thuyết đảo ngược quản trị (GIH) cảnh báo việc tăng cường quy định pháp lý có thể làm giảm quyền kiểm soát vận hành thực tế của tổ chức đối với hệ thống AI.
-- Đề xuất các giải pháp AI biên (Edge AI) hiệu quả: Dot-Flik giám sát côn trùng phân tán, VMTAD phát hiện vật cản cho robot nông nghiệp, NEST-V1 dịch ngôn ngữ ký hiệu Nepal.
+- Đề xuất các giải pháp AI biên ([[Radar — Edge AI — kính AI, tinyML, suy luận trên Jetson|Edge AI]]) hiệu quả: Dot-Flik giám sát côn trùng phân tán, VMTAD phát hiện vật cản cho robot nông nghiệp, NEST-V1 dịch [[Radar — AI cho ngôn ngữ ký hiệu — sinh chuyển động và avatar ký hiệu|ngôn ngữ ký hiệu]] Nepal.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới (chi tiết)|Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới — chi tiết]]
 
 ## Nguồn (15)
-- [[2026-06-28_radar_DSpark_Speculative_decoding_ac|DSpark: Speculative decoding accelerates LLM inference [pdf]]] · [link](https://github.com/deepseek-ai/DeepSpec/blob/main/DSpark_paper.pdf) · 📅 Sat, 27 Jun 2026 09:18:52 +0000
+- [[2026-06-28_radar_DSpark_Speculative_decoding_ac|DSpark: Speculative decoding accelerates LLM inference [pdf]]] · [link](https://github.com/deepseek-ai/DeepSpec/blob/main/DSpark_paper.pdf) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 27 Jun 2026 09:18:52 +0000
 - [[2026-06-28_radar_AgentX_Towards_Agent-Driven_Se|AgentX: Towards Agent-Driven Self-Iteration of Industrial Recommender Systems]] · [link](https://arxiv.org/abs/2606.26859) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_LCAi_Life_Cycle_Assessment_wit|LCAi: Life Cycle Assessment with big data fusion and retrieval-augmented generation-assisted interpretation]] · [link](https://arxiv.org/abs/2606.26857) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_EO-WM_A_Physically_Informed_Wo|EO-WM: A Physically Informed World Model for Probabilistic Earth Observation Forecasting]] · [link](https://arxiv.org/abs/2606.27277) · 📅 Sat, 27 Jun 2026 00:00:00 -0400

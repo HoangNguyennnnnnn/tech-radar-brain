@@ -36,7 +36,7 @@ updated: 2026-09-19
 - Memanto (bài 32) cung cấp bộ nhớ dài hạn, cục bộ và miễn phí 100% giúp các [[AI Agent]] không bị mất ngữ cảnh giữa các phiên làm việc.
 - Orca (bài 58) cho phép chạy song song nhiều [[AI Agent]] trên các nhánh Git (worktree) khác nhau để so sánh kết quả.
 - Các bộ kỹ năng (skills) như của Matt Pocock (bài 45) và danh sách hơn 1000 kỹ năng từ [[Radar — Giao thức & Hạ tầng cho AI Agent|Composio]] (bài 55) giúp mở rộng khả năng hành động thực tế của Agent.
-- **[[Radar — Tối ưu Ngữ cảnh và Bản đồ Mã nguồn cho AI (Context Engineering & Code|LeanCTX]]** giúp giảm 60–90% lượng token tiêu thụ cho [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] agent bằng cách tối ưu hóa và nén ngữ cảnh cục bộ.
+- **[[Radar — Tối ưu Ngữ cảnh và Bản đồ Mã nguồn cho AI (Context Engineering & Code|LeanCTX]]** giúp giảm 60–90% lượng token tiêu thụ cho [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] agent bằng cách tối ưu hóa và [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|nén ngữ cảnh]] cục bộ.
 - **[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|Destructive Command Guard]] (dcg)** ngăn chặn các lệnh shell và git nguy hiểm từ các [[AI Agent]] như Claude Code, Codex trước khi thực thi.
 - **[[Radar — Trợ lý và Khung phát triển Lập trình AI (AI Coding Agents & Frameworks)|Agent Skills]]** cung cấp 8 lệnh slash chuẩn hóa quy trình phát triển phần mềm (từ lập spec đến ship) cho [[AI Agent]].
 - **[[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|LoopX]]** đóng vai trò là nhân trạng thái cục bộ giúp quản lý, duy trì mục tiêu và hạn mức (quota) cho các nhóm agent chạy dài hạn.

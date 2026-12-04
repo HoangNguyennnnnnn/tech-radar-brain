@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-12-04'
 ---
 
 # Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot — Chi tiết
@@ -18,7 +22,7 @@ source_count: 10
 - WhatIf: world model phản thực tế trên đồ thị nhân quả gắn với hành động cho thao tác robot — so sánh kết quả của các hành động khác nhau trong cùng một tình huống. [[2026-11-28_radar_WhatIf_Counterfactual_World_Mo|nguồn]]
 - SealedLoop: giám khảo nằm ngoài vòng lặp cho chính sách VLA/embodied tự cải thiện — giám khảo chọn trong cùng vòng thì bằng chứng không độc lập với chính sách. [[2026-11-28_radar_Keep_or_Roll_Back_Out-of-Loop_|nguồn]]
 - SuperMimic: học theo dõi chuyển động toàn thân điều khiển bằng hàng trăm cơ nhanh hơn nhờ world model khả vi — bộ điều khiển hiện tốn hàng giờ tới hàng ngày GPU. [[2026-11-27_radar_Fast_Muscle-Driven_Whole-Body_|nguồn]]
-- RoboBuilder: benchmark coding agent đồng thiết kế phần cứng và chương trình robot từ linh kiện chuẩn, động cơ và phần in 3D — thiết kế qua mô phỏng được chế tạo thật, phản hồi bằng video. [[2026-11-21_radar_RoboBuilder_Agentic_Robot_Co-D|nguồn]]
+- RoboBuilder: benchmark coding agent [[Radar — Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot|đồng thiết kế]] phần cứng và chương trình robot từ linh kiện chuẩn, động cơ và phần in 3D — thiết kế qua mô phỏng được chế tạo thật, phản hồi bằng video. [[2026-11-21_radar_RoboBuilder_Agentic_Robot_Co-D|nguồn]]
 - 'Thành công ảo, thất bại thầm lặng': kiểm toán bộ kiểm thành công viết tay trong benchmark thao tác robot mô phỏng — chính sách học được có thể 'đạt' theo cách bộ kiểm không lường trước, hoặc làm đúng mà bị chấm trượt. [[2026-11-21_radar_Phantom_Success_Silent_Failure|nguồn]]
 - MAWAM: world-action model đa agent cho thao tác phối hợp — mỗi động tác của một robot làm đổi thế giới mà đồng đội phải hành động trong đó. [[2026-11-21_radar_MAWAM_A_Multi-Agent_World-Acti|nguồn]]
 - ROAM: nối suy luận thị giác–ngôn ngữ cấp cao với điều khiển chuyển động học được cho robot chân điều hướng ngoài thực địa. [[2026-11-21_radar_Bridging_vision-language_reaso|nguồn]]
@@ -40,3 +44,8 @@ source_count: 10
 - [[2026-11-21_radar_Phantom_Success_Silent_Failure|Phantom Success, Silent Failure: Auditing the Success Checkers of Simulated Manipulation Benchmarks]] · [link](https://arxiv.org/abs/2611.25179) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_MAWAM_A_Multi-Agent_World-Acti|MAWAM: A Multi-Agent World-Action Model for Coordinated Manipulation]] · [link](https://arxiv.org/abs/2611.25105) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Bridging_vision-language_reaso|Bridging vision-language reasoning and learned control for legged navigation in the wild]] · [link](https://arxiv.org/abs/2611.25215) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Robot, AI Thể hóa & Bộ nhớ Mô hình Thế giới]]
+- [[Radar — Trí tuệ Nhân tạo Tương tác, Robot và Hệ thống Multi-Agent]]
+- [[Radar — 1. Hệ thống AI cho Robot & Điều khiển thực tế]]

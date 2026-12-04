@@ -1,4 +1,5 @@
 ---
+type: concept
 aliases:
 - 3D Gaussian Splatting
 source_count: 0
@@ -7,9 +8,9 @@ status: draft
 tags:
 - type/concept
 - concept-stub
-type: concept
-updated: '2026-07-23'
-summary: "Kỹ thuật tái tạo 3D chất lượng cao và render thời gian thực từ hình ảnh 2D bằng cách sử dụng các Gaussian 3D."
+updated: '2026-12-04'
+summary: Kỹ thuật tái tạo 3D chất lượng cao và render thời gian thực từ hình ảnh 2D
+  bằng cách sử dụng các Gaussian 3D.
 ---
 
 # Gaussian Splatting
@@ -19,3 +20,6 @@ summary: "Kỹ thuật tái tạo 3D chất lượng cao và render thời gian 
 > 📖 Trang đầy đủ trong **bộ não cá nhân**: [Gaussian Splatting](obsidian://open?vault=vault&file=_Wiki/Gaussian%20Splatting.md)
 
 *(Stub tự-sinh — khái niệm nổi trong tin radar, nối tới bộ não chính.)*
+
+## Liên quan
+- [[Radar — 4. Đồ họa 3D & Gaussian Splatting]]

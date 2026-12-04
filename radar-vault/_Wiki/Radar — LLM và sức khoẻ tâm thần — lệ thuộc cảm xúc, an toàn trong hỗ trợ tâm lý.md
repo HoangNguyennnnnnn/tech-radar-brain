@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["sức khoẻ tâm thần", "parasocial", "an toàn LLM", "CBT", "lệ thuộc cảm xúc"]
-updated: 2026-12-03
-status: draft
+aliases:
+- sức khoẻ tâm thần
+- parasocial
+- an toàn LLM
+- CBT
+- lệ thuộc cảm xúc
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # LLM và sức khoẻ tâm thần — lệ thuộc cảm xúc, an toàn trong hỗ trợ tâm lý
@@ -19,7 +28,7 @@ source_count: 6
 ## Điểm chính
 
 - Đo rủi ro: CoMPASS đo mức LLM củng cố gắn bó một chiều qua nhiều lượt [[2026-11-21_radar_CoMPASS_A_Multi-Turn_Benchmark|nguồn]]; VulnSafe đo 'an toàn quan hệ' với người dễ tổn thương [[2026-11-28_radar_VulnSafe_Measuring_Vulnerabili|nguồn]]; thuyết tâm trí hai chiều trong hội thoại người–trợ lý [[2026-11-27_radar_Who_Attributes_a_Mind_to_Whom_|nguồn]].
-- Phản hồi đúng ngữ cảnh: đánh giá tác hại có cấu trúc thay cho phân loại nội dung [[2026-11-28_radar_What_Who_and_When_Structured_H|nguồn]].
+- Phản hồi đúng ngữ cảnh: [[Radar — Agent và LLM y khoa — hỏi đáp, kỹ năng, an toàn và kiểm toán|đánh giá tác hại]] có cấu trúc thay cho phân loại nội dung [[2026-11-28_radar_What_Who_and_When_Structured_H|nguồn]].
 - Công cụ cho lâm sàng: mô phỏng rạn nứt và hàn gắn liên minh trị liệu trong CBT [[2026-11-24_radar_Alliance_Rupture_and_Repair_in|nguồn]]; bộ dữ liệu phong cách quy kết tâm lý [[2026-11-24_radar_Modeling_Attributional_Style_a|nguồn]].
 
 ## Chi tiết

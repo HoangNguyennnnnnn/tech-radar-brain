@@ -42,7 +42,7 @@ updated: 2026-12-03
 - Khung điều khiển thiết bị thực không cần bẻ khóa (jailbreak) hay cài app trên điện thoại (Phone Harness).
 - Công cụ CLI chuyển đổi giao diện hệ điều hành máy tính thành dạng Accessibility Tree định dạng [[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động|JSON]] cho agent tương tác trực tiếp (agent-desktop).
 - Ứng dụng ghi lại thao tác màn hình để tự động chuyển thành quy trình/kỹ năng (Skill) cho AI (Skill Recorder).
-- Hỗ trợ đa nền tảng gồm macOS, Windows, Linux, iOS và Android.
+- Hỗ trợ đa nền tảng gồm macOS, Windows, Linux, [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|iOS]] và Android.
 
 ## Chi tiết
 

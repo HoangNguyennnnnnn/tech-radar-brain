@@ -17,7 +17,7 @@ updated: 2026-07-02
 ## Tổng hợp đầy đủ
 
 - Diễn đàn Hacker News đã mở các chủ đề thảo luận truyền thống hàng tháng (tháng 7 năm 2026) để kết nối trực tiếp giữa nhà tuyển dụng và các kỹ sư công nghệ mà không qua trung gian:
-  - Trong chủ đề **"Who is hiring?"**, chỉ những thành viên trực tiếp thuộc công ty tuyển dụng mới được phép đăng tin (cấm các công ty săn đầu người hoặc các trang trung gian việc làm). Các bài đăng phải nêu rõ địa điểm, ghi rõ nhãn REMOTE (cho phép làm việc từ xa), REMOTE (US) (nếu giới hạn quốc gia) hoặc ONSITE (làm việc tại văn phòng) và chỉ đăng khi đang tích cực tuyển dụng. Các công cụ tìm kiếm việc làm được gợi ý đi kèm bao gồm nthesis.ai, dheerajck.github.io và hnjobs.emilburzo.com.
+  - Trong chủ đề **"Who is hiring?"**, chỉ những thành viên trực tiếp thuộc công ty tuyển dụng mới được phép đăng tin (cấm các công ty săn đầu người hoặc các trang trung gian việc làm). Các bài đăng phải nêu rõ địa điểm, ghi rõ nhãn REMOTE (cho phép làm việc từ xa), REMOTE (US) (nếu giới hạn quốc gia) hoặc ONSITE (làm việc tại văn phòng) và chỉ đăng khi đang tích cực tuyển dụng. Các công cụ tìm kiếm [[Radar — AI và việc làm — lập trình viên, freelancer, tổ chức|việc làm]] được gợi ý đi kèm bao gồm nthesis.ai, dheerajck.github.io và hnjobs.emilburzo.com.
   - Trong chủ đề **"Who wants to be hired?"**, các cá nhân đang tìm kiếm cơ hội việc làm tự chia sẻ thông tin cá nhân theo định dạng chuẩn: Địa điểm, Khả năng làm từ xa, Khả năng chuyển vùng, Các công nghệ thành thạo, CV/Résumé và Email liên hệ.
 
 ## Nguồn (2)

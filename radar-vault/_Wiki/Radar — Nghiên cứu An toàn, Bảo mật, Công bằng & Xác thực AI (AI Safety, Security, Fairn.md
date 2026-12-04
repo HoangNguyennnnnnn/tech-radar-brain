@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Nghiên cứu An toàn
 - Công bằng
@@ -12,6 +11,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-11-21'
 ---
 
@@ -21,7 +21,7 @@ updated: '2026-11-21'
 
 ## Điểm chính
 
-- Đề xuất "USAD" (Uncertainty-aware Statistical Adversarial Detection), phương pháp phát hiện tấn công đối nghịch dựa trên thống kê nhận biết độ bất định.
+- Đề xuất "USAD" (Uncertainty-aware Statistical Adversarial Detection), phương pháp phát hiện tấn công đối nghịch dựa trên thống kê nhận biết độ [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]].
 - Giới thiệu "A3" (Activation Amplification and Attenuation), mô hình plug-in gọn nhẹ giúp tăng cường độ bền bỉ đối nghịch của mạng thần kinh.
 - Ra mắt "TruEye", mô hình đầu tiên phát hiện và định vị chi tiết các đối tượng người do AI tạo ra trong ảnh với tốc độ nhanh hơn 100 lần so với các phương pháp dựa trên LLM.
 - Giới thiệu benchmark "NormAct" đánh giá khả năng tuân thủ các chuẩn mực xã hội ẩn (hidden social norms) của các mô hình ngôn ngữ lớn đa phương thức (MLLMs).

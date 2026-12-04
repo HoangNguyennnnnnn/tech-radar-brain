@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - CLI
 - Terminal
@@ -16,6 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-07'
 ---
 
@@ -28,7 +28,7 @@ updated: '2026-10-07'
 - Kaku là một terminal macOS tốc độ cao dựa trên WezTerm, được cấu hình sẵn tối ưu cho các tác vụ lập trình cùng AI.
 - Submarine là client SSH & SFTP hiện đại viết bằng Rust và Tauri, hỗ trợ quản lý máy chủ, chuyển tiếp cổng và đồng bộ hóa mã hóa đầu-cuối.
 - Data Formulator của Microsoft cung cấp không gian làm việc trực quan kết hợp AI để phân tích và vẽ biểu đồ dữ liệu thông qua các luồng (Data Threads).
-- Các tài liệu học tập chất lượng cao như "[[Radar — Tài liệu học tập và Cơ sở hạ tầng nguồn mở|Kubernetes The Hard Way]]", "[[Radar — Tài liệu học tập, Nghiên cứu & Phát triển bản thân|Coursebook]]" (lập trình hệ thống của UIUC) và kho lưu trữ "Free Programming Books" được cung cấp hoàn toàn miễn phí.
+- Các tài liệu [[Radar — Học tập, lưu trữ web và cộng đồng trên Show HN|học tập]] chất lượng cao như "[[Radar — Tài liệu học tập và Cơ sở hạ tầng nguồn mở|Kubernetes The Hard Way]]", "[[Radar — Tài liệu học tập, Nghiên cứu & Phát triển bản thân|Coursebook]]" (lập trình hệ thống của UIUC) và kho lưu trữ "Free Programming Books" được cung cấp hoàn toàn miễn phí.
 - Firebase SDK cho Apple thông báo sẽ ngừng xuất bản lên CocoaPods sau tháng 10/2026, đồng thời ra mắt adapter thử nghiệm cho [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] Foundation Models.
 
 ## Chi tiết

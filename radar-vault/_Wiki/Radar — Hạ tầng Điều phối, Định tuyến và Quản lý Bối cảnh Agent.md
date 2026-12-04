@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - CrewAI
 - HarnessRouter
@@ -12,9 +6,15 @@ aliases:
 - pi-subagents
 - dsh-context
 - DS Harness Remote
-updated: '2026-11-25'
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-11-25'
 ---
 
 # Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent
@@ -24,7 +24,7 @@ source_count: 6
 ## Điểm chính
 
 - CrewAI tiếp tục mở rộng khung điều phối đa Agent với hai trụ cột Crew (tự trị) và Flow (điều khiển theo sự kiện).
-- HarnessRouter ra mắt chuẩn mở Unified Harness Protocol (UHP) giúp kết nối và chuyển đổi giữa 30 nền tảng Agent harness khác nhau qua một API duy nhất.
+- HarnessRouter ra mắt chuẩn mở Unified [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|Harness]] Protocol (UHP) giúp kết nối và chuyển đổi giữa 30 nền tảng Agent harness khác nhau qua một API duy nhất.
 - herdr và pi-subagents cải thiện trải nghiệm chạy Agent bất đồng bộ, ủy quyền Agent con và duy trì phiên làm việc terminal nền.
 - Các công cụ như dsh-context và DS Harness Remote giúp trực quan hóa bối cảnh context window và điều khiển Agent từ xa.
 

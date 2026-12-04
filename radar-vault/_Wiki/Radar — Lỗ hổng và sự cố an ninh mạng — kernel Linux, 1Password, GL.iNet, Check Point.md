@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["lỗ hổng", "kernel Linux", "1Password", "rò rỉ dữ liệu", "CVE"]
-updated: 2026-12-03
-status: draft
+aliases:
+- lỗ hổng
+- kernel Linux
+- 1Password
+- rò rỉ dữ liệu
+- CVE
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point
@@ -14,7 +23,7 @@ source_count: 8
 ## Vấn đề
 
 - Lỗ hổng kernel Linux nghiêm trọng: nfs2root cho phép ai với tới cổng NFS 2049 ghi vào bộ nhớ kernel trước xác thực, tồn tại từ 2014 (CVE-2026-99362, CVSS 9.8) [[2026-11-26_radar_Nfs2root_A_12-year-old_pre-aut|nguồn]]; usb2shell chiếm root chỉ bằng cắm thiết bị USB [[2026-12-01_radar_Usb2shell_Root_on_Linux_from_a|nguồn]]. · 🗓 2026-12-03
-- Tấn công chuỗi cung ứng qua tài khoản nhân viên: kẻ tấn công chiếm GitHub công ty của một nhân viên 1Password, đẩy mã độc vào backend và tải dữ liệu quản trị liên quan khách hàng [[2026-11-26_radar_1Password_Security_Incident|nguồn]]. · 🗓 2026-12-03
+- Tấn công chuỗi cung ứng qua tài khoản nhân viên: kẻ tấn công chiếm GitHub công ty của một nhân viên 1Password, đẩy [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]] vào backend và tải dữ liệu quản trị liên quan khách hàng [[2026-11-26_radar_1Password_Security_Incident|nguồn]]. · 🗓 2026-12-03
 - Thiết bị và dịch vụ đang bị khai thác: dịch vụ quản lý từ xa của GL.iNet bị khai thác để vào router, KVM của khách [[2026-11-23_radar_GLiNet_Security_Notice_2026-11|nguồn]]; chiến dịch xâm nhập đang diễn ra nhắm máy chủ quản lý Check Point [[2026-11-25_radar_Active_intrusion_campaign_agai|nguồn]]; gần 2 tỷ thông tin đăng nhập lộ trong CSDL công khai [[2026-11-30_radar_Nearly_2B_credentials_exposed_|nguồn]]. · 🗓 2026-12-03
 
 ## Điểm chính

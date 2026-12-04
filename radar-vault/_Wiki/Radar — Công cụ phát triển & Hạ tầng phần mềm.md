@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - Rust
 - Docker
 - Playwright
 - CMS
 - Database
-updated: '2026-10-26'
-status: draft
 source_count: 14
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-10-26'
 ---
 
 # Công cụ phát triển & Hạ tầng phần mềm
@@ -24,7 +24,7 @@ source_count: 14
 
 - Ưu tiên các giải pháp "Local-first", tự lưu trữ (self-hosted) và bảo mật quyền riêng tư.
 - Ngôn ngữ Rust đang trở thành lựa chọn hàng đầu cho các công cụ hiệu năng cao (HEX, Bend, Redlib, Codync).
-- Xu hướng thay thế các nền tảng truyền thống bằng các giải pháp hiện đại, nhẹ hơn (EmDash thay thế WordPress, Redlib thay thế Reddit).
+- Xu hướng thay thế các nền tảng truyền thống bằng các giải pháp hiện đại, nhẹ hơn (EmDash thay thế [[Radar — Công cụ mã nguồn mở thay thế ứng dụng phổ biến|WordPress]], Redlib thay thế Reddit).
 
 ## Chi tiết
 

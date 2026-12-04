@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Rust
 - SQLx
@@ -15,9 +9,15 @@ aliases:
 - Sniffnet
 - Martin
 - OpenDAL
-updated: '2026-10-10'
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-10'
 ---
 
 # Hệ sinh thái lập trình Rust & Công cụ hệ thống
@@ -30,7 +30,7 @@ source_count: 15
 - **SQLx** cung cấp bộ công cụ SQL thuần Rust, hỗ trợ truy vấn bất đồng bộ và kiểm tra lỗi cú pháp ngay trong quá trình biên dịch (compile-time checked).
 - **Gitoxide** và **GitButler** tái định nghĩa trải nghiệm tương tác với Git bằng mã nguồn Rust thuần túy và giao diện tối ưu cho quy trình làm việc của AI.
 - **RustDesk** duy trì vị thế là giải pháp điều khiển máy tính từ xa mã nguồn mở, tự lưu trữ ([[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|self-hosted]]) thay thế cho TeamViewer.
-- Ngôn ngữ lập trình Rust tiếp tục khẳng định vị thế trong việc xây dựng các công cụ hệ thống, mạng và cơ sở dữ liệu hiệu năng cao, an toàn bộ nhớ.
+- [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|Ngôn ngữ lập trình]] Rust tiếp tục khẳng định vị thế trong việc xây dựng các công cụ hệ thống, mạng và cơ sở dữ liệu hiệu năng cao, an toàn bộ nhớ.
 - Các thư viện cốt lõi như `SQLx` (truy vấn SQL [[Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng|bất đồng bộ]] kiểm tra lỗi lúc biên dịch) và `Apache OpenDAL` (lớp truy cập dữ liệu hợp nhất cho mọi loại lưu trữ).
 - Công cụ giám sát mạng trực quan `Sniffnet` và máy chủ bản đồ siêu nhanh `Martin` tối ưu hóa cho lưu lượng truy cập lớn.
 - Các ứng dụng thiết thực như `Ratatui` (thiết kế giao diện dòng lệnh TUI) và `RustDesk` (giải pháp điều khiển máy tính từ xa mã nguồn mở thay thế TeamViewer).

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Công cụ Phát triển & Nền tảng Hệ thống — Chi tiết
@@ -19,7 +23,7 @@ Lĩnh vực phát triển phần mềm tiếp tục chứng kiến sự ra đờ
 - `Velxio` (16) là trình giả lập Arduino và các bo mạch nhúng mã nguồn mở, cho phép viết, biên dịch và chạy code (C++, MicroPython, ESP-IDF, Python) trên hơn 40 bo mạch và 150+ linh kiện điện tử tương tác ngay trong trình duyệt, loại bỏ nhu cầu về phần cứng vật lý.
 **Chất lượng Code và Gỡ lỗi:**
 - `Black` (20) là công cụ định dạng code Python "không khoan nhượng", đảm bảo tính nhất quán trong định dạng code, giúp tiết kiệm thời gian và năng lượng tinh thần cho các vấn đề quan trọng hơn, đồng thời tạo ra các diff nhỏ nhất có thể trong code review.
-- `SQLFluff` (56) là linter và auto-formatter SQL linh hoạt theo dialect, hỗ trợ Jinja templating và dbt. Nó giúp tự động sửa hầu hết các lỗi linting, hỗ trợ nhiều dialect SQL khác nhau như ANSI, BigQuery, Postgres, MySQL.
+- `SQLFluff` (56) là linter và auto-formatter SQL linh hoạt theo dialect, hỗ trợ Jinja templating và dbt. Nó giúp tự động sửa hầu hết các lỗi linting, hỗ trợ nhiều dialect SQL khác nhau như ANSI, BigQuery, [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]], MySQL.
 - `RAD Debugger` (32) của Epic Games là một trình gỡ lỗi đồ họa đa tiến trình, user-mode, native cho Windows x64, đang trong giai đoạn ALPHA. Dự án này có kế hoạch mở rộng sang Linux và hỗ trợ định dạng debug info DWARF.
 **Máy chủ Web:**
 - `Caddy` (50) là máy chủ web HTTP/1-2-3 đa nền tảng, nhanh và mở rộng, nổi bật với tính năng HTTPS tự động theo mặc định. Được viết bằng Go, Caddy có kiến trúc module linh hoạt, dễ cấu hình và chạy được ở mọi nơi mà không cần phụ thuộc bên ngoài.

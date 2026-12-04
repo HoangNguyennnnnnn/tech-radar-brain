@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # AI kiểm tra hạ tầng và thiết bị — vạch kẻ đường, hỏng ổ lăn — Chi tiết
@@ -14,7 +18,7 @@ source_count: 2
 
 2 bài arXiv (3/12) về kiểm tra hạ tầng đường và thiết bị quay bằng AI.
 
-- Đo độ phủ, số lượng và phân bố hạt thuỷ tinh phản quang trên vạch kẻ đường bằng deep learning từ ảnh chụp cận bằng điện thoại, cho cơ quan không có máy đo độ phản quang [[2026-12-03_radar_Deep_Learning-Based_Quantifica|nguồn]]
+- Đo độ phủ, số lượng và phân bố hạt thuỷ tinh phản quang trên [[Radar — AI kiểm tra hạ tầng và thiết bị — vạch kẻ đường, hỏng ổ lăn|vạch kẻ đường]] bằng [[Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education &|deep learning]] từ ảnh chụp cận bằng điện thoại, cho cơ quan không có máy đo độ phản quang [[2026-12-03_radar_Deep_Learning-Based_Quantifica|nguồn]]
 - Chẩn đoán định lượng hỏng ổ lăn, theo dõi hư hại tiến triển liên tục và giải thích được, nhờ lọc giải chập kép và phân đoạn dạng sóng [[2026-12-03_radar_Dual_Deconvolution_Filtering-a|nguồn]]
 
 ## Nguồn (2)

@@ -28,8 +28,8 @@ updated: '2026-09-16'
 ## Điểm chính
 
 - Ứng dụng AI vào việc thu thập, phân tích tài liệu khoa học và quản lý siêu dữ liệu (metadata) doanh nghiệp.
-- `Hyperresearch` biến Claude Code thành agent nghiên cứu chuyên sâu, dẫn đầu bảng xếp hạng DeepResearch-Bench RACE nhờ quy trình 16 bước và xác minh nguồn trích dẫn nghiêm ngặt.
-- `llm-for-zotero` tích hợp LLM trực tiếp vào trình đọc Zotero để trò chuyện với tệp PDF, so sánh tài liệu và ghi chú tự động.
+- `Hyperresearch` biến Claude Code thành [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị|agent nghiên cứu]] chuyên sâu, dẫn đầu bảng xếp hạng DeepResearch-Bench [[Radar — Bộ nhớ dài hạn và quản lý ngữ cảnh cho agent LLM|RACE]] nhờ quy trình 16 bước và xác minh nguồn trích dẫn nghiêm ngặt.
+- `llm-for-zotero` tích hợp LLM trực tiếp vào trình đọc Zotero để trò chuyện với tệp [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]], so sánh tài liệu và ghi chú tự động.
 - `supermemory` đóng vai trò là lớp bộ nhớ dài hạn cho AI, đạt tỷ lệ thu hồi thông tin (Recall@15) 95% và giảm 99.4% ngữ cảnh thừa.
 - `FalkorDB` cung cấp cơ sở dữ liệu đồ thị cực nhanh dựa trên GraphBLAS để tối ưu hóa GraphRAG cho LLM.
 

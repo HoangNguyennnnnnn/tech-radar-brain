@@ -1,10 +1,22 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["Agno", "iFixAi", "Pydantic AI", "VoltAgent", "Cognee", "nao", "Cindy", "Dyad"]
-updated: 2026-12-03
-status: draft
+aliases:
+- Agno
+- iFixAi
+- Pydantic AI
+- VoltAgent
+- Cognee
+- nao
+- Cindy
+- Dyad
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)
@@ -17,7 +29,7 @@ source_count: 8
 - [[Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent|Agno]] cung cấp bộ SDK và runtime AgentOS giúp doanh nghiệp tự xây dựng và vận hành nền tảng [[AI Agent]] riêng trên hạ tầng tự lưu trữ.
 - iFixAi giới thiệu giải pháp kiểm thử độc lập cho [[AI Agent]], đánh giá dựa trên KPI doanh nghiệp và cấu trúc tổ chức trong vòng dưới 120 giây.
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Pydantic AI]] mang đến giải pháp lập trình [[AI Agent]] hướng kiểu (typed) toàn diện cho Python, tích hợp sẵn các công cụ giám sát và đánh giá.
-- VoltAgent (TypeScript) và Cognee (bộ nhớ đồ thị tri thức cục bộ) củng cố hệ sinh thái phát triển agent đa ngôn ngữ.
+- VoltAgent (TypeScript) và Cognee (bộ nhớ đồ thị tri thức cục bộ) củng cố hệ sinh thái phát triển agent [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]].
 - Các framework mới ([[Radar — Nền Tảng AI Doanh Nghiệp & Giao Diện Tương Tác Sinh Tạo|nao]], [[Radar — Môi trường Terminal & Trình điều phối Agent Lập trình|Cindy]], Dyad, Agno) tập trung vào việc xây dựng, triển khai và quản lý các [[AI Agent]] cục bộ (local).
 - Hỗ trợ đa dạng mô hình, công cụ và tích hợp sẵn các giao diện (UI) để người dùng tương tác trực tiếp.
 - Ưu tiên tính riêng tư, bảo mật và khả năng tự lưu trữ (self-hosted) thay vì phụ thuộc vào đám mây.

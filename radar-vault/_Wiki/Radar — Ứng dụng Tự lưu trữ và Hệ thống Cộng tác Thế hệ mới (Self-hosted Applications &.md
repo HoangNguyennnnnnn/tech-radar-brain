@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Self-hosted
 - Dify
@@ -15,6 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-10-27'
 ---
 
@@ -27,8 +27,8 @@ updated: '2026-10-27'
 - Xu hướng tự lưu trữ (self-hosting) các dịch vụ công nghệ và AI giúp cá nhân và doanh nghiệp làm chủ hoàn toàn dữ liệu và hạ tầng.
 - Dify (bài 9) và Windmill (bài 19) cung cấp nền tảng mã nguồn mở mạnh mẽ để xây dựng quy trình công việc (workflows) và ứng dụng AI nội bộ.
 - Buzz (bài 57) là không gian làm việc cộng tác tự lưu trữ dựa trên giao thức Nostr, nơi con người và AI Agent chia sẻ chung phòng làm việc và lịch sử hoạt động.
-- RuView (bài 48) sử dụng tín hiệu sóng WiFi thông thường để theo dõi chuyển động, nhịp thở và nhịp tim xuyên tường mà không cần camera.
-- [[Radar — Nền tảng và Công cụ Tự host (Self-hosted)|Instatic]] (bài 47) là giải pháp thay thế tự lưu trữ cho Webflow/WordPress, tích hợp [[Radar — Công cụ phát triển & Quản lý mã nguồn|CMS]] trực quan chạy trên máy chủ Bun và xuất ra trang tĩnh siêu sạch.
+- RuView (bài 48) sử dụng tín hiệu sóng WiFi thông thường để theo dõi chuyển động, nhịp thở và [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|nhịp tim]] xuyên tường mà không cần camera.
+- [[Radar — Nền tảng và Công cụ Tự host (Self-hosted)|Instatic]] (bài 47) là giải pháp thay thế tự lưu trữ cho Webflow/[[Radar — Công cụ mã nguồn mở thay thế ứng dụng phổ biến|WordPress]], tích hợp [[Radar — Công cụ phát triển & Quản lý mã nguồn|CMS]] trực quan chạy trên máy chủ Bun và xuất ra trang tĩnh siêu sạch.
 
 ## Chi tiết
 

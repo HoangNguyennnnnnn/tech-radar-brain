@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # LLM trong tài chính, đấu giá quảng cáo và thẩm định doanh nghiệp — Chi tiết
@@ -15,7 +19,7 @@ source_count: 8
 7 bài arXiv về dùng LLM và agent trong tài chính, quảng cáo và thẩm định.
 
 - Mô hình suy luận nhỏ (4–14B) mất giá trị ở đâu khi đặt giá thầu quảng cáo: ngân sách, đọc đường cong thắng hay suy luận (dữ liệu đóng phiên eBay)? [[2026-11-28_radar_Budget_Readout_or_Reasoning_Wh|nguồn]]
-- Kiểm toán 1.000 thương hiệu B2B SaaS: LLM nêu được tên thương hiệu chưa chắc phân loại đúng; Gemma 4 12B không truy xuất chỉ gợi ra 510 thương hiệu (51%) từ prompt theo danh mục. [[2026-11-28_radar_Brand_Recall_and_Category_Accu|nguồn]]
+- Kiểm toán 1.000 thương hiệu B2B SaaS: LLM nêu được tên thương hiệu chưa chắc phân loại đúng; [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|Gemma 4]] 12B không truy xuất chỉ gợi ra 510 thương hiệu (51%) từ prompt theo danh mục. [[2026-11-28_radar_Brand_Recall_and_Category_Accu|nguồn]]
 - RL tự giám sát với mục tiêu cắt cho quản lý danh mục đầu tư có nhận biết rủi ro. [[2026-11-27_radar_Self-supervised_Clipped-object|nguồn]]
 - Tách lợi ích của số hoá và kiểm thử tất định khỏi đóng góp thật của agent LLM trong thẩm định mô hình ngân hàng — so với làm tay dễ gán nhầm công cho agent. [[2026-11-24_radar_Separating_Automation_Gains_fr|nguồn]]
 - Kiểm toán thước đo FinReason Cup 2026 Task 3 (dữ liệu XBRL) bằng hệ luật tất định: phần lớn 'lỗi tính toán' bị chấm thực ra không phải lỗi số học. [[2026-11-24_radar_How_Much_of_a_Calculation-Erro|nguồn]]
@@ -25,7 +29,7 @@ source_count: 8
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) về dùng biến do AI tạo trong nghiên cứu doanh nghiệp.
 
-- Khi LLM biến hồ sơ doanh nghiệp, cuộc gọi kết quả kinh doanh và tin tức thành biến hồi quy, dự đoán đúng chưa đủ để suy luận đúng; mô phỏng 567.000 lần so sánh 16 cách hiệu chỉnh bằng nhãn người [[2026-12-03_radar_Valid_Inference_with_AI-Genera|nguồn]]
+- Khi LLM biến hồ sơ doanh nghiệp, cuộc gọi kết quả [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] và tin tức thành biến hồi quy, dự đoán đúng chưa đủ để suy luận đúng; mô phỏng 567.000 lần so sánh 16 cách hiệu chỉnh bằng nhãn người [[2026-12-03_radar_Valid_Inference_with_AI-Genera|nguồn]]
 
 ## Nguồn (8)
 - [[2026-12-03_radar_Valid_Inference_with_AI-Genera|Valid Inference with AI-Generated Covariates in Clustered Business Panels: Informative Validation, Temporal Contamination and Stabilization]] · [link](https://arxiv.org/abs/2612.02996) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

@@ -1,10 +1,24 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["CCF-Deadlines", "reth", "TensorFlow", "Kubernetes", "GitHub Actions", "Free Books", "free-programming-books", "Kubernetes The Hard Way", "UIUC coursebook", "hey"]
-updated: 2026-12-03
-status: draft
+aliases:
+- CCF-Deadlines
+- reth
+- TensorFlow
+- Kubernetes
+- GitHub Actions
+- Free Books
+- free-programming-books
+- Kubernetes The Hard Way
+- UIUC coursebook
+- hey
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Tài liệu học tập và Cơ sở hạ tầng nguồn mở
@@ -17,7 +31,7 @@ source_count: 9
 - CCF-Deadlines hỗ trợ các nhà nghiên cứu theo dõi thời hạn nộp bài (deadlines) của các hội nghị [[Radar — Nghiên cứu tối ưu hóa thuật toán, Đánh giá mô hình và Khoa học máy tính|khoa học máy tính]] trên toàn thế giới.
 - reth (Paradigm) là phiên bản thực thi giao thức [[Radar — Công nghệ Blockchain và Cầu nối phi tập trung|Ethereum]] hiệu năng cao, dạng mô-đun viết bằng Rust.
 - kubernetes-the-hard-way cung cấp tài liệu hướng dẫn từng bước thiết lập cụm Kubernetes thủ công để hiểu sâu kiến trúc hệ thống.
-- up (人生进阶指南) của tác giả [[Radar — Tài liệu học tập, Nghiên cứu & Phát triển bản thân|Han Xiankai]] là tài liệu hướng dẫn học tập suốt đời và cộng tác với AI trong kỷ nguyên mới.
+- up (人生进阶指南) của tác giả [[Radar — Tài liệu học tập, Nghiên cứu & Phát triển bản thân|Han Xiankai]] là tài liệu hướng dẫn [[Radar — Học tập, lưu trữ web và cộng đồng trên Show HN|học tập]] suốt đời và cộng tác với AI trong kỷ nguyên mới.
 - "free-programming-books" là một trong những kho lưu trữ phổ biến nhất trên GitHub, cung cấp danh sách sách lập trình và tài nguyên học tập miễn phí bằng nhiều ngôn ngữ.
 - "人生进阶指南" (up) của tác giả Han Xiankai là tài liệu hướng dẫn học tập trọn đời trong kỷ nguyên AI, kết hợp học tiếng Anh, phát triển dự án và tư duy phản biện.
 - CCF-Deadlines hỗ trợ các nhà nghiên cứu theo dõi thời hạn nộp bài của các hội nghị khoa học máy tính xếp hạng CCF và toàn cầu qua nhiều nền tảng.

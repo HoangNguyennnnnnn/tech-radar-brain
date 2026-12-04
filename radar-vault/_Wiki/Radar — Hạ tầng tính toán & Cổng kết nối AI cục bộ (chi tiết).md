@@ -16,7 +16,7 @@ updated: '2026-08-17'
 
 ## Tổng hợp đầy đủ
 
-- **Tối ưu hóa phần cứng cục bộ**: `Rapid-MLX` là công cụ AI cục bộ nhanh nhất dành cho chip Apple M-series, hỗ trợ prompt cache, phân tách suy luận (reasoning separation) và tương thích hoàn toàn với API của OpenAI/Anthropic. Công cụ này tự động phát hiện dung lượng RAM để đề xuất mô hình phù hợp (ví dụ: Qwen 3.5 4B cho máy 8-23GB RAM). `llmfit` cung cấp giao diện TUI/CLI giúp chấm điểm khả năng tương thích của mô hình với phần cứng hiện tại và cho phép người dùng đóng góp kết quả benchmark thực tế về dự án.
+- **Tối ưu hóa phần cứng cục bộ**: `Rapid-MLX` là công cụ [[Radar — Chạy LLM cục bộ — lượng tử ≤3-bit, MoE trên SSD, llama.cpp cho AMD|AI cục bộ]] nhanh nhất dành cho chip Apple M-series, hỗ trợ prompt cache, phân tách suy luận (reasoning separation) và tương thích hoàn toàn với API của OpenAI/Anthropic. Công cụ này tự động phát hiện dung lượng RAM để đề xuất mô hình phù hợp (ví dụ: Qwen 3.5 4B cho máy 8-23GB RAM). `llmfit` cung cấp giao diện TUI/CLI giúp chấm điểm khả năng tương thích của mô hình với phần cứng hiện tại và cho phép người dùng đóng góp kết quả benchmark thực tế về dự án.
 - **Quản lý tính toán đám mây**: `SkyPilot` hoạt động như một siêu máy tính AI hợp nhất, giúp các đội ngũ quản lý và mở rộng khối lượng công việc AI trên mọi hạ tầng đám mây. Các cập nhật mới bao gồm "GPU Compass" để so sánh giá GPU và "SkyPilot Sandboxes" giúp cô lập việc thực thi mã do AI viết trên Kubernetes.
 - **Cổng kết nối hợp nhất**: `OmniRoute` là cổng AI Gateway miễn phí hỗ trợ hơn 500 mô hình (Kimi, Claude, GPT, DeepSeek...). Dự án tích hợp công nghệ nén RTK giúp tiết kiệm từ 15% đến 95% lượng token tiêu thụ, đồng thời tự động chuyển đổi dự phòng (fallback) khi chạm hạn mức (quota).
 

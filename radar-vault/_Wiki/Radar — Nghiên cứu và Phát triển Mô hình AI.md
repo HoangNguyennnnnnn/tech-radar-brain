@@ -27,7 +27,7 @@ updated: '2026-09-08'
 - **[[Radar — Công cụ AI chuyên dụng & Nghiên cứu khoa học|WeatherNext]] (14)**: Mô hình dự báo thời tiết toàn cầu, tầm trung của Google DeepMind và [[Radar — Mô hình AI tạo sinh & Công nghệ đa phương tiện|Google Research]].
 - **Miles (19)**: Framework reinforcement learning cho post-training mô hình quy mô lớn.
 - **Deepfake/Face Swap (58, 53)**: Các công cụ tạo deepfake và [[Radar — AI và Tạo Nội dung Đa phương tiện|digital human]] thời gian thực.
-- **[[Radar — AI và Tạo Nội dung Đa phương tiện|Image-to-3D]] (43)**: Công cụ tạo mô hình 3D từ ảnh hoặc prompt bằng AI cục bộ.
+- **[[Radar — AI và Tạo Nội dung Đa phương tiện|Image-to-3D]] (43)**: Công cụ tạo mô hình 3D từ ảnh hoặc prompt bằng [[Radar — Chạy LLM cục bộ — lượng tử ≤3-bit, MoE trên SSD, llama.cpp cho AMD|AI cục bộ]].
 
 ## Chi tiết
 

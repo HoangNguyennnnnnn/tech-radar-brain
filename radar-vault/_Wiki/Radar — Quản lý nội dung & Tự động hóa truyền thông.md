@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Media Server
 - Automation
@@ -12,6 +11,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-27'
 ---
 
@@ -23,7 +23,7 @@ updated: '2026-10-27'
 
 - Các công cụ tự quản lý thư viện media (Seerr, Immich) và game (Hydra Launcher) đang phát triển mạnh theo hướng [[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|self-hosted]].
 - Xu hướng tự động hóa quy trình truyền thông: từ crawl dữ liệu (MediaCrawler), xử lý video (OpenReel), đến tự động đăng tải ([[Radar — Trình duyệt Agentic và Tự động hóa tương tác giao diện|Y2A-Auto]]).
-- AI được tích hợp để hỗ trợ biên tập, dịch thuật và kiểm duyệt nội dung tự động.
+- AI được tích hợp để hỗ trợ biên tập, dịch thuật và [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|kiểm duyệt nội dung]] tự động.
 
 ## Chi tiết
 

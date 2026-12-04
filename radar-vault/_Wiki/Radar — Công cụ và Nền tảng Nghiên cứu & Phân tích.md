@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - GIS
 - Wealthfolio
@@ -15,6 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-09'
 ---
 
@@ -29,7 +29,7 @@ updated: '2026-10-09'
 - Wealthfolio hỗ trợ phân tích tài chính cá nhân và đầu tư.
 - [[Radar — Công cụ Phân tích và Giám sát Dữ liệu|Flowsint]] là nền tảng điều tra OSINT dựa trên đồ thị.
 - TradingAgents-Astock là framework đầu tư đa agent cho thị trường chứng khoán Trung Quốc.
-- Hyperresearch biến Claude Code thành agent nghiên cứu sâu, tổng hợp thông tin từ web.
+- Hyperresearch biến Claude Code thành [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị|agent nghiên cứu]] sâu, tổng hợp thông tin từ web.
 
 ## Chi tiết
 

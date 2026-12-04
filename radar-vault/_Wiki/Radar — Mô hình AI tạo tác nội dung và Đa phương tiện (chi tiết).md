@@ -16,7 +16,7 @@ updated: '2026-09-20'
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Mô hình AI tạo tác nội dung và Đa phương tiện|LTX-2]] (Bài 16)**: Mô hình nền tảng tạo video-audio dựa trên DiT (phiên bản LTX-2.5 có kích thước 22B tham số), hỗ trợ tạo âm thanh và hình ảnh đồng bộ với độ trung thực cao.
+- **[[Radar — Mô hình AI tạo tác nội dung và Đa phương tiện|LTX-2]] (Bài 16)**: [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|Mô hình nền]] tảng tạo video-audio dựa trên DiT (phiên bản LTX-2.5 có kích thước 22B tham số), hỗ trợ tạo âm thanh và hình ảnh đồng bộ với độ trung thực cao.
 - **IndexTTS (Bài 13)**: Hệ thống TTS zero-shot (phiên bản 2.5) hỗ trợ 5 ngôn ngữ (Trung, Anh, Nhật, Tây Ban Nha, Ả Rập), cho phép sao chép giọng nói từ một đoạn âm thanh mẫu và kiểm soát chi tiết cảm xúc, tốc độ.
 - **Infographic (Bài 2)**: Khung tạo và kết xuất biểu đồ thông tin khai báo thế hệ mới của AntV, tối ưu hóa cú pháp cho AI sinh luồng (streaming) và xuất định dạng SVG chất lượng cao.
 - **PPT Master (Bài 20)**: Công cụ chuyển đổi tài liệu thành slide PowerPoint gốc (natively editable) có hiệu ứng chuyển cảnh, biểu đồ dữ liệu, được tối ưu hóa bởi mô hình Kimi K3 (3T-class).

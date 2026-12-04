@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - PageIndex
 - Code-Graph-RAG
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-10-25'
 ---
 
@@ -25,7 +25,7 @@ updated: '2026-10-25'
 
 - Xu hướng dịch chuyển từ RAG dựa trên độ tương đồng vector truyền thống sang RAG dựa trên lập luận và đồ thị tri thức (Vectorless/Reasoning-based RAG).
 - PageIndex thay thế cơ sở dữ liệu vector bằng cấu trúc cây lập luận cấp tệp, giúp tăng độ chính xác khi xử lý tài liệu dài và phức tạp.
-- Code-Graph-RAG sử dụng Tree-sitter và Memgraph để xây dựng đồ thị tri thức cho monorepo đa ngôn ngữ, hỗ trợ truy vấn và vá lỗi bằng tiếng Anh.
+- Code-Graph-RAG sử dụng Tree-sitter và Memgraph để xây dựng đồ thị tri thức cho monorepo [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]], hỗ trợ truy vấn và vá lỗi bằng tiếng Anh.
 - Hyper-Extract tự động chuyển đổi văn bản phi cấu trúc thành các tóm tắt tri thức (Knowledge Abstracts) dưới dạng đồ thị hoặc siêu đồ thị (hypergraphs).
 - Các ứng dụng LLM Wiki và OpenKnowledge giúp người dùng tự động xây dựng, liên kết và đồng bộ hóa bách khoa toàn thư cá nhân từ nhiều nguồn tài liệu.
 

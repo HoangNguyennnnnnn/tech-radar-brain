@@ -21,7 +21,7 @@ updated: '2026-07-19'
 
 - Khách hàng doanh nghiệp đang chuyển dịch từ các mô hình AI biên giới (frontier models) khổng lồ sang các mô hình nhỏ, chuyên biệt (domain-specific).
 - Microsoft âm thầm thay thế các mô hình OpenAI bằng dòng mô hình nhỏ MAI tự phát triển cho các tính năng AI trong sản phẩm của mình.
-- Nghiên cứu chưng cất mô hình (distillation) thành công trong việc chuyển giao năng lực lập luận từ mô hình 8B (DeepSeek-R1) sang mô hình dưới 1B (Qwen3-0.6B).
+- Nghiên cứu chưng cất mô hình (distillation) thành công trong việc chuyển giao năng lực lập luận từ mô hình 8B (DeepSeek-R1) sang mô hình dưới 1B ([[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|Qwen3]]-0.6B).
 
 ## Chi tiết
 

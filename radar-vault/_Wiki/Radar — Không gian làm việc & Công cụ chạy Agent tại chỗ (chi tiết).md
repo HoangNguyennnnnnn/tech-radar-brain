@@ -21,8 +21,8 @@ updated: 2026-09-20
 - **Codex-X**: Công cụ quản lý trực quan cho OpenAI Codex (Desktop/CLI). Giúp quản lý prompt, API bên thứ ba, đồng bộ phiên làm việc theo đường dẫn dự án, quản lý trực quan Skills/MCP và theo dõi xu hướng sử dụng token.
 - **WebCodex**: Cho phép các cloud agent như ChatGPT, Claude truy cập trực tiếp vào môi trường phát triển cục bộ của người dùng thông qua Server + Runner và OpenAI Secure Tunnel, giữ mã nguồn an toàn tại máy khách.
 - **Coder**: Nền tảng tự lưu trữ (self-hosted) cho môi trường phát triển đám mây (CDE) định nghĩa bằng Terraform, kết nối qua Wireguard. Coder Agents chạy trực tiếp trong mặt phẳng điều khiển (control plane) của hạ tầng doanh nghiệp, không để lộ khóa API trong không gian làm việc.
-- **OpenBitFun 1.0.0**: Không gian làm việc agent mã nguồn mở viết bằng Rust, cung cấp 4 chế độ Agent Harness (Minimal, Standard...) và khả năng điều khiển từ xa chéo thiết bị.
-- **Freebuff**: Cung cấp 5 sản phẩm AI miễn phí cho lập trình và nghiên cứu (Desktop, CLI, Web, Cloud, Chat) tích hợp sẵn các mô hình như GLM 5.3 Flash, DeepSeek V4.1 Flash, GPT-5.6 Luna.
+- **OpenBitFun 1.0.0**: Không gian làm việc agent mã nguồn mở viết bằng Rust, cung cấp 4 chế độ [[Radar — Harness và công cụ quanh coding agent (Show HN, Hugging Face)|Agent Harness]] (Minimal, Standard...) và khả năng điều khiển từ xa chéo thiết bị.
+- **Freebuff**: Cung cấp 5 sản phẩm AI miễn phí cho lập trình và nghiên cứu (Desktop, CLI, Web, Cloud, Chat) tích hợp sẵn các mô hình như GLM 5.3 Flash, DeepSeek V4.1 Flash, [[Radar — Kiểm toán độc lập cơ chế truy vấn web trên API của các LLM lớn|GPT-5.6]] Luna.
 
 ---
 

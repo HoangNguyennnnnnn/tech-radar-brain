@@ -1,18 +1,19 @@
 ---
-type: concept
-tags:
-- type/concept
-sources:
-- 2026-12-03_DoorDash_DSG_giảm_98_chi_phí_search_grou
-- 2026-12-01_radar_DoorDash_reduced_LLM_search_co
-updated: '2026-12-03'
-status: draft
-source_count: 2
 aliases:
 - Decoupled Search Grounding
 - DSG
 - DoorDash search grounding
-summary: "Kiến trúc tách search grounding khỏi LLM thành gateway MCP dùng chung (provider cắm-rút, cache 2 lớp, telemetry) — giảm >98% chi phí ở DoorDash"
+source_count: 2
+sources:
+- 2026-12-03_DoorDash_DSG_giảm_98_chi_phí_search_grou
+- 2026-12-01_radar_DoorDash_reduced_LLM_search_co
+status: draft
+summary: Kiến trúc tách search grounding khỏi LLM thành gateway MCP dùng chung (provider
+  cắm-rút, cache 2 lớp, telemetry) — giảm >98% chi phí ở DoorDash
+tags:
+- type/concept
+type: concept
+updated: '2026-12-03'
 ---
 
 # DSG (Decoupled Search Grounding) của DoorDash
@@ -20,7 +21,7 @@ summary: "Kiến trúc tách search grounding khỏi LLM thành gateway MCP dùn
 > 🗓 2026-11-30 · Nguồn: [DoorDash Engineering](https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/) · thảo luận trên Hacker News 227 điểm
 
 ## Vấn đề
-Hệ thống hiểu ý định truy vấn (QIU) của DoorDash cần **grounding** — tra catalog và web để hiểu truy vấn mơ hồ (vd "450 north" hoá ra là một nhà máy bia → nhóm Alcohol). Ban đầu dùng **native search** (nhà cung cấp model tự search bên trong lời gọi API), gặp 3 vấn đề:
+Hệ thống hiểu ý định truy vấn (QIU) của [[Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt|DoorDash]] cần **grounding** — tra catalog và web để hiểu truy vấn mơ hồ (vd "450 north" hoá ra là một nhà máy bia → nhóm Alcohol). Ban đầu dùng **native search** (nhà cung cấp model tự search bên trong lời gọi API), gặp 3 vấn đề:
 - **Control**: model và backend search dính chặt.
 - **Reuse**: cùng truy vấn từ nhiều agent đều trả phí search lại từ đầu.
 - **Observability & định dạng**: không thấy chi phí/độ trễ từng truy vấn; bật search hay phá định dạng đầu ra. Trên HotpotQA, Claude Sonnet 4 với native search bỏ qua chỉ thị "chỉ trả đáp án" **78,1%** số lần.

@@ -21,7 +21,7 @@ updated: '2026-07-22'
 - Tái đánh giá phương pháp kết hợp chuyên gia đa phương thức thích ứng dựa trên giải thích SHAP (XGAF) trong nhận diện cảm xúc và thái độ.
 - Khung TMI kết hợp tạo ảnh từ văn bản (T2I) và chỉnh sửa ảnh (I2I) để tổng hợp dữ liệu bổ trợ cho phân đoạn thực thể đuôi dài (long-tailed instance segmentation).
 - Đánh giá các mô hình bảng (tabular models) tiên tiến nhất đóng vai trò làm bộ mã hóa (encoders) trong bài toán đa phương thức ảnh-bảng.
-- StatLUT - khung đa phương thức tạo bảng tra cứu màu 3D (3D LUT) dựa trên các đặc trưng thống kê không phụ thuộc không gian để chuyển đổi phong cách ảnh chân thực.
+- StatLUT - khung đa phương thức tạo bảng tra cứu màu 3D (3D LUT) dựa trên các [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] thống kê không phụ thuộc không gian để chuyển đổi phong cách ảnh chân thực.
 
 ## Chi tiết
 

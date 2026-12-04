@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Căn chỉnh và an toàn mô hình — giám sát, reward hacking, chuẩn mực văn hoá — Chi tiết
@@ -14,19 +18,19 @@ source_count: 15
 
 13 bài arXiv về căn chỉnh, giám sát và đánh giá an toàn mô hình ngôn ngữ.
 
-- Dùng tối ưu prompt để reward hacking trở nên 'đọc được': tăng phần thưởng bằng sửa chỉ dẫn thay vì trọng số, nên cách lách hàm thưởng hiện ra thành chữ. [[2026-12-01_radar_Prompt_Optimization_Makes_Rewa|nguồn]]
+- Dùng [[Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt|tối ưu prompt]] để reward hacking trở nên 'đọc được': tăng phần thưởng bằng sửa chỉ dẫn thay vì trọng số, nên cách lách hàm thưởng hiện ra thành chữ. [[2026-12-01_radar_Prompt_Optimization_Makes_Rewa|nguồn]]
 - Dấu hiệu của 'cỗ máy nói dối': phân tích 5.404 phát ngôn từ 150 ván Ma sói (phiên bản Trung Quốc) do 12 mô hình chơi, so sói thường với dân làng thường. [[2026-11-27_radar_Tells_of_a_Lying_Machine_Analy|nguồn]]
 - NORMCRAFT: sinh chuẩn mực văn hoá theo ngữ cảnh để căn chỉnh LLM — suy ra chuẩn mực xã hội ngầm từ tình huống và bối cảnh văn hoá. [[2026-11-27_radar_NORMCRAFT_Cultural_Norm_Genera|nguồn]]
 - Đánh giá an toàn đa phương thức VLM bằng tiếng Nhật: mở rộng bộ MSTS (Röttger và cộng sự, 2025) sang tiếng Nhật làm ngôn ngữ thứ 12. [[2026-11-27_radar_Multimodal_Safety_Evaluation_o|nguồn]]
-- Kiến trúc 'giám sát được từ thiết kế' cho thời hậu Astra: mô hình tiên phong như GPT-6 Astra suy luận nhiều mà không có chain-of-thought giám sát được, CoT ngày càng khó đọc — đề xuất phân ngăn hệ thống. [[2026-11-27_radar_Monitorable-by-design_architec|nguồn]]
+- Kiến trúc 'giám sát được từ thiết kế' cho thời hậu Astra: mô hình tiên phong như GPT-6 Astra suy luận nhiều mà không có [[Radar — Phương pháp diễn giải AI — influence function, quy kết, nhân quả|chain-of-thought]] giám sát được, CoT ngày càng khó đọc — đề xuất phân ngăn hệ thống. [[2026-11-27_radar_Monitorable-by-design_architec|nguồn]]
 - Đánh giá và khôi phục an toàn cho LLM mã nguồn mở được tinh chỉnh để suy luận (như VibeThinker) — phổ biến rộng nhưng thiếu kiểm soát và guardrail ngoài. [[2026-11-27_radar_Evaluation_and_Restoration_of_|nguồn]]
-- 'Phân xử thầm lặng': LLM xử lý thế nào các chỉ thị persona đồng thẩm quyền nhưng mâu thuẫn khi prompt không cho quy tắc ưu tiên. [[2026-11-24_radar_Silent_Arbitration_How_Large_L|nguồn]]
-- Vượt khỏi heuristic prompt: đánh giá căn chỉnh an toàn trẻ em của LLM ở cả tình huống không gọi tên loại tác hại một cách tường minh. [[2026-11-24_radar_Beyond_Prompt_Heuristics_Asses|nguồn]]
-- Điều một xác suất đã hiệu chỉnh che giấu: post-training ở mức niềm tin cho decision model, phân biệt bất đồng giữa những người tự tin với bất định của người cùng quan điểm. [[2026-11-21_radar_What_a_Calibrated_Probability_|nguồn]]
+- 'Phân xử thầm lặng': LLM xử lý thế nào các chỉ thị [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|persona]] đồng thẩm quyền nhưng mâu thuẫn khi prompt không cho quy tắc ưu tiên. [[2026-11-24_radar_Silent_Arbitration_How_Large_L|nguồn]]
+- Vượt khỏi [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|heuristic]] prompt: đánh giá căn chỉnh an toàn trẻ em của LLM ở cả tình huống không gọi tên loại tác hại một cách tường minh. [[2026-11-24_radar_Beyond_Prompt_Heuristics_Asses|nguồn]]
+- Điều một xác suất đã hiệu chỉnh che giấu: [[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|post-training]] ở mức niềm tin cho decision model, phân biệt bất đồng giữa những người tự tin với [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]] của người cùng quan điểm. [[2026-11-21_radar_What_a_Calibrated_Probability_|nguồn]]
 - Huấn luyện mô hình ngôn ngữ để tự quan sát phục vụ giám sát — reward hacking, lừa dối, xu nịnh khó thấy trong transcript, còn hỏi lại thì không đáng tin vì mô hình không được dạy báo cáo. [[2026-11-21_radar_Training_Language_Models_for_I|nguồn]]
 - Swiss-Knife: khung căn chỉnh đa mục tiêu đặt bên ngoài mô hình, cấu hình lại được ngay lúc giải mã. [[2026-11-21_radar_Swiss-Knife_A_Framework_for_Re|nguồn]]
 - Đánh giá AI an toàn nhìn từ hệ thống: khi agent tự lập lại kế hoạch, thử lại, dùng tool, uỷ thác trong lúc bị đánh giá, năng lực hay hành vi không lường trước có thể xuất hiện mà kiểm soát hiện có không chặn được. [[2026-11-21_radar_Safe_AI_Evaluation_A_Systems_P|nguồn]]
-- Có làm mô hình tin sự thật sai chỉ bằng prompt được không — thay cho fine-tune tài liệu tổng hợp cho từng bộ niềm tin, phục vụ đánh giá căn chỉnh và 'model organism'. [[2026-11-21_radar_Can_you_make_models_believe_fa|nguồn]]
+- Có làm mô hình tin sự thật sai chỉ bằng prompt được không — thay cho [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]] tài liệu tổng hợp cho từng bộ niềm tin, phục vụ đánh giá căn chỉnh và 'model organism'. [[2026-11-21_radar_Can_you_make_models_believe_fa|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 2 bài arXiv (3/12) về căn chỉnh hành vi hội thoại và tối ưu theo ưu tiên.

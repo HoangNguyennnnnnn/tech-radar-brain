@@ -1,10 +1,22 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["linear attention", "Gated DeltaNet", "n-gram embedding", "RoPE", "DeepCrossAttention", "Born attention", "MoE không định tuyến", "biểu diễn đa phương thức"]
-updated: 2026-12-04
-status: draft
+aliases:
+- linear attention
+- Gated DeltaNet
+- n-gram embedding
+- RoPE
+- DeepCrossAttention
+- Born attention
+- MoE không định tuyến
+- biểu diễn đa phương thức
 source_count: 13
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # Kiến trúc mô hình ngôn ngữ — linear attention, bảng n-gram, RoPE, residual
@@ -14,7 +26,7 @@ source_count: 13
 ## Điểm chính
 
 - Google DeepCrossAttention kết hợp đầu ra các lớp trước, chất lượng tương đương mà nhanh hơn tới 3 lần [[2026-11-28_radar_Googles_DeepCrossAttention_ach|nguồn]].
-- Linear attention và bộ nhớ có giới hạn: ổn định Gated DeltaNet-2 [[2026-11-28_radar_Stable_Gated_DeltaNet-2_Unders|nguồn]]; sliding-window bên trong Gated Delta Network [[2026-11-27_radar_One_Token_Many_Lessons_Sliding|nguồn]]; State Space Attention học giữ tập KV giới hạn [[2026-11-27_radar_State_Space_Attention_Learning|nguồn]].
+- [[Radar — Nén mô hình — lượng tử hoá linh hoạt, tỉa expert và embedding|Linear attention]] và bộ nhớ có giới hạn: ổn định Gated DeltaNet-2 [[2026-11-28_radar_Stable_Gated_DeltaNet-2_Unders|nguồn]]; sliding-window bên trong Gated Delta Network [[2026-11-27_radar_One_Token_Many_Lessons_Sliding|nguồn]]; State Space Attention học giữ tập KV giới hạn [[2026-11-27_radar_State_Space_Attention_Learning|nguồn]].
 - Bảng n-gram thay một phần backbone: Chorus đo bảng thay được bao nhiêu tham số [[2026-11-28_radar_Bigger_Model_or_Bigger_Table_H|nguồn]] [[2026-11-21_radar_Chorus_Shared_N-gram_Embedding|nguồn]].
 - Ngữ cảnh dài: RoPE tuần hoàn để ngoại suy độ dài [[2026-11-21_radar_Periodic_and_Harmonic_Periodic|nguồn]].
 - Đánh giá kiến trúc: 64 lần pretrain từ đầu (~100k USD mỗi lần 8B) để xem benchmark có thấy khác biệt kiến trúc (Physics of LM 4.2) [[2026-11-21_radar_Physics_of_Language_Models_Par|nguồn]]; Tasklets — 'unit test' cho lớp trộn chuỗi [[2026-11-24_radar_Tasklets_A_Unit-Test_Benchmark|nguồn]]; liên phân số cho feed-forward [[2026-11-24_radar_Non-Expanding_Gated_Continued_|nguồn]].

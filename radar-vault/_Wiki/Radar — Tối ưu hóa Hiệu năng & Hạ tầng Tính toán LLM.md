@@ -27,7 +27,7 @@ updated: '2026-08-16'
 - SGLang là khung phục vụ hiệu năng cao cho LLM và mô hình đa phương thức, hỗ trợ giải mã suy đoán thế hệ mới (DFlash và Spec V2).
 - TokenSpeed là công cụ suy luận LLM cực nhanh cho các tác vụ agentic, đạt tốc độ 580 TPS trên Qwen3.5-397B-A17B.
 - FlashKDA cung cấp các nhân Kimi Delta Attention hiệu năng cao xây dựng trên CUTLASS cho kiến trúc SM90 trở lên.
-- Microsoft phát hành VibeVoice-ASR-BitNet giúp nén mô hình nhận dạng giọng nói từ 4.62 GB xuống 1.58 GB để chạy thời gian thực trên CPU.
+- Microsoft phát hành VibeVoice-[[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói|ASR]]-BitNet giúp nén mô hình nhận dạng giọng nói từ 4.62 GB xuống 1.58 GB để chạy thời gian thực trên CPU.
 - Burn là thư viện tensor và deep learning thế hệ mới viết bằng Rust, hợp nhất quá trình huấn luyện và suy luận trên cùng một mã nguồn.
 - TensorZero là nền tảng LLMOps mã nguồn mở hợp nhất cổng LLM, khả năng quan sát, đánh giá và tối ưu hóa prompt/mô hình.
 - Dự án ANE chứng minh khả năng huấn luyện mạng thần kinh trực tiếp trên Apple Neural Engine (NPU) thông qua các API riêng tư được dịch ngược.

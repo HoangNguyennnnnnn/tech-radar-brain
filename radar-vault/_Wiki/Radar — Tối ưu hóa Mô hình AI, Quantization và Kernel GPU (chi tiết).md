@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: '2026-12-04'
 ---
 
 # Tối ưu hóa Mô hình AI, Quantization và Kernel GPU — Chi tiết
@@ -19,9 +23,9 @@ Tập trung vào tối ưu hóa chi phí tính toán và tốc độ suy luận 
 ---
 
 **🔄 Bổ sung 2026-12-04:**
-1 bài blog NVIDIA (3/12) về lập trình kernel GPU.
+1 bài blog [[NVIDIA]] (3/12) về lập trình kernel GPU.
 
-- CUDA 13.5: kernel CUDA Tile (viết theo khối dữ liệu thay vì theo luồng) giờ gọi được hàm thư viện SIMT ngay trong cùng kernel [[2026-12-03_radar_Combine_Tile_Code_and_SIMT_Lib|nguồn]]
+- [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA 13.5]]: kernel CUDA Tile (viết theo khối dữ liệu thay vì theo luồng) giờ gọi được hàm thư viện SIMT ngay trong cùng kernel [[2026-12-03_radar_Combine_Tile_Code_and_SIMT_Lib|nguồn]]
 
 ## Nguồn (5)
 - [[2026-12-03_radar_Combine_Tile_Code_and_SIMT_Lib|Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile]] · [link](https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/) · 📅 2026-12-03T18:56:16Z
@@ -29,3 +33,6 @@ Tập trung vào tối ưu hóa chi phí tính toán và tốc độ suy luận 
 - [[2026-10-11_radar_Tencent-HunyuanHy-MT2|Tencent-Hunyuan/Hy-MT2]] · [link](https://github.com/Tencent-Hunyuan/Hy-MT2)
 - [[2026-10-09_radar_xerj-orgxerj|xerj-org/xerj]] · [link](https://github.com/xerj-org/xerj)
 - [[2026-10-08_radar_deepseek-aiDeepGEMM|deepseek-ai/DeepGEMM]] · [link](https://github.com/deepseek-ai/DeepGEMM)
+
+## Liên quan
+- [[Radar — 2. Tối ưu hóa & Hiệu suất mô hình AI]]

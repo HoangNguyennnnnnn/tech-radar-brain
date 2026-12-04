@@ -1,10 +1,24 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["LLM y khoa", "agent lâm sàng", "ảo giác", "FHIR", "đánh giá tác hại", "DoctorGym", "AMSAgent", "CareHarness", "kháng sinh", "số liệu y tế"]
-updated: 2026-12-04
-status: draft
+aliases:
+- LLM y khoa
+- agent lâm sàng
+- ảo giác
+- FHIR
+- đánh giá tác hại
+- DoctorGym
+- AMSAgent
+- CareHarness
+- kháng sinh
+- số liệu y tế
 source_count: 20
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # Agent và LLM y khoa — hỏi đáp, kỹ năng, an toàn và kiểm toán
@@ -20,7 +34,7 @@ source_count: 20
 
 - Rủi ro đã được đo: RAG thích ứng theo độ tin cậy thất bại đúng ở câu quan trọng nhất trong y sinh [[2026-11-27_radar_Confidence-Based_Adaptive_Retr|nguồn]]; tham vấn đa agent tăng đồng thuận nhưng làm đồng thuận kém tin khi dùng để chuyển ca cho bác sĩ [[2026-12-01_radar_Multi-agent_LLM_consultation_i|nguồn]]; mô hình bị thao túng có thể trả lời bình thường — giám sát qua trạng thái nội bộ [[2026-11-21_radar_What_the_model_knows_but_does_|nguồn]].
 - Lập luận khó kiểm toán: agent đạt độ chính xác ngang bác sĩ nhưng lập luận viết ra không luôn phản ánh yếu tố quyết định [[2026-11-21_radar_Auditable_Clinical_Support_wit|nguồn]]; đáp án đúng có thể che cách dùng tool sai [[2026-11-28_radar_EGSE_Evidence-Grounded_Skill_E|nguồn]].
-- Kỹ năng và tool: 'có skill mà dùng không tới' (MedSkill-E²) [[2026-11-28_radar_MedSkill-E2_Evaluating_and_Evo|nguồn]]; mở rộng kinh nghiệm dùng tool y khoa (EATS) [[2026-11-28_radar_EATS_Scaling_Tool-Use_Experien|nguồn]]; agent tự cải thiện qua đồng tiến hoá mô hình–harness [[2026-11-24_radar_MedicalRSI_Medical_Recursive_S|nguồn]].
+- Kỹ năng và tool: 'có skill mà dùng không tới' (MedSkill-E²) [[2026-11-28_radar_MedSkill-E2_Evaluating_and_Evo|nguồn]]; mở rộng kinh nghiệm dùng tool y khoa (EATS) [[2026-11-28_radar_EATS_Scaling_Tool-Use_Experien|nguồn]]; agent tự cải thiện qua đồng [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|tiến hoá]] mô hình–harness [[2026-11-24_radar_MedicalRSI_Medical_Recursive_S|nguồn]].
 - Đánh giá và triển khai: 18.000 tác vụ agent FHIR [[2026-11-27_radar_PatientFlowSynth_Evaluating_FH|nguồn]]; bồi thẩm 5 mô hình chấm 7 chiều tác hại [[2026-11-21_radar_No-Harm-Jury_A_Jury-Based_Mult|nguồn]]; mô hình y khoa nhỏ cho thiết bị biên (MedPsy) [[2026-11-21_radar_MedPsy_State-of-the-Art_Small_|nguồn]]; agent đọc siêu âm tim [[2026-12-01_radar_An_agentic_system_for_automate|nguồn]]; giảm ảo giác theo hướng dẫn tim mạch ESC [[2026-11-28_radar_Mitigating_Hallucinations_in_M|nguồn]].
 - DoctorGym: benchmark lâm sàng chạy được (19.297 ca, 3 giao diện bệnh án điện tử) kiểm tra cả việc chọn xét nghiệm và ghi y lệnh [[2026-12-03_radar_DoctorGym_Beyond_Complete-Char|nguồn]].
 - Agent theo cả quy trình: đọc cấy máu và tư vấn kháng sinh theo 24 bước (AMSAgent) [[2026-12-03_radar_AMSAgent_An_End-to-End_Framewo|nguồn]]; phân tích hồ sơ sức khoẻ theo thời gian (CareHarness) [[2026-12-03_radar_CareHarness_A_Biopsychosocial_|nguồn]].

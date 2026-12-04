@@ -17,7 +17,7 @@ updated: 2026-07-14
 ## Tổng hợp đầy đủ
 
 - **Nghiên cứu ngôn ngữ của Anthropic (Bài 8)**: Các nhà nghiên cứu đã xác định được 4 trục chính giải thích 15% sự khác biệt trong cách Claude phản hồi qua các ngôn ngữ: Kính trọng vs. Thận trọng; Ấm áp vs. Khắt khe; Chi tiết vs. Ngắn gọn; và Thẳng thắn vs. Thực thi. Anthropic làm rõ trong phần chú thích rằng các dự đoán từ ngữ mang tính thống kê của mô hình không phản ánh việc mô hình thực sự hiểu hay tự thân sở hữu các giá trị đó.
-- **Thử thách [[NVIDIA]] Nemotron (Bài 12)**: Cuộc thi đã thu hút hơn 5.000 thành viên tích cực thuộc 4.000 đội trên Kaggle cùng nghiên cứu cách cải thiện độ chính xác suy luận khi chia sẻ chung một mô hình mở, hạ tầng và các ràng buộc đánh giá.
+- **Thử thách [[NVIDIA]] Nemotron (Bài 12)**: Cuộc thi đã thu hút hơn 5.000 thành viên tích cực thuộc 4.000 đội trên Kaggle cùng nghiên cứu cách cải thiện độ chính xác suy luận khi chia sẻ chung một [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người|mô hình mở]], hạ tầng và các ràng buộc đánh giá.
 - **Các bài báo khoa học nổi bật ([[Radar — Các nghiên cứu khoa học nổi bật về AI (arXiv)|arXiv]])**:
     - *GRASP (Bài 44)*: Khung học máy tăng cường (RL) giúp các tác nhân (agents) điều phối linh hoạt các công cụ tìm kiếm ngữ nghĩa, từ khóa và đọc đoạn văn trong suy luận đa bước.
     - *YOLO26 trong nông nghiệp (Bài 45)*: Nghiên cứu đánh giá hiệu năng của kiến trúc YOLO26 (suy luận không cần NMS) trên thiết bị biên (Raspberry Pi 5) để phát hiện cá chết trong nuôi trồng thủy sản.

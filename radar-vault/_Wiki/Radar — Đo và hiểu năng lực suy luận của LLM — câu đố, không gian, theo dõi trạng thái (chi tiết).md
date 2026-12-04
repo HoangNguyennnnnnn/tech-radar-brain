@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 13
+source_count: 15
 ---
 
 # Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái]] · 13 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái]] · 15 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -28,7 +28,15 @@ source_count: 13
 - Học 'đọc' sự kiện để theo dõi trạng thái chính xác với LLM đóng băng: bộ chọn đọc từng chuyển tiếp, thanh ghi số nguyên bên ngoài ghép kết quả. [[2026-11-21_radar_Learning_to_Read_Events_for_Ex|nguồn]]
 - Thăm dò tối giản năng lực 'mô hình hoá nhiệm vụ' của LLM — làm việc mà bước kế tiếp phụ thuộc vào mọi thứ đã xảy ra, như agent chạy dài. [[2026-11-21_radar_A_minimal_probe_of_task_modeli|nguồn]]
 
-## Nguồn (13)
+**🔄 Bổ sung 2026-12-04:**
+2 bài arXiv (3/12) về những chỗ hỏng khó thấy trong suy luận và tính toán của LLM.
+
+- Thu nhỏ bộ từ vựng đầu ra làm chuỗi suy luận (CoT) hỏng trong khi trả lời trực tiếp vẫn ổn; phép thử cắt từ vựng hiện chỉ đo trả lời trực tiếp [[2026-12-03_radar_Chain-of-Thought_Breaks_at_Sma|nguồn]]
+- Thử 180 phép tính với 3 mô hình (4.860 câu trả lời): 32,4–43,9% câu trả lời ghi thừa chữ số so với độ chính xác của số liệu đầu vào dù 1.619/1.620 đáp số đúng; nhắc quy tắc chữ số có nghĩa giảm lỗi ít nhất 32,2 điểm % [[2026-12-03_radar_Too_Many_Digits_A_Test_of_Fals|nguồn]]
+
+## Nguồn (15)
+- [[2026-12-03_radar_Chain-of-Thought_Breaks_at_Sma|Chain-of-Thought Breaks at Small Output Vocabularies While Direct Answers Survive]] · [link](https://arxiv.org/abs/2612.03969) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Too_Many_Digits_A_Test_of_Fals|Too Many Digits? A Test of False Precision in Language-Model Calculations]] · [link](https://arxiv.org/abs/2612.02818) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_Alphabet-Sequence_Analogical_R|Alphabet-Sequence Analogical Reasoning Across Large Language Models]] · [link](https://arxiv.org/abs/2611.35158) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_The_Missing_Root_Geometric_Ima|The Missing Root: Geometric Imagination Without Images in Large Language Models]] · [link](https://arxiv.org/abs/2611.33841) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_Puzzling-Bench_Evaluating_Lang|Puzzling-Bench: Evaluating Language Models on 23,777 Human-Written Puzzles with Community-Verified Answers]] · [link](https://arxiv.org/abs/2611.34331) · 📅 Fri, 27 Nov 2026 00:00:00 -0500

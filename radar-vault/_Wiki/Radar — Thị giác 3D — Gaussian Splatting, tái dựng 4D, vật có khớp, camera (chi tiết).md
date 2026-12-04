@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 12
+source_count: 17
 ---
 
 # Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera]] · 12 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera]] · 17 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -27,7 +27,21 @@ source_count: 12
 - Mô hình stereo sâu có học tiên nghiệm hình dạng không — biên vật thể khi bằng chứng ảnh cục bộ mơ hồ. [[2026-11-21_radar_Do_Deep_Stereo_Models_Learn_Sh|nguồn]]
 - Accord: định vị theo thước đo thật và lập bản đồ dày trực tuyến từ một camera cộng IMU. [[2026-11-21_radar_Accord_Universal_Online_Metric|nguồn]]
 
-## Nguồn (12)
+**🔄 Bổ sung 2026-12-04:**
+5 bài arXiv (3/12) về dựng và sửa cảnh 3D.
+
+- AGPO tối ưu dần theo điểm neo để sửa chi tiết hỏng, lỗi hình học và màu không ổn định giữa các góc nhìn của biểu diễn 3D Gaussian [[2026-12-03_radar_AGPO_Anchor-guided_progressive|nguồn]]
+- ARC3D: agent LLM dựng lại cảnh đường phố ngoài trời từ video nhiều góc và LiDAR thành mô hình 3D đầy đủ (cả phần bị che) và tách được từng vật [[2026-12-03_radar_ARC3D_Agentic_Reconstruction_o|nguồn]]
+- PHT: 3 chỉ số không cần nhãn để chọn cách sinh lỗi giả (cố định, định hình hay thích ứng) khi huấn luyện bộ phát hiện bất thường 3D [[2026-12-03_radar_A_Label-Free_Rule_for_Choosing|nguồn]]
+- ExRaGS: dựng cảnh và mô phỏng cảm biến radar cho xe tự hành bằng Gaussian Splatting, tách hình học cảnh khỏi hiệu ứng tạo ảnh [[2026-12-03_radar_ExRaGS_Explaining_Radar_Observ|nguồn]]
+- GRACE: mô hình dựng 3D một lượt khái quát được cho nhiều loại camera (cả góc rộng) và nhiều môi trường [[2026-12-03_radar_GRACE_Generalizable_Reconstruc|nguồn]]
+
+## Nguồn (17)
+- [[2026-12-03_radar_AGPO_Anchor-guided_progressive|AGPO: Anchor-guided progressive optimization for enhancing 3D Gaussian representations]] · [link](https://arxiv.org/abs/2612.02955) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_ARC3D_Agentic_Reconstruction_o|ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments]] · [link](https://arxiv.org/abs/2612.02599) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_A_Label-Free_Rule_for_Choosing|A Label-Free Rule for Choosing Between Fixed, Shaped, and Adaptive Pseudo-Anomaly Sampling in 3D Anomaly Detection]] · [link](https://arxiv.org/abs/2612.02950) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_ExRaGS_Explaining_Radar_Observ|ExRaGS: Explaining Radar Observations with Gaussian Splatting for Scene Reconstruction and Synthesis]] · [link](https://arxiv.org/abs/2612.02961) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_GRACE_Generalizable_Reconstruc|GRACE: Generalizable Reconstruction Across Cameras and Environments]] · [link](https://arxiv.org/abs/2612.03061) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-27_radar_VersionGS_Compact_and_Motion-R|VersionGS: Compact and Motion-Robust Dynamic Gaussian Splatting via Versioned Gaussians]] · [link](https://arxiv.org/abs/2611.33374) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Synchronizing_Cameras_via_3D_O|Synchronizing Cameras via 3D Object Relationships]] · [link](https://arxiv.org/abs/2611.33387) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Recall4D_Forgetting_Not_Misali|Recall4D: Forgetting, Not Misalignment, Limits Long-Horizon Feed-Forward 4D Reconstruction]] · [link](https://arxiv.org/abs/2611.33655) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

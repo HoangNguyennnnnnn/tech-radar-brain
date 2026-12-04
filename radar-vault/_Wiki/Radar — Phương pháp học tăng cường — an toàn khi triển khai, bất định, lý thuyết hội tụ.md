@@ -1,27 +1,31 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["chứng chỉ rào cản", "RL phân phối", "bandit", "hội tụ"]
-updated: 2026-12-03
+aliases: ["chứng chỉ rào cản", "RL phân phối", "bandit", "hội tụ", "MDP thưởng trung bình", "Q-Map Fusion"]
+updated: 2026-12-04
 status: draft
-source_count: 6
+source_count: 9
 ---
 
 # Phương pháp học tăng cường — an toàn khi triển khai, bất định, lý thuyết hội tụ
 
-> 🔬 Nghiên cứu · 6 nguồn · 🗓 🆕 Mới 2026-12-03
+> 🔬 Nghiên cứu · 9 nguồn · 🗓 🔄 Cập nhật 2026-12-04
 
 ## Điểm chính
 
 - An toàn khi triển khai: sửa cục bộ chứng chỉ rào cản khi xuất hiện chướng ngại mới cho hệ điều khiển bằng mạng nơ-ron [[2026-11-28_radar_Ensuring_Deployment-Time_Safet|nguồn]].
 - Bất định và giải thích: đặc trưng nào ảnh hưởng tới từng nguồn bất định của phần thưởng (EXPOSURE) [[2026-11-28_radar_EXPOSURE_Explaining_Sources_of|nguồn]]; RL phân phối dùng hàm đặc trưng (φTD) [[2026-11-21_radar_phiTD_Distributional_Reinforce|nguồn]].
 - Khám phá và lý thuyết: bandit với phần thưởng là xác suất sống (Kaplan–Meier) [[2026-11-21_radar_Variance-Adaptive_Upper_Confid|nguồn]]; κ-Explorer Bayes ước lượng mô hình MDP [[2026-11-21_radar_Bayesian_kappa-Explorer_for_Mi|nguồn]]; tốc độ hội tụ hầu chắc chắn với nhiễu Markov [[2026-11-21_radar_Almost_Sure_Convergence_Rates_|nguồn]].
+- Học không mô hình gần tối ưu cho MDP thưởng trung bình [[2026-12-03_radar_Optimal_Model-Free_Learning_in|nguồn]]; gộp hàm giá trị học riêng để khôi phục mô hình chuyển trạng thái chung (Q-Map Fusion) [[2026-12-03_radar_Q-Map_Fusion_Recovering_Shared|nguồn]]; học biểu diễn suốt đời trong bandit tuyến tính [[2026-12-03_radar_Efficient_Algorithms_for_Lifel|nguồn]].
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Phương pháp học tăng cường — an toàn khi triển khai, bất định, lý thuyết hội tụ (chi tiết)|Phương pháp học tăng cường — an toàn khi triển khai, bất định, lý thuyết hội tụ — chi tiết]]
 
-## Nguồn (6)
+## Nguồn (9)
+- [[2026-12-03_radar_Optimal_Model-Free_Learning_in|Optimal Model-Free Learning in Average-Reward MDPs via Bellman Sharpness]] · [link](https://arxiv.org/abs/2612.02786) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Q-Map_Fusion_Recovering_Shared|Q-Map Fusion: Recovering Shared World Models from Frozen Value Functions]] · [link](https://arxiv.org/abs/2612.02901) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Efficient_Algorithms_for_Lifel|Efficient Algorithms for Lifelong Representation Learning in Linear Bandits Beyond Task Diversity]] · [link](https://arxiv.org/abs/2612.02637) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_Ensuring_Deployment-Time_Safet|Ensuring Deployment-Time Safety of Neural Network Controlled Systems via Localized Certificate Repair]] · [link](https://arxiv.org/abs/2611.33813) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_EXPOSURE_Explaining_Sources_of|EXPOSURE: Explaining Sources of Uncertainty in Reinforcement Learning]] · [link](https://arxiv.org/abs/2611.34248) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_phiTD_Distributional_Reinforce|{\phi}TD: Distributional Reinforcement Learning using Characteristic Functions]] · [link](https://arxiv.org/abs/2611.25208) · 📅 Fri, 20 Nov 2026 00:00:00 -0500

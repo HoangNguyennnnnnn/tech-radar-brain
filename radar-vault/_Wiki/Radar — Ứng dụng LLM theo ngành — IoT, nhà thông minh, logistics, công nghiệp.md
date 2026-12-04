@@ -1,27 +1,29 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["IoT", "nhà thông minh", "PHM", "logistics", "LLM cục bộ"]
-updated: 2026-12-03
+aliases: ["IoT", "nhà thông minh", "PHM", "logistics", "LLM cục bộ", "ghép việc–người", "tuyển dụng", "mô hình nhỏ"]
+updated: 2026-12-04
 status: draft
-source_count: 9
+source_count: 10
 ---
 
 # Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp
 
-> 🔬 Nghiên cứu · 9 nguồn · 🗓 🆕 Mới 2026-12-03
+> 🔬 Nghiên cứu · 10 nguồn · 🗓 🔄 Cập nhật 2026-12-04
 
 ## Điểm chính
 
 - LLM cục bộ cho dữ liệu cảm biến: giám sát hành vi trong nhà thông minh giữ riêng tư cho người già, người sống một mình [[2026-12-01_radar_Knowledge_Graph-Guided_Tempora|nguồn]]; lớp ngữ nghĩa zero-shot cho dữ liệu IoT [[2026-11-28_radar_Collaborative_Language_Models_|nguồn]].
 - Công nghiệp: giải thích nguyên nhân sai lệch đo đạc dựa trên bộ phát hiện tất định để LLM không bịa nguyên nhân hay số đo [[2026-12-01_radar_Explaining_Process_Instrument_|nguồn]]; agent tự dựng mô hình dự báo sức khoẻ thiết bị (PHM) [[2026-11-21_radar_Moving_Generality_from_Model_t|nguồn]]; hỏi đáp báo cáo khoan giếng tiếng Bồ Đào Nha [[2026-11-24_radar_Rethinking_Full-Weight_LoRA_wi|nguồn]].
 - Dịch vụ: dự báo đơn giao đồ ăn trên đồ thị logistics (GLIDE) [[2026-11-21_radar_GLIDE_Scalable_and_Event-Aware|nguồn]]; agent phân tích dữ liệu thể thao tự tiến hoá [[2026-11-27_radar_Sports_Agent_A_Self-Evolving_S|nguồn]]; dự đoán persona từ log điện thoại một ngày [[2026-11-27_radar_LogToPersona_New_Benchmark_and|nguồn]]; phân khúc khách hàng không nhất thiết cải thiện dự đoán từng người [[2026-12-01_radar_Customer_Segmentation_and_Purc|nguồn]].
+- Hậu huấn luyện đa nhiệm mô hình nhỏ cho ghép việc–người trên nền tảng tuyển dụng, vì LLM lớn tốn kém và chậm [[2026-12-03_radar_Multi-Task_Post-Training_of_Sm|nguồn]].
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp (chi tiết)|Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp — chi tiết]]
 
-## Nguồn (9)
+## Nguồn (10)
+- [[2026-12-03_radar_Multi-Task_Post-Training_of_Sm|Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning]] · [link](https://arxiv.org/abs/2612.04106) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_Knowledge_Graph-Guided_Tempora|Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes]] · [link](https://arxiv.org/abs/2611.35363) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_Explaining_Process_Instrument_|Explaining Process, Instrument and Data-Path Causes in Plain Language: Local Language Models That Use Detector Decisions]] · [link](https://arxiv.org/abs/2611.35247) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_Customer_Segmentation_and_Purc|Customer Segmentation and Purchase Prediction Using Explainable AI]] · [link](https://arxiv.org/abs/2611.35373) · 📅 Tue, 01 Dec 2026 00:00:00 -0500

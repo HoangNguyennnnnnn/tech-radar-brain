@@ -1,15 +1,15 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["xe tự hành", "physical AI", "NVIDIA Cosmos", "Alpamayo 2", "kịch bản nguy hiểm"]
-updated: 2026-12-03
+aliases: ["xe tự hành", "physical AI", "NVIDIA Cosmos", "Alpamayo 2", "kịch bản nguy hiểm", "Alpamayo", "VLA lái xe", "Scenic", "LiDAR", "cảnh tai nạn"]
+updated: 2026-12-04
 status: draft
-source_count: 10
+source_count: 16
 ---
 
 # Xe tự hành và physical AI — dữ liệu tổng hợp, cảnh nguy hiểm, mô hình trên xe
 
-> 🔬 Nghiên cứu · 10 nguồn · 🗓 🆕 Mới 2026-12-03
+> 🔬 Nghiên cứu · 16 nguồn · 🗓 🔄 Cập nhật 2026-12-04
 
 ## Điểm chính
 
@@ -17,12 +17,22 @@ source_count: 10
 - Đưa mô hình lên xe: NVIDIA Alpamayo 2 thu nhỏ mô hình suy luận vừa giới hạn tính toán và độ trễ trên xe [[2026-11-21_radar_Running_AV_Reasoning_Models_Wi|nguồn]]; chạy Cosmos 3 Nano trên thiết bị cục bộ [[2026-11-25_radar_How_to_Run_NVIDIA_Cosmos_3_on_|nguồn]].
 - Kiểm chứng và giải thích: attention không phản ánh tác động nhân quả của đầu vào lên quyết định lái [[2026-11-21_radar_Attention_Is_Not_Relevance_Cha|nguồn]]; chưng cất chính sách RL tự chơi thành bộ điều khiển có ràng buộc (DiffMPC) [[2026-11-21_radar_From_Self-Play_RL_to_Constrain|nguồn]]; khảo sát an ninh của RL cho lái tự động [[2026-11-21_radar_Security_of_Deep_Reinforcement|nguồn]].
 - Nhận thức: dự đoán thực thể dạng BEV [[2026-11-21_radar_BEVPredFormer_Spatio-temporal_|nguồn]]; nhận dạng hành động của xe từ video lái [[2026-11-27_radar_Fine-Grained_Ego-Vehicle_Actio|nguồn]].
+- Cảnh nguy hiểm: suy luận ngược từ tai nạn thật để học lái phòng thủ [[2026-12-03_radar_Abductive_Real-Crash_Elicitati|nguồn]]; agent sinh kịch bản thử nghiệm bằng ngôn ngữ Scenic (Loop2Scenic) [[2026-12-03_radar_Loop2Scenic_A_Self-Refining_Ag|nguồn]].
+- VLA lái xe mã nguồn mở mắc lỗi có hệ thống ở cảnh khó; tự chưng cất với thông tin đặc quyền để sửa [[2026-12-03_radar_Learning_from_Failures_via_Pri|nguồn]].
+- Nhận thức và bản sao số: phát hiện lề, vạch, mặt đường từ một lần quét LiDAR [[2026-12-03_radar_CuLaG-Net_An_Ultra_Fast_Physic|nguồn]]; dựng cảnh lái 4D tự giám sát [[2026-12-03_radar_Towards_Self-Supervised_Genera|nguồn]].
+- NVIDIA mở rộng Alpamayo sang robot hình người, xe công nghiệp và robot di động tự hành [[2026-12-03_radar_Enable_Reasoning-Based_Robotic|nguồn]].
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Xe tự hành và physical AI — dữ liệu tổng hợp, cảnh nguy hiểm, mô hình trên xe (chi tiết)|Xe tự hành và physical AI — dữ liệu tổng hợp, cảnh nguy hiểm, mô hình trên xe — chi tiết]]
 
-## Nguồn (10)
+## Nguồn (16)
+- [[2026-12-03_radar_Abductive_Real-Crash_Elicitati|Abductive Real-Crash Elicitation for Egocentric Safe Planning]] · [link](https://arxiv.org/abs/2612.03231) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Learning_from_Failures_via_Pri|Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving]] · [link](https://arxiv.org/abs/2612.02720) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Loop2Scenic_A_Self-Refining_Ag|Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation]] · [link](https://arxiv.org/abs/2612.02878) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_CuLaG-Net_An_Ultra_Fast_Physic|CuLaG-Net: An Ultra Fast, Physically Grounded Network for Joint Curb, Lane, and Ground Detection from LiDAR]] · [link](https://arxiv.org/abs/2612.02816) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Towards_Self-Supervised_Genera|Towards Self-Supervised, Generalizable and Decomposable 4D Driving Scene Reconstruction]] · [link](https://arxiv.org/abs/2612.02742) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Enable_Reasoning-Based_Robotic|Enable Reasoning-Based Robotic Navigation with NVIDIA Alpamayo]] · [link](https://developer.nvidia.com/blog/enable-reasoning-based-robotic-navigation-with-nvidia-alpamayo/) · 📅 2026-12-03T16:07:19Z
 - [[2026-11-27_radar_Fine-Grained_Ego-Vehicle_Actio|Fine-Grained Ego-Vehicle Action Recognition from Driving Video]] · [link](https://arxiv.org/abs/2611.33654) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_CriticalScenes_Scalable_Photor|CriticalScenes: Scalable Photorealistic Critical-Scenario Generation for Closed-Loop Driving Adaptation]] · [link](https://arxiv.org/abs/2611.33255) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_A_Generative_AI_Agent_to_Emula|A Generative AI Agent to Emulate Interactive Human-driven Vehicles for Automated Driving Testing in Urban Areas]] · [link](https://arxiv.org/abs/2611.31797) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

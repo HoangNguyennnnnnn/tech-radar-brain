@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 6
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-10-04'
-status: draft
-source_count: 6
 ---
 
 # Tài liệu học tập và Công cụ quản lý tri thức mã nguồn mở — Chi tiết

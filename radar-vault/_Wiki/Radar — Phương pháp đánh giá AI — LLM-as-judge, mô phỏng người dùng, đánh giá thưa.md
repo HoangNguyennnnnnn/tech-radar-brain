@@ -1,15 +1,20 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["LLM-as-judge", "mô phỏng người dùng", "đánh giá agentic", "bất định", "AutoFA"]
-updated: 2026-12-03
+tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
+aliases: ["LLM-as-judge", "mô phỏng người dùng", "đánh giá agentic", "bất định", "AutoFA", "CrossExam", "giám khảo đa phương thức", "độ hợp lệ benchmark", "VideoQA", "look-ahead bias"]
+updated: 2026-12-04
 status: draft
-source_count: 10
+source_count: 17
 ---
 
 # Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa
 
-> 🔬 Nghiên cứu · 10 nguồn · 🗓 🆕 Mới 2026-12-03
+> ⚠️ Vấn đề · 17 nguồn · 🗓 🔄 Cập nhật 2026-12-04
+
+## Vấn đề
+
+- Giám khảo LLM đa phương thức chấm sai 37–84% bộ thử CrossExam: có thấy bằng chứng trong ảnh nhưng thiên vị câu trả lời lấn át, trong khi các giám khảo này đang cấp điểm thưởng khi huấn luyện [[2026-12-03_radar_Seen_but_Overruled_Why_Multimo|nguồn]]. · 🗓 2026-12-04
+- Benchmark có thể đo sai thứ cần đo: chấm toán olympic theo đáp số tính điểm cả lời giải sai [[2026-12-03_radar_Answer-Only_Accuracy_Measures_|nguồn]]; benchmark hỏi đáp video có câu gán đáp án sai, nhiều đáp án đúng hoặc không có đáp án đúng [[2026-12-03_radar_Auditing_VideoQA_Benchmarks|nguồn]]; thứ giám khảo được xem làm đổi đại lượng nó đo [[2026-12-03_radar_What_the_Judge_Sees_Decides_Wh|nguồn]]. · 🗓 2026-12-04
 
 ## Điểm chính
 
@@ -17,12 +22,23 @@ source_count: 10
 - Mô phỏng người dùng để đánh giá trợ lý: bộ mô phỏng hay trôi mục tiêu khiến lỗi bị quy sai [[2026-11-28_radar_Reliable_User_Simulation_in_Co|nguồn]]; mô phỏng hành vi dài hạn (E2SIM) [[2026-11-27_radar_E2SIM_Long-Horizon_Simulation_|nguồn]]; kiến trúc nhận thức (COGENT) [[2026-11-27_radar_COGENT_A_Modular_Cognitive_Arc|nguồn]].
 - Đánh giá khi thiếu dữ liệu: không có đáp án chuẩn (tỉ lệ null) [[2026-11-27_radar_Agent_Evaluation_Without_Groun|nguồn]]; prior Beta từ số liệu công khai, cập nhật từ tối đa 31 kết quả [[2026-11-21_radar_Fast_Bayesian_Methods_for_Unce|nguồn]]; rate–distortion cho tóm tắt phân cấp [[2026-11-21_radar_Rate-distortion_Assessment_for|nguồn]].
 - Thực hành: Hugging Face hướng dẫn xây và duy trì bộ đánh giá agentic [[2026-11-24_radar_How_to_build_and_maintain_an_a|nguồn]]; NVIDIA AutoFA hướng tới cải thiện mô hình có mục tiêu [[2026-12-01_radar_AutoFA_Towards_Targeted_AI_Imp|nguồn]].
+- CrossExam (5.713 bộ): 11 giám khảo mở và 4 đóng chấm sai 37–84%; đọc trạng thái nội bộ của giám khảo rồi gộp vào điểm cải thiện cả 6 giám khảo thử 5,5–29,1 điểm [[2026-12-03_radar_Seen_but_Overruled_Why_Multimo|nguồn]].
+- Đo lại độ hợp lệ của thước đo: lọc bài toán olympic đoán được đáp số [[2026-12-03_radar_Answer-Only_Accuracy_Measures_|nguồn]], kiểm tra benchmark VideoQA theo phương châm hội thoại của Grice [[2026-12-03_radar_Auditing_VideoQA_Benchmarks|nguồn]], 19.269 câu hỏi tài chính kiểm chứng được để xem giám khảo thật sự đo gì [[2026-12-03_radar_What_the_Judge_Sees_Decides_Wh|nguồn]].
+- Giám khảo LLM thay nhãn chuẩn: xếp hạng hệ thống phân cụm văn bản không cần nhãn (AutoRankCS) [[2026-12-03_radar_AutoRankCS_Automatic_Ranking_o|nguồn]].
+- Chênh lệch giữa phương pháp có thể nằm trong dao động giữa các lần huấn luyện: nghiên cứu có kiểm soát trên 5 benchmark phát hiện vật thể hồng ngoại nhiệt [[2026-12-03_radar_What_Limits_Thermal_Infrared_O|nguồn]]; thiên lệch nhìn trước khi đánh giá trên dữ liệu trước mốc kiến thức được kiểm tra lại với mô hình hiện đại [[2026-12-03_radar_Scaling_Past_Memorization|nguồn]].
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa (chi tiết)|Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa — chi tiết]]
 
-## Nguồn (10)
+## Nguồn (17)
+- [[2026-12-03_radar_Seen_but_Overruled_Why_Multimo|Seen but Overruled: Why Multimodal LLM Judges Miss Visual Errors and What Repairs Them]] · [link](https://arxiv.org/abs/2612.03224) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_What_the_Judge_Sees_Decides_Wh|What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA]] · [link](https://arxiv.org/abs/2612.04322) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Answer-Only_Accuracy_Measures_|Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation]] · [link](https://arxiv.org/abs/2612.02543) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Auditing_VideoQA_Benchmarks|Auditing VideoQA Benchmarks]] · [link](https://arxiv.org/abs/2612.02628) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_AutoRankCS_Automatic_Ranking_o|AutoRankCS: Automatic Ranking of Clustering Systems through LLM Judges]] · [link](https://arxiv.org/abs/2612.04124) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Scaling_Past_Memorization|Scaling Past Memorization]] · [link](https://arxiv.org/abs/2612.03106) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_What_Limits_Thermal_Infrared_O|What Limits Thermal Infrared Object Detection? A Controlled Study across Five Benchmarks]] · [link](https://arxiv.org/abs/2612.03070) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_Reliable_User_Simulation_in_Co|Reliable User Simulation in Complex Multi-Step Workflows]] · [link](https://arxiv.org/abs/2611.34044) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_E2SIM_Long-Horizon_Simulation_|E2SIM: Long-Horizon Simulation of Everyday Human Behavior with Evolving States]] · [link](https://arxiv.org/abs/2611.31641) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_COGENT_A_Modular_Cognitive_Arc|COGENT: A Modular Cognitive Architecture for Agentic User Simulation]] · [link](https://arxiv.org/abs/2611.31559) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

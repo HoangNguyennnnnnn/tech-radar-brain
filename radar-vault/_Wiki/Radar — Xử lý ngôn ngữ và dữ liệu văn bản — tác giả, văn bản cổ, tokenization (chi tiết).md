@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 10
+source_count: 14
 ---
 
 # Xử lý ngôn ngữ và dữ liệu văn bản — tác giả, văn bản cổ, tokenization — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Xử lý ngôn ngữ và dữ liệu văn bản — tác giả, văn bản cổ, tokenization]] · 10 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Xử lý ngôn ngữ và dữ liệu văn bản — tác giả, văn bản cổ, tokenization]] · 14 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -25,7 +25,19 @@ source_count: 10
 - Từ phiên âm tới phân tích ngữ liệu ngữ nghĩa: học biểu diễn câu không giám sát cho văn bản ngôn ngữ cổ (nhiều nhiễu từ nhận dạng chữ tự động). [[2026-11-21_radar_From_transcription_to_semantic|nguồn]]
 - Merge có tạo thành đại số Hopf không? Xét tiền đề trong tuyên bố của Marcolli, Chomsky, Berwick (2025) rằng ngôn ngữ và vật lý tuân cùng cấu trúc đại số. [[2026-11-21_radar_Does_Merge_Form_a_Hopf_Algebra|nguồn]]
 
-## Nguồn (10)
+**🔄 Bổ sung 2026-12-04:**
+4 bài arXiv (3/12) về tokenization, phân tích văn bản và ngôn ngữ học.
+
+- Ancoda: tokenizer chữ Devanagari giữ nguyên đơn vị chữ cái, dùng ít token nhất ở cả 4 cỡ từ vựng; bài kiểm tra ở cấp mô hình xem ít token có đồng nghĩa chất lượng tốt hơn không [[2026-12-03_radar_Fewer_Tokens_Are_Not_Enough_A_|nguồn]]
+- Coh-Metrix cho tiếng Đức: xây dựng, kiểm định bộ chỉ số phân tích văn bản nhiều tầng và so sánh xuyên ngôn ngữ [[2026-12-03_radar_Coh-Metrix_for_German_Developm|nguồn]]
+- Mô hình hoá tương tác giữa các nghĩa của một từ theo thời gian (đa nghĩa lịch đại) bằng phương trình replicator [[2026-12-03_radar_This_Is_Not_a_Competition_Mode|nguồn]]
+- MoRe: sinh đường quét mắt khi đọc cho từng nhóm người đọc khác nhau, vì dữ liệu theo dõi mắt hiếm [[2026-12-03_radar_Mixture-of-Readers_MoRe_Enabli|nguồn]]
+
+## Nguồn (14)
+- [[2026-12-03_radar_Fewer_Tokens_Are_Not_Enough_A_|Fewer Tokens Are Not Enough: A Devanagari Tokenizer with Protected Letter Units, Tested at the Model Level]] · [link](https://arxiv.org/abs/2612.03368) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Coh-Metrix_for_German_Developm|Coh-Metrix for German: Development, Validation, and Cross-Linguistic Evaluation of a Multilevel Text Analysis Resource]] · [link](https://arxiv.org/abs/2612.02824) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_This_Is_Not_a_Competition_Mode|This Is Not a Competition: Modeling Interactions Between Word Senses in a Diachronic Polysemy Dataset Using Replicator Dynamics]] · [link](https://arxiv.org/abs/2612.04264) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Mixture-of-Readers_MoRe_Enabli|Mixture-of-Readers (MoRe): Enabling Scanpath Generation for Different Reader Groups]] · [link](https://arxiv.org/abs/2612.03499) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_How_resampling_method_can_help|How resampling method can help us: Improving the Delta model]] · [link](https://arxiv.org/abs/2611.34137) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Verifiable_but_Not_Predictable|Verifiable but Not Predictable: What Sentence Embeddings Know About Propositional Decomposition]] · [link](https://arxiv.org/abs/2611.33668) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_The_Bundesrat_corpus_A_dataset|The Bundesrat corpus: A dataset of political discourse in the German Federal Council]] · [link](https://arxiv.org/abs/2611.33173) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

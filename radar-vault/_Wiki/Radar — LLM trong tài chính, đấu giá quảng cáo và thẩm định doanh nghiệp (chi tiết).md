@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 7
+source_count: 8
 ---
 
 # LLM trong tài chính, đấu giá quảng cáo và thẩm định doanh nghiệp — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — LLM trong tài chính, đấu giá quảng cáo và thẩm định doanh nghiệp]] · 7 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — LLM trong tài chính, đấu giá quảng cáo và thẩm định doanh nghiệp]] · 8 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -22,7 +22,13 @@ source_count: 7
 - Công ty có làm đúng tuyên bố trong hồ sơ IPO? Benchmark Vision Follow-Through và pipeline agentic đối chiếu các tuyên bố hướng tới tương lai với thực tế sau đó. [[2026-11-24_radar_Do_Companies_Deliver_on_Their_|nguồn]]
 - FinVeriQA: agent hỏi đáp nghiên cứu tài chính — định tuyến, truy xuất, dùng tool MCP và kiểm chứng bằng chứng có nguồn gốc; LLM viết phân tích trôi chảy nhưng tính sai tỉ lệ, nhớ giá cũ, gọi nhầm tool mà vẫn tự tin. [[2026-11-21_radar_FinVeriQA_Financial_Research_A|nguồn]]
 
-## Nguồn (7)
+**🔄 Bổ sung 2026-12-04:**
+1 bài arXiv (3/12) về dùng biến do AI tạo trong nghiên cứu doanh nghiệp.
+
+- Khi LLM biến hồ sơ doanh nghiệp, cuộc gọi kết quả kinh doanh và tin tức thành biến hồi quy, dự đoán đúng chưa đủ để suy luận đúng; mô phỏng 567.000 lần so sánh 16 cách hiệu chỉnh bằng nhãn người [[2026-12-03_radar_Valid_Inference_with_AI-Genera|nguồn]]
+
+## Nguồn (8)
+- [[2026-12-03_radar_Valid_Inference_with_AI-Genera|Valid Inference with AI-Generated Covariates in Clustered Business Panels: Informative Validation, Temporal Contamination and Stabilization]] · [link](https://arxiv.org/abs/2612.02996) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_Budget_Readout_or_Reasoning_Wh|Budget, Readout or Reasoning? Where Small Reasoning Models Lose Value in Auction Bidding]] · [link](https://arxiv.org/abs/2611.34068) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_Brand_Recall_and_Category_Accu|Brand Recall and Category Accuracy in Language Models: An Audit of 1,000 B2B SaaS Brands]] · [link](https://arxiv.org/abs/2611.33322) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Self-supervised_Clipped-object|Self-supervised Clipped-objective Reinforcement Leaning Framework for Risk-aware Portfolio Management]] · [link](https://arxiv.org/abs/2611.33652) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

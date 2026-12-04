@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 4
+source_count: 6
 ---
 
 # Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động]] · 4 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động]] · 6 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -19,7 +19,15 @@ source_count: 4
 - GRAFT: tái tổ hợp di truyền có dẫn hướng bằng thực thi để tự động thiết kế kiến trúc agent (phân rã nhiệm vụ, phối hợp mô hình, kiểm chứng). [[2026-11-21_radar_GRAFT_Execution-Guided_Genetic|nguồn]]
 - EVA-RSI: tự cải thiện đệ quy cho bộ đánh giá video về chất lượng theo thời gian — evaluator hiện bỏ sót lỗi chuyển động, khác toán/code là nơi có verifier rõ ràng. [[2026-11-21_radar_EVA-RSI_Recursive_Self-Improve|nguồn]]
 
-## Nguồn (4)
+**🔄 Bổ sung 2026-12-04:**
+2 bài arXiv (3/12) về mô hình và agent tự cải thiện.
+
+- CogArch: nhóm mô hình nhỏ mô phỏng cách người giải bài; fine-tune lặp trên đáp án đúng có thể giỏi bài này nhưng mất khả năng giải bài khác [[2026-12-03_radar_CogArch_An_Empirical_Study_of_|nguồn]]
+- SC2SE: tích kinh nghiệm tự sửa lỗi thành kỹ năng dùng lại để agent tự tiến hoá lúc giải toán [[2026-12-03_radar_From_Self-Correction_to_Self-E|nguồn]]
+
+## Nguồn (6)
+- [[2026-12-03_radar_CogArch_An_Empirical_Study_of_|CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team]] · [link](https://arxiv.org/abs/2612.02741) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_From_Self-Correction_to_Self-E|From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning]] · [link](https://arxiv.org/abs/2612.03069) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_TransHarness_From_Benchmark_Ov|TransHarness: From Benchmark Overfitting to Transferable Harness Evolution]] · [link](https://arxiv.org/abs/2611.33757) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_GUARD_Stabilizing_Recursive_Se|GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance]] · [link](https://arxiv.org/abs/2611.23476) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_GRAFT_Execution-Guided_Genetic|GRAFT: Execution-Guided Genetic Recombination for Agent Design]] · [link](https://arxiv.org/abs/2611.23509) · 📅 Fri, 20 Nov 2026 00:00:00 -0500

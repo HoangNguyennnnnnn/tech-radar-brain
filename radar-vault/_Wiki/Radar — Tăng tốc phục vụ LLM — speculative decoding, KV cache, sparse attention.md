@@ -1,27 +1,35 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["speculative decoding", "KV cache", "sparse attention", "NVFP4", "Trainium"]
-updated: 2026-12-03
+aliases: ["speculative decoding", "KV cache", "sparse attention", "NVFP4", "Trainium", "LinearSpec", "KV cache 4-bit", "MLP Cache"]
+updated: 2026-12-04
 status: draft
-source_count: 11
+source_count: 16
 ---
 
 # Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention
 
-> 🔬 Nghiên cứu · 11 nguồn · 🗓 🆕 Mới 2026-12-03
+> 🔬 Nghiên cứu · 16 nguồn · 🗓 🔄 Cập nhật 2026-12-04
 
 ## Điểm chính
 
 - Speculative decoding: drafter hạng thấp giữ phụ thuộc trong khối (Wavefront) [[2026-11-27_radar_Wavefront_Low-Rank_Drafting_wi|nguồn]]; dùng chung độ thưa của mô hình đích ngữ cảnh dài (DFly2) [[2026-11-28_radar_DFly2_Turbocharging_Long-Conte|nguồn]]; đưa đề xuất sao chép vào drafter (CoPyro) [[2026-11-24_radar_CoPyro_Feeding_Copy_Proposals_|nguồn]]; sửa lệch huấn luyện–suy luận của drafter MTP/EAGLE [[2026-11-28_radar_Improving_Tail-Augmented_Specu|nguồn]].
 - KV cache và ngữ cảnh dài: đuổi KV bằng PageRank trên đồ thị attention (PRKV) [[2026-11-21_radar_Global_Importance_Estimation_f|nguồn]]; probe vị trí tương lai từ token đầu tiên (FBQ) [[2026-11-28_radar_Faster_and_Better_Query_FBQ_Le|nguồn]]; đồng thiết kế tổ chức key và truy xuất (LongCat) [[2026-11-24_radar_LongCat_Recall_Sparse_Attentio|nguồn]]; NVIDIA sparse attention cho hàng trăm nghìn token [[2026-11-21_radar_Co-Designing_Sparse_Attention_|nguồn]].
 - Kernel và engine: attention NVFP4 trên RTX Blackwell bằng tái sử dụng thanh ghi [[2026-11-26_radar_How_to_Optimize_NVFP4_Attentio|nguồn]]; TrnRT — engine suy luận mã nguồn mở cho AWS Trainium [[2026-11-21_radar_Show_HN_TrnRT_An_open-source_L|nguồn]]; dùng agent viết parser tool-calling bằng Rust [[2026-11-21_radar_Build_Tool-Calling_Parsers_in_|nguồn]].
+- Speculative decoding ngữ cảnh dài: tỉ lệ chấp nhận tụt chủ yếu vì khoảng cách tới thông tin [[2026-12-03_radar_Far_Not_Just_Long_What_Limits_|nguồn]]; LinearSpec dùng luôn bộ nhớ của VLM lai làm nguồn nháp [[2026-12-03_radar_LinearSpec_Drafting_from_the_T|nguồn]].
+- Lượng tử KV cache 4-bit hỏng ở một số mô hình do kênh lệch cố định ở key; đề xuất lượng tử affine cục bộ [[2026-12-03_radar_Local_Affine_Quantization_for_|nguồn]]; MLP Cache tái dùng tính toán MLP [[2026-12-03_radar_MLP_Cache_A_Post-Hoc_Memory-Co|nguồn]].
+- Đầu dò trạng thái nội bộ chạy cùng máy phục vụ để bắt ảo giác, prompt injection khi đang sinh [[2026-12-03_radar_Multi-Signal_Internal-State_On|nguồn]].
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention (chi tiết)|Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention — chi tiết]]
 
-## Nguồn (11)
+## Nguồn (16)
+- [[2026-12-03_radar_Far_Not_Just_Long_What_Limits_|Far, Not Just Long: What Limits Long-Context Speculative Decoding]] · [link](https://arxiv.org/abs/2612.03576) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_LinearSpec_Drafting_from_the_T|LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models]] · [link](https://arxiv.org/abs/2612.02985) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Local_Affine_Quantization_for_|Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error]] · [link](https://arxiv.org/abs/2612.03029) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_MLP_Cache_A_Post-Hoc_Memory-Co|MLP Cache: A Post-Hoc Memory-Compute Trade-off for Transformer Inference]] · [link](https://arxiv.org/abs/2612.02874) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Multi-Signal_Internal-State_On|Multi-Signal Internal-State Online Quality Monitoring for LLM Serving]] · [link](https://arxiv.org/abs/2612.03021) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_Improving_Tail-Augmented_Specu|Improving Tail-Augmented Speculative Drafting with Hidden State Mixing and Gradient Detach]] · [link](https://arxiv.org/abs/2611.34092) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_Faster_and_Better_Query_FBQ_Le|Faster and Better Query (FBQ): Learning Future-Position Probes from the First Generated Token]] · [link](https://arxiv.org/abs/2611.33679) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_DFly2_Turbocharging_Long-Conte|DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity]] · [link](https://arxiv.org/abs/2611.34776) · 📅 Fri, 27 Nov 2026 00:00:00 -0500

@@ -1,15 +1,15 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["chẩn đoán hình ảnh", "chụp CT", "MRI", "siêu âm", "VLM y khoa"]
-updated: 2026-12-03
+aliases: ["chẩn đoán hình ảnh", "chụp CT", "MRI", "siêu âm", "VLM y khoa", "MRI não", "MR fingerprinting", "X-quang ngực", "VoxLQ"]
+updated: 2026-12-04
 status: draft
-source_count: 11
+source_count: 15
 ---
 
 # AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh
 
-> 🔬 Nghiên cứu · 11 nguồn · 🗓 🆕 Mới 2026-12-03
+> 🔬 Nghiên cứu · 15 nguồn · 🗓 🔄 Cập nhật 2026-12-04
 
 ## Điểm chính
 
@@ -17,12 +17,18 @@ source_count: 11
 - VLM đọc ca thật: 6 VLM đọc 100 ca CT/MRI cấp cứu — đo độ chính xác và cách điều hướng ảnh [[2026-11-21_radar_Diagnostic_Accuracy_and_Naviga|nguồn]]; khám tương tác bệnh tim bẩm sinh (CHD-Bench) [[2026-11-28_radar_CHD-Bench_Diagnosing_Congenita|nguồn]]; nhận diện ảnh chụp mạch vành (CAG-VLM) [[2026-11-21_radar_CAG-VLM_Fine-Tuning_of_a_Large|nguồn]].
 - Tái tạo và đo đạc: CT 4D theo pha thở [[2026-11-27_radar_BreathSplat_Grounding_One_Smoo|nguồn]]; hiệu chuẩn kênh siêu âm [[2026-11-27_radar_CROSS-Calib_Selective_Channel_|nguồn]]; số đo siêu âm cơ lệch vì hình học khung và overfit bảng xếp hạng [[2026-11-27_radar_Frame_geometry_fascicle_extrap|nguồn]].
 - Mô hình nền phân đoạn chuyển từ CT/MRI sang PET [[2026-11-21_radar_How_Well_Do_Segmentation_Found|nguồn]]; mô phỏng khớp thái dương hàm [[2026-11-21_radar_Simulation_of_temporomandibula|nguồn]].
+- MRI não: mô hình thế giới dựa trên vật lý cho vi cấu trúc mô não [[2026-12-03_radar_A_Physics-Grounded_World_Model|nguồn]]; nội suy lần chụp bị thiếu khi theo dõi Alzheimer (VoxLQ) [[2026-12-03_radar_VoxLQ_Longitudinal_Brain_MRI_I|nguồn]].
+- Tăng tốc ước lượng độ bất định trong MR fingerprinting cho ung thư, xạ trị [[2026-12-03_radar_Accelerating_Complex-valued_Un|nguồn]]; phân loại X-quang ngực bình thường/nghi ngờ trên CheXpert [[2026-12-03_radar_Chest_X-ray_Triage_with_Attent|nguồn]].
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh (chi tiết)|AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh — chi tiết]]
 
-## Nguồn (11)
+## Nguồn (15)
+- [[2026-12-03_radar_A_Physics-Grounded_World_Model|A Physics-Grounded World Model of Brain Tissue: Rendering, Inverting and Intervening on Microstructure in MRI]] · [link](https://arxiv.org/abs/2612.02861) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Accelerating_Complex-valued_Un|Accelerating Complex-valued Uncertainty Estimation via Sparsity Exploration and Exploitation]] · [link](https://arxiv.org/abs/2612.02622) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Chest_X-ray_Triage_with_Attent|Chest X-ray Triage with Attention-Augmented DenseNet-121: Separating Ranking Gains from Operating-Point Shifts]] · [link](https://arxiv.org/abs/2612.02748) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_VoxLQ_Longitudinal_Brain_MRI_I|VoxLQ: Longitudinal Brain MRI Interpolation with Actual Follow-Up Intervals and Native 3D Quadratic Deformation]] · [link](https://arxiv.org/abs/2612.02957) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_Can_Its_Own_Misses_Teach_an_ML|Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?]] · [link](https://arxiv.org/abs/2611.33836) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_CHD-Bench_Diagnosing_Congenita|CHD-Bench: Diagnosing Congenital Heart Disease through Interactive Examination]] · [link](https://arxiv.org/abs/2611.33775) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Frame_geometry_fascicle_extrap|Frame geometry, fascicle extrapolation and leaderboard overfitting in muscle ultrasound]] · [link](https://arxiv.org/abs/2611.33539) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

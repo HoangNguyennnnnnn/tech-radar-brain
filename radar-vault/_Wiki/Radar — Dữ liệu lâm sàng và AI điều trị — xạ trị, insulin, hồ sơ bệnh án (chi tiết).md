@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 11
+source_count: 12
 ---
 
 # Dữ liệu lâm sàng và AI điều trị — xạ trị, insulin, hồ sơ bệnh án — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Dữ liệu lâm sàng và AI điều trị — xạ trị, insulin, hồ sơ bệnh án]] · 11 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Dữ liệu lâm sàng và AI điều trị — xạ trị, insulin, hồ sơ bệnh án]] · 12 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -26,7 +26,13 @@ source_count: 11
 - LusoClin: bộ ghi chú lâm sàng tổng hợp tiếng Bồ Đào Nha (châu Âu) cho nghiên cứu truy xuất thông tin y khoa, vì ghi chú thật hiếm khi được công bố. [[2026-11-21_radar_LusoClin_A_Synthetic_Clinical_|nguồn]]
 - LongBEL: liên kết thực thể y sinh (UMLS, SNOMED CT) theo ngữ cảnh dài và nhất quán trong toàn tài liệu thay vì từng đề cập riêng lẻ. [[2026-11-21_radar_LongBEL_Long-Context_and_Docum|nguồn]]
 
-## Nguồn (11)
+**🔄 Bổ sung 2026-12-04:**
+1 bài arXiv (3/12) về dự đoán sớm nhiễm khuẩn huyết ở nơi thiếu thiết bị.
+
+- SEER đoán nhiễm khuẩn huyết trong 30 phút đầu tới cấp cứu chỉ từ sinh hiệu và lý do vào viện (MIMIC-IV-ED, 412.258 lượt): AUROC 0,909 trên tập kiểm tra mù, thử thêm trên MC-MED và eICU [[2026-12-03_radar_Predicting_Sepsis_in_Low-Resou|nguồn]]
+
+## Nguồn (12)
+- [[2026-12-03_radar_Predicting_Sepsis_in_Low-Resou|Predicting Sepsis in Low-Resource Environments: A Deployable, Light Mixture of Experts Model]] · [link](https://arxiv.org/abs/2612.02472) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_RadOncGym_An_Agent-Based_Frame|RadOncGym: An Agent-Based Framework for Radiotherapy Dose-Mimicking Optimization]] · [link](https://arxiv.org/abs/2611.33821) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_InterGenEHR_An_Interactive_Fra|InterGenEHR$^+$: An Interactive Framework for Natural Language-Conditioned Generation of Longitudinal Patient Trajectories]] · [link](https://arxiv.org/abs/2611.33788) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_EPPC-CARE_Staged_Hierarchical_|EPPC-CARE: Staged Hierarchical Annotation of Communication Behaviors in Secure Patient-Provider Messages]] · [link](https://arxiv.org/abs/2611.34539) · 📅 Fri, 27 Nov 2026 00:00:00 -0500

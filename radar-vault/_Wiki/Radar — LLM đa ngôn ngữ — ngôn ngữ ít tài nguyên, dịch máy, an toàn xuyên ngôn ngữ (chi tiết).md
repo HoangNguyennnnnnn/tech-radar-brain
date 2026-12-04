@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 11
+source_count: 15
 ---
 
 # LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ]] · 11 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ]] · 15 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -26,7 +26,19 @@ source_count: 11
 - Căn chỉnh mà không chuyển giao: cách tokenization định hình biểu diễn xuyên ngôn ngữ khi pretraining đa ngôn ngữ — tokenizer thường cấp quá ít từ vựng cho ngôn ngữ ít tài nguyên. [[2026-11-24_radar_Alignment_without_Transfer_Tok|nguồn]]
 - 'Nghĩ đa ngôn ngữ thay vì nghĩ nhiều hơn': khung phân tích và dạy suy luận trộn mã (code-switching) trong mô hình suy luận. [[2026-11-21_radar_Think_Multilingual_Not_Harder_|nguồn]]
 
-## Nguồn (11)
+**🔄 Bổ sung 2026-12-04:**
+4 bài arXiv (3/12) về an toàn, cấu trúc và giá trị của mô hình đa ngôn ngữ.
+
+- Tấn công trộn nhiều ngôn ngữ theo từng token có thể làm mô hình khó nhận ra ý đồ xấu; trên 17 nhóm trộn 4 ngôn ngữ và 3 mô hình (Qwen2.5-7B, Llama-3.1-8B, Aya-Expanse-8B), hướng từ chối lấy từ tiếng Anh hay từ chính câu trộn đều tăng tỉ lệ từ chối 14–35 điểm % [[2026-12-03_radar_What_Gets_Lost_in_the_Mix_Revi|nguồn]]
+- Lặp hoặc bỏ một khối 1–4 lớp liên tiếp (không đổi trọng số) trên 3 mô hình tiếng Ba Lan Bielik 4.5B, 7B, 11B để đo độ dư thừa của các lớp [[2026-12-03_radar_Layer_duplication_and_redundan|nguồn]]
+- VALIGN: nối câu trả lời về giá trị của LLM đa ngôn ngữ với lập trường trong dữ liệu tiền huấn luyện, thử trên 6 checkpoint BLOOM với kho ROOTS [[2026-12-03_radar_VALIGN_A_Corpus-to-Behavior_Fr|nguồn]]
+- VLM nhỏ đọc văn bản trộn hai ngôn ngữ trong ảnh (ảnh chụp tweet Hinglish, ghi chú viết tay) bằng cùng cơ chế với văn bản thuần hay không [[2026-12-03_radar_Where_Language_Lives_Investiga|nguồn]]
+
+## Nguồn (15)
+- [[2026-12-03_radar_What_Gets_Lost_in_the_Mix_Revi|What Gets Lost in the Mix: Revisiting the Universal Refusal Direction under Multilingual Blending]] · [link](https://arxiv.org/abs/2612.02865) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Layer_duplication_and_redundan|Layer duplication and redundancy in Bielik models on Polish benchmarks: 4.5B, 7B and 11B]] · [link](https://arxiv.org/abs/2612.02900) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_VALIGN_A_Corpus-to-Behavior_Fr|VALIGN: A Corpus-to-Behavior Framework for Predicting Multilingual LLM Value Responses]] · [link](https://arxiv.org/abs/2612.03227) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Where_Language_Lives_Investiga|Where Language Lives: Investigating Code-Switching Across Modalities in Small Vision-Language Models]] · [link](https://arxiv.org/abs/2612.03605) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_IRTIQA_Evolving_in_English_Eva|IRTIQA: Evolving in English, Evaluated in Urdu -- Does Agent Self-Evolution Transfer from English to Urdu and Code-Switched Input?]] · [link](https://arxiv.org/abs/2611.34303) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Teaching_a_Multilingual_Transl|Teaching a Multilingual Translation Model Regional Varieties: Castilian and Latin American Spanish, Asturian, Aragonese and Aranese with MADLAD-400-3B-MT]] · [link](https://arxiv.org/abs/2611.33831) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Open-Source_FUTO_Keyboard_Layo|Open-Source FUTO Keyboard Layouts and Predictive Text for a Few Endangered Languages]] · [link](https://arxiv.org/abs/2611.33432) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

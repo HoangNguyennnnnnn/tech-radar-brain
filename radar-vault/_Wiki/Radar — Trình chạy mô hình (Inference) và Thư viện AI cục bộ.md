@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - NobodyWho
 - LangExtract
@@ -12,9 +6,15 @@ aliases:
 - Atomic Chat
 - Tokenizers
 - wx-cli
-updated: '2026-10-04'
-status: draft
 source_count: 8
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-04'
 ---
 
 # Trình chạy mô hình (Inference) và Thư viện AI cục bộ

@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 12
+source_count: 16
 ---
 
 # Nhận dạng thị giác — theo dõi bằng SAM 3, đếm vật, nhận dạng người, video — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Nhận dạng thị giác — theo dõi bằng SAM 3, đếm vật, nhận dạng người, video]] · 12 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Nhận dạng thị giác — theo dõi bằng SAM 3, đếm vật, nhận dạng người, video]] · 16 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -27,7 +27,19 @@ Một tin và 11 bài arXiv về nhận dạng và hiểu hình ảnh, video.
 - Mô hình nền thị giác có thật sự 'nền tảng' cho phân đoạn ảnh kính hiển vi điện tử dị loại không. [[2026-11-21_radar_Are_Vision_Foundation_Models_F|nguồn]]
 - tamserve (Show HN): theo dõi đối tượng thời gian thực trên camera trực tiếp bằng SAM 3 — gõ 'forklift' là tìm và bám; SAM 3 gốc chỉ ~8 fps và hết bộ nhớ với video dài. [[2026-11-21_radar_Show_HN_Open-source_real-time_|nguồn]]
 
-## Nguồn (12)
+**🔄 Bổ sung 2026-12-04:**
+4 bài arXiv (3/12) về phân đoạn và nhận dạng ảnh.
+
+- Đánh giá SAM3 với prompt văn bản để phân đoạn thân tàu, tấm pin, ăng-ten, động cơ đẩy khi kiểm tra tàu vũ trụ trong giới hạn kích thước, khối lượng, điện năng trên tàu [[2026-12-03_radar_Frozen_Vision-Language_Models_|nguồn]]
+- Words to Masks: định vị cấp pixel bằng cách đọc trực tiếp biểu diễn có sẵn của MLLM, không cần bộ phân đoạn chuyên dụng đắt tiền [[2026-12-03_radar_Words_to_Masks_Pixel_Grounding|nguồn]]
+- Biểu diễn sự kiện lấy cấu trúc làm trung tâm cho phân đoạn thực thể trên camera sự kiện mà không cần nhãn mặt nạ [[2026-12-03_radar_Structure-Centric_Event_Repres|nguồn]]
+- TePIC: giải thích bộ phân loại ảnh bằng nguyên mẫu có kèm mô tả văn bản, thay vì ảnh nguyên mẫu không lời [[2026-12-03_radar_TePIC_Text-Driven_Prototypes_f|nguồn]]
+
+## Nguồn (16)
+- [[2026-12-03_radar_Frozen_Vision-Language_Models_|Frozen Vision-Language Models for Low-SWaP Spacecraft Inspection]] · [link](https://arxiv.org/abs/2612.02787) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Words_to_Masks_Pixel_Grounding|Words to Masks: Pixel Grounding by Reading Out Pretrained MLLM Representations]] · [link](https://arxiv.org/abs/2612.02971) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Structure-Centric_Event_Repres|Structure-Centric Event Representation for Event-Mask-Annotation-Free Instance Segmentation]] · [link](https://arxiv.org/abs/2612.03261) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_TePIC_Text-Driven_Prototypes_f|TePIC: Text-Driven Prototypes for Image Classification]] · [link](https://arxiv.org/abs/2612.02791) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-27_radar_Memory_as_the_Backbone_A_Dual-|Memory as the Backbone: A Dual-Store Associative Memory Architecture for Visual Recognition]] · [link](https://arxiv.org/abs/2611.33475) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_LGCount_Layout-Guided_Diffusio|LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting]] · [link](https://arxiv.org/abs/2611.33344) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_EgoCARBS_Egocentric_Video_Meet|EgoCARBS: Egocentric Video Meets Active Acoustics for Kitchen Action Understanding]] · [link](https://arxiv.org/abs/2611.33565) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

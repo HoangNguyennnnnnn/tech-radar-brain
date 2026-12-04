@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 4
+source_count: 5
 ---
 
 # Agent tìm kiếm và deep research — huấn luyện, đánh giá, đa phương thức — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Agent tìm kiếm và deep research — huấn luyện, đánh giá, đa phương thức]] · 4 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Agent tìm kiếm và deep research — huấn luyện, đánh giá, đa phương thức]] · 5 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -19,7 +19,13 @@ source_count: 4
 - DRBench Pro: benchmark lấy tri thức làm trung tâm cho agent deep research chuyên nghiệp — đo báo cáo bao phủ hướng nghiên cứu nào và sâu tới đâu. [[2026-11-28_radar_DRBench_Pro_A_Knowledge-Centri|nguồn]]
 - Gán tín dụng dựa trên bằng chứng cho mô hình ngôn ngữ có tìm kiếm — thưởng theo đáp án cuối chia đều công cho mọi lượt tìm, bất kể lượt nào thật sự giúp. [[2026-11-21_radar_Evidence-Based_Credit_Assignme|nguồn]]
 
-## Nguồn (4)
+**🔄 Bổ sung 2026-12-04:**
+1 bài arXiv (3/12) về mở rộng huấn luyện agent deep research bằng môi trường mô phỏng.
+
+- DR Tulu 2: dựng môi trường mô phỏng để huấn luyện RL dài hạn cho agent deep research thay cho gọi API tìm web thật vừa chậm vừa đắt [[2026-12-03_radar_DR_Tulu_2_Scaling_Simulated_En|nguồn]]
+
+## Nguồn (5)
+- [[2026-12-03_radar_DR_Tulu_2_Scaling_Simulated_En|DR Tulu 2: Scaling Simulated Environments for Deep Research Agents]] · [link](https://arxiv.org/abs/2612.02821) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_VGR-Searcher_Enhancing_Visuall|VGR-Searcher: Enhancing Visually Grounded Reasoning for Multimodal Search Agents]] · [link](https://arxiv.org/abs/2611.35691) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_A_Preregistered_Replication_of|A Preregistered Replication of TreeOPSD on Qwen3-4B]] · [link](https://arxiv.org/abs/2611.35156) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_DRBench_Pro_A_Knowledge-Centri|DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents]] · [link](https://arxiv.org/abs/2611.34852) · 📅 Fri, 27 Nov 2026 00:00:00 -0500

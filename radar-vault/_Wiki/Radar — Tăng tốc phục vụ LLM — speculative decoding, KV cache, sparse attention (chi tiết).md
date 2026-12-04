@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 11
+source_count: 16
 ---
 
 # Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention]] · 11 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention]] · 16 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -26,7 +26,21 @@ Tin và nghiên cứu về tăng tốc suy luận LLM ở tầng serving.
 - NVIDIA hướng dẫn dùng AI agent viết parser tool-calling bằng Rust cho mô hình mới (xử lý tool call bị cắt, tham số dở dang, markup riêng rò vào câu trả lời). [[2026-11-21_radar_Build_Tool-Calling_Parsers_in_|nguồn]]
 - NVIDIA đồng thiết kế sparse attention cho suy luận ngữ cảnh dài (hàng trăm nghìn token) — ở 128K token, attention dày có thể chiếm phần lớn thời gian prefill. [[2026-11-21_radar_Co-Designing_Sparse_Attention_|nguồn]]
 
-## Nguồn (11)
+**🔄 Bổ sung 2026-12-04:**
+5 bài arXiv (3/12) về tăng tốc và giám sát khi phục vụ LLM.
+
+- Speculative decoding trên ngữ cảnh dài: tỉ lệ chấp nhận của mô hình nháp tụt chủ yếu vì khoảng cách tới thông tin cần dùng, không chỉ vì độ dài [[2026-12-03_radar_Far_Not_Just_Long_What_Limits_|nguồn]]
+- LinearSpec: mô hình nháp dùng luôn bộ nhớ của mô hình đích (VLM lai) cho speculative decoding ngữ cảnh dài, khỏi giữ KV cache riêng [[2026-12-03_radar_LinearSpec_Drafting_from_the_T|nguồn]]
+- Lượng tử hoá KV cache 4-bit cục bộ ổn ở mô hình này nhưng hỏng nặng ở mô hình khác; trên 8 mô hình, độ nhạy nằm ở key do các kênh lệch cố định chiếm dải giá trị chung; đề xuất lượng tử affine cục bộ [[2026-12-03_radar_Local_Affine_Quantization_for_|nguồn]]
+- MLP Cache: bộ đệm gắn sau lưu kết quả MLP cục bộ để tái dùng khi đầu vào quay lại vùng cũ, đổi bộ nhớ lấy tính toán khi suy luận transformer [[2026-12-03_radar_MLP_Cache_A_Post-Hoc_Memory-Co|nguồn]]
+- Chạy nhiều đầu dò trạng thái nội bộ cùng lúc trong máy phục vụ LLM để bắt ảo giác, đầu ra không an toàn, prompt injection ngay khi đang sinh, rẻ hơn dùng giám khảo văn bản [[2026-12-03_radar_Multi-Signal_Internal-State_On|nguồn]]
+
+## Nguồn (16)
+- [[2026-12-03_radar_Far_Not_Just_Long_What_Limits_|Far, Not Just Long: What Limits Long-Context Speculative Decoding]] · [link](https://arxiv.org/abs/2612.03576) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_LinearSpec_Drafting_from_the_T|LinearSpec: Drafting from the Target's Memory for Long-Context Speculative Decoding in Hybrid Vision-Language Models]] · [link](https://arxiv.org/abs/2612.02985) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Local_Affine_Quantization_for_|Local Affine Quantization for KV Caches: From Shared Ranges to Prediction Error]] · [link](https://arxiv.org/abs/2612.03029) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_MLP_Cache_A_Post-Hoc_Memory-Co|MLP Cache: A Post-Hoc Memory-Compute Trade-off for Transformer Inference]] · [link](https://arxiv.org/abs/2612.02874) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Multi-Signal_Internal-State_On|Multi-Signal Internal-State Online Quality Monitoring for LLM Serving]] · [link](https://arxiv.org/abs/2612.03021) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_Improving_Tail-Augmented_Specu|Improving Tail-Augmented Speculative Drafting with Hidden State Mixing and Gradient Detach]] · [link](https://arxiv.org/abs/2611.34092) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_Faster_and_Better_Query_FBQ_Le|Faster and Better Query (FBQ): Learning Future-Position Probes from the First Generated Token]] · [link](https://arxiv.org/abs/2611.33679) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_DFly2_Turbocharging_Long-Conte|DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity]] · [link](https://arxiv.org/abs/2611.34776) · 📅 Fri, 27 Nov 2026 00:00:00 -0500

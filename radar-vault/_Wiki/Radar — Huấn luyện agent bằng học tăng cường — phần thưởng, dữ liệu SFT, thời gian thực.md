@@ -1,15 +1,15 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["agentic RL", "reward hacking", "text-to-SQL", "tool use", "on-policy"]
-updated: 2026-12-03
+aliases: ["agentic RL", "reward hacking", "text-to-SQL", "tool use", "on-policy", "CRISP", "dữ liệu quỹ đạo", "coding agent"]
+updated: 2026-12-04
 status: draft
-source_count: 7
+source_count: 9
 ---
 
 # Huấn luyện agent bằng học tăng cường — phần thưởng, dữ liệu SFT, thời gian thực
 
-> 🔬 Nghiên cứu · 7 nguồn · 🗓 🆕 Mới 2026-12-03
+> 🔬 Nghiên cứu · 9 nguồn · 🗓 🔄 Cập nhật 2026-12-04
 
 ## Điểm chính
 
@@ -17,12 +17,16 @@ source_count: 7
 - Dữ liệu SFT ảnh hưởng RL sau đó: lập luận trước khi gọi tool giúp giữ kỹ năng dùng tool [[2026-11-27_radar_PRIOR_Pre-Call_Reasoning_in_SF|nguồn]]; tách năng lực nhiệm vụ khỏi năng lực dùng harness [[2026-11-27_radar_Learning_What_vs_Learning_How_|nguồn]].
 - Bổ sung cho RL: tinh chỉnh 'bằng lời' lúc chạy (vSFT) [[2026-11-28_radar_vSFT_Learning_to_Verbally_Tune|nguồn]]; phân bổ ngân sách rollout công bằng (FEAST) [[2026-11-27_radar_FEAST_Fair_and_Efficient_Adapt|nguồn]].
 - Thế giới thật không đứng chờ agent: học suy luận thời gian thực [[2026-11-28_radar_Learning_to_Reason_in_Real-Tim|nguồn]].
+- Trong 20.000 phiên coding agent thật, hơn 82% lượt không kèm suy luận; tổng hợp lại lý do từ hành động để làm dữ liệu huấn luyện [[2026-12-03_radar_Actions_Without_Reasons_Fillin|nguồn]].
+- CRISP dùng các lượt chạy cũ làm tham chiếu để chia điểm thưởng từng bước [[2026-12-03_radar_Beyond_the_Rollout_Group_Train|nguồn]].
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Huấn luyện agent bằng học tăng cường — phần thưởng, dữ liệu SFT, thời gian thực (chi tiết)|Huấn luyện agent bằng học tăng cường — phần thưởng, dữ liệu SFT, thời gian thực — chi tiết]]
 
-## Nguồn (7)
+## Nguồn (9)
+- [[2026-12-03_radar_Actions_Without_Reasons_Fillin|Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories]] · [link](https://arxiv.org/abs/2612.02919) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Beyond_the_Rollout_Group_Train|Beyond the Rollout Group: Training Language Agents with Credit from Past Decisions]] · [link](https://arxiv.org/abs/2612.03272) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_vSFT_Learning_to_Verbally_Tune|vSFT: Learning to Verbally Tune Agents at Test Time]] · [link](https://arxiv.org/abs/2611.34440) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_Single-Database_Rewards_Are_Ha|Single-Database Rewards Are Hackable: Counterfactual Execution for Trustworthy Text-to-SQL RL]] · [link](https://arxiv.org/abs/2611.34363) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_Learning_to_Reason_in_Real-Tim|Learning to Reason in Real-Time]] · [link](https://arxiv.org/abs/2611.33513) · 📅 Fri, 27 Nov 2026 00:00:00 -0500

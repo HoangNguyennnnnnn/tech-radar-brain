@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 8
+source_count: 11
 ---
 
 # AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu]] · 8 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu]] · 11 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -23,7 +23,17 @@ source_count: 8
 - LoC-Path: học nén cho MLLM bệnh học — ảnh tiêu bản gigapixel sinh hàng nghìn token thị giác dư thừa. [[2026-11-21_radar_LoC-Path_Learning_to_Compress_|nguồn]]
 - ECG được hướng dẫn bởi MRI tim cho phép phát hiện bệnh cơ tim có cơ sở sinh học — MRI tim đắt và khó tiếp cận, ECG thì phổ biến. [[2026-11-21_radar_Cardiac_MRI-informed_electroca|nguồn]]
 
-## Nguồn (8)
+**🔄 Bổ sung 2026-12-04:**
+3 bài arXiv (3/12) về AI cho tiêu bản bệnh học, điện tâm đồ và nha khoa.
+
+- DUET: phát hiện 2 kiểu hỏng ngoài phân phối của mô hình phân đoạn khối u trên tiêu bản số, dựa vào chính embedding của bộ mã hoá [[2026-12-03_radar_DUET_A_Dual_Horizon_Pipeline_f|nguồn]]
+- MCSP: sinh răng bị mất bằng mô hình khuếch tán có ràng buộc nhất quán nhiều góc nhìn và tiên nghiệm hình dạng [[2026-12-03_radar_MCSP_Incorporating_multi-view_|nguồn]]
+- Mô phỏng nhiễu ở từng điện cực và dựng lại điện tâm đồ 12 chuyển đạo bị nhiễu, có thử với nhiễu thật [[2026-12-03_radar_Electrode-level_artifact_simul|nguồn]]
+
+## Nguồn (11)
+- [[2026-12-03_radar_DUET_A_Dual_Horizon_Pipeline_f|DUET: A Dual Horizon Pipeline for Uncertainty-Aware Tumor Segmentation]] · [link](https://arxiv.org/abs/2612.02849) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_MCSP_Incorporating_multi-view_|MCSP: Incorporating multi-view coherence and shape priors in diffusion models for tooth generation]] · [link](https://arxiv.org/abs/2612.02959) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Electrode-level_artifact_simul|Electrode-level artifact simulation and corruption-aware gated reconstruction of the 12-lead ECG, with real-noise and paper-ECG external validation]] · [link](https://arxiv.org/abs/2612.02736) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-27_radar_Look_at_What_Matters_Learning_|Look at What Matters: Learning Lesion Prototypes from Severity Labels for Domain-Generalized Diabetic Retinopathy Grading]] · [link](https://arxiv.org/abs/2611.33671) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Explainable_Deep_Learning_for_|Explainable Deep Learning for Malaria Parasite Detection and Species Differentiation in Thick Blood Smear Images: A Pilot Feasibility Study]] · [link](https://arxiv.org/abs/2611.31855) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_DDxBasis_Explaining_Frozen_Fou|DDxBasis: Explaining Frozen Foundation Encoder-based Medical Classification by Exact Differential Diagnosis]] · [link](https://arxiv.org/abs/2611.33358) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

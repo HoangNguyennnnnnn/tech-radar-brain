@@ -1,14 +1,14 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
+updated: 2026-12-04
 status: draft
-source_count: 10
+source_count: 17
 ---
 
 # Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa]] · 10 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa]] · 17 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -25,7 +25,25 @@ Tin và nghiên cứu về cách đánh giá mô hình và agent cho đáng tin.
 - NVIDIA giới thiệu AutoFA — hướng tới cải thiện mô hình AI có mục tiêu. [[2026-12-01_radar_AutoFA_Towards_Targeted_AI_Imp|nguồn]]
 - Hugging Face: hướng dẫn xây và duy trì một bộ đánh giá agentic — giao tác vụ, kiểm tra câu trả lời/hành động, cho điểm. [[2026-11-24_radar_How_to_build_and_maintain_an_a|nguồn]]
 
-## Nguồn (10)
+**🔄 Bổ sung 2026-12-04:**
+7 bài arXiv (đăng 3/12) xem lại chính thước đo AI: giám khảo LLM, độ hợp lệ của benchmark và cách so sánh phương pháp.
+
+- CrossExam (5.713 bộ ảnh–câu trả lời chéo): 11 giám khảo mở và 4 giám khảo đóng chấm sai 37–84%; thường giám khảo có thấy bằng chứng trong ảnh nhưng thiên vị câu trả lời lấn át; đọc trạng thái nội bộ rồi gộp vào điểm cải thiện cả 6 giám khảo thử 5,5–29,1 điểm [[2026-12-03_radar_Seen_but_Overruled_Why_Multimo|nguồn]]
+- Trên 19.269 câu hỏi tài chính kiểm chứng được bằng tính toán, 5 giám khảo LLM cho thấy thứ giám khảo được xem (có hay không có đáp án) làm thay đổi đại lượng nó thực sự đo [[2026-12-03_radar_What_the_Judge_Sees_Decides_Wh|nguồn]]
+- Chấm toán olympic chỉ theo đáp số đo sai năng lực: mô hình có thể ra đúng đáp số mà không có lời giải hợp lệ; bài đề xuất lọc bỏ các bài đoán được đáp số [[2026-12-03_radar_Answer-Only_Accuracy_Measures_|nguồn]]
+- Kiểm tra benchmark hỏi đáp video theo các phương châm hội thoại của Grice: phát hiện câu gán đáp án sai, câu có nhiều đáp án đúng, câu không có đáp án đúng [[2026-12-03_radar_Auditing_VideoQA_Benchmarks|nguồn]]
+- AutoRankCS: xếp hạng hệ thống phân cụm văn bản bằng giám khảo LLM, không cần nhãn chuẩn (tách thành độ chính xác và độ phủ) [[2026-12-03_radar_AutoRankCS_Automatic_Ranking_o|nguồn]]
+- Kiểm tra lại lo ngại 'thiên lệch nhìn trước' khi đánh giá AI trên thông tin trước mốc kiến thức, với các mô hình theo cách mở rộng quy mô hiện nay [[2026-12-03_radar_Scaling_Past_Memorization|nguồn]]
+- Nghiên cứu có kiểm soát trên 5 benchmark phát hiện vật thể ảnh hồng ngoại nhiệt (hỗ trợ lái, giám sát ven đường): chênh lệch giữa phương pháp có vượt dao động giữa các lần huấn luyện không, và vật nào còn bị bỏ sót [[2026-12-03_radar_What_Limits_Thermal_Infrared_O|nguồn]]
+
+## Nguồn (17)
+- [[2026-12-03_radar_Seen_but_Overruled_Why_Multimo|Seen but Overruled: Why Multimodal LLM Judges Miss Visual Errors and What Repairs Them]] · [link](https://arxiv.org/abs/2612.03224) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_What_the_Judge_Sees_Decides_Wh|What the Judge Sees Decides What It Measures: Checking Training Labels with LLM Judges on Verifiable Financial QA]] · [link](https://arxiv.org/abs/2612.04322) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Answer-Only_Accuracy_Measures_|Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation]] · [link](https://arxiv.org/abs/2612.02543) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Auditing_VideoQA_Benchmarks|Auditing VideoQA Benchmarks]] · [link](https://arxiv.org/abs/2612.02628) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_AutoRankCS_Automatic_Ranking_o|AutoRankCS: Automatic Ranking of Clustering Systems through LLM Judges]] · [link](https://arxiv.org/abs/2612.04124) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Scaling_Past_Memorization|Scaling Past Memorization]] · [link](https://arxiv.org/abs/2612.03106) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_What_Limits_Thermal_Infrared_O|What Limits Thermal Infrared Object Detection? A Controlled Study across Five Benchmarks]] · [link](https://arxiv.org/abs/2612.03070) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_Reliable_User_Simulation_in_Co|Reliable User Simulation in Complex Multi-Step Workflows]] · [link](https://arxiv.org/abs/2611.34044) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_E2SIM_Long-Horizon_Simulation_|E2SIM: Long-Horizon Simulation of Everyday Human Behavior with Evolving States]] · [link](https://arxiv.org/abs/2611.31641) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_COGENT_A_Modular_Cognitive_Arc|COGENT: A Modular Cognitive Architecture for Agentic User Simulation]] · [link](https://arxiv.org/abs/2611.31559) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 7
+source_count: 10
 ---
 
 # Hệ đa agent — điều phối, quản trị, thông đồng và đánh giá — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Hệ đa agent — điều phối, quản trị, thông đồng và đánh giá]] · 7 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Hệ đa agent — điều phối, quản trị, thông đồng và đánh giá]] · 10 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -22,7 +22,17 @@ Một tin và 6 bài arXiv về hệ nhiều agent LLM phối hợp.
 - HEDGE: bộ nhớ siêu đồ thị có cổng giúp tranh luận đa agent mở rộng được, giữ và tìm lại lập luận qua nhiều vòng. [[2026-11-21_radar_HEDGE_Gated_Hypergraph_Memory_|nguồn]]
 - Hugging Face mở loạt bài 'Swarms, Flocks, Gangs': cách xây, huấn luyện và đánh giá hệ đa agent — phần 1 về swarm và huấn luyện agent giao tiếp với nhau. [[2026-11-27_radar_Swarms_Flocks_Gangs_How_to_bui|nguồn]]
 
-## Nguồn (7)
+**🔄 Bổ sung 2026-12-04:**
+3 bài arXiv (3/12) về cách các agent tranh luận, thiết kế workflow và giao tiếp với nhau.
+
+- DISSENT: trong tranh luận nhiều agent, xu nịnh và a dua có thể dập ý kiến trái chiều hữu ích và kéo agent về đa số sai; bài điều khiển quá trình dựa trên bằng chứng để giữ bất đồng có ích [[2026-12-03_radar_DISSENT_Breaking_False_Consens|nguồn]]
+- ReMAS: tìm thiết kế workflow đa agent tái dùng được giữa nhiều tình huống, giảm chi phí token thực thi khi tìm kiếm [[2026-12-03_radar_ReMAS_Cross-Scenario_Reusable_|nguồn]]
+- PreLat: các mô hình khác họ trao đổi trạng thái prefill như thông điệp ẩn thay vì văn bản, khỏi giải mã từng token [[2026-12-03_radar_PreLat_Prefill_States_as_Laten|nguồn]]
+
+## Nguồn (10)
+- [[2026-12-03_radar_DISSENT_Breaking_False_Consens|DISSENT: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control]] · [link](https://arxiv.org/abs/2612.03780) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_ReMAS_Cross-Scenario_Reusable_|ReMAS: Cross-Scenario Reusable Workflow Design for Multi-Agent Systems]] · [link](https://arxiv.org/abs/2612.03298) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_PreLat_Prefill_States_as_Laten|PreLat: Prefill States as Latent Messages Between Model Families]] · [link](https://arxiv.org/abs/2612.02983) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_WeaveMX_Zero-Code_Orchestratio|WeaveMX: Zero-Code Orchestration of Structured Multi-Agent Systems for Asset Generation]] · [link](https://arxiv.org/abs/2611.35783) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_PROVE_Mitigating_Long-Horizon_|PROVE: Mitigating Long-Horizon LLM Collusion with Reinforcement Learning from Verified Evidence]] · [link](https://arxiv.org/abs/2611.34215) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Irreducible_Governance_Structu|Irreducible Governance Structure for Autonomous Agent Systems: Fair Allocation, Strategy-Proofness, and Multi-Scale Composition]] · [link](https://arxiv.org/abs/2611.31284) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 8
+source_count: 11
 ---
 
 # AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh]] · 8 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh]] · 11 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -23,7 +23,17 @@ source_count: 8
 - VeriMath: sinh và kiểm chứng câu hỏi đánh giá toán theo chương trình học, có giáo viên trong vòng lặp (đúng toán, khớp chương trình, phù hợp lớp học). [[2026-11-21_radar_VeriMath_Human-in-the-Loop_Gen|nguồn]]
 - Giáo trình thực hành nghiên cứu NLP có hệ thống: từ tách token, biểu diễn vector, học máy cổ điển tới transformer, LLM, hệ đa phương thức và agentic. [[2026-11-21_radar_Natural_Language_Processing_An|nguồn]]
 
-## Nguồn (8)
+**🔄 Bổ sung 2026-12-04:**
+3 bài arXiv (3/12) về AI kèm học, trợ giảng và thi thích ứng.
+
+- AI kèm học có cấu trúc có thể rút ngắn thời gian đạt chuẩn năng lực; ở Mỹ thời gian từ cử nhân tới tiến sĩ tăng từ 8,7 năm (1975) lên 10,9 năm (1995) rồi giảm còn 8,6 năm (2025) [[2026-12-03_radar_Beyond_the_Implant_AI_and_the_|nguồn]]
+- Kết hợp CNN với lý thuyết đáp ứng câu hỏi (IRT) trong thi thích ứng trên máy để ước lượng năng lực chính xác hơn khi ít dữ liệu [[2026-12-03_radar_Convolutional_Neural_Network-D|nguồn]]
+- So sánh wiki do LLM biên soạn với RAG cho trợ giảng AI của môn học máy DS3001, khi tài liệu môn học thay đổi trong học kỳ [[2026-12-03_radar_LLM-Compiled_Wiki_versus_RAG_f|nguồn]]
+
+## Nguồn (11)
+- [[2026-12-03_radar_Beyond_the_Implant_AI_and_the_|Beyond the Implant: AI and the Burden of Reaching the Scientific Frontier]] · [link](https://arxiv.org/abs/2612.02860) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Convolutional_Neural_Network-D|Convolutional Neural Network-Driven Item Response Theory: Mechanisms for Accuracy Improvement in Computerized Adaptive Testing]] · [link](https://arxiv.org/abs/2612.02461) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_LLM-Compiled_Wiki_versus_RAG_f|LLM-Compiled Wiki versus RAG for Classroom Question Answering]] · [link](https://arxiv.org/abs/2612.02851) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_Automated_Grading_of_Handwritt|Automated Grading of Handwritten Assessments with Multimodal Large Language Models: Methodology and Empirical Evaluation]] · [link](https://arxiv.org/abs/2611.35608) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_Too_Smart_for_Its_Own_Good_Cog|Too Smart for Its Own Good? Cognitive Fidelity and Competence Leakage in LLM Simulations of Young Learners]] · [link](https://arxiv.org/abs/2611.34042) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_The_Linguistic_Knowledge_Bench|The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of Early-Grade Literacy?]] · [link](https://arxiv.org/abs/2611.34823) · 📅 Fri, 27 Nov 2026 00:00:00 -0500

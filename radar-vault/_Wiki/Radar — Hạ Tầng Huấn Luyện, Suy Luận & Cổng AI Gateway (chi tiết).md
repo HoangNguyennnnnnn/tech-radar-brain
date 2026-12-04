@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 8
+source_count: 9
 ---
 
 # Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]] · 8 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway]] · 9 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -59,7 +59,13 @@ Về mặt hỗ trợ phần cứng chuyên dụng, Intel duy trì cập nhật 
 - **FreeToken** và **nanochat** hướng tới việc dân chủ hóa khả năng huấn luyện và phục vụ (serving) các mô hình frontier-scale trên phần cứng tiêu dùng, giảm thiểu chi phí và sự phụ thuộc vào hạ tầng đám mây.
 Các dự án này tập trung vào việc dân chủ hóa khả năng huấn luyện và chạy mô hình AI. Việc tối ưu hóa để chạy các mô hình "frontier" (như DeepSeek, Qwen) trên phần cứng cá nhân (gaming PC) đang trở thành xu hướng chủ đạo, giúp giảm phụ thuộc vào hạ tầng đám mây đắt đỏ.
 
-## Nguồn (8)
+**🔄 Bổ sung 2026-12-04:**
+1 bài blog NVIDIA (3/12) về kiểm tra hạ tầng AI trước khi có phần cứng.
+
+- NVIDIA Mokka cho kiểm tra phần mềm GPU khi chưa có phần cứng, rồi chạy trên nền mô phỏng DSX Air, để nghiệm thu 'nhà máy AI' trước khi giao máy [[2026-12-03_radar_How_to_Validate_an_AI_Factory_|nguồn]]
+
+## Nguồn (9)
+- [[2026-12-03_radar_How_to_Validate_an_AI_Factory_|How to Validate an AI Factory Software Stack Ahead of Hardware Delivery]] · [link](https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/) · 📅 2026-12-03T17:56:52Z
 - [[2026-11-21_radar_vllm-projectvllm-ascend|vllm-project/vllm-ascend]] · [link](https://github.com/vllm-project/vllm-ascend)
 - [[2026-11-21_radar_pytorchtorchtitan|pytorch/torchtitan]] · [link](https://github.com/pytorch/torchtitan)
 - [[2026-11-21_radar_openvinotoolkitopenvino|openvinotoolkit/openvino]] · [link](https://github.com/openvinotoolkit/openvino)

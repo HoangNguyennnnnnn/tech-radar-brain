@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 8
+source_count: 10
 ---
 
 # Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot]] · 8 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot]] · 10 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -23,7 +23,15 @@ source_count: 8
 - MAWAM: world-action model đa agent cho thao tác phối hợp — mỗi động tác của một robot làm đổi thế giới mà đồng đội phải hành động trong đó. [[2026-11-21_radar_MAWAM_A_Multi-Agent_World-Acti|nguồn]]
 - ROAM: nối suy luận thị giác–ngôn ngữ cấp cao với điều khiển chuyển động học được cho robot chân điều hướng ngoài thực địa. [[2026-11-21_radar_Bridging_vision-language_reaso|nguồn]]
 
-## Nguồn (8)
+**🔄 Bổ sung 2026-12-04:**
+2 bài arXiv (3/12) về học chính sách robot và UAV.
+
+- CHORD: tái dùng chuỗi khử nhiễu ngoài chính sách để huấn luyện diffusion policy tiết kiệm mẫu; DPPO sụp còn 0,05 thành công trên robomimic TRANSPORT với 10 môi trường song song [[2026-12-03_radar_CHORD_Rollout-Free_Off-Policy_|nguồn]]
+- CoLSI: benchmark cho UAV hạ cánh phối hợp — nhận mốc và ước lượng độ nghiêng bề mặt, vì mặt nghiêng gây trượt, lật, va cánh quạt [[2026-12-03_radar_CoLSI_A_benchmark_for_cooperat|nguồn]]
+
+## Nguồn (10)
+- [[2026-12-03_radar_CHORD_Rollout-Free_Off-Policy_|CHORD: Rollout-Free Off-Policy Replay of the Denoising Chain for Sample-Efficient Diffusion-Policy Reinforcement Learning]] · [link](https://arxiv.org/abs/2612.02746) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_CoLSI_A_benchmark_for_cooperat|CoLSI: A benchmark for cooperative UAV landing perception and surface tilt estimation]] · [link](https://arxiv.org/abs/2612.02653) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_MemJev_Training_Jev_for_Hierar|MemJev: Training Jev for Hierarchical Action Policy with Recurrent Visual Memory]] · [link](https://arxiv.org/abs/2611.35688) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_WhatIf_Counterfactual_World_Mo|WhatIf: Counterfactual World Models over Action-Grounded Causal Graphs for Robotic Manipulation]] · [link](https://arxiv.org/abs/2611.33745) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_Keep_or_Roll_Back_Out-of-Loop_|Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies]] · [link](https://arxiv.org/abs/2611.33794) · 📅 Fri, 27 Nov 2026 00:00:00 -0500

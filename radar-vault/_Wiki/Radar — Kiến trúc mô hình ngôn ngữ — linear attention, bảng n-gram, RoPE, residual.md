@@ -1,15 +1,15 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["linear attention", "Gated DeltaNet", "n-gram embedding", "RoPE", "DeepCrossAttention"]
-updated: 2026-12-03
+aliases: ["linear attention", "Gated DeltaNet", "n-gram embedding", "RoPE", "DeepCrossAttention", "Born attention", "MoE không định tuyến", "biểu diễn đa phương thức"]
+updated: 2026-12-04
 status: draft
-source_count: 10
+source_count: 13
 ---
 
 # Kiến trúc mô hình ngôn ngữ — linear attention, bảng n-gram, RoPE, residual
 
-> 🔬 Nghiên cứu · 10 nguồn · 🗓 🆕 Mới 2026-12-03
+> 🔬 Nghiên cứu · 13 nguồn · 🗓 🔄 Cập nhật 2026-12-04
 
 ## Điểm chính
 
@@ -18,12 +18,17 @@ source_count: 10
 - Bảng n-gram thay một phần backbone: Chorus đo bảng thay được bao nhiêu tham số [[2026-11-28_radar_Bigger_Model_or_Bigger_Table_H|nguồn]] [[2026-11-21_radar_Chorus_Shared_N-gram_Embedding|nguồn]].
 - Ngữ cảnh dài: RoPE tuần hoàn để ngoại suy độ dài [[2026-11-21_radar_Periodic_and_Harmonic_Periodic|nguồn]].
 - Đánh giá kiến trúc: 64 lần pretrain từ đầu (~100k USD mỗi lần 8B) để xem benchmark có thấy khác biệt kiến trúc (Physics of LM 4.2) [[2026-11-21_radar_Physics_of_Language_Models_Par|nguồn]]; Tasklets — 'unit test' cho lớp trộn chuỗi [[2026-11-24_radar_Tasklets_A_Unit-Test_Benchmark|nguồn]]; liên phân số cho feed-forward [[2026-11-24_radar_Non-Expanding_Gated_Continued_|nguồn]].
+- Attention theo quy tắc Born là nhân hữu hạn chính xác, cho attention dưới bậc hai [[2026-12-03_radar_Born_Attention_is_Linear_Exact|nguồn]]; MoE chuyên môn hoá trước, cạnh tranh không cần bộ định tuyến [[2026-12-03_radar_Specialization_Before_Routing_|nguồn]].
+- Đưa ngôn ngữ thành trung tâm của học biểu diễn đa phương thức để bộ mã hoá không bị trói vào một LLM [[2026-12-03_radar_Language_as_a_First-Class_Citi|nguồn]].
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Kiến trúc mô hình ngôn ngữ — linear attention, bảng n-gram, RoPE, residual (chi tiết)|Kiến trúc mô hình ngôn ngữ — linear attention, bảng n-gram, RoPE, residual — chi tiết]]
 
-## Nguồn (10)
+## Nguồn (13)
+- [[2026-12-03_radar_Born_Attention_is_Linear_Exact|Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement]] · [link](https://arxiv.org/abs/2612.02459) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Specialization_Before_Routing_|Specialization Before Routing: Router-Free Competition Unlocks High Hindsight Performance in Mixture-of-Experts]] · [link](https://arxiv.org/abs/2612.03136) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Language_as_a_First-Class_Citi|Language as a First-Class Citizen in Multimodal Representation Learning]] · [link](https://arxiv.org/abs/2612.02712) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_Stable_Gated_DeltaNet-2_Unders|Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability]] · [link](https://arxiv.org/abs/2611.34051) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_Bigger_Model_or_Bigger_Table_H|Bigger Model or Bigger Table? How Much Backbone a Chorus N-gram Module Replaces]] · [link](https://arxiv.org/abs/2611.34725) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_State_Space_Attention_Learning|State Space Attention: Learning Context-Dependent Memory Retention]] · [link](https://arxiv.org/abs/2611.33625) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

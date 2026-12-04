@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 9
+source_count: 14
 ---
 
 # Chưng cất tri thức, học liên tục và dữ liệu pretraining — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining]] · 9 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining]] · 14 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -24,7 +24,21 @@ source_count: 9
 - TALD: tách logit có nhận biết khả năng chuyển giao cho chưng cất tri thức xuyên phương thức, tránh chuyển giao âm. [[2026-11-21_radar_TALD_Transferability-Aware_Log|nguồn]]
 - InflEns: phân bổ dữ liệu theo lý thuyết trò chơi để chuyên môn hoá expert, và dùng chính phân bổ đó để định tuyến lúc suy luận. [[2026-11-21_radar_Game-Theoretic_Data_Allocation|nguồn]]
 
-## Nguồn (9)
+**🔄 Bổ sung 2026-12-04:**
+5 bài arXiv (3/12) về chưng cất, quên và học liên tục.
+
+- Chưng cất mạch suy luận bên trong của mô hình thầy sang mô hình trò, thay vì chỉ khớp phân phối đầu ra [[2026-12-03_radar_Distilling_Model-Inherent_Reas|nguồn]]
+- ECR-LoRA: học tăng dần lớp không cần lưu dữ liệu cũ cho ViT, dùng một LoRA lõi tiến hoá và các LoRA bổ sung [[2026-12-03_radar_ECR-LoRA_Evolving_Core_LoRA_an|nguồn]]
+- Thuộc tính nào của bản cập nhật quyết định mức quên khi fine-tune LoRA: kiểm tra lại khẳng định 'KL là chỉ báo nhất quán' bằng cách đổi optimizer, giữ nguyên nhiệm vụ, mô hình, adapter [[2026-12-03_radar_What_Predicts_Forgetting_in_Lo|nguồn]]
+- MoE cho học liên tục đa phương thức: khi số nhiệm vụ tăng, phần tham số chung thành nút cổ chai gây quên; đề xuất trộn chuyên gia theo độ tự tin [[2026-12-03_radar_Mixing_Expertise_with_Confiden|nguồn]]
+- Nên đưa nhãn khan hiếm vào hàm mất mát tương phản hay đợi sau tiền huấn luyện không nhãn: so sánh công bằng khi cùng tính toán và đánh giá sát thực tế [[2026-12-03_radar_Where_Do_Scarce_Labels_Belong_|nguồn]]
+
+## Nguồn (14)
+- [[2026-12-03_radar_Distilling_Model-Inherent_Reas|Distilling Model-Inherent Reasoning Circuit for Large Language Models]] · [link](https://arxiv.org/abs/2612.03091) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_ECR-LoRA_Evolving_Core_LoRA_an|ECR-LoRA: Evolving Core LoRA and Complementary Residual LoRAs for Class-Incremental Learning]] · [link](https://arxiv.org/abs/2612.02986) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_What_Predicts_Forgetting_in_Lo|What Predicts Forgetting in LoRA Fine-Tuning Across Optimizers]] · [link](https://arxiv.org/abs/2612.02912) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Mixing_Expertise_with_Confiden|Mixing Expertise with Confidence: A Mixture of Experts Framework for Robust Multi-Modal Continual Learning]] · [link](https://arxiv.org/abs/2612.03084) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Where_Do_Scarce_Labels_Belong_|Where Do Scarce Labels Belong? Evaluating Contrastive Pretraining under Equal Compute and Realistic Label Budgets]] · [link](https://arxiv.org/abs/2612.02929) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_Strong_Starts_Simple_Recipes_U|Strong Starts, Simple Recipes: Unified Multi-Teacher On-Policy Distillation from Multimodal Specialists]] · [link](https://arxiv.org/abs/2611.34397) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_Lightweight_Reasoning_Transfer|Lightweight Reasoning Transfer via Chain-of-Thought Vector Projection]] · [link](https://arxiv.org/abs/2611.34183) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_Collect_for_Coverage_Replay_wi|Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy Distillation for Long-Horizon Agents]] · [link](https://arxiv.org/abs/2611.34756) · 📅 Fri, 27 Nov 2026 00:00:00 -0500

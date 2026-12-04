@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 9
+source_count: 10
 ---
 
 # Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ]] · 9 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ]] · 10 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -24,7 +24,13 @@ source_count: 9
 - Gradient cho can thiệp, giá trị kích hoạt cho phát hiện: học đặc trưng có mục tiêu trong mô hình ngôn ngữ thay cho sparse autoencoder chung. [[2026-11-21_radar_Gradients_for_Interventions_an|nguồn]]
 - Activation steering bằng phép chiếu trực giao với key để không 'mất tập trung' — steering thường làm giảm suy luận và truy xuất vì định tuyến lại attention. [[2026-11-21_radar_Dont_Lose_Focus_Activation_Ste|nguồn]]
 
-## Nguồn (9)
+**🔄 Bổ sung 2026-12-04:**
+1 bài arXiv (3/12) về điều khiển chế độ suy luận qua kích hoạt nội bộ.
+
+- Can thiệp kích hoạt ngắn ở một lớp transformer (Jacobian steering, 25 hướng) khiến Qwen3 ở chế độ không suy nghĩ chuyển sang suy luận kéo dài [[2026-12-03_radar_A_Brief_Write_Induces_Sustaine|nguồn]]
+
+## Nguồn (10)
+- [[2026-12-03_radar_A_Brief_Write_Induces_Sustaine|A Brief Write Induces Sustained Reasoning: Jacobian Steering of Reasoning Modes]] · [link](https://arxiv.org/abs/2612.02867) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-27_radar_Sparse-to-Sparse_Feature_Learn|Sparse-to-Sparse Feature Learning for Cross-Layer Analysis and Steering]] · [link](https://arxiv.org/abs/2611.33640) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Neighbor_Crowding_Predicts_Fea|Neighbor Crowding Predicts Feature Stability in Sparse Autoencoders]] · [link](https://arxiv.org/abs/2611.33182) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_MonoQPM_Splitting_Features_int|MonoQPM: Splitting Features into Concepts for Inherent Interpretability and Predictive Performance]] · [link](https://arxiv.org/abs/2611.33252) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

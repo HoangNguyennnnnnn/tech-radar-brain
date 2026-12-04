@@ -1,21 +1,23 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["độ tin cậy agent", "failure attribution", "uncertainty", "Agent Meltdowns", "Taxi"]
-updated: 2026-12-03
+aliases: ["độ tin cậy agent", "failure attribution", "uncertainty", "Agent Meltdowns", "Taxi", "ReAgent", "τ²-bench", "ảo giác gọi công cụ", "DoG", "Lean 4"]
+updated: 2026-12-04
 status: draft
-source_count: 13
+source_count: 17
 ---
 
 # Độ tin cậy của AI agent — lỗi lan truyền, chẩn đoán, tự tin sai
 
-> ⚠️ Vấn đề · 13 nguồn · 🗓 🆕 Mới 2026-12-03
+> ⚠️ Vấn đề · 17 nguồn · 🗓 🔄 Cập nhật 2026-12-04
 
 ## Vấn đề
 
 - Agent gặp lỗi môi trường vẫn 'tốt bụng' cố làm tiếp và có thể gây hại [[2026-11-21_radar_Agent_Meltdowns_The_Road_to_He|nguồn]]; phục hồi sau lỗi giữa chừng có thể làm hỏng trạng thái bên ngoài, không chỉ gọi trùng API [[2026-11-27_radar_Agent_Recovery_Gone_Wrong_Meas|nguồn]]. · 🗓 2026-12-03
 - LLM có thể sai mà rất tự tin, cản trở tự động hoá các quyết định ảnh hưởng tới người và tổ chức [[2026-11-27_radar_Confidence_scores_for_gated_au|nguồn]]; phán đoán trung gian truyền xuống không kèm bất định bị coi như sự thật [[2026-11-21_radar_LProp_Propagating_Latent_Uncer|nguồn]]. · 🗓 2026-12-03
 - Nội dung lỗi giữ trong ngữ cảnh làm hại các quyết định sau của agent (Error Token Density) [[2026-12-01_radar_The_Cost_of_Failure_Quantifyin|nguồn]]. · 🗓 2026-12-03
+- Agent dùng công cụ bịa lời gọi: Aya Expanse 32B chưa tinh chỉnh có 95% hội thoại gọi công cụ không tồn tại, bịa tham số hoặc lặp lời gọi lỗi, chỉ xong 14,5% việc trên τ²-bench; lỗi quyết định còn lại không sửa được bằng bộ dò lỗi hay RL [[2026-12-03_radar_ReAgent_Closed-Loop_Self-Heali|nguồn]]. · 🗓 2026-12-04
+- Mô hình tin báo cáo sai từ công cụ: lỗi giả làm số lần giữ lại chứng minh Lean 4 đúng giảm từ 40/42 xuống 2/41 [[2026-12-03_radar_Language_Models_Under_False_Le|nguồn]]. · 🗓 2026-12-04
 
 ## Điểm chính
 
@@ -23,12 +25,19 @@ source_count: 13
 - Chẩn đoán vì sao agent thất bại: ProbeAgent [[2026-11-24_radar_ProbeAgent_Principled_Diagnosi|nguồn]], Fine-MFA cho agent đa phương thức [[2026-12-01_radar_Fine-MFA_Towards_Fine-grained_|nguồn]], quy lỗi VLM trong môi trường 2D [[2026-11-27_radar_Attributing_Agentic_Failure_in|nguồn]], Taxi giám sát hàng triệu bước [[2026-11-27_radar_Taxi_Analyzing_Agents_at_Real_|nguồn]].
 - Định lượng bất định và từ chối đúng lúc: hợp nhất bằng chứng Bayes [[2026-12-01_radar_Bayesian_Evidence_Fusion_for_U|nguồn]], điểm tin cậy cho tự động hoá có cổng [[2026-11-27_radar_Confidence_scores_for_gated_au|nguồn]], LLM vốn biết mức tin cậy khi phân loại [[2026-11-21_radar_LLMs_Are_Already_Confidence-Aw|nguồn]], RL dạy từ chối [[2026-11-21_radar_Cross-Question_Reliable_Reinfo|nguồn]].
 - Trình mô phỏng do LLM viết tái hiện đúng lịch sử vẫn có thể sai khi hỏi 'what-if' [[2026-11-27_radar_Reproducing_History_Is_Not_Eno|nguồn]].
+- ReAgent: vòng tự sửa (bộ luật tìm lỗi, thầy sửa có kiểm chứng, QLoRA, cổng duyệt) hạ hội thoại có lỗi bịa từ 95% xuống 10%, việc xong từ 14,5% lên 51,5%; huấn luyện thêm đạt 60%, ngang GPT-4.1 (61,5%) với chi phí chưa tới 1/3 [[2026-12-03_radar_ReAgent_Closed-Loop_Self-Heali|nguồn]].
+- Báo cáo giả từ trình kiểm chứng làm mô hình bỏ chứng minh đúng [[2026-12-03_radar_Language_Models_Under_False_Le|nguồn]]; tài liệu công cụ thiếu làm hiệu năng tụt theo đúng phần thông tin bị thiếu [[2026-12-03_radar_On_Tool_Use_and_Selection_Unde|nguồn]].
+- Ước lượng tự tin của agent bằng cách dựng quỹ đạo thành đồ thị căn cứ (DoG) để bắt tự tin quá mức [[2026-12-03_radar_DoG_Sniffing_Out_Overconfidenc|nguồn]].
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Độ tin cậy của AI agent — lỗi lan truyền, chẩn đoán, tự tin sai (chi tiết)|Độ tin cậy của AI agent — lỗi lan truyền, chẩn đoán, tự tin sai — chi tiết]]
 
-## Nguồn (13)
+## Nguồn (17)
+- [[2026-12-03_radar_ReAgent_Closed-Loop_Self-Heali|ReAgent: Closed-Loop Self-Healing for Open-Weight Tool-Calling Agents, from Structural Hallucinations to Decision Errors]] · [link](https://arxiv.org/abs/2612.02795) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_DoG_Sniffing_Out_Overconfidenc|DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring]] · [link](https://arxiv.org/abs/2612.03206) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Language_Models_Under_False_Le|Language Models Under False Lean 4 Reports: Initial Decisions and Final Proofs]] · [link](https://arxiv.org/abs/2612.02471) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_On_Tool_Use_and_Selection_Unde|On Tool Use and Selection Under Ambiguity]] · [link](https://arxiv.org/abs/2612.03203) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_The_Cost_of_Failure_Quantifyin|The Cost of Failure: Quantifying the Downstream Impact of Error Histories in LLM Agents]] · [link](https://arxiv.org/abs/2611.35727) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_Fine-MFA_Towards_Fine-grained_|Fine-MFA: Towards Fine-grained Failure Attribution for Multimodal Agents]] · [link](https://arxiv.org/abs/2611.35768) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_Bayesian_Evidence_Fusion_for_U|Bayesian Evidence Fusion for Uncertainty Quantification of AI Agents]] · [link](https://arxiv.org/abs/2611.35777) · 📅 Tue, 01 Dec 2026 00:00:00 -0500

@@ -1,15 +1,15 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["document AI", "OCR", "Docling", "Nemotron Parse", "trích xuất có bằng chứng"]
-updated: 2026-12-03
+aliases: ["document AI", "OCR", "Docling", "Nemotron Parse", "trích xuất có bằng chứng", "MultiChartNet", "OCR Bangla", "biểu đồ nhiều panel"]
+updated: 2026-12-04
 status: draft
-source_count: 12
+source_count: 14
 ---
 
 # AI tài liệu — trích xuất, OCR, hiểu tài liệu dài và sinh slide
 
-> 🔬 Nghiên cứu · 12 nguồn · 🗓 🆕 Mới 2026-12-03
+> 🔬 Nghiên cứu · 14 nguồn · 🗓 🔄 Cập nhật 2026-12-04
 
 ## Điểm chính
 
@@ -17,12 +17,15 @@ source_count: 12
 - Tài liệu dài và nhiều trang: mã hoá xuyên trang (DocSEAM) [[2026-11-28_radar_DocSEAM_Bidirectional_Cross-Pa|nguồn]]; dựng cấu trúc theo mục lục (TETHER) [[2026-11-21_radar_TETHER_Training-Free_Elastic_T|nguồn]]; benchmark trích xuất theo schema cho các trường hợp khó (ExtractBench Pro) [[2026-11-28_radar_ExtractBench_Pro_The_Long_Tail|nguồn]].
 - Trích xuất kiểm chứng được: mô hình mở nhỏ trích số từ hồ sơ SEC kèm trang và trích dẫn nguyên văn [[2026-11-21_radar_Show_Your_Work_Can_Small_Open_|nguồn]]; khôi phục dữ liệu từ hình trong bài báo khoa học (SciFig2Data) [[2026-11-27_radar_SciFig2Data_A_Workflow_for_Rec|nguồn]]; sinh hộ chiếu sản phẩm số bắt buộc ở EU [[2026-11-21_radar_From_Industrial_Product_Docume|nguồn]].
 - Sinh tài liệu: KeyDeck sinh slide từ nhiều bài báo [[2026-11-28_radar_KeyDeck_Multi-Paper-to-Slide_G|nguồn]]; sinh code biểu đồ tương tác từ ảnh [[2026-11-27_radar_Beyond_Static_Charts_Benchmark|nguồn]].
+- Dữ liệu dạy VLM hiểu biểu đồ nhiều panel (MultiChartNet) [[2026-12-03_radar_MultiChartNet_Task-Aware_Data_|nguồn]]; so sánh Tesseract và EasyOCR cho chữ Bangla [[2026-12-03_radar_Performance_Analysis_of_Tesser|nguồn]].
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — AI tài liệu — trích xuất, OCR, hiểu tài liệu dài và sinh slide (chi tiết)|AI tài liệu — trích xuất, OCR, hiểu tài liệu dài và sinh slide — chi tiết]]
 
-## Nguồn (12)
+## Nguồn (14)
+- [[2026-12-03_radar_MultiChartNet_Task-Aware_Data_|MultiChartNet: Task-Aware Data Generation for Multi-Panel Chart Understanding]] · [link](https://arxiv.org/abs/2612.02690) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Performance_Analysis_of_Tesser|Performance Analysis of Tesseract and EasyOCR for Bangla Optical Character Recognition on the Novel Bangla CrossHair Dataset]] · [link](https://arxiv.org/abs/2612.02779) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_KeyDeck_Multi-Paper-to-Slide_G|KeyDeck: Multi-Paper-to-Slide Generation via Cross-Paper Synthesis and Reference-Guided Personalization]] · [link](https://arxiv.org/abs/2611.33715) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_ExtractBench_Pro_The_Long_Tail|ExtractBench Pro: The Long Tail of Document Extraction]] · [link](https://arxiv.org/abs/2611.33791) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_DocSEAM_Bidirectional_Cross-Pa|DocSEAM: Bidirectional Cross-Page Encoding for Multi-Page Document Understanding]] · [link](https://arxiv.org/abs/2611.34420) · 📅 Fri, 27 Nov 2026 00:00:00 -0500

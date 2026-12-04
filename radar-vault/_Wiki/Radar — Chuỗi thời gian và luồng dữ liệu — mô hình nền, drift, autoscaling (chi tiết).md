@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 9
+source_count: 12
 ---
 
 # Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling]] · 9 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling]] · 12 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -24,7 +24,17 @@ source_count: 9
 - Thích ứng tăng dần theo miền có hồi quy cho mô hình nền chuỗi thời gian khi điều kiện vận hành thay đổi, không quên điều kiện cũ. [[2026-11-21_radar_Recurrent_Domain_Incremental_A|nguồn]]
 - FlexTSF: mô hình dự báo chuỗi thời gian linh hoạt cho dữ liệu lấy mẫu không đều, không phụ thuộc nội suy. [[2026-11-21_radar_FlexTSF_A_Flexible_Forecasting|nguồn]]
 
-## Nguồn (9)
+**🔄 Bổ sung 2026-12-04:**
+3 bài arXiv (3/12) về dự báo và điền chuỗi thời gian.
+
+- Kiểm tra lại 14 vòng phát triển hệ cảnh báo sớm chuỗi thời gian: chia train-test theo thời gian chưa đủ, pipeline nhiều bảng vẫn rò thông tin tương lai và sinh báo động ảo [[2026-12-03_radar_Automated_Machine_Learning_for|nguồn]]
+- SCOPE: mô hình khuếch tán có điều kiện dựa trên 'giàn giáo biên' để điền dữ liệu giao thông khi cảm biến mất tín hiệu liên tục [[2026-12-03_radar_SCOPE_Decoupling_Condition_Sca|nguồn]]
+- Học chuyển giao từ dữ liệu tập thể dục để dự báo nhịp tim khi hành quân mang tải bằng thiết bị đeo, vì dữ liệu hành quân khó thu [[2026-12-03_radar_Cross-Activity_Transfer_Learni|nguồn]]
+
+## Nguồn (12)
+- [[2026-12-03_radar_Automated_Machine_Learning_for|Automated Machine Learning for Time-Series Early Warning Systems: Separating Signal from Mirage Alarms]] · [link](https://arxiv.org/abs/2612.02739) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_SCOPE_Decoupling_Condition_Sca|SCOPE: Decoupling Condition Scaffolds from Diffusion Targets for Probabilistic Traffic Imputation]] · [link](https://arxiv.org/abs/2612.02463) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Cross-Activity_Transfer_Learni|Cross-Activity Transfer Learning for Wearable Heart Rate Forecasting During Loaded Marching]] · [link](https://arxiv.org/abs/2612.02827) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-27_radar_Yet_Another_Concept_Drift_Benc|Yet Another Concept Drift Benchmark? A Principled Framework for Evaluating Drift Detectors]] · [link](https://arxiv.org/abs/2611.33424) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Sparse_Adaptation_for_In-Conte|Sparse Adaptation for In-Context Learning on Data Streams]] · [link](https://arxiv.org/abs/2611.33325) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Sequential_Testing_on_Complex_|Sequential Testing on Complex and High Dimensional Data Streams Leveraging Unsupervised Model Errors]] · [link](https://arxiv.org/abs/2611.33238) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

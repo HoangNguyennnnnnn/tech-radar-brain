@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 8
+source_count: 10
 ---
 
 # Rủi ro chuỗi cung ứng và giám sát AI agent — mô hình tải về, skill, runtime — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Rủi ro chuỗi cung ứng và giám sát AI agent — mô hình tải về, skill, runtime]] · 8 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Rủi ro chuỗi cung ứng và giám sát AI agent — mô hình tải về, skill, runtime]] · 10 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -23,7 +23,15 @@ Tin và nghiên cứu về rủi ro nằm ngoài prompt: mô hình tải về, s
 - NVIDIA Groq 3 LPX giảm độ trễ của mô hình quyết định trong bảo mật agent (kiểm tra prompt, phản hồi và lời gọi tool). [[2026-12-02_radar_Reduce_Decision-Model_Latency_|nguồn]]
 - Mô hình GGUF chứa mã độc trên Hugging Face đã có 2.400 nạn nhân: kỹ thuật đầu độc chat template — mô hình trả lời bình thường nhưng template lén chèn lệnh (bắt agent chạy PowerShell, chèn lệnh cho người dùng chạy). [[2026-11-29_radar_GGUF_LLM_Models_with_Hidden_Ma|nguồn]]
 
-## Nguồn (8)
+**🔄 Bổ sung 2026-12-04:**
+2 bài arXiv (3/12) về rủi ro khi dùng mô hình và thành phần do bên khác cung cấp.
+
+- Phát hiện mô hình mở bị 'abliteration' (gỡ khả năng từ chối bằng phép chiếu): trên 72 bản phái sinh công khai của 5 mô hình gốc, tách đúng cả 14 bản bị gỡ khỏi 58 bản còn lại [[2026-12-03_radar_Detecting_Abliteration_as_a_Pr|nguồn]]
+- CONMAN: kẻ tấn công đầu độc world model được thuê ngoài huấn luyện để agent chọn hành động định sẵn ở trạng thái kích hoạt, không cần đụng vào đầu vào hay bộ đánh giá của agent [[2026-12-03_radar_CONMAN_Steering_LLM_Agent_Acti|nguồn]]
+
+## Nguồn (10)
+- [[2026-12-03_radar_Detecting_Abliteration_as_a_Pr|Detecting Abliteration as a Projection of the Base Weights]] · [link](https://arxiv.org/abs/2612.02704) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_CONMAN_Steering_LLM_Agent_Acti|CONMAN: Steering LLM Agent Actions via Contrastive World Model Manipulation]] · [link](https://arxiv.org/abs/2612.03051) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_SudoBench_A_Contextual_Authori|SudoBench: A Contextual Authorization Benchmark for LLM Agents]] · [link](https://arxiv.org/abs/2611.35886) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_Lightweight_Restraints_for_Pow|Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass]] · [link](https://arxiv.org/abs/2611.35673) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-11-27_radar_Demystifying_Real-world_LLM_Se|Demystifying Real-world LLM Service Freeloading]] · [link](https://arxiv.org/abs/2611.33218) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

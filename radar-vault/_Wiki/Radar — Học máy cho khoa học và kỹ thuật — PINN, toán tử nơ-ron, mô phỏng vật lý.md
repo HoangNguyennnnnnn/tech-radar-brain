@@ -1,15 +1,15 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["PINN", "toán tử nơ-ron", "mô phỏng vật lý", "CFD", "địa vật lý"]
-updated: 2026-12-03
+aliases: ["PINN", "toán tử nơ-ron", "mô phỏng vật lý", "CFD", "địa vật lý", "HELIOS", "plasma nhiệt hạch", "toán tử symplectic"]
+updated: 2026-12-04
 status: draft
-source_count: 14
+source_count: 19
 ---
 
 # Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý
 
-> 🔬 Nghiên cứu · 14 nguồn · 🗓 🆕 Mới 2026-12-03
+> 🔬 Nghiên cứu · 19 nguồn · 🗓 🔄 Cập nhật 2026-12-04
 
 ## Điểm chính
 
@@ -17,12 +17,20 @@ source_count: 14
 - PINN và giải PDE: quỹ đạo photon quanh hố đen (PINN-Slicer) [[2026-11-27_radar_PINN-Slicer_Exploiting_Rotatio|nguồn]]; bộ tối ưu học được theo trạng thái PDE [[2026-11-21_radar_PDE-State_Conditioning_for_Lea|nguồn]]; hệ đa agent tìm meta-solver tối ưu Pareto cho PDE [[2026-11-27_radar_Multi-agent_System_for_Automat|nguồn]]; học toán tử ngẫu nhiên liên kết [[2026-11-27_radar_Federated_Learning_with_Uncert|nguồn]].
 - Kỹ thuật và dữ liệu độc quyền: học liên kết mô hình khí động học ô tô khi dữ liệu CFD là tài sản riêng của từng hãng [[2026-11-21_radar_Federated_Learning_of_Car_Aero|nguồn]]; phương trình tổn hao lõi từ tường minh [[2026-11-27_radar_Discovering_Explicit_Magnetic_|nguồn]]; nhận dạng hệ phi tuyến (DS3M) [[2026-11-21_radar_DS3M_Deep_structured_state_spa|nguồn]].
 - LLM viết code khoa học: FEM-Bench mở rộng lên 17 tác vụ phần tử hữu hạn [[2026-11-21_radar_Scientific_Coding_with_Large_L|nguồn]]; kính hiển vi huỳnh quang [[2026-11-21_radar_lambdaSplit_Self-Supervised_Co|nguồn]]; truy xuất dữ liệu vũ trụ học [[2026-11-21_radar_Searching_the_Pareto_Front_Mul|nguồn]].
+- Điền tín hiệu chẩn đoán thiếu trong plasma nhiệt hạch mà vẫn giữ dấu hiệu bất ổn (HELIOS) [[2026-12-03_radar_HELIOS_Generative_Multi-modal_|nguồn]].
+- Mô hình nơ-ron giữ đúng vật lý: đóng mô men cho truyền bức xạ [[2026-12-03_radar_Machine_Learning_Moment_Closur|nguồn]]; toán tử symplectic cho PDE Hamilton [[2026-12-03_radar_SympNO_Intrinsic_structure-pre|nguồn]].
+- Điểm hoà vốn khi PINN/PINO thay mô phỏng phần tử hữu hạn cho tấm composite hàng không [[2026-12-03_radar_What_Parameter_and_Boundary-Op|nguồn]]; dự đoán tính chất hỗn hợp như điện giải pin [[2026-12-03_radar_Predicting_Multicomponent_Mixt|nguồn]].
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý (chi tiết)|Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý — chi tiết]]
 
-## Nguồn (14)
+## Nguồn (19)
+- [[2026-12-03_radar_HELIOS_Generative_Multi-modal_|HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas]] · [link](https://arxiv.org/abs/2612.02743) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Machine_Learning_Moment_Closur|Machine Learning Moment Closure for the Radiative Transfer Equation: Enforcing Hyperbolicity and Wave-Speed Bounds]] · [link](https://arxiv.org/abs/2612.02853) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_SympNO_Intrinsic_structure-pre|SympNO: Intrinsic structure-preserving symplectic neural operator for Hamiltonian PDEs]] · [link](https://arxiv.org/abs/2612.02462) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_What_Parameter_and_Boundary-Op|What Parameter and Boundary-Operator Revisions Cost a Physics-Informed Surrogate: Break-Even Reuse in Composite Cure-Cycle Optimization]] · [link](https://arxiv.org/abs/2612.03173) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Predicting_Multicomponent_Mixt|Predicting Multicomponent Mixture Properties with Hierarchical Representation Learning]] · [link](https://arxiv.org/abs/2612.02688) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-27_radar_PINN-Slicer_Exploiting_Rotatio|PINN-Slicer: Exploiting Rotational Symmetry to Solve the Photon Orbit Equation Around a Black Hole]] · [link](https://arxiv.org/abs/2611.33953) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Multi-agent_System_for_Automat|Multi-agent System for Automatic Discovery of Pareto-optimal Meta-solvers for PDEs]] · [link](https://arxiv.org/abs/2611.31611) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Geophysics-informed_invertible|Geophysics-informed invertible operator network for Bayesian geophysical inversion]] · [link](https://arxiv.org/abs/2611.33178) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

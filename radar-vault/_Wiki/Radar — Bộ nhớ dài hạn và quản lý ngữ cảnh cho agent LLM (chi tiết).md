@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 13
+source_count: 15
 ---
 
 # Bộ nhớ dài hạn và quản lý ngữ cảnh cho agent LLM — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Bộ nhớ dài hạn và quản lý ngữ cảnh cho agent LLM]] · 13 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Bộ nhớ dài hạn và quản lý ngữ cảnh cho agent LLM]] · 15 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -28,7 +28,15 @@ source_count: 13
 - 'Forget Freely, Grep Later': bộ nhớ không mất mát, không cần index cho agent dài hạn — thay vì tóm tắt, che hay bộ nhớ cấu trúc vốn buộc quyết định trước giữ gì. [[2026-11-21_radar_Forget_Freely_Grep_Later_Lossl|nguồn]]
 - ARISE: bộ nhớ tự tiến hoá thực dụng cho agent doanh nghiệp vừa chính xác vừa tiết kiệm chi phí khi mô hình và workflow thay đổi liên tục. [[2026-11-21_radar_ARISE_Practical_Self-Evolving_|nguồn]]
 
-## Nguồn (13)
+**🔄 Bổ sung 2026-12-04:**
+2 bài arXiv (3/12) về bộ nhớ và ngữ cảnh của agent.
+
+- Schema-Mem: bộ nhớ có cấu trúc, tự tiến hoá cho agent hội thoại dài hạn, thay cho lưu văn bản phẳng hay tóm tắt thô [[2026-12-03_radar_Schema-Mem_Structured_and_Evol|nguồn]]
+- RACE: agent tự tiến hoá bộ luật trong ngữ cảnh từ các lần chạy trước để thích nghi lĩnh vực chuyên biệt khi trọng số cố định [[2026-12-03_radar_RACE_Rule-evolving_Agentic_Con|nguồn]]
+
+## Nguồn (15)
+- [[2026-12-03_radar_Schema-Mem_Structured_and_Evol|Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge]] · [link](https://arxiv.org/abs/2612.03541) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_RACE_Rule-evolving_Agentic_Con|RACE: Rule-evolving Agentic Context Engineering]] · [link](https://arxiv.org/abs/2612.03366) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_When_Does_a_Memory_Descendant_|When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory]] · [link](https://arxiv.org/abs/2611.35443) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_TIMA_Test-Time_Internalization|TIMA: Test-Time Internalization for Agentic Memory]] · [link](https://arxiv.org/abs/2611.35707) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_FINDER_Studying_and_Repairing_|FINDER: Studying and Repairing What Test-Time Learning Changes in Deep-Research Agents]] · [link](https://arxiv.org/abs/2611.35455) · 📅 Tue, 01 Dec 2026 00:00:00 -0500

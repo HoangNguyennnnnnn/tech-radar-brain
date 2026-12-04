@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 13
+source_count: 15
 ---
 
 # Căn chỉnh và an toàn mô hình — giám sát, reward hacking, chuẩn mực văn hoá — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Căn chỉnh và an toàn mô hình — giám sát, reward hacking, chuẩn mực văn hoá]] · 13 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Căn chỉnh và an toàn mô hình — giám sát, reward hacking, chuẩn mực văn hoá]] · 15 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -28,7 +28,15 @@ source_count: 13
 - Đánh giá AI an toàn nhìn từ hệ thống: khi agent tự lập lại kế hoạch, thử lại, dùng tool, uỷ thác trong lúc bị đánh giá, năng lực hay hành vi không lường trước có thể xuất hiện mà kiểm soát hiện có không chặn được. [[2026-11-21_radar_Safe_AI_Evaluation_A_Systems_P|nguồn]]
 - Có làm mô hình tin sự thật sai chỉ bằng prompt được không — thay cho fine-tune tài liệu tổng hợp cho từng bộ niềm tin, phục vụ đánh giá căn chỉnh và 'model organism'. [[2026-11-21_radar_Can_you_make_models_believe_fa|nguồn]]
 
-## Nguồn (13)
+**🔄 Bổ sung 2026-12-04:**
+2 bài arXiv (3/12) về căn chỉnh hành vi hội thoại và tối ưu theo ưu tiên.
+
+- Lập kế hoạch lúc suy luận cho hội thoại nhiều lượt: tính trước câu trả lời sẽ ảnh hưởng hành vi người dùng ở lượt sau, thay vì chỉ tối ưu từng câu [[2026-12-03_radar_Imagine_Before_You_Answer_Infe|nguồn]]
+- DPO có entropy mục tiêu: kiểm soát độ tự tin của chính sách trên câu được ưa thích, tránh phân phối token quá nhọn [[2026-12-03_radar_Target-Entropy_Direct_Preferen|nguồn]]
+
+## Nguồn (15)
+- [[2026-12-03_radar_Imagine_Before_You_Answer_Infe|Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue]] · [link](https://arxiv.org/abs/2612.02814) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Target-Entropy_Direct_Preferen|Target-Entropy Direct Preference Optimization]] · [link](https://arxiv.org/abs/2612.03195) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_Prompt_Optimization_Makes_Rewa|Prompt Optimization Makes Reward Hacking Legible]] · [link](https://arxiv.org/abs/2611.35282) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-11-27_radar_Tells_of_a_Lying_Machine_Analy|Tells of a Lying Machine: Analyzing LLM-Generated Strategic Dialogue in Chinese Werewolf]] · [link](https://arxiv.org/abs/2611.33747) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_NORMCRAFT_Cultural_Norm_Genera|NORMCRAFT: Cultural Norm Generation for Context-Aware Language Model Alignment]] · [link](https://arxiv.org/abs/2611.33726) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

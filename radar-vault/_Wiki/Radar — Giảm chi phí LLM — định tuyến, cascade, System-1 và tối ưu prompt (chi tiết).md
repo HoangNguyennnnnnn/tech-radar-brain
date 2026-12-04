@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 6
+source_count: 7
 ---
 
 # Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt]] · 6 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt]] · 7 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -21,7 +21,13 @@ Một tin và 5 bài arXiv về giảm chi phí chạy LLM và agent.
 - 'ROI của ví dụ nhỏ': tối ưu in-context learning dưới ngân sách token cố định, vì prompt dài làm tăng chi phí và độ trễ. [[2026-11-21_radar_The_ROI_of_Small_Examples_Opti|nguồn]]
 - DoorDash giảm 98% chi phí tìm kiếm dùng LLM mà không mất độ chính xác (227 điểm HN). [[2026-12-01_radar_DoorDash_reduced_LLM_search_co|nguồn]]
 
-## Nguồn (6)
+**🔄 Bổ sung 2026-12-04:**
+1 bài arXiv (3/12) về tối ưu prompt.
+
+- DualBO: tối ưu prompt hộp đen bằng sinh ứng viên đa dạng và tối ưu Bayes gắn cả ngữ nghĩa lẫn hành vi [[2026-12-03_radar_DualBO_Diversity-Aware_Candida|nguồn]]
+
+## Nguồn (7)
+- [[2026-12-03_radar_DualBO_Diversity-Aware_Candida|DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search]] · [link](https://arxiv.org/abs/2612.02673) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_Not_Every_Input_Needs_Everythi|Not Every Input Needs Everything: Unifying Expert Gating, Model Cascades, and Agent Orchestration]] · [link](https://arxiv.org/abs/2611.34112) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Partial_Routing_Trace-Tuned_De|Partial Routing: Trace-Tuned Delegation for Resource-Efficient Agentic Workflows]] · [link](https://arxiv.org/abs/2611.33402) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_No_Fixed_Configuration_Is_Best|No Fixed Configuration Is Best: Context- and Cost-Aware Tuning of LLM Pipelines, with an Application to Schema Matching and Mapping]] · [link](https://arxiv.org/abs/2611.31864) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

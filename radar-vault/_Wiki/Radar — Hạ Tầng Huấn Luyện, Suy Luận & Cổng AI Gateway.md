@@ -1,29 +1,15 @@
 ---
-aliases:
-- vLLM Ascend
-- torchtitan
-- OpenVINO
-- FreeToken
-- OmniRoute
-- Jan AI
-- TorchTitan
-- nanochat
-- Jan
-- MoE
-source_count: 8
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 type: note
-updated: 2026-12-03
+tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
+aliases: ["vLLM Ascend", "torchtitan", "OpenVINO", "FreeToken", "OmniRoute", "Jan AI", "TorchTitan", "nanochat", "Jan", "MoE"]
+updated: 2026-12-04
+status: draft
+source_count: 9
 ---
 
 # Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway
 
-> 🔬 Nghiên cứu · 8 nguồn · 🗓 🔄 Cập nhật 2026-12-03
+> 🔬 Nghiên cứu · 9 nguồn · 🗓 🔄 Cập nhật 2026-12-04
 
 ## Điểm chính
 
@@ -70,12 +56,14 @@ updated: 2026-12-03
 - Tối ưu hóa phần cứng cho AI: `vLLM-ascend` hỗ trợ chip Huawei Ascend, `OpenVINO` tối ưu hóa trên chip Intel.
 - `torchtitan` và `nanochat` cung cấp nền tảng huấn luyện mô hình quy mô lớn với mã nguồn mở, dễ tiếp cận cho nghiên cứu.
 - `FreeToken` cho phép chạy các mô hình Mixture-of-Experts (MoE) khổng lồ trên phần cứng tiêu dùng cá nhân.
+- NVIDIA Mokka kiểm tra phần mềm GPU khi chưa có phần cứng, rồi chạy trên nền mô phỏng DSX Air để nghiệm thu 'nhà máy AI' trước khi giao máy [[2026-12-03_radar_How_to_Validate_an_AI_Factory_|nguồn]].
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway (chi tiết)|Hạ Tầng Huấn Luyện, Suy Luận & Cổng AI Gateway — chi tiết]]
 
-## Nguồn (8)
+## Nguồn (9)
+- [[2026-12-03_radar_How_to_Validate_an_AI_Factory_|How to Validate an AI Factory Software Stack Ahead of Hardware Delivery]] · [link](https://developer.nvidia.com/blog/how-to-validate-an-ai-factory-software-stack-ahead-of-hardware-delivery/) · 📅 2026-12-03T17:56:52Z
 - [[2026-11-21_radar_vllm-projectvllm-ascend|vllm-project/vllm-ascend]] · [link](https://github.com/vllm-project/vllm-ascend)
 - [[2026-11-21_radar_pytorchtorchtitan|pytorch/torchtitan]] · [link](https://github.com/pytorch/torchtitan)
 - [[2026-11-21_radar_openvinotoolkitopenvino|openvinotoolkit/openvino]] · [link](https://github.com/openvinotoolkit/openvino)
@@ -84,11 +72,3 @@ updated: 2026-12-03
 - [[2026-11-03_radar_FlashML-orgFreeToken|FlashML-org/FreeToken]] · [link](https://github.com/FlashML-org/FreeToken)
 - [[2026-11-01_radar_janhqjan|janhq/jan]] · [link](https://github.com/janhq/jan)
 - [[2026-11-03_radar_patchy631ai-engineering-hub|patchy631/ai-engineering-hub]] · [link](https://github.com/patchy631/ai-engineering-hub)
-
-## Liên quan
-- [[Radar — Khung phát triển và tối ưu hóa hiệu năng Học máy (Machine Learning & Inference]]
-- [[Radar — Hạ tầng AI, Phục vụ Mô hình (Serving) & Tối ưu hóa Phần cứng]]
-- [[Radar — Tối ưu hóa hạ tầng, Huấn luyện & Phục vụ Mô hình AI]]
-- [[Radar — Hạ tầng suy luận, Huấn luyện & Mô hình AI phân tán]]
-- [[Radar — Nghiên cứu & Phát triển mô hình AI]]
-- [[Radar — Hạ tầng kỹ thuật & Hiệu năng AI]]

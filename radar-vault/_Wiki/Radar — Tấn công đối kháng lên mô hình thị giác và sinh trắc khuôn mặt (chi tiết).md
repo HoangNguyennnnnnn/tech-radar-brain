@@ -1,14 +1,14 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
+updated: 2026-12-04
 status: draft
-source_count: 7
+source_count: 8
 ---
 
 # Tấn công đối kháng lên mô hình thị giác và sinh trắc khuôn mặt — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Tấn công đối kháng lên mô hình thị giác và sinh trắc khuôn mặt]] · 7 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Tấn công đối kháng lên mô hình thị giác và sinh trắc khuôn mặt]] · 8 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -22,7 +22,13 @@ source_count: 7
 - 'Learning to Verify': huấn luyện bộ kiểm riêng dẫn bằng chữ ký để phát hiện ví dụ đối kháng thích ứng, giữ nguyên bộ phân loại gốc. [[2026-11-21_radar_Learning_to_Verify_Signature-G|nguồn]]
 - Điều khiển phản hồi mật độ để tăng tính chuyển giao của tấn công đối kháng thưa dạng sinh. [[2026-11-21_radar_Density_Feedback_Control_for_T|nguồn]]
 
-## Nguồn (7)
+**🔄 Bổ sung 2026-12-04:**
+1 bài arXiv (3/12) trình diễn tấn công vật lý lên nhận thức của xe tự hành.
+
+- Một miếng dán in đặt trên đường, tối ưu trong không gian latent của mô hình khuếch tán, phá cùng lúc ước lượng chuyển động, độ sâu và phân đoạn (RAFT, Depth-Anything-v2, PSPNet); demo bằng xe robot [[2026-12-03_radar_Investigating_the_Robustness_o|nguồn]]
+
+## Nguồn (8)
+- [[2026-12-03_radar_Investigating_the_Robustness_o|Investigating the Robustness of Multi-Model Driving Perception to a Joint Physical Patch]] · [link](https://arxiv.org/abs/2612.02676) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-27_radar_Beyond_Random_Starts_Amortized|Beyond Random Starts: Amortized Initialization for Adversarial Attacks on Vision-Language Models]] · [link](https://arxiv.org/abs/2611.33414) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_A_comprehensive_survey_of_deep|A comprehensive survey of deep face verification systems adversarial attacks and defense strategies]] · [link](https://arxiv.org/abs/2611.33231) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_On_the_Impact_of_Feature_Reduc|On the Impact of Feature Reduction Techniques on Adversarial Attacks]] · [link](https://arxiv.org/abs/2611.25004) · 📅 Fri, 20 Nov 2026 00:00:00 -0500

@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 14
+source_count: 19
 ---
 
 # Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý]] · 14 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý]] · 19 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -29,7 +29,21 @@ source_count: 14
 - DS3M: mô hình không gian trạng thái có cấu trúc sâu cho nhận dạng hệ động lực phi tuyến, chạy hiệu quả trên phần cứng hiện đại. [[2026-11-21_radar_DS3M_Deep_structured_state_spa|nguồn]]
 - Vượt rào rời rạc hoá khi học mô phỏng vật lý liên tục từ quan sát thưa và phân bố ngẫu nhiên. [[2026-11-21_radar_Breaking_the_Discretization_Ba|nguồn]]
 
-## Nguồn (14)
+**🔄 Bổ sung 2026-12-04:**
+5 bài arXiv (3/12) về học máy cho vật lý, hoá học và kỹ thuật.
+
+- HELIOS: mô hình sinh flow-matching tự giám sát điền tín hiệu chẩn đoán bị thiếu trong plasma nhiệt hạch mà vẫn giữ dấu hiệu bất ổn rối [[2026-12-03_radar_HELIOS_Generative_Multi-modal_|nguồn]]
+- Đóng mô men bằng mạng nơ-ron cho phương trình truyền bức xạ, bảo đảm tính hyperbolic và tốc độ đặc trưng không vượt tốc độ ánh sáng [[2026-12-03_radar_Machine_Learning_Moment_Closur|nguồn]]
+- SympNO: toán tử nơ-ron bảo toàn cấu trúc symplectic nội tại để học ánh xạ dòng của PDE Hamilton [[2026-12-03_radar_SympNO_Intrinsic_structure-pre|nguồn]]
+- Tính điểm hoà vốn: PINN/PINO phải được dùng lại bao nhiêu lần mới đáng thay mô phỏng phần tử hữu hạn khi tối ưu chu trình đóng rắn tấm composite carbon-epoxy hàng không [[2026-12-03_radar_What_Parameter_and_Boundary-Op|nguồn]]
+- Dự đoán tính chất hỗn hợp nhiều thành phần (điện giải pin, chất lỏng ion, dung môi eutectic sâu) bằng học biểu diễn phân cấp, không cố định vai trò dung môi hay muối [[2026-12-03_radar_Predicting_Multicomponent_Mixt|nguồn]]
+
+## Nguồn (19)
+- [[2026-12-03_radar_HELIOS_Generative_Multi-modal_|HELIOS: Generative Multi-modal Imputation Preserves Turbulent Instability Signatures in Fusion Plasmas]] · [link](https://arxiv.org/abs/2612.02743) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Machine_Learning_Moment_Closur|Machine Learning Moment Closure for the Radiative Transfer Equation: Enforcing Hyperbolicity and Wave-Speed Bounds]] · [link](https://arxiv.org/abs/2612.02853) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_SympNO_Intrinsic_structure-pre|SympNO: Intrinsic structure-preserving symplectic neural operator for Hamiltonian PDEs]] · [link](https://arxiv.org/abs/2612.02462) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_What_Parameter_and_Boundary-Op|What Parameter and Boundary-Operator Revisions Cost a Physics-Informed Surrogate: Break-Even Reuse in Composite Cure-Cycle Optimization]] · [link](https://arxiv.org/abs/2612.03173) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Predicting_Multicomponent_Mixt|Predicting Multicomponent Mixture Properties with Hierarchical Representation Learning]] · [link](https://arxiv.org/abs/2612.02688) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-27_radar_PINN-Slicer_Exploiting_Rotatio|PINN-Slicer: Exploiting Rotational Symmetry to Solve the Photon Orbit Equation Around a Black Hole]] · [link](https://arxiv.org/abs/2611.33953) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Multi-agent_System_for_Automat|Multi-agent System for Automatic Discovery of Pareto-optimal Meta-solvers for PDEs]] · [link](https://arxiv.org/abs/2611.31611) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Geophysics-informed_invertible|Geophysics-informed invertible operator network for Bayesian geophysical inversion]] · [link](https://arxiv.org/abs/2611.33178) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

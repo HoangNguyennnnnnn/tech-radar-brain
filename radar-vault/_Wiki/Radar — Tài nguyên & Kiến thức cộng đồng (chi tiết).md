@@ -1,20 +1,26 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-27
+updated: 2026-12-04
 status: draft
-source_count: 15
+source_count: 16
 ---
 
 # Tài nguyên & Kiến thức cộng đồng — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Tài nguyên & Kiến thức cộng đồng]] · 15 nguồn · 🗓 2026-10-27
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Tài nguyên & Kiến thức cộng đồng]] · 16 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
 Đây là nhóm các dự án hỗ trợ hạ tầng và kiến thức. **Bend** giới thiệu một ngôn ngữ lập trình mới tập trung vào hiệu suất và khả năng kiểm chứng lỗi. **Agent Skills** cung cấp một chuẩn chung để các Agent có thể chia sẻ kỹ năng và kiến thức. Các dự án như **Trilium** (ghi chú) hay **Redlib** (giao diện Reddit riêng tư) phục vụ nhu cầu quản lý thông tin cá nhân và bảo mật. Ngoài ra, các công cụ như **Mailu** (server email) hay **Umami** (phân tích web) cung cấp các giải pháp thay thế mã nguồn mở cho các dịch vụ thương mại phổ biến.
 
-## Nguồn (15)
+**🔄 Bổ sung 2026-12-04:**
+1 tin Hacker News (3/12).
+
+- Trang tổng hợp (2007) các câu nói nổi tiếng chê phần mềm, như 'hơn 90% code là rác', lên lại Hacker News [[2026-12-03_radar_All_software_sucks_2007|nguồn]]
+
+## Nguồn (16)
+- [[2026-12-03_radar_All_software_sucks_2007|All software sucks (2007)]] · [link](https://harmful.cat-v.org/software/) · 📅 Thu, 03 Dec 2026 13:16:56 +0000
 - [[2026-10-27_radar_mantrakp04ardia|mantrakp04/ardia]] · [link](https://github.com/mantrakp04/ardia)
 - [[2026-10-27_radar_ayangwebBongoCat|ayangweb/BongoCat]] · [link](https://github.com/ayangweb/BongoCat)
 - [[2026-10-26_radar_jbiaojerryebook-treasure-chest|jbiaojerry/ebook-treasure-chest]] · [link](https://github.com/jbiaojerry/ebook-treasure-chest)

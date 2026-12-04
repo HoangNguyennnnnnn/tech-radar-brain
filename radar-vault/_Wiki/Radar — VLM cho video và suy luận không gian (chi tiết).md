@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 10
+source_count: 17
 ---
 
 # VLM cho video và suy luận không gian — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — VLM cho video và suy luận không gian]] · 10 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — VLM cho video và suy luận không gian]] · 17 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -25,7 +25,25 @@ source_count: 10
 - EgoPass-Bench: nhận diện vật có thể cản lối đi của người đeo camera trong video góc nhìn thứ nhất. [[2026-11-21_radar_EgoPass-Bench_Identifying_Obje|nguồn]]
 - Căn chỉnh không gian và thời gian tách rời cho bài toán định vị đối tượng trong video theo câu hỏi ngôn ngữ. [[2026-11-21_radar_Bridging_Time_and_Space_Decoup|nguồn]]
 
-## Nguồn (10)
+**🔄 Bổ sung 2026-12-04:**
+7 bài arXiv (3/12) về hiểu video và chuyển động của mô hình đa phương thức.
+
+- MEANDER: kiểm tra VLM có hiểu quỹ đạo chuyển động 3D qua nhiều góc nhìn hay chỉ dựa vào dấu hiệu 2D và ngoại hình, rồi đề xuất cách thu hẹp khoảng cách [[2026-12-03_radar_MEANDER_Diagnosing_and_Bridgin|nguồn]]
+- Thêm nhiệm vụ dự đoán nội dung hình ảnh chưa thấy làm tín hiệu giám sát bổ sung cho video LLM, vốn chỉ được dạy bằng ngôn ngữ [[2026-12-03_radar_Prediction_Can_Benefit_Underst|nguồn]]
+- QUOTE: nén token video theo truy vấn bằng vận chuyển tối ưu không cân bằng, không cần tham số, cho bài toán định vị thời điểm trong video [[2026-12-03_radar_QUOTE_Query-Anchored_Unbalance|nguồn]]
+- Bộ nhớ cân bằng cho MLLM xem video phát trực tiếp siêu dài, tránh lệch về khung hình gần đây làm mờ nội dung cũ [[2026-12-03_radar_Remembering_What_Matters_Balan|nguồn]]
+- MLLM khó phân biệt hai video cùng nội dung khác cấu trúc thời gian; thông tin thời gian từ bộ mã hoá thị giác mất dần qua các lớp giải mã và được khôi phục không cần nhãn [[2026-12-03_radar_Seen_Forgotten_Regained_Label-|nguồn]]
+- Dự đoán hành động sắp tới trong video bằng khuếch tán ý định, xử lý cả quan sát thiếu lẫn việc một quan sát ứng với nhiều ý định [[2026-12-03_radar_Intent_Makes_the_Difference_In|nguồn]]
+- HAViST: chưng cất thông tin không gian–thời gian từ MLLM sang mô hình nghe–nhìn nhẹ để chạy thời gian thực trên thiết bị yếu [[2026-12-03_radar_HAViST_Heterogeneous_Audio-Vis|nguồn]]
+
+## Nguồn (17)
+- [[2026-12-03_radar_MEANDER_Diagnosing_and_Bridgin|MEANDER: Diagnosing and Bridging the Motion-Geometry Gap in Vision-Language Models]] · [link](https://arxiv.org/abs/2612.02737) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Prediction_Can_Benefit_Underst|Prediction Can Benefit Understanding: Visual Prediction as Complementary Supervision for Video LLMs]] · [link](https://arxiv.org/abs/2612.02876) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_QUOTE_Query-Anchored_Unbalance|QUOTE: Query-Anchored Unbalanced Optimal Transport for Efficient Video Temporal Grounding]] · [link](https://arxiv.org/abs/2612.02686) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Remembering_What_Matters_Balan|Remembering What Matters: Balanced Memory for Ultra-Long Streaming Videos]] · [link](https://arxiv.org/abs/2612.02863) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Seen_Forgotten_Regained_Label-|Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs]] · [link](https://arxiv.org/abs/2612.03034) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Intent_Makes_the_Difference_In|Intent Makes the Difference: Intention Diffusion for Action Anticipation]] · [link](https://arxiv.org/abs/2612.03041) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_HAViST_Heterogeneous_Audio-Vis|HAViST: Heterogeneous Audio-Visual Spatial-Temporal Distillation]] · [link](https://arxiv.org/abs/2612.02732) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-27_radar_Streaming_Tax_Can_Streaming_VL|Streaming Tax: Can Streaming VLMs Replace Their Offline Parents?]] · [link](https://arxiv.org/abs/2611.33474) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_SpatialCraft_Evolving_Procedur|SpatialCraft: Evolving Procedural Intelligence from Experience and Skills for Spatial Reasoning Agents]] · [link](https://arxiv.org/abs/2611.31475) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Searching_Ultra-Long_Videos_wi|Searching Ultra-Long Videos with Decision Models]] · [link](https://arxiv.org/abs/2611.33368) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

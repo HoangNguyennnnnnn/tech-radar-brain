@@ -1,15 +1,15 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["sinh video", "chuyển động người–vật", "nhân vật 3D", "NVFP4", "renderer thần kinh"]
-updated: 2026-12-03
+aliases: ["sinh video", "chuyển động người–vật", "nhân vật 3D", "NVFP4", "renderer thần kinh", "LogicDirector", "text-to-video"]
+updated: 2026-12-04
 status: draft
-source_count: 10
+source_count: 11
 ---
 
 # Sinh video, chuyển động và nội dung 3D
 
-> 🔬 Nghiên cứu · 10 nguồn · 🗓 🆕 Mới 2026-12-03
+> 🔬 Nghiên cứu · 11 nguồn · 🗓 🔄 Cập nhật 2026-12-04
 
 ## Điểm chính
 
@@ -17,12 +17,14 @@ source_count: 10
 - Tốc độ và nén: sparse attention lượng tử NVFP4 cho sinh video (JetDiffusion) [[2026-11-27_radar_JetDiffusion_Pushing_the_Speed|nguồn]]; nén video sinh tạo có LLM dẫn đường [[2026-11-27_radar_LLMVC_Large_Language_Model-Gui|nguồn]].
 - 3D và chuyển động: tạo dáng nhân vật 3D feed-forward [[2026-11-21_radar_Make-It-Poseable_Feed-forward_|nguồn]]; thao tác vật thể 3D từ một ảnh [[2026-11-21_radar_OMINI_Towards_Consistent_3D_Ob|nguồn]]; chuyển động người–vật phối hợp [[2026-11-21_radar_CoRelate_Coordinated_Human-Obj|nguồn]]; agent sinh tương tác người–cảnh dài hạn [[2026-11-21_radar_Inhabitant_An_Agent_Framework_|nguồn]].
 - PenGPT sinh chữ viết tay theo nét của người lạ chỉ từ 1–3 từ mẫu [[2026-11-25_radar_PenGPT_A_Generative_Transforme|nguồn]].
+- LogicDirector buộc mô hình text-to-video tuân theo quan hệ thời gian cơ bản giữa các sự kiện [[2026-12-03_radar_LogicDirector_Enforcing_Tempor|nguồn]].
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Sinh video, chuyển động và nội dung 3D (chi tiết)|Sinh video, chuyển động và nội dung 3D — chi tiết]]
 
-## Nguồn (10)
+## Nguồn (11)
+- [[2026-12-03_radar_LogicDirector_Enforcing_Tempor|LogicDirector: Enforcing Temporal Composition in Text-to-Video Generation]] · [link](https://arxiv.org/abs/2612.02684) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_PoVi_Agentic_Poetry-to-Video_G|PoVi: Agentic Poetry-to-Video Generation with Knowledge Grounding and Figurative Understanding]] · [link](https://arxiv.org/abs/2611.34690) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_Neural_Rendering_Compiler_Gene|Neural Rendering Compiler: Generative Video Models as Programmable Renderers]] · [link](https://arxiv.org/abs/2611.34680) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_LLMVC_Large_Language_Model-Gui|LLMVC: Large Language Model-Guided Generative Video Compression]] · [link](https://arxiv.org/abs/2611.33580) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

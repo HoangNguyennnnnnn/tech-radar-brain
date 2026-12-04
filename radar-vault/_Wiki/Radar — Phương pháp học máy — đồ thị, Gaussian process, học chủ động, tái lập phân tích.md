@@ -1,15 +1,15 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["học đồ thị", "Gaussian process", "học chủ động", "giảm chiều", "tái lập"]
-updated: 2026-12-03
+aliases: ["học đồ thị", "Gaussian process", "học chủ động", "giảm chiều", "tái lập", "conformal", "độ bất định hồi quy", "sheaf"]
+updated: 2026-12-04
 status: draft
-source_count: 12
+source_count: 15
 ---
 
 # Phương pháp học máy — đồ thị, Gaussian process, học chủ động, tái lập phân tích
 
-> 🔬 Nghiên cứu · 12 nguồn · 🗓 🆕 Mới 2026-12-03
+> 🔬 Nghiên cứu · 15 nguồn · 🗓 🔄 Cập nhật 2026-12-04
 
 ## Điểm chính
 
@@ -17,12 +17,16 @@ source_count: 12
 - Độ tin cậy số học và thống kê: độ chính xác double là ràng buộc ẩn khi tối ưu Gaussian process [[2026-11-27_radar_The_Danger_of_Double_Precision|nguồn]]; prior do LLM gợi ý chỉ có ích trong một số điều kiện [[2026-11-24_radar_When_Do_LLM-Elicited_Priors_He|nguồn]]; độ nhạy của giảm chiều [[2026-11-27_radar_A_Perturbation-Driven_Framewor|nguồn]].
 - Dữ liệu không hoàn hảo: oracle từ chối gán nhãn cũng mang thông tin [[2026-11-21_radar_Risk-optimal_active_learning_w|nguồn]]; thiếu phương thức sau triển khai [[2026-11-21_radar_Risk-Controlled_Correction_for|nguồn]]; tập thô mờ cho dữ liệu thiếu [[2026-11-27_radar_Conservative_Overlap_Fuzzy_Rou|nguồn]].
 - Tái lập: có code chưa đủ, cần ghi lại chuỗi quyết định phân tích [[2026-11-27_radar_Code_availability_is_not_enoug|nguồn]]; chỉ số DISCO cho phân cụm theo mật độ [[2026-11-21_radar_Fast_and_Memory-Light_Evaluati|nguồn]]; INR học từ thô đến tinh [[2026-11-27_radar_ProPolar_Progressive_Polar_Dec|nguồn]].
+- Độ bất định: phân phối dự đoán hậu kiểm cho mô hình hồi quy đã triển khai (NLED) [[2026-12-03_radar_A_General_Framework_for_Post-H|nguồn]]; dự đoán bảo giới cho bộ phân loại thiếu phương thức [[2026-12-03_radar_Conformal_Prediction_with_Nest|nguồn]]; học từ điển sheaf cho tín hiệu mạng [[2026-12-03_radar_Sheaf_Dictionary_Learning_for_|nguồn]].
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Phương pháp học máy — đồ thị, Gaussian process, học chủ động, tái lập phân tích (chi tiết)|Phương pháp học máy — đồ thị, Gaussian process, học chủ động, tái lập phân tích — chi tiết]]
 
-## Nguồn (12)
+## Nguồn (15)
+- [[2026-12-03_radar_A_General_Framework_for_Post-H|A General Framework for Post-Hoc Predictive Distributions on Fixed Regression Models via Local Error Distributions]] · [link](https://arxiv.org/abs/2612.02727) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Conformal_Prediction_with_Nest|Conformal Prediction with Nested Modality Masks]] · [link](https://arxiv.org/abs/2612.02928) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Sheaf_Dictionary_Learning_for_|Sheaf Dictionary Learning for Heterogeneous Network Signals]] · [link](https://arxiv.org/abs/2612.02783) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_StrikeTwice_Reusable_Graph_Rep|StrikeTwice: Reusable Graph Representations for Path Prediction]] · [link](https://arxiv.org/abs/2611.35308) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_From_Shared_Patterns_to_Indivi|From Shared Patterns to Individual Evidence: Two-Stage Reasoning for Emerging Entities in Temporal Knowledge Graphs]] · [link](https://arxiv.org/abs/2611.34708) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_The_Danger_of_Double_Precision|The Danger of Double Precision: Working Precision as a Hidden Constraint in Gaussian Process Maximum Likelihood]] · [link](https://arxiv.org/abs/2611.33647) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

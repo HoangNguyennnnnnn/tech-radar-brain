@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 12
+source_count: 15
 ---
 
 # Phương pháp học máy — đồ thị, Gaussian process, học chủ động, tái lập phân tích — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Phương pháp học máy — đồ thị, Gaussian process, học chủ động, tái lập phân tích]] · 12 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Phương pháp học máy — đồ thị, Gaussian process, học chủ động, tái lập phân tích]] · 15 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -27,7 +27,17 @@ source_count: 12
 - Đánh giá phân cụm theo mật độ nhanh, nhẹ bộ nhớ bằng chỉ số DISCO (gói discoCVI cho R), chấm cả chất lượng nhãn nhiễu. [[2026-11-21_radar_Fast_and_Memory-Light_Evaluati|nguồn]]
 - Đánh giá huấn luyện bất biến cho bộ suy luận thuật toán đồ thị bằng đối chứng 'đổi đáp án' có chứng nhận — xem mô hình có mất độ nhạy với thay đổi quan trọng không. [[2026-11-21_radar_Evaluating_invariance_training|nguồn]]
 
-## Nguồn (12)
+**🔄 Bổ sung 2026-12-04:**
+3 bài arXiv (3/12) về độ bất định và học trên đồ thị.
+
+- NLED: khung hậu kiểm gắn phân phối dự đoán (độ bất định) cho mô hình hồi quy đã triển khai, không cần huấn luyện lại [[2026-12-03_radar_A_General_Framework_for_Post-H|nguồn]]
+- Dự đoán bảo giới (conformal) cho bộ phân loại đa phương thức thiếu đầu vào: hiệu chỉnh theo mặt nạ lồng nhau thay vì chia dữ liệu cho từng tổ hợp phương thức [[2026-12-03_radar_Conformal_Prediction_with_Nest|nguồn]]
+- Học từ điển dạng sheaf cho tín hiệu mạng không đồng nhất, mở rộng từ tín hiệu vô hướng sang vector [[2026-12-03_radar_Sheaf_Dictionary_Learning_for_|nguồn]]
+
+## Nguồn (15)
+- [[2026-12-03_radar_A_General_Framework_for_Post-H|A General Framework for Post-Hoc Predictive Distributions on Fixed Regression Models via Local Error Distributions]] · [link](https://arxiv.org/abs/2612.02727) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Conformal_Prediction_with_Nest|Conformal Prediction with Nested Modality Masks]] · [link](https://arxiv.org/abs/2612.02928) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Sheaf_Dictionary_Learning_for_|Sheaf Dictionary Learning for Heterogeneous Network Signals]] · [link](https://arxiv.org/abs/2612.02783) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_StrikeTwice_Reusable_Graph_Rep|StrikeTwice: Reusable Graph Representations for Path Prediction]] · [link](https://arxiv.org/abs/2611.35308) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_From_Shared_Patterns_to_Indivi|From Shared Patterns to Individual Evidence: Two-Stage Reasoning for Emerging Entities in Temporal Knowledge Graphs]] · [link](https://arxiv.org/abs/2611.34708) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_The_Danger_of_Double_Precision|The Danger of Double Precision: Working Precision as a Hidden Constraint in Gaussian Process Maximum Likelihood]] · [link](https://arxiv.org/abs/2611.33647) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

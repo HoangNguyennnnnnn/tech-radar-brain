@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 10
+source_count: 13
 ---
 
 # Kiến trúc mô hình ngôn ngữ — linear attention, bảng n-gram, RoPE, residual — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Kiến trúc mô hình ngôn ngữ — linear attention, bảng n-gram, RoPE, residual]] · 10 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Kiến trúc mô hình ngôn ngữ — linear attention, bảng n-gram, RoPE, residual]] · 13 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -25,7 +25,17 @@ Một tin và 9 bài arXiv về kiến trúc mô hình ngôn ngữ.
 - Chorus: embedding N-gram dùng chung với thích ứng theo lớp — bảng n-gram tăng dung lượng mô hình với chi phí tính toán thấp. [[2026-11-21_radar_Chorus_Shared_N-gram_Embedding|nguồn]]
 - Google Research DeepCrossAttention (DCA): kết hợp đầu ra các lớp trước bằng trọng số học được và cross-attention theo chiều sâu, chống loãng thông tin ở residual; chất lượng tương đương, nhanh hơn tới 3 lần. [[2026-11-28_radar_Googles_DeepCrossAttention_ach|nguồn]]
 
-## Nguồn (10)
+**🔄 Bổ sung 2026-12-04:**
+3 bài arXiv (3/12) về kiến trúc attention, MoE và bộ mã hoá đa phương thức.
+
+- Attention theo quy tắc Born (xác suất đo lượng tử) là nhân hữu hạn chính xác, cho attention dưới bậc hai và suy luận với trạng thái cố định [[2026-12-03_radar_Born_Attention_is_Linear_Exact|nguồn]]
+- MoE 'chuyên môn hoá trước định tuyến': cho các chuyên gia cạnh tranh không cần bộ định tuyến để đạt hiệu năng cao [[2026-12-03_radar_Specialization_Before_Routing_|nguồn]]
+- Đưa ngôn ngữ thành trung tâm của học biểu diễn đa phương thức để bộ mã hoá cảm nhận không bị trói vào một LLM cụ thể [[2026-12-03_radar_Language_as_a_First-Class_Citi|nguồn]]
+
+## Nguồn (13)
+- [[2026-12-03_radar_Born_Attention_is_Linear_Exact|Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement]] · [link](https://arxiv.org/abs/2612.02459) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Specialization_Before_Routing_|Specialization Before Routing: Router-Free Competition Unlocks High Hindsight Performance in Mixture-of-Experts]] · [link](https://arxiv.org/abs/2612.03136) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Language_as_a_First-Class_Citi|Language as a First-Class Citizen in Multimodal Representation Learning]] · [link](https://arxiv.org/abs/2612.02712) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_Stable_Gated_DeltaNet-2_Unders|Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability]] · [link](https://arxiv.org/abs/2611.34051) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_Bigger_Model_or_Bigger_Table_H|Bigger Model or Bigger Table? How Much Backbone a Chorus N-gram Module Replaces]] · [link](https://arxiv.org/abs/2611.34725) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_State_Space_Attention_Learning|State Space Attention: Learning Context-Dependent Memory Retention]] · [link](https://arxiv.org/abs/2611.33625) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

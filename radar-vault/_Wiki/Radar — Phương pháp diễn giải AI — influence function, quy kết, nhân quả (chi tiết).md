@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 6
+source_count: 11
 ---
 
 # Phương pháp diễn giải AI — influence function, quy kết, nhân quả — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Phương pháp diễn giải AI — influence function, quy kết, nhân quả]] · 6 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Phương pháp diễn giải AI — influence function, quy kết, nhân quả]] · 11 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -21,7 +21,21 @@ source_count: 6
 - Dải ổn định cho quy kết đặc trưng: dùng lõi, nucleolus, tập thương lượng của trò chơi phương sai giải thích để bổ sung cho giá trị Shapley vốn chỉ cho một con số mỗi đặc trưng. [[2026-11-21_radar_Stability_Bands_for_Feature_At|nguồn]]
 - 'Before the Choice': khung bằng chứng nghiên cứu biểu diễn 'hướng tới tương lai' trong LLM — quyết định quan sát được không cho biết phương án nào đã được cân nhắc bên trong. [[2026-11-21_radar_Before_the_Choice_An_Evidentia|nguồn]]
 
-## Nguồn (6)
+**🔄 Bổ sung 2026-12-04:**
+5 bài arXiv (3/12) về diễn giải mạng nơ-ron.
+
+- Khám phá mạch nhận biết vai trò: một thành phần có thể đóng vai khác nhau ở vị trí token khác nhau, nên mặt nạ theo vị trí cho mạch thưa hơn [[2026-12-03_radar_Same_Component_Different_Role_|nguồn]]
+- ProtoCDisco: khám phá khái niệm thị giác không giám sát từ biểu diễn của mô hình nền, gom mẫu lặp lại thành bộ từ vựng có cấu trúc [[2026-12-03_radar_ProtoCDisco_Unsupervised_Conce|nguồn]]
+- Nơ-ron của mô hình thị giác thường mã hoá nhiều khái niệm ở mọi lớp; đề xuất mô tả nhiều khái niệm cho mỗi đặc trưng thay vì một mô tả cho mỗi nơ-ron [[2026-12-03_radar_Polysemanticity_Persists_Acros|nguồn]]
+- Dùng LLM khám phá nhiều mô hình nút cổ chai khái niệm (CBM) tốt ngang nhau, giúp người dùng kiểm tra cách mô hình ra quyết định [[2026-12-03_radar_LLM-Assisted_Exploration_of_Eq|nguồn]]
+- Học dạng Schur dễ diễn giải cho ma trận trọng số hồi quy, đọc động lực mạng như một mạch ẩn gồm các khối chức năng [[2026-12-03_radar_Learning_interpretable_Schur_f|nguồn]]
+
+## Nguồn (11)
+- [[2026-12-03_radar_Same_Component_Different_Role_|Same Component, Different Role: Automatic Role-Aware Circuit Discovery]] · [link](https://arxiv.org/abs/2612.03340) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_ProtoCDisco_Unsupervised_Conce|ProtoCDisco: Unsupervised Concept Discovery using Foundation Model Representations]] · [link](https://arxiv.org/abs/2612.02829) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Polysemanticity_Persists_Acros|Polysemanticity Persists Across Layers: Multi-Concept Feature Descriptions for Vision Models]] · [link](https://arxiv.org/abs/2612.02560) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_LLM-Assisted_Exploration_of_Eq|LLM-Assisted Exploration of Equally Good Concept Bottleneck Models]] · [link](https://arxiv.org/abs/2612.03059) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Learning_interpretable_Schur_f|Learning interpretable Schur forms of recurrent weight matrices]] · [link](https://arxiv.org/abs/2612.02840) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_Under_the_Influence_--_of_What|Under the Influence -- of What? A Controlled Evaluation of Influence Functions]] · [link](https://arxiv.org/abs/2611.34373) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Not_All_Interpretation_Methods|Not All Interpretation Methods Are Created Equal: Tiered Evaluation of AI Interpretability]] · [link](https://arxiv.org/abs/2611.31833) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Constructive_Causal_Abstractio|Constructive Causal Abstraction and a Case Study in Mechanistic Interpretability]] · [link](https://arxiv.org/abs/2611.31795) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

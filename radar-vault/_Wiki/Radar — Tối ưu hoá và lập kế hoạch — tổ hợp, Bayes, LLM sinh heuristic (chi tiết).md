@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 8
+source_count: 14
 ---
 
 # Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic]] · 8 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic]] · 14 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -23,7 +23,23 @@ source_count: 8
 - Học với lớp MCMC tìm kiếm cục bộ — tích hợp lớp tối ưu tổ hợp vào mạng nơ-ron có bảo đảm lý thuyết kể cả khi solver không chính xác. [[2026-11-21_radar_Learning_with_Local_Search_MCM|nguồn]]
 - HapBO: tối ưu Bayes khai thác prior chuyên gia diễn đạt bằng ngôn ngữ tự nhiên (trực giác, tài liệu) thay vì phân phối toán học. [[2026-11-21_radar_HapBO_Harnessed_alpha-pi_Bayes|nguồn]]
 
-## Nguồn (8)
+**🔄 Bổ sung 2026-12-04:**
+6 bài arXiv (3/12) về tối ưu tổ hợp, tối ưu Bayes và cân bằng.
+
+- EpicCO: agent LLM cải tiến các bộ giải tối ưu tổ hợp hàng đầu, không chỉ sửa hàm lẻ trong bộ giải đơn giản [[2026-12-03_radar_EpicCO_Evolving_Frontier_Solve|nguồn]]
+- Thiết kế thí nghiệm Bayes trên đồ thị tìm kiếm: chứng nhận hành động đầu tiên là tối ưu mà không cần biết hết các bước tiếp theo [[2026-12-03_radar_Certify_the_decision_not_the_o|nguồn]]
+- Logic vị từ lạc quan (OPL) cho tối ưu Bayes đa mục tiêu khi các mục tiêu được đánh giá đồng thời ở những điểm khác nhau [[2026-12-03_radar_Optimistic_Predicate_Logic_Ret|nguồn]]
+- Phân tích nền tảng của bộ giải SAT dựa trên gradient: tương tác giữa quá trình tối ưu, cấu trúc bài toán, phép biến đổi công thức và mạng nơ-ron [[2026-12-03_radar_On_the_fundamentals_of_gradien|nguồn]]
+- Học cách giải bất đẳng thức biến phân không thế năng (cân bằng nhiều bên trong thị trường năng lượng, đấu giá, giao thông) bằng extragradient khấu hao, thay vì giải lại mỗi khi đổi tham số [[2026-12-03_radar_Learning_to_Solve_Non-Potentia|nguồn]]
+- Kiểm chứng và tinh chỉnh kết hợp nơ-ron–ký hiệu khi LLM dịch bài toán thực tế thành mô hình tối ưu, vì kiểm tra cả mô hình bằng tay rất khó [[2026-12-03_radar_Neuro-Symbolic_Verification_an|nguồn]]
+
+## Nguồn (14)
+- [[2026-12-03_radar_EpicCO_Evolving_Frontier_Solve|EpicCO: Evolving Frontier Solvers for Combinatorial Optimization with LLM Agents]] · [link](https://arxiv.org/abs/2612.02477) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Certify_the_decision_not_the_o|Certify the decision, not the outcome: Bayesian experimental design on search graphs]] · [link](https://arxiv.org/abs/2612.02877) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Optimistic_Predicate_Logic_Ret|Optimistic Predicate Logic: Rethinking Multi-Objective Bayesian Optimization]] · [link](https://arxiv.org/abs/2612.02926) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_On_the_fundamentals_of_gradien|On the fundamentals of gradient-based SAT solvers]] · [link](https://arxiv.org/abs/2612.02804) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Learning_to_Solve_Non-Potentia|Learning to Solve Non-Potential Variational Inequalities with Amortized Extragradient]] · [link](https://arxiv.org/abs/2612.02714) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Neuro-Symbolic_Verification_an|Neuro-Symbolic Verification and Refinement for LLM-Based Optimisation Modelling]] · [link](https://arxiv.org/abs/2612.02965) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_EvoScore_LLM-Guided_Evolutiona|EvoScore: LLM-Guided Evolutionary Program Search for Online Two-Dimensional Strip-Packing Heuristics]] · [link](https://arxiv.org/abs/2611.35655) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_After_15_Years_of_a_Sleeping_B|After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner]] · [link](https://arxiv.org/abs/2611.35069) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_General-Purpose_Decision_Model|General-Purpose Decision Models for AI Configuration Tuning]] · [link](https://arxiv.org/abs/2611.33190) · 📅 Fri, 27 Nov 2026 00:00:00 -0500

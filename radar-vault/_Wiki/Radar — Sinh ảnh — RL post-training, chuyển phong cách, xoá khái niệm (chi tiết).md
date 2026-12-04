@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 11
+source_count: 17
 ---
 
 # Sinh ảnh — RL post-training, chuyển phong cách, xoá khái niệm — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Sinh ảnh — RL post-training, chuyển phong cách, xoá khái niệm]] · 11 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Sinh ảnh — RL post-training, chuyển phong cách, xoá khái niệm]] · 17 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -26,7 +26,23 @@ source_count: 11
 - 'Show, Don't Tell': biến suy luận tiềm ẩn thành chính quá trình sinh ảnh, cho mô hình text-to-image suy luận và tinh chỉnh ngay trong lúc sinh. [[2026-11-21_radar_Show_Dont_Tell_Morphing_Latent|nguồn]]
 - CalibCache: hiệu chỉnh động lực đặc trưng giữa bước cache và bước tính đầy đủ cho diffusion transformer, giữ chất lượng khi tăng tốc sinh ảnh. [[2026-11-21_radar_CalibCache_Cache-to-Full_Featu|nguồn]]
 
-## Nguồn (11)
+**🔄 Bổ sung 2026-12-04:**
+6 bài arXiv (3/12) về tăng tốc, gỡ học và chỉnh sửa trong mô hình sinh ảnh.
+
+- Hiểu và gỡ học các đặc trưng thị giác chi tiết (biểu cảm, màu, kết cấu, trạng thái vật) trong mô hình khuếch tán, thay vì xoá cả khái niệm [[2026-12-03_radar_What_Where_and_How_Understandi|nguồn]]
+- fwDiT: chuyển tiếp đặc trưng nội bộ giữa các bước lấy mẫu của diffusion transformer, thay vì chỉ truyền qua latent ít chiều [[2026-12-03_radar_fwDiT_Boosting_Diffusion_Trans|nguồn]]
+- Bộ đệm bỏ bước cho mô hình khuếch tán: bỏ bước trước rồi bù sai sau để mẫu không trôi khỏi bản không dùng đệm [[2026-12-03_radar_Skip_Now_Correct_Later_Hindsig|nguồn]]
+- Linked flow: sau một bước tiền huấn luyện, flow matching sinh mẫu một bước nhanh và chính xác, tránh giải phương trình vi phân tốn kém [[2026-12-03_radar_Linked_flows_-_accelerating_fl|nguồn]]
+- Huấn luyện mô hình khuếch tán trên đa tạp cong theo kiểu khử nhiễu (DSM) nhờ thêm động lượng và tách bước, thay cho cách khớp điểm ngầm tốn kém [[2026-12-03_radar_Enabling_Denoising_Score_Match|nguồn]]
+- HoliLight: một khung chung cho hiểu nguồn sáng, ước lượng bản đồ môi trường và chiếu sáng lại ảnh, vốn được làm riêng rẽ [[2026-12-03_radar_HoliLight_Holistic_Lighting_Un|nguồn]]
+
+## Nguồn (17)
+- [[2026-12-03_radar_What_Where_and_How_Understandi|What, Where, and How: Understanding and Unlearning Visual Features in Diffusion Models]] · [link](https://arxiv.org/abs/2612.02745) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_fwDiT_Boosting_Diffusion_Trans|fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding]] · [link](https://arxiv.org/abs/2612.02632) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Skip_Now_Correct_Later_Hindsig|Skip Now, Correct Later: Hindsight Integration for Step-Skipping Diffusion Caching]] · [link](https://arxiv.org/abs/2612.02624) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Linked_flows_-_accelerating_fl|Linked flows - accelerating flow matching using instantaneous transformations]] · [link](https://arxiv.org/abs/2612.02460) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Enabling_Denoising_Score_Match|Enabling Denoising Score Matching Type Training for Manifold Diffusion Model via Momentum and Splitting]] · [link](https://arxiv.org/abs/2612.02640) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_HoliLight_Holistic_Lighting_Un|HoliLight: Holistic Lighting Understanding, Estimation, and Editing]] · [link](https://arxiv.org/abs/2612.02776) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_TIDIER_Text-to-Image_Alignment|TIDIER: Text-to-Image Alignment via Knowledge- Guided Hate Detection, InterprEtation, and Repair]] · [link](https://arxiv.org/abs/2611.35485) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-11-27_radar_What_Does_RL_Post-Training_Tea|What Does RL Post-Training Teach Text-to-Image Models? A Skill-Wise Analysis of Flow-GRPO]] · [link](https://arxiv.org/abs/2611.33316) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Understanding_Mode_Collapse_in|Understanding Mode Collapse in Diffusion Models under Classifier-Free Guidance]] · [link](https://arxiv.org/abs/2611.33719) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

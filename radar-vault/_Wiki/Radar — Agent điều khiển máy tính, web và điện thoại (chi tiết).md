@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 7
+source_count: 10
 ---
 
 # Agent điều khiển máy tính, web và điện thoại — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Agent điều khiển máy tính, web và điện thoại]] · 7 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Agent điều khiển máy tính, web và điện thoại]] · 10 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -22,7 +22,17 @@ Tin và nghiên cứu về agent dùng máy tính, trình duyệt và điện th
 - Ai2 ra MolmoWeb 2: họ agent web thị giác mở huấn luyện bằng RL, làm được tác vụ duyệt web dài; công bố báo cáo kỹ thuật, mô hình, dữ liệu, mã, demo. [[2026-12-02_radar_Introducing_MolmoWeb_2_Advanci|nguồn]]
 - NVIDIA hướng dẫn post-train Nemotron 3.5 Super VL thành computer-use agent chuyên biệt bằng NeMo Gym + NeMo RL trên một workflow trình duyệt, rồi đo hành vi thay đổi ở đâu. [[2026-12-01_radar_Post-Train_NVIDIA_Nemotron_35_|nguồn]]
 
-## Nguồn (7)
+**🔄 Bổ sung 2026-12-04:**
+3 bài arXiv (3/12) về agent điều khiển giao diện: môi trường thử, chi phí attention và chạy trên máy cá nhân.
+
+- CUAnything: biến bài thi agent dạng API thành môi trường giao diện đồ hoạ để thử agent nhìn màn hình, giữ nguyên tiêu chí chấm [[2026-12-03_radar_CUAnything_Turning_Programmati|nguồn]]
+- SparseGUI: attention thưa học được giúp agent GUI dài hạn giữ chi tiết ảnh màn hình từ nhiều bước trước mà không tốn chi phí attention đầy đủ [[2026-12-03_radar_SparseGUI_Accelerating_Long-Ho|nguồn]]
+- Đo agent điều khiển máy tính chạy trên máy cá nhân (UI-TARS, OSWorld) bằng độ trễ, token, VRAM thay vì chỉ đúng/sai; phát hiện 3 nút cổ chai, trong đó trạng thái phục vụ chiếm VRAM hơn cả trọng số [[2026-12-03_radar_Beyond_Binary_Benchmarks_Telem|nguồn]]
+
+## Nguồn (10)
+- [[2026-12-03_radar_CUAnything_Turning_Programmati|CUAnything: Turning Programmatic Workflows into Computer-Use Environments]] · [link](https://arxiv.org/abs/2612.02927) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_SparseGUI_Accelerating_Long-Ho|SparseGUI: Accelerating Long-Horizon GUI Agents with Learned Sparse Attention]] · [link](https://arxiv.org/abs/2612.02762) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Beyond_Binary_Benchmarks_Telem|Beyond Binary Benchmarks: Telemetry-Grounded Evaluation of On-Device Computer-Using Agents]] · [link](https://arxiv.org/abs/2612.02758) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-27_radar_One_Step_Four_Clocks_How_GUI_A|One Step, Four Clocks: How GUI Agents Fall Out of Step]] · [link](https://arxiv.org/abs/2611.31522) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Vanguard_Knowing_When_to_Trust|Vanguard: Knowing When to Trust the Draft in Speculative Vision-Language Agents]] · [link](https://arxiv.org/abs/2611.23917) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_ScaleDiag_Diagnosing_the_Limit|ScaleDiag: Diagnosing the Limits of Test-Time Scaling in GUI Grounding]] · [link](https://arxiv.org/abs/2611.25297) · 📅 Fri, 20 Nov 2026 00:00:00 -0500

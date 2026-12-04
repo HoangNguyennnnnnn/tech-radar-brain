@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 8
+source_count: 10
 ---
 
 # Mô hình ngôn ngữ khuếch tán — giải mã song song, chưng cất, lượng tử hoá — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Mô hình ngôn ngữ khuếch tán — giải mã song song, chưng cất, lượng tử hoá]] · 8 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Mô hình ngôn ngữ khuếch tán — giải mã song song, chưng cất, lượng tử hoá]] · 10 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -23,7 +23,15 @@ source_count: 8
 - Open CDLM: benchmark và thư viện cho mô hình ngôn ngữ khuếch tán liên tục — đánh giá cả độ khớp mô hình lẫn phân phối văn bản sinh ra. [[2026-11-24_radar_Open_CDLM_A_Benchmark_and_Libr|nguồn]]
 - Hé lộ token hỗ trợ để giải mã mô hình ngôn ngữ khuếch tán nhanh — cân bằng chất lượng và độ trễ khi cập nhật nhiều vị trí song song. [[2026-11-21_radar_Supportive_Token_Revealing_for|nguồn]]
 
-## Nguồn (8)
+**🔄 Bổ sung 2026-12-04:**
+2 bài arXiv (3/12) về mô hình ngôn ngữ khuếch tán và thứ tự sinh.
+
+- Chưng cất kiến thức ngôn ngữ từ mô hình tự hồi quy sang mô hình ngôn ngữ khuếch tán, xử lý chỗ khác nhau giữa hai cách sinh [[2026-12-03_radar_Distilling_Language_Knowledge_|nguồn]]
+- Với mô hình tự hồi quy thứ tự bất kỳ, xác suất log của một chuỗi phụ thuộc nhiều vào thứ tự giải mã; đề xuất chấm điểm lấy biên theo thứ tự [[2026-12-03_radar_Order-Marginalized_Scoring_for|nguồn]]
+
+## Nguồn (10)
+- [[2026-12-03_radar_Distilling_Language_Knowledge_|Distilling Language Knowledge Across Generative Processes]] · [link](https://arxiv.org/abs/2612.03006) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Order-Marginalized_Scoring_for|Order-Marginalized Scoring for Any-Order Autoregressive Models]] · [link](https://arxiv.org/abs/2612.02848) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_CommitQuant_Commitment-Aware_Q|CommitQuant: Commitment-Aware Quantization for Multimodal Diffusion Language Models]] · [link](https://arxiv.org/abs/2611.35760) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-11-27_radar_Rethinking_Knowledge_Distillat|Rethinking Knowledge Distillation for Diffusion Language Models]] · [link](https://arxiv.org/abs/2611.33670) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Pitfalls_of_Dependency-Ready_D|Pitfalls of Dependency-Ready Decoding for Masked Diffusion Language Models]] · [link](https://arxiv.org/abs/2611.33823) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

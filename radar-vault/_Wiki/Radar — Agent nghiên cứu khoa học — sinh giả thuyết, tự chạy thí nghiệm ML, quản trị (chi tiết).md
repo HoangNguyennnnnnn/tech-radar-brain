@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 9
+source_count: 14
 ---
 
 # Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị]] · 9 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị]] · 14 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -24,7 +24,21 @@ Hai tin và 7 bài arXiv về agent tự làm nghiên cứu khoa học.
 - Ai2: các nhà khoa học vạch ranh giới khi giao việc cho AI agent — giao việc nghiên cứu không bỏ trách nhiệm về cách làm (vd AI tổng quan tài liệu phải được kiểm tra có bỏ sót bằng chứng mâu thuẫn không); kèm tech report. [[2026-11-26_radar_Where_scientists_draw_the_line|nguồn]]
 - NVIDIA: post-train Nemotron để tăng độ chính xác trong miền khoa học cho agent nghiên cứu (lập kế hoạch, chạy mô phỏng, đánh giá, tự sửa qua nhiều vòng). [[2026-11-21_radar_Post-Training_NVIDIA_Nemotron_|nguồn]]
 
-## Nguồn (9)
+**🔄 Bổ sung 2026-12-04:**
+5 bài arXiv (3/12) về agent làm nghiên cứu: tái lập paper, tự chạy thí nghiệm, kiểm định và sinh ý tưởng.
+
+- ReproBoundary: 47 bài tái lập paper từ 7 hội nghị AI để đo coding agent tái lập nghiên cứu đáng tin tới đâu, chấm cả thực thi, khoảng cách kết quả, thời gian, token và an toàn [[2026-12-03_radar_ReproBoundary_How_Reliably_Can|nguồn]]
+- AutoModelX: khung tự nghiên cứu dài hạn cho ML công nghiệp, tách khám phá nhanh khỏi kiểm chứng theo giai đoạn vì thí nghiệm đắt và phản hồi chậm [[2026-12-03_radar_AutoModelX_Long-Horizon_AutoRe|nguồn]]
+- EvidenceTree: khung kiểm định giữ bảo đảm thống kê khi agent khoa học vừa chọn thí nghiệm vừa sửa giả thuyết [[2026-12-03_radar_EvidenceTree_An_Auditable_Conf|nguồn]]
+- MATSIM-AGENTS: khung agent mã nguồn mở trên siêu máy tính, kết hợp LLM, thế năng học máy (MLIP) và mô phỏng nguyên lý đầu để tự sinh giả thuyết và khảo sát vật liệu cấp nguyên tử [[2026-12-03_radar_MATSIM-AGENTS_A_Scalable_Agent|nguồn]]
+- EGAL: nhiều agent tranh luận đối kháng có dẫn chứng lúc suy luận để sinh ý tưởng nghiên cứu, vượt giới hạn kiến thức cố định của mô hình [[2026-12-03_radar_EGAL_Evidence-Grounded_Multi-A|nguồn]]
+
+## Nguồn (14)
+- [[2026-12-03_radar_ReproBoundary_How_Reliably_Can|ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?]] · [link](https://arxiv.org/abs/2612.03381) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_AutoModelX_Long-Horizon_AutoRe|AutoModelX: Long-Horizon AutoResearch for Industrial Machine Learning]] · [link](https://arxiv.org/abs/2612.03221) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_EvidenceTree_An_Auditable_Conf|EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents]] · [link](https://arxiv.org/abs/2612.02770) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_MATSIM-AGENTS_A_Scalable_Agent|MATSIM-AGENTS: A Scalable Agentic AI Framework for Atomistic Materials Investigation]] · [link](https://arxiv.org/abs/2612.03341) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_EGAL_Evidence-Grounded_Multi-A|EGAL: Evidence-Grounded Multi-Agent Adversarial Learning at Inference Time for Research Ideation]] · [link](https://arxiv.org/abs/2612.03867) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_FIG-MAC_A_Fine-grained_Inspira|FIG-MAC: A Fine-grained Inspiration Graph Empowered Multi-Agent Collaboration for Automated Scientific Hypothesis Generation]] · [link](https://arxiv.org/abs/2611.33563) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_REI_Learning_Ideation_from_Rep|REI: Learning Ideation from Repository Evolution]] · [link](https://arxiv.org/abs/2611.33183) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Steering_Automated_Scientific_|Steering Automated Scientific Discovery via Audited Epistemic Exploration]] · [link](https://arxiv.org/abs/2611.25214) · 📅 Fri, 20 Nov 2026 00:00:00 -0500

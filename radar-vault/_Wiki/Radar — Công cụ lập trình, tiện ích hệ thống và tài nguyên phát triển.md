@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Rust
 - TypeScript
@@ -13,9 +7,15 @@ aliases:
 - Dust
 - Alchemy
 - Rift
-updated: '2026-10-04'
-status: draft
 source_count: 9
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-04'
 ---
 
 # Công cụ lập trình, tiện ích hệ thống và tài nguyên phát triển

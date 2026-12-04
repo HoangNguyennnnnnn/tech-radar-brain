@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 6
+source_count: 11
 ---
 
 # Viễn thám, nông nghiệp và hệ sinh thái — dữ liệu và mô hình — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Viễn thám, nông nghiệp và hệ sinh thái — dữ liệu và mô hình]] · 6 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Viễn thám, nông nghiệp và hệ sinh thái — dữ liệu và mô hình]] · 11 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -21,7 +21,21 @@ source_count: 6
 - Khung thống nhất phát hiện thay đổi bề mặt từ ảnh viễn thám hai thời điểm với nhãn dị loại (mặt nạ pixel, nhãn ảnh, không nhãn…). [[2026-11-21_radar_Bridging_Supervision_Gaps_A_Un|nguồn]]
 - Đánh giá mô hình siêu phân giải cho ảnh viễn thám quy mô lớn qua chính các tác vụ giám sát hạ nguồn, không chỉ độ đẹp hình ảnh. [[2026-11-21_radar_Beyond_Visual_Fidelity_Benchma|nguồn]]
 
-## Nguồn (6)
+**🔄 Bổ sung 2026-12-04:**
+5 bài arXiv (3/12) về nông nghiệp và viễn thám.
+
+- So sánh 4 cách dựng 3D (Nerfacto, Instant-NGP, 3DGS, 2DGS) trên đậu tương, đậu xanh ngoài đồng chụp bằng điện thoại, drone và camera 360 gắn robot; ảnh dựng lại đẹp không phản ánh đúng hình học và chỉ số cây đo được [[2026-12-03_radar_3D_reconstruction_and_phenotyp|nguồn]]
+- Tiền huấn luyện mô hình nền viễn thám tiết kiệm tính toán, vì giới hạn nay nằm ở tài nguyên tính toán hơn là lượng ảnh vệ tinh [[2026-12-03_radar_Pale_Blue_Dot_on_a_Dime_Comput|nguồn]]
+- SOM-Gold: học biểu diễn so sánh cho thăm dò khoáng sản bằng ảnh siêu phổ khi dữ liệu địa chất có nhãn khan hiếm [[2026-12-03_radar_SOM-Gold_Comparative_Represent|nguồn]]
+- Mạng LSTM dự báo 1, 3, 7 ngày lưu lượng thoát nước ngầm và độ sâu mực nước ngầm ở ruộng, phục vụ quản lý nước thích ứng [[2026-12-03_radar_Short-Term_Forecasting_of_Subs|nguồn]]
+- Định vị địa lý xuyên góc nhìn (ảnh đường phố ↔ ảnh vệ tinh) theo hướng xác suất, tính cả thay đổi do thời tiết và ánh sáng ngày [[2026-12-03_radar_Rethinking_Cross-View_Geo-Loca|nguồn]]
+
+## Nguồn (11)
+- [[2026-12-03_radar_3D_reconstruction_and_phenotyp|3D reconstruction and phenotyping of plants in field conditions using drone-based and 360-degree panoramic imaging]] · [link](https://arxiv.org/abs/2612.02831) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Pale_Blue_Dot_on_a_Dime_Comput|Pale Blue Dot on a Dime: Compute-Efficient Foundation Model Pretraining for Remote Sensing]] · [link](https://arxiv.org/abs/2612.03025) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_SOM-Gold_Comparative_Represent|SOM-Gold: Comparative Representation Learning Framework for Hyperspectral Mineral Exploration]] · [link](https://arxiv.org/abs/2612.02464) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Short-Term_Forecasting_of_Subs|Short-Term Forecasting of Subsurface Drainage Flow and Water-Table Depth Using Deep Learning]] · [link](https://arxiv.org/abs/2612.03060) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Rethinking_Cross-View_Geo-Loca|Rethinking Cross-View Geo-Localization: A Probabilistic Motivation]] · [link](https://arxiv.org/abs/2612.02623) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-27_radar_Resource-Efficient_Multimodal_|Resource-Efficient Multimodal Fusion for Early Rice Blast Forecasting in Sustainable Agriculture]] · [link](https://arxiv.org/abs/2611.33237) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_MOVR-SAR_A_Multi-resolution_SA|MOVR-SAR: A Multi-resolution SAR Registration Dataset under Orbit-crossing and View-variant Imaging Differences]] · [link](https://arxiv.org/abs/2611.33673) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Benchmarking_Segmentation_Mode|Benchmarking Segmentation Models for Scalable Mangrove Mapping with Sentinel-1/2 Imagery]] · [link](https://arxiv.org/abs/2611.33369) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

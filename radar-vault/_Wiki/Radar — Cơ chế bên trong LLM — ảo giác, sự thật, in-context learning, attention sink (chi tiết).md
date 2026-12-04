@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 10
+source_count: 12
 ---
 
 # Cơ chế bên trong LLM — ảo giác, sự thật, in-context learning, attention sink — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Cơ chế bên trong LLM — ảo giác, sự thật, in-context learning, attention sink]] · 10 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Cơ chế bên trong LLM — ảo giác, sự thật, in-context learning, attention sink]] · 12 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -25,7 +25,15 @@ source_count: 10
 - Nắm động lực in-context learning bằng 'toán tử tác vụ' — giải thích cơ chế ICL và tránh phải xử lý lại toàn bộ ví dụ mỗi lần suy luận. [[2026-11-21_radar_Capturing_In-Context_Learning_|nguồn]]
 - 'BOS Summary': token đầu tiên quan trọng — hiện tượng attention sink dồn attention vào token BOS dưới mặt nạ nhân quả. [[2026-11-21_radar_BOS_Summary_The_First_Token_Ma|nguồn]]
 
-## Nguồn (10)
+**🔄 Bổ sung 2026-12-04:**
+2 bài arXiv (3/12) về ảo giác và cách mô hình cập nhật niềm tin.
+
+- UnCommit: gỡ thói 'cam kết quá mức' để giảm ảo giác, khi mô hình hay trả lời trôi chảy nhưng sai thay vì thừa nhận không chắc [[2026-12-03_radar_UnCommit_Unlearning_Overcommit|nguồn]]
+- Ở hai mô hình 8B, lan truyền thay đổi bằng chứng và đọc ra kết luận bị tách rời khi sửa niềm tin có chọn lọc: một token có thể lật phán quyết; công cụ EIC theo dõi bằng chứng ủng hộ/phản đối từng nhận định [[2026-12-03_radar_One_Token_Flips_the_Verdict_Hy|nguồn]]
+
+## Nguồn (12)
+- [[2026-12-03_radar_UnCommit_Unlearning_Overcommit|UnCommit: Unlearning Overcommitment to Reduce Hallucinations in Large Language Models]] · [link](https://arxiv.org/abs/2612.03002) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_One_Token_Flips_the_Verdict_Hy|One Token Flips the Verdict: Hypergraph Propagation and State Readout Dissociate in Selective Belief Revision]] · [link](https://arxiv.org/abs/2612.03544) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_Creativity_and_Hallucinations_|Creativity and Hallucinations Share Mechanisms in LLMs]] · [link](https://arxiv.org/abs/2611.35273) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_Concept_vectors_reflect_only_t|Concept vectors reflect only the symmetric part of the conceptual structure of mathematics]] · [link](https://arxiv.org/abs/2611.35747) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-11-27_radar_The_Platonic_Representation_Hy|The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation]] · [link](https://arxiv.org/abs/2611.33304) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

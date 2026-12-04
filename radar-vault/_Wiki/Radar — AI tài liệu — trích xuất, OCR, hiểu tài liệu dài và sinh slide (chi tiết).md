@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 12
+source_count: 14
 ---
 
 # AI tài liệu — trích xuất, OCR, hiểu tài liệu dài và sinh slide — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — AI tài liệu — trích xuất, OCR, hiểu tài liệu dài và sinh slide]] · 12 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — AI tài liệu — trích xuất, OCR, hiểu tài liệu dài và sinh slide]] · 14 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -27,7 +27,15 @@ Tin và nghiên cứu về mô hình đọc, trích xuất và sinh tài liệu.
 - IBM Granite Docling V2: VLM nhỏ chuyển đổi tài liệu end-to-end, giữ nghĩa của bảng, công thức, code, danh sách, hình và thứ tự đọc. [[2026-12-01_radar_Granite_Docling_V2_Compact_Vis|nguồn]]
 - NVIDIA Nemotron 3.5 Parse: mô hình tài liệu nhỏ chuyển ảnh trang thành dữ liệu có cấu trúc cho RAG; bài mới công bố dữ liệu mở, cách fine-tune và suy luận nhanh hơn. [[2026-11-27_radar_Building_on_Nemotron_35_Parse_|nguồn]]
 
-## Nguồn (12)
+**🔄 Bổ sung 2026-12-04:**
+2 bài arXiv (3/12) về hiểu biểu đồ và OCR.
+
+- MultiChartNet: sinh dữ liệu lớn có căn cứ để dạy VLM hiểu biểu đồ nhiều panel và suy luận xuyên panel [[2026-12-03_radar_MultiChartNet_Task-Aware_Data_|nguồn]]
+- So sánh Tesseract và EasyOCR cho nhận dạng chữ Bangla trên bộ dữ liệu mới Bangla-CrossHair [[2026-12-03_radar_Performance_Analysis_of_Tesser|nguồn]]
+
+## Nguồn (14)
+- [[2026-12-03_radar_MultiChartNet_Task-Aware_Data_|MultiChartNet: Task-Aware Data Generation for Multi-Panel Chart Understanding]] · [link](https://arxiv.org/abs/2612.02690) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Performance_Analysis_of_Tesser|Performance Analysis of Tesseract and EasyOCR for Bangla Optical Character Recognition on the Novel Bangla CrossHair Dataset]] · [link](https://arxiv.org/abs/2612.02779) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_KeyDeck_Multi-Paper-to-Slide_G|KeyDeck: Multi-Paper-to-Slide Generation via Cross-Paper Synthesis and Reference-Guided Personalization]] · [link](https://arxiv.org/abs/2611.33715) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_ExtractBench_Pro_The_Long_Tail|ExtractBench Pro: The Long Tail of Document Extraction]] · [link](https://arxiv.org/abs/2611.33791) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_DocSEAM_Bidirectional_Cross-Pa|DocSEAM: Bidirectional Cross-Page Encoding for Multi-Page Document Understanding]] · [link](https://arxiv.org/abs/2611.34420) · 📅 Fri, 27 Nov 2026 00:00:00 -0500

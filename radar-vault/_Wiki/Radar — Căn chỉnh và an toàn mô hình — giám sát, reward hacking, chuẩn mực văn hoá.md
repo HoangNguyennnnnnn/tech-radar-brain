@@ -1,15 +1,15 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["alignment", "reward hacking", "CoT monitoring", "introspection", "an toàn trẻ em"]
-updated: 2026-12-03
+aliases: ["alignment", "reward hacking", "CoT monitoring", "introspection", "an toàn trẻ em", "DPO", "entropy mục tiêu", "hội thoại nhiều lượt"]
+updated: 2026-12-04
 status: draft
-source_count: 13
+source_count: 15
 ---
 
 # Căn chỉnh và an toàn mô hình — giám sát, reward hacking, chuẩn mực văn hoá
 
-> 🔬 Nghiên cứu · 13 nguồn · 🗓 🆕 Mới 2026-12-03
+> 🔬 Nghiên cứu · 15 nguồn · 🗓 🔄 Cập nhật 2026-12-04
 
 ## Điểm chính
 
@@ -17,12 +17,15 @@ source_count: 13
 - Đánh giá an toàn: rủi ro của chính quá trình đánh giá khi agent tự lập kế hoạch, dùng tool [[2026-11-21_radar_Safe_AI_Evaluation_A_Systems_P|nguồn]]; an toàn trẻ em ngoài các prompt gọi tên tác hại [[2026-11-24_radar_Beyond_Prompt_Heuristics_Asses|nguồn]]; VLM bằng tiếng Nhật (MSTS) [[2026-11-27_radar_Multimodal_Safety_Evaluation_o|nguồn]]; khôi phục an toàn cho LLM suy luận mã nguồn mở [[2026-11-27_radar_Evaluation_and_Restoration_of_|nguồn]].
 - Hành vi mô hình: dấu hiệu nói dối trong 150 ván Ma sói của 12 mô hình [[2026-11-27_radar_Tells_of_a_Lying_Machine_Analy|nguồn]]; phân xử chỉ thị persona mâu thuẫn [[2026-11-24_radar_Silent_Arbitration_How_Large_L|nguồn]]; làm mô hình tin sự thật sai chỉ bằng prompt [[2026-11-21_radar_Can_you_make_models_believe_fa|nguồn]].
 - Căn chỉnh đa mục tiêu, đa văn hoá: chuẩn mực văn hoá theo ngữ cảnh (NORMCRAFT) [[2026-11-27_radar_NORMCRAFT_Cultural_Norm_Genera|nguồn]], căn chỉnh lúc giải mã (Swiss-Knife) [[2026-11-21_radar_Swiss-Knife_A_Framework_for_Re|nguồn]], post-training ở mức niềm tin [[2026-11-21_radar_What_a_Calibrated_Probability_|nguồn]].
+- Tính trước tác động của câu trả lời lên hành vi người dùng ở lượt sau thay vì tối ưu từng câu [[2026-12-03_radar_Imagine_Before_You_Answer_Infe|nguồn]]; DPO có entropy mục tiêu để tránh phân phối token quá nhọn [[2026-12-03_radar_Target-Entropy_Direct_Preferen|nguồn]].
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Căn chỉnh và an toàn mô hình — giám sát, reward hacking, chuẩn mực văn hoá (chi tiết)|Căn chỉnh và an toàn mô hình — giám sát, reward hacking, chuẩn mực văn hoá — chi tiết]]
 
-## Nguồn (13)
+## Nguồn (15)
+- [[2026-12-03_radar_Imagine_Before_You_Answer_Infe|Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue]] · [link](https://arxiv.org/abs/2612.02814) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Target-Entropy_Direct_Preferen|Target-Entropy Direct Preference Optimization]] · [link](https://arxiv.org/abs/2612.03195) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_Prompt_Optimization_Makes_Rewa|Prompt Optimization Makes Reward Hacking Legible]] · [link](https://arxiv.org/abs/2611.35282) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-11-27_radar_Tells_of_a_Lying_Machine_Analy|Tells of a Lying Machine: Analyzing LLM-Generated Strategic Dialogue in Chinese Werewolf]] · [link](https://arxiv.org/abs/2611.33747) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_NORMCRAFT_Cultural_Norm_Genera|NORMCRAFT: Cultural Norm Generation for Context-Aware Language Model Alignment]] · [link](https://arxiv.org/abs/2611.33726) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

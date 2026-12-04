@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 9
+source_count: 10
 ---
 
 # Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp]] · 9 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp]] · 10 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -24,7 +24,13 @@ source_count: 9
 - Chuyển tính tổng quát từ mô hình sang 'người dựng mô hình': agent LLM tự dựng mô hình cho từng tác vụ dự báo và quản lý sức khoẻ thiết bị (PHM) trên benchmark kiểu triển khai. [[2026-11-21_radar_Moving_Generality_from_Model_t|nguồn]]
 - GLIDE: dự báo quy nạp có nhận biết sự kiện trên đồ thị logistics thay đổi liên tục, cho ghép đơn giao đồ ăn theo yêu cầu. [[2026-11-21_radar_GLIDE_Scalable_and_Event-Aware|nguồn]]
 
-## Nguồn (9)
+**🔄 Bổ sung 2026-12-04:**
+1 bài arXiv (3/12) về LLM nhỏ cho tuyển dụng.
+
+- Hậu huấn luyện đa nhiệm mô hình ngôn ngữ nhỏ cho ghép việc–người trên nền tảng tuyển dụng, từ SFT khởi động tới RL, vì LLM lớn tốn kém và chậm [[2026-12-03_radar_Multi-Task_Post-Training_of_Sm|nguồn]]
+
+## Nguồn (10)
+- [[2026-12-03_radar_Multi-Task_Post-Training_of_Sm|Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning]] · [link](https://arxiv.org/abs/2612.04106) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_Knowledge_Graph-Guided_Tempora|Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes]] · [link](https://arxiv.org/abs/2611.35363) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_Explaining_Process_Instrument_|Explaining Process, Instrument and Data-Path Causes in Plain Language: Local Language Models That Use Detector Decisions]] · [link](https://arxiv.org/abs/2611.35247) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_Customer_Segmentation_and_Purc|Customer Segmentation and Purchase Prediction Using Explainable AI]] · [link](https://arxiv.org/abs/2611.35373) · 📅 Tue, 01 Dec 2026 00:00:00 -0500

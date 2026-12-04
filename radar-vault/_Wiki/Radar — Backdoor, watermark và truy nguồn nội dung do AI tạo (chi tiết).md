@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 9
+source_count: 10
 ---
 
 # Backdoor, watermark và truy nguồn nội dung do AI tạo — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Backdoor, watermark và truy nguồn nội dung do AI tạo]] · 9 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Backdoor, watermark và truy nguồn nội dung do AI tạo]] · 10 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -24,7 +24,13 @@ source_count: 9
 - MOZAIC: benchmark deepfake audio-video gán nhãn 4 lớp để biết phần nào bị giả (mặt, giọng hay cả hai) thay vì chỉ thật/giả. [[2026-11-27_radar_MOZAIC_An_Audio-Video_Deepfake|nguồn]]
 - 'Reject and Report': watermark cho mô hình sinh ảnh không bị phát hiện nhưng để lộ dấu vết khi bị giả mạo — truy nguồn ảnh chính xác ở tỉ lệ dương tính giả thấp. [[2026-11-21_radar_Reject_and_Report_Forgery-Evid|nguồn]]
 
-## Nguồn (9)
+**🔄 Bổ sung 2026-12-04:**
+1 bài arXiv (3/12) về phát hiện nội dung do AI tạo đa phương thức.
+
+- Phát hiện nội dung do AI tạo cho cả văn bản, ảnh, âm thanh, video bằng cách thêm 2 token REAL/AIGEN vào một MLLM đóng băng, chỉ huấn luyện dưới 0,001% tham số [[2026-12-03_radar_Multimodal_AI_Detection_In_Two|nguồn]]
+
+## Nguồn (10)
+- [[2026-12-03_radar_Multimodal_AI_Detection_In_Two|Multimodal AI Detection In Two Words]] · [link](https://arxiv.org/abs/2612.02621) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-30_radar_TrojanMaxxing_One-shotting_VLM|TrojanMaxxing: One-shotting VLM backdoors with weight-space programming]] · [link](https://arxiv.org/abs/2611.27425) · 📅 Sun, 29 Nov 2026 17:12:02 +0000
 - [[2026-11-28_radar_SOLO_Towards_Sample-Faithful_a|SOLO: Towards Sample-Faithful and Detectable LLM Watermarking under Repeated Sampling via Content-Anchored Single-Owner Contexts]] · [link](https://arxiv.org/abs/2611.34190) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_Repairing_the_Trustworthiness_|Repairing the Trustworthiness of Distilled Language Models]] · [link](https://arxiv.org/abs/2611.34831) · 📅 Fri, 27 Nov 2026 00:00:00 -0500

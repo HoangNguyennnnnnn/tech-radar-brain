@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 11
+source_count: 15
 ---
 
 # AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh]] · 11 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh]] · 15 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -26,7 +26,19 @@ source_count: 11
 - Giám sát theo thành phần và theo từng tổn thương để phân đoạn cấu trúc nhỏ trong MRI não — mô hình đạt Dice cao vẫn có thể bỏ sót nhiều tổn thương nhỏ. [[2026-11-21_radar_Component-Adaptive_and_Lesion-|nguồn]]
 - CAG-VLM: fine-tune mô hình lớn để nhận diện ảnh chụp mạch vành, hướng tới hệ hỗ trợ chẩn đoán bệnh động mạch vành thế hệ mới. [[2026-11-21_radar_CAG-VLM_Fine-Tuning_of_a_Large|nguồn]]
 
-## Nguồn (11)
+**🔄 Bổ sung 2026-12-04:**
+4 bài arXiv (3/12) về AI cho ảnh MRI và X-quang.
+
+- Mô hình thế giới dựa trên vật lý cho mô não: dựng ảnh, suy ngược và can thiệp vào vi cấu trúc trong ảnh MRI [[2026-12-03_radar_A_Physics-Grounded_World_Model|nguồn]]
+- Tăng tốc ước lượng độ bất định cho mạng nơ-ron số phức trong chụp MR fingerprinting (dùng cho ung thư, xạ trị) bằng cách khai thác tính thưa [[2026-12-03_radar_Accelerating_Complex-valued_Un|nguồn]]
+- Phân loại X-quang ngực bình thường/nghi ngờ trên CheXpert bằng DenseNet-121 có attention, tách phần cải thiện xếp hạng khỏi phần do đổi ngưỡng vận hành [[2026-12-03_radar_Chest_X-ray_Triage_with_Attent|nguồn]]
+- VoxLQ: nội suy ảnh MRI não theo dõi dọc (Alzheimer) theo đúng khoảng cách tái khám thực tế và biến dạng 3D bậc hai, để bù các lần chụp bị thiếu [[2026-12-03_radar_VoxLQ_Longitudinal_Brain_MRI_I|nguồn]]
+
+## Nguồn (15)
+- [[2026-12-03_radar_A_Physics-Grounded_World_Model|A Physics-Grounded World Model of Brain Tissue: Rendering, Inverting and Intervening on Microstructure in MRI]] · [link](https://arxiv.org/abs/2612.02861) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Accelerating_Complex-valued_Un|Accelerating Complex-valued Uncertainty Estimation via Sparsity Exploration and Exploitation]] · [link](https://arxiv.org/abs/2612.02622) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Chest_X-ray_Triage_with_Attent|Chest X-ray Triage with Attention-Augmented DenseNet-121: Separating Ranking Gains from Operating-Point Shifts]] · [link](https://arxiv.org/abs/2612.02748) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_VoxLQ_Longitudinal_Brain_MRI_I|VoxLQ: Longitudinal Brain MRI Interpolation with Actual Follow-Up Intervals and Native 3D Quadratic Deformation]] · [link](https://arxiv.org/abs/2612.02957) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_Can_Its_Own_Misses_Teach_an_ML|Can Its Own Misses Teach an MLLM to Find Small Brain Metastases?]] · [link](https://arxiv.org/abs/2611.33836) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_CHD-Bench_Diagnosing_Congenita|CHD-Bench: Diagnosing Congenital Heart Disease through Interactive Examination]] · [link](https://arxiv.org/abs/2611.33775) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Frame_geometry_fascicle_extrap|Frame geometry, fascicle extrapolation and leaderboard overfitting in muscle ultrasound]] · [link](https://arxiv.org/abs/2611.33539) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

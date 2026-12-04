@@ -1,14 +1,14 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
+updated: 2026-12-04
 status: draft
-source_count: 14
+source_count: 20
 ---
 
 # Agent và LLM y khoa — hỏi đáp, kỹ năng, an toàn và kiểm toán — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Agent và LLM y khoa — hỏi đáp, kỹ năng, an toàn và kiểm toán]] · 14 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Agent và LLM y khoa — hỏi đáp, kỹ năng, an toàn và kiểm toán]] · 20 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -29,7 +29,23 @@ source_count: 14
 - Hỗ trợ lâm sàng kiểm toán được bằng decision agent — agent văn bản tự do đạt độ chính xác chẩn đoán ngang bác sĩ, nhưng lập luận viết ra không luôn phản ánh yếu tố thật sự quyết định. [[2026-11-21_radar_Auditable_Clinical_Support_wit|nguồn]]
 - Mô hình quyết định 'System 1' cho câu hỏi trắc nghiệm y khoa trên LLM đóng băng: một lượt, hai đầu nhỏ huấn luyện đặt câu hỏi và phương án vào cùng không gian. [[2026-11-21_radar_A_System_1_Decision_Model_for_|nguồn]]
 
-## Nguồn (14)
+**🔄 Bổ sung 2026-12-04:**
+6 bài arXiv (3/12) về agent và LLM y khoa: benchmark sát thực tế, quy trình lâm sàng, huấn luyện và độ chính xác số liệu.
+
+- DoctorGym: benchmark lâm sàng chạy được (19.297 ca, 10 nhánh, 3 giao diện bệnh án điện tử); mô hình hàng đầu đạt 227–228/228 khi có sẵn xét nghiệm nhưng còn 107–203/228 khi phải tự chọn xét nghiệm đầu tiên [[2026-12-03_radar_DoctorGym_Beyond_Complete-Char|nguồn]]
+- AMSAgent: khung agent trọn quy trình đọc kết quả cấy máu dương tính và tư vấn dùng kháng sinh, theo đặc tả 24 bước, xuất báo cáo lâm sàng có giao diện cho bác sĩ duyệt [[2026-12-03_radar_AMSAgent_An_End-to-End_Framewo|nguồn]]
+- CareHarness: khung suy luận lâm sàng sinh–tâm–xã hội cho agent chăm sóc sức khoẻ cá nhân, phân tích hồ sơ sức khoẻ theo thời gian [[2026-12-03_radar_CareHarness_A_Biopsychosocial_|nguồn]]
+- AdaOPD: giảm lệch văn phong khi chưng cất on-policy các VLM y khoa chuyên gia (viết báo cáo X-quang, hỏi đáp ảnh) sang một mô hình gọn [[2026-12-03_radar_AdaOPD_Mitigating_Language-Sty|nguồn]]
+- Mô hình thưởng quy trình 'bi quan' cho suy luận y khoa: phân biệt bước đúng, bước sai và lỗi thừa hưởng từ bước trước, đoán nguồn lỗi để chặn sớm [[2026-12-03_radar_Pessimistic_Process_Supervisio|nguồn]]
+- 19 cấu hình mô hình hiện hành trả lời 150 câu hỏi định lượng về số liệu y tế chưa công bố (NHANES, MIMIC-IV, All of Us): tốt nhất ước tính lệch dưới 10% ở 49% câu; sai số có hệ thống và giống nhau giữa các hãng [[2026-12-03_radar_Language_models_as_blind_estim|nguồn]]
+
+## Nguồn (20)
+- [[2026-12-03_radar_DoctorGym_Beyond_Complete-Char|DoctorGym: Beyond Complete-Chart Shortcuts---Benchmarking Clinical Agents from Autonomous Diagnostic Inquiry to Verified Order Execution]] · [link](https://arxiv.org/abs/2612.03266) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_AMSAgent_An_End-to-End_Framewo|AMSAgent: An End-to-End Framework for Blood-Culture Review and Antimicrobial Stewardship]] · [link](https://arxiv.org/abs/2612.03028) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_CareHarness_A_Biopsychosocial_|CareHarness: A Biopsychosocial Clinical Reasoning Harness for Longitudinal Healthcare Agents]] · [link](https://arxiv.org/abs/2612.03330) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_AdaOPD_Mitigating_Language-Sty|AdaOPD: Mitigating Language-Style Gap in On-Policy Distillation for Medical VLM Post-Training]] · [link](https://arxiv.org/abs/2612.02892) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Pessimistic_Process_Supervisio|Pessimistic Process Supervision for Medical Reasoning]] · [link](https://arxiv.org/abs/2612.04036) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Language_models_as_blind_estim|Language models as blind estimators of real-world health data]] · [link](https://arxiv.org/abs/2612.02538) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_Multi-agent_LLM_consultation_i|Multi-agent LLM consultation increases agreement but weakens it as a deferral signal in medical question answering]] · [link](https://arxiv.org/abs/2611.35773) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_An_agentic_system_for_automate|An agentic system for automated evidence-grounded echocardiography interpretation]] · [link](https://arxiv.org/abs/2611.35311) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_Mitigating_Hallucinations_in_M|Mitigating Hallucinations in Medical Question Answering on ESC Cardiology Guidelines: Evaluation and Retrieval Optimization]] · [link](https://arxiv.org/abs/2611.34427) · 📅 Fri, 27 Nov 2026 00:00:00 -0500

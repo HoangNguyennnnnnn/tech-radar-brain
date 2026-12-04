@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 13
+source_count: 19
 ---
 
 # Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker]] · 13 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker]] · 19 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -28,7 +28,23 @@ source_count: 13
 - DEO: tối ưu embedding trực tiếp không cần huấn luyện để truy xuất đúng với câu hỏi có phủ định và loại trừ. [[2026-11-21_radar_DEO_Training-Free_Direct_Embed|nguồn]]
 - 'Hỏi mà vẫn sót': độ bao phủ quyết định khi hỏi dữ liệu có cấu trúc bằng ngôn ngữ tự nhiên — nhận ra câu hỏi có nhiều cách hiểu tính toán. [[2026-11-21_radar_Asking_but_Missing_Decision_Co|nguồn]]
 
-## Nguồn (13)
+**🔄 Bổ sung 2026-12-04:**
+6 bài arXiv (3/12) về mô hình truy xuất, RAG trên web và đồ thị tri thức, nén ngữ cảnh.
+
+- Nemotron 3.5 Embed và Rerank (NVIDIA): họ mô hình truy xuất mở cỡ 8B và 1B cho văn bản đa ngôn ngữ và ảnh tài liệu, tái dùng được chỉ mục văn bản cũ [[2026-12-03_radar_Nemotron_35_Embed_and_Rerank_O|nguồn]]
+- So sánh các pipeline RAG điền bảng từ web, nơi giá trị rải trên nhiều trang khác định dạng, độ mới và độ tin cậy, và gắn nguồn cho từng ô [[2026-12-03_radar_Web-to-Table_A_Comparison_of_R|nguồn]]
+- Hỏi đáp trên đồ thị tri thức với mô hình 8B–27B tự host (vì yêu cầu riêng tư): chọn đường đi để vừa ngữ cảnh giới hạn [[2026-12-03_radar_Coupled_Activation_Flow_and_Su|nguồn]]
+- RLEF: huấn luyện bộ sinh nội dung LLM trong hệ gợi ý công nghiệp bằng phản hồi từ kết quả truy xuất và chuyển đổi, thay vì chỉ mục tiêu ngôn ngữ [[2026-12-03_radar_RLEF_Reinforcement_Learning_fr|nguồn]]
+- LEAN: nén ngữ cảnh RAG bằng trích bằng chứng gọn, cân bằng giữ bằng chứng, mức nén và độ trễ [[2026-12-03_radar_LEAN_Lightweight_Evidence_Extr|nguồn]]
+- APE: nhúng mệnh đề nguyên tử với số vector thay đổi theo độ phức tạp câu, thay vì nén cả câu vào một vector cố định [[2026-12-03_radar_Variable-size_Discovery_and_Re|nguồn]]
+
+## Nguồn (19)
+- [[2026-12-03_radar_Nemotron_35_Embed_and_Rerank_O|Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval]] · [link](https://arxiv.org/abs/2612.02850) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Web-to-Table_A_Comparison_of_R|Web-to-Table: A Comparison of RAG Pipelines for Web-based Table Completion]] · [link](https://arxiv.org/abs/2612.03623) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Coupled_Activation_Flow_and_Su|Coupled Activation Flow and Submodular Path Selection for Context-Bounded Knowledge Graph Question Answering]] · [link](https://arxiv.org/abs/2612.03321) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_RLEF_Reinforcement_Learning_fr|RLEF: Reinforcement Learning from Ecosystem Feedback for LLM-Powered Industrial Retrieval]] · [link](https://arxiv.org/abs/2612.03359) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_LEAN_Lightweight_Evidence_Extr|LEAN: Lightweight Evidence Extraction for Advanced Context Compression through Goal-aligned Training]] · [link](https://arxiv.org/abs/2612.03679) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Variable-size_Discovery_and_Re|Variable-size Discovery and Representation of Atomic Propositions]] · [link](https://arxiv.org/abs/2612.04123) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_TASTE_Time-Aware_Sequential_Ev|TASTE: Time-Aware Sequential Evidence Selection with Adaptive Stopping for Time-Sensitive Question Answering]] · [link](https://arxiv.org/abs/2611.35454) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_ReCon_Toward_Balanced_Learning|ReCon: Toward Balanced Learning under Inter-Context and Context-Memory Conflicts]] · [link](https://arxiv.org/abs/2611.35803) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_CA-RAG_Constraint-Aligned_Retr|CA-RAG: Constraint-Aligned Retrieval for Structurally Faithful Long-Form Generation]] · [link](https://arxiv.org/abs/2611.33497) · 📅 Fri, 27 Nov 2026 00:00:00 -0500

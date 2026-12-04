@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 7
+source_count: 9
 ---
 
 # Huấn luyện agent bằng học tăng cường — phần thưởng, dữ liệu SFT, thời gian thực — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Huấn luyện agent bằng học tăng cường — phần thưởng, dữ liệu SFT, thời gian thực]] · 7 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Huấn luyện agent bằng học tăng cường — phần thưởng, dữ liệu SFT, thời gian thực]] · 9 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -22,7 +22,15 @@ source_count: 7
 - Học 'cái gì' và học 'cách nào': tách năng lực giải nhiệm vụ khỏi năng lực dùng giao diện (harness) trong huấn luyện agent. [[2026-11-27_radar_Learning_What_vs_Learning_How_|nguồn]]
 - FEAST: lấy mẫu thích ứng công bằng và hiệu quả cho học on-policy không theo nhiệm vụ — phân bổ ngân sách rollout giữa các năng lực khác nhau. [[2026-11-27_radar_FEAST_Fair_and_Efficient_Adapt|nguồn]]
 
-## Nguồn (7)
+**🔄 Bổ sung 2026-12-04:**
+2 bài arXiv (3/12) về dữ liệu và chia điểm thưởng khi huấn luyện agent ngôn ngữ.
+
+- Trong 20.000 phiên coding agent thật (775 nghìn lượt), hơn 82% lượt không kèm suy luận; bài tổng hợp lại lý do từ hành động đã ghi để làm dữ liệu huấn luyện [[2026-12-03_radar_Actions_Without_Reasons_Fillin|nguồn]]
+- CRISP: dùng các lượt chạy cũ làm tham chiếu để chia điểm thưởng từng bước khi huấn luyện agent ngôn ngữ bằng RL [[2026-12-03_radar_Beyond_the_Rollout_Group_Train|nguồn]]
+
+## Nguồn (9)
+- [[2026-12-03_radar_Actions_Without_Reasons_Fillin|Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories]] · [link](https://arxiv.org/abs/2612.02919) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Beyond_the_Rollout_Group_Train|Beyond the Rollout Group: Training Language Agents with Credit from Past Decisions]] · [link](https://arxiv.org/abs/2612.03272) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_vSFT_Learning_to_Verbally_Tune|vSFT: Learning to Verbally Tune Agents at Test Time]] · [link](https://arxiv.org/abs/2611.34440) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_Single-Database_Rewards_Are_Ha|Single-Database Rewards Are Hackable: Counterfactual Execution for Trustworthy Text-to-SQL RL]] · [link](https://arxiv.org/abs/2611.34363) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_Learning_to_Reason_in_Real-Tim|Learning to Reason in Real-Time]] · [link](https://arxiv.org/abs/2611.33513) · 📅 Fri, 27 Nov 2026 00:00:00 -0500

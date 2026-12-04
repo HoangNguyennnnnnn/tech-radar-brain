@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 12
+source_count: 16
 ---
 
 # Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn]] · 12 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn]] · 16 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -27,7 +27,19 @@ source_count: 12
 - RLCDR: huấn luyện LLM bằng phần thưởng quyết định đã hiệu chỉnh — giám khảo biết mình chắc tới đâu, vì điểm của reward model và LLM judge không phải xác suất. [[2026-11-21_radar_Calibrated_Decision_Rewards_Tr|nguồn]]
 - 'Điểm mù lan truyền, tri thức ở lại': RL thừa hưởng gì từ LLM judge — 814 lần chạy RL dạy mô hình 7–8B trả lời câu hỏi sách đóng hoặc từ chối. [[2026-11-21_radar_Blind_Spots_Travel_Knowledge_S|nguồn]]
 
-## Nguồn (12)
+**🔄 Bổ sung 2026-12-04:**
+4 bài arXiv (3/12) về hậu huấn luyện và suy luận toán.
+
+- Chẩn đoán chính xác từng bit sự lệch giữa huấn luyện và suy luận gây bất ổn khi RL trên 3 họ mô hình MoE (định tuyến lật, BF16, PPO clipping) [[2026-12-03_radar_Beyond_Routing_Flips_Asymmetri|nguồn]]
+- Siêu tham số chọn trên mô hình nhỏ có chuyển sang mô hình rộng, sâu hơn khi hậu huấn luyện RL được không, để bớt chi phí dò [[2026-12-03_radar_Hyperparameter_Transfer_For_Re|nguồn]]
+- Thí nghiệm có kiểm soát trên Llama-3.2-3B-Instruct (QLoRA 4-bit) tách tác động của thuật toán DPO và của dữ liệu ưu tiên lên suy luận toán [[2026-12-03_radar_When_Does_Preference_Optimizat|nguồn]]
+- Dùng kinh nghiệm sửa lỗi trước đây để nhận ra bước dễ sai và nhắc mô hình tự kiểm tra khi giải toán nhiều bước, chặn lỗi lan dây chuyền [[2026-12-03_radar_Guide_as_You_Go_Experience-Dri|nguồn]]
+
+## Nguồn (16)
+- [[2026-12-03_radar_Beyond_Routing_Flips_Asymmetri|Beyond Routing Flips: Asymmetric Silencing, Phase Bifurcation, and Bitwise-Exact Diagnosis of MoE Reinforcement Learning]] · [link](https://arxiv.org/abs/2612.02954) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Hyperparameter_Transfer_For_Re|Hyperparameter Transfer For Reinforcement Learning Post-Training]] · [link](https://arxiv.org/abs/2612.02728) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_When_Does_Preference_Optimizat|When Does Preference Optimization Transfer to Reasoning? A Preference-Signal Ablation on Llama-3.2-3B-Instruct]] · [link](https://arxiv.org/abs/2612.03912) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Guide_as_You_Go_Experience-Dri|Guide as You Go: Experience-Driven Streaming Guidance for Mathematical Reasoning]] · [link](https://arxiv.org/abs/2612.02997) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_Diverse_Alternative_Reasoning_|Diverse Alternative Reasoning Traces for Hard Math Problems]] · [link](https://arxiv.org/abs/2611.34928) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_DLaR_Dynamic_Stochasticity_Con|DLaR: Dynamic Stochasticity Control for Latent Reasoning in Large Language Models]] · [link](https://arxiv.org/abs/2611.33962) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_ViCARD_Visual_Credit_Assignmen|ViCARD: Visual Credit Assignment with Reward-Gated Distillation for Multimodal Reasoning]] · [link](https://arxiv.org/abs/2611.33437) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

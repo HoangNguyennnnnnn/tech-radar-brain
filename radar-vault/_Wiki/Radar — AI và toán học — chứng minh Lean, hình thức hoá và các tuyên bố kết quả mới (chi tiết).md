@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 9
+source_count: 10
 ---
 
 # AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới]] · 9 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới]] · 10 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -24,7 +24,13 @@ Nhiều kết quả toán học gắn với AI được công bố cùng lúc, k
 - Bài (PDF trên GitHub) tuyên bố độ phức tạp nhân ma trận là Θ(n^2.25). [[2026-11-25_radar_Matrix_Multiplication_is_Θn225|nguồn]]
 - Bản đồ tiến độ hình thức hoá bằng Lean một bản thảo toán học của Alessandro Masullo, đăng dưới dạng artifact Claude (168 điểm HN). [[2026-11-23_radar_Progress_map_for_the_Lean_form|nguồn]]
 
-## Nguồn (9)
+**🔄 Bổ sung 2026-12-04:**
+1 bài arXiv (3/12) về kiểm tra bản hình thức hoá toán.
+
+- Kiểm tra liên kết giữa văn bản toán ngôn ngữ tự nhiên và bản hình thức hoá (khôi phục cạnh đồ thị hai phía) khi hình thức hoá toán quy mô lớn [[2026-12-03_radar_Bipartite_Edge_Recovery_in_For|nguồn]]
+
+## Nguồn (10)
+- [[2026-12-03_radar_Bipartite_Edge_Recovery_in_For|Bipartite Edge Recovery in Formalized Mathematics]] · [link](https://arxiv.org/abs/2612.02458) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_Climbing_the_SkyLadder_A_Certi|Climbing the SkyLadder: A Certified Lower Bound of 25 for Kochen-Specker Sets in $\mathbb{R}^3$]] · [link](https://arxiv.org/abs/2611.35799) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_PatternMiner_Automated_Mathema|PatternMiner: Automated Mathematical Discovery Through LLM-Guided Training and Interpretation of Small Models]] · [link](https://arxiv.org/abs/2611.33966) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_AutoformBench_A_Lean_Formaliza|AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics]] · [link](https://arxiv.org/abs/2611.33165) · 📅 Fri, 27 Nov 2026 00:00:00 -0500

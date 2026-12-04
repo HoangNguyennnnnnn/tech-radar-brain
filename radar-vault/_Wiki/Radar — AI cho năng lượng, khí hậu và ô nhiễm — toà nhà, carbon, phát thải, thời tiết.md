@@ -1,15 +1,15 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["hiệu quả năng lượng", "lưu trữ carbon", "phát thải giao thông", "GraphCast", "HVAC"]
-updated: 2026-12-03
+aliases: ["hiệu quả năng lượng", "lưu trữ carbon", "phát thải giao thông", "GraphCast", "HVAC", "Axolotl", "dự báo thời tiết AI"]
+updated: 2026-12-04
 status: draft
-source_count: 5
+source_count: 6
 ---
 
 # AI cho năng lượng, khí hậu và ô nhiễm — toà nhà, carbon, phát thải, thời tiết
 
-> 🔬 Nghiên cứu · 5 nguồn · 🗓 🆕 Mới 2026-12-03
+> 🔬 Nghiên cứu · 6 nguồn · 🗓 🔄 Cập nhật 2026-12-04
 
 ## Điểm chính
 
@@ -17,12 +17,14 @@ source_count: 5
 - Lưu trữ carbon địa chất: FlowersBench đánh giá mô hình thay thế qua nhiều cấu trúc địa chất [[2026-11-27_radar_FlowersBench_A_FluidFlower-Ins|nguồn]].
 - Ô nhiễm không khí đô thị: mô hình phát thải giao thông mức trung mô dung hoà tốc độ và độ chính xác [[2026-11-27_radar_Deep_Learning-Based_Mesoscopic|nguồn]].
 - Thời tiết: kiểm toán động lực học được bên trong GraphCast bằng sparse autoencoder [[2026-11-21_radar_Auditing_Learned_Dynamics_in_W|nguồn]].
+- Axolotl nối mô hình thời tiết AI với LLM qua trạng thái ẩn để viết bản nhận định dự báo theo vùng [[2026-12-03_radar_Axolotl_Generation_of_Area_For|nguồn]].
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — AI cho năng lượng, khí hậu và ô nhiễm — toà nhà, carbon, phát thải, thời tiết (chi tiết)|AI cho năng lượng, khí hậu và ô nhiễm — toà nhà, carbon, phát thải, thời tiết — chi tiết]]
 
-## Nguồn (5)
+## Nguồn (6)
+- [[2026-12-03_radar_Axolotl_Generation_of_Area_For|Axolotl: Generation of Area Forecast Discussions From AI Weather Models]] · [link](https://arxiv.org/abs/2612.03043) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_Should_Service_Requirements_Be|Should Service Requirements Be Scalarized or Constrained When Minimizing Costs? A Case Study on HVAC Control]] · [link](https://arxiv.org/abs/2611.33946) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_Improving_Building_Energy_Effi|Improving Building Energy Efficiency with an Indoor Environmental World Model and Counterfactual Adaptive Learning]] · [link](https://arxiv.org/abs/2611.33764) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_FlowersBench_A_FluidFlower-Ins|FlowersBench: A FluidFlower-Inspired Dataset for Benchmarking Carbon Storage Surrogates Across Geological Structures]] · [link](https://arxiv.org/abs/2611.33335) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

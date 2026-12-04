@@ -1,15 +1,15 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["benchmark agent", "LongBusBench", "DeltaScience", "GUITAR-Bench", "MKA"]
-updated: 2026-12-03
+aliases: ["benchmark agent", "LongBusBench", "DeltaScience", "GUITAR-Bench", "MKA", "ρ-bench", "tính chủ động", "Hugging Face Hub", "Physical-Engineering's Last Exam"]
+updated: 2026-12-04
 status: draft
-source_count: 7
+source_count: 9
 ---
 
 # Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp
 
-> 🔬 Nghiên cứu · 7 nguồn · 🗓 🆕 Mới 2026-12-03
+> 🔬 Nghiên cứu · 9 nguồn · 🗓 🔄 Cập nhật 2026-12-04
 
 ## Điểm chính
 
@@ -17,12 +17,16 @@ source_count: 7
 - Nghiệm thu như công việc thật: vấn đề khoa học (DeltaScience) [[2026-12-01_radar_DeltaScience_Benchmarking_AI_A|nguồn]], công việc tri thức đa phương thức (MKA) [[2026-11-21_radar_MKA_Evaluating_Multimodal_Know|nguồn]], tái dựng 3D/4D trong Blender (Asset4D-Bench) [[2026-11-28_radar_Asset4D-Bench_Benchmarking_Cod|nguồn]].
 - Khi agent đã viết được app, nút thắt chuyển sang kiểm chứng: GUITAR-Bench kiểm thử GUI không cần oracle [[2026-12-01_radar_GUITAR-Bench_Benchmarking_GUI_|nguồn]].
 - Doanh nghiệp mua nền tảng agentic nhanh hơn khả năng đo lường — đề xuất khung năng lực cho ngành chịu quản lý [[2026-11-21_radar_A_Capability_Framework_for_Eva|nguồn]].
+- ρ-bench đo tính chủ động hướng mục tiêu của agent theo vai ở 150 họ nhiệm vụ kinh doanh: Claude Opus 5.5 dẫn đầu (45,1%), DeepSeek 4.1 Flash 37,8%; thứ hạng đổi khi mục tiêu được nói rõ [[2026-12-03_radar_rho-bench_Evaluating_Goal-Dire|nguồn]].
+- Hugging Face chạy đánh giá agent dài hạn trọn trên Hub (6 mô hình mở, Physical-Engineering's Last Exam) [[2026-12-03_radar_Evaluating_agents_entirely_on_|nguồn]].
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp (chi tiết)|Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp — chi tiết]]
 
-## Nguồn (7)
+## Nguồn (9)
+- [[2026-12-03_radar_rho-bench_Evaluating_Goal-Dire|$\rho$-bench: Evaluating Goal-Directed Initiative in Role-Based Agents]] · [link](https://arxiv.org/abs/2612.03181) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Evaluating_agents_entirely_on_|Evaluating agents entirely on the Hub]] · [link](https://huggingface.co/blog/agent-evals-on-the-hub) · 📅 Sat, 28 Nov 2026 00:00:00 GMT
 - [[2026-12-01_radar_LongBusBench_Benchmarking_LLM_|LongBusBench: Benchmarking LLM Agents for Long-Horizon Bus Control]] · [link](https://arxiv.org/abs/2611.35645) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_GUITAR-Bench_Benchmarking_GUI_|GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects]] · [link](https://arxiv.org/abs/2611.35635) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_ForecastBench-Sim_Forecasting_|ForecastBench-Sim: Forecasting Simulated Worlds]] · [link](https://arxiv.org/abs/2611.35160) · 📅 Tue, 01 Dec 2026 00:00:00 -0500

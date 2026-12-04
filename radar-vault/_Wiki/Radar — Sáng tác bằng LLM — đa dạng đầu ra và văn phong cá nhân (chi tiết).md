@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 5
+source_count: 6
 ---
 
 # Sáng tác bằng LLM — đa dạng đầu ra và văn phong cá nhân — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Sáng tác bằng LLM — đa dạng đầu ra và văn phong cá nhân]] · 5 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Sáng tác bằng LLM — đa dạng đầu ra và văn phong cá nhân]] · 6 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -20,7 +20,13 @@ source_count: 5
 - EDITORS: chỉnh không gian con LoRA để quy kết tác giả và bắt chước văn phong, tách phong cách khỏi nội dung. [[2026-11-21_radar_EDITORS_Know_Your_Style_Editin|nguồn]]
 - Mô hình lấy mẫu đa dạng từ LLM bằng quá trình điểm xác định (DPP) — mẫu đơn lẻ tốt nhưng tập mẫu thường dồn về cùng chế độ ngữ nghĩa. [[2026-11-21_radar_A_Model_of_Diverse_Sampling_fr|nguồn]]
 
-## Nguồn (5)
+**🔄 Bổ sung 2026-12-04:**
+1 bài arXiv (3/12) về sự nhất quán của truyện dài do LLM viết.
+
+- Remember Me: dùng đồ thị tri thức giữ nhân vật nhất quán lâu dài trong truyện dài do LLM viết [[2026-12-03_radar_Remember_Me_Enhancing_Long-ter|nguồn]]
+
+## Nguồn (6)
+- [[2026-12-03_radar_Remember_Me_Enhancing_Long-ter|Remember Me: Enhancing Long-term Character Persistence in LLM-Generated Stories using Knowledge Graphs]] · [link](https://arxiv.org/abs/2612.02922) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_One_Model_Many_Modes_Evolving_|One Model, Many Modes: Evolving System Prompt Ensembles for Creative Generation]] · [link](https://arxiv.org/abs/2611.34760) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Residual_Cross-Model_Narrative|Residual Cross-Model Narrative Convergence under Shared Prompts: Auditing Prompt Controls and Narrative Measurement]] · [link](https://arxiv.org/abs/2611.34015) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-24_radar_Explicit_Style_Extraction_for_|Explicit Style Extraction for Personalized Long-Form Text Generation]] · [link](https://arxiv.org/abs/2611.27211) · 📅 Mon, 23 Nov 2026 00:00:00 -0500

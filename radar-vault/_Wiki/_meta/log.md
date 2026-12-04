@@ -6012,3 +6012,15 @@ orphan=0 broken=0 stale=0
 → LLM tạm lỗi, giữ note cũ
 
 ## [2026-12-03] repair | 5 trang · gỡ 0 file lạ
+
+## [2026-12-04] radar | 18 note
+→ mode=llm · 18 cập nhật · 0 archived · hàng đợi: 58 tin (58 vào chủ đề, 0 bỏ sót) · còn chờ 154
+
+## [2026-12-04] radar | 20 note
+→ mode=llm · 20 cập nhật · 0 archived · hàng đợi: 57 tin (57 vào chủ đề, 0 bỏ sót) · còn chờ 97
+
+## [2026-12-04] radar | 17 note
+→ mode=llm · 17 cập nhật · 0 archived · hàng đợi: 56 tin (56 vào chủ đề, 0 bỏ sót) · còn chờ 41
+
+## [2026-12-04] radar | 21 note
+→ mode=llm · 20 cập nhật · 0 archived · hàng đợi: 41 tin (41 vào chủ đề, 0 bỏ sót) · còn chờ 0

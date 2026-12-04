@@ -1,15 +1,15 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["text-to-image", "Flow-GRPO", "FLUX", "chuyển phong cách", "xoá khái niệm"]
-updated: 2026-12-03
+aliases: ["text-to-image", "Flow-GRPO", "FLUX", "chuyển phong cách", "xoá khái niệm", "fwDiT", "diffusion caching", "linked flow", "gỡ học đặc trưng"]
+updated: 2026-12-04
 status: draft
-source_count: 11
+source_count: 17
 ---
 
 # Sinh ảnh — RL post-training, chuyển phong cách, xoá khái niệm
 
-> 🔬 Nghiên cứu · 11 nguồn · 🗓 🆕 Mới 2026-12-03
+> 🔬 Nghiên cứu · 17 nguồn · 🗓 🔄 Cập nhật 2026-12-04
 
 ## Điểm chính
 
@@ -17,12 +17,20 @@ source_count: 11
 - Chuyển phong cách không cần huấn luyện: StyleID++ [[2026-11-27_radar_StyleID_Position-Decoupled_and|nguồn]], MotifFlow cho FLUX [[2026-11-27_radar_MotifFlow_Training-Free_Self-C|nguồn]]; LoRA chỉnh sửa đa phong cách ít mẫu [[2026-11-21_radar_StyleQoRA_Quality-Aware_Low-Ra|nguồn]].
 - An toàn: xoá khái niệm cho diffusion transformer một luồng (Z-Erase) [[2026-11-21_radar_Z-Erase_Enabling_Concept_Erasu|nguồn]]; phát hiện và sửa nội dung thù ghét thay vì lọc đầu cuối (TIDIER) [[2026-12-01_radar_TIDIER_Text-to-Image_Alignment|nguồn]].
 - Cơ chế và tốc độ: mode collapse dưới classifier-free guidance [[2026-11-27_radar_Understanding_Mode_Collapse_in|nguồn]]; suy luận tiềm ẩn ngay trong lúc sinh [[2026-11-21_radar_Show_Dont_Tell_Morphing_Latent|nguồn]]; chọn token ảnh bằng MAP [[2026-11-27_radar_Same_Tokenizer_Better_Tokens_C|nguồn]]; hiệu chỉnh cache tăng tốc [[2026-11-21_radar_CalibCache_Cache-to-Full_Featu|nguồn]].
+- Tăng tốc sinh: chuyển tiếp đặc trưng giữa các bước của diffusion transformer (fwDiT) [[2026-12-03_radar_fwDiT_Boosting_Diffusion_Trans|nguồn]]; bỏ bước rồi bù sai cho bộ đệm khuếch tán [[2026-12-03_radar_Skip_Now_Correct_Later_Hindsig|nguồn]]; flow matching sinh một bước (linked flow) [[2026-12-03_radar_Linked_flows_-_accelerating_fl|nguồn]].
+- Gỡ học đặc trưng thị giác chi tiết như biểu cảm, màu, kết cấu [[2026-12-03_radar_What_Where_and_How_Understandi|nguồn]]; huấn luyện khuếch tán trên đa tạp cong [[2026-12-03_radar_Enabling_Denoising_Score_Match|nguồn]]; một khung chung cho hiểu nguồn sáng và chiếu sáng lại ảnh (HoliLight) [[2026-12-03_radar_HoliLight_Holistic_Lighting_Un|nguồn]].
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Sinh ảnh — RL post-training, chuyển phong cách, xoá khái niệm (chi tiết)|Sinh ảnh — RL post-training, chuyển phong cách, xoá khái niệm — chi tiết]]
 
-## Nguồn (11)
+## Nguồn (17)
+- [[2026-12-03_radar_What_Where_and_How_Understandi|What, Where, and How: Understanding and Unlearning Visual Features in Diffusion Models]] · [link](https://arxiv.org/abs/2612.02745) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_fwDiT_Boosting_Diffusion_Trans|fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding]] · [link](https://arxiv.org/abs/2612.02632) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Skip_Now_Correct_Later_Hindsig|Skip Now, Correct Later: Hindsight Integration for Step-Skipping Diffusion Caching]] · [link](https://arxiv.org/abs/2612.02624) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Linked_flows_-_accelerating_fl|Linked flows - accelerating flow matching using instantaneous transformations]] · [link](https://arxiv.org/abs/2612.02460) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Enabling_Denoising_Score_Match|Enabling Denoising Score Matching Type Training for Manifold Diffusion Model via Momentum and Splitting]] · [link](https://arxiv.org/abs/2612.02640) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_HoliLight_Holistic_Lighting_Un|HoliLight: Holistic Lighting Understanding, Estimation, and Editing]] · [link](https://arxiv.org/abs/2612.02776) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_TIDIER_Text-to-Image_Alignment|TIDIER: Text-to-Image Alignment via Knowledge- Guided Hate Detection, InterprEtation, and Repair]] · [link](https://arxiv.org/abs/2611.35485) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-11-27_radar_What_Does_RL_Post-Training_Tea|What Does RL Post-Training Teach Text-to-Image Models? A Skill-Wise Analysis of Flow-GRPO]] · [link](https://arxiv.org/abs/2611.33316) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Understanding_Mode_Collapse_in|Understanding Mode Collapse in Diffusion Models under Classifier-Free Guidance]] · [link](https://arxiv.org/abs/2611.33719) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

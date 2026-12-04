@@ -1,37 +1,29 @@
 ---
 type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
-aliases:
-- Bend
-- Trilium
-- Agent Skills
-- Redlib
-- Mailu
-- PriceAI
-updated: '2026-10-27'
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
+aliases: ["Bend", "Trilium", "Agent Skills", "Redlib", "Mailu", "PriceAI", "All software sucks", "Hacker News"]
+updated: 2026-12-04
 status: draft
-source_count: 15
+source_count: 16
 ---
 
 # Tài nguyên & Kiến thức cộng đồng
 
-> 📄 Thông tin · 15 nguồn · 🗓 🆕 Mới 2026-10-27
+> 📄 Thông tin · 16 nguồn · 🗓 🔄 Cập nhật 2026-12-04
 
 ## Điểm chính
 
 - Các kho lưu trữ kiến thức, công cụ tối ưu hóa (Brotli), và các ngôn ngữ lập trình mới (Bend).
 - Các dự án mã nguồn mở phục vụ nhu cầu cá nhân: quản lý ghi chú (Trilium), phân tích dữ liệu (Umami), tải tệp (LinkSwift), và học thuật (LLM Course).
 - Chuẩn hóa kỹ năng cho Agent (Agent Skills) để tăng tính tương thích giữa các hệ thống.
+- Trang tổng hợp năm 2007 các câu nói nổi tiếng chê phần mềm lên lại Hacker News [[2026-12-03_radar_All_software_sucks_2007|nguồn]].
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Tài nguyên & Kiến thức cộng đồng (chi tiết)|Tài nguyên & Kiến thức cộng đồng — chi tiết]]
 
-## Nguồn (15)
+## Nguồn (16)
+- [[2026-12-03_radar_All_software_sucks_2007|All software sucks (2007)]] · [link](https://harmful.cat-v.org/software/) · 📅 Thu, 03 Dec 2026 13:16:56 +0000
 - [[2026-10-27_radar_mantrakp04ardia|mantrakp04/ardia]] · [link](https://github.com/mantrakp04/ardia)
 - [[2026-10-27_radar_ayangwebBongoCat|ayangweb/BongoCat]] · [link](https://github.com/ayangweb/BongoCat)
 - [[2026-10-26_radar_jbiaojerryebook-treasure-chest|jbiaojerry/ebook-treasure-chest]] · [link](https://github.com/jbiaojerry/ebook-treasure-chest)
@@ -47,8 +39,3 @@ source_count: 15
 - [[2026-10-25_radar_Renhuai123ziwei-doushu|Renhuai123/ziwei-doushu]] · [link](https://github.com/Renhuai123/ziwei-doushu)
 - [[2026-10-24_radar_phpphp-src|php/php-src]] · [link](https://github.com/php/php-src)
 - [[2026-10-23_radar_trymiraiuzu|trymirai/uzu]] · [link](https://github.com/trymirai/uzu)
-
-## Liên quan
-- [[Radar — Công nghệ Tạo hình 3D, Video & Đồ họa]]
-- [[Radar — Tài nguyên, Thư viện và Danh sách Tổng hợp cho Lập trình viên]]
-- [[Radar — Tài liệu học tập và Công cụ quản lý tri thức mã nguồn mở]]

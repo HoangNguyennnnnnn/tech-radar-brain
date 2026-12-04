@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 10
+source_count: 12
 ---
 
 # AI trong khoa học xã hội — mô phỏng dân số, truyền thông, lịch sử — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — AI trong khoa học xã hội — mô phỏng dân số, truyền thông, lịch sử]] · 10 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — AI trong khoa học xã hội — mô phỏng dân số, truyền thông, lịch sử]] · 12 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -25,7 +25,15 @@ source_count: 10
 - PsyWorld: world model có điều kiện theo hồ sơ tâm trắc để dự đoán hành vi người, kết hợp đặc điểm bền với trạng thái thay đổi theo thời gian. [[2026-11-21_radar_PsyWorld_Profile-Conditioned_W|nguồn]]
 - FACET: embedding tương phản theo từng khía cạnh để ước lượng Big Five từ câu chuyện đời — tính cách chỉ được ngôn ngữ viết phản ánh yếu và không nhất quán. [[2026-11-21_radar_FACET_-_Facet_Aware_Contrastiv|nguồn]]
 
-## Nguồn (10)
+**🔄 Bổ sung 2026-12-04:**
+2 bài arXiv (3/12) về mô phỏng con người và nội dung đa ngôn ngữ.
+
+- Jev Digital Twin: mô hình 4B học 'lý thuyết tâm trí' từng người từ lựa chọn của họ, làm bản sao số giá rẻ cho hàng triệu người; bản sao GPT-4.1 bằng prompt chỉ đạt 85% mức nhất quán của chính người thật, thấp hơn mức 86% khi bỏ qua thông tin cá nhân [[2026-12-03_radar_Jev_Digital_Twin_Accurate_Chea|nguồn]]
+- So sánh bài Wikipedia dịch có AI hỗ trợ với bài viết độc lập ở 10 ngôn ngữ, đối chiếu bản tiếng Anh, để đo đóng góp vào khả năng tiếp cận và kho tri thức [[2026-12-03_radar_Multilingual_Content_Productio|nguồn]]
+
+## Nguồn (12)
+- [[2026-12-03_radar_Jev_Digital_Twin_Accurate_Chea|Jev Digital Twin: Accurate, Cheap Twins of Individuals for Millions, via Theory of Mind Learned from Choices]] · [link](https://arxiv.org/abs/2612.03130) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Multilingual_Content_Productio|Multilingual Content Production with AI Assistance]] · [link](https://arxiv.org/abs/2612.03978) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_AI_writing_on_social_media_is_|AI writing on social media is associated with greater engagement and productivity]] · [link](https://arxiv.org/abs/2611.35492) · 📅 Tue, 01 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_Proverbs_As_A_Window_On_Collec|Proverbs As A Window On Collective Prescriptions]] · [link](https://arxiv.org/abs/2611.34832) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_PeerReveal_Learning_to_General|PeerReveal: Learning to Generalize in AI Peer Review Detection]] · [link](https://arxiv.org/abs/2611.33555) · 📅 Fri, 27 Nov 2026 00:00:00 -0500

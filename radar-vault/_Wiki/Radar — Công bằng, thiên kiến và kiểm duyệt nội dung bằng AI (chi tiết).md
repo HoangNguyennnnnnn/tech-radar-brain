@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 7
+source_count: 10
 ---
 
 # Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI]] · 7 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI]] · 10 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -22,7 +22,17 @@ source_count: 7
 - Khi mục tiêu và bộ đánh giá bất đồng: đánh giá khả năng chuyển giao của việc viết lại hậu kiểm để giảm chênh lệch khung nhân khẩu học trong văn bản LLM sinh. [[2026-11-21_radar_When_Objectives_and_Evaluators|nguồn]]
 - Polar: benchmark 4.026 câu trắc nghiệm đo thiên kiến chính trị của LLM một cách tái lập được qua nhiều bối cảnh chính trị và ngôn ngữ. [[2026-11-21_radar_Polar_A_Benchmark_for_Evaluati|nguồn]]
 
-## Nguồn (7)
+**🔄 Bổ sung 2026-12-04:**
+3 bài arXiv (3/12) về kiểm duyệt nội dung và phản ngôn.
+
+- LIM-Fuse: phát hiện phát ngôn thù ghét theo từ ngữ, tự xác định từ bị nhắm và gộp nhiều nguồn định nghĩa (từ điển, LLM) [[2026-12-03_radar_LIM-Fuse_Automatic_Lexical_Hat|nguồn]]
+- Bài dự GermEval 2026 về nội dung độc hại tiếng Đức trên mạng xã hội: so sánh ML cổ điển, ModernGBERT và LLM few-shot ở cả 4 nhiệm vụ con [[2026-12-03_radar_OOMGermEval_Shared_Task_2026_C|nguồn]]
+- PeaceCONAN: sinh phản ngôn trước phát ngôn thù ghét theo lối hùng biện của những người vận động hoà bình như Gandhi, Mandela [[2026-12-03_radar_Counter_with_peace_Persona-gui|nguồn]]
+
+## Nguồn (10)
+- [[2026-12-03_radar_LIM-Fuse_Automatic_Lexical_Hat|LIM-Fuse: Automatic Lexical Hate Speech Detection through Anchor Identification and Multi-Source Fusion]] · [link](https://arxiv.org/abs/2612.02832) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_OOMGermEval_Shared_Task_2026_C|OOM@GermEval Shared Task 2026: Classical ML, ModernGBERT, and Few-Shot LLMs for German Offensive Language Detection]] · [link](https://arxiv.org/abs/2612.04010) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-03_radar_Counter_with_peace_Persona-gui|Counter with peace! Persona-guided Discrete Stochastic Processes for Conditioned Counterspeech Generation]] · [link](https://arxiv.org/abs/2612.03629) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_Where_Does_the_Asymmetry_Enter|Where Does the Asymmetry Enter? Staging a Fairness Audit Across a Fused Multimodal Moderation Pipeline]] · [link](https://arxiv.org/abs/2611.34491) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Refusal_Is_Not_Scored_A_Covera|Refusal Is Not Scored: A Coverage Limit in Content-Based Bias Evaluation]] · [link](https://arxiv.org/abs/2611.33690) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Evaluating_Large_Language_Mode|Evaluating Large Language Models on conversational African American English: Feature classification and next-turn generation]] · [link](https://arxiv.org/abs/2611.33499) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

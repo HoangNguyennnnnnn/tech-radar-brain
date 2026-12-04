@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-03
+updated: 2026-12-04
 status: draft
-source_count: 5
+source_count: 6
 ---
 
 # AI cho năng lượng, khí hậu và ô nhiễm — toà nhà, carbon, phát thải, thời tiết — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — AI cho năng lượng, khí hậu và ô nhiễm — toà nhà, carbon, phát thải, thời tiết]] · 5 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — AI cho năng lượng, khí hậu và ô nhiễm — toà nhà, carbon, phát thải, thời tiết]] · 6 nguồn · 🗓 2026-12-04
 
 ## Tổng hợp đầy đủ
 
@@ -20,7 +20,13 @@ source_count: 5
 - Mô hình phát thải giao thông mức trung mô bằng học sâu, dung hoà mô hình vĩ mô (nhanh nhưng sai hệ thống) và vi mô (chính xác nhưng nặng) — phát thải giao thông là nguồn ô nhiễm không khí đô thị lớn. [[2026-11-27_radar_Deep_Learning-Based_Mesoscopic|nguồn]]
 - Kiểm toán động lực học được trong mô hình thời tiết: dùng đặc trưng sparse autoencoder của GraphCast (DeepMind) để kiểm tra các khái niệm vật lý bên trong. [[2026-11-21_radar_Auditing_Learned_Dynamics_in_W|nguồn]]
 
-## Nguồn (5)
+**🔄 Bổ sung 2026-12-04:**
+1 bài arXiv (3/12) về diễn giải dự báo thời tiết bằng LLM.
+
+- Axolotl: nối mô hình thời tiết AI với LLM qua trạng thái ẩn của mô hình thời tiết để viết bản nhận định dự báo theo vùng [[2026-12-03_radar_Axolotl_Generation_of_Area_For|nguồn]]
+
+## Nguồn (6)
+- [[2026-12-03_radar_Axolotl_Generation_of_Area_For|Axolotl: Generation of Area Forecast Discussions From AI Weather Models]] · [link](https://arxiv.org/abs/2612.03043) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-11-28_radar_Should_Service_Requirements_Be|Should Service Requirements Be Scalarized or Constrained When Minimizing Costs? A Case Study on HVAC Control]] · [link](https://arxiv.org/abs/2611.33946) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_Improving_Building_Energy_Effi|Improving Building Energy Efficiency with an Indoor Environmental World Model and Counterfactual Adaptive Learning]] · [link](https://arxiv.org/abs/2611.33764) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_FlowersBench_A_FluidFlower-Ins|FlowersBench: A FluidFlower-Inspired Dataset for Benchmarking Carbon Storage Surrogates Across Geological Structures]] · [link](https://arxiv.org/abs/2611.33335) · 📅 Thu, 26 Nov 2026 00:00:00 -0500

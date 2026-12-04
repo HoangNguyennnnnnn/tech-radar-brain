@@ -6024,3 +6024,5 @@ orphan=0 broken=0 stale=0
 
 ## [2026-12-04] radar | 21 note
 → mode=llm · 20 cập nhật · 0 archived · hàng đợi: 41 tin (41 vào chủ đề, 0 bỏ sót) · còn chờ 0
+
+## [2026-12-04] query | warm up cache

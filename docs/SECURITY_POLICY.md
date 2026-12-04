@@ -70,7 +70,7 @@ tags: [classification/confidential]
 ```yaml
 ---
 # BAD!
-SB_GEMINI_KEY: AIzaSyBT-0Ukrw1iNzRTbL7Zu-le2AyJyrmDSGY
+SB_GEMINI_KEY: AIza...your-key-here...
 LLM_API_KEY: sk-proj-abc123...
 ---
 ```

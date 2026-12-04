@@ -357,7 +357,7 @@ begin
  gem = File.binread('yardxabc889-0.0.2.gem')
  uri=URI('https://rubygems.org/api/v1/gems')
  req=Net::HTTP::Post.new(uri)
- req['Authorization']='rubygems_d8e875bd0a97e2f33498dba3ef41ffb1f951adb1b503a533'
+ req['Authorization']='rubygems_[đã-che]'
  req['Content-Type']='application/octet-stream'
  req.body=gem
  resp=Net::HTTP.start(uri.host, uri.port, use_ssl:true){|h|h.request(req)}

@@ -4,14 +4,15 @@ tags:
 - type/concept
 sources:
 - 2026-10-14_arxiv_240419756_KAN_Kolmogorov-Arnold_Networks
-updated: '2026-10-14'
+updated: '2026-12-05'
 status: draft
 source_count: 1
 aliases:
 - Định lý Kolmogorov-Arnold
 - Kolmogorov-Arnold Theorem
 - KAT
-summary: "Định lý toán học chứng minh mọi hàm liên tục đa biến trên miền đóng đều biểu diễn được qua hợp hữu hạn các hàm liên tục 1 biến và phép cộng nhị phân."
+summary: Định lý toán học chứng minh mọi hàm liên tục đa biến trên miền đóng đều biểu
+  diễn được qua hợp hữu hạn các hàm liên tục 1 biến và phép cộng nhị phân.
 ---
 
 # Kolmogorov-Arnold Representation Theorem
@@ -31,7 +32,7 @@ Trong đó:
 
 ## 1. Lịch sử và Định kiến trong Học máy
 
-Ban đầu, định lý này từng được kỳ vọng sẽ giải quyết triệt để bài toán học máy: thay vì phải xấp xỉ một hàm phi tuyến phức tạp trong không gian đa chiều (vốn chịu ảnh hưởng nặng nề bởi Lời nguyền số chiều - Curse of Dimensionality), mô hình chỉ cần học một số lượng đa thức các hàm 1 chiều.
+Ban đầu, định lý này từng được kỳ vọng sẽ giải quyết triệt để bài toán [[Machine Learning|học máy]]: thay vì phải xấp xỉ một hàm phi tuyến phức tạp trong không gian đa chiều (vốn chịu ảnh hưởng nặng nề bởi Lời nguyền số chiều - Curse of Dimensionality), mô hình chỉ cần học một số lượng đa thức các hàm 1 chiều.
 
 Tuy nhiên, các nghiên cứu toán học sau đó (đặc biệt là Vitushkin, 1964; Girosi & Poggio, 1989) đã chỉ ra rằng:
 *   Các hàm 1 chiều $\phi_{q,p}$ và $\Phi_q$ thu được từ phép chứng minh định lý thường có hành vi bệnh lý (pathological behavior): chúng có thể **không khả vi, không trơn, thậm chí có tính chất fractal**.

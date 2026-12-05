@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-11-30_arxiv_260202007_Beyond_RAG_for_Agent_Memory_Re
-updated: '2026-11-30'
+updated: '2026-12-05'
 status: draft
 source_count: 1
 aliases:
@@ -39,7 +39,7 @@ Chỉ thêm $s$ khi $\Delta U>0$; tương tự cho từng tin nhắn $m$. Dừng
 
 ## Kết quả
 
-**Ablation** (LoCoMo, Qwen3-8B): chỉ dùng cấu trúc bộ nhớ (Memory-only) đã nâng BLEU/F1 trung bình từ **27.95/36.48** (Naive RAG) lên **31.81/40.77**; thêm giai đoạn I cải thiện chọn group/component, thêm giai đoạn II cải thiện mở rộng; **kết hợp cả hai** cho BLEU/F1 cao nhất và **ít token nhất**.
+**Ablation** ([[LoCoMo]], Qwen3-8B): chỉ dùng cấu trúc bộ nhớ (Memory-only) đã nâng [[BLEU]]/F1 trung bình từ **27.95/36.48** (Naive RAG) lên **31.81/40.77**; thêm giai đoạn I cải thiện chọn group/component, thêm giai đoạn II cải thiện mở rộng; **kết hợp cả hai** cho BLEU/F1 cao nhất và **ít token nhất**.
 
 **Mật độ bằng chứng**: coi từ nội dung (bỏ stopword) của đáp án tham chiếu là "đơn vị bằng chứng", đếm khối truy hồi chứa 1, 2, hay ≥3 đơn vị. [[xMemory]] có tỉ lệ khối 2-hit và multi-hit cao hơn ở mọi loại câu hỏi; câu đa-hop: **13.14%** và **12.19%**, so với **7.82%** và **6.53%** của Naive RAG. Nén sau truy hồi ([[LLMLingua|LLMLingua-2]], như LightMem) lại đẩy về khối 1-hit — **nén có thể xé vụn bằng chứng đan xen**.
 

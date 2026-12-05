@@ -7688,3 +7688,69 @@ orphan=0 broken=0 stale=221
 
 ## [2026-12-05] lint | 502 trang
 orphan=0 broken=0 stale=221
+## [2026-12-03] query | warm up cache
+
+## [2026-12-04] query | warm up cache
+
+## [2026-12-04] query | warm up cache
+
+## [2026-12-05] query | warm up cache
+
+## [2026-12-05] update | A-MEM (Agentic Memory)
+**Update** — viết lại tại chỗ
+
+## [2026-12-05] update | Tool — Memory Evolution (tổng quan)
+→ merged (4 nguồn) · sửa tại chỗ bị chặn: rơi quá nhiều nội dung của bản cũ (giữ <75% từ khoá)
+
+## [2026-12-05] evolve | A-MEM (Agentic Memory)
+→ nối Vòng designer tiến hoá skill từ ca khó
+
+## [2026-12-05] evolve | LoCoMo
+→ nối DialSim
+
+## [2026-12-05] evolve | BLEU
+→ nối METEOR
+
+## [2026-12-05] evolve | SBERT Similarity
+→ nối Sentence-BERT, Similarity Search
+
+## [2026-12-05] recompile | 2026-06-21_250212110_A-MEM_Agentic_Memory_for_LLM_A
+recompile (sửa tại chỗ) → 10 trang · 56 facts (cache) · phủ 16% → 82% · verify 0v pin 0
+
+## [2026-12-05] update | Mem0
+**Update** — viết lại tại chỗ
+
+## [2026-12-05] update | LoCoMo
+**Update** — viết lại tại chỗ
+
+## [2026-12-05] update | LLM-as-Judge Evaluation
+**Update** — viết lại tại chỗ
+
+## [2026-12-05] evolve | LoCoMo
+→ nối LongBench (Benchmark)
+
+## [2026-12-05] recompile | 2026-06-21_250419413_Mem0_Building_Production-Ready
+recompile (sửa tại chỗ) → 4 trang · 46 facts (cache) · phủ 43% → 67% · verify 0v pin 0
+
+## [2026-12-05] lint | 511 trang
+orphan=1 broken=0 stale=218
+
+## [2026-12-05] lint | 511 trang
+orphan=1 broken=0 stale=218
+
+## [2026-12-05] repair | 3 trang · gỡ 0 file lạ
+
+## [2026-12-05] lint | 511 trang
+orphan=0 broken=0 stale=218
+
+## [2026-12-05] autolink | 39 link
+trên 22 trang
+
+## [2026-12-05] lint | 511 trang
+orphan=0 broken=0 stale=218
+
+## [2026-12-05] lint | 511 trang
+orphan=0 broken=0 stale=218
+
+## [2026-12-05] lint | 511 trang
+orphan=0 broken=0 stale=218

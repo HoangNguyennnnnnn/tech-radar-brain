@@ -3,10 +3,12 @@ type: concept
 tags:
 - type/note
 - project/ercf
-updated: '2026-10-05'
+updated: '2026-12-05'
 status: draft
 aliases: []
-summary: 'Bản đề xuất ERCF tiếng Anh (~450 từ, kế hoạch 7 ngày, đã duyệt): bài toán, kiến trúc hai nhánh ROI Align + cross-attention điều kiện hoá theo context + geometric injection, dataset MPIIFaceGaze/Columbia Gaze, ablation và lịch làm.'
+summary: 'Bản đề xuất ERCF tiếng Anh (~450 từ, kế hoạch 7 ngày, đã duyệt): bài toán,
+  kiến trúc hai nhánh ROI Align + cross-attention điều kiện hoá theo context + geometric
+  injection, dataset MPIIFaceGaze/Columbia Gaze, ablation và lịch làm.'
 ---
 
 # ERCF v2 — Planning Report
@@ -15,9 +17,9 @@ summary: 'Bản đề xuất ERCF tiếng Anh (~450 từ, kế hoạch 7 ngày, 
 
 ## Problem & Motivation
 
-Appearance-based gaze estimation aims to predict a person's 3D gaze direction from a single face image. This task is fundamental to applications such as driver attention monitoring, human-computer interaction, and assistive technology. Current CNN-based methods typically process the full face through a deep network, which captures head pose well but loses fine-grained eye detail as spatial resolution shrinks at deeper layers. Alternatively, methods that crop the eye region preserve pupil detail but lose the spatial relationship between the eyes and the face.
+[[Appearance-Based Gaze Estimation|Appearance-based gaze estimation]] aims to predict a person's 3D gaze direction from a single face image. This task is fundamental to applications such as driver attention monitoring, human-computer interaction, and assistive technology. Current CNN-based methods typically process the full face through a deep network, which captures head pose well but loses fine-grained eye detail as spatial resolution shrinks at deeper layers. Alternatively, methods that crop the eye region preserve pupil detail but lose the spatial relationship between the eyes and the face.
 
-We propose ERCF (Eye-ROI Context Fusion), a dual-branch architecture that uses ROI Align to extract high-resolution eye features from early CNN layers while retaining a global face context vector from deeper layers. Our key contribution is a context-conditioned cross-attention mechanism where the global face context guides the extraction of eye features, combined with a geometric injection module that re-injects the bounding-box coordinates of each eye into the attention query, compensating for the spatial information lost during ROI cropping. We expect to achieve angular errors competitive with full-face baselines (~4 degrees) while demonstrating clear ablation evidence that each module contributes meaningfully.
+We propose ERCF (Eye-ROI Context Fusion), a dual-branch architecture that uses ROI Align to extract high-resolution eye features from early CNN layers while retaining a global face context vector from deeper layers. Our key contribution is a context-conditioned cross-[[Attention Mechanism|attention mechanism]] where the global face context guides the extraction of eye features, combined with a geometric injection module that re-injects the bounding-box coordinates of each eye into the attention query, compensating for the spatial information lost during ROI cropping. We expect to achieve angular errors competitive with full-face baselines (~4 degrees) while demonstrating clear ablation evidence that each module contributes meaningfully.
 
 ## Datasets
 
@@ -31,8 +33,8 @@ Built entirely on PyTorch and torchvision.ops.roi_align. No external gaze estima
 ## Relevant Papers
 
 1. Zhang et al., "Full-Face Appearance-Based Gaze Estimation," CVPR-W 2017
-2. Cheng et al., "Gaze Estimation Using Transformer (GazeTR)," ICPR 2022
-3. Abdelrahman et al., "L2CS-Net," 2023
+2. Cheng et al., "[[GazeTR|Gaze Estimation Using Transformer]] (GazeTR)," ICPR 2022
+3. Abdelrahman et al., "[[L2CS-Net]]," 2023
 4. He et al., "Deep Residual Learning (ResNet)," CVPR 2016
 
 ## Evaluation

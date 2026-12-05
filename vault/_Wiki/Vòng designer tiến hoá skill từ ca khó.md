@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-11-30_arxiv_260202474_MemSkill_Learning_and_Evolving
-updated: '2026-11-30'
+updated: '2026-12-05'
 status: draft
 source_count: 1
 aliases:
@@ -46,7 +46,7 @@ Cài đặt: tiến hoá skill chạy **mỗi 100 bước** huấn luyện, **t�
 
 ## Bằng chứng: designer quan trọng hơn cả controller
 
-Ablation trên LoCoMo (LLM-judge):
+Ablation trên [[LoCoMo]] (LLM-judge):
 
 | Biến thể | LLaMA | Qwen |
 |---|---|---|
@@ -61,6 +61,7 @@ Bỏ designer gây tụt **lớn nhất**, nhất là với Qwen; chỉ tinh ch�
 > Có sẵn nguyên liệu cho một vòng tương tự: `sb eval` sinh ca trượt (câu golden/raw không tìm đúng trang), `errorbook` là kho luật, và quy ước "snapshot + rollback" khớp kiểu "giữ luật nếu điểm eval tăng". Điều kiện tiên quyết: golden set đủ lớn để không overfit vài câu (đang là việc mở #1).
 
 ## Liên quan
+- [[A-MEM (Agentic Memory)]]
 - [[Mem0]]
 - [[MemSkill]]
 - [[Memory skill (kỹ năng bộ nhớ)]]

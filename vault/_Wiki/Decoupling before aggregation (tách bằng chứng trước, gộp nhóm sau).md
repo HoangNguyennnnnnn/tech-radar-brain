@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-11-30_arxiv_260202007_Beyond_RAG_for_Agent_Memory_Re
-updated: '2026-11-30'
+updated: '2026-12-05'
 status: draft
 source_count: 1
 aliases:
@@ -37,13 +37,13 @@ $$\mathrm{SemScore}(\mathcal{P})=\frac{1}{K}\sum_{k=1}^{K}\left(\frac{1}{n_{k}}\
 
 với $s_{k}=\max_{j\neq k}\cos(\boldsymbol{\mu}_{k},\boldsymbol{\mu}_{j})$, $\bar{s}=\mathrm{median}(\{s_{k}\})$, $\sigma=\mathrm{median}(\{|s_{k}-\bar{s}|\})+\varepsilon$. Thành phần thưa ưu tiên nhóm **cân bằng** (nghịch đảo chi phí quét trong nhóm kỳ vọng). Hàm chuông $g$ tác động lên **hình học giữa các nhóm**: tâm gần trùng nhau (trên trung vị) đưa dư thừa trở lại; tâm cô lập (dưới trung vị) thành "đảo ngữ nghĩa" bị bỏ khỏi bước mở rộng kNN.
 
-**Kích thước nhóm:** dựa trên một cận dưới kiểu Fano (lỗi định tuyến tăng theo số ứng viên khi thông tin phân biệt có hạn), chọn trần **12** component/nhóm — tốt nhất thực nghiệm (BLEU **34.48**, F1 **43.98**, trung bình **4.48** component/nhóm).
+**Kích thước nhóm:** dựa trên một cận dưới kiểu Fano (lỗi định tuyến tăng theo số ứng viên khi thông tin phân biệt có hạn), chọn trần **12** component/nhóm — tốt nhất thực nghiệm ([[BLEU]] **34.48**, F1 **43.98**, trung bình **4.48** component/nhóm).
 
 ## Duy trì động và tái cấu trúc hồi tố
 
 Component mới gắn vào nhóm gần nhất $k^{\star}=\arg\max_{k}\cos(\mathbf{x},\boldsymbol{\mu}_{k})$ nếu độ tương đồng vượt ngưỡng, không thì tạo nhóm mới. Nhóm quá lớn hay rời rạc được xét **tách**, nhóm nhỏ hay cô lập được xét **gộp** — chọn thao tác tăng $f(\mathcal{P})$ nhiều nhất. Có giữ liên kết kNN giữa các nhóm.
 
-Thao tác tách/gộp về sau **gán lại nhóm cho component cũ**. Đo bằng tỉ lệ gán lại: đóng băng tách/gộp → **0%** gán lại, F1 trung bình **38.59**; hệ đầy đủ gán lại **44.91%** và đạt F1 **43.98** (LoCoMo, Qwen3-8B). Tách giúp **sửa** nhóm quá rộng, gộp giữ chỉ mục cấp cao không vụn — **khả năng sửa lại** là tính chất hữu ích chứ không chỉ chi tiết cài đặt.
+Thao tác tách/gộp về sau **gán lại nhóm cho component cũ**. Đo bằng tỉ lệ gán lại: đóng băng tách/gộp → **0%** gán lại, F1 trung bình **38.59**; hệ đầy đủ gán lại **44.91%** và đạt F1 **43.98** ([[LoCoMo]], Qwen3-8B). Tách giúp **sửa** nhóm quá rộng, gộp giữ chỉ mục cấp cao không vụn — **khả năng sửa lại** là tính chất hữu ích chứ không chỉ chi tiết cài đặt.
 
 > [!note] Đối chiếu với Second Brain (không từ nguồn)
 > Wiki của hệ này đã theo tinh thần "tách trước": một nguồn dài phải chẻ thành **nhiều trang khái niệm, mỗi ý ở đúng một trang** (`wiki_save` từ chối trang chép trùng ≥3 câu), giữ `sources:` trỏ ngược nguồn thô; trang MOC/bản đồ đóng vai "group". Khác biệt: nhóm ở đây do người/LLM đặt tay, không tối ưu theo một mục tiêu thưa–ngữ nghĩa và không tự tách/gộp hồi tố.

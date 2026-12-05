@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-11-30_arxiv_260202474_MemSkill_Learning_and_Evolving
-updated: '2026-11-30'
+updated: '2026-12-05'
 status: draft
 source_count: 1
 aliases:
@@ -36,7 +36,7 @@ Hai kho được tách rõ để không lẫn bộ nhớ riêng của từng v�
 
 ## Kỹ năng tiến hoá phản ánh nhu cầu thông tin của dữ liệu
 
-Kho skill cuối cùng **chuyên biệt theo miền** rõ rệt: skill học trên LoCoMo (hội thoại) nhấn vào **bối cảnh thời gian và chi tiết hoạt động** — bộ nhớ hội thoại hưởng lợi từ cấu trúc sự kiện nhẹ; skill học trên ALFWorld (embodied) tập trung vào **ràng buộc hành động và vị trí đồ vật** — tác vụ embodied cần bộ nhớ về trạng thái thế giới dùng được để hành động nhiều bước. Tức kho skill phản ánh **nhu cầu thông tin lặp lại trong dữ liệu**, chứ không một định nghĩa cố định về "nên nhớ gì".
+Kho skill cuối cùng **chuyên biệt theo miền** rõ rệt: skill học trên [[LoCoMo]] (hội thoại) nhấn vào **bối cảnh thời gian và chi tiết hoạt động** — bộ nhớ hội thoại hưởng lợi từ cấu trúc sự kiện nhẹ; skill học trên ALFWorld (embodied) tập trung vào **ràng buộc hành động và vị trí đồ vật** — tác vụ embodied cần bộ nhớ về trạng thái thế giới dùng được để hành động nhiều bước. Tức kho skill phản ánh **nhu cầu thông tin lặp lại trong dữ liệu**, chứ không một định nghĩa cố định về "nên nhớ gì".
 
 ## Chọn skill theo ngữ cảnh, áp dụng một lượt
 

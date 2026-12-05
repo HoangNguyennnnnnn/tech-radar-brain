@@ -4,7 +4,7 @@ tags:
 - type/entity
 sources:
 - 2026-11-30_arxiv_260518421_EvoMemBench_Benchmarking_Agent
-updated: '2026-11-30'
+updated: '2026-12-05'
 status: draft
 source_count: 1
 aliases:
@@ -20,7 +20,7 @@ summary: Benchmark NeurIPS 2026 so 15 phương pháp bộ nhớ agent với base
 
 ## Vấn đề
 
-Benchmark agent hiện nay chủ yếu đo suy luận, lập kế hoạch, thực thi; bộ nhớ — khả năng **lưu, cập nhật, truy lại** thông tin theo thời gian — còn bị đánh giá thiếu hệ thống. Benchmark dạng văn bản như LoCoMo, LongMemEval, MemoryAgentBench chủ yếu đo giữ/truy hồi/sửa tri thức trong hội thoại; các benchmark lifelong mới (MemoryArena, Evo-Memory, StuLife, MemoryBench) gần bối cảnh tương tác hơn nhưng một số không mở mã nguồn.
+Benchmark agent hiện nay chủ yếu đo suy luận, lập kế hoạch, thực thi; bộ nhớ — khả năng **lưu, cập nhật, truy lại** thông tin theo thời gian — còn bị đánh giá thiếu hệ thống. Benchmark dạng văn bản như [[LoCoMo]], LongMemEval, MemoryAgentBench chủ yếu đo giữ/truy hồi/sửa tri thức trong hội thoại; các benchmark lifelong mới (MemoryArena, Evo-Memory, StuLife, MemoryBench) gần bối cảnh tương tác hơn nhưng một số không mở mã nguồn.
 
 ## Thiết kế
 
@@ -39,7 +39,7 @@ So **15** phương pháp bộ nhớ (backbone chung DeepSeek-V3.2) với ba mode
 ## Tám phát hiện
 
 1. **Baseline ngữ cảnh dài vẫn rất mạnh.** Gemini-3-Flash đứng hạng 1 cả retention lẫn revision trên InEp-Know: khi ngân sách ngữ cảnh đủ, giữ nguyên bằng chứng gốc có thể đáng tin hơn bản trừu tượng bộ nhớ bên ngoài.
-2. **Giữ giỏi hơn sửa.** BM25, Mem0, A-MEM hơn baseline yếu ở retention nhưng sụt mạnh ở FactConsolidation (nhất là đa-hop) — xem [[Sửa bộ nhớ khi bằng chứng mâu thuẫn (memory revision)]].
+2. **Giữ giỏi hơn sửa.** [[Thuật toán — BM25|BM25]], Mem0, A-MEM hơn baseline yếu ở retention nhưng sụt mạnh ở FactConsolidation (nhất là đa-hop) — xem [[Sửa bộ nhớ khi bằng chứng mâu thuẫn (memory revision)]].
 3. **Bộ nhớ giúp nhiều hơn khi ngân sách ngữ cảnh chật.** So với DeepSeek-V3.2, phương pháp tốt nhất tăng tỉ lệ thành công **+14.5** điểm ở 16K, **+14.0** ở 32K, **+7.8** ở 64K, **+8.5** ở 128K. Ở 128K một số phương pháp còn **thua** baseline không bộ nhớ: bộ nhớ nối thêm có thể gây nhiễu hoặc chiếm chỗ ngữ cảnh.
 4. **Tác vụ thực thi hưởng lợi từ hướng dẫn thủ tục, nhưng nén thì rủi ro.** ReasoningBank tốt nhất ở 16K, 32K, 128K (**43.0**, **49.5**, **48.0**), AWM tốt nhất ở 64K (**53.1**). Nhưng MemAgent và MemoBrain chỉ đạt **26.0** và **25.0** ở 16K, dưới DeepSeek-V3.2 (**28.5**); ở 32K MemoBrain vẫn dưới baseline (**30.5** so với **35.5**), ở 128K MemAgent cũng dưới (**37.0** so với **39.5**) — theo dõi trạng thái thực thi cần chi tiết mịn (đối số tool chính xác, tham chiếu thực thể, kết quả trung gian) mà nén làm rơi.
 5. **Giúp bài khó, có thể hại bài dễ.** Tập dễ: DeepSeek-V3.2 không bộ nhớ **52.1**, phương pháp bộ nhớ tốt nhất (Qwen3-Emb-4B) chỉ **50.0**, nhóm dài hạn tổng quát **43.8–46.8**. Tập khó: DeepSeek-V3.2 **0.0**, ACE **13.0**, BM25 **10.1**, MemoryOS **9.0**.

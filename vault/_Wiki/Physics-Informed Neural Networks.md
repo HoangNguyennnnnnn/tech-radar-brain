@@ -4,19 +4,20 @@ tags:
 - type/concept
 sources:
 - 2026-10-14_arxiv_240419756_KAN_Kolmogorov-Arnold_Networks
-updated: '2026-10-14'
+updated: '2026-12-05'
 status: draft
 source_count: 1
 aliases:
 - PINN
 - Physics-Informed Neural Network
 - Mạng nơ-ron thông tin vật lý
-summary: "Phương pháp giải PDE bằng cách nhúng định luật vật lý vào hàm mất mát; KAN-PINN đạt độ chính xác cao hơn 100 lần và tiết kiệm 100 lần tham số so với MLP."
+summary: Phương pháp giải PDE bằng cách nhúng định luật vật lý vào hàm mất mát; KAN-PINN
+  đạt độ chính xác cao hơn 100 lần và tiết kiệm 100 lần tham số so với MLP.
 ---
 
 # Physics-Informed Neural Networks
 
-**Physics-Informed Neural Networks (PINN)** (Mạng nơ-ron thông tin vật lý) là một phương pháp học máy khoa học nổi bật, sử dụng mạng nơ-ron để giải các phương trình vi phân đạo hàm riêng (Partial Differential Equations - PDE) bằng cách nhúng trực tiếp các định luật vật lý và điều kiện biên vào hàm mất mát thông qua đạo hàm tự động (automatic differentiation) ([Raissi et al., 2019](https://arxiv.org/abs/2404.19756)).
+**Physics-Informed Neural Networks (PINN)** (Mạng nơ-ron thông tin vật lý) là một phương pháp [[Machine Learning|học máy]] khoa học nổi bật, sử dụng mạng nơ-ron để giải các phương trình vi phân đạo hàm riêng (Partial Differential Equations - PDE) bằng cách nhúng trực tiếp các định luật vật lý và điều kiện biên vào hàm mất mát thông qua đạo hàm tự động (automatic differentiation) ([Raissi et al., 2019](https://arxiv.org/abs/2404.19756)).
 
 Thông thường, kiến trúc mặc định được dùng trong PINN là [[Multi-Layer Perceptron|Multi-Layer Perceptrons (MLP)]]. Tuy nhiên, nghiên cứu của [Liu et al., 2024](https://arxiv.org/abs/2404.19756) đã chứng minh rằng việc thay thế MLP bằng [[Kolmogorov-Arnold Networks (KAN)]] mở ra tiềm năng vượt trội về độ chính xác và hiệu quả tham số trong việc xấp xỉ nghiệm của PDE.
 

@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-11-30_arxiv_260202474_MemSkill_Learning_and_Evolving
-updated: '2026-11-30'
+updated: '2026-12-05'
 status: draft
 source_count: 1
 aliases:
@@ -38,7 +38,7 @@ Controller chọn danh sách có thứ tự **Top-$K$** không lặp (vd Gumbel-
 
 **3. Designer — tiến hoá skill bank** từ ca khó, có snapshot và rollback: xem [[Vòng designer tiến hoá skill từ ca khó]].
 
-Cài đặt: các $f_{\theta}$ là MLP nhẹ; base LLM là LLaMA-3.3-70B-Instruct (huấn luyện) và Qwen3-Next-80B-A3B-Instruct (chỉ để chuyển giao); embedding và retriever là Qwen3-Embedding-0.6B; truy hồi tối đa 20 mục nhớ cho mọi phương pháp. Huấn luyện chọn $K=3$ skill mỗi đơn vị hội thoại; đánh giá dùng span 512, $K=7$ (LoCoMo, LongMemEval) và $K=5$ (ALFWorld).
+Cài đặt: các $f_{\theta}$ là MLP nhẹ; base LLM là LLaMA-3.3-70B-Instruct (huấn luyện) và Qwen3-Next-80B-A3B-Instruct (chỉ để chuyển giao); embedding và retriever là Qwen3-Embedding-0.6B; truy hồi tối đa 20 mục nhớ cho mọi phương pháp. Huấn luyện chọn $K=3$ skill mỗi đơn vị hội thoại; đánh giá dùng span 512, $K=7$ ([[LoCoMo]], LongMemEval) và $K=5$ (ALFWorld).
 
 ## Kết quả chính (LLaMA-3.3-70B-Instruct)
 

@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-11-30_arxiv_260202007_Beyond_RAG_for_Agent_Memory_Re
-updated: '2026-11-30'
+updated: '2026-12-05'
 status: draft
 source_count: 1
 aliases:
@@ -30,7 +30,7 @@ Khác kho tài liệu lớn và không đồng nhất, bộ nhớ agent là **m�
 
 ## Thí nghiệm
 
-Dữ liệu: **LoCoMo** (50 hội thoại nhiều phiên, trung bình ~18K token, ~300 lượt; bỏ tập adversarial không có đáp án gold) và **PerLTQA** (bộ nhớ cá nhân dài hạn, ngữ cảnh ~25K token, đáp án dạng câu). Đo BLEU-1 và F1 token (thêm ROUGE-L ở PerLTQA). Ba model đọc: Qwen3-8B, Llama-3.1-8B-Instruct, GPT-5 nano; embedding text-embedding-3-small; giải mã tham lam (temperature 0.0); siêu tham số xMemory **cố định** qua mọi dữ liệu và model. Sáu baseline: Full Memory (đọc toàn bộ lịch sử), Naive RAG (top-20 chunk), LightMem (lọc + nén), Nemori, [[A-MEM (Agentic Memory)|A-Mem]], MemoryOS.
+Dữ liệu: **[[LoCoMo]]** (50 hội thoại nhiều phiên, trung bình ~18K token, ~300 lượt; bỏ tập adversarial không có đáp án gold) và **PerLTQA** (bộ nhớ cá nhân dài hạn, ngữ cảnh ~25K token, đáp án dạng câu). Đo [[BLEU]]-1 và F1 token (thêm [[ROUGE]]-L ở PerLTQA). Ba model đọc: Qwen3-8B, Llama-3.1-8B-Instruct, GPT-5 nano; embedding text-embedding-3-small; giải mã tham lam (temperature 0.0); siêu tham số xMemory **cố định** qua mọi dữ liệu và model. Sáu baseline: Full Memory (đọc toàn bộ lịch sử), Naive RAG (top-20 chunk), LightMem (lọc + nén), Nemori, [[A-MEM (Agentic Memory)|A-Mem]], MemoryOS.
 
 LoCoMo — trung bình BLEU/F1 và token mỗi câu hỏi:
 

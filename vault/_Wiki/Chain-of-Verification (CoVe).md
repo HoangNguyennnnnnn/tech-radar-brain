@@ -37,7 +37,7 @@ Hiệu quả của Chain-of-Verification (COVE) được đánh giá qua nhiều
 | Mô hình / Biến thể | Tác vụ / Benchmark | Chỉ số đánh giá | Giá trị (Score) |
 | :--- | :--- | :--- | :--- |
 | Llama 65B Few-shot | MultiSpanQA Test | Precision | 0.40 |
-| Llama 65B CoVe (factored) | MultiSpanQA Test | F1 Score | 0.48 |
+| Llama 65B CoVe (factored) | MultiSpanQA Test | [[F1 Score]] | 0.48 |
 | ChatGPT | Longform Generation | FACTSCORE (avg 34.7 facts) | 58.7 |
 | PerplexityAI | Longform Generation | FACTSCORE (avg 40.8 facts) | 61.6 |
 | Llama 65B CoVe (factor+revise) | Longform Generation (Biographies) | FACTSCORE | 71.4 |

@@ -1,13 +1,16 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260507068_WiCER"]
+sources:
+- 2026-07-23_260507068_WiCER
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-23'
-summary: "Kiến trúc sửa đổi từ BERT sử dụng pooling để tạo ra các vector câu dày đặc, hỗ trợ hiệu quả cho Semantic Search và RAG."
-aliases: ["SBERT"]
+updated: '2026-12-05'
+summary: Kiến trúc sửa đổi từ BERT sử dụng pooling để tạo ra các vector câu dày đặc,
+  hỗ trợ hiệu quả cho Semantic Search và RAG.
+aliases:
+- SBERT
 ---
 
 # Sentence-BERT
@@ -27,6 +30,7 @@ Sentence-BERT đã trở thành một công cụ phổ biến và hiệu quả t
 **Liên quan:** [[Retrieval Augmented Generation]], [[Semantic Search]], [[Cosine similarity]], [[Transformer (deep learning)]], [[Large Language Model]].
 
 ## Liên quan
+- [[SBERT Similarity]]
 - [[FinBERT]]
 - [[Transformer (deep learning)]]
 - [[Structured Knowledge Compilation]]

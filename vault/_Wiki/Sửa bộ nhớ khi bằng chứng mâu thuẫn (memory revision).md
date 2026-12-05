@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-11-30_arxiv_260518421_EvoMemBench_Benchmarking_Agent
-updated: '2026-11-30'
+updated: '2026-12-05'
 status: draft
 source_count: 1
 aliases:
@@ -38,7 +38,7 @@ Retention: EventQA, LME (S*), Ruler qa1, Ruler qa2. Revision: FactConsolidation 
 | | MemOS | 90.40 | 41.33 | 55.00 | 43.00 | 3.00 | 35.00 | 6.17 |
 | | MemoryOS | 84.80 | 38.67 | 41.00 | 37.00 | 2.00 | 30.00 | 8.17 |
 
-BM25, [[Mem0]] và [[A-MEM (Agentic Memory)|A-MEM]] cải thiện so với baseline không bộ nhớ yếu hơn ở các tập **retention**, nhưng **sụt mạnh ở FactConsolidation**, nhất là đa-hop (A-MEM 5.00, Mem0 7.00, BM25 7.00 so với DeepSeek-V3.2 không bộ nhớ 10.00). Trong khi đó model ngữ cảnh dài đọc thẳng bằng chứng gốc (Gemini-3-Flash) đứng đầu cả hai.
+[[Thuật toán — BM25|BM25]], [[Mem0]] và [[A-MEM (Agentic Memory)|A-MEM]] cải thiện so với baseline không bộ nhớ yếu hơn ở các tập **retention**, nhưng **sụt mạnh ở FactConsolidation**, nhất là đa-hop (A-MEM 5.00, Mem0 7.00, BM25 7.00 so với DeepSeek-V3.2 không bộ nhớ 10.00). Trong khi đó model ngữ cảnh dài đọc thẳng bằng chứng gốc (Gemini-3-Flash) đứng đầu cả hai.
 
 ## Diễn giải
 

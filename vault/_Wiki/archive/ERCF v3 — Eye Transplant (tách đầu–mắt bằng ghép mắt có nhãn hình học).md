@@ -3,13 +3,15 @@ type: concept
 tags:
 - type/note
 - project/ercf
-updated: "2026-11-10"
-status: "archived"
+updated: '2026-12-05'
+status: archived
 aliases:
 - ERCF v3
 - Eye Transplant
 - ERCF-Lite
-summary: 'Plan ERCF v3: ý tưởng lõi Eye Transplant — ghép vùng mắt giữa hai ảnh cùng người, gán nhãn gaze mới bằng hình học g = R_A·R_Bᵀ·g_B, phá tương quan đầu–mắt. Model ERCF-Lite < 2M params, ngân sách Colab 100$.'
+summary: 'Plan ERCF v3: ý tưởng lõi Eye Transplant — ghép vùng mắt giữa hai ảnh cùng
+  người, gán nhãn gaze mới bằng hình học g = R_A·R_Bᵀ·g_B, phá tương quan đầu–mắt.
+  Model ERCF-Lite < 2M params, ngân sách Colab 100$.'
 ---
 
 # ERCF v3 — Eye Transplant: tách đầu–mắt bằng ghép mắt có nhãn hình học
@@ -39,7 +41,7 @@ Kế thừa [[ERCF v2 — Self-Localized Geometry-Conditioned Gaze Refinement]] 
 - Trong dữ liệu thật, **đầu và mắt quay cùng chiều** (phối hợp mắt–đầu), nên tư thế đầu là shortcut mạnh để đoán gaze.
 - Hệ quả đã ghi nhận: MCGaze nêu nhóm failure case là khi hướng đầu và hướng mắt xung đột mạnh. Master plan ERCF §19 cũng lo context trở thành shortcut.
 - Cách tăng dữ liệu hiện có không giải quyết điều này:
-  - **Novel-view synthesis** (Qin et al. 2022): xoay cả mặt và gaze target cùng một phép rigid, nên **hướng mắt-trong-đầu giữ nguyên**. Chính paper nhận là yếu trên EYEDIAP FT vì "gaze–head offset lớn".
+  - **Novel-view synthesis** (Qin et al. 2022): xoay cả mặt và gaze target cùng một phép rigid, nên **hướng mắt-trong-đầu giữ nguyên**. Chính paper nhận là yếu trên [[EYEDIAP]] FT vì "gaze–head offset lớn".
   - **Gaze redirection** (ST-ED 2020, GazeNeRF 2023, GHR-2D 2025): đổi được hướng mắt nhưng cần mô hình sinh ảnh nặng, có artifact, và tốn GPU.
 
 ---

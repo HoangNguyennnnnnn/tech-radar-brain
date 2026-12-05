@@ -6227,3 +6227,36 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 1448 gray
 
 ## [2026-12-05] repair | 4 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+## [2026-12-03] query | hôm nay có tin tức công nghệ gì gần đây có tin tức công nghệ AI IT gì mới nhất n
+
+## [2026-12-03] query | báo cáo tin công nghệ AI IT hôm nay 2026-12-02 và 2026-12-03 mới nhất trong vaul
+
+## [2026-12-03] query | warm up cache
+
+## [2026-12-03] query | warm up cache
+
+## [2026-12-03] query | hôm nay 2026-12-03 có tin tức công nghệ AI IT gì mới nhất trong vault?
+
+## [2026-12-04] query | warm up cache
+
+## [2026-12-04] query | tin tức công nghệ AI IT mới nhất đêm 2026-12-03 sáng 2026-12-04 trong vault?
+
+## [2026-12-04] query | warm up cache
+
+## [2026-12-04] query | báo cáo tin tức công nghệ kỹ thuật IT hot nhất gần đây
+
+## [2026-12-04] query | báo cáo tin tức công nghệ kỹ thuật IT hot nhất gần đây
+
+## [2026-12-04] query | warm up cache
+
+## [2026-12-04] query | tin tức công nghệ, kỹ thuật IT hot nhất gần đây có ngày
+
+## [2026-12-05] query | warm up cache
+
+## [2026-12-05] query | warm up cache
+
+## [2026-12-05] query | Báo cáo tin tức công nghệ AI hôm nay 2026-12-05 chi tiết có thời gian
+
+## [2026-12-05] query | Bản tin công nghệ AI mới nhất ngày 2026-12-05
+
+## [2026-12-05] query | warm up cache

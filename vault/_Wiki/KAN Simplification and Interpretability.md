@@ -4,21 +4,22 @@ tags:
 - type/concept
 sources:
 - 2026-10-14_arxiv_240419756_KAN_Kolmogorov-Arnold_Networks
-updated: '2026-10-14'
+updated: '2026-12-05'
 status: draft
 source_count: 1
 aliases:
 - Đơn giản hóa KAN
 - Diễn giải KAN
 - KAN Interpretability
-summary: "Tập hợp kỹ thuật thưa hóa L1+entropy, cắt tỉa node và biểu tượng hóa giải tích giúp KAN tương tác với nhà khoa học và trích xuất quy luật tự nhiên."
+summary: Tập hợp kỹ thuật thưa hóa L1+entropy, cắt tỉa node và biểu tượng hóa giải
+  tích giúp KAN tương tác với nhà khoa học và trích xuất quy luật tự nhiên.
 ---
 
 # KAN Simplification and Interpretability
 
 **KAN Simplification and Interpretability** là tập hợp các kỹ thuật can thiệp và tinh gọn mô hình trong [[Kolmogorov-Arnold Networks (KAN)]], được thiết kế để biến các mạng nơ-ron học sâu từ dạng "hộp đen" thành các biểu diễn đồ thị trực quan và các công thức toán học giải tích tường minh ([Liu et al., 2024](https://arxiv.org/abs/2404.19756)).
 
-Kỹ thuật này mở ra mô hình tương tác cộng tác người - máy (Human-AI Collaboration) chưa từng có trong học máy: nhà khoa học có thể nhìn trực tiếp vào "bộ não" của KAN, đưa ra các giả thuyết miền (domain inductive biases), thực hiện "phẫu thuật" mô hình và thu về các định luật toán lý chính xác.
+Kỹ thuật này mở ra mô hình tương tác cộng tác người - máy (Human-AI Collaboration) chưa từng có trong [[Machine Learning|học máy]]: nhà khoa học có thể nhìn trực tiếp vào "bộ não" của KAN, đưa ra các giả thuyết miền (domain inductive biases), thực hiện "phẫu thuật" mô hình và thu về các định luật toán lý chính xác.
 
 ## 1. Bốn kỹ thuật đơn giản hóa cốt lõi
 

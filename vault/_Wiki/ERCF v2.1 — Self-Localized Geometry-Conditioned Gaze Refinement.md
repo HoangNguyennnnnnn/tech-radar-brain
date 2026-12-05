@@ -3,11 +3,13 @@ type: concept
 tags:
 - type/note
 - project/ercf
-updated: '2026-10-08'
+updated: '2026-12-05'
 status: draft
 aliases:
 - ERCF v2.1
-summary: 'ERCF v2.1: bản cải tiến của v2 — giữ self-localized eye ROI, geometry/context-conditioned attention, residual trên mặt cầu; tách ablation để không gộp biến, thêm ROI jitter + stress test, ngân sách Colab 100$, model < 3M params.'
+summary: 'ERCF v2.1: bản cải tiến của v2 — giữ self-localized eye ROI, geometry/context-conditioned
+  attention, residual trên mặt cầu; tách ablation để không gộp biến, thêm ROI jitter
+  + stress test, ngân sách Colab 100$, model < 3M params.'
 ---
 
 # ERCF v2.1 — Self-Localized Geometry-Conditioned Gaze Refinement
@@ -35,7 +37,7 @@ Bản cải tiến của [[ERCF v2 — Self-Localized Geometry-Conditioned Gaze 
 
 ## 1. Định vị novelty (giữ như v2)
 
-Không claim coarse-to-fine (CA-Net đã làm) hay shared backbone + ROI mắt (MCGaze đã làm). Đóng góp của ERCF nằm ở ba điểm:
+Không claim coarse-to-fine (CA-Net đã làm) hay shared backbone + ROI mắt (MCGaze đã làm). Đóng góp của [[ERCF (Eye-ROI Context Fusion)|ERCF]] nằm ở ba điểm:
 
 1. **ROI mắt tự định vị bên trong mạng.** Box sinh ra từ chính feature map dùng chung rồi lấy mẫu khả vi, không cần crop bằng detector ngoài.
 2. **Attention có điều kiện theo context và hình học box.** Query của mỗi mắt mang thông tin khuôn mặt và vị trí/kích thước box.

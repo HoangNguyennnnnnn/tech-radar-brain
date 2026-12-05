@@ -4,19 +4,20 @@ tags:
 - type/concept
 sources:
 - 2026-11-30_arxiv_260505242_Beyond_Semantic_Similarity_Ret
-updated: '2026-11-30'
+updated: '2026-12-05'
 status: draft
 source_count: 1
 aliases:
 - DCI
 - Truy cập kho trực tiếp
 - DCI-Agent
-summary: "Agent tra thẳng kho thô bằng công cụ terminal (grep, đọc file, script) thay cho retriever top-k; thắng sparse/dense/rerank ở tìm kiếm agentic (NeurIPS 2026)."
+summary: Agent tra thẳng kho thô bằng công cụ terminal (grep, đọc file, script) thay
+  cho retriever top-k; thắng sparse/dense/rerank ở tìm kiếm agentic (NeurIPS 2026).
 ---
 
 # Direct Corpus Interaction (DCI)
 
-**Direct Corpus Interaction (DCI)** là cách để agent ngôn ngữ **tìm thẳng trên kho văn bản thô** bằng công cụ terminal đa dụng — `grep`/`rg` (khớp chính xác hoặc regex), `find`/`glob` (định vị file), đọc file có chọn lọc, script nhỏ — **không** embedding model, **không** vector index, **không** retrieval API. Đề xuất trong paper *Beyond Semantic Similarity: Rethinking Retrieval for Agentic Search via Direct Corpus Interaction* (Zhuofeng Li và cộng sự, có Jimmy Lin, Wenhu Chen, Yejin Choi, James Zou, Jiawei Han; poster NeurIPS 2026) [DCI, arXiv 2605.05242](https://arxiv.org/abs/2605.05242).
+**Direct Corpus Interaction (DCI)** là cách để agent ngôn ngữ **tìm thẳng trên kho văn bản thô** bằng công cụ terminal đa dụng — `grep`/`rg` (khớp chính xác hoặc regex), `find`/`glob` (định vị file), đọc file có chọn lọc, script nhỏ — **không** [[Thuật toán — Embeddings (EmbeddingGemma)|embedding model]], **không** vector index, **không** retrieval API. Đề xuất trong paper *Beyond Semantic Similarity: Rethinking Retrieval for Agentic Search via Direct Corpus Interaction* (Zhuofeng Li và cộng sự, có Jimmy Lin, Wenhu Chen, Yejin Choi, James Zou, Jiawei Han; poster NeurIPS 2026) [DCI, arXiv 2605.05242](https://arxiv.org/abs/2605.05242).
 
 ## Vấn đề: giao diện similarity là nút cổ chai của tìm kiếm agentic
 
@@ -39,7 +40,7 @@ Hai mô thức được so sánh:
 
 **Agentic search (BrowseComp-Plus)** — cùng backbone Sonnet 4.6, thay Qwen3-Embedding-8B bằng DCI: độ chính xác **69.0% → 80.0%** (+11.0 điểm), chi phí **$1,440 → $1,016** (−29.4%); vượt cả baseline truy hồi mạnh nhất GPT-5 + Qwen3-Embedding-8B (71.7%) **+8.3 điểm**. DCI-Agent-Lite đạt **62.9%** với chi phí chỉ **$93**, ngang o3 + Qwen3-Embedding-8B (66.0%) mà rẻ hơn **$647** [DCI, arXiv 2605.05242](https://arxiv.org/abs/2605.05242).
 
-**Multi-hop QA** (kho Wikipedia 2018; baseline index bằng E5):
+**[[Multi-hop Question Answering (QA)|Multi-hop QA]]** (kho Wikipedia 2018; baseline index bằng E5):
 
 | Model | NQ | Trivia | Bam. | Hotpot | 2Wiki | MuSiQue | Avg. |
 |---|---|---|---|---|---|---|---|

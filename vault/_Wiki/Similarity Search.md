@@ -9,7 +9,7 @@ sources:
 status: draft
 tags:
 - type/concept
-updated: '2026-10-03'
+updated: '2026-12-05'
 summary: Quá trình tìm kiếm các mục dữ liệu tương đồng trong không gian vector bằng
   cách đo khoảng cách giữa các embedding, thường dùng Vector Database.
 aliases:
@@ -28,6 +28,7 @@ Quá trình này dựa trên việc so sánh các embedding của dữ liệu tr
 Các [[Vector Database]] là công cụ lý tưởng cho Similarity Search vì chúng được tối ưu hóa để lưu trữ và truy xuất các vector, thường sử dụng các [[Bản đồ — Thuật toán & Kỹ thuật (toàn bộ)|thuật toán]] [[Approximate Nearest Neighbor]] (ANN) để tăng tốc độ tìm kiếm trên quy mô lớn.
 
 ## Liên quan
+- [[SBERT Similarity]]
 - [[Embedding Cache]]
 - [[Retrieval & Search Performance Metrics]]
 - [[Semantic Search]]

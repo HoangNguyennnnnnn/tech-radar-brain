@@ -210,6 +210,25 @@ def test_recompile_append_keeps_hand_edits_and_adds_missing_facts(tmp_path: Path
     assert res["coverage_before"] == 0.1 and res["coverage_after"] == 1.0
 
 
+def test_recompile_reextract_anchors_source_hash_cache_does_not(tmp_path: Path, monkeypatch):
+    # `capture upgrade` ghi đè nguồn (abstract → toàn văn) → recompile --re-extract phải neo hash
+    # mới, nếu không lint báo "NGUỒN ĐÃ ĐỔI" ngay sau khi vừa biên dịch lại. Cache cũ: KHÔNG neo.
+    import secondbrain.llm as llm
+    from secondbrain.wiki.ledger import _load_ledger
+
+    _src_with_page(tmp_path, "Chỉ số thứ 1 đạt 1.25 điểm.")
+    monkeypatch.setattr(llm, "complete", lambda p, **k: "=== PAGE: Trang cũ ===\n" + "\n\n".join(
+        f"Chỉ số thứ {i} đạt {i}.25 điểm trong thí nghiệm." for i in range(1, 11)))
+    wiki.recompile(tmp_path, "00_Inbox/paper.md", verify=False, integrate=True)
+    assert not any(_load_ledger(tmp_path, rewrite=False).values())
+    cached = facts.load_source_facts(tmp_path, "00_Inbox/paper.md")
+    monkeypatch.setattr(facts, "extract_facts", lambda *a, **k: cached)
+    wiki.recompile(tmp_path, "00_Inbox/paper.md", verify=False, re_extract=True)
+    note = (tmp_path / "00_Inbox" / "paper.md").read_text(encoding="utf-8")
+    stamped = [h for h in _load_ledger(tmp_path, rewrite=False).values() if h]
+    assert stamped and f"ingested_hash: {stamped[0]}" in note
+
+
 def test_recompile_append_skips_well_covered_source(tmp_path: Path, monkeypatch):
     import secondbrain.llm as llm
 

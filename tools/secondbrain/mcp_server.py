@@ -18,6 +18,7 @@ from __future__ import annotations
 import json
 import logging
 import os
+import re
 import sys
 import threading
 from dataclasses import dataclass, field
@@ -298,8 +299,11 @@ _TOOLS = [
             "THÊM 1 NGUỒN WEB vào bộ não: lưu nguồn THÔ vào 00_Inbox/ RỒI INGEST vào wiki trong "
             "CÙNG lượt (ingest=true mặc định). Người dùng nói 'thêm/add/lưu vào vault|wiki|não' = "
             "cả 2 bước — làm tiếp theo 'ingest' trả về NGAY, KHÔNG dừng ở Inbox, KHÔNG hỏi lại. "
-            "ingest=false CHỈ khi người dùng nói rõ 'chỉ lưu / đọc sau'. arXiv (abs/pdf/html): tự "
-            "lấy TOÀN VĂN + tác giả/ngày (không chỉ abstract)."
+            "ingest=false CHỈ khi người dùng nói rõ 'chỉ lưu / đọc sau'. arXiv (abs/pdf/html, "
+            "alphaXiv, HF Papers) + trang paper publisher (ACM/IEEE/Springer/OpenReview/ACL…) + "
+            "link PDF: tự lấy TOÀN VĂN (HTML → PDF → bản mở qua Semantic Scholar/arXiv). Trả "
+            "`verify_required` khi chỉ có tóm tắt/phần đầu (paywall) → làm theo trước khi viết. "
+            "Capture lại URL của note chỉ-tóm-tắt = thử nâng cấp toàn văn tại chỗ."
         ),
         "inputSchema": {
             "type": "object",
@@ -729,8 +733,11 @@ class MCPServer:
             label = src_path.stem.replace("_", " ")
             cite = f"[{label}]({src_url})" if src_url.startswith(("http://", "https://")) else label
             fulltext_warning = (
-                "Nguồn CHỈ có abstract (fulltext: false) — trang viết từ đây sẽ thiếu phương pháp/"
-                "kết quả. Báo người dùng và đề nghị capture_file bản PDF trước khi ingest sâu."
+                "Nguồn CHỈ có tóm tắt / phần đầu (fulltext: false — trả phí hoặc không tải được). "
+                "TRƯỚC khi viết: (1) web search bản MỞ (arXiv/OpenReview/trang tác giả/PMC) → "
+                "capture_from_url bản đó rồi ingest từ note mới; (2) không có bản mở → kiểm chứng "
+                "từng claim/số liệu bằng ≥1 nguồn độc lập, chỉ ghi điều kiểm được, claim chưa kiểm "
+                "được để trong '> [!warning] Chưa kiểm chứng (nguồn trả phí)'. Báo người dùng."
                 if src_meta.get("fulltext") is False else "")
             head = _slice_body(content)
             if head.get("truncated"):
@@ -1135,8 +1142,30 @@ class MCPServer:
         from . import wiki
 
         out: dict = {"title": result.title, "saved_path": result.saved_path, "status": "captured"}
+        head = (result.content or "")[:1500]
+        if re.search(r"(?m)^fulltext:\s*false", head):
+            # Paper trả phí / bài paywall: capture đã thử arXiv + PDF publisher + bản mở (Semantic
+            # Scholar) mà vẫn chỉ có tóm tắt/phần đầu → AGENT có web search thì đi tìm + kiểm chứng.
+            out["fulltext"] = False
+            out["verify_required"] = (
+                "Nguồn CHỈ có tóm tắt / phần đầu (paywall). TRƯỚC khi viết trang: (1) web search "
+                f"bản MỞ của «{result.title}» (arXiv, OpenReview, trang tác giả, PMC, repo GitHub) "
+                "→ capture_from_url(URL đó) và ingest từ note MỚI; (2) không có bản mở → kiểm "
+                "chứng TỪNG claim/số liệu bằng ≥1 nguồn độc lập (web search; capture_from_url "
+                "nguồn kiểm chứng để có trong sources), chỉ ghi điều kiểm được; claim chưa kiểm để "
+                "trong callout '> [!warning] Chưa kiểm chứng (nguồn trả phí)'. Báo người dùng.")
         if getattr(result, "upgraded", False):
-            out["status"] = "upgraded"          # note arXiv cũ chỉ abstract → nâng cấp toàn văn
+            out["status"] = "upgraded"          # note cũ chỉ tóm tắt → đã nâng cấp toàn văn tại chỗ
+            src = self.vault_path / result.saved_path
+            if pages := [p.title for p in wiki.iter_wiki_pages(self.vault_path)
+                         if src.stem in str(p.meta.get("sources") or "")]:
+                out["pages"] = pages
+                out["next_step"] = (
+                    "Note nguồn vừa được NÂNG CẤP TOÀN VĂN; các trang trong 'pages' viết từ bản "
+                    "tóm tắt → wiki_read nguồn (đọc hết theo next_offset) rồi wiki_update TỪNG "
+                    "trang bổ sung phương pháp/thí nghiệm/số liệu (sửa tại chỗ), trang khái niệm "
+                    "con mới → wiki_save. Kiểm lại claim cũ viết từ abstract có còn đúng không.")
+                return out
         if getattr(result, "duplicate", False):
             out["status"] = "exists"            # đã capture trước → dùng lại, không tạo bản trùng
             src = self.vault_path / result.saved_path

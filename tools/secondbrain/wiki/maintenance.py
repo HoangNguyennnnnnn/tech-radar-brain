@@ -1164,6 +1164,10 @@ def autolink(
     pages = list(iter_wiki_pages(vault))
     surface_map: dict[str, str] = {}
     for p in pages:
+        # Trang ĐIỀU HƯỚNG (moc/guide) không làm ĐÍCH — như wikilink.build_alias_index: alias chung
+        # 'Thuật toán' của MOC 'Bản đồ — Thuật toán…' nối mọi lần nhắc chữ đó (2026-12-05, 5 chỗ).
+        if str(p.meta.get("type")) in _NAV_TYPES:
+            continue
         for name in (p.title, *_page_aliases(p.meta)):
             # Alias MỘT TỪ (không phải tên trang, không phải viết tắt in hoa) quá mơ hồ để tự nối:
             # ca 2026-10-04 alias 'Orca' của Orca (ADE) nối nhầm hệ thống serving Orca trong trang

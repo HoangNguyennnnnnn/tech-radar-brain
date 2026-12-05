@@ -312,6 +312,31 @@ def capture_url(
         console.print(f"[bold]{result.title}[/]\n\n{result.content[:600]}...")
 
 
+@capture_app.command("upgrade")
+def capture_upgrade(
+    apply: bool = typer.Option(False, "--apply", help="Ghi thật (mặc định DRY-RUN)"),
+    limit: int = typer.Option(0, "--limit", help="Chỉ N note đầu (0 = hết)"),
+) -> None:
+    """Note thô CHỈ có tóm tắt → thử lấy lại TOÀN VĂN (arXiv / PDF publisher / bản mở), nâng cấp
+    TẠI CHỖ (giữ tên file). Sau đó: `sb wiki recompile <note> --integrate --re-extract`."""
+    from .capture import upgrade_abstract_only
+
+    vault = get_settings().vault_path
+    with console.status("Tìm toàn văn cho note chỉ có tóm tắt…"):
+        rows = upgrade_abstract_only(vault, apply=apply, limit=limit)
+    for r in rows:
+        if r["action"] in ("upgraded", "would_upgrade"):
+            a, b = r["chars"]
+            console.print(f"[green]✓[/] {r['path']} · {a:,} → {b:,} ký tự")
+        elif r["action"] == "still_abstract":
+            console.print(f"[yellow]·[/] {r['path']} · vẫn chỉ có tóm tắt (trả phí?)")
+        else:
+            console.print(f"[red]✗[/] {r['path']} · {r.get('reason', '')}")
+    ok = sum(r["action"] in ("upgraded", "would_upgrade") for r in rows)
+    console.print(f"{ok}/{len(rows)} note lấy được toàn văn" + ("" if apply else
+                  " [dim](DRY-RUN — thêm --apply để ghi)[/]"))
+
+
 @capture_app.command("file")
 def capture_file(
     path: str = typer.Argument(..., help="File .docx / .xlsx / .pptx / .pdf"),

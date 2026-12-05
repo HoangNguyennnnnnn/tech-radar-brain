@@ -58,7 +58,8 @@ uv run sb setup                      # WIZARD non-tech (1 lệnh): chọn AI + d
 uv run sb init --create              # PARA + _Atomic + _Wiki
 uv run sb validate                   # kiểm YAML note raw (bỏ qua _Wiki)
 
-uv run sb capture url|commit|rss|meeting <...>   # → 00_Inbox (raw, immutable)
+uv run sb capture url|commit|rss|meeting <...>   # → 00_Inbox (raw, immutable). URL paper (2026-12-05) đi theo thứ tự TOÀN VĂN: arXiv/alphaXiv/HF Papers → HTML arXiv (PDF dự phòng) · link .pdf → trích chữ (không lưu nhị phân) · trang publisher (thẻ Highwire `citation_*`: ACL/NeurIPS/OpenReview/PMLR…) → `citation_fulltext_html_url` → `citation_pdf_url` → hết thì tra BẢN MỞ (Semantic Scholar theo DOI/tiêu đề → arXiv API, khớp tiêu đề ≥0.9) · publisher chặn bot 401/403/451 (ACM, Elsevier) → tra DOI. Trả phí thật → `fulltext: false` + `access: abstract-only|paywalled`, MCP trả `verify_required` (agent tìm bản mở hoặc kiểm chứng từng claim bằng ≥1 nguồn độc lập, claim chưa kiểm chứng để trong callout `[!warning]`). Đo thật: ACL 2023.acl-long.557 → PDF 87k ký tự; ACM 10.1145/3586183.3606763 (403) → arXiv 2304.03442 108k
+uv run sb capture upgrade [--apply] [--limit N]  # note CHỈ có tóm tắt → lấy lại toàn văn TẠI CHỖ (giữ tên file + `created`, bản cũ → `.trash/*.abstract-only.md`). DRY-RUN mặc định; nightly --limit 5. Đo: A-MEM 6,5k → 74,7k, Mem0 6,2k → 59k ký tự
 uv run sb capture file <path>        # .docx/.xlsx/.pptx (stdlib) + .pdf (cần --extra pdf) → 00_Inbox
 uv run sb radar crawl --days 7 --enrich  # hút tin SÁT NGÀY, CHỈ AI/IT (--all-topics=lấy tất cả; dedup theo `source:` của tin đã có trong 00_Inbox — .radar_seen.json chỉ là cache, KHÔNG version; lọc 7 ngày, tải feed song song --concurrency, retry-backoff, --max 0=không giới hạn) → 00_Inbox (0 LLM)
 uv run sb radar enrich --min 400     # tin ngắn → fetch lại trang gốc (retry-backoff + --sleep lịch sự giữa các fetch, học MediaCrawler) lấy nội dung đầy đủ (ghi 00_Inbox)

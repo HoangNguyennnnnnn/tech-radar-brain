@@ -256,16 +256,27 @@ def _capture_gist(url: str, user: str, gid: str, vault: Path, save: bool) -> Cap
 # arXiv: trang /abs/ chỉ có ABSTRACT (+ menu "NASA ADS", "Submission history") → ingest từ đó mất
 # toàn bộ phương pháp/thí nghiệm (GPTQ 2026-09-19: 5.7k ký tự abs vs ~60k toàn văn). Lấy TOÀN VĂN:
 # bản HTML (LaTeXML, giữ mục + công thức) → PDF (pypdf) → chỉ abstract kèm cảnh báo.
-_ARXIV_RE = re.compile(r"arxiv\.org/(?:abs|pdf|html)/(\d{4}\.\d{4,5})(?:v\d+)?", re.I)
+# Mirror của arXiv (alphaXiv, Hugging Face Papers) = CÙNG paper → lấy toàn văn từ arXiv + chung
+# khoá chống trùng (vault từng có link alphaxiv.org/abs/… chỉ lưu được trang tóm tắt).
+_ARXIV_RE = re.compile(
+    r"(?:arxiv\.org/(?:abs|pdf|html)|alphaxiv\.org/(?:abs|overview|pdf)|huggingface\.co/papers)"
+    r"/(\d{4}\.\d{4,5})(?:v\d+)?", re.I)
 _LTX_HEADING = re.compile(r'<h([2-5])[^>]*class="ltx_title[^"]*"[^>]*>(.*?)</h\1>', re.S)
 _HEADING_LEVEL = {"2": "##", "3": "###", "4": "####", "5": "####"}
 
 
 def _meta_tags(html: str, name: str) -> list[str]:
+    """Giá trị mọi `<meta name|property="name" content=…>` — thứ tự thuộc tính / kiểu nháy tuỳ ý
+    (publisher viết `content` trước `name`, dùng nháy đơn; regex cũ chỉ khớp đúng dạng arXiv)."""
     from html import unescape
 
-    return [unescape(v).strip()
-            for v in re.findall(rf'<meta name="{name}" content="([^"]*)"', html)]
+    out = []
+    for tag in re.findall(r"<meta\b[^>]*>", html, re.I):   # ACL Anthology: name=citation_title
+        if re.search(rf"""\b(?:name|property)\s*=\s*["']?{re.escape(name)}["']?(?=[\s/>])""",
+                     tag, re.I) and (m := re.search(
+                         r"""\bcontent\s*=\s*(?:(["'])(.*?)\1|([^\s"'>]+))""", tag, re.S | re.I)):
+            out.append(unescape(m.group(2) if m.group(1) else m.group(3)).strip())
+    return out
 
 
 def _arxiv_html_text(html: str) -> str:
@@ -290,15 +301,24 @@ def _fetch_bytes(url: str, timeout: int = 60) -> bytes:
         return resp.read()
 
 
-def _arxiv_pdf_text(arxiv_id: str) -> str:
+def _pdf_text_from_url(url: str) -> str:
+    """Tải PDF → text (pypdf qua `office`). Không phải PDF (trang đăng nhập / paywall trả HTML)
+    → ValueError, để caller thử đường khác thay vì lưu rác nhị phân."""
     import tempfile
 
     from . import office
 
+    data = _fetch_bytes(url)
+    if not data.lstrip()[:5].startswith(b"%PDF"):
+        raise ValueError(f"không phải PDF (trang đăng nhập/trả phí?): {url}")
     with tempfile.TemporaryDirectory() as d:
         pdf = Path(d) / "paper.pdf"
-        pdf.write_bytes(_fetch_bytes(f"https://arxiv.org/pdf/{arxiv_id}"))
+        pdf.write_bytes(data)
         return office.extract_text(pdf)
+
+
+def _arxiv_pdf_text(arxiv_id: str) -> str:
+    return _pdf_text_from_url(f"https://arxiv.org/pdf/{arxiv_id}")
 
 
 def _capture_arxiv(arxiv_id: str, vault: Path, save: bool) -> CaptureResult:
@@ -346,7 +366,172 @@ def _capture_arxiv(arxiv_id: str, vault: Path, save: bool) -> CaptureResult:
     return CaptureResult(title=title, content=content, source=abs_url, saved_path=saved)
 
 
-_SOURCE_LINE = re.compile(r"^source:[ \t]*['\"]?(\S+?)['\"]?[ \t]*$", re.M)
+# ── Paper NGOÀI arXiv + PDF + paywall ─────────────────────────────────────────────────────────
+# Trang landing của publisher (ACM, IEEE, Springer, OpenReview, ACL, NeurIPS/PMLR, bioRxiv, PMC…)
+# thường chỉ có ABSTRACT → ingest ra trang wiki thiếu phương pháp/kết quả. Publisher nào cũng khai
+# thẻ Highwire `citation_*` cho Google Scholar — đó là bản đồ tới toàn văn: arXiv id, HTML toàn văn,
+# PDF. Không có bản mở trên trang → tra Semantic Scholar (DOI/tiêu đề → arXiv / PDF open access) rồi
+# arXiv theo tiêu đề. Vẫn không có (trả phí thật) → note abstract + `fulltext: false` để AGENT tìm
+# bản mở / kiểm chứng bằng nguồn khác trước khi ghi vault (MCP `_after_capture`).
+_FULLTEXT_MIN = 2000          # dưới ngưỡng = trang lỗi/đăng nhập, không phải toàn văn (như arXiv)
+_PAYWALL_RE = re.compile(
+    r"subscribe to (?:continue|read)|member[- ]only story|for (?:paid )?subscribers only|"
+    r"(?:article|content) is (?:only )?available to subscribers|purchase (?:this article|access)|"
+    r"buy (?:this )?article|access through your institution|get full access to this article|"
+    r"rent this article|sign in to (?:read|continue reading)|log in to read the full|"
+    r"đăng ký để đọc|dành cho thành viên trả phí", re.I)
+
+
+def _same_title(a: str, b: str) -> bool:
+    """Hai tiêu đề paper là một (bỏ dấu câu/hoa-thường, ≥0.9 giống) — chặn tra nhầm paper khác."""
+    from difflib import SequenceMatcher
+
+    def _n(s: str) -> str:
+        return re.sub(r"[\W_]+", " ", s.casefold()).strip()
+
+    return bool(_n(a)) and SequenceMatcher(None, _n(a), _n(b)).ratio() >= 0.9
+
+
+def _open_access_lookup(title: str, doi: str = "") -> tuple[str, str, str]:
+    """Tìm bản MỞ của paper → (arxiv_id, pdf_url, tiêu đề), rỗng nếu không có. Semantic Scholar
+    (DOI, rồi khớp tiêu đề) → arXiv API theo tiêu đề. Chỉ gửi tiêu đề/DOI — metadata công khai.
+    Chỉ có DOI (publisher chặn bot) → tiêu đề lấy từ Semantic Scholar để tra tiếp arXiv."""
+    from urllib.parse import quote
+
+    fields = "title,externalIds,openAccessPdf"
+    s2 = "https://api.semanticscholar.org/graph/v1/paper"
+    for u in ([f"{s2}/DOI:{quote(doi)}?fields={fields}"] if doi else []) + (
+            [f"{s2}/search/match?query={quote(title)}&fields={fields}"] if title else []):
+        try:
+            d = json.loads(_fetch_url(u, 20, retries=1))
+        except Exception as e:  # noqa: BLE001 — 404/429/offline → thử đường sau
+            logger.info(f"Semantic Scholar lỗi: {e}")
+            continue
+        d = (d.get("data") or [{}])[0] if "data" in d else d
+        found = str(d.get("title") or "")
+        if title and not _same_title(title, found):
+            continue
+        title = title or found
+        ax = str((d.get("externalIds") or {}).get("ArXiv") or "")
+        pdf = str((d.get("openAccessPdf") or {}).get("url") or "")
+        if ax or pdf:
+            return ax, pdf, title
+    if title:
+        try:
+            xml = _fetch_url("https://export.arxiv.org/api/query?max_results=3&search_query="
+                             + quote(f'ti:"{title}"'), 20, retries=1)
+        except Exception as e:  # noqa: BLE001
+            logger.info(f"arXiv API lỗi: {e}")
+            return "", "", title
+        for entry in re.findall(r"<entry>(.*?)</entry>", xml, re.S):
+            t = re.search(r"<title>(.*?)</title>", entry, re.S)
+            i = re.search(r"<id>https?://arxiv\.org/abs/(\d{4}\.\d{4,5})", entry)
+            if t and i and _same_title(title, " ".join(t.group(1).split())):
+                return i.group(1), "", title
+    return "", "", title
+
+
+def _with_meta(content: str, extra: dict[str, str]) -> str:
+    """Chèn thêm dòng frontmatter (vd `landing:` = URL người dùng đưa) vào note đã dựng."""
+    lines = "".join(f"{k}: {v}\n" for k, v in extra.items())
+    return content.replace("\n---\n", f"\n{lines}---\n", 1)
+
+
+def _capture_paper_page(url: str, html: str, vault: Path, save: bool) -> CaptureResult | None:
+    """Trang landing có `citation_title` → paper TOÀN VĂN. None nếu không phải trang paper."""
+    title = (_meta_tags(html, "citation_title") or [""])[0]
+    if not title:
+        return None
+    doi = (_meta_tags(html, "citation_doi") or [""])[0].removeprefix("doi:")
+    arxiv_id = (_meta_tags(html, "citation_arxiv_id") or [""])[0]
+    pdf_urls = _meta_tags(html, "citation_pdf_url")
+    full, via = "", ""
+    html_url = (_meta_tags(html, "citation_fulltext_html_url") or [""])[0]
+    if not arxiv_id:
+        for label, fetch in (
+            ("HTML", lambda: _strip_html(_fetch_url(html_url, 30))[1] if html_url else ""),
+            *[("PDF", lambda u=u: _pdf_text_from_url(u)) for u in pdf_urls[:2]],
+        ):
+            try:
+                full = fetch()
+            except Exception as e:  # noqa: BLE001 — 403/paywall/không phải PDF → đường sau
+                logger.info(f"paper {url} {label} lỗi: {e}")
+                full = ""
+            if len(full) > _FULLTEXT_MIN and not (
+                    len(full) < 3 * _FULLTEXT_MIN and _PAYWALL_RE.search(full)):
+                via = f"{label} publisher"
+                break
+            full = ""
+    oa_pdf = ""
+    if not full and not arxiv_id:
+        arxiv_id, oa_pdf, _ = _open_access_lookup(title, doi)
+    if arxiv_id:                     # có bản arXiv → toàn văn arXiv (HTML/PDF, giữ công thức)
+        dup = _find_captured(vault, f"https://arxiv.org/abs/{arxiv_id}") if save else None
+        if dup and not _abstract_only(old := dup.read_text(encoding="utf-8")):
+            return _existing(dup, vault, old, url)
+        r = _capture_arxiv(arxiv_id, vault, save=False)
+        r.content = _with_meta(r.content, {"landing": url, **({"doi": doi} if doi else {})})
+        if dup:                                   # note arXiv cũ chỉ abstract → nâng cấp tại chỗ
+            return _upgrade_in_place(dup, vault, r) or _existing(dup, vault, old, url)
+        if save:
+            fname = f"{date.today().isoformat()}_arxiv_{arxiv_id.replace('.', '')}_" \
+                    f"{_slugify(r.title, 30)}.md"
+            r.saved_path = _save(r.content, fname, vault)
+        return r
+    if oa_pdf:
+        try:
+            full, via = _pdf_text_from_url(oa_pdf), "PDF open access (Semantic Scholar)"
+        except Exception as e:  # noqa: BLE001
+            logger.info(f"PDF mở {oa_pdf} lỗi: {e}")
+            full = ""
+    authors = _meta_tags(html, "citation_author")
+    venue = (_meta_tags(html, "citation_conference_title")
+             or _meta_tags(html, "citation_journal_title") or [""])[0]
+    date_ = (_meta_tags(html, "citation_publication_date")
+             or _meta_tags(html, "citation_date") or [""])[0].replace("/", "-")
+    abstract = " ".join((_meta_tags(html, "citation_abstract")
+                         or _meta_tags(html, "description")
+                         or _meta_tags(html, "og:description") or [""])[0].split())
+    info = " · ".join(x for x in (", ".join(authors), date_, venue, f"DOI {doi}" if doi else "")
+                      if x)
+    body = f"> Nguồn: {url}" + (f"\n> {info}" if info else "")
+    body += f"\n\n## Abstract\n\n{abstract or _strip_html(html)[1][:4000]}\n\n"
+    body += (f"## Toàn văn ({via})\n\n{full}" if full else
+             "> ⚠️ CHỈ có trang tóm tắt — không tìm được toàn văn MỞ (trang publisher không có PDF/"
+             "HTML công khai, Semantic Scholar & arXiv không có bản mở → nhiều khả năng TRẢ PHÍ). "
+             "Agent: tìm bản mở (arXiv / OpenReview / trang tác giả) rồi capture_from_url bản đó; "
+             "không có thì KIỂM CHỨNG từng claim bằng nguồn khác trước khi ghi vault.")
+    meta = {"authors": json.dumps(authors, ensure_ascii=False),
+            "fulltext": "true" if full else "false"}
+    if doi:
+        meta["doi"] = doi
+    if not full:
+        meta["access"] = "abstract-only"
+    content = _build_note(title, body, source=url, tags=["type/paper", "type/web-capture"],
+                          extra_meta=meta)
+    saved = None
+    if save:
+        saved = _save(content, f"{date.today().isoformat()}_paper_{_slugify(title, 40)}.md", vault)
+    return CaptureResult(title=title, content=content, source=url, saved_path=saved)
+
+
+def _capture_pdf_url(url: str, vault: Path, save: bool) -> CaptureResult:
+    """Link PDF trực tiếp → text (trước đây PDF bị decode như HTML → note toàn ký tự rác)."""
+    from urllib.parse import unquote, urlparse
+
+    text = _pdf_text_from_url(url)
+    name = unquote(Path(urlparse(url).path).stem) or "pdf"
+    title = next((ln.strip() for ln in text.splitlines() if len(ln.strip()) > 8), name)[:150]
+    content = _build_note(title, f"> Nguồn: {url}\n\n{text}", source=url,
+                          tags=["type/pdf", "type/web-capture"],
+                          extra_meta={"fulltext": "true" if len(text) > _FULLTEXT_MIN else "false"})
+    saved = None
+    if save:
+        saved = _save(content, f"{date.today().isoformat()}_pdf_{_slugify(name, 40)}.md", vault)
+    return CaptureResult(title=title, content=content, source=url, saved_path=saved)
+
+
+_SOURCE_LINE = re.compile(r"^(?:source|landing):[ \t]*['\"]?(\S+?)['\"]?[ \t]*$", re.M)
 
 
 def _norm_source(url: str) -> str:
@@ -365,9 +550,92 @@ def _find_captured(vault: Path, url: str) -> Path | None:
     key = _norm_source(url)
     for f in inbox_files(vault):
         head = f.read_text(encoding="utf-8", errors="replace")[:1500]
-        if (m := _SOURCE_LINE.search(head)) and _norm_source(m.group(1)) == key:
+        if any(_norm_source(m.group(1)) == key for m in _SOURCE_LINE.finditer(head)):
             return f
     return None
+
+
+_ABSTRACT_ONLY_MAX = 20_000   # note arXiv kiểu cũ (trang /abs/) ~6 KB; toàn văn thường ≥18 KB
+
+
+def _abstract_only(note: str) -> bool:
+    """Note thô CHƯA có toàn văn: khai `fulltext: false`, hoặc note arXiv kiểu cũ (trước khi có
+    cờ fulltext) còn ngắn — vd 2 paper A-MEM/Mem0 lưu từ trang /abs/ chỉ ~6 KB."""
+    head = note[:1500]
+    if re.search(r"(?m)^fulltext:\s*false", head):
+        return True
+    src = _SOURCE_LINE.search(head)
+    return bool(src and _ARXIV_RE.search(src.group(1)) and "fulltext: true" not in head
+                and len(note) < _ABSTRACT_ONLY_MAX)
+
+
+def _existing(dup: Path, vault: Path, old: str, url: str) -> CaptureResult:
+    h1 = re.search(r"(?m)^#\s+(.+)$", old)
+    return CaptureResult(h1.group(1).strip() if h1 else dup.stem, old, url,
+                         dup.relative_to(vault).as_posix(), duplicate=True)
+
+
+def _upgrade_in_place(dup: Path, vault: Path, fresh: CaptureResult) -> CaptureResult | None:
+    """Bản mới CÓ toàn văn → ghi đè note cũ TẠI CHỖ (giữ tên file → mọi trích nguồn trong wiki
+    vẫn đúng; giữ `created:` cũ = ngày nguồn vào vault). Bản mới vẫn thiếu → None, giữ note cũ.
+    Note thô là dữ liệu của người dùng → bản cũ chép vào `.trash/` (thùng rác Obsidian, vault_io bỏ
+    qua, gitignore) trước khi ghi đè: không mất chữ."""
+    if "fulltext: true" not in fresh.content:
+        return None
+    old = dup.read_text(encoding="utf-8")
+    content = fresh.content
+    if c := re.search(r"(?m)^created:.*$", old[:1500]):
+        content = re.sub(r"(?m)^created:.*$", lambda _: c.group(0), content, count=1)
+    trash = Path(vault) / ".trash"
+    trash.mkdir(exist_ok=True)
+    (trash / f"{dup.stem}.abstract-only{dup.suffix}").write_text(old, encoding="utf-8")
+    dup.write_text(content, encoding="utf-8")
+    return CaptureResult(fresh.title, content, fresh.source, dup.relative_to(vault).as_posix(),
+                         upgraded=True)
+
+
+def _capture_new(url: str, vault: Path, save: bool) -> CaptureResult:
+    """Capture KHÔNG qua chống trùng: gist → arXiv (+mirror) → PDF → trang paper → trang web."""
+    from urllib.parse import urlparse
+
+    if m := _GIST_RE.search(url):
+        return _capture_gist(url, m.group(1), m.group(2), vault, save)
+    if m := _ARXIV_RE.search(url):
+        return _capture_arxiv(m.group(1), vault, save)
+    if urlparse(url).path.lower().endswith(".pdf"):
+        return _capture_pdf_url(url, vault, save)
+    try:
+        html = _fetch_url(url)
+    except HTTPError as e:
+        if e.code not in (401, 403, 451) or not (d := _DOI_RE.search(url)):
+            raise
+        html = _doi_stub(d.group(0).rstrip(".,;)"), e)
+    if html.lstrip().startswith("%PDF"):          # PDF không đuôi .pdf (vd /doi/pdf/…)
+        return _capture_pdf_url(url, vault, save)
+    if paper := _capture_paper_page(url, html, vault, save):
+        return paper
+    return _capture_web_page(url, html, vault, save)
+
+
+_DOI_RE = re.compile(r"10\.\d{4,9}/[^\s?#&]+")
+
+
+def _doi_stub(doi: str, err: HTTPError) -> str:
+    """Publisher CHẶN BOT (ACM/IEEE/Elsevier trả 403 cho mọi trình tải tự động) nhưng URL mang DOI
+    → tra bản mở theo DOI rồi dựng thẻ `citation_*` tối thiểu cho `_capture_paper_page` đi tiếp.
+    Không có bản mở → báo rõ cho agent (tìm bằng web search / tải PDF rồi capture_file)."""
+    from html import escape
+
+    ax, pdf, title = _open_access_lookup("", doi)
+    if not (ax or pdf):
+        raise ValueError(
+            f"{err} — publisher chặn tải tự động và không có bản mở (DOI {doi}). Tìm bản mở bằng "
+            "web search (arXiv/trang tác giả) rồi capture_from_url, hoặc tải PDF rồi capture_file."
+        ) from err
+    return (f'<meta name="citation_title" content="{escape(title or doi)}">'
+            f'<meta name="citation_doi" content="{escape(doi)}">'
+            + (f'<meta name="citation_arxiv_id" content="{ax}">' if ax else "")
+            + (f'<meta name="citation_pdf_url" content="{escape(pdf)}">' if pdf else ""))
 
 
 def capture_from_url(
@@ -376,34 +644,81 @@ def capture_from_url(
     save: bool = True,
 ) -> CaptureResult:
     """Fetch web page → strip HTML → note 00_Inbox. GitHub gist: dùng raw + comment API.
-    arXiv (abs/pdf/html): lấy TOÀN VĂN + metadata thay vì chỉ trang abstract.
+    arXiv (abs/pdf/html, mirror alphaXiv/HF Papers): TOÀN VĂN + metadata. Trang paper publisher
+    (thẻ `citation_*`): toàn văn qua arXiv / HTML / PDF / bản mở; không có → `fulltext: false`.
+    Link PDF: trích text. Trang web có dấu hiệu paywall: `fulltext: false` + `access: paywalled`.
 
     CÙNG nguồn đã capture → KHÔNG tạo bản trùng (GPTQ 2026-09-19 từng có 2 note: abstract + toàn
-    văn): trả note cũ (`duplicate=True`); riêng note arXiv cũ CHƯA có toàn văn → nâng cấp TẠI CHỖ
-    (giữ tên file → mọi [[trích nguồn]] vẫn đúng).
+    văn): trả note cũ (`duplicate=True`); note cũ CHƯA có toàn văn → thử lại, có thì nâng cấp TẠI
+    CHỖ (giữ tên file → mọi [[trích nguồn]] vẫn đúng).
     """
     if save and vault is not None and (dup := _find_captured(Path(vault), url)):
-        rel = dup.relative_to(Path(vault)).as_posix()
         old = dup.read_text(encoding="utf-8")
-        if (m := _ARXIV_RE.search(url)) and "fulltext: true" not in old:
-            fresh = _capture_arxiv(m.group(1), Path(vault), save=False)
-            if "fulltext: true" in fresh.content:
-                dup.write_text(fresh.content, encoding="utf-8")
-                return CaptureResult(fresh.title, fresh.content, fresh.source, rel, upgraded=True)
-        h1 = re.search(r"(?m)^#\s+(.+)$", old)
-        return CaptureResult(h1.group(1).strip() if h1 else dup.stem, old, url, rel, duplicate=True)
-    m = _GIST_RE.search(url)
-    if m:
-        return _capture_gist(url, m.group(1), m.group(2), vault, save)
-    if m := _ARXIV_RE.search(url):
-        return _capture_arxiv(m.group(1), vault, save)
+        if _abstract_only(old):
+            try:
+                fresh = _capture_new(url, Path(vault), save=False)
+            except Exception as e:  # noqa: BLE001 — vẫn không tải được → dùng note cũ
+                logger.info(f"nâng cấp {url} lỗi: {e}")
+            else:
+                if up := _upgrade_in_place(dup, Path(vault), fresh):
+                    return up
+        return _existing(dup, Path(vault), old, url)
+    return _capture_new(url, vault, save)
 
-    html = _fetch_url(url)
+
+def upgrade_abstract_only(
+    vault: Path, *, apply: bool = False, limit: int = 0,
+) -> list[dict]:
+    """Quét 00_Inbox: note thô CHỈ có tóm tắt (`_abstract_only`) → thử lấy lại TOÀN VĂN (arXiv /
+    publisher / bản mở). DRY-RUN mặc định; `apply=True` ghi đè TẠI CHỖ (giữ tên file + `created`).
+    Paper trả phí thật vẫn `fulltext: false` → chạy lại định kỳ (bản arXiv hay xuất hiện sau).
+    BỎ QUA tin RSS của crawler (`type/rss-capture`): chỉ-tóm-tắt là CỐ Ý (radar gom tin từ abstract)
+    và radar-vault có ~19.600 tin như vậy — quét hết = 19.600 lượt tải. Cần toàn văn 1 paper radar
+    → `capture_from_url` paper đó (chống trùng sẽ nâng cấp note tại chỗ)."""
+    from .vault_io import inbox_files
+
+    rows: list[dict] = []
+    for f in inbox_files(Path(vault)):
+        note = f.read_text(encoding="utf-8", errors="replace")
+        src = _SOURCE_LINE.search(note[:1500])
+        if "type/rss-capture" in note[:1500]:
+            continue
+        if not (src and src.group(1).startswith("http") and _abstract_only(note)):
+            continue
+        if limit and len(rows) >= limit:
+            break
+        row = {"path": f.relative_to(vault).as_posix(), "source": src.group(1)}
+        try:
+            fresh = _capture_new(src.group(1), Path(vault), save=False)
+        except Exception as e:  # noqa: BLE001
+            rows.append({**row, "action": "failed", "reason": str(e)[:160]})
+            continue
+        if "fulltext: true" not in fresh.content:
+            rows.append({**row, "action": "still_abstract"})
+        elif apply:
+            _upgrade_in_place(f, Path(vault), fresh)
+            rows.append({**row, "action": "upgraded", "chars": (len(note), len(fresh.content))})
+        else:
+            rows.append({**row, "action": "would_upgrade",
+                         "chars": (len(note), len(fresh.content))})
+    return rows
+
+
+def _capture_web_page(url: str, html: str, vault: Path, save: bool) -> CaptureResult:
+    """Trang web thường → strip HTML. Bài ngắn có dấu hiệu paywall (chỉ có phần đầu) → đánh dấu
+    `fulltext: false` + `access: paywalled` để agent tìm bản đầy đủ / kiểm chứng trước khi ghi."""
     title, text = _strip_html(html)
     title = title or url
+    # Chỉ xét bài NGẮN: bài dài đủ nội dung mà footer có 'subscribe to read…' không phải paywall.
+    paywalled = len(text) < 12_000 and bool(_PAYWALL_RE.search(text))
 
     body = f"> Nguồn: {url}\n\n{text}"   # KHÔNG cắt — lớp raw giữ đủ nội dung nguồn
-    content = _build_note(title, body, source=url, tags=["type/web-capture"])
+    if paywalled:
+        body += ("\n\n> ⚠️ Bài có dấu hiệu TRẢ PHÍ — đây có thể chỉ là PHẦN ĐẦU. Agent: tìm bản "
+                 "đầy đủ / nguồn khác đưa cùng tin rồi kiểm chứng trước khi ghi vault.")
+    content = _build_note(title, body, source=url, tags=["type/web-capture"],
+                          extra_meta={"fulltext": "false", "access": "paywalled"}
+                          if paywalled else None)
 
     saved = None
     if save:

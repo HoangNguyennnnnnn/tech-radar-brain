@@ -57,6 +57,9 @@ Step "radar health"      { & $uv run --extra ai sb radar health --out docs/radar
 # 3) Dreaming trên vault cá nhân (weak-tie + nguồn quên) + DỌN link gãy (ingest hay đẻ dangling)
 $env:SB_VAULT_PATH = $vault
 Step "wiki dream"        { & $uv run --extra ai sb wiki dream }
+# Note thô CHỈ có tóm tắt (paywall / trang /abs/) → thử lấy lại TOÀN VĂN (HTML/PDF/arXiv/bản mở;
+# bản cũ vào .trash). Trang wiki trích nguồn đó hiện ở lint "NGUỒN ĐÃ ĐỔI" → recompile --integrate.
+Step "capture upgrade"   { & $uv run --extra ai sb capture upgrade --apply --limit 5 }
 # Chống TRÙNG: trang gần trùng nghĩa → LLM phán → gộp (sửa tại chỗ + redirect link + alias)
 Step "wiki dedupe"       { & $uv run --extra ai sb wiki dedupe --judge --apply --threshold 0.90 --limit 20 }
 # OKF: mục '## Cập nhật [ngày]' còn sót → gộp vào đúng mục (cổng 0-LLM; bị chặn thì giữ nguyên)

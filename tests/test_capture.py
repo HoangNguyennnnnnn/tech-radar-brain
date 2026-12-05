@@ -303,3 +303,204 @@ def test_capture_text_rejects_empty(tmp_path: Path):
 
     with pytest.raises(ValueError):
         capture_from_text("   \n  ", tmp_path)
+
+
+# ── Paper NGOÀI arXiv / PDF / paywall (2026-12-05) ──────────────────────────────────────────
+
+_FULL = "Method section. " * 300                         # > _FULLTEXT_MIN → coi là toàn văn
+_LANDING = """<html><head><title>ACM DL</title>
+<meta content="Reliable Gaze Refinement" name="citation_title">
+<meta name='citation_author' content='Nguyen, An'>
+<meta name="citation_doi" content="10.1145/123.456">
+<meta name="citation_conference_title" content="CHI 2026">
+<meta name="citation_abstract" content="We refine gaze with geometry.">
+{pdf}</head><body><p>Abstract: We refine gaze with geometry.</p></body></html>"""
+
+
+def _no_lookup(url, *a, **k):
+    raise OSError("offline")                              # Semantic Scholar / arXiv API không mạng
+
+
+def test_meta_tags_any_attribute_order():
+    from secondbrain.capture import _meta_tags
+
+    html = _LANDING.format(pdf="")
+    assert _meta_tags(html, "citation_title") == ["Reliable Gaze Refinement"]   # content trước
+    assert _meta_tags(html, "citation_author") == ["Nguyen, An"]                # nháy đơn
+
+
+def test_paper_landing_page_fetches_publisher_pdf(tmp_path: Path):
+    # Trang publisher chỉ có abstract → theo citation_pdf_url lấy TOÀN VĂN.
+    html = _LANDING.format(pdf='<meta name="citation_pdf_url" content="https://dl.acm.org/x.pdf">')
+
+    def fake(url, *a, **k):
+        return html if "doi/10" in url else _no_lookup(url)
+
+    with patch("secondbrain.capture._fetch_url", side_effect=fake), \
+            patch("secondbrain.capture._fetch_bytes", return_value=b"%PDF-1.7 ..."), \
+            patch("secondbrain.office.extract_text", return_value=_FULL):
+        r = capture_from_url("https://dl.acm.org/doi/10.1145/123.456", tmp_path, save=True)
+    c = r.content
+    assert r.title == "Reliable Gaze Refinement" and "fulltext: true" in c
+    assert "## Toàn văn (PDF publisher)" in c and "Method section." in c
+    assert "An Nguyen" not in c and "Nguyen, An" in c and "doi: 10.1145/123.456" in c
+    assert "type/paper" in c and "_paper_Reliable_Gaze" in r.saved_path
+
+
+def test_paper_landing_uses_arxiv_version_found_by_lookup(tmp_path: Path):
+    # Publisher không PDF mở → Semantic Scholar cho arXiv id → toàn văn arXiv; `landing:` = URL gốc.
+    html = _LANDING.format(pdf="")
+    s2 = '{"title": "Reliable Gaze Refinement", "externalIds": {"ArXiv": "2210.17323"}}'
+
+    def fake(url, *a, **k):
+        if "semanticscholar" in url:
+            return s2
+        if "arxiv.org/abs/" in url:
+            return _ARXIV_ABS
+        if "arxiv.org/html/" in url:
+            return _ARXIV_HTML
+        return html
+
+    with patch("secondbrain.capture._fetch_url", side_effect=fake):
+        r = capture_from_url("https://dl.acm.org/doi/10.1145/123.456", tmp_path, save=True)
+    assert "fulltext: true" in r.content and 'arxiv: "2210.17323"' in r.content
+    assert "landing: https://dl.acm.org/doi/10.1145/123.456" in r.content
+    # Capture lại bằng URL arXiv hoặc URL publisher → CÙNG note, không đẻ bản trùng.
+    with patch("secondbrain.capture._fetch_url", side_effect=fake):
+        assert capture_from_url("https://arxiv.org/abs/2210.17323", tmp_path).duplicate
+        assert capture_from_url("https://dl.acm.org/doi/10.1145/123.456", tmp_path).duplicate
+    assert len(list((tmp_path / "00_Inbox").glob("*.md"))) == 1
+
+
+def test_paywalled_paper_marked_abstract_only(tmp_path: Path):
+    html = _LANDING.format(pdf='<meta name="citation_pdf_url" content="https://pub.com/x.pdf">')
+
+    def fake(url, *a, **k):
+        return html if "pub.com/doi" in url else _no_lookup(url)
+
+    login = b"<html>Access through your institution</html>"   # PDF đòi đăng nhập → trả HTML
+    with patch("secondbrain.capture._fetch_url", side_effect=fake), \
+            patch("secondbrain.capture._fetch_bytes", return_value=login):
+        r = capture_from_url("https://pub.com/doi/1", tmp_path, save=False)
+    c = r.content
+    assert "fulltext: false" in c and "access: abstract-only" in c
+    assert "We refine gaze with geometry." in c and "CHỈ có trang tóm tắt" in c
+
+
+def test_direct_pdf_link_extracts_text_not_binary(tmp_path: Path):
+    with patch("secondbrain.capture._fetch_bytes", return_value=b"%PDF-1.5 bin"), \
+            patch("secondbrain.office.extract_text", return_value="Deep Paper Title\n" + _FULL):
+        r = capture_from_url("https://example.org/papers/deep.pdf", tmp_path, save=True)
+    assert r.title == "Deep Paper Title" and "fulltext: true" in r.content
+    assert "type/pdf" in r.content and "%PDF" not in r.content
+
+
+def test_alphaxiv_and_hf_papers_resolve_to_arxiv(tmp_path: Path):
+    def fake(url, *a, **k):
+        assert "arxiv.org/" in url and "alphaxiv" not in url   # đi thẳng arXiv, không bóc mirror
+        return _ARXIV_ABS if "/abs/" in url else _ARXIV_HTML
+
+    with patch("secondbrain.capture._fetch_url", side_effect=fake):
+        r = capture_from_url("https://www.alphaxiv.org/abs/2210.17323", tmp_path, save=True)
+        assert "fulltext: true" in r.content
+        assert capture_from_url("https://huggingface.co/papers/2210.17323", tmp_path).duplicate
+
+
+def test_paywalled_article_flagged_but_long_article_not(tmp_path: Path):
+    short = "<html><title>News</title><body><article><p>Opening paragraph about chips.</p>" \
+            "<p>Subscribe to continue reading.</p></article></body></html>"
+    long_ = short.replace("Opening paragraph about chips.", "Full story. " * 2000)
+    with patch("secondbrain.capture._fetch_url", return_value=short):
+        r = capture_from_url("https://news.com/a", tmp_path, save=False)
+    assert "access: paywalled" in r.content and "PHẦN ĐẦU" in r.content
+    with patch("secondbrain.capture._fetch_url", return_value=long_):
+        r = capture_from_url("https://news.com/b", tmp_path, save=False)
+    assert "paywalled" not in r.content and "fulltext:" not in r.content
+
+
+def test_upgrade_abstract_only_sweep_keeps_filename_and_created(tmp_path: Path):
+    # A-MEM/Mem0 2026-07: lưu từ trang /abs/ kiểu cũ (~6 KB, không cờ fulltext) → quét nâng cấp.
+    from secondbrain.capture import upgrade_abstract_only
+
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    old = inbox / "2026-07-01_AMEM.md"
+    old.write_text("---\ncreated: 2026-07-01\nsource: https://arxiv.org/abs/2210.17323\n---\n"
+                   "# A-MEM\n\nabstract only", encoding="utf-8")
+    (inbox / "wiki.md").write_text("---\nsource: https://en.wikipedia.org/wiki/X\n---\n# X\n\nok",
+                                   encoding="utf-8")
+    # Tin RSS của crawler radar: chỉ-tóm-tắt là CỐ Ý → quét không đụng (radar-vault có ~19.600 tin).
+    (inbox / "rss.md").write_text("---\nsource: https://arxiv.org/abs/2607.12986\ntags:\n"
+                                  "- type/rss-capture\n---\n# Y\n\nabstract", encoding="utf-8")
+
+    def fake(url, *a, **k):
+        return _ARXIV_ABS if "/abs/" in url else _ARXIV_HTML
+
+    with patch("secondbrain.capture._fetch_url", side_effect=fake):
+        dry = upgrade_abstract_only(tmp_path)
+        assert [r["action"] for r in dry] == ["would_upgrade"]           # wikipedia không bị đụng
+        assert "abstract only" in old.read_text(encoding="utf-8")         # DRY-RUN không ghi
+        done = upgrade_abstract_only(tmp_path, apply=True)
+    text = old.read_text(encoding="utf-8")
+    assert done[0]["action"] == "upgraded" and "fulltext: true" in text
+    assert "created: 2026-07-01" in text and len(list(inbox.glob("*.md"))) == 3
+    # Note thô = dữ liệu người dùng → bản cũ nằm trong .trash, không mất chữ.
+    backup = tmp_path / ".trash" / "2026-07-01_AMEM.abstract-only.md"
+    assert "abstract only" in backup.read_text(encoding="utf-8")
+
+
+def test_mcp_capture_paywalled_returns_verify_required(tmp_path: Path):
+    from secondbrain.capture import CaptureResult
+    from secondbrain.mcp_server import MCPServer
+
+    server = MCPServer(vault_path=tmp_path)
+    res = CaptureResult("Paper X", "---\nfulltext: false\naccess: abstract-only\n---\n# X\n",
+                        "https://pub.com/x", None)
+    out = server._after_capture(res, ingest=False)
+    assert out["fulltext"] is False and "web search" in out["verify_required"]
+    assert "Chưa kiểm chứng" in out["verify_required"]
+
+
+def test_meta_tags_unquoted_attributes():
+    # ACL Anthology viết `<meta content="…" name=citation_title>` (không nháy quanh tên).
+    from secondbrain.capture import _meta_tags
+
+    html = ('<meta content="ICL Paper" name=citation_title>'
+            '<meta name=citation_pdf_url content=x.pdf>')
+    assert _meta_tags(html, "citation_title") == ["ICL Paper"]
+    assert _meta_tags(html, "citation_pdf_url") == ["x.pdf"]
+
+
+def test_bot_blocked_publisher_falls_back_to_doi_lookup(tmp_path: Path):
+    # ACM/IEEE trả 403 cho trình tải tự động → URL có DOI → Semantic Scholar → bản arXiv.
+    from urllib.error import HTTPError
+
+    s2 = '{"title": "GPTQ: Accurate Post-Training Quantization", "externalIds": ' \
+         '{"ArXiv": "2210.17323"}}'
+
+    def fake(url, *a, **k):
+        if "dl.acm.org" in url:
+            raise HTTPError(url, 403, "Forbidden", None, None)
+        if "semanticscholar" in url:
+            return s2
+        return _ARXIV_ABS if "/abs/" in url else _ARXIV_HTML
+
+    with patch("secondbrain.capture._fetch_url", side_effect=fake):
+        r = capture_from_url("https://dl.acm.org/doi/10.1145/3586183.3606763", tmp_path,
+                             save=False)
+    assert "fulltext: true" in r.content and "doi: 10.1145/3586183.3606763" in r.content
+
+
+def test_bot_blocked_without_open_copy_explains(tmp_path: Path):
+    from urllib.error import HTTPError
+
+    import pytest
+
+    def fake(url, *a, **k):
+        if "semanticscholar" in url:
+            return '{"title": "Closed Paper", "externalIds": {}}'
+        raise HTTPError(url, 403, "Forbidden", None, None)
+
+    with patch("secondbrain.capture._fetch_url", side_effect=fake), \
+            pytest.raises(ValueError, match="không có bản mở"):
+        capture_from_url("https://dl.acm.org/doi/10.1145/1.2", tmp_path, save=False)

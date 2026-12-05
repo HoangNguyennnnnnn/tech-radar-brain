@@ -533,6 +533,7 @@ def recompile(
     extracted: list[dict] = []
     if from_cache and not re_extract:
         extracted = facts_mod.load_source_facts(Path(vault), pin_key)
+    fresh = not extracted                    # facts sắp trích từ BẢN HIỆN TẠI của nguồn
     if not extracted:
         try:
             extracted = facts_mod.extract_facts(
@@ -585,6 +586,11 @@ def recompile(
     if vinfo:
         detail += f" · verify {vinfo['iters']}v pin {len(vinfo['pinned'])}"
     log_event(vault, "recompile", src.title, detail)
+    if fresh:
+        # Trang vừa dựng từ fact của bản HIỆN TẠI → neo hash mới, nếu không lint báo "NGUỒN ĐÃ ĐỔI"
+        # ngay sau khi đã biên dịch lại (2026-12-05: capture upgrade A-MEM/Mem0 → 12 cảnh báo giả).
+        # Dùng cache cũ thì KHÔNG neo: fact có thể từ bản trước, drift phải còn hiện.
+        mark_source_ingested(vault, src.path)
     main = written[0]
     out: dict = {
         "action": main["action"], "page": main["page"], "title": main["title"],

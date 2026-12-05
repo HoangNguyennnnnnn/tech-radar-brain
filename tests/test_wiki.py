@@ -1913,6 +1913,17 @@ def test_autolink_skips_ambiguous_single_word_alias(tmp_path: Path):
     assert not any(a.startswith("Orca →") for a in added)
 
 
+def test_autolink_never_targets_navigation_pages(tmp_path: Path):
+    # Ca thật 2026-12-05: alias 'Thuật toán' của MOC 'Bản đồ — Thuật toán…' nối mọi lần nhắc chữ đó.
+    wiki.write_page(tmp_path, "Bản đồ — Thuật toán", "Mục lục.", page_type="moc",
+                    aliases=["Thuật toán", "Bản đồ thuật toán"])
+    wiki.write_page(tmp_path, "GraphRAG", "Đồ thị tri thức cho RAG.")
+    wiki.write_page(tmp_path, "Note", "Thuật toán này dùng GraphRAG.")
+    added = wiki.autolink(tmp_path).by_page.get("Note", [])
+    assert any("GraphRAG" in a for a in added)
+    assert not any("Bản đồ" in a for a in added)
+
+
 def test_autolink_wraps_first_mention_only(tmp_path: Path):
     _page(tmp_path, "GraphRAG", "đồ thị")
     _page(tmp_path, "Note", "GraphRAG rất tốt. GraphRAG cũng mạnh.")

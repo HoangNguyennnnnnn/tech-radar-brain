@@ -125,7 +125,8 @@ class TestMCPServer:
         assert ing["cite"] == ("[2026-09-19 arxiv 221017323 GPTQ]"
                                "(https://arxiv.org/abs/2210.17323)")
         assert "QUY TẮC CHẤT LƯỢNG" in ing["message"] and "type=concept|entity" in ing["message"]
-        assert "CHỈ có abstract" in ing["message"]                  # fulltext: false → cảnh báo
+        assert "CHỈ có tóm tắt" in ing["message"]                   # fulltext: false → cảnh báo
+        assert "web search bản MỞ" in ing["message"]                # + tìm bản mở / kiểm chứng
         only = server.capture_from_url("https://arxiv.org/abs/2210.17323", ingest=False)
         assert "ingest" not in only and "wiki_ingest" in only["next_step"]
 

@@ -1,13 +1,16 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260609877_OnlineWiCER-Streaming"]
+sources:
+- 2026-07-23_260609877_OnlineWiCER-Streaming
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Phân tích độ trễ, thông lượng và biến thể siêu tham số khi triển khai Online WiCER framework trên phần cứng Apple M4."
-aliases: ["Execution Performance WiCER"]
+updated: '2026-12-06'
+summary: Phân tích độ trễ, thông lượng và biến thể siêu tham số khi triển khai Online
+  WiCER framework trên phần cứng Apple M4.
+aliases:
+- Execution Performance WiCER
 ---
 
 # Comparative Benchmarks and Execution Performance of Online WiCER
@@ -28,7 +31,7 @@ Bộ định tuyến lai (Hybrid router) định tuyến chỉ 4% các bài báo
 
 ## Phân tích Biến thể Kiến trúc và Siêu tham số
 Các thực nghiệm đánh giá ảnh hưởng của các siêu tham số và mô hình nền tảng (backbone) khác nhau cho thấy:
-- **Backbone Gemma 3 4B:** Với chiều ẩn $2560$-d đạt AUROC $0.578$, điểm F1 $0.146$.
+- **Backbone Gemma 3 4B:** Với chiều ẩn $2560$-d đạt AUROC $0.578$, [[F1 Score|điểm F1]] $0.146$.
 - **Backbone Gemma 3 12B:** Với chiều ẩn $3840$-d đạt AUROC $0.631$, điểm F1 $0.177$.
 - **[[Llama 3.1 8B]]:** Với chiều ẩn $4096$-d đạt AUROC $0.716$ (và đầu phân loại chuyên biệt đạt AUROC $0.728$, độ thu hồi (recall) $0.583$).
 - **Zero-shot scorer:** Đạt AUROC $0.541$, F1 $0.157$, độ thu hồi $55.6\%$, và độ chính xác (precision) $9.2\%$.

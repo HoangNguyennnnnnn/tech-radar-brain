@@ -10,7 +10,7 @@ summary: Phương pháp tải trước tri thức vào ngữ cảnh và lưu tr�
   chi phí và lỗi truy xuất khi suy luận.
 tags:
 - type/concept
-updated: '2026-10-03'
+updated: '2026-12-06'
 aliases:
 - Cache-Augmented Generation
 ---
@@ -34,6 +34,7 @@ Mặc dù CAG giải quyết vấn đề lỗi truy xuất, nó vẫn kế thừ
 **Liên quan:** [[LLM Wiki Pattern by Andrej Karpathy]], [[Full-context KV cache inference]], [[KV Cache]], [[Retrieval Augmented Generation]], [[Lost in the Middle Problem]], [[Attention Dilution]], [[Compilation Gap]], [[Large Language Model]].
 
 ## Liên quan
+- [[PagedAttention]]
 - [[Embedding Cache]]
 - [[Nén KV Cache]]
 - [[Generation-time correction (LLM)]]

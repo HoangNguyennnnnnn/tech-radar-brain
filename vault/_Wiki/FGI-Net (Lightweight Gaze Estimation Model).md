@@ -9,7 +9,7 @@ tags:
 - type/concept
 sources:
 - 2026-10-03_arxiv_241118064_Lightweight_Gaze_Estimation_Mo
-updated: '2026-10-03'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 ---
@@ -23,7 +23,7 @@ source_count: 1
 - Mô hình gaze estimation độ chính xác cao thường nặng: nhiều tham số, huấn luyện lâu, hội tụ chậm.
 - Chồng convolution + pooling để lấy thông tin toàn cục gây **mất thông tin** ở pooling và tăng tham số.
 - ViT có cảm nhận toàn cục nhờ [[Attention Mechanism|self-attention]] nhưng **thiếu inductive bias của CNN**, cần dữ liệu lớn mới vượt CNN → cần kết hợp ưu điểm của cả hai.
-- Các mô hình nhẹ trước đó có hạn chế riêng: Dilated-Net dùng dilated convolution để giảm tham số, nhưng dilation rate cao gây mất thông tin và giảm khả năng diễn giải — đặc biệt hại khi chỉ dùng ảnh vùng mắt; FR-Net dùng backbone MobileViT-v3 kèm FFT Residual Block để trích đặc trưng tần số và không gian vùng mắt.
+- Các mô hình nhẹ trước đó có hạn chế riêng: Dilated-Net dùng dilated convolution để giảm tham số, nhưng dilation rate cao gây mất thông tin và giảm khả năng diễn giải — đặc biệt hại khi chỉ dùng ảnh vùng mắt; [[FR-Net]] dùng backbone MobileViT-v3 kèm FFT Residual Block để trích đặc trưng tần số và không gian vùng mắt.
 
 ## 2. Kiến trúc
 
@@ -46,7 +46,7 @@ Spatial attention:
 
 $$M_{s}(F)=\sigma(f^{7\times 7}([AvgPool(F);MaxPool(F)]))$$
 
-Channel attention:
+[[Channel Attention|Channel attention]]:
 
 $$M_{c}(F)=\sigma(MLP(AvgPool(F))+MLP(MaxPool(F)))$$
 
@@ -160,3 +160,45 @@ Hai số trên **chưa so sánh được** với con số 3.74° của FGI-Net: 
 ## Liên quan
 - [[iTracker]]
 - [[Appearance-Based Gaze Estimation]]
+
+## Cập nhật [2026-12-06]
+
+FGI-Net là một mô hình ước lượng hướng nhìn (gaze estimation) trọng lượng nhẹ, tối ưu hóa về số lượng tham số và hiệu suất tính toán thông qua kiến trúc kết hợp CNN và Transformer.
+
+## Kiến trúc Mô hình
+FGI-Net được thiết kế dựa trên EfficientNet nhằm tận dụng ưu điểm của phương pháp composite scaling trong tác vụ [[Appearance-Based Gaze Estimation]]. Mô hình kết hợp khả năng trích xuất đặc trưng của CNN và trường thụ cảm lớn của Swin Transformer bằng cách luân phiên giữa hai cấu trúc này.
+
+Các thành phần chính của FGI-Net bao gồm:
+- **Mô-đun [[Global Information Fusion module]]**: Gồm Stage 1, Stage 2 và Stage 3. Trong các mô-đun này, FGI-Net sử dụng linear decay dropout để ngăn chặn hiện tượng quá khớp (overfitting) của các đặc trưng cấp thấp và tránh mất mát ngữ nghĩa cấp cao.
+- **[[Res_CBAM]]**: Được triển khai tại Module 5.
+- **MLP ([[Multi-Layer Perceptron]])**: Lớp fully connected được mở rộng thành hai lớp với số neuron ở lớp ẩn là 32 nhằm cải thiện khả năng khớp phi tuyến.
+
+Thông số kỹ thuật của backbone (Alternating CNN and Transformer) đạt:
+- **Parameters**: $1.51\text{M}$
+- **FLOPs**: $0.38\text{G}$
+
+## Cấu hình Thực nghiệm
+Quá trình huấn luyện và đánh giá FGI-Net được thiết lập với các thông số sau:
+- **Dữ liệu đầu vào**: Ảnh kích thước $224 \times 224 \times 3$.
+- **Kết quả đầu ra**: Vector 3D.
+- **Hàm mất mát**: L1-loss.
+- **Chỉ số đánh giá**: Angular error (sai số góc), Parameters (số tham số) và FLOPs.
+
+| Tập dữ liệu | Sai số góc (Angular Error) |
+| :--- | :--- |
+| MPIIFaceGaze (M) | $3.74^{\circ}$ |
+| EyeDiap (E) | $5.15^{\circ}$ |
+| RT-Gene (R) | $6.02^{\circ}$ |
+| Gaze360 (G) | $10.50^{\circ}$ |
+
+### So sánh hiệu năng
+Khi đối chiếu với các mô hình khác trong [[Gaze Estimation Benchmark Results (MPIIGaze & Gaze360)]], FGI-Net thể hiện ưu thế vượt trội về độ tinh gọn và hiệu suất:
+
+**1. So với GazeCaps:**
+- **Độ chính xác**: Cải thiện sai số góc lần lượt $0.32^{\circ}$ (MPIIFaceGaze), $0.29^{\circ}$ (EyeDiap) và $0.90^{\circ}$ (RT-Gene).
+- **Độ phức tạp**: Giảm $87.1\%$ số lượng tham số và $79.1\%$ FLOPs.
+
+**2. So với GazeTR:**
+- **Hiệu suất**: Đạt kết quả tốt hơn trên tất cả các dataset, đặc biệt cải thiện $8\%$ hiệu suất trên tập RT-Gene.
+- **Độ phức tạp**: Sử dụng ít hơn $86.7\%$ tham số và $79.2\%$ FLOPs.
+- **Tốc độ hội tụ**: Để đạt độ chính xác tối ưu, FGI-Net cần số vòng lặp huấn luyện ít hơn $25\%$ trên Gaze360 và ít hơn $37.5\%$ trên EyeDiap.

@@ -7,7 +7,7 @@ sources:
 status: draft
 tags:
 - type/concept
-updated: '2026-10-03'
+updated: '2026-12-06'
 summary: Biến thể của cơ chế attention trong Transformer giúp tối ưu hóa tài nguyên
   tính toán và bộ nhớ bằng cách chia sẻ K/V heads giữa nhiều query heads.
 aliases:
@@ -26,6 +26,7 @@ Trong GQA, nhiều query heads sẽ chia sẻ chung một cặp K/V (Key/Value) 
 *   **Mistral 7B:** Sử dụng tỉ lệ 32 query heads vs 8 K/V heads.
 
 ## Liên quan
+- [[PagedAttention]]
 - [[GPTQ]]
 - [[Cơ chế Attention và Tối ưu hóa Vector trong Transformer]]
 - [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp Chuyên gia (MoE)]]

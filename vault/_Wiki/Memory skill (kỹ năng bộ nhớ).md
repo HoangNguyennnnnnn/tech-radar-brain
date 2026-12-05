@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-11-30_arxiv_260202474_MemSkill_Learning_and_Evolving
-updated: '2026-12-05'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 aliases:
@@ -31,7 +31,7 @@ Mỗi skill $s\in\mathcal{S}$ là chỉ dẫn có cấu trúc cho **một thao t
 Kho khởi đầu tối thiểu, ổn định với **bốn skill cơ bản** ứng với các thao tác bộ nhớ kinh điển: **Insert**, **Update**, **Delete**, **Skip**. Từ đó designer dần **tinh chỉnh** skill cũ và **thêm skill mới** cho các kiểu lỗi chưa được phủ (xem [[Vòng designer tiến hoá skill từ ca khó]]).
 
 Hai kho được tách rõ để không lẫn bộ nhớ riêng của từng vết với tri thức quản lý bộ nhớ dùng chung:
-- **Memory bank** — riêng cho từng vết (vd một hội thoại dài), chứa bộ nhớ của vết đó.
+- **[[MemoryBank|Memory bank]]** — riêng cho từng vết (vd một hội thoại dài), chứa bộ nhớ của vết đó.
 - **Skill bank** — **dùng chung** giữa các vết, chứa skill tái dùng.
 
 ## Kỹ năng tiến hoá phản ánh nhu cầu thông tin của dữ liệu
@@ -46,6 +46,7 @@ Bộ nhớ được dựng **theo đoạn (span)**: vết tương tác cắt th�
 > "Luật" trong sổ lỗi `errorbook` (7 loại lỗi → luật nạp vào prompt ingest) giống một skill bank viết tay: có mô tả khi nào áp dụng, nhưng **luôn nạp toàn bộ** và chỉ thêm bằng tay. [[MemSkill]] gợi ý hai bước nâng: chọn luật theo ngữ cảnh (Top-$K$) và để LLM đề xuất luật mới từ ca ingest thất bại.
 
 ## Liên quan
+- [[MemGPT]]
 - [[xMemory]]
 - [[Các kiểu hỏng của consolidation bộ nhớ]]
 - [[EvoMemBench]]

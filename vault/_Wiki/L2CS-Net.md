@@ -5,7 +5,7 @@ tags:
 sources:
 - 2026-10-03_arxiv_220303339_L2CS-Net_Fine-Grained_Gaze_Est
 - 2026-10-03_arxiv_210514424_Gaze_Estimation_using_Transfor
-updated: '2026-10-03'
+updated: '2026-12-06'
 status: draft
 source_count: 2
 aliases:
@@ -293,3 +293,41 @@ $$\mathcal{L}_{\text{total}} = \mathcal{L}_{\text{yaw}} + \mathcal{L}_{\text{pit
 
 ## Liên quan
 - [[FGI-Net (Lightweight Gaze Estimation Model)]]
+
+## Cập nhật [2026-12-06]
+
+L2CS-Net là một mô hình [[Appearance-Based Gaze Estimation]] dựa trên [[CNN Architecture]] được đề xuất để dự đoán hướng nhìn (gaze) trong môi trường không bị ràng buộc (unconstrained settings).
+
+## Kiến trúc hệ thống
+
+Mô hình L2CS-Net sử dụng ResNet-50 làm backbone để trích xuất các đặc trưng gaze không gian từ hình ảnh khuôn mặt. Kiến trúc này thực hiện dự đoán riêng biệt cho mỗi góc nhìn (yaw và pitch) thông qua hai lớp fully-connected nhằm cải thiện độ chính xác dự đoán của từng góc. Hai lớp fully-connected này chia sẻ chung các lớp convolution trong backbone để tối ưu hóa quá trình xử lý.
+
+## Cơ chế dự đoán và Hàm mất mát
+
+L2CS-Net thực hiện phân loại bin hướng nhìn bằng cách sử dụng lớp softmax đáng tin cậy cùng với hàm mất mát cross-entropy. Sau khi dự đoán phân loại gaze theo bin, mô hình ước tính kỳ vọng của đầu ra binned để đạt được dự đoán fine-grain.
+
+Mỗi góc nhìn được huấn luyện bằng hai hàm mất mát riêng biệt, trong đó mỗi hàm là một tổ hợp tuyến tính bao gồm các thành phần phân loại nhị phân (binary classification) và hồi quy (regression). Hàm loss tổng quát cho mỗi góc nhìn được định nghĩa là sự kết hợp giữa $\ell_{2}$ loss, cross-entropy loss và lớp softmax theo công thức:
+
+Trong đó:
+- $H(y,p)$ là cross-entropy loss.
+- $MSE(y,p)$ là mean-squared error (tương ứng với $\ell_{2}$ loss).
+- $\beta$ là hệ số hồi quy.
+
+Tác giả khẳng định rằng chưa có công trình liên quan nào sử dụng phương pháp CNN-based gaze estimation xem xét hàm loss kết hợp giữa phân loại và hồi quy như L2CS-Net.
+
+## Cấu hình huấn luyện và Biến thể
+
+Mô hình được triển khai và huấn luyện trong framework PyTorch với các siêu tham số cụ thể:
+- **Optimizer:** Adam.
+- **Learning rate:** 0.00001.
+- **Số lượng epoch:** 50.
+- **Batch size:** 16.
+
+Trong các thí nghiệm được báo cáo, hệ số hồi quy $\beta$ được thay đổi để đánh giá hiệu năng của mô hình:
+
+| Biến thể | Giá trị hệ số $\beta$ | Đặc điểm |
+| :--- | :--- | :--- |
+| Cấu hình 1 | $\beta=1$ | Trọng số cân bằng giữa phân loại và hồi quy |
+| Cấu hình 2 | $\beta=2$ | Tăng cường trọng số cho thành phần hồi quy MSE |
+
+Thông tin chi tiết về hiệu năng thực nghiệm có thể tham khảo tại [[L2CS-Net — Bảng số liệu (nguồn)]].

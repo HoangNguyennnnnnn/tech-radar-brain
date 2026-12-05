@@ -4,7 +4,7 @@ tags:
 - type/note
 sources:
 - 2026-10-03_arxiv_161108860_Its_Written_All_Over_Your_Face
-updated: '2026-10-03'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 aliases:
@@ -165,4 +165,5 @@ Quy trình tiền xử lý quan trọng:
 ```
 
 ## Liên quan
+- [[Gaze Estimation Datasets]]
 - [[FGI-Net (Lightweight Gaze Estimation Model)]]

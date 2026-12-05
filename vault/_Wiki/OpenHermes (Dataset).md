@@ -8,7 +8,7 @@ sources:
 status: review
 tags:
 - type/note
-updated: '2026-10-03'
+updated: '2026-12-06'
 summary: OpenHermes là tập dữ liệu tổng hợp (Synthetic Data) mang tính lịch sử, giúp
   huấn luyện các mô hình ngôn ngữ nhỏ đạt hiệu năng cao như mô hình lớn.
 aliases:
@@ -34,6 +34,10 @@ Object Detection là một tác vụ trong lĩnh vực [[Thị giác Máy tính]
 [[Thị giác Máy tính]]
 
 ## Liên quan
+- [[Hermes 3 (LLM) — Bảng số liệu (nguồn)]]
+- [[Hermes 3 405B]]
+- [[Hermes 3 70B]]
+- [[Hermes 3 SFT Dataset]]
 - [[Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5]]
 - [[A-MEM (Agentic Memory)]]
 - [[Hermes Agent Commands]]

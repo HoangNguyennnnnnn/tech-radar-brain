@@ -7754,3 +7754,465 @@ orphan=0 broken=0 stale=218
 
 ## [2026-12-05] lint | 511 trang
 orphan=0 broken=0 stale=218
+
+## [2026-12-06] rename | Mem0 — Bảng số liệu (nguồn)
+→ [[Useful Memories Become Faulty — Bảng số liệu (nguồn)]], redirect 1 link
+
+## [2026-12-06] rename | L2CS-Net — Bảng số liệu (nguồn)
+→ [[GazeTR — Bảng số liệu (nguồn)]], redirect 1 link
+
+## [2026-12-06] update | Mem0
+→ merged (2 nguồn) · sửa tại chỗ bị chặn: làm rơi số liệu cũ ['48.93', '40.51', '55.51', '0.34', '66.88', '0.15'] (claim sai thì khai ở contradicts/supersede)
+
+## [2026-12-06] update | Mem0g
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | LoCoMo
+→ merged (2 nguồn) · sửa tại chỗ bị chặn: làm rơi số liệu cũ ['7,512'] (claim sai thì khai ở contradicts/supersede)
+
+## [2026-12-06] update | A-MEM (Agentic Memory)
+→ merged (3 nguồn) · sửa tại chỗ bị chặn: làm rơi số liệu cũ ['7.09'] (claim sai thì khai ở contradicts/supersede)
+
+## [2026-12-06] evolve | Mem0
+→ nối xMemory — Bảng số liệu (nguồn), Retrieve Relative Memory
+
+## [2026-12-06] evolve | Mem0 — Bảng số liệu (nguồn)
+→ nối EvoMemBench — Bảng số liệu (nguồn), Useful Memories Become Faulty — Bảng số liệu (nguồn), MemSkill — Bảng số liệu (nguồn)
+
+## [2026-12-06] evolve | LoCoMo
+→ nối LCLM Architecture Search and Training Datasets
+
+## [2026-12-06] evolve | ReadAgent
+→ nối Knowledge Integration (AI)
+
+## [2026-12-06] evolve | A-MEM (Agentic Memory)
+→ nối ReadAgent
+
+## [2026-12-06] recompile | 2026-06-21_250419413_Mem0_Building_Production-Ready
+recompile (sửa tại chỗ) → 8 trang · 97 facts (cache) · phủ 68% → 87% · verify 0v pin 0 · số liệu nguồn 271/307 (88%) · 2 bảng nguyên văn → [[Mem0 — Bảng số liệu (nguồn)]]
+
+## [2026-12-06] update | A-MEM (Agentic Memory)
+→ merged (3 nguồn) · sửa tại chỗ bị chặn: co ngắn bất thường (6309 < 85% của 8057 ký tự)
+
+## [2026-12-06] update | Agentic RAG
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | Zettelkasten
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | LoCoMo
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | DialSim
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | MemGPT
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | MemoryBank
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | ReadAgent
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] evolve | Agentic RAG
+→ nối Các thế hệ phát triển RAG (SOTA), RAG Research Links Collection, RAGAS (Retrieval Augmented Generation Assessment)
+
+## [2026-12-06] evolve | LoCoMo
+→ nối Self-Controlled Memory
+
+## [2026-12-06] evolve | MemGPT
+→ nối Memory skill (kỹ năng bộ nhớ), PagedAttention, Self-Controlled Memory
+
+## [2026-12-06] evolve | MemoryBank
+→ nối Mem0, ReadAgent
+
+## [2026-12-06] recompile | 2026-06-21_250212110_A-MEM_Agentic_Memory_for_LLM_A
+recompile (sửa tại chỗ) → 9 trang · 127 facts (cache) · phủ 54% → 98% · verify 0v pin 0 · số liệu nguồn 940/990 (95%) · 3 bảng nguyên văn → [[A-MEM (Agentic Memory) — Bảng số liệu (nguồn)]]
+
+## [2026-12-06] lint | 535 trang
+orphan=0 broken=0 stale=213
+
+## [2026-12-06] lint | 535 trang
+orphan=0 broken=0 stale=213
+
+## [2026-12-06] update | GPTQ
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | GPTQ — Bảng số liệu (nguồn)
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | Optimal Brain Quantization (OBQ)
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | Post-Training Quantization
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] evolve | GPTQ
+→ nối Kỹ thuật Tokenization và Biểu diễn Không gian Vector trong LLM
+
+## [2026-12-06] evolve | GPTQ — Bảng số liệu (nguồn)
+→ nối AWQ (Activation-aware Weight Quantization) — Bảng số liệu (nguồn), AWQ hay GPTQ — chọn mặc định cho model mới
+
+## [2026-12-06] recompile | 2026-09-19_arxiv_221017323_GPTQ_Accurate_Post-Training_Qu
+recompile (sửa tại chỗ) → 8 trang · 165 facts (cache) · phủ 62% → 74% · verify 0v pin 0 · số liệu nguồn 654/680 (96%) · 6 bảng nguyên văn → [[GPTQ — Bảng số liệu (nguồn)]]
+
+## [2026-12-06] update | AWQ (Activation-aware Weight Quantization)
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | AWQ (Activation-aware Weight Quantization) — Bảng số liệu (nguồn)
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] evolve | AWQ (Activation-aware Weight Quantization) — Bảng số liệu (nguồn)
+→ nối AWQ hay GPTQ — chọn mặc định cho model mới, Qwen3-4B-Instruct-2507, MiniMax Sparse Attention — Bảng số liệu (nguồn)
+
+## [2026-12-06] recompile | 2026-09-20_arxiv_230600978_AWQ_Activation-aware_Weight_Qu
+recompile (sửa tại chỗ) → 6 trang · 147 facts (cache) · phủ 65% → 80% · verify 0v pin 0 · số liệu nguồn 298/322 (93%) · 9 bảng nguyên văn → [[AWQ (Activation-aware Weight Quantization) — Bảng số liệu (nguồn)]]
+
+## [2026-12-06] update | vLLM
+→ merged (2 nguồn) · sửa tại chỗ bị chặn: mất link cũ ['Nén soft-token']
+
+## [2026-12-06] update | PagedAttention
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | KV Cache
+→ merged (4 nguồn) · sửa tại chỗ bị chặn: co ngắn bất thường (10198 < 85% của 17964 ký tự)
+
+## [2026-12-06] update | LLM Serving
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | FlashAttention
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] evolve | vLLM
+→ nối Frontier LLMs
+
+## [2026-12-06] evolve | PagedAttention
+→ nối Grouped-Query Attention, Cache-Augmented Generation (CAG)
+
+## [2026-12-06] evolve | KV Cache
+→ nối MemoryBank
+
+## [2026-12-06] evolve | LLM Serving
+→ nối Long-Context Language Model Inference
+
+## [2026-12-06] evolve | Orca (LLM Serving Engine)
+→ nối Orca (ADE)
+
+## [2026-12-06] recompile | 2026-09-20_arxiv_230906180_Efficient_Memory_Management_fo
+recompile (sửa tại chỗ) → 9 trang · 107 facts (cache) · phủ 79% → 97% · verify 0v pin 0 · số liệu nguồn 56/95 (59%)
+
+## [2026-12-06] update | MiniMax Sparse Attention
+→ merged (1 nguồn) · sửa tại chỗ bị chặn: mất link cũ ['KV-outer Sparse Attention', 'MiniMax Sparse Attention — Bảng số liệu (nguồn)']
+
+## [2026-12-06] evolve | MSA Index Branch
+→ nối MSA Benchmark Performance, Huấn luyện Indexer trong Sparse Attention, MSA Baseline & Pre-training Models
+
+## [2026-12-06] evolve | MSA Main Branch
+→ nối MSA Benchmark Performance, MSA Baseline & Pre-training Models
+
+## [2026-12-06] evolve | Sparse KL Alignment Loss
+→ nối Huấn luyện Indexer trong Sparse Attention, MSA Benchmark Performance, MSA GPU Kernels & Acceleration
+
+## [2026-12-06] evolve | Indexer Warmup
+→ nối Huấn luyện Indexer trong Sparse Attention
+
+## [2026-12-06] evolve | MSA GPU Kernels & Acceleration
+→ nối MSA Benchmark Performance, MSA Baseline & Pre-training Models, MiniMax Sparse Attention — Bảng số liệu (nguồn)
+
+## [2026-12-06] evolve | MSA Baseline & Pre-training Models
+→ nối Attention Sink in MSA, Sparse KL Alignment Loss, MiniMax Sparse Attention — Bảng số liệu (nguồn)
+
+## [2026-12-06] evolve | MSA Benchmark Performance
+→ nối Attention Sink in MSA, MiniMax Sparse Attention — Bảng số liệu (nguồn), Huấn luyện Indexer trong Sparse Attention
+
+## [2026-12-06] evolve | Attention Sink in MSA
+→ nối MiniMax Sparse Attention — Bảng số liệu (nguồn), Huấn luyện Indexer trong Sparse Attention
+
+## [2026-12-06] recompile | 2026-09-21_arxiv_260613392_MiniMax_Sparse_Attention
+recompile (sửa tại chỗ) → 9 trang · 162 facts (cache) · phủ 55% → 97% · verify 0v pin 0 · số liệu nguồn 236/263 (90%)
+
+## [2026-12-06] update | Hermes 3 (LLM)
+→ merged (3 nguồn) · sửa tại chỗ bị chặn: mất link cũ ['Hermes 3 (LLM) — Bảng số liệu (nguồn)', 'Llama 3.1 8B']
+
+## [2026-12-06] update | Hermes 3 (LLM) — Bảng số liệu (nguồn)
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] evolve | Hermes 3 (LLM)
+→ nối OpenHermes-2.5 Dataset và Cấu trúc Dữ liệu Tổng quan
+
+## [2026-12-06] evolve | Hermes 3 SFT Dataset
+→ nối Hermes 3 (LLM) — Bảng số liệu (nguồn), OpenHermes-2.5 Dataset và Cấu trúc Dữ liệu Tổng quan, OpenHermes (Dataset)
+
+## [2026-12-06] evolve | Huấn luyện và Quy trình Đào tạo Hermes 3
+→ nối Hermes 3 (LLM) — Bảng số liệu (nguồn), Hermes Function Calling
+
+## [2026-12-06] evolve | Hermes 3 8B
+→ nối AI Hermes (Nous Research), Llama 3.1 8B
+
+## [2026-12-06] evolve | Hermes 3 70B
+→ nối Hermes Agent, OpenHermes (Dataset)
+
+## [2026-12-06] evolve | Hermes 3 405B
+→ nối Hermes Agent, OpenHermes (Dataset)
+
+## [2026-12-06] evolve | Hermes 3 (LLM) — Bảng số liệu (nguồn)
+→ nối OpenHermes-2.5 Dataset và Cấu trúc Dữ liệu Tổng quan, AI Hermes (Nous Research), OpenHermes (Dataset)
+
+## [2026-12-06] recompile | 2026-09-23_arxiv_240811857_Hermes_3_Technical_Report
+recompile (sửa tại chỗ) → 9 trang · 80 facts (cache) · phủ 44% → 92% · verify 0v pin 0 · số liệu nguồn 229/247 (93%) · 3 bảng nguyên văn → [[Hermes 3 (LLM) — Bảng số liệu (nguồn)]]
+
+## [2026-12-06] update | Appearance-Based Gaze Estimation
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | MPIIGaze
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] evolve | Appearance-Based Gaze Estimation
+→ nối GazeTR — Bảng số liệu (nguồn)
+
+## [2026-12-06] evolve | MPIIGaze
+→ nối Appearance-Based Gaze Estimation — Bảng số liệu (nguồn)
+
+## [2026-12-06] recompile | 2026-10-03_arxiv_150402863_Appearance-Based_Gaze_Estimati
+recompile (sửa tại chỗ) → 2 trang · 48 facts (cache) · phủ 39% → 98% · verify 0v pin 0 · số liệu nguồn 32/72 (44%) · 1 bảng nguyên văn → [[Appearance-Based Gaze Estimation — Bảng số liệu (nguồn)]]
+
+## [2026-12-06] update | iTracker
+→ merged (3 nguồn) · sửa tại chỗ bị chặn: mất link cũ ['EYEDIAP', 'FGI-Net (Lightweight Gaze Estimation Model)', 'Full-Face Gaze Estimation (Spatial Weights CNN)', 'MPIIGaze', 'iTracker — Bảng số liệu (nguồn)']
+
+## [2026-12-06] update | iTracker
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] evolve | GazeCapture
+→ nối MPIIGaze, EYEDIAP
+
+## [2026-12-06] evolve | iTracker
+→ nối GazeTR — Bảng số liệu (nguồn)
+
+## [2026-12-06] evolve | TabletGaze
+→ nối MPIIGaze, Appearance-Based Gaze Estimation — Bảng số liệu (nguồn)
+
+## [2026-12-06] recompile | 2026-10-03_arxiv_160605814_Eye_Tracking_for_Everyone
+recompile (sửa tại chỗ) → 5 trang · 68 facts (cache) · phủ 59% → 100% · verify 0v pin 0 · số liệu nguồn 124/167 (74%)
+
+## [2026-12-06] update | GazeTR
+→ merged (1 nguồn) · sửa tại chỗ bị chặn: co ngắn bất thường (6780 < 85% của 8437 ký tự)
+
+## [2026-12-06] update | GazeTR
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | GazeTR
+→ merged (1 nguồn) · sửa tại chỗ bị chặn: co ngắn bất thường (6813 < 85% của 10375 ký tự)
+
+## [2026-12-06] update | Appearance-Based Gaze Estimation
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | Kiến trúc Transformer và Biểu diễn Token
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] evolve | GazeTR
+→ nối Appearance-Based Gaze Estimation — Bảng số liệu (nguồn)
+
+## [2026-12-06] evolve | GazeTR-Conv
+→ nối iTracker
+
+## [2026-12-06] evolve | Gaze Estimation Datasets
+→ nối MPIIGaze, GazeTR — Bảng số liệu (nguồn), TabletGaze
+
+## [2026-12-06] evolve | GazeTR Training & Evaluation
+→ nối GazeTR Benchmarks, GazeTR — Bảng số liệu (nguồn), GazeCapture
+
+## [2026-12-06] evolve | GazeTR Benchmarks
+→ nối GazeTR — Bảng số liệu (nguồn), TabletGaze, iTracker
+
+## [2026-12-06] recompile | 2026-10-03_arxiv_210514424_Gaze_Estimation_using_Transfor
+recompile (sửa tại chỗ) → 9 trang · 98 facts (cache) · phủ 68% → 99% · verify 0v pin 0 · số liệu nguồn 159/182 (87%)
+
+## [2026-12-06] update | L2CS-Net
+→ merged (2 nguồn) · sửa tại chỗ bị chặn: co ngắn bất thường (6590 < 85% của 11167 ký tự)
+
+## [2026-12-06] update | Appearance-Based Gaze Estimation
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | Gaze Estimation Datasets
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] evolve | L2CS-Net — Bảng số liệu (nguồn)
+→ nối GazeTR — Bảng số liệu (nguồn)
+
+## [2026-12-06] evolve | Appearance-Based Gaze Estimation
+→ nối Gaze Estimation Metrics and Loss Functions
+
+## [2026-12-06] evolve | Gaze Estimation Datasets
+→ nối Appearance-Based Gaze Estimation — Bảng số liệu (nguồn), iTracker, Full-Face Gaze Estimation (Spatial Weights CNN)
+
+## [2026-12-06] evolve | Gaze Estimation Metrics and Loss Functions
+→ nối GazeTR Training & Evaluation, Lightweight Gaze Estimation Model Via Fusion Global Information
+
+## [2026-12-06] evolve | Gaze Estimation Benchmark Results (MPIIGaze & Gaze360)
+→ nối GazeTR Benchmarks, MPIIGaze, GazeTR — Bảng số liệu (nguồn)
+
+## [2026-12-06] recompile | 2026-10-03_arxiv_220303339_L2CS-Net_Fine-Grained_Gaze_Est
+recompile (sửa tại chỗ) → 6 trang · 67 facts (cache) · phủ 77% → 98% · verify 0v pin 0 · số liệu nguồn 37/40 (92%)
+
+## [2026-12-06] update | FGI-Net (Lightweight Gaze Estimation Model)
+→ merged (1 nguồn) · sửa tại chỗ bị chặn: co ngắn bất thường (5610 < 85% của 8365 ký tự)
+
+## [2026-12-06] update | Attention Mechanism
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | Gaze Estimation Datasets
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | Cấu hình Thực nghiệm và Tối ưu hóa LoRA trong Nén Ngữ cảnh
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | Gaze Estimation Benchmark Results (MPIIGaze & Gaze360)
+→ merged (2 nguồn) · sửa tại chỗ bị chặn: mất link cũ ['GazeTR Benchmarks', 'GazeTR — Bảng số liệu (nguồn)', 'MPIIGaze']
+
+## [2026-12-06] evolve | Global Information Fusion module
+→ nối Lightweight Gaze Estimation Model Via Fusion Global Information
+
+## [2026-12-06] evolve | Gaze Estimation Datasets
+→ nối ImageNet Benchmark and Datasets
+
+## [2026-12-06] evolve | Cấu hình Thực nghiệm và Tối ưu hóa LoRA trong Nén Ngữ cảnh
+→ nối Lightweight Gaze Estimation Model Via Fusion Global Information
+
+## [2026-12-06] evolve | Gaze Estimation Benchmark Results (MPIIGaze & Gaze360)
+→ nối TabletGaze, Appearance-Based Gaze Estimation — Bảng số liệu (nguồn), ImageNet Benchmark and Datasets
+
+## [2026-12-06] recompile | 2026-10-03_arxiv_241118064_Lightweight_Gaze_Estimation_Mo
+recompile (sửa tại chỗ) → 9 trang · 52 facts (cache) · phủ 73% → 94% · verify 0v pin 0 · số liệu nguồn 118/132 (89%)
+
+## [2026-12-06] update | UniNav — Bảng số liệu (nguồn)
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] evolve | UniNav
+→ nối World-Action Models
+
+## [2026-12-06] evolve | UniNav-Full
+→ nối Unified Flow-Matching Objective, World-Action Models
+
+## [2026-12-06] evolve | UniNav — Bảng số liệu (nguồn)
+→ nối World-Action Models — Bảng số liệu (nguồn)
+
+## [2026-12-06] recompile | 2026-10-04_arxiv_260803244_UniNav_A_Unified_World-Action_
+recompile (sửa tại chỗ) → 8 trang · 97 facts (cache) · phủ 78% → 100% · verify 0v pin 0 · số liệu nguồn 119/143 (83%) · 2 bảng nguyên văn → [[UniNav — Bảng số liệu (nguồn)]]
+
+## [2026-12-06] update | World-Action Models
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] recompile | 2026-10-04_arxiv_260903602_SV-WAM_An_Efficient_Surround-V
+recompile (sửa tại chỗ) → 8 trang · 164 facts (cache) · phủ 52% → 93% · verify 0v pin 0 · số liệu nguồn 340/362 (94%)
+
+## [2026-12-06] update | Recursive Language Models (RLM)
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | Recursive Language Models (RLM)
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | Độ phức tạp xử lý ngữ cảnh dài (S-NIAH, OOLONG, OOLONG-Pairs)
+→ merged (1 nguồn) · sửa tại chỗ bị chặn: mất link cũ ['Long-Context Language Model Inference']
+
+## [2026-12-06] evolve | Python REPL in RLMs
+→ nối Thiết kế scaffold RLM (prompt là biến, đệ quy biểu tượng), Recursive Language Models (RLM) — Bảng số liệu (nguồn)
+
+## [2026-12-06] evolve | Độ phức tạp xử lý ngữ cảnh dài (S-NIAH, OOLONG, OOLONG-Pairs)
+→ nối OOLONG, Recursive Language Models (RLM) — Bảng số liệu (nguồn), LongCoT-mini
+
+## [2026-12-06] evolve | BrowseComp-Plus
+→ nối 2WikiMultiHopQA (Benchmark)
+
+## [2026-12-06] evolve | OOLONG
+→ nối LongBench (Benchmark), LongBench-v2 CodeQA
+
+## [2026-12-06] evolve | LongBench-v2 CodeQA
+→ nối LongBench (Benchmark), LongCoT-mini, HotpotQA (Benchmark)
+
+## [2026-12-06] evolve | LongCoT-mini
+→ nối Recursive Language Models (RLM) — Bảng số liệu (nguồn), LongBench (Benchmark), Thiết kế scaffold RLM (prompt là biến, đệ quy biểu tượng)
+
+## [2026-12-06] evolve | Compaction agent
+→ nối Đánh giá Điểm chuẩn và Trường hợp Sử dụng của Nén Ngữ cảnh, Runtime Context Management (agent tìm kiếm dài hơi)
+
+## [2026-12-06] evolve | GPT-5
+→ nối Recursive Language Models (RLM) — Bảng số liệu (nguồn), Frontier LLMs
+
+## [2026-12-06] evolve | Qwen3-Coder
+→ nối Qwen3-4B-Instruct-2507, Recursive Language Models (RLM) — Bảng số liệu (nguồn)
+
+## [2026-12-06] recompile | 2026-11-30_arxiv_251224601_Recursive_Language_Models
+recompile (sửa tại chỗ) → 12 trang · 166 facts (cache) · phủ 79% → 98% · verify 0v pin 0 · số liệu nguồn 212/256 (83%) · 1 bảng nguyên văn → [[Recursive Language Models (RLM) — Bảng số liệu (nguồn)]]
+
+## [2026-12-06] update | Kolmogorov-Arnold Networks (KAN)
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | Kolmogorov-Arnold Representation Theorem
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] update | Kolmogorov-Arnold Networks (KAN) — Bảng số liệu (nguồn)
+→ trang đầy (>25,000) · tách ý mới sang [[Kolmogorov-Arnold Networks (KAN) — Bảng số liệu (nguồn) — 1. Các hàm đặc biệt (Special Functions) và Kiểm định hình thái]] · sửa tại chỗ bị chặn: oversized: 26,823 > 25,000 ký tự
+
+## [2026-12-06] update | Learnable Activation Networks
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] evolve | Kolmogorov-Arnold Networks (KAN) — Bảng số liệu (nguồn) — 1. Các hàm đặc biệt (Special Functions) và Kiểm định hình thái
+→ nối KAN Simplification and Interpretability, Learnable Activation Networks, pykan
+
+## [2026-12-06] evolve | Learnable Activation Networks
+→ nối Grid Extension
+
+## [2026-12-06] evolve | Multi-Layer Perceptrons (MLP)
+→ nối Multi-Layer Perceptron, Kolmogorov-Arnold Networks (KAN) — Bảng số liệu (nguồn) — 1. Các hàm đặc biệt (Special Functions) và Kiểm định hình thái
+
+## [2026-12-06] recompile | 2026-10-14_arxiv_240419756_KAN_Kolmogorov-Arnold_Networks
+recompile (sửa tại chỗ) → 5 trang · 232 facts (cache) · phủ 81% → 85% · verify 0v pin 0 · số liệu nguồn 328/485 (68%) · 4 bảng nguyên văn → [[Kolmogorov-Arnold Networks (KAN) — Bảng số liệu (nguồn)]]
+
+## [2026-12-06] update | ARC-AGI Stream
+**Update** — viết lại tại chỗ
+
+## [2026-12-06] evolve | Agentic Memory and Consolidation Failure
+→ nối Các kiểu hỏng của consolidation bộ nhớ, Thoái hoá bộ nhớ khi LLM gộp liên tục, Bộ nhớ ưu tiên episode thô (gated consolidation)
+
+## [2026-12-06] evolve | Experimental Settings and Datasets (Table 1)
+→ nối Iterative Consolidation and Rollout Dynamics
+
+## [2026-12-06] evolve | Iterative Consolidation and Rollout Dynamics
+→ nối Các kiểu hỏng của consolidation bộ nhớ, Compaction agent
+
+## [2026-12-06] recompile | 2026-11-30_arxiv_260512978_Useful_Memories_Become_Faulty_
+recompile (sửa tại chỗ) → 7 trang · 298 facts (cache) · phủ 82% → 99% · verify 0v pin 0 · số liệu nguồn 273/331 (82%)
+
+## [2026-12-06] query | NVIDIA NIM speculative decoding EAGLE3 MTP KV cache FP8 CUDA graphs inference th
+
+## [2026-12-06] lint | 607 trang
+orphan=6 broken=2 stale=209
+
+## [2026-12-06] repair | 77 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-12-06] save | NVIDIA NIM Tuning
+→ [[NVIDIA NIM Tuning]] (created)
+
+## [2026-12-06] autolink | 129 link
+trên 80 trang
+
+## [2026-12-06] lint | 608 trang
+orphan=6 broken=2 stale=207
+
+## [2026-12-06] save | Tinh chỉnh suy luận bằng agent có cổng đo
+→ [[Tinh chỉnh suy luận bằng agent có cổng đo]] (created)
+
+## [2026-12-06] save | Speculative Decoding
+→ [[Speculative Decoding]] (created)
+
+## [2026-12-06] evolve | Speculative Decoding
+→ nối Generation-time correction (LLM)
+
+## [2026-12-06] repair | 79 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-12-06] autolink | 13 link
+trên 7 trang
+
+## [2026-12-06] lint | 610 trang
+orphan=0 broken=0 stale=206

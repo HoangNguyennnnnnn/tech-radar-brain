@@ -1,13 +1,16 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_240514831_HippoRAG"]
+sources:
+- 2026-07-23_240514831_HippoRAG
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Tập dữ liệu benchmark phổ biến dùng để đánh giá khả năng trả lời câu hỏi đa chặng (multi-hop) với 6.119 phân đoạn văn bản và 42.694 nút."
-aliases: ["2WikiMultiHopQA Dataset"]
+updated: '2026-12-06'
+summary: Tập dữ liệu benchmark phổ biến dùng để đánh giá khả năng trả lời câu hỏi
+  đa chặng (multi-hop) với 6.119 phân đoạn văn bản và 42.694 nút.
+aliases:
+- 2WikiMultiHopQA Dataset
 ---
 
 # 2WikiMultiHopQA (Benchmark)
@@ -17,6 +20,7 @@ Aliases: 2WikiMultiHopQA Dataset
 **2WikiMultiHopQA (Benchmark)** là một tập dữ liệu benchmark phổ biến cho các tác vụ trả lời câu hỏi đa chặng. Tập dữ liệu này chứa 6.119 phân đoạn văn bản và 42.694 nút duy nhất. Khi thực hiện đánh giá, số bước suy luận tối đa được cấu hình là 2 cho cả 2WikiMultiHopQA và [[HotpotQA (Benchmark)]].
 
 ## Liên quan
+- [[BrowseComp-Plus]]
 - [[RULER (Benchmark)]]
 - [[Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5]]
 - [[OpenHermes-2.5 Dataset và Cấu trúc Dữ liệu Tổng quan]]

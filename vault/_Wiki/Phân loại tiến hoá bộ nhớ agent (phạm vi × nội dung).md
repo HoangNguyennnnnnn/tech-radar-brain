@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-11-30_arxiv_260518421_EvoMemBench_Benchmarking_Agent
-updated: '2026-11-30'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 aliases:
@@ -43,7 +43,7 @@ summary: 'Khung 2 trục của EvoMemBench: phạm vi (trong một episode / xuy
 Ba tiêu chí chọn dữ liệu: **liên quan bộ nhớ** (có chỗ cho bộ nhớ cải thiện), **đánh giá tập trung** (phụ thuộc bộ nhớ rõ, kết quả kiểm chứng được), **độ phủ** (nhiều miền/định dạng để giảm thiên lệch).
 
 Cách dựng đáng chú ý:
-- **InEp-Exec / CrossEp-Tool**: thay nhắc tên tường minh bằng **tham chiếu ngầm** suy ra được từ lượt trước (buộc agent nhớ lại), và tách lượt nhiều hành động phụ thuộc thành lượt con để lượt sau phải nhắc tới đối tượng/trạng thái của lượt trước. Có GPT-5-mini hỗ trợ dựng lại, kiểm tay từng mẫu.
+- **InEp-Exec / CrossEp-Tool**: thay nhắc tên tường minh bằng **tham chiếu ngầm** suy ra được từ lượt trước (buộc agent nhớ lại), và tách lượt nhiều hành động phụ thuộc thành lượt con để lượt sau phải nhắc tới đối tượng/trạng thái của lượt trước. Có [[GPT-5]]-mini hỗ trợ dựng lại, kiểm tay từng mẫu.
 - **CrossEp-Know**: gom mẫu CL-Bench theo ngữ cảnh chung, giữ ngữ cảnh có ≥5 mẫu → **120** ngữ cảnh, **884** mẫu; chia Easy/Medium/Hard theo tam phân vị điểm baseline DeepSeek-V3.2. Episode xử lý tuần tự: cập nhật bộ nhớ sau mỗi episode, dùng cho episode sau cùng ngữ cảnh.
 - Bộ nhớ xuyên episode được tích và đánh giá **trong từng tập con**, để đo kinh nghiệm thực thi đặc thù miền chứ không trộn môi trường.
 

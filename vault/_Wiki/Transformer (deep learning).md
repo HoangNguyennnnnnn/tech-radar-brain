@@ -15,13 +15,13 @@ summary: Họ kiến trúc mạng nơ-ron dựa trên multi-head attention — n
 tags:
 - type/concept
 - domain/ai
-updated: '2026-12-03'
+updated: '2026-12-06'
 ---
 
 **Transformer** là họ kiến trúc mạng nơ-ron dựa trên cơ chế multi-head [[Attention Mechanism|attention]] (self-attention), được giới thiệu lần đầu vào năm 2017 bởi Vaswani et al. trong bài báo đột phá *"[[Attention Is All You Need]]"*. Kiến trúc này giải quyết triệt để các hạn chế của mạng Recurrent Neural Networks (RNN/LSTM/GRU) như:
 1. **Sequential bottleneck:** Không thể song song hóa huấn luyện vì chuỗi độ dài $N$ đòi hỏi đúng $N$ bước tuần tự, bị ràng buộc bởi độ dài chuỗi thay vì kích thước phần cứng. Huấn luyện RNN phải lan truyền ngược (backpropagating) qua từng bước, nhân với cùng một trọng số dẫn đến triệt tiêu hoặc bùng nổ gradient (long-range decay).
 
-Trong Transformer (deep learning), văn bản được chuyển đổi thành các **token**, sau đó mỗi token được ánh xạ thành một vector thông qua bảng tra cứu word embedding. Tại mỗi lớp, mỗi token được đặt vào ngữ cảnh với các token khác (unmasked) trong context window thông qua cơ chế self-attention song song bằng phép nhân ma trận trên mọi cặp token đồng thời — giúp khuếch đại token quan trọng và giảm token kém quan trọng, đồng thời không để thông tin bị suy giảm theo thời gian chuỗi. 
+Trong Transformer (deep learning), văn bản được chuyển đổi thành các **token**, sau đó mỗi token được ánh xạ thành một vector thông qua bảng tra cứu word embedding. Tại mỗi lớp, mỗi token được đặt vào ngữ cảnh với các token khác (unmasked) trong context window thông qua [[Kiến trúc Transformer và Biểu diễn Token|cơ chế self-attention]] song song bằng phép nhân ma trận trên mọi cặp token đồng thời — giúp khuếch đại token quan trọng và giảm token kém quan trọng, đồng thời không để thông tin bị suy giảm theo thời gian chuỗi. 
 
 Vì self-attention có tính chất bất biến với hoán vị (permutation-invariant), transformer chèn thêm **thông tin vị trí** (thông qua *positional encodings* với sóng sine và [[Cosine similarity|cosine]] dao động nghiêm ngặt từ $-1$ đến $1$ để không lấn át ý nghĩa thực sự của từ, hoặc *learned positional [[Thuật toán — Embeddings (EmbeddingGemma)|embeddings]]*) ngay sau khi chuyển đổi vector từ và trước các lớp attention, giúp thứ tự token ảnh hưởng đến đầu ra.
 

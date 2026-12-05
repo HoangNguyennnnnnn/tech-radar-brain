@@ -10,7 +10,7 @@ summary: Báo cáo chi tiết về cấu hình phần cứng, thực nghiệm tr
   bảng điểm chuẩn của hệ thống Hippocampus (HippoRAG).
 tags:
 - type/concept
-updated: '2026-10-03'
+updated: '2026-12-06'
 ---
 
 # Đánh giá và Phân tích Thực nghiệm của HippoRAG
@@ -30,7 +30,7 @@ Trong phần đánh giá nội tại OpenIE trên 239 bộ ba chuẩn (gold trip
 | Llama-3.1-70B-Instruct | 80,634 | 42.3 |
 | REBEL / REBEL-large | 36,653 (REBEL-large) | 1.0 (REBEL) |
 
-Đáng chú ý, việc đánh giá 10 đoạn văn bản được chú thích ngắn nhất bằngGPT-3.5 Turbo OpenIE (10 Shortest Passages) đạt giá trị AUC là 58.9, độ chính xác (precision) 79.2, độ hồi tưởng (recall) 65.7 và điểm F1 là 71.8. Ngược lại, 10 đoạn văn bản được chú thích dài nhất (GPT-3.5 Turbo OpenIE (10 Longest Passages)) chỉ đạt AUC 39.0, độ chính xác 60.7, độ hồi tưởng 48.5 và điểm F1 là 53.9.
+Đáng chú ý, việc đánh giá 10 đoạn văn bản được chú thích ngắn nhất bằngGPT-3.5 Turbo OpenIE (10 Shortest Passages) đạt giá trị AUC là 58.9, độ chính xác (precision) 79.2, độ hồi tưởng (recall) 65.7 và [[F1 Score|điểm F1]] là 71.8. Ngược lại, 10 đoạn văn bản được chú thích dài nhất (GPT-3.5 Turbo OpenIE (10 Longest Passages)) chỉ đạt AUC 39.0, độ chính xác 60.7, độ hồi tưởng 48.5 và điểm F1 là 53.9.
 
 ## So sánh Baseline và Các Biến thể Ensemble trên HotpotQA
 Trên tập dữ liệu [[MuSiQue (Benchmark)]], các baseline đơn lẻ và kết hợp đạt kết quả Recall@2 (R@2) và Recall@5 (R@5) như sau:

@@ -4,14 +4,15 @@ tags:
 - type/concept
 sources:
 - 2026-10-14_arxiv_240419756_KAN_Kolmogorov-Arnold_Networks
-updated: '2026-10-14'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 aliases:
 - MLP
 - Perceptron đa tầng
 - Feedforward Neural Network
-summary: "Khối kiến trúc nơ-ron nền tảng xen kẽ biến đổi tuyến tính ma trận trọng số và hàm kích hoạt cố định ở node, bị so sánh trực tiếp với KAN."
+summary: Khối kiến trúc nơ-ron nền tảng xen kẽ biến đổi tuyến tính ma trận trọng số
+  và hàm kích hoạt cố định ở node, bị so sánh trực tiếp với KAN.
 ---
 
 # Multi-Layer Perceptron
@@ -49,6 +50,7 @@ Nghiên cứu của [Liu et al., 2024](https://arxiv.org/abs/2404.19756) đã đ
 Để tìm hiểu biến thể trung gian kết hợp ma trận tuyến tính của MLP với hàm kích hoạt có thể học, xem thêm [[Learnable Activation Networks]].
 
 ## Liên quan
+- [[Multi-Layer Perceptrons (MLP)]]
 - [[Kolmogorov-Arnold Networks (KAN)]]
 - [[Learnable Activation Networks]]
 - [[Kolmogorov-Arnold Representation Theorem]]

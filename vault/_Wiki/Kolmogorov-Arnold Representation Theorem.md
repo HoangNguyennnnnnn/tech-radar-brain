@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-10-14_arxiv_240419756_KAN_Kolmogorov-Arnold_Networks
-updated: '2026-12-05'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 aliases:
@@ -17,7 +17,7 @@ summary: Định lý toán học chứng minh mọi hàm liên tục đa biến 
 
 # Kolmogorov-Arnold Representation Theorem
 
-**Định lý biểu diễn Kolmogorov-Arnold** (Kolmogorov-Arnold Representation Theorem - KAT) là một kết quả toán học nền tảng được thiết lập bởi Andrey Kolmogorov và Vladimir Arnold vào cuối thập niên 1950 ([Kolmogorov, 1957; Arnold, 1957](https://arxiv.org/abs/2404.19756)).
+**Định lý biểu diễn Kolmogorov-Arnold** (Kolmogorov-Arnold Representation Theorem - KAT, còn gọi là *Kolmogorov-Arnold theorem*) là một kết quả toán học nền tảng được thiết lập bởi Andrey Kolmogorov và Vladimir Arnold vào cuối thập niên 1950 ([Kolmogorov, 1957; Arnold, 1957](https://arxiv.org/abs/2404.19756)).
 
 Định lý khẳng định rằng: nếu $f$ là một hàm liên tục đa biến bất kỳ xác định trên một miền đóng và bị chặn $[0,1]^n$, thì $f$ có thể được biểu diễn chính xác dưới dạng hợp hữu hạn của các hàm liên tục một biến (univariate continuous functions) và phép toán cộng nhị phân:
 
@@ -27,6 +27,8 @@ Trong đó:
 *   $\phi_{q,p}: [0, 1] \to \mathbb{R}$ là các hàm 1 chiều bên trong (inner functions).
 *   $\Phi_q: \mathbb{R} \to \mathbb{R}$ là các hàm 1 chiều bên ngoài (outer functions).
 *   Số lượng thành phần ở lớp trung gian là $2n+1$.
+
+Biểu thức này tương ứng trực tiếp với các [[Kolmogorov-Arnold Networks (KAN)]] có hình dạng mạng $[n, 2n+1, 1]$ (hoặc $[d, 2d+1, 1]$ trong một số ký hiệu biến số khác), cấu thành một phân lớp hạn chế của KANs.
 
 Ý nghĩa triết học sâu sắc của định lý này là: **phép toán đa biến thực sự duy nhất trong toán học là phép cộng ($+$)**, bởi mọi hàm đa biến khác đều có thể phân rã thành các hàm một biến kết hợp với phép cộng.
 

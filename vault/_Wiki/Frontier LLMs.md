@@ -8,7 +8,7 @@ summary: Các Large Language Model tiên tiến nhất với quy mô, hiệu su�
   suy luận vượt trội, đại diện cho ranh giới công nghệ hiện tại.
 tags:
 - type/concept
-updated: '2026-11-30'
+updated: '2026-12-06'
 aliases: []
 ---
 
@@ -33,6 +33,8 @@ Trong các biến thể [[Retrieval Augmented Generation]] (RAG) tiên tiến nh
 Sự phát triển của Frontier LLMs liên tục thúc đẩy giới hạn của Trí tuệ Nhân tạo và mở ra những khả năng mới cho các hệ thống như RAG.
 
 ## Liên quan
+- [[GPT-5]]
+- [[vLLM]]
 - [[Recursive Language Models (RLM)]]
 - [[Hallucination (LLM)]]
 - [[Prompt engineering]]

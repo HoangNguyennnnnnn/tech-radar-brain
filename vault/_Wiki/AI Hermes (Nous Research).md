@@ -14,7 +14,7 @@ summary: Hệ sinh thái mô hình + công cụ AI mã nguồn mở, không ki�
   Research.
 tags:
 - type/entity
-updated: '2026-10-04'
+updated: '2026-12-06'
 ---
 
 **AI Hermes** là hệ sinh thái mô hình và công cụ trí tuệ nhân tạo mã nguồn mở được phát triển bởi **Nous Research**, với sứ mệnh mang các giải pháp AI tiên tiến, không bị kiểm duyệt và có khả năng tự cải thiện đến với cộng đồng.
@@ -236,6 +236,8 @@ Auto-converted to Parquet Duplicate
  "value": "A train leaves from Station A at 8:00 AM traveling at 60 miles per hour towards Station B. Another train leaves from Station B at 9:00 AM traveling at 90 miles per hour towards Station A. If the distance between the two stations
 
 ## Liên quan
+- [[Hermes 3 (LLM) — Bảng số liệu (nguồn)]]
+- [[Hermes 3 8B]]
 - [[OpenHermes-2.5 Dataset và Cấu trúc Dữ liệu Tổng quan]]
 - [[Cài đặt và Triển khai Hermes Agent]]
 - [[Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5]]

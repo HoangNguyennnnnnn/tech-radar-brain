@@ -7,7 +7,7 @@ sources:
 status: draft
 tags:
 - type/concept
-updated: '2026-10-03'
+updated: '2026-12-06'
 summary: Mô hình LLM 8 tỷ tham số được sử dụng làm backbone trong các hệ thống như
   Online WiCER để dự đoán tín hiệu quan trọng trong tài chính.
 aliases:
@@ -32,6 +32,7 @@ Llama 3.1 8B là một phiên bản cụ thể của dòng [[Large Language Mode
 Llama 3.1 8B là một ví dụ về cách các [[Large Language Model|LLM]] hiện đại có thể được tận dụng không chỉ để tạo sinh văn bản mà còn để trích xuất các tín hiệu quan trọng, hỗ trợ các tác vụ quản lý tri thức phức tạp như [[Streaming Knowledge Compilation]].
 
 ## Liên quan
+- [[Hermes 3 8B]]
 - [[LlamaIndex]]
 - [[Đánh giá Điểm chuẩn và Trường hợp Sử dụng của Nén Ngữ cảnh]]
 - [[Cấu hình Thực nghiệm và Tối ưu hóa LoRA trong Nén Ngữ cảnh]]

@@ -8,7 +8,7 @@ summary: HippoRAG là khung RAG đa chặng mô phỏng lý thuyết Hippocampal
   sử dụng thuật toán Personalized PageRank để tích hợp thông tin hiệu quả.
 tags:
 - type/concept
-updated: '2026-10-03'
+updated: '2026-12-06'
 aliases: []
 ---
 
@@ -22,7 +22,7 @@ HippoRAG là một mô hình tiên tiến trong lĩnh vực [[Retrieval Augmente
 
 Trong quá trình indexing (lập chỉ mục), hệ thống sử dụng [[Open Information Extraction (OpenIE)]] và LLMs (ví dụ: GPT-3.5-turbo-1106 với temperature bằng 0 hoặc các biến thể Llama-3.1) để trích xuất các nút danh từ (noun phrase nodes) và cạnh quan hệ từ văn bản. [[Retrieval Encoders|Retrieval encoder]] sẽ bổ sung quan hệ đồng nghĩa khi [[Cosine similarity|độ tương đồng cosine]] giữa các thực thể vượt ngưỡng $\tau = 0.8$. Hệ số giảm chấn (damping factor) của [[Personalized PageRank (PPR)]] được đặt là $0.5$.
 
-Khi đánh giá trên các tập dữ liệu [[MuSiQue (Benchmark)]], [[2WikiMultiHopQA (Benchmark)]], và [[HotpotQA (Benchmark)]], HippoRAG cho thấy khả năng cải thiện độ chính xác, điểm F1 và điểm số R@5 vượt trội (ví dụ đạt R@5 là 89.1 trên [[2WikiMultiHopQA (Benchmark)]] và có thể tăng lên 93.9 khi kết hợp [[IRCoT (Iterative Retrieval with Chain-of-Thought)]]). Tuy nhiên, phân tích lỗi cho thấy các giới hạn về [[Named entity recognition]] (NER) chiếm tới 48% các lỗi trên [[MuSiQue (Benchmark)]], trong khi các lỗi liên quan đến [[Open Information Extraction (OpenIE)]] và [[Personalized PageRank (PPR)]] lần lượt chiếm 28% và 24%.
+Khi đánh giá trên các tập dữ liệu [[MuSiQue (Benchmark)]], [[2WikiMultiHopQA (Benchmark)]], và [[HotpotQA (Benchmark)]], HippoRAG cho thấy khả năng cải thiện độ chính xác, [[F1 Score|điểm F1]] và điểm số R@5 vượt trội (ví dụ đạt R@5 là 89.1 trên [[2WikiMultiHopQA (Benchmark)]] và có thể tăng lên 93.9 khi kết hợp [[IRCoT (Iterative Retrieval with Chain-of-Thought)]]). Tuy nhiên, phân tích lỗi cho thấy các giới hạn về [[Named entity recognition]] (NER) chiếm tới 48% các lỗi trên [[MuSiQue (Benchmark)]], trong khi các lỗi liên quan đến [[Open Information Extraction (OpenIE)]] và [[Personalized PageRank (PPR)]] lần lượt chiếm 28% và 24%.
 
 ---
 

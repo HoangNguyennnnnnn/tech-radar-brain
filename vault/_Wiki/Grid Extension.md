@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-10-14_arxiv_240419756_KAN_Kolmogorov-Arnold_Networks
-updated: '2026-10-14'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 aliases:
@@ -50,6 +50,7 @@ Khi áp dụng Grid Extension theo từng giai đoạn (ví dụ tăng dần $G 
 *   **Mô hình nhỏ tổng quát hóa tốt hơn**: Kỹ thuật này cho phép các kiến trúc KAN nhỏ (như $[2, 1, 1]$) đạt độ chính xác tương đương hoặc cao hơn các mạng lớn, đồng thời đẩy ngưỡng nội suy sang kích thước lưới lớn hơn.
 
 ## Liên quan
+- [[Learnable Activation Networks]]
 - [[Kolmogorov-Arnold Networks (KAN)]]
 - [[B-spline]]
 - [[Kolmogorov-Arnold Representation Theorem]]

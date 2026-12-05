@@ -14,7 +14,7 @@ summary: 'Framework reference-free đánh giá pipeline RAG theo 3 chiều: Fait
   phân rã từng chiều.'
 sources:
 - 2026-09-18_230915217_Ragas_Automated_Evaluation_RAG
-updated: '2026-10-03'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 ---
@@ -117,6 +117,7 @@ Ragas framework liên quan trực tiếp đến cách đánh giá chất lượn
 - **GPTScore** (Fu et al., 2023): dùng prompt + token probability
 
 ## Liên quan
+- [[Agentic RAG]]
 
 - [[Retrieval Augmented Generation]]
 - [[WikiEval (Dataset)]]

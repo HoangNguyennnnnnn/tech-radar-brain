@@ -4,7 +4,7 @@ tags:
 - type/note
 sources:
 - 2026-10-03_EYEDIAP_Idiap
-updated: '2026-10-03'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 aliases:
@@ -44,4 +44,5 @@ EYEDIAP (EYE Dataset for the Interaction Analysis of People) là một dataset c
 - **Related:** [[MPIIGaze]], [[Appearance-Based Gaze Estimation]]
 
 ## Liên quan
+- [[GazeCapture]]
 - [[iTracker]]

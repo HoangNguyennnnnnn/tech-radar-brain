@@ -5,7 +5,8 @@ sources: []
 status: archived
 tags:
 - type/note
-updated: '2026-10-03'
+updated: '2026-12-06'
+summary: "FGI-Net là mô hình lightweight gaze estimation kết hợp thông tin toàn cục trực tiếp vào CNN thay vì stack nhiều lớp conv."
 ---
 
 > [!warning] ĐÃ LƯU TRỮ — KHÔNG DÙNG SỐ LIỆU Ở ĐÂY
@@ -112,7 +113,7 @@ Mỗi Stage gồm **2 phần xen kẽ**:
 - Trích xuất **local spatial features** hiệu quả
 - Composite scaling (width + depth + resolution) theo EfficientNet
 
-**Phần Transformer (Module 4 — Shift Window Mechanism):**
+**Phần Transformer ([[Global Information Fusion module|Module 4]] — Shift Window Mechanism):**
 - Dựa trên **Swin Transformer** block
 - **Shifted window self-attention** cho phép:
   - Tính attention trong local windows → giảm complexity
@@ -143,7 +144,7 @@ $$M_s(F) = \sigma(f^{7 \times 7}(F))$$
 - $\sigma$: sigmoid activation
 - Focus vào **vùng quan trọng** trên ảnh (vùng mắt, periocular)
 
-**Channel Attention:**
+**[[Channel Attention]]:**
 $$M_c(F) = \sigma(\text{MLP}(\text{AvgPool}(F)) + \text{MLP}(\text{MaxPool}(F)))$$
 - Học tương quan giữa các channels
 - Adaptive channel recalibration

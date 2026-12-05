@@ -4,7 +4,7 @@ tags:
 - type/entity
 sources:
 - 2026-11-30_arxiv_260518421_EvoMemBench_Benchmarking_Agent
-updated: '2026-12-05'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 aliases:
@@ -26,7 +26,7 @@ Benchmark agent hiện nay chủ yếu đo suy luận, lập kế hoạch, thự
 
 Hai trục — **phạm vi** (in-episode / cross-episode) × **nội dung** (knowledge / execution) — chi tiết ở [[Phân loại tiến hoá bộ nhớ agent (phạm vi × nội dung)]]; sáu bộ dữ liệu InEp-Know, InEp-Exec, CrossEp-Know, CrossEp-Tool, CrossEp-Web, CrossEp-Emb.
 
-So **15** phương pháp bộ nhớ (backbone chung DeepSeek-V3.2) với ba model không bộ nhớ (Gemini-3-Flash, GPT-5-mini, DeepSeek-V3.2), chia năm nhóm:
+So **15** phương pháp bộ nhớ (backbone chung DeepSeek-V3.2) với ba model không bộ nhớ (Gemini-3-Flash, [[GPT-5]]-mini, DeepSeek-V3.2), chia năm nhóm:
 
 | Nhóm | Phương pháp |
 |---|---|
@@ -55,6 +55,9 @@ EvoMemBench là **benchmark đánh giá**, không đề xuất kiến trúc mớ
 > Phát hiện 1 và 3 là lý do nên có **nhánh đối chứng "ngữ cảnh dài"** trong `sb eval` (đưa thẳng nguồn thô cho LLM, không qua wiki) để chứng minh lớp wiki đáng giá theo từng loại câu hỏi — hiện `sb eval` chỉ so các biến thể truy hồi wiki với nhau.
 
 ## Liên quan
+- [[EvoMemBench — Bảng số liệu (nguồn) (3)]]
+- [[EvoMemBench — Bảng số liệu (nguồn) (2)]]
+- [[EvoMemBench — Bảng số liệu (nguồn)]]
 - [[Memory skill (kỹ năng bộ nhớ)]]
 - [[Các kiểu hỏng của consolidation bộ nhớ]]
 - [[Bộ nhớ ưu tiên episode thô (gated consolidation)]]

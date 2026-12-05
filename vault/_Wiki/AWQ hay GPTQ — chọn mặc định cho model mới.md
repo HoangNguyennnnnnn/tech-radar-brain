@@ -9,7 +9,7 @@ tags:
 sources:
 - 2026-09-20_arxiv_230600978_AWQ_Activation-aware_Weight_Qu
 - 2026-09-19_arxiv_221017323_GPTQ_Accurate_Post-Training_Qu
-updated: '2026-10-03'
+updated: '2026-12-06'
 status: review
 source_count: 2
 ---
@@ -56,6 +56,8 @@ Tức ở INT2, ghép AWQ vào trước GPTQ kéo PPL của OPT-6.7B từ 16,65 
 AWQ tốt hơn như lựa chọn **triển khai tổng quát**. GPTQ tốt hơn khi **kiểm soát được phân bố calibration** và muốn tối ưu sâu cho một miền cụ thể. Ở mức bit cực thấp thì **dùng cả hai** (bảng trên), không phải chọn một.
 
 ## Liên quan
+- [[AWQ (Activation-aware Weight Quantization) — Bảng số liệu (nguồn)]]
+- [[GPTQ — Bảng số liệu (nguồn)]]
 - [[Optimal Brain Quantization (OBQ)]] — nền thông tin bậc hai mà GPTQ mở rộng
 - [[Post-Training Quantization]] — họ phương pháp chứa cả hai
 - [[Nén mô hình ngôn ngữ lớn]] — bức tranh chung

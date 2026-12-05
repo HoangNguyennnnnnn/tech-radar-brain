@@ -13,7 +13,7 @@ summary: Biên dịch 1 nguồn thô → nhiều trang wiki; WiCER = vòng probe
 tags:
 - type/guide
 - domain/dev
-updated: '2026-10-03'
+updated: '2026-12-06'
 ---
 
 # Tool — Ingest & WiCER
@@ -42,7 +42,7 @@ Biên dịch **1 [[Raw sources|nguồn thô]] → NHIỀU trang wiki** liên k�
 Biên dịch = yêu cầu LLM đọc một văn bản dài rồi **viết lại ngắn hơn**. Đây là **nén có mất mát (lossy)**. LLM
 quyết định "ý nào đáng giữ" theo mức độ nổi bật *bề mặt* — nên hay đánh rơi đúng những thứ ta cần:
 
-- **Số liệu cụ thể** (đo được: "tăng 3.4 điểm F1", "nửa đời 180 ngày") → bị làm mờ thành "cải thiện đáng kể".
+- **Số liệu cụ thể** (đo được: "tăng 3.4 [[F1 Score|điểm F1]]", "nửa đời 180 ngày") → bị làm mờ thành "cải thiện đáng kể".
 - **Quan hệ/điều kiện** ("A chỉ đúng khi B") → rút thành "A đúng", mất mệnh đề điều kiện.
 - **Tên riêng, ngày tháng, ngoại lệ** → coi là chi tiết phụ, lược đi.
 

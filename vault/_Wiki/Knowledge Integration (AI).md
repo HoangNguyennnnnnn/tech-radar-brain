@@ -8,7 +8,7 @@ summary: Khả năng của hệ thống AI trong việc kết hợp thông tin t
   đoạn văn bản khác nhau để hình thành hiểu biết toàn diện.
 tags:
 - type/concept
-updated: '2026-10-03'
+updated: '2026-12-06'
 aliases: []
 ---
 
@@ -29,6 +29,7 @@ Knowledge Integration (AI) là khả năng của một hệ thống AI để k�
 Bằng cách này, HippoRAG cho phép các [[Large Language Model|LLM]] thực hiện Knowledge Integration (AI) sâu hơn và hiệu quả hơn, vượt qua những hạn chế của các phương pháp [[Retrieval Augmented Generation|RAG]] truyền thống.
 
 ## Liên quan
+- [[ReadAgent]]
 - [[Personal Knowledge Management]]
 - [[Knowledge Base và Hệ Chuyên gia]]
 - [[Information retrieval]]

@@ -1,15 +1,13 @@
 ---
 type: entity
-aliases:
-- Orca ADE
-- stablyai/orca
+aliases: ["Orca ADE", "stablyai/orca", "Orca"]
 source_count: 1
 sources:
 - 2026-06-23_GitHub_-_stablyaiorca_Orca_is_the_ADE_fo
 status: draft
 tags:
 - type/entity
-updated: '2026-10-04'
+updated: '2026-12-06'
 summary: Orca là ADE (Agentic Development Environment) mã nguồn mở để chạy song song
   cả đội coding agent (Claude Code, Codex, OpenCode…), mỗi agent trong một git worktree
   riêng, theo dõi tập trung, có app di động.
@@ -61,6 +59,7 @@ Mọi agent chạy được trong terminal — "if it runs in a terminal, it run
 | Khác | 0.1% |
 
 ## Liên quan
+- [[Orca (LLM Serving Engine)]]
 - [[Claude Code]]
 - [[Hermes Agent]]
 - [[AutoGPT]]

@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-09-21_arxiv_260613392_MiniMax_Sparse_Attention
-updated: '2026-10-03'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 summary: Quy trình huấn luyện nhánh Indexer không khả vi bằng KL Loss, Gradient Detach,
@@ -19,7 +19,7 @@ Trong các cơ chế Sparse [[Attention Mechanism|Attention]] (như [[MiniMax Sp
 Để giải quyết vấn đề này, MiniMax AI thiết kế một quy trình huấn luyện chuyên biệt với 4 cơ chế ổn định:
 
 ## 1. Mất mát căn chỉnh KL (KL Alignment Loss)
-Thay vì huấn luyện gián tiếp, nhánh Indexer được huấn luyện trực tiếp để **bắt chước** phân phối xác suất attention của nhánh chính (Main Branch). 
+Thay vì huấn luyện gián tiếp, nhánh Indexer được huấn luyện trực tiếp để **bắt chước** phân phối xác suất attention của nhánh chính ([[MSA Main Branch|Main Branch]]). 
 Hàm KL Divergence ($\mathcal{L}_{\rm KL}$) được dùng để ép phân phối của Index Branch ($P^{\rm idx}$) khớp với phân phối trung bình của Main Branch ($P$) trên các token được chọn.
 
 $$\mathcal{L}_{\rm KL}=\frac{1}{NH_{kv}}\sum_{i=1}^{N}\sum_{r=1}^{H_{kv}}D_{\mathrm{KL}}\bigl(\mathrm{stopgrad}(P^{(r)}_{i,\cdot})\,\|\,P^{{\rm idx},(r)}_{i,\cdot}\bigr)$$
@@ -40,4 +40,9 @@ Trong mọi trường hợp, khối cục bộ (chứa token hiện tại đang 
 [2026-09-21 arxiv 260613392 MiniMax Sparse Attention](https://arxiv.org/abs/2606.13392)
 
 ## Liên quan
+- [[Attention Sink in MSA]]
+- [[MSA Benchmark Performance]]
+- [[Indexer Warmup]]
+- [[Sparse KL Alignment Loss]]
+- [[MSA Index Branch]]
 - [[KV-outer Sparse Attention]]

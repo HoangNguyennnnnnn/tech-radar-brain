@@ -4,14 +4,15 @@ tags:
 - type/concept
 sources:
 - 2026-11-30_arxiv_260505242_Beyond_Semantic_Similarity_Ret
-updated: '2026-11-30'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 aliases:
 - Coverage (truy hồi agentic)
 - Localization score
 - Trajectory-level retrieval metrics
-summary: "Hai thước đo cấp quỹ đạo cho tìm kiếm agentic: coverage (có chạm tài liệu gold không) và localization (khoanh được đoạn bằng chứng nhỏ cỡ nào)."
+summary: 'Hai thước đo cấp quỹ đạo cho tìm kiếm agentic: coverage (có chạm tài liệu
+  gold không) và localization (khoanh được đoạn bằng chứng nhỏ cỡ nào).'
 ---
 
 # Coverage và Localization (đánh giá quỹ đạo truy hồi)
@@ -49,7 +50,7 @@ Localization cao nghĩa là agent không chỉ *tới được* tài liệu liê
 
 ## Kết quả đo: đánh đổi giữa phủ rộng và khoanh vùng
 
-100 câu BrowseComp-Plus, cùng GPT-5.4-nano (chi phí chỉ tính phía agent):
+100 câu [[BrowseComp-Plus]], cùng [[GPT-5]].4-nano (chi phí chỉ tính phía agent):
 
 | Phương pháp | Tool TB | Chi phí/câu ($) | cov. any | cov. mean (recall) | cov. all | Localization TB | Acc. |
 |---|---|---|---|---|---|---|---|

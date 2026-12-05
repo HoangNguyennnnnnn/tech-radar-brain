@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-11-30_arxiv_260202474_MemSkill_Learning_and_Evolving
-updated: '2026-12-05'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 aliases:
@@ -42,7 +42,7 @@ Cài đặt: tiến hoá skill chạy **mỗi 100 bước** huấn luyện, **t�
 
 ## 5. Vòng kín
 
-[[MemSkill]] luân phiên: (i) học chọn và áp skill để dựng memory bank, tích luỹ ca khó; (ii) designer cập nhật skill bank từ ca tiêu biểu, rollback nếu cần; chu kỳ sau huấn luyện controller tiếp trên skill bank mới kèm khám phá thêm.
+[[MemSkill]] luân phiên: (i) học chọn và áp skill để dựng [[MemoryBank|memory bank]], tích luỹ ca khó; (ii) designer cập nhật skill bank từ ca tiêu biểu, rollback nếu cần; chu kỳ sau huấn luyện controller tiếp trên skill bank mới kèm khám phá thêm.
 
 ## Bằng chứng: designer quan trọng hơn cả controller
 

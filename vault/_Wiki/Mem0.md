@@ -2,6 +2,8 @@
 type: concept
 aliases:
 - Mem0
+- Mem0 Architecture
+- Hệ thống bộ nhớ Mem0
 source_count: 2
 sources:
 - 2026-06-21_250419413_Mem0_Building_Production-Ready
@@ -9,7 +11,7 @@ sources:
 status: review
 tags:
 - type/concept
-updated: '2026-12-05'
+updated: '2026-12-06'
 summary: Hệ thống quản lý bộ nhớ thông minh giúp cải thiện hiệu năng LLM thông qua
   tối ưu hóa độ trễ, chi phí token và tích hợp Knowledge Graph.
 ---
@@ -43,7 +45,7 @@ Hệ thống quản lý và đánh giá tài nguyên dựa trên hai chỉ số 
 
 ### 2. Các Nhóm Baseline So sánh
 Mem0 được đặt trong tương quan so sánh với 6 nhóm cơ sở đại diện:
-1. Hệ thống bộ nhớ tăng cường: LoCoMo, ReadAgent, MemoryBank, MemGPT, [[A-MEM (Agentic Memory)]].
+1. Hệ thống bộ nhớ tăng cường: LoCoMo, [[ReadAgent]], MemoryBank, [[MemGPT]], [[A-MEM (Agentic Memory)]].
 2. [[RAG truyền thống]]: Thử nghiệm với các kích thước chunk gồm 128, 256, 512, 1024, 2048, 4096, 8192 token và tham số $k \in \{1, 2\}$. Việc thiết lập $k > 2$ bị loại trừ do độ dài trung bình của cuộc hội thoại trong tập dữ liệu đạt xấp xỉ 26.000 token; nếu lấy hơn 2 chunk lớn, ngữ cảnh sẽ phủ toàn bộ văn bản và làm mất hoàn toàn lợi ích của cơ chế truy xuất chọn lọc.
 3. Phương pháp [[Full-context KV cache inference]] (full-context).
 4. Các giải pháp bộ nhớ mã nguồn mở: LangMem.
@@ -86,9 +88,17 @@ So với cách tiếp cận [[Full-context KV cache inference]] (vốn có độ
 
 ### Thử nghiệm Cập nhật Liên tục (Continual Consolidation)
 
-Theo đánh giá độc lập tại NeurIPS 2026 trong paper *Useful Memories Become Faulty When Continuously Updated by LLMs*, Mem0 là một trong bảy framework bộ nhớ đã công bố (cùng LangMem, ProPlay, ACE, AWM, Letta, Dynamic Cheatsheet) được thử với hai backbone (GPT-5.4-mini, Claude Sonnet 5) trên AppWorld, WebShop, ScienceWorld — và **mọi framework đều tụt khỏi đỉnh lợi ích ở ít nhất một thiết lập** khi bộ nhớ được LLM cập nhật liên tục [Faulty Memories, arXiv 2605.12978](https://arxiv.org/abs/2605.12978). Xem [[Thoái hoá bộ nhớ khi LLM gộp liên tục]] và nguyên tắc chữa ở [[Bộ nhớ ưu tiên episode thô (gated consolidation)]].
+Theo đánh giá độc lập tại NeurIPS 2026 trong paper *Useful Memories Become Faulty When Continuously Updated by LLMs*, Mem0 là một trong bảy framework bộ nhớ đã công bố (cùng LangMem, ProPlay, ACE, AWM, Letta, Dynamic Cheatsheet) được thử với hai backbone ([[GPT-5]].4-mini, Claude Sonnet 5) trên AppWorld, WebShop, ScienceWorld — và **mọi framework đều tụt khỏi đỉnh lợi ích ở ít nhất một thiết lập** khi bộ nhớ được LLM cập nhật liên tục [Faulty Memories, arXiv 2605.12978](https://arxiv.org/abs/2605.12978). Xem [[Thoái hoá bộ nhớ khi LLM gộp liên tục]] và nguyên tắc chữa ở [[Bộ nhớ ưu tiên episode thô (gated consolidation)]].
 
 ## Liên quan
+- [[Frontier Agents Memory Performance]]
+- [[Episodic-only Control and Baseline Comparisons]]
+- [[ARC-AGI Stream Task Families and Tool Buffer]]
+- [[MemoryBank]]
+- [[Mem0 — Bảng số liệu (nguồn)]]
+- [[Retrieve Relative Memory]]
+- [[xMemory — Bảng số liệu (nguồn)]]
+- [[Useful Memories Become Faulty — Bảng số liệu (nguồn)]]
 - [[Mem0g]]
 - [[LoCoMo]]
 - [[LLM-as-Judge Evaluation]]
@@ -101,3 +111,67 @@ Theo đánh giá độc lập tại NeurIPS 2026 trong paper *Useful Memories Be
 - [[A-MEM (Agentic Memory)]]
 - [[Thoái hoá bộ nhớ khi LLM gộp liên tục]]
 - [[Bộ nhớ ưu tiên episode thô (gated consolidation)]]
+
+## Cập nhật [2026-12-06]
+
+**Mem0** | *Loại khái niệm:* Kiến trúc bộ nhớ AI (Memory Architecture)  
+*Tóm tắt một dòng:* Mem0 là một kiến trúc bộ nhớ mở rộng có cấu trúc và bền vững dành cho các [[AI Agent]], hỗ trợ trích xuất, hợp nhất, đánh giá, quản lý và truy xuất thông tin quan trọng nhằm duy trì tính nhất quán trong các cuộc hội thoại dài hạn.  
+*Aliases:* Mem0, Mem0 Architecture, Hệ thống bộ nhớ Mem0.
+
+---
+
+Mem0 là một kiến trúc dựa trên bộ nhớ mở rộng, được thiết kế chuyên biệt để triển khai trong môi trường sản xuất nhằm đáp ứng toàn diện các đòi hỏi khắt khe về hiệu suất xử lý cũng như khả năng mở rộng quy mô của các [[AI Agent]]. Về mặt chức năng, kiến trúc này cho phép trích xuất, đánh giá, hợp nhất và quản lý thông tin quan trọng từ các cuộc trò chuyện đang diễn ra.
+
+Thông qua một cơ chế bộ nhớ có cấu trúc và bền vững, Mem0 giải quyết bài toán duy trì tính nhất quán cho các tác nhân trong các cuộc trao đổi dài hạn thuộc phạm trù [[Long-Term Memory (AI)]]. Toàn bộ các thao tác mô hình ngôn ngữ lớn (LLM) bên trong hệ thống Mem0 cũng như biến thể đồ thị [[Mem0g|Mem0^g]] đều sử dụng GPT-4o-mini làm engine suy luận cốt lõi.
+
+---
+
+## Giai đoạn Trích xuất Ký ức (Extraction Phase)
+
+Giai đoạn trích xuất chịu trách nhiệm xử lý thông tin đầu vào từ cặp tin nhắn mới nhất $(m_{t-1}, m_{t})$. Để đảm bảo ngữ cảnh liền mạch, hệ thống xây dựng một prompt $P$ kết hợp giữa thông tin hệ thống $S$, ngữ cảnh lịch sử gồm $m$ tin nhắn liền trước và cặp tin nhắn mục tiêu:
+
+\[
+P = (S, \{m_{t-m}, \dots, m_{t-2}\}, m_{t-1}, m_{t})
+\]
+
+Prompt $P$ sau đó được đưa vào hàm trích xuất $\phi$. Hàm trích xuất $\phi(P)$ sẽ tính toán và sinh ra một tập hợp các ký ức mới $\Omega$:
+
+\[
+\Omega = \phi(P) = \{\omega_{1}, \omega_{2}, \dots, \omega_{n}\}
+\]
+
+Trong các cấu hình thí nghiệm tiêu chuẩn, siêu tham số $m$ được thiết lập bằng 10 tin nhắn trước ($m = 10$).
+
+---
+
+Trong giai đoạn cập nhật (Update phase), hệ thống sử dụng vector embeddings để thực hiện truy xuất top $s$ ký ức tương tự nhất từ kho lưu trữ nhằm đưa vào đối sánh. Trong thực nghiệm, số lượng ký ức tương tự được lấy để so sánh là $s = 10$.
+
+LLM engine sẽ đóng vai trò bộ phân loại để quyết định một trong bốn thao tác quản trị bộ nhớ: `ADD`, `UPDATE`, `DELETE`, hoặc `NOOP`. Đối với mỗi sự kiện $f \in F$ phát sinh, quy trình xử lý sẽ kích hoạt hàm $\textsc{ClassifyOperation}(f, M)$ trên không gian bộ nhớ hiện có $M$:
+
+\[
+\textsc{ClassifyOperation}(f, M) = \begin{cases}
+\text{ADD}, & \text{nếu } \lnot\text{SemanticallySimilar}(f, M) \\
+\text{DELETE}, & \text{nếu } \text{Contradicts}(f, M) \\
+\text{UPDATE}, & \text{nếu } \text{Augments}(f, M) \\
+\text{NOOP}, & \text{nếu không thỏa các điều kiện trên}
+\end{cases}
+\]
+
+Cụ thể các điều kiện kích hoạt:
+- **$\text{ADD}$**: Trả về khi $\lnot\text{SemanticallySimilar}(f, M)$, nghĩa là thông tin mới hoàn toàn chưa xuất hiện trong bộ nhớ $M$.
+- **$\text{DELETE}$**: Trả về khi $\text{Contradicts}(f, M)$, nghĩa là thông tin mới xung đột hoặc mâu thuẫn trực tiếp với bộ nhớ đã lưu trữ.
+- **$\text{UPDATE}$**: Trả về khi $\text{Augments}(f, M)$, nghĩa là thông tin mới đóng vai trò bổ sung, mở rộng hoặc làm phong phú thêm dữ liệu hiện hữu.
+- **$\text{NOOP}$**: Trả về khi không thỏa mãn bất kỳ điều kiện nào nêu trên (sự kiện đã tồn tại hoặc không mang giá trị liên quan).
+
+---
+
+## Quy trình Thực thi Thao tác Bộ nhớ
+
+Dựa trên kết quả phản hồi từ $\textsc{ClassifyOperation}(f, M)$, Mem0 áp dụng các thuật toán cập nhật tương ứng lên trạng thái bộ nhớ $M$:
+
+| Thao tác | Điều kiện kích hoạt từ LLM | Hành động thực thi trên bộ nhớ $M$ |
+| :--- | :--- | :--- |
+| **`ADD`** | $\lnot\text{SemanticallySimilar}(f, M)$ | Gọi $\text{GenerateUniqueID}()$ để tạo mã định danh duy nhất $id$, sau đó chèn sự kiện vào $M$ dưới dạng bộ ba $(id, f, \text{"ADD"})$. |
+| **`UPDATE`** | $\text{Augments}(f, M)$ | Xác định phần tử bộ nhớ liên quan $m_{i} = \text{FindRelatedMemory}(f, M)$. Nếu $\text{InformationContent}(f) > \text{InformationContent}(m_{i})$, tiến hành thay thế $m_i$ bằng $(id_{i}, f, \text{"UPDATE"})$. |
+| **`DELETE`** | $\text{Contradicts}(f, M)$ | Xác định phần tử mâu thuẫn $m_{i} = \text{FindContradictedMemory}(f, M)$, sau đó tiến hành loại bỏ trực tiếp $m_{i}$ khỏi không gian bộ nhớ $M$. |
+| **`NOOP`** | Không thỏa các điều kiện trên | Giữ nguyên trạng thái bộ nhớ $M$; không có thao tác nào được thực hiện do sự kiện đã tồn tại hoặc không liên quan. |

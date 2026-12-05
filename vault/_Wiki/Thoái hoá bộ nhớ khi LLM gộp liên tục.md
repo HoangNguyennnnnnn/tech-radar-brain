@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-11-30_arxiv_260512978_Useful_Memories_Become_Faulty_
-updated: '2026-11-30'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 aliases:
@@ -23,7 +23,7 @@ Học từ kinh nghiệm cần hai dạng bộ nhớ bổ trợ nhau: **vết ep
 ## Phát hiện chính
 
 1. **Lợi ích không đơn điệu theo số lần cập nhật.** Bắt đầu từ bộ nhớ rỗng, lợi ích tăng sớm rồi **rơi xuống dưới mức không bộ nhớ** khi cập nhật dồn lại. ScienceWorld (batch 4 quỹ đạo): đỉnh quanh bước 20 rồi giảm tới bước 100 với mọi kích thước bộ nhớ. WebShop: AWM từ **0.64** ở 8 ví dụ xuống **0.20** ở 128 ví dụ, trong khi không bộ nhớ là **0.20** — tăng quy mô bộ nhớ cuối cùng xoá sạch lợi ích của chính nó.
-2. **Bộ nhớ tốt không phải điểm cố định.** Consolidate ALFWorld bằng GPT-5.4 (model mạnh nhất được thử), rồi cập nhật tiếp bằng GPT-5-nano trên cùng tập quỹ đạo: lợi ích giảm với cả ba solver Qwen3.5-{27B, 9B, 4B}, có lúc tụt mạnh giữa hai lần đo liền nhau.
+2. **Bộ nhớ tốt không phải điểm cố định.** Consolidate ALFWorld bằng [[GPT-5]].4 (model mạnh nhất được thử), rồi cập nhật tiếp bằng GPT-5-nano trên cùng tập quỹ đạo: lợi ích giảm với cả ba solver Qwen3.5-{27B, 9B, 4B}, có lúc tụt mạnh giữa hai lần đo liền nhau.
 3. **Agent thoái lui trên chính bài đã giải được.** GPT-5.4 giải **100%** một lát 19 bài khi không có bộ nhớ; cho các bài đó đi qua vòng consolidation — với lời giải gold ở mọi bước — còn **54%**. Chi tiết và bảng lặp 10 lần ở [[ARC-AGI Stream]].
 4. **Streaming thua làm một lần.** Consolidate theo dòng (Stream) thua chưng cất nguyên cả tập một lần (Pool) **17–38** điểm; trong một thí nghiệm, Static giữ mức trần sau $R=10$ và $R=50$ vòng làm mới, còn Stream rơi xuống **52.6%** ở vòng 10. Gộp theo từng họ tác vụ tốt hơn gộp lẫn; batch hỗn hợp nhiều loại tác vụ làm bộ nhớ xói nhanh hơn batch một loại.
 
@@ -52,6 +52,7 @@ Cùng một tập quỹ đạo cho ra bộ nhớ khác nhau về chất dưới 
 Paper kết luận rằng LLM hiện tại **chưa tự quyết đáng tin** episode nào thuộc cùng nhóm, khác biệt nào phải sống sót qua nén, khi nào một kinh nghiệm nên giữ nguyên dạng episode. Trước khi agent kiểm soát được khi nào và cách nào consolidate, bộ nhớ văn bản cập nhật liên tục nên được coi là **cơ chế mong manh** — có thể khiến nhiều kinh nghiệm hơn lại sinh ra bộ nhớ tệ hơn — chứ không phải động cơ tự cải thiện đáng tin. Bộ nhớ đáng tin về sau cần LLM **consolidate mà không ghi đè bằng chứng nó phụ thuộc vào**.
 
 ## Liên quan
+- [[Agentic Memory and Consolidation Failure]]
 - [[Mở rộng ngữ cảnh theo mức giảm bất định (truy hồi 2 giai đoạn)]]
 - [[Decoupling before aggregation (tách bằng chứng trước, gộp nhóm sau)]]
 - [[MemSkill]]

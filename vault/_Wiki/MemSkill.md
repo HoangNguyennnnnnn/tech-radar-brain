@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-11-30_arxiv_260202474_MemSkill_Learning_and_Evolving
-updated: '2026-12-05'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 aliases:
@@ -24,7 +24,7 @@ Phần lớn hệ bộ nhớ agent dùng một nhóm nhỏ thao tác tĩnh thi�
 
 ## Ba thành phần
 
-**1. Controller — chính sách chọn skill.** Mỗi bước, cho đoạn văn hiện tại $x_t$ và các mục nhớ đã truy hồi $M_{t}=\{m_{t,1},\dots,m_{t,R}\}$ từ memory bank của vết, mã hoá bằng embedding cố định $e(\cdot)$:
+**1. Controller — chính sách chọn skill.** Mỗi bước, cho đoạn văn hiện tại $x_t$ và các mục nhớ đã truy hồi $M_{t}=\{m_{t,1},\dots,m_{t,R}\}$ từ [[MemoryBank|memory bank]] của vết, mã hoá bằng embedding cố định $e(\cdot)$:
 
 $$h_{t}=f_{\theta}^{\mathrm{ctx}}\left([e(x_{t});\bar{m}_{t}]\right),\qquad u_{i}=f_{\theta}^{\mathrm{skill}}\left(e(\mathrm{desc}(s_{i}))\right),\qquad \bar{m}_{t}=\frac{1}{R}\sum_{r=1}^{R}e(m_{t,r})$$
 
@@ -71,6 +71,7 @@ Dựng bộ nhớ theo **đoạn** thay vì theo lượt cắt mạnh số lời
 Paper chỉ đánh giá trong bối cảnh benchmark nghiên cứu; triển khai thật cần thêm cơ chế **bảo vệ riêng tư, đồng ý của người dùng, kiểm soát truy cập, và lưu giữ dữ liệu** — được nêu là trực giao với đóng góp thuật toán. *(Ghi chú, không từ nguồn: phương pháp cần huấn luyện RL cho controller và vòng designer trên dữ liệu có câu hỏi + đáp án gold.)*
 
 ## Liên quan
+- [[MemSkill — Bảng số liệu (nguồn)]]
 - [[xMemory]]
 - [[Mở rộng ngữ cảnh theo mức giảm bất định (truy hồi 2 giai đoạn)]]
 - [[Decoupling before aggregation (tách bằng chứng trước, gộp nhóm sau)]]

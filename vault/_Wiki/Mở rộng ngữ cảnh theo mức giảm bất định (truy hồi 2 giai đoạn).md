@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-11-30_arxiv_260202007_Beyond_RAG_for_Agent_Memory_Re
-updated: '2026-12-05'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 aliases:
@@ -35,7 +35,7 @@ Khung cấp cao chỉ ra bằng chứng **nằm ở đâu**, chưa quyết đị
 
 $$\Delta U(s\mid C,q)=U(C,q)-U(C\cup\{s\},q)$$
 
-Chỉ thêm $s$ khi $\Delta U>0$; tương tự cho từng tin nhắn $m$. Dừng khi không ứng viên nào còn giảm được bất định. (Với GPT-5 nano không lộ logit token, bất định ước lượng bằng GPT-4.1-mini.)
+Chỉ thêm $s$ khi $\Delta U>0$; tương tự cho từng tin nhắn $m$. Dừng khi không ứng viên nào còn giảm được bất định. (Với [[GPT-5]] nano không lộ logit token, bất định ước lượng bằng GPT-4.1-mini.)
 
 ## Kết quả
 

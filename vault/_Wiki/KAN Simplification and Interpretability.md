@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-10-14_arxiv_240419756_KAN_Kolmogorov-Arnold_Networks
-updated: '2026-12-05'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 aliases:
@@ -71,6 +71,7 @@ Minh họa trên bài toán mẫu $f(x,y) = \exp(\sin(\pi x) + y^2)$:
 *   **Học được hàm đặc biệt (Special Functions)**: Hồi quy biểu tượng không thể phát hiện các hàm đặc biệt phức tạp (như hàm Bessel $J_0(20x)$) nếu không cung cấp trước trong từ điển hàm, trong khi KAN dễ dàng xấp xỉ chính xác thông qua spline.
 
 ## Liên quan
+- [[Kolmogorov-Arnold Networks (KAN) — Bảng số liệu (nguồn) — 1. Các hàm đặc biệt (Special Functions) và Kiểm định hình thái]]
 - [[Kolmogorov-Arnold Networks (KAN)]]
 - [[B-spline]]
 - [[Grid Extension]]

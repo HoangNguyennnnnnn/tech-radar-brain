@@ -1,16 +1,17 @@
 ---
 type: concept
-source_count: 3
+source_count: 4
 sources:
 - 2026-07-23_260507068_WiCER
 - 2026-07-23_260609877_OnlineWiCER-Streaming
 - 2026-07-23_260609659_LCLM-ContextCompression
+- 2026-09-20_arxiv_230906180_Efficient_Memory_Management_fo
 status: draft
 summary: Cơ chế bộ nhớ lưu trữ các cặp Key-Value của token đã xử lý trong LLM để tránh
   tính toán lại, giúp tăng tốc độ suy luận và giảm chi phí.
 tags:
 - type/concept
-updated: '2026-10-03'
+updated: '2026-12-06'
 aliases:
 - Key-Value Cache
 ---
@@ -275,3 +276,65 @@ see that our models lie on a new Pareto frontier, compressing contexts much fast
 for high compression ratios. KV cache compression baselines appear as vertical lines because the context is prefilled the same
 way regardless of compression ratio, and the eviction operation is much faster than the prefill time.
 Encoder-decoder soft-token methods (e.g. Lin et al., 2025; Ge et al., 2023; Chevalier et al., 2023; Liao et al.,
+
+## Cập nhật [2026-12-06]
+
+KV Cache (bộ nhớ khóa‑giá trị) là bộ nhớ tạm thời lưu trữ các cặp Key‑Value của token trong quá trình suy luận của Transformer, quyết định mức độ tiêu thụ bộ nhớ GPU, khả năng batch và hiệu suất các thuật toán giải mã nâng cao.
+
+### Định nghĩa và vai trò
+KV Cache (còn gọi **bộ nhớ khóa‑giá trị**, **cache KV**, **bộ nhớ KV**) là một **bộ nhớ tạm thời** trong kiến trúc Transformer, lưu trữ các vector **Key** và **Value** được tạo ra cho mỗi token đã sinh ra. Khi mô hình tiếp tục tạo token mới, các cặp KV của token trước được truy xuất để tính toán attention, do đó KV cache **tăng dần** trong suốt quá trình suy luận và **giảm** khi token bị loại bỏ (ví dụ trong beam search). Vì KV cache chiếm một phần lớn bộ nhớ GPU, cách quản lý nó ảnh hưởng trực tiếp tới:
+
+- **Số lượng yêu cầu (requests) có thể batch đồng thời**.  
+- **Hiệu suất tính toán** khi compute (FLOPS) tăng nhanh hơn tốc độ mở rộng bộ nhớ.  
+- **Khả năng chia sẻ bộ nhớ** giữa các chuỗi trong các thuật toán giải mã nâng cao.
+
+### Bố trí bộ nhớ hiện tại (Memory layout)
+Các **hệ thống hiện tại** (ví dụ [[vLLM]], [[LLM Serving]]) thường **phân bổ một khối bộ nhớ liên tục** dựa trên độ dài tối đa của request (thường 2048 token). Điều này dẫn tới:
+
+| Nguyên nhân lãng phí | Mô tả |
+|----------------------|------|
+| **Reservation for future tokens** | Dành chỗ cho token chưa sinh ra, gây lãng phí khi chuỗi ngắn hơn. |
+| **Internal fragmentation** | Khi một request không sử dụng hết khối đã cấp, phần còn lại không thể tái sử dụng cho request khác. |
+| **External fragmentation** | Khi nhiều request kết thúc ở các vị trí khác nhau, các khoảng trống rải rác không thể hợp nhất. |
+
+Kết quả là **chỉ 20.4 % – 38.2 %** bộ nhớ KV cache được thực sự sử dụng, trong khi **65 %** bộ nhớ GPU dành cho trọng số mô hình và **30 %** cho KV cache trên một **NVIDIA A100 40 GB**.
+
+### Kích thước KV cache theo mô hình
+- **OPT 13B**: mỗi token tốn $2 \times 5120 \times 40 \times 2$ byte ≈ 800 KB.  
+- Với chuỗi **2048 token**, KV cache của một request có thể chiếm tới **1.6 GB** GPU memory.
+
+| Model | GPU(s) | Tổng GPU memory | Parameter size | KV cache memory | Max KV slots |
+|-------|--------|----------------|----------------|----------------|--------------|
+| 13B | 1 × A100 | 40 GB | 26 GB | 12 GB | 15.7 K |
+| 66B | 4 × A100 | 160 GB | 132 GB | 21 GB | 9.7 K |
+| 175B | 8 × A100‑80GB | 640 GB | 346 GB | 264 GB | 60.1 K |
+
+Với **GPU memory chỉ vài chục GB**, ngay cả khi **toàn bộ** bộ nhớ được cấp cho KV cache, **số lượng request đồng thời** chỉ còn **vài chục** (theo Fact 11).
+
+### Tương quan compute‑memory
+Khi chuyển từ **A100** lên **H100**, FLOPS tăng hơn **2×** nhưng **bộ nhớ tối đa** vẫn giữ **80 GB** (Fact 12). Điều này làm **căng thẳng** hơn nữa giữa khả năng tính toán và khả năng lưu trữ KV cache, đòi hỏi các kỹ thuật **memory‑efficient** như **PagedAttention**, **[[KV Cache Sharing and Disaggregation]]**, hoặc **KVzip** (các trang liên quan trong danh sách).
+
+### Khó khăn trong việc compact và chia sẻ
+Mặc dù **compaction** (nén lại các khối bộ nhớ) đã được đề xuất, việc thực hiện trong môi trường **LLM serving** nhạy cảm về latency là **không thực tế** (Fact 15). Nguyên nhân:
+
+1. **KV cache** có kích thước khổng lồ (hàng GB cho mỗi request).  
+2. **Chunk pre‑allocation** ngăn cản việc di chuyển dữ liệu giữa các request.  
+3. **Parallel sampling** và **beam search** yêu cầu **không chia sẻ** bộ nhớ giữa các chuỗi để tránh race condition (Fact 4).
+
+### Hướng đi tương lai
+Các nghiên cứu hiện tại đang khám phá:
+
+- **PagedAttention**: chia KV cache thành các trang nhỏ, chỉ cấp phát khi cần, giảm fragmentation.  
+- **KV Cache Sharing and Disaggregation**: cho phép các request đồng thời chia sẻ các phần KV cache không đổi.  
+- **[[Kernel Fusion]]** và **[[FlashAttention]]**: tối ưu hoá tính toán attention để giảm nhu cầu bộ nhớ tạm thời.
+
+Việc kết hợp **memory‑aware scheduling** (như trong [[LLM Serving]]) với **dynamic KV cache allocation** có tiềm năng nâng **effective memory utilization** lên **> 70 %**, giảm chi phí GPU và tăng throughput.
+
+---
+
+*Các liên kết tham khảo:* [[vLLM]], [[PagedAttention]], [[LLM Serving]]
+
+## Liên quan
+- [[OLLA]]
+- [[FlexGen]]
+- [[MemoryBank]]

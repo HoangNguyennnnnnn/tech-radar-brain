@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-06-21_250212110_A-MEM_Agentic_Memory_for_LLM_A
-updated: '2026-12-05'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 summary: 'Cơ chế truy xuất của A-MEM: mã hoá truy vấn thành vector, chấm cosine với
@@ -60,3 +60,6 @@ Việc điều chỉnh tham số truy xuất $k$ ảnh hưởng trực tiếp đ
 | $k = 10$ (Mặc định) | Duy trì hiệu suất tính toán tối ưu; cung cấp ngữ cảnh cô đọng, vừa đủ cho agent. | Đảm bảo tốc độ và độ chính xác chung cho phần lớn các tác vụ thông thường. |
 | Tăng $k$ từ $10 \to 50$ | Hiệu suất ban đầu thường có xu hướng cải thiện; tuy nhiên, sau đó đạt tới điểm bão hòa. | Cho phép mở rộng ngữ cảnh truy xuất nhưng gặp giới hạn cải thiện dần theo quy mô $k$. |
 | $k$ ở các giá trị cao ($> 50$) | Hiệu suất có xu hướng giảm nhẹ do nhiễu ngữ cảnh và độ trễ gia tăng. | Tác động tiêu cực rõ rệt nhất trong các nhiệm vụ Multi-Hop và Open Domain. |
+
+## Liên quan
+- [[Mem0]]

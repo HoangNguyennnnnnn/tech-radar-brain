@@ -4,13 +4,14 @@ tags:
 - type/entity
 sources:
 - 2026-10-14_arxiv_240419756_KAN_Kolmogorov-Arnold_Networks
-updated: '2026-10-14'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 aliases:
 - pykan library
 - Thư viện pykan
-summary: "Gói thư viện PyTorch mã nguồn mở chính thức hiện thực hóa kiến trúc Kolmogorov-Arnold Networks (KAN) của nhóm tác giả MIT/Caltech."
+summary: Gói thư viện PyTorch mã nguồn mở chính thức hiện thực hóa kiến trúc Kolmogorov-Arnold
+  Networks (KAN) của nhóm tác giả MIT/Caltech.
 ---
 
 # pykan
@@ -41,6 +42,7 @@ Thư viện cung cấp API hướng đối tượng trực quan, hỗ trợ đ�
 *   **Tích hợp thuật toán [[Grid Extension]]**: Cung cấp hàm chuyển đổi biểu diễn từ lưới thô sang lưới mịn mà không cần huấn luyện lại từ đầu.
 
 ## Liên quan
+- [[Kolmogorov-Arnold Networks (KAN) — Bảng số liệu (nguồn) — 1. Các hàm đặc biệt (Special Functions) và Kiểm định hình thái]]
 - [[Kolmogorov-Arnold Networks (KAN)]]
 - [[KAN Simplification and Interpretability]]
 - [[B-spline]]

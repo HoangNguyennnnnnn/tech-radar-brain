@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-11-30_arxiv_260505242_Beyond_Semantic_Similarity_Ret
-updated: '2026-12-05'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 aliases:
@@ -33,12 +33,12 @@ Hai mô thức được so sánh:
 
 ## Phương pháp: hai scaffold
 
-- **DCI-Agent-Lite** — scaffold tối giản dựa trên Pi, chỉ có `bash` và `read`, kèm lớp [[Runtime Context Management (agent tìm kiếm dài hơi)|quản lý ngữ cảnh lúc chạy]]; **không** có module truy hồi nào (không index, không dense retriever, không reranker) để cô lập riêng hiệu ứng của giao diện. Base model: GPT-5.4 nano (reasoning effort high).
+- **DCI-Agent-Lite** — scaffold tối giản dựa trên Pi, chỉ có `bash` và `read`, kèm lớp [[Runtime Context Management (agent tìm kiếm dài hơi)|quản lý ngữ cảnh lúc chạy]]; **không** có module truy hồi nào (không index, không dense retriever, không reranker) để cô lập riêng hiệu ứng của giao diện. Base model: [[GPT-5]].4 nano (reasoning effort high).
 - **DCI-Agent-CC** — dùng [[Claude Code]] làm CLI agent có sẵn (tắt web-search, web-fetch, subagent; chặn thư mục dữ liệu để tránh lộ đáp án). Base model: Claude Sonnet 4.6 (effort medium). Cả hai giới hạn 300 lượt.
 
 ## Kết quả
 
-**Agentic search (BrowseComp-Plus)** — cùng backbone Sonnet 4.6, thay Qwen3-Embedding-8B bằng DCI: độ chính xác **69.0% → 80.0%** (+11.0 điểm), chi phí **$1,440 → $1,016** (−29.4%); vượt cả baseline truy hồi mạnh nhất GPT-5 + Qwen3-Embedding-8B (71.7%) **+8.3 điểm**. DCI-Agent-Lite đạt **62.9%** với chi phí chỉ **$93**, ngang o3 + Qwen3-Embedding-8B (66.0%) mà rẻ hơn **$647** [DCI, arXiv 2605.05242](https://arxiv.org/abs/2605.05242).
+**Agentic search ([[BrowseComp-Plus]])** — cùng backbone Sonnet 4.6, thay Qwen3-Embedding-8B bằng DCI: độ chính xác **69.0% → 80.0%** (+11.0 điểm), chi phí **$1,440 → $1,016** (−29.4%); vượt cả baseline truy hồi mạnh nhất GPT-5 + Qwen3-Embedding-8B (71.7%) **+8.3 điểm**. DCI-Agent-Lite đạt **62.9%** với chi phí chỉ **$93**, ngang o3 + Qwen3-Embedding-8B (66.0%) mà rẻ hơn **$647** [DCI, arXiv 2605.05242](https://arxiv.org/abs/2605.05242).
 
 **[[Multi-hop Question Answering (QA)|Multi-hop QA]]** (kho Wikipedia 2018; baseline index bằng E5):
 
@@ -79,6 +79,7 @@ DCI mở rộng tốt theo **độ sâu** tìm kiếm nhưng tốn kém nhanh th
 > Second Brain có tool MCP `wiki_grep` (2026-11-30): grep chuỗi/regex trên trang wiki và nguồn thô, trả từng dòng khớp + đường dẫn để `wiki_read` đọc tiếp — đúng cấu hình "read + grep" ở trên. Để tránh chi phí theo độ rộng kho, phần nguồn thô lọc trước qua chỉ mục sqlite trước khi chạy regex.
 
 ## Liên quan
+- [[Direct Corpus Interaction (DCI) — Bảng số liệu (nguồn)]]
 - [[Runtime Context Management (agent tìm kiếm dài hơi)]]
 - [[Coverage và Localization (đánh giá quỹ đạo truy hồi)]]
 - [[Agentic RAG]]

@@ -6,7 +6,7 @@ sources:
 status: draft
 tags:
 - type/concept
-updated: '2026-10-03'
+updated: '2026-12-06'
 summary: Trang tổng hợp các liên kết nghiên cứu quan trọng về hệ sinh thái RAG và
   các biến thể hiện đại như RAG-RL, Stable-RAG, RAG-MCP.
 aliases: []
@@ -25,6 +25,7 @@ Trang này tổng hợp các liên kết bài báo nghiên cứu quan trọng th
 Xem thêm: [[Bản đồ — Các biến thể RAG SOTA]], [[Bản đồ — Các biến thể RAG SOTA]].
 
 ## Liên quan
+- [[Agentic RAG]]
 - [[Machine Learning]]
 - [[Matryoshka Representation Learning (MRL)]]
 - [[WikiEval (Dataset)]]

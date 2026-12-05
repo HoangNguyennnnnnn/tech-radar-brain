@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-11-30_arxiv_260512978_Useful_Memories_Become_Faulty_
-updated: '2026-11-30'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 aliases:
@@ -36,7 +36,7 @@ Ngược lại, khi liên tục cho model bài cùng một họ chiến lược 
 
 ## Bước nào trong update gây hại?
 
-Ba nguyên nhân tách được: (i) mất thông tin ngay lần trừu tượng hoá đầu, (ii) bản trừu tượng cũ trong ngữ cảnh làm lệch lần gộp sau (cross-update conditioning), (iii) **viết đè tại chỗ** bào mòn dần các mục. Cùng các batch, cùng thứ tự, chỉ hạn chế bước update được thấy/làm gì (GPT-5.4, batch size 1, step 400):
+Ba nguyên nhân tách được: (i) mất thông tin ngay lần trừu tượng hoá đầu, (ii) bản trừu tượng cũ trong ngữ cảnh làm lệch lần gộp sau (cross-update conditioning), (iii) **viết đè tại chỗ** bào mòn dần các mục. Cùng các batch, cùng thứ tự, chỉ hạn chế bước update được thấy/làm gì ([[GPT-5]].4, batch size 1, step 400):
 
 | Biến thể | Bỏ đi so với mặc định | Acc. |
 |---|---|---|
@@ -51,6 +51,8 @@ Ba nguyên nhân tách được: (i) mất thông tin ngay lần trừu tượng
 Can thiệp ở cấp nội dung cũng xác nhận: bỏ **một** workflow (W8) khỏi bộ nhớ đã consolidate của WebShop làm tỉ lệ thành công **tăng**, vì W8 kéo agent vào vòng lặp `click[Next >]` thay vì `click[Buy Now]`.
 
 ## Liên quan
+- [[Iterative Consolidation and Rollout Dynamics]]
+- [[Agentic Memory and Consolidation Failure]]
 - [[MemSkill]]
 - [[Memory skill (kỹ năng bộ nhớ)]]
 - [[EvoMemBench]]

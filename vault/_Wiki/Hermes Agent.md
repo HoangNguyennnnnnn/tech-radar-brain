@@ -1,13 +1,18 @@
 ---
-aliases: ["Hermes Agent", "Hermes tự cải thiện", "Nous Hermes Agent"]
+type: entity
+aliases:
+- Hermes Agent
+- Hermes tự cải thiện
+- Nous Hermes Agent
 source_count: 2
-sources: ["2026-06-21_httpsrawgithubusercontentcomnousresearch"]
+sources:
+- 2026-06-21_httpsrawgithubusercontentcomnousresearch
 status: review
 tags:
 - type/entity
-type: entity
-updated: '2026-07-24'
-summary: "Trợ lý AI mã nguồn mở do Nous Research phát triển, hỗ trợ hàng trăm mô hình và tích hợp hệ thống công cụ phong phú."
+updated: '2026-12-06'
+summary: Trợ lý AI mã nguồn mở do Nous Research phát triển, hỗ trợ hàng trăm mô hình
+  và tích hợp hệ thống công cụ phong phú.
 ---
 
 # Hermes Agent
@@ -45,6 +50,8 @@ Hệ thống cung cấp danh mục tài liệu *Tools & Toolsets* bao gồm hơn
 Bên cạnh đó, hệ thống hỗ trợ tính năng Lên lịch Cron (Cron Scheduling) cho phép thực thi các tác vụ theo lịch trình và gửi kết quả trực tiếp qua nền tảng nhắn tin. Các Tệp Ngữ cảnh (Context Files) giúp định hình mọi cuộc trò chuyện dựa trên ngữ cảnh của từng dự án cụ thể. Đặc biệt, cầu nối cộng đồng `HermesClaw` cho phép chạy đồng thời Hermes Agent và [[OpenClaw Migration|OpenClaw]] trên cùng một tài khoản WeChat.
 
 ## Liên quan
+- [[Hermes 3 405B]]
+- [[Hermes 3 70B]]
 - [[Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5]]
 - [[Phân tích Bài toán và Dữ liệu Định lượng trong OpenHermes-2.5]]
 - [[AI Agent]]

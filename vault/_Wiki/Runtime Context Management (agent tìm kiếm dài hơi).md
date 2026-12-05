@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-11-30_arxiv_260505242_Beyond_Semantic_Similarity_Ret
-updated: '2026-11-30'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 aliases:
@@ -39,7 +39,7 @@ Chi tiết: L3 kích hoạt compaction khi output tool tích luỹ vượt **240
 
 ## Kết quả: có "điểm ngọt", không đơn điệu
 
-DCI-Agent-Lite (GPT-5.4 nano), 100 câu BrowseComp-Plus ngẫu nhiên; *Retained cov.* = tỉ lệ tài liệu gold còn nằm trong trạng thái hội thoại cuối:
+DCI-Agent-Lite ([[GPT-5]].4 nano), 100 câu [[BrowseComp-Plus]] ngẫu nhiên; *Retained cov.* = tỉ lệ tài liệu gold còn nằm trong trạng thái hội thoại cuối:
 
 | Mức | Tool TB | Độ trễ (s) | Chi phí/câu ($) | Retained cov. | Acc. |
 |---|---|---|---|---|---|
@@ -57,6 +57,7 @@ Kết luận của paper: chính sách **quên có chọn lọc** giúp duy trì
 > Đường đọc MCP của Second Brain cũng là một dạng truncation: `wiki_read` trả thân dài theo lát ≤30.000 ký tự kèm `next_offset`, và truy hồi có ngân sách 12.000 ký tự thân trang mỗi câu (trang đầu nguyên văn, trang sau chỉ còn thẻ). Xem thêm [[Context Bottleneck]].
 
 ## Liên quan
+- [[Compaction agent]]
 - [[Độ phức tạp xử lý ngữ cảnh dài (S-NIAH, OOLONG, OOLONG-Pairs)]]
 - [[LLM Agent and Tool Integration in LCLM]]
 - [[Long-Context Language Model Inference]]

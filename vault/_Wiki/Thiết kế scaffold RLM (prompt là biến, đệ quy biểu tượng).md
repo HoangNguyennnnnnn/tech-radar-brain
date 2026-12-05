@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-11-30_arxiv_251224601_Recursive_Language_Models
-updated: '2026-11-30'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 aliases:
@@ -40,20 +40,22 @@ Lượt đầu, model gốc chỉ thấy **metadata kích thước cố định*
 Thuật toán 2 cũng có hành động `Exec`, `Search`, `sub_LLM` và nén lịch sử khi vượt $K$, nhưng mắc ba lỗi:
 
 1. **Handle biểu tượng tới prompt.** RLM giữ $P$ là một **biến** trong REPL để model thao tác mà không chép chữ vào ngữ cảnh gốc. Thuật toán 2 đưa thẳng $P$ vào `hist` → thừa hưởng giới hạn cửa sổ của $\mathcal{M}$ và phải dựa vào heuristic như nén ngữ cảnh; có `Search` ra dữ liệu ngoài cũng vẫn bị chặn bởi kích thước đầu vào.
-2. **Output dựng trong biến.** Thuật toán 2 bắt $\mathcal{M}$ sinh câu trả lời trực tiếp qua `Finish` → đầu ra không dài hơn được cửa sổ ngữ cảnh. RLM ghép đầu ra từ các lời gọi con trong REPL (cần cho OOLONG-Pairs).
+2. **Output dựng trong biến.** Thuật toán 2 bắt $\mathcal{M}$ sinh câu trả lời trực tiếp qua `Finish` → đầu ra không dài hơn được cửa sổ ngữ cảnh. RLM ghép đầu ra từ các lời gọi con trong REPL (cần cho [[OOLONG]]-Pairs).
 3. **Đệ quy biểu tượng** — quan trọng nhất. Code chạy trong $\mathcal{E}$ phải **gọi được $\mathcal{M}$ trên các biến đổi của $P$ dựng bằng chương trình** (vd trong vòng lặp lớn tuỳ ý) và lưu kết quả trung gian dạng biểu tượng. Thuật toán 2 có `Exec` và `sub_LLM` tách rời nên chỉ uỷ thác được vài việc nói thành lời, không viết được chương trình ngắn lặp qua các lát của prompt để phát $\Omega(|P|)$ hay $\Omega(|P|^{2})$ tiến trình.
 
 Hiện thực: LLM có một **Python REPL**, mọi công cụ (kể cả lời gọi sub-LM/sub-RLM) là module; prompt ban đầu là biến; vòng lặp tới khi có câu trả lời cuối (từ biến trong REPL hoặc từ chính LLM); in từ REPL bị cắt bớt để khỏi tràn ngữ cảnh.
 
 ## Bài học vận hành (kết quả âm của paper)
 
-- Dùng **cùng một system prompt** cho mọi model là có vấn đề: prompt viết cho GPT-5 khiến Qwen3-Coder gọi đệ quy quá nhiều, phải thêm một câu chặn.
+- Dùng **cùng một system prompt** cho mọi model là có vấn đề: prompt viết cho [[GPT-5]] khiến [[Qwen3-Coder]] gọi đệ quy quá nhiều, phải thêm một câu chặn.
 - Model **thiếu năng lực code** (vd Qwen3-8B chưa huấn luyện) làm RLM kém.
 - Model "thinking" **thiếu token đầu ra** hay chạy cạn giữa chừng (Qwen3-235B-A22B: OOLONG chỉ từ ~30% lên ~38%).
 - Lời gọi con **tuần tự/chặn** làm RLM chậm; cần gọi bất đồng bộ.
 - Phân biệt "câu trả lời cuối" với "suy nghĩ" bằng thẻ `FINAL()`/`FINAL_VAR()` còn **mong manh** (model có lúc nộp luôn kế hoạch làm đáp án).
 
 ## Liên quan
+- [[LongCoT-mini]]
+- [[Python REPL in RLMs]]
 - [[Long-Context Language Model Inference]]
 - [[RepLiQA Benchmark và Cấu hình Thực nghiệm Hệ thống]]
 - [[LLM Agents & Frameworks]]

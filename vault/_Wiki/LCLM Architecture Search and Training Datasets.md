@@ -1,13 +1,17 @@
 ---
+type: concept
 source_count: 1
-sources: ["2026-07-23_260609659_LCLM-ContextCompression"]
+sources:
+- 2026-07-23_260609659_LCLM-ContextCompression
 status: draft
 tags:
 - type/concept
-type: concept
-updated: '2026-07-24'
-summary: "Tài liệu chi tiết về cấu hình phần cứng, tập dữ liệu tiền huấn luyện và quét siêu tham số cho các mô hình LCLM."
-aliases: ["LCLM Training Datasets", "Architecture Search and Training LCLM"]
+updated: '2026-12-06'
+summary: Tài liệu chi tiết về cấu hình phần cứng, tập dữ liệu tiền huấn luyện và quét
+  siêu tham số cho các mô hình LCLM.
+aliases:
+- LCLM Training Datasets
+- Architecture Search and Training LCLM
 ---
 
 # LCLM Architecture Search and Training Datasets
@@ -33,6 +37,7 @@ Các thí nghiệm tiền huấn luyện từ đầu được chạy trên $16$ 
 ---
 
 ## Liên quan
+- [[LoCoMo]]
 - [[Nghiên cứu Kiến trúc và Tối ưu hóa LCLM]]
 - [[Huấn luyện tiền liên tục (Continual Pre-training)]]
 - [[Huấn luyện và Quy trình Đào tạo LCLM]]

@@ -6,6 +6,7 @@ status: archived
 tags:
 - type/note
 updated: '2026-10-03'
+summary: "Bản phương pháp ERCF (Eye-ROI Context Fusion) chi tiết cho bài toán gaze estimation, kèm kế hoạch nghiên cứu và cải tiến."
 ---
 
 # ERCF Master Plan (Full Specification and Research Roadmap)

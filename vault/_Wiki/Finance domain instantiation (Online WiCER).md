@@ -10,7 +10,7 @@ summary: Ứng dụng thực nghiệm của khung Online WiCER trong miền tài
   biến động cổ phiếu S&P 500 từ dữ liệu tin tức.
 tags:
 - type/concept
-updated: '2026-10-03'
+updated: '2026-12-06'
 ---
 
 # Finance domain instantiation (Online WiCER)
@@ -35,7 +35,7 @@ Dữ liệu thử nghiệm thu thập $76,130$ bài báo tin tức tài chính t
 
 Tập dữ liệu được chia thành: tập huấn luyện chứa $45,672$ bài báo (khoảng $60\%$ cho đến tháng 12 năm 2025), tập kiểm định (validation) chứa $15,393$ bài báo (khoảng $20\%$ từ tháng 1 đến tháng 3 năm 2026), và tập kiểm tra chứa $15,020$ bài báo (sau ngày 18 tháng 3 năm 2026). 
 
-Đầu phân loại phi trạng thái (stateless classification head) đạt độ đo AUROC là $0.728$ trên $76\mathrm{K}$ bài báo với việc chia tách thời gian nghiêm ngặt, cùng điểm F1 là $0.212$. Các bài báo được dự đoán mang tính trọng yếu thể hiện mức độ biến động chuyển tiếp thực tế cao hơn $1.49\times$. Đầu hồi quy hối hận biên trạng thái sử dụng Ridge regression với hệ số $\alpha = 1,000$, đạt sai số bình phương trung bình kiểm định là $0.011$ và hệ số $R^2 = 0.21$. Đánh giá QA cuối cùng trên 173 cặp khớp nhau cho thấy mức hối hận tích lũy hội tụ về $-20.0$ với tốc độ $-0.12$ mỗi bước, đồng thời phản ánh hiện tượng nhiễu đánh giá LLM-as-judge đối với các dữ liệu sau huấn luyện ([[LLM-as-judge confound]]).
+Đầu phân loại phi trạng thái (stateless classification head) đạt độ đo AUROC là $0.728$ trên $76\mathrm{K}$ bài báo với việc chia tách thời gian nghiêm ngặt, cùng [[F1 Score|điểm F1]] là $0.212$. Các bài báo được dự đoán mang tính trọng yếu thể hiện mức độ biến động chuyển tiếp thực tế cao hơn $1.49\times$. Đầu hồi quy hối hận biên trạng thái sử dụng Ridge regression với hệ số $\alpha = 1,000$, đạt sai số bình phương trung bình kiểm định là $0.011$ và hệ số $R^2 = 0.21$. Đánh giá QA cuối cùng trên 173 cặp khớp nhau cho thấy mức hối hận tích lũy hội tụ về $-20.0$ với tốc độ $-0.12$ mỗi bước, đồng thời phản ánh hiện tượng nhiễu đánh giá LLM-as-judge đối với các dữ liệu sau huấn luyện ([[LLM-as-judge confound]]).
 
 ## Liên quan
 - [[Online WiCER]]

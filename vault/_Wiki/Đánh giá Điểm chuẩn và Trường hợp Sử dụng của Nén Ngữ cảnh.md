@@ -6,7 +6,7 @@ sources:
 status: draft
 tags:
 - type/concept
-updated: '2026-11-30'
+updated: '2026-12-06'
 summary: Kết quả kiểm tra các benchmark CoQA, GPQA và ứng dụng thực tế của kỹ thuật
   nén ngữ cảnh cho tác nhân và cơ sở tri thức.
 aliases:
@@ -18,6 +18,7 @@ aliases:
 Kết quả kiểm tra trên các benchmark CoQA, GPQA cùng các ứng dụng thực tế cho agent cá nhân hóa và [[Knowledge base|cơ sở tri thức]] doanh nghiệp.
 
 ## Liên quan
+- [[Compaction agent]]
 - [[Runtime Context Management (agent tìm kiếm dài hơi)]]
 - [[Ứng dụng Thực tế của Biên dịch Ngữ cảnh Tiềm ẩn]]
 - [[Đánh giá Thực nghiệm và Điều kiện Chính quy hóa LCC]]

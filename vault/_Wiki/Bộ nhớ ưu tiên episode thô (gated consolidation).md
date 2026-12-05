@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-11-30_arxiv_260512978_Useful_Memories_Become_Faulty_
-updated: '2026-11-30'
+updated: '2026-12-06'
 status: draft
 source_count: 1
 aliases:
@@ -31,7 +31,7 @@ Abstract đã khẳng định: agent giữ episode thô theo mặc định đạ
 
 ## Bằng chứng 2: baseline "chỉ episode" khó đánh bại
 
-Trên WebShop, ALFWorld, AppWorld, bộ nhớ **chỉ episode** (nối thêm các rollout quỹ đạo vào ngữ cảnh, không trừu tượng hoá chéo quỹ đạo) **cạnh tranh ngang** các consolidator kiểu bài học (ACE, AWM, Dynamic Cheatsheet). Ví dụ ALFWorld với GPT-5.4-Mini: không bộ nhớ **54**, toàn bộ log quỹ đạo **90**, 64 quỹ đạo **92**, trong khi ACE **79**, AWM **65**, DC **58**. Hệ quả phương pháp luận: **phương pháp bộ nhớ nào sống nhờ chưng cất thì phải được đem so với chính các rollout chưa chưng cất mà nó nén**.
+Trên WebShop, ALFWorld, AppWorld, bộ nhớ **chỉ episode** (nối thêm các rollout quỹ đạo vào ngữ cảnh, không trừu tượng hoá chéo quỹ đạo) **cạnh tranh ngang** các consolidator kiểu bài học (ACE, AWM, Dynamic Cheatsheet). Ví dụ ALFWorld với [[GPT-5]].4-Mini: không bộ nhớ **54**, toàn bộ log quỹ đạo **90**, 64 quỹ đạo **92**, trong khi ACE **79**, AWM **65**, DC **58**. Hệ quả phương pháp luận: **phương pháp bộ nhớ nào sống nhờ chưng cất thì phải được đem so với chính các rollout chưa chưng cất mà nó nén**.
 
 ## Bằng chứng 3: viết đè tại chỗ là thủ phạm chính
 
@@ -49,6 +49,7 @@ Thêm: prompt optimization (GEPA) chỉ gỡ lại một phần thiệt hại, v
 > - Điểm lệch: radar `_integrate_detail` cho LLM gộp tin mới vào bản chi tiết **đã gộp** mỗi đêm — đúng chế độ "viết đè, thấy kho cũ". Từ 2026-11-30 có cổng số liệu 0-LLM (bản gộp có số lạ hoặc làm rơi số cũ → nối thêm thay vì viết lại); đo lại lịch sử 60 đêm / 675 lần đổi: cổng chỉ chặn 1 lần. Hướng sau: cho trang chi tiết chỉ nối thêm, còn LLM viết lại trang tóm tắt từ tin thô.
 
 ## Liên quan
+- [[Agentic Memory and Consolidation Failure]]
 - [[Decoupling before aggregation (tách bằng chứng trước, gộp nhóm sau)]]
 - [[EvoMemBench]]
 - [[Phân loại tiến hoá bộ nhớ agent (phạm vi × nội dung)]]

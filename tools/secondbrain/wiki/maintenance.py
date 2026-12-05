@@ -191,12 +191,22 @@ def _number_readings(tok: str) -> set[float]:
     return out
 
 
+def _source_number_readings(text: str) -> set[float]:
+    """Mọi giá trị số đọc được ở phía NGUỒN — HỢP của bản dán-số (vá PDF `11, 656`) và bản gốc
+    (danh sách `1,251,983, 59,480` dán vào nhau thì mất 59,480); `{,}` của LaTeX = ','. Tập nguồn
+    chỉ RỘNG thêm → chỉ bớt báo oan (2026-12-06: `98{,}844`, `59,480` bị báo 'không có trong
+    nguồn' dù nguồn có)."""
+    text = text.replace("{,}", ",")
+    vals: set[float] = set()
+    for t in {*_ANY_NUM_RE.findall(_NUM_GLUE_RE.sub(r"\1", text)), *_ANY_NUM_RE.findall(text)}:
+        vals |= _number_readings(t)
+    return vals
+
+
 def numbers_missing_from(body: str, reference: str) -> list[str]:
     """Số ĐO trên `body` (như `measurement_numbers`) mà `reference` KHÔNG chứa — so theo GIÁ TRỊ,
     mọi cách đọc ',' '.', dán số PDF chèn cách (0 LLM). Rỗng = mọi số của body đều có gốc."""
-    ref: set[float] = set()
-    for t in _ANY_NUM_RE.findall(_NUM_GLUE_RE.sub(r"\1", reference)):
-        ref |= _number_readings(t)
+    ref = _source_number_readings(reference)
     return [t for t in measurement_numbers(body) if not (_number_readings(t) & ref)]
 
 
@@ -228,10 +238,7 @@ def _unsupported_numbers(
                 text = ""
             # Bên NGUỒN lấy MỌI số (kể cả 1 chữ số): `facts._metric_nums` cố tình bỏ số 1 chữ số
             # cho việc khác, dùng ở đây thì '4×' trên trang không bao giờ khớp nổi '4x' trong nguồn.
-            vals: set[float] = set()
-            for t in _ANY_NUM_RE.findall(_NUM_GLUE_RE.sub(r"\1", text)):
-                vals |= _number_readings(t)
-            cache[slug] = vals
+            cache[slug] = _source_number_readings(text)
         src |= cache[slug]
     if not src:
         return []                    # không nguồn nào đọc được → rule `weak_support` lo, đừng đoán
@@ -406,7 +413,9 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
             from ..wikilink import _mask_regions
 
             seen: set[str] = set()
-            text = _mask_regions(p.body).lower()
+            # Dòng BẢNG cũng che: autolink không nối trong bảng (`_autolink_body` bỏ dòng '|') →
+            # đòi link ở đó là cờ không bao giờ tự hết (2026-12-06: 55 cờ, gần hết ở trang bảng).
+            text = _mask_regions(re.sub(r"(?m)^\s*\|.*$", "", p.body)).lower()
             found = (_leftmost_longest(text, xref_auto) if xref_auto is not None
                      else [m.group(0) for m in xref_re.finditer(text)])
             for surf in found:
@@ -448,8 +457,10 @@ def _concept_shape(pages: list[Note]) -> tuple[list[str], list[str]]:
     from .text import MIN_PAGE_WORDS, concept_core, prose_word_count
 
     know = [p for p in pages if _is_active(p) and str(p.meta.get("type")) in ("concept", "entity")
-            and not any(str(t) == "type/radar" or str(t).startswith("project/")
-                        for t in (p.meta.get("tags") or []))]
+            and not any(str(t) in ("type/radar", "type/source-tables")
+                        or str(t).startswith("project/") for t in (p.meta.get("tags") or []))]
+    # type/source-tables: trang bảng nguyên văn tách (2),(3) vì >20k là CỐ Ý, không phải trùng khái
+    # niệm; thân là bảng nên 'mỏng văn xuôi' là đúng bản chất.
     by_core: dict[str, list[Note]] = {}
     for p in know:
         by_core.setdefault(concept_core(p.title), []).append(p)
@@ -494,8 +505,11 @@ def _duplicated_passages(pages: list[Note], min_shared: int = 3) -> list[str]:
     """
     from .text import sentence_owners
 
+    # Trang bảng nguyên văn (type/source-tables): chú thích bảng chép từ nguồn lặp ở các phần
+    # (1)/(2)/(3) của CÙNG paper là bản chất dữ liệu, không phải chép trùng ý.
     owners = sentence_owners({p.title: p.body for p in pages
-                              if _is_active(p) and str(p.meta.get("type")) not in _NAV_TYPES})
+                              if _is_active(p) and str(p.meta.get("type")) not in _NAV_TYPES
+                              and "type/source-tables" not in (p.meta.get("tags") or [])})
     pair: Counter = Counter()
     for ts in owners.values():
         if 2 <= len(ts) <= 5:

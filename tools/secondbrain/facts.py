@@ -63,9 +63,19 @@ def _parse_facts_json(raw: str) -> list[dict[str, str]]:
         i, j = s.find("["), s.rfind("]")
         if i >= 0 and j > i:
             s = s[i : j + 1]
+    # LaTeX trong JSON: LLM hay viết `\text`, `\frac`, `\{` KHÔNG nhân đôi '\' → (a) `\t`/`\f`/`\b`
+    # hợp lệ nhưng thành ký tự điều khiển (hỏng công thức âm thầm), (b) `\{`, `\;` sai cú pháp → cả
+    # đoạn rơi xuống chế độ đọc-từng-dòng ra fact rác '"fact": "…' (A-MEM 2026-12-05: 2 đoạn chỉ
+    # còn 1 fact). Lệnh LaTeX ≥2 chữ cái luôn nhân đôi; '\' lẻ còn lại chỉ sửa khi parse lỗi.
+    s = re.sub(r"(?<!\\)((?:\\\\)*)\\(?=[A-Za-z]{2})", r"\1\\\\", s)
     try:
         data = json.loads(s)
     except json.JSONDecodeError:
+        try:
+            data = json.loads(re.sub(r'(?<!\\)((?:\\\\)*)\\(?![\\"/bfnrtu])', r"\1\\\\", s))
+        except json.JSONDecodeError:
+            data = None
+    if data is None:
         out = []
         for ln in (raw or "").splitlines():
             t = ln.strip().lstrip("-*• ").strip()
@@ -94,7 +104,7 @@ def _parse_facts_json(raw: str) -> list[dict[str, str]]:
 
 def extract_facts_from_chunk(
     chunk: str, source_ref: str, source_title: str = ""
-) -> list[dict[str, Any]]:
+) -> list[dict[str, Any]] | None:
     """Phase 1a: LLM trích fact từ 1 chunk (task=cheap) — diễn giải tiếng Việt.
 
     ``source_title`` neo CHỦ ĐỀ để LỌC ví dụ minh hoạ: paper hay dùng sự kiện lịch sử/nhân vật/
@@ -112,14 +122,17 @@ def extract_facts_from_chunk(
         "câu hỏi mẫu, dữ liệu demo (vd sự kiện lịch sử, nhân vật, trận đánh, thành phố dùng LÀM "
         "VÍ DỤ cho phương pháp/benchmark). Nếu một 'fact' chỉ minh hoạ CÁCH phương pháp hoạt "
         "động (không phải tri thức của tài liệu) → ĐỪNG trích.\n"
-        "Trả về CHỈ JSON array:\n"
+        "BẢNG kết quả (dòng bắt đầu bằng '|'): MỖI hàng có số → 1 fact nêu đủ tên hàng + tên cột "
+        "+ giá trị (vd 'Mem0 trên LOCOMO Multi-Hop: F1 28.64, J 51.15'). KHÔNG gộp cả bảng thành "
+        "1 câu chung chung.\n"
+        "Trả về CHỈ JSON array (trong chuỗi JSON nhân đôi '\\' của LaTeX: \"$\\\\frac{a}{b}$\"):\n"
         '[{"entity":"...","fact":"...","category":"metric|method|claim|result"}]\n\n'
         f"# Đoạn nguồn\n{chunk}\n"
     )
     try:
         raw = llm.complete(prompt, task="cheap")
-    except Exception:  # noqa: BLE001
-        return []
+    except Exception:  # noqa: BLE001 — báo LỖI (None) khác với 'đoạn không có fact' ([])
+        return None
     return [{**f, "source_ref": source_ref} for f in _parse_facts_json(raw)]
 
 
@@ -129,10 +142,14 @@ def extract_facts(
     source_id: str = "src",
     source_title: str = "",
     max_chunks: int | None = None,
+    failed: list[int] | None = None,
 ) -> list[dict[str, Any]]:
     """Phase 1: chunk → extract toàn bộ. Dedup gần đúng; không trần số fact.
 
     ``source_title`` truyền xuống mỗi chunk → LỌC ví dụ minh hoạ off-topic (xem hàm chunk ở trên).
+    Đoạn LỖI (LLM hỏng/hết quota) hoặc ra 0 fact → thử lại 1 lần; vẫn lỗi → ghi số đoạn vào
+    ``failed`` để caller BÁO + không neo hash. Trước đây đoạn lỗi = [] im lặng: Mem0 mất 3/8 đoạn,
+    A-MEM 4/10 đoạn (2026-12-05) mà độ phủ vẫn trông 67–82% (đo trên fact CÒN LẠI).
     """
     chunks = chunk_text(body, max_chunks=max_chunks)
     if not chunks:
@@ -141,7 +158,12 @@ def extract_facts(
     seen: set[str] = set()
     for i, ch in enumerate(chunks):
         ref = f"{source_id}#chunk_{i}"
-        for f in extract_facts_from_chunk(ch, ref, source_title):
+        got = extract_facts_from_chunk(ch, ref, source_title)
+        if not got:
+            got = extract_facts_from_chunk(ch, ref, source_title) or got
+        if got is None and failed is not None:
+            failed.append(i)
+        for f in got or []:
             key = re.sub(r"\s+", " ", f["fact"].lower())[:160]
             if key in seen:
                 continue
@@ -341,8 +363,20 @@ def _metric_nums(text: str) -> set[str]:
     """Số kiểu 'metric/benchmark' (thứ HAY bị rụng khi tóm tắt): thập phân HOẶC ≥2 chữ số.
 
     Bỏ số 1 chữ số (nhiễu: 'bước 1', '3 tầng'); giữ '1.72', '91', '256' — đúng loại eval/FID.
+    Dấu nghìn về một dạng: '16,900' ≡ '16 900' ≡ '16900' (fact LLM viết kiểu Việt '16 900' còn
+    trang/nguồn viết '16,900' → trước đây báo mất oan). Chỉ nối khoảng trắng khi nhóm trái 1–2
+    chữ số, để danh sách '128 256 512' không bị nối thành một số.
     """
-    return {m for m in _METRIC_NUM.findall(text) if "." in m or "," in m or len(m) >= 2}
+    text = text.replace("{,}", ",")                       # LaTeX '98{,}844' = 98,844
+    text = re.sub(r"(?<![\d.,])(\d{1,2})[   ](\d{3})(?![\d.,])", r"\1\2", text)
+    text = re.sub(r"(\d)[  ](\d{3})(?!\d)", r"\1\2", text)
+    out = set()
+    for m in _METRIC_NUM.findall(text):
+        if re.fullmatch(r"\d{1,3},\d{3}", m):
+            m = m.replace(",", "")                          # '16,900' = mười sáu nghìn
+        if "." in m or "," in m or len(m) >= 2:
+            out.add(m)
+    return out
 
 
 def coverage(
@@ -355,15 +389,20 @@ def coverage(
       · fact thuần chữ mà <``min_word_overlap`` từ-có-nghĩa của nó xuất hiện trong pages.
     Thiên GIỮ (ít báo oan): chỉ chốt MISSING khi bằng chứng rõ. Trả (số_covered, list_missing).
     """
+    from .wiki.consolidation import _math_covered, _math_set
+
     ptext = re.sub(r"\s+", " ", (pages_text or "")).lower()
     pnums = _metric_nums(pages_text or "")
-    pmath = set(_FORMULA.findall(pages_text or ""))
+    # Công thức so SAU CHUẨN HOÁ + khớp chứa-nhau (cùng hàm với source_coverage): so chuỗi LaTeX
+    # y nguyên thì `$e_{q}=f_{\text{enc}}(q)$` ≠ `\[ e_{q} = f_{\text{enc}}(q) \]` → báo mất oan.
+    pmath = _math_set(pages_text or "")
     missing: list[dict[str, Any]] = []
     for f in facts:
         ft = str(f.get("fact", ""))
         if not ft.strip():
             continue
-        if (_metric_nums(ft) - pnums) or (set(_FORMULA.findall(ft)) - pmath):
+        fmath = _math_set(ft)
+        if (_metric_nums(ft) - pnums) or _math_covered(fmath, pmath) < len(fmath):
             missing.append(f)                              # số/công thức mới KHÔNG có trong trang
             continue
         words = {w for w in re.findall(r"\w+", ft.lower()) if len(w) >= 4}

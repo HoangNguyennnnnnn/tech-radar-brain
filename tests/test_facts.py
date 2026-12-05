@@ -274,3 +274,91 @@ def test_write_pages_retargets_links_to_page_merged_under_other_title(tmp_path: 
     assert "[[Hippocampus (HippoRAG)|HR]]" in body
     assert "[[Hippocampus (HippoRAG)#Kết quả|HippoRAG]]" in body
     assert wiki.lint(tmp_path).broken_links == []
+
+
+def test_parse_facts_json_survives_raw_latex_backslashes():
+    # LLM viết LaTeX KHÔNG nhân đôi '\' trong JSON: `\text` (= tab + 'ext' nếu để json hiểu) và
+    # `\{` (sai cú pháp → cả đoạn rơi về chế độ từng-dòng ra fact rác '"fact": "…').
+    raw = (r'[{"entity":"A","fact":"Mã hoá $e_q=f_{\text{enc}}(q)$ và $M=\{m_1\}$",'
+           r'"category":"method"}]')
+    got = facts._parse_facts_json(raw)
+    assert len(got) == 1 and got[0]["entity"] == "A"
+    assert r"f_{\text{enc}}" in got[0]["fact"] and r"\{m_1\}" in got[0]["fact"]
+    ok = facts._parse_facts_json(r'[{"entity":"B","fact":"$\\frac{a}{b}$ đúng chuẩn"}]')
+    assert ok[0]["fact"].startswith(r"$\frac{a}{b}$")              # JSON chuẩn không bị đụng
+
+
+def test_extract_facts_retries_and_reports_failed_chunks(monkeypatch):
+    # Đoạn lỗi từng bị nuốt thành [] im lặng (Mem0 mất 3/8 đoạn). Nay: thử lại 1 lần, vẫn lỗi →
+    # ghi vào `failed` để caller báo + không neo hash.
+    calls: dict[int, int] = {}
+
+    def fake(chunk, ref, title=""):
+        i = int(ref.rsplit("_", 1)[1])
+        calls[i] = calls.get(i, 0) + 1
+        if i == 0 and calls[i] == 1:
+            return None                                   # lỗi tạm → lần 2 ổn
+        if i == 1:
+            return None                                   # lỗi hẳn
+        return [{"entity": "", "fact": f"Fact đoạn {i}", "category": "claim", "source_ref": ref}]
+
+    monkeypatch.setattr(facts, "extract_facts_from_chunk", fake)
+    failed: list[int] = []
+    out = facts.extract_facts("A. " * 6000, failed=failed)
+    assert failed == [1] and calls[0] == 2 and calls[1] == 2
+    assert "Fact đoạn 0" in {f["fact"] for f in out}
+
+
+def test_coverage_normalizes_thousands_and_display_math():
+    # Cùng số / cùng công thức, khác cách viết → không được tính là MẤT.
+    fs = [{"fact": "Mỗi thao tác tốn 16 900 token so với baseline."},
+          {"fact": r"Truy vấn mã hoá $e_{q}=f_{\text{enc}}(q)$ rồi so cosine."}]
+    page = ("Baseline tốn 16,900 token mỗi thao tác. Truy vấn được mã hoá rồi so cosine:\n"
+            + r"\[ e_q = f_{\text{enc}}(q) \]")
+    assert facts.coverage(fs, page)[0] == 2
+    assert facts.coverage(fs, "chẳng có gì")[0] == 0
+    assert facts._metric_nums("chunk 128 256 512") == {"128", "256", "512"}   # không nối danh sách
+
+
+def test_attach_source_tables_copies_uncovered_tables_once(tmp_path: Path):
+    # Bảng nhiều hàng: trích bằng CHƯƠNG TRÌNH (0 LLM) sang trang bảng, không để LLM nén mất số.
+    from secondbrain.wiki.consolidation import TABLES_SUFFIX, attach_source_tables
+
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    table = "| Method | F1 |\n|---|---|\n| Mem0 | 38.72 |\n| Zep | 49.56 |"
+    covered = "| Method | J |\n|---|---|\n| Mem0 | 66.88 |\n| RAG | 61.10 |"
+    (inbox / "p.md").write_text(f"---\ncreated: x\n---\nText.\n\nTable 1: Kết quả LOCOMO.\n\n"
+                                f"{table}\n\nMore.\n\n{covered}\n", encoding="utf-8")
+    wiki.write_page(tmp_path, "Mem0", "Mem0 đạt J 66.88 còn RAG 61.10.", sources=["p"])
+    res = attach_source_tables(tmp_path, "Mem0", "p")
+    page = tmp_path / "_Wiki" / f"Mem0{TABLES_SUFFIX}.md"
+    body = page.read_text(encoding="utf-8")
+    assert res == {"pages": [f"Mem0{TABLES_SUFFIX}"], "tables": 1}
+    assert "| Zep | 49.56 |" in body and "Table 1: Kết quả LOCOMO." in body
+    assert "66.88" not in body                                  # bảng đã có trên trang → bỏ
+    assert "type/source-tables" in body and "aliases: []" in body   # lint khái niệm miễn
+    anchor = (tmp_path / "_Wiki" / "Mem0.md").read_text(encoding="utf-8")
+    assert f"[[Mem0{TABLES_SUFFIX}]]" in anchor
+    attach_source_tables(tmp_path, "Mem0", "p")                 # chạy lại: không nhân đôi
+    assert page.read_text(encoding="utf-8").count("| Zep | 49.56 |") == 1
+
+
+def test_attach_source_tables_never_overwrites_another_papers_table_page(tmp_path: Path):
+    # 2026-12-06: UniNav + SV-WAM cùng trang chính 'World-Action Models' → bảng SV-WAM đè bảng
+    # UniNav. Tên theo trang chính đã thuộc nguồn KHÁC → dùng tên ngắn của paper (H1 trước ':').
+    from secondbrain.wiki.consolidation import TABLES_SUFFIX, attach_source_tables
+
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    for slug, name, num in [("a", "SV-WAM: Surround", "11.25"), ("b", "UniNav: Unified", "22.75")]:
+        (inbox / f"{slug}.md").write_text(
+            f"---\ncreated: x\n---\n# {name}\n\nText.\n\n| M | S |\n|---|---|\n| X | {num} |\n"
+            f"| Y | 3{num} |\n", encoding="utf-8")
+    wiki.write_page(tmp_path, "World-Action Models", "Mô hình thế giới.", sources=["a", "b"])
+    attach_source_tables(tmp_path, "World-Action Models", "a")
+    res = attach_source_tables(tmp_path, "World-Action Models", "b")
+    wd = tmp_path / "_Wiki"
+    assert "11.25" in (wd / f"World-Action Models{TABLES_SUFFIX}.md").read_text(encoding="utf-8")
+    assert res["pages"] == [f"UniNav{TABLES_SUFFIX}"]
+    assert "22.75" in (wd / f"UniNav{TABLES_SUFFIX}.md").read_text(encoding="utf-8")

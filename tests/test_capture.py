@@ -504,3 +504,48 @@ def test_bot_blocked_without_open_copy_explains(tmp_path: Path):
     with patch("secondbrain.capture._fetch_url", side_effect=fake), \
             pytest.raises(ValueError, match="không có bản mở"):
         capture_from_url("https://dl.acm.org/doi/10.1145/1.2", tmp_path, save=False)
+
+
+def test_html_tables_become_markdown_keeping_rows_and_columns():
+    # Bảng bóc phẳng = chuỗi số không nhãn → LLM bỏ gần hết (Mem0 22%, A-MEM 7% số đo vào fact).
+    # Giữ hàng/cột: colspan lặp ô, rowspan mang ô xuống; bảng lồng trong ô → chữ; LaTeXML dùng
+    # <table class="ltx_equation"> căn CÔNG THỨC → 1 dòng chữ, không phải bảng.
+    from secondbrain.capture import _strip_html
+
+    html = (
+        "<p>Intro</p><table><tr><th>Method</th><th colspan=2>Latency</th></tr>"
+        "<tr><td rowspan=2>RAG</td><td>0.281</td><td>0.823</td></tr>"
+        "<tr><td>0.251</td><td>0.710</td></tr>"
+        "<tr><td><table><tr><td>chunk</td></tr><tr><td>size</td></tr></table></td>"
+        "<td>1</td><td>2</td></tr></table>"
+        '<table class="ltx_equation ltx_eqn_table"><tr><td>$m_i=x$</td><td>(1)</td></tr></table>'
+    )
+    text = _strip_html(html)[1]
+    assert "| Method | Latency | Latency |" in text
+    assert "| RAG | 0.281 | 0.823 |" in text and "| RAG | 0.251 | 0.710 |" in text
+    assert "| chunk / size | 1 | 2 |" in text
+    assert "$m_i=x$ (1)" in text and "| $m_i=x$" not in text
+
+
+def test_upgrade_refresh_recaptures_only_when_more_table_rows(tmp_path: Path):
+    # Note paper đã toàn văn nhưng bảng bị dẹt (trước 2026-12-05) → refresh chỉ ghi khi bản mới giữ
+    # NHIỀU dòng bảng hơn; bản cũ vào .trash/*.pre-tables.md; không thêm được gì → giữ nguyên.
+    from secondbrain.capture import CaptureResult, upgrade_abstract_only
+
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    head = ("---\ncreated: 2026-07-01\nsource: https://arxiv.org/abs/2504.19413\n"
+            "fulltext: true\n---\n")
+    flat = inbox / "mem0.md"
+    flat.write_text(head + "# Mem0\n\nRAG 1 128 0.281 0.823\n" + "x" * 30000, encoding="utf-8")
+    fresh = CaptureResult("Mem0", head.replace("2026-07-01", "2026-12-05")
+                          + "# Mem0\n\n| RAG | 1 | 128 | 0.281 |\n|---|---|---|---|\n",
+                          "https://arxiv.org/abs/2504.19413", None)
+    with patch("secondbrain.capture._capture_new", return_value=fresh):
+        assert upgrade_abstract_only(tmp_path, apply=True) == []          # mặc định: không đụng
+        rows = upgrade_abstract_only(tmp_path, apply=True, refresh=True)
+        assert [r["action"] for r in rows] == ["upgraded"]
+        assert upgrade_abstract_only(tmp_path, refresh=True)[0]["action"] == "unchanged"
+    text = flat.read_text(encoding="utf-8")
+    assert "| RAG | 1 | 128 | 0.281 |" in text and "created: 2026-07-01" in text
+    assert "RAG 1 128" in (tmp_path / ".trash" / "mem0.pre-tables.md").read_text(encoding="utf-8")

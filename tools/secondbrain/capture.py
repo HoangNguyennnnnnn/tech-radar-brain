@@ -112,12 +112,87 @@ class _TextExtractor(HTMLParser):
         parts = self._main if len("".join(self._main)) > 200 else self._all
         raw = " ".join(parts)
         raw = re.sub(r"[ \t]+", " ", raw)
+        raw = re.sub(r"\n[ \t]+", "\n", raw)             # dòng bảng markdown phải sát lề
         raw = re.sub(r"\n{3,}", "\n\n", raw)
         return raw.strip()
 
 
+_TABLE = re.compile(r"<table\b([^>]*)>((?:(?!<table\b).)*?)</table>", re.S | re.I)
+_ROW = re.compile(r"<tr\b[^>]*>(.*?)</tr>", re.S | re.I)
+_CELL = re.compile(r"<t([dh])\b([^>]*)>(.*?)</t[dh]>", re.S | re.I)
+
+
+def _span(attrs: str, name: str) -> int:
+    m = re.search(rf'{name}\s*=\s*["\']?(\d+)', attrs, re.I)
+    return max(1, min(int(m.group(1)), 50)) if m else 1
+
+
+def _table_md(inner: str) -> str:
+    """1 bảng HTML → bảng markdown, GIỮ hàng/cột (colspan lặp ô, rowspan mang ô xuống hàng dưới).
+
+    Bóc tag phẳng làm bảng thành chuỗi số không nhãn ('p50 p95 p50 p95 / 512 0.247 0.746…') →
+    LLM trích fact bỏ gần hết: Mem0 chỉ 22%, A-MEM 7% số đo của nguồn vào được fact (2026-12-05).
+    Bảng nhiều hàng phải giữ CẤU TRÚC để trích bằng chương trình (WASP 2026)."""
+    from html import unescape
+
+    rows: list[list[str]] = []
+    carry: dict[int, tuple[int, str]] = {}            # cột → (số hàng còn mang, chữ)
+    for rm in _ROW.finditer(inner):
+        row: list[str] = []
+        cells = iter(_CELL.finditer(rm.group(1)))
+        col = 0
+        while True:
+            if col in carry:
+                left, txt = carry[col]
+                row.append(txt)
+                carry = {**carry, col: (left - 1, txt)} if left > 1 else {
+                    k: v for k, v in carry.items() if k != col}
+                col += 1
+                continue
+            c = next(cells, None)
+            if c is None:
+                break
+            txt = " ".join(unescape(re.sub(r"<[^>]+>", " ", c.group(3))).split())
+            txt = txt.replace("|", "\\|")
+            for _ in range(_span(c.group(2), "colspan")):
+                if (rs := _span(c.group(2), "rowspan")) > 1:
+                    carry[col] = (rs - 1, txt)
+                row.append(txt)
+                col += 1
+        if any(row):
+            rows.append(row)
+    if not rows:
+        return ""
+    width = max(len(r) for r in rows)
+    rows = [r + [""] * (width - len(r)) for r in rows]
+    lines = ["| " + " | ".join(r) + " |" for r in rows]
+    lines.insert(1, "|" + "---|" * width)
+    return "\n" + "\n".join(lines) + "\n"
+
+
+def _tables_to_md(html: str) -> str:
+    """Thay mọi `<table>` (trong cùng trước) bằng bảng markdown; giữ nguyên phần còn lại."""
+    def repl(m: re.Match) -> str:
+        attrs, inner = m.group(1), m.group(2)
+        if "ltx_eq" in attrs:                     # LaTeXML căn CÔNG THỨC bằng <table> → 1 dòng chữ
+            return "<p></p><p>" + " ".join(re.sub(r"<[^>]+>", " ", inner).split()) + "</p>"
+        before = m.string[:m.start()].lower()
+        if before.count("<table") > before.count("</table"):   # bảng LỒNG trong ô → chữ phẳng
+            return " / ".join(" ".join(re.sub(r"<[^>]+>", " ", c.group(3)).split())
+                              for c in _CELL.finditer(inner))
+        return f"<p></p><p>{_table_md(inner)}</p>"
+
+    for _ in range(3):                                  # bảng lồng: thay lớp trong trước
+        new = _TABLE.sub(repl, html)
+        if new == html:
+            break
+        html = new
+    return html
+
+
 def _strip_html(html: str) -> tuple[str, str]:
-    """Trả về (title, plain_text) từ HTML."""
+    """Trả về (title, plain_text) từ HTML. Bảng → bảng markdown (không dẹt thành chuỗi số)."""
+    html = _tables_to_md(html)
     parser = _TextExtractor()
     try:
         parser.feed(html)
@@ -575,7 +650,9 @@ def _existing(dup: Path, vault: Path, old: str, url: str) -> CaptureResult:
                          dup.relative_to(vault).as_posix(), duplicate=True)
 
 
-def _upgrade_in_place(dup: Path, vault: Path, fresh: CaptureResult) -> CaptureResult | None:
+def _upgrade_in_place(
+    dup: Path, vault: Path, fresh: CaptureResult, tag: str = "abstract-only",
+) -> CaptureResult | None:
     """Bản mới CÓ toàn văn → ghi đè note cũ TẠI CHỖ (giữ tên file → mọi trích nguồn trong wiki
     vẫn đúng; giữ `created:` cũ = ngày nguồn vào vault). Bản mới vẫn thiếu → None, giữ note cũ.
     Note thô là dữ liệu của người dùng → bản cũ chép vào `.trash/` (thùng rác Obsidian, vault_io bỏ
@@ -588,7 +665,7 @@ def _upgrade_in_place(dup: Path, vault: Path, fresh: CaptureResult) -> CaptureRe
         content = re.sub(r"(?m)^created:.*$", lambda _: c.group(0), content, count=1)
     trash = Path(vault) / ".trash"
     trash.mkdir(exist_ok=True)
-    (trash / f"{dup.stem}.abstract-only{dup.suffix}").write_text(old, encoding="utf-8")
+    (trash / f"{dup.stem}.{tag}{dup.suffix}").write_text(old, encoding="utf-8")
     dup.write_text(content, encoding="utf-8")
     return CaptureResult(fresh.title, content, fresh.source, dup.relative_to(vault).as_posix(),
                          upgraded=True)
@@ -667,15 +744,22 @@ def capture_from_url(
 
 
 def upgrade_abstract_only(
-    vault: Path, *, apply: bool = False, limit: int = 0,
+    vault: Path, *, apply: bool = False, limit: int = 0, refresh: bool = False,
 ) -> list[dict]:
     """Quét 00_Inbox: note thô CHỈ có tóm tắt (`_abstract_only`) → thử lấy lại TOÀN VĂN (arXiv /
     publisher / bản mở). DRY-RUN mặc định; `apply=True` ghi đè TẠI CHỖ (giữ tên file + `created`).
     Paper trả phí thật vẫn `fulltext: false` → chạy lại định kỳ (bản arXiv hay xuất hiện sau).
     BỎ QUA tin RSS của crawler (`type/rss-capture`): chỉ-tóm-tắt là CỐ Ý (radar gom tin từ abstract)
     và radar-vault có ~19.600 tin như vậy — quét hết = 19.600 lượt tải. Cần toàn văn 1 paper radar
-    → `capture_from_url` paper đó (chống trùng sẽ nâng cấp note tại chỗ)."""
+    → `capture_from_url` paper đó (chống trùng sẽ nâng cấp note tại chỗ).
+
+    ``refresh=True``: xét cả note paper ĐÃ toàn văn (arXiv / type/paper) — capture lại, chỉ ghi khi
+    bản mới giữ NHIỀU dòng bảng hơn (note trước 2026-12-05 bị dẹt bảng thành chuỗi số). Bản cũ →
+    `.trash/*.pre-tables.md`."""
     from .vault_io import inbox_files
+
+    def table_rows(text: str) -> int:
+        return sum(1 for ln in text.splitlines() if ln.startswith("|"))
 
     rows: list[dict] = []
     for f in inbox_files(Path(vault)):
@@ -683,7 +767,11 @@ def upgrade_abstract_only(
         src = _SOURCE_LINE.search(note[:1500])
         if "type/rss-capture" in note[:1500]:
             continue
-        if not (src and src.group(1).startswith("http") and _abstract_only(note)):
+        if not (src and src.group(1).startswith("http")):
+            continue
+        thin = _abstract_only(note)
+        paper = bool(_ARXIV_RE.search(src.group(1)) or "type/paper" in note[:1500])
+        if not (thin or (refresh and paper and "fulltext: true" in note[:1500])):
             continue
         if limit and len(rows) >= limit:
             break
@@ -695,8 +783,10 @@ def upgrade_abstract_only(
             continue
         if "fulltext: true" not in fresh.content:
             rows.append({**row, "action": "still_abstract"})
+        elif not thin and table_rows(fresh.content) <= table_rows(note):
+            rows.append({**row, "action": "unchanged"})          # refresh không thêm được gì
         elif apply:
-            _upgrade_in_place(f, Path(vault), fresh)
+            _upgrade_in_place(f, Path(vault), fresh, "abstract-only" if thin else "pre-tables")
             rows.append({**row, "action": "upgraded", "chars": (len(note), len(fresh.content))})
         else:
             rows.append({**row, "action": "would_upgrade",

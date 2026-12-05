@@ -429,11 +429,12 @@ def ingest(
     # Phase 1: extract facts (chunk). Mặc định luôn 2-phase (không ngưỡng độ dài).
     use_2p = True if two_phase is None else two_phase
     extracted: list[dict] = []
+    failed: list[int] = []
     if use_2p:
         try:
             extracted = facts_mod.extract_facts(
                 src.body, source_id=_ledger_key(vault, src.path),
-                source_title=src.title.replace("_", " "),
+                source_title=src.title.replace("_", " "), failed=failed,
             )
             if extracted:
                 facts_mod.save_source_facts(Path(vault), pin_key, extracted)
@@ -462,7 +463,9 @@ def ingest(
 
     src_link = src.title                     # slug trơn: wiki chỉ link wiki
     written = _write_pages_evolving(vault, pages, src_link, replace=force)
-    mark_source_ingested(vault, src.path, h)  # frontmatter + ledger → MCP/web/CLI đồng bộ
+    gaps = _close_loss_gaps(vault, written[0]["title"], src.title, failed)
+    if not failed:   # đoạn trích lỗi → KHÔNG neo: lint còn thấy, lần nạp sau làm lại đủ
+        mark_source_ingested(vault, src.path, h)  # frontmatter + ledger → MCP/web/CLI đồng bộ
     # Coverage guard (0-LLM, anti-loss): fact (số/công thức/nội dung) KHÔNG vào được trang → PIN
     # để lần recompile sau bù vào → tự lành, KHÔNG mất thông tin âm thầm. Bổ trợ WiCER (probe 1
     # fact/vòng) bằng QUÉT TOÀN BỘ fact list.
@@ -481,18 +484,50 @@ def ingest(
         detail += f" · ⚠️ {cov['missing']} fact chưa phủ → đã pin (recompile để bù)"
     if vinfo:
         detail += f" · verify {vinfo['iters']} vòng, pin {len(vinfo['pinned'])} fact"
+    detail += _gap_detail(gaps)
     log_event(vault, "ingest", src.title, detail)
     main = written[0]
     out = {
         "action": main["action"], "page": main["page"], "title": main["title"],
         "source": src.title, "pages": written,
-        "two_phase": bool(extracted), "n_facts": len(extracted),
+        "two_phase": bool(extracted), "n_facts": len(extracted), **gaps,
     }
     if cov:
         out["coverage"] = cov
     if vinfo:
         out["verify"] = vinfo
     return out
+
+
+def _close_loss_gaps(vault: str | Path, anchor: str, src_title: str, failed: list[int]) -> dict:
+    """Sau khi ghi trang (ingest/recompile), 0 LLM: (1) bảng nguồn chưa có số trên trang → chép
+    nguyên văn sang trang bảng, (2) đo độ phủ trên SỐ LIỆU CỦA NGUỒN THÔ (không phải trên fact đã
+    trích — fact có thể đã rơi 78–93% số liệu mà độ phủ-fact vẫn báo 67–82%), (3) báo đoạn lỗi."""
+    from .consolidation import attach_source_tables, source_coverage
+
+    out: dict = {}
+    try:
+        if tables := attach_source_tables(vault, anchor, src_title):
+            out["tables"] = tables
+    except Exception as e:  # noqa: BLE001 — bước bù, không được làm hỏng ingest
+        out["tables_error"] = str(e)[:200]
+    sc = source_coverage(vault, src_title)
+    if isinstance(sc.get("numbers"), (list, tuple)) and sc["numbers"][1]:
+        out["source_numbers"] = list(sc["numbers"])
+    if failed:
+        out["failed_chunks"] = failed
+    return out
+
+
+def _gap_detail(gaps: dict) -> str:
+    s = ""
+    if n := gaps.get("source_numbers"):
+        s += f" · số liệu nguồn {n[0]}/{n[1]} ({n[0] / n[1]:.0%})"
+    if t := gaps.get("tables"):
+        s += f" · {t['tables']} bảng nguyên văn → " + ", ".join(f"[[{p}]]" for p in t["pages"])
+    if f := gaps.get("failed_chunks"):
+        s += f" · ⚠️ {len(f)} đoạn trích LỖI {f} — chưa neo hash, chạy lại để bù"
+    return s
 
 
 def _pages_text_citing(vault: str | Path, src_title: str) -> str:
@@ -534,10 +569,12 @@ def recompile(
     if from_cache and not re_extract:
         extracted = facts_mod.load_source_facts(Path(vault), pin_key)
     fresh = not extracted                    # facts sắp trích từ BẢN HIỆN TẠI của nguồn
+    failed: list[int] = []
     if not extracted:
         try:
             extracted = facts_mod.extract_facts(
                 src.body, source_id=pin_key, source_title=src.title.replace("_", " "),
+                failed=failed,
             )
             if extracted:
                 facts_mod.save_source_facts(Path(vault), pin_key, extracted)
@@ -549,6 +586,8 @@ def recompile(
     know = facts_mod.substantive(extracted) or extracted     # mẫu số: fact kiến thức
     cov_before = facts_mod.coverage(know, _pages_text_citing(vault, src.title))[0] / len(know)
     if integrate and cov_before >= skip_above:
+        if fresh and not failed:   # fact của bản HIỆN TẠI đã phủ đủ → neo, khỏi báo 'đã đổi' mãi
+            mark_source_ingested(vault, src.path)
         return {"action": "skipped", "source": src.title, "n_facts": len(extracted),
                 "coverage_before": round(cov_before, 3), "pages": []}
     existing_titles = [p.title for p in iter_wiki_pages(vault)]
@@ -585,8 +624,10 @@ def recompile(
               f"{len(extracted)} facts (cache) · phủ {cov_before:.0%} → {cov_after:.0%}")
     if vinfo:
         detail += f" · verify {vinfo['iters']}v pin {len(vinfo['pinned'])}"
+    gaps = _close_loss_gaps(vault, written[0]["title"], src.title, failed)
+    detail += _gap_detail(gaps)
     log_event(vault, "recompile", src.title, detail)
-    if fresh:
+    if fresh and not failed:
         # Trang vừa dựng từ fact của bản HIỆN TẠI → neo hash mới, nếu không lint báo "NGUỒN ĐÃ ĐỔI"
         # ngay sau khi đã biên dịch lại (2026-12-05: capture upgrade A-MEM/Mem0 → 12 cảnh báo giả).
         # Dùng cache cũ thì KHÔNG neo: fact có thể từ bản trước, drift phải còn hiện.
@@ -595,7 +636,7 @@ def recompile(
     out: dict = {
         "action": main["action"], "page": main["page"], "title": main["title"],
         "source": src.title, "pages": written, "n_facts": len(extracted),
-        "coverage_before": round(cov_before, 3), "coverage_after": round(cov_after, 3),
+        "coverage_before": round(cov_before, 3), "coverage_after": round(cov_after, 3), **gaps,
     }
     if vinfo:
         out["verify"] = vinfo

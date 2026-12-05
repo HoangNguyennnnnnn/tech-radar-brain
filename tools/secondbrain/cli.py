@@ -316,6 +316,9 @@ def capture_url(
 def capture_upgrade(
     apply: bool = typer.Option(False, "--apply", help="Ghi thật (mặc định DRY-RUN)"),
     limit: int = typer.Option(0, "--limit", help="Chỉ N note đầu (0 = hết)"),
+    refresh: bool = typer.Option(
+        False, "--refresh", help="Cả note paper ĐÃ toàn văn: capture lại nếu bản mới giữ được "
+        "nhiều dòng BẢNG hơn (note cũ bị dẹt bảng thành chuỗi số)"),
 ) -> None:
     """Note thô CHỈ có tóm tắt → thử lấy lại TOÀN VĂN (arXiv / PDF publisher / bản mở), nâng cấp
     TẠI CHỖ (giữ tên file). Sau đó: `sb wiki recompile <note> --integrate --re-extract`."""
@@ -323,11 +326,13 @@ def capture_upgrade(
 
     vault = get_settings().vault_path
     with console.status("Tìm toàn văn cho note chỉ có tóm tắt…"):
-        rows = upgrade_abstract_only(vault, apply=apply, limit=limit)
+        rows = upgrade_abstract_only(vault, apply=apply, limit=limit, refresh=refresh)
     for r in rows:
         if r["action"] in ("upgraded", "would_upgrade"):
             a, b = r["chars"]
             console.print(f"[green]✓[/] {r['path']} · {a:,} → {b:,} ký tự")
+        elif r["action"] == "unchanged":
+            console.print(f"[dim]= {r['path']} · bản mới không thêm bảng nào[/]")
         elif r["action"] == "still_abstract":
             console.print(f"[yellow]·[/] {r['path']} · vẫn chỉ có tóm tắt (trả phí?)")
         else:
@@ -870,7 +875,10 @@ def wiki_recompile(
 
     def _cov(res: dict) -> str:
         if "coverage_after" in res:
-            return f" · phủ {res['coverage_before']:.0%} → {res['coverage_after']:.0%}"
+            from .wiki.ingestion import _gap_detail
+
+            return (f" · phủ fact {res['coverage_before']:.0%} → {res['coverage_after']:.0%}"
+                    + _gap_detail(res))
         if res.get("action") == "skipped" and "coverage_before" in res:
             return f" · đã phủ {res['coverage_before']:.0%}, bỏ qua"
         return ""

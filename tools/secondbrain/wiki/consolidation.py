@@ -10,7 +10,7 @@ from ..vault_io import Note, load_note, save_note
 from .base import _clip, add_fact_pins, get_fact_pins, iter_wiki_pages, log_event, wiki_dir
 from .ingestion import _parse_pages, _seed_pins, _wicer_loop
 from .ledger import _bundle_raw_notes, load_raw_sources
-from .memory import merge_page
+from .memory import _append_related_link, merge_page
 from .pages import (
     batch_index,
     build_link_sanitize_ctx,
@@ -285,6 +285,95 @@ def _extract_quantitative_blocks(raw_body: str, *, limit: int = 16000) -> str:
     return "\n\n".join(kept)[:limit]
 
 
+TABLES_SUFFIX = " — Bảng số liệu (nguồn)"
+SOURCE_TABLES_TAG = "type/source-tables"  # trang dữ liệu chép nguyên văn: lint khái niệm miễn
+_TABLES_MAX = 20_000                      # < MAX_PAGE_CHARS (25k): dư chỗ cho phần dẫn + link
+
+
+def source_tables(raw_body: str) -> list[str]:
+    """Bảng markdown trong note thô, KÈM chú thích 'Table N:' ngay trước/sau nếu có (0 LLM)."""
+    blocks = [b.strip() for b in re.split(r"\n\s*\n", raw_body) if b.strip()]
+    out: list[str] = []
+    for i, b in enumerate(blocks):
+        rows = [ln for ln in b.splitlines() if ln.lstrip().startswith("|")]
+        if len(rows) < 3 or len(rows) < len(b.splitlines()) // 2:
+            continue
+        cap = next((c for c in (blocks[i - 1] if i else "", blocks[i + 1] if i + 1 < len(blocks)
+                                else "") if re.match(r"(?i)(table|bảng)\s*\d", c)), "")
+        out.append((f"**{' '.join(cap.split())[:400]}**\n\n" if cap else "") + "\n".join(rows))
+    return out
+
+
+def attach_source_tables(vault: str | Path, anchor: str, source_slug: str) -> dict | None:
+    """Bảng của nguồn mà các trang CHƯA giữ số → chép NGUYÊN VĂN vào trang con
+    '<anchor> — Bảng số liệu (nguồn)' (0 LLM), nối 2 chiều với trang chính.
+
+    Vì sao: LLM trích fact nén cả bảng thành vài câu — Mem0 chỉ 22%, A-MEM 7% số đo của nguồn vào
+    được wiki (2026-12-05). Bảng nhiều hàng nên trích bằng CHƯƠNG TRÌNH, không qua LLM (WASP 2026).
+    Idempotent: chỉ tính trên các trang KHÁC trang bảng; trang bảng được viết lại trọn mỗi lần.
+    Bảng nào ≥60% số đã có trên trang khác (narrative đã giữ) → bỏ, mỗi ý ở MỘT trang.
+    """
+    from ..facts import _metric_nums
+    from .ledger import _resolve_source_cite, cite_slug
+
+    raw_path = _resolve_source_cite(vault, source_slug)
+    if raw_path is None:
+        return None
+    raw = load_note(raw_path)
+    slug = cite_slug(source_slug)
+
+    def owner_ok(t: str) -> bool:                # trang bảng chưa có, hoặc đúng của nguồn NÀY
+        f = wiki_dir(vault) / f"{t}.md"
+        return not f.exists() or {cite_slug(str(s)) for s in
+                                  load_note(f).meta.get("sources") or []} == {slug}
+
+    # Nhiều paper có chung 1 trang chính (UniNav + SV-WAM → 'World-Action Models'): tên theo trang
+    # chính đã thuộc nguồn KHÁC → dùng tên ngắn của paper (H1 trước ':'); vẫn trùng → bỏ, KHÔNG
+    # ghi đè bảng của paper khác (2026-12-06: bảng SV-WAM từng đè mất bảng UniNav).
+    h1 = re.search(r"(?m)^#\s+(.+)$", raw.body)
+    short = re.split(r":| — ", h1.group(1))[0].strip()[:60] if h1 else ""
+    title = next((t for t in (safe_title(anchor + TABLES_SUFFIX),
+                              safe_title(short + TABLES_SUFFIX) if short else "") if t and
+                  owner_ok(t)), "")
+    if not title:
+        return {"pages": [], "tables": 0, "skipped": "title_taken"}
+    others = "\n".join(
+        p.body for p in iter_wiki_pages(vault)
+        if p.title != title and not p.title.startswith(title)
+        and any(cite_slug(str(s)) == slug for s in p.meta.get("sources") or []))
+    have = _metric_nums(others)
+    keep = []
+    for t in source_tables(raw.body):
+        nums = _metric_nums(t)
+        if nums and len(nums & have) / len(nums) < 0.6:
+            keep.append(t)
+    if not keep:
+        return None
+    parts, cur = [], ""
+    for t in keep:                                   # >20k ký tự → tách trang (2), (3)…
+        if cur and len(cur) + len(t) > _TABLES_MAX:
+            parts.append(cur)
+            cur = ""
+        cur += ("\n\n" if cur else "") + t[:_TABLES_MAX]
+    parts.append(cur)
+    written = []
+    for i, body in enumerate(parts, 1):
+        t = title if i == 1 else safe_title(f"{title} ({i})")
+        intro = (f"Bảng số liệu chép **nguyên văn** từ nguồn của [[{anchor}]] (0 LLM — không qua "
+                 "tóm tắt, không mất số). Diễn giải nằm ở trang chính.\n\n")
+        res = write_page(vault, t, intro + body, sources=[slug], page_type="concept")
+        if res.get("action") != "rejected":
+            note = load_note(Path(res["page"]))
+            note.meta["summary"] = f"Bảng số liệu nguyên văn từ nguồn của {anchor}."
+            note.meta["aliases"] = []                # quy ước: [] = đã rà, không có tên khác thật
+            note.meta["tags"] = list(dict.fromkeys([*(note.meta.get("tags") or []),
+                                                    SOURCE_TABLES_TAG]))
+            save_note(note)
+            _append_related_link(vault, anchor, t)
+            written.append(t)
+    return {"pages": written, "tables": len(keep)}
+
+
 def source_coverage(vault: str | Path, source_slug: str) -> dict:
     """Độ phủ 0-LLM của nguồn thô `source_slug` trên CÁC TRANG đang trích nó.
 
@@ -349,7 +438,10 @@ def source_coverage(vault: str | Path, source_slug: str) -> dict:
 
 _ARXIV_ID_RE = re.compile(r"\d{4}\.\d{4,5}")   # 2405.14831 = ID paper, không phải số liệu
 _REF_NOISE = ("doi", "arxiv:", "http", "isbn", "pp.", "proceedings")
-_MATH_ANY = re.compile(r"\$\$?[^$\n]+\$\$?")     # nhận CẢ $inline$ và $$display$$
+# Nhận $inline$, $$display$$ VÀ \[display\] / \(inline\) nhiều dòng — trang wiki viết công thức
+# display bằng `\[…\]` (prompt biên dịch yêu cầu vậy) nên chỉ bắt `$` thì công thức có trên trang
+# vẫn bị tính là MẤT (A-MEM 2026-12-05: 5 công thức truy xuất 'thiếu' dù trang có đủ).
+_MATH_ANY = re.compile(r"\$\$?[^$\n]+\$\$?|\\\[[\s\S]+?\\\]|\\\([\s\S]+?\\\)")
 _CITE = re.compile(r"https?://\S+|\bdoi:\S+|\b[A-Z][\w-]+ et al\.|\((?:19|20)\d{2}[a-z]?\)")
 
 
@@ -371,8 +463,11 @@ def _norm_math(formula: str) -> str:
     """Công thức về dạng so sánh được: bỏ khoảng trắng + lệnh giãn cách LaTeX + dấu câu cuối.
 
     So chuỗi y nguyên là quá giòn: nguồn viết `…,\\ o_{i}=…` còn trang viết `$$…\\quad o_i=…$$`
-    → cùng công thức mà báo 'mất' (đo thật trên trang PagedAttention tôi tự viết)."""
-    return _MATH_NOISE.sub("", formula.strip("$ \n")).rstrip(",.;").lower()
+    → cùng công thức mà báo 'mất' (đo thật trên trang PagedAttention tôi tự viết).
+    Bỏ dấu bao `\\[ \\]`/`\\( \\)`; `x_{i}` ≡ `x_i` (cùng nghĩa, LLM viết lúc có lúc không)."""
+    f = re.sub(r"^\\[\[(]|\\[\])]$", "", formula.strip("$ \n")).strip()
+    f = re.sub(r"([_^])\{(\w)\}", r"\1\2", f)
+    return _MATH_NOISE.sub("", f).rstrip(",.;").lower()
 
 
 def _math_set(text: str) -> set[str]:

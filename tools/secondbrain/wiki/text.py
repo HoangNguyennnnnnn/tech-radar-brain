@@ -148,6 +148,7 @@ def _content_words(text: str) -> set[str]:
 
 # ── Câu văn xuôi: đơn vị đo TRÙNG LẶP giữa các trang (0 I/O) ─────────────────────────────
 _SENT_SPLIT = re.compile(r"(?<=[.!?…])\s+|\n+")
+_TABLE_LINE = re.compile(r"^\s*\|.*\|\s*$", re.M)
 _NAV_LINE = re.compile(r"^\s*(?:[-*+]|\d+[.)])\s*\[\[.*$", re.M)   # '- [[Trang]] — …' = điều hướng
 _WIKILINK = re.compile(r"\[\[([^\]|]+)(?:\|([^\]]+))?\]\]")
 _MD_MARK = re.compile(r"[*_`>#|]+")
@@ -212,6 +213,9 @@ def prose_sentences(text: str) -> frozenset[str]:
     MỌI trang ở MỖI lần lưu; `load_note` trả CÙNG đối tượng str khi trúng cache nên lần sau chỉ là
     một phép tra băm (hash str đã được Python nhớ sẵn trên đối tượng).
     """
+    # Dòng BẢNG markdown không phải văn xuôi: hàng tiêu đề 'method 16k 32k 64k…' lặp ở mọi bảng
+    # của cùng paper từng bị đếm thành 11 'câu trùng' giữa các trang bảng EvoMemBench (2026-12-06).
+    text = _TABLE_LINE.sub("", text)
     text = _WIKILINK.sub(lambda m: m.group(2) or m.group(1), _NAV_LINE.sub("", text))
     out: set[str] = set()
     for s in _SENT_SPLIT.split(text):

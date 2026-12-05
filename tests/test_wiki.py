@@ -1387,7 +1387,9 @@ def test_prose_sentences_ignores_nav_lines_and_short_fragments():
     from secondbrain.wiki.text import prose_sentences
 
     body = (f"{_S1}\n\n## Liên quan\n- [[Tối ưu hóa Kiến trúc Transformer và Mô hình Hỗn hợp "
-            "Chuyên gia (MoE)]]\n| ô | bảng |\n### 5.1. Tiêu đề ngắn")
+            "Chuyên gia (MoE)]]\n| ô | bảng |\n### 5.1. Tiêu đề ngắn\n"
+            # Hàng tiêu đề bảng ≥8 'từ' lặp ở mọi bảng cùng paper — không phải văn xuôi bị chép.
+            "| Method | 16k | 32k | 64k | 128k | 16k | 32k | 64k | 128k |")
     assert prose_sentences(body) == {_S1.lower().rstrip(".")}
 
 
@@ -2723,3 +2725,13 @@ def test_query_context_spends_body_budget_on_complementary_pages(tmp_path: Path,
     assert by["A chi tiết"].get("body") and by["B khác"].get("body")
     off = wiki.query_context(tmp_path, "agent bảo mật", k=4, full_body=True, dedupe_bodies=False)
     assert all(p.get("body") for p in off["pages"][:4])
+
+
+def test_source_numbers_read_latex_thousands_and_comma_lists():
+    # 2026-12-06: nguồn viết `98{,}844` (LaTeX) và '1,251,983, 59,480' (danh sách) → lint báo trang
+    # ghi 98,844 / 59,480 là 'không có trong nguồn' dù nguồn có. Vẫn bắt được số bịa thật.
+    from secondbrain.wiki.maintenance import numbers_missing_from
+
+    src = "tokens $98{,}844$ | splits contain 1,251,983, 59,480, and 179,496 frames"
+    assert numbers_missing_from("Dùng 98,844 token; 59,480 khung hình.", src) == []
+    assert numbers_missing_from("Đạt 12.34% chính xác.", src) == ["12.34"]

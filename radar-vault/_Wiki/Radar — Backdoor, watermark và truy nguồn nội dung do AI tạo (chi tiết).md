@@ -18,7 +18,7 @@ updated: 2026-12-04
 
 9 bài arXiv về cấy và gỡ [[Radar — Backdoor, watermark và truy nguồn nội dung do AI tạo|backdoor]], [[Radar — Backdoor, watermark và truy nguồn nội dung do AI tạo|watermark]] và phát hiện nội dung giả.
 
-- TrojanMaxxing: cấy backdoor vào mô hình thị giác–ngôn ngữ chỉ một lần bằng 'lập trình trong không gian trọng số'. [[2026-11-30_radar_TrojanMaxxing_One-shotting_VLM|nguồn]]
+- TrojanMaxxing: cấy [[Radar — Backdoor, watermark và truy nguồn nội dung do AI tạo|backdoor]] vào mô hình thị giác–ngôn ngữ chỉ một lần bằng 'lập trình trong không gian trọng số'. [[2026-11-30_radar_TrojanMaxxing_One-shotting_VLM|nguồn]]
 - SOLO: watermark LLM giữ trung thành mẫu và phát hiện được khi ứng dụng lấy nhiều mẫu cho một prompt — cấu hình watermark không méo đang triển khai làm các câu trả lời bị ghép nối. [[2026-11-28_radar_SOLO_Towards_Sample-Faithful_a|nguồn]]
 - Sửa độ tin cậy cho mô hình chưng cất: nén có thể làm giảm độ tin cậy dù hiệu năng tác vụ giữ nguyên, và khó sửa khi không còn kho dữ liệu chưng cất gốc. [[2026-11-28_radar_Repairing_the_Trustworthiness_|nguồn]]
 - Đọc khác biệt [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]] qua 'thấu kính' J-lens: hệ chấm điểm chung cho các phương pháp so khác biệt trọng số, kích hoạt, đầu ra để phát hiện backdoor. [[2026-11-28_radar_Reading_Fine-Tuning_Diffs_Thro|nguồn]]

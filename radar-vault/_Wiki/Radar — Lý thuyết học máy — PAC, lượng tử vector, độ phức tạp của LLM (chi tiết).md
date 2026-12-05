@@ -23,7 +23,7 @@ updated: 2026-12-04
 - PAC học cách lấy mẫu: khía cạnh tính toán của sinh ngôn ngữ trong mô hình 'generation in the limit' của Kleinberg–Mullainathan. [[2026-11-28_radar_PAC_Learning_to_Sample_On_Comp|nguồn]]
 - [[Radar — Lý thuyết học máy — PAC, lượng tử vector, độ phức tạp của LLM|Product Quantization]] gần tối ưu có chứng minh trong mô hình Zador mở rộng: SVD là phép quay tiền xử lý tối ưu. [[2026-11-27_radar_Provably_Near-Optimal_PQ_in_th|nguồn]]
 - Phân cấp chứng chỉ rủi ro cho dự đoán dựa trên biểu diễn — một predictor không đạt yêu cầu chưa chứng minh cả lớp biểu diễn–giải mã đó không đạt. [[2026-11-27_radar_A_Hierarchy_of_Risk_Certificat|nguồn]]
-- 'LLM Complexity': nhìn suy luận của LLM qua lăng kính lý thuyết độ phức tạp tính toán. [[2026-11-21_radar_LLM_Complexity_Towards_a_Compu|nguồn]]
+- 'LLM Complexity': nhìn suy luận của LLM qua lăng kính lý thuyết [[Radar — Lý thuyết học máy — PAC, lượng tử vector, độ phức tạp của LLM|độ phức tạp tính toán]]. [[2026-11-21_radar_LLM_Complexity_Towards_a_Compu|nguồn]]
 - DL101: năng lực biểu diễn của mạng nơ-ron — tổng quan các định lý xấp xỉ phổ quát (Cybenko, Funahashi, Hornik & Leshno). [[2026-11-21_radar_DL101_The_Representation_Capab|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**

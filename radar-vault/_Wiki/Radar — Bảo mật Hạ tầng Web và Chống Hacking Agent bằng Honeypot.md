@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Google Chrome
 - PQC
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-05'
 ---
 
 # Bảo mật Hạ tầng Web và Chống Hacking Agent bằng Honeypot
@@ -35,3 +35,6 @@ updated: 2026-12-04
 ## Nguồn (2)
 - [[2026-12-04_radar_Honeypots_that_hack_the_hackin|Honeypots that hack the hacking agent back]] · [link](https://github.com/NebuSec/ArtexPot) · 📅 Thu, 03 Dec 2026 21:20:34 +0000
 - [[2026-12-04_radar_Keeping_HTTPS_Connections_Safe|Keeping HTTPS Connections Safe in Chrome]] · [link](https://blog.google/security/keeping-https-connections-safe-in-chrome/) · 📅 Fri, 04 Dec 2026 05:16:56 +0000
+
+## Liên quan
+- [[Radar — Cảnh báo Lỗ hổng Mật mã ECC P-256 và Nguy cơ Giải mã từ AI]]

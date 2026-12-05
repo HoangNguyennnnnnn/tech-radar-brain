@@ -19,7 +19,7 @@ updated: 2026-12-04
 3 bài arXiv dùng mô hình ngôn ngữ để đọc tín hiệu não.
 
 - MEG2text: [[Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI|giải mã não]] ra chữ không xâm lấn từ tín hiệu [[Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI|MEG]] — sửa quy trình huấn luyện/đánh giá, căn chỉnh não–văn bản, đọc từ cân bằng lớp. [[2026-11-28_radar_Technical_Report_MEG2text_Beyo|nguồn]]
-- Biểu diễn ngôn ngữ theo ngữ cảnh nối xử lý tự sự với năng lực ngôn ngữ và đọc viết ở trẻ em (fMRI khi nghe truyện tiếng Quảng Đông). [[2026-11-27_radar_Contextual_language_representa|nguồn]]
+- Biểu diễn ngôn ngữ theo ngữ cảnh nối xử lý tự sự với năng lực ngôn ngữ và đọc viết ở trẻ em ([[Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI|fMRI]] khi nghe truyện tiếng Quảng Đông). [[2026-11-27_radar_Contextual_language_representa|nguồn]]
 - GALA: căn chỉnh mức thư viện để giải mã trải nghiệm thị giác đời thực từ EEG khái quát được sang người khác (phương pháp hiện có tụt mạnh khi đổi người). [[2026-11-21_radar_GALA_Gallery-Level_Alignment_f|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**

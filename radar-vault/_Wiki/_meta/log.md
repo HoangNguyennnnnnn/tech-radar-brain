@@ -6177,3 +6177,53 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 1387 gray
 
 ## [2026-12-04] repair | 2 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-12-05] radar | 23 note
+→ mode=llm · 0 cập nhật · 8 archived · hàng đợi: 118 tin (118 vào chủ đề, 0 bỏ sót) · còn chờ 0
+
+## [2026-12-05] evolve | Radar — Cảnh báo Lỗ hổng Mật mã ECC P-256 và Nguy cơ Giải mã từ AI
+→ nối Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic, Radar — Bảo mật Hạ tầng Web và Chống Hacking Agent bằng Honeypot, Radar — Bảo mật Hạ tầng Web và Chống Hacking Agent bằng Honeypot (chi tiết)
+
+## [2026-12-05] evolve | Radar — Bất cập Bảo mật và Sai lệch Ngôn ngữ-Chữ viết trên các Mô hình AI
+→ nối Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent, Radar — An toàn AI, Khả năng Giám sát & Độ Tin cậy Lý giải, Radar — An toàn AI, Vượt rào và Khả năng Giải thích (chi tiết)
+
+## [2026-12-05] evolve | Radar — Tiến bộ trong Chẩn đoán, Giám sát và Kiểm soát AI Agent
+→ nối Radar — Lỗi Nhận thức và Sự Cố Đáng Tin Cậy của AI Agent, Radar — Hệ thống Benchmark Đánh giá AI Agent Chuyên biệt, Radar — Căn chỉnh và an toàn mô hình — giám sát, reward hacking, chuẩn mực văn hoá
+
+## [2026-12-05] evolve | Radar — Ứng dụng AI trong Chẩn đoán Y tế, Dinh dưỡng và Hỗ trợ Pháp lý
+→ nối Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe, Radar — Dữ liệu lâm sàng và AI điều trị — xạ trị, insulin, hồ sơ bệnh án
+
+## [2026-12-05] evolve | Radar — Kỹ thuật Tối ưu Phần cứng GPU, Kiến trúc Mạng Nơ-ron và Fine-Tuning
+→ nối Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)
+
+## [2026-12-05] evolve | Radar — Xử lý Ngôn ngữ Tự nhiên, Xử lý Giọng nói và Retrieval cho Ngôn ngữ Ít tài nguyên
+→ nối Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói, Radar — Xử lý Ngôn ngữ Tự nhiên và Biểu diễn Tri thức, Radar — Xử lý Ngôn ngữ Tự nhiên và Xây dựng Mô hình cho Các Ngôn ngữ Ít Tài nguyên
+
+## [2026-12-05] evolve | Radar — Giới hạn Tăng trưởng Mô hình và Báo cáo Tài chính NVIDIA
+→ nối Radar — Thị trường, Tài chính và Địa chính trị Ngành AI
+
+## [2026-12-05] evolve | Radar — Đánh giá Năng lực và Kiểm thử AI Agent trong Doanh nghiệp và Y tế
+→ nối Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng
+
+## [2026-12-05] evolve | Radar — Tối ưu hoá Suy luận và Giải mã Dự đoán (Speculative Decoding)
+→ nối Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention, Radar — Tối ưu Phục vụ, Tinh chỉnh & Giải mã LLM, Radar — Đổi mới trong Tối ưu hóa Chuỗi Suy luận và Mô hình Diffusion LLM
+
+## [2026-12-05] evolve | Radar — Nâng cấp Kiến trúc Mô hình và Nhúng Thuật toán vào Trọng số Mô hình Ngôn ngữ
+→ nối Radar — Tối ưu hóa kiến trúc và tăng tốc suy luận cho mô hình lớn, Radar — Kỹ thuật Tối ưu Thuật toán, Hợp nhất Mô hình và Giải mã Tri thức (LLM, Radar — Mô hình looped và recurrent-depth — lặp lớp để suy luận nhiều hơn mỗi token (chi tiết)
+
+## [2026-12-05] evolve | Radar — Mô hình Hoá Giọng nói, Xử lý Âm thanh và Hiệu chỉnh Chuỗi Văn bản Trực tiếp
+→ nối Radar — Nhận dạng tiếng nói rối âm trên CPU và dự báo ô nhiễm không khí PM2.5 (chi tiết), Radar — Xử lý Ngôn ngữ Tự nhiên, Xử lý Giọng nói và Retrieval cho Ngôn ngữ Ít tài nguyên (chi tiết), Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói
+
+## [2026-12-05] evolve | Radar — Rủi ro Lừa đảo, Tấn công Trọng số và Vi phạm Quyền Phép Truy cập Web của AI
+→ nối Radar — Sự hoài nghi về AI và Hành vi của Bot trên Internet, Radar — Sự hoài nghi về AI và Hành vi của Bot trên Internet (chi tiết), Radar — Thảo luận, Triết lý & Góc nhìn về Trí tuệ Nhân tạo
+
+## [2026-12-05] evolve | Radar — Kỹ thuật Tối ưu Thuật toán, Hợp nhất Mô hình và Giải mã Tri thức (LLM
+→ nối Radar — Phương pháp Tạo Dữ liệu Tổng hợp và Tinh chỉnh Mô hình Ngôn ngữ, Radar — Mở rộng Hệ sinh thái Mô hình Nguồn mở Qwen4, Radar — Học Tăng cường Thuận-Nghịch & Phân bổ Tài nguyên
+
+## [2026-12-05] evolve | Radar — Trích xuất Tri thức, Phân tích Ngôn ngữ và Ứng dụng AI Chuyên ngành
+→ nối Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker, Radar — Xây dựng ngữ liệu tiền huấn luyện đa phương thức y sinh từ PubMed Central, Radar — Biểu diễn Đồ thị Không chắc chắn
+
+## [2026-12-05] link | 231 link / 182 trang
+→ cascade T0/T1 · 1448 gray
+
+## [2026-12-05] repair | 4 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

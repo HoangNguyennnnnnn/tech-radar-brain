@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Sự hoài nghi về AI
 - Hành vi của Bot trên Internet
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-07-16'
+updated: '2026-12-05'
 ---
 
 # Sự hoài nghi về AI và Hành vi của Bot trên Internet
@@ -34,6 +34,7 @@ updated: '2026-07-16'
 - [[2026-07-16_radar_Optimization_Is_Not_All_You_Ne|Optimization Is Not All You Need]] · [link](https://arxiv.org/abs/2607.11977) · 📅 Wed, 15 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Rủi ro Lừa đảo, Tấn công Trọng số và Vi phạm Quyền Phép Truy cập Web của AI]]
 - [[Radar — Kỷ nguyên AI Agent- Sự chuyển dịch từ Chatbot sang Tác tử tự trị]]
 - [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị (chi tiết)]]
 - [[Radar — Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng]]

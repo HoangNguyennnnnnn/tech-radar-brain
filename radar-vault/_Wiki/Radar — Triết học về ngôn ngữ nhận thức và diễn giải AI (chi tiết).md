@@ -26,7 +26,7 @@ updated: 2026-12-04
 **🔄 Bổ sung 2026-12-04:**
 2 bài arXiv (3/12) mang tính triết học về tri thức và suy luận.
 
-- Lấy mô hình ngôn ngữ làm '[[Radar — Triết học về ngôn ngữ nhận thức và diễn giải AI|người bạn của Wigner]]' trong cách diễn giải đa thế giới: suy luận cần quên, nên một mô hình ngôn ngữ lượng tử không thể giữ giao thoa giữa các nhánh [[2026-12-03_radar_Thinking_Needs_Forgetting_A_Qu|nguồn]]
+- Lấy mô hình ngôn ngữ làm '[[Radar — Triết học về ngôn ngữ nhận thức và diễn giải AI|người bạn của Wigner]]' trong cách diễn giải [[Radar — Triết học về ngôn ngữ nhận thức và diễn giải AI|đa thế giới]]: suy luận cần quên, nên một mô hình ngôn ngữ lượng tử không thể giữ giao thoa giữa các nhánh [[2026-12-03_radar_Thinking_Needs_Forgetting_A_Qu|nguồn]]
 - Đề xuất định nghĩa tri thức là sự 'bám theo' (trạng thái hệ thay đổi theo thế giới khi bị nhiễu) và 'biết' là tri thức nội tại, áp cho hệ vật lý [[2026-12-03_radar_Weighing_the_World_How_Physica|nguồn]]
 
 ## Nguồn (6)

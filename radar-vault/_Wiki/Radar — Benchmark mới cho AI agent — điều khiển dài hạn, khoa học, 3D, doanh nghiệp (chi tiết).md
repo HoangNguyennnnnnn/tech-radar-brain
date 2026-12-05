@@ -19,7 +19,7 @@ updated: '2026-12-04'
 7 bài arXiv giới thiệu benchmark và khung đánh giá agent ở những bối cảnh mới.
 
 - [[Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp|LongBusBench]]: [[Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp|benchmark agent]] LLM điều khiển dài hạn hệ thống xe buýt công cộng, nơi hành động (giữ xe) có hệ quả trễ và tương tác. [[2026-12-01_radar_LongBusBench_Benchmarking_LLM_|nguồn]]
-- GUITAR-Bench: benchmark agent GUI kiểm thử duyệt giao diện không cần oracle, dùng lỗi tổng hợp — khi agent viết được app, nút thắt chuyển sang kiểm chứng. [[2026-12-01_radar_GUITAR-Bench_Benchmarking_GUI_|nguồn]]
+- [[Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp|GUITAR-Bench]]: benchmark agent GUI kiểm thử duyệt giao diện không cần oracle, dùng lỗi tổng hợp — khi agent viết được app, nút thắt chuyển sang kiểm chứng. [[2026-12-01_radar_GUITAR-Bench_Benchmarking_GUI_|nguồn]]
 - ForecastBench-Sim: benchmark dự báo trên thế giới mô phỏng, khắc phục việc benchmark thực tế giải quyết chậm và ít bằng chứng. [[2026-12-01_radar_ForecastBench-Sim_Forecasting_|nguồn]]
 - DeltaScience: nền tảng đánh giá mở cho mô hình và agent AI trên vấn đề khoa học thật, kiểm tra sản phẩm có đạt chuẩn nghiệm thu khoa học không. [[2026-12-01_radar_DeltaScience_Benchmarking_AI_A|nguồn]]
 - Asset4D-Bench: đánh giá coding agent tái dựng cảnh 3D/4D chỉnh sửa được trong Blender từ tham chiếu hình ảnh (114 điều kiện). [[2026-11-28_radar_Asset4D-Bench_Benchmarking_Cod|nguồn]]
@@ -30,7 +30,7 @@ updated: '2026-12-04'
 1 bài arXiv và 1 bài blog Hugging Face về đo agent: tính chủ động và hạ tầng chạy benchmark.
 
 - ρ-bench: 150 họ nhiệm vụ ở 3 lĩnh vực [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] đo tính chủ động hướng mục tiêu của agent theo vai; [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent|Claude Opus 5.5]] dẫn đầu (45,1%), [[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI|DeepSeek]] 4.1 Flash 37,8%; thứ hạng đổi khi mục tiêu được nói rõ [[2026-12-03_radar_rho-bench_Evaluating_Goal-Dire|nguồn]]
-- Hugging Face chạy đánh giá agent trọn trên Hub: 6 [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người|mô hình mở]] (từ Hy4 tới Inkling-2-Mini) trên Physical-Engineering's Last Exam của Google, từ sandbox tới log [[2026-12-03_radar_Evaluating_agents_entirely_on_|nguồn]]
+- [[Hugging Face]] chạy đánh giá agent trọn trên Hub: 6 [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người|mô hình mở]] (từ Hy4 tới Inkling-2-Mini) trên Physical-Engineering's Last Exam của Google, từ sandbox tới log [[2026-12-03_radar_Evaluating_agents_entirely_on_|nguồn]]
 
 ## Nguồn (9)
 - [[2026-12-03_radar_rho-bench_Evaluating_Goal-Dire|$\rho$-bench: Evaluating Goal-Directed Initiative in Role-Based Agents]] · [link](https://arxiv.org/abs/2612.03181) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

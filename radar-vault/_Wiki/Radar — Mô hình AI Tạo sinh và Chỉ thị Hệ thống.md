@@ -25,8 +25,8 @@ updated: '2026-09-18'
 
 ## Điểm chính
 
-- Các công nghệ AI tạo sinh đang mở rộng sang các lĩnh vực mới như tạo giọng nói và [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông|âm nhạc]].
-- VoxCPM2 là hệ thống Text-to-Speech (TTS) không dùng token, hỗ trợ [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]], thiết kế giọng nói sáng tạo và clone giọng nói chân thực.
+- Các công nghệ [[Radar — Tiến bộ trong Mô hình ngôn ngữ lớn (LLM) và AI tạo sinh|AI tạo sinh]] đang mở rộng sang các lĩnh vực mới như tạo giọng nói và [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông|âm nhạc]].
+- VoxCPM2 là hệ thống [[Radar — Mô hình Hoá Giọng nói, Xử lý Âm thanh và Hiệu chỉnh Chuỗi Văn bản Trực tiếp|Text-to-Speech]] (TTS) không dùng token, hỗ trợ [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]], thiết kế giọng nói sáng tạo và clone giọng nói chân thực.
 - [[Radar — Framework & Công cụ phát triển ứng dụng (Generative UI & Web)|OpenUI]] là tiêu chuẩn mở cho [[Radar — Giao diện người dùng thế hệ mới cho AI|Generative UI]], sử dụng ngôn ngữ streaming-first để tạo giao diện người dùng.
 - YuE2 là hệ thống tạo nhạc tiên tiến, kết hợp [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|lập kế hoạch]] tượng trưng, cover zero-shot và chỉnh sửa nhạc bằng agent.
 

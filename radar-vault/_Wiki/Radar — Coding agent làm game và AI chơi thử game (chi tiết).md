@@ -20,7 +20,7 @@ updated: 2026-12-03
 
 - Tự chơi game video bằng [[Radar — Coding agent làm game và AI chơi thử game|world model dạng code]] do agent tự xây: biên dịch hiểu biết game của VLM thành code tái dùng thay vì gọi VLM ở mỗi bước. [[2026-12-01_radar_From_Watching_to_Playing_Auto-|nguồn]]
 - Lấy 'độ vui' làm phản hồi cho [[Radar — Coding agent làm game và AI chơi thử game|phát triển game]] bằng coding agent: game chạy được chưa chắc hay — cần chức năng lõi tin cậy, hình ảnh và tài nguyên hấp dẫn, trải nghiệm thú vị. [[2026-11-27_radar_Playfulness_as_Feedback_for_Ag|nguồn]]
-- Buddy: agent tự trị dùng hệ LLM có sẵn để playtest game nhập vai 3D chưa từng thấy, giải được mục tiêu dài hạn thay người kiểm thử. [[2026-11-27_radar_Off-the-Shelf_Autonomous_Agent|nguồn]]
+- Buddy: agent tự trị dùng hệ LLM có sẵn để [[Radar — Coding agent làm game và AI chơi thử game|playtest]] game nhập vai 3D chưa từng thấy, giải được mục tiêu dài hạn thay người kiểm thử. [[2026-11-27_radar_Off-the-Shelf_Autonomous_Agent|nguồn]]
 - 3D GameDev Arena: benchmark coding agent lập kế hoạch, xây dựng và tự chơi thử game 3D trình duyệt cực dài hạn. [[2026-11-21_radar_3D_GameDev_Arena_Benchmarking_|nguồn]]
 
 ## Nguồn (4)

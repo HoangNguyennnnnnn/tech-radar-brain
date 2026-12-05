@@ -19,7 +19,7 @@ updated: 2026-12-03
 Bốn tin về cơ sở dữ liệu và công cụ phân tích dữ liệu.
 
 - Peat (Show HN): fork Neon ([[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] [[Radar — Công cụ Phát triển và Triển khai Ứng dụng|serverless]]) chạy trên [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] 18 và 19, kèm Kubernetes operator; giữ lớp lưu trữ chứa toàn bộ lịch sử CSDL để tạo branch tức thì. [[2026-11-30_radar_Show_HN_Peat_a_fork_of_Neons_s|nguồn]]
-- Mason (Show HN): read-replica Postgres nhẹ thay thế trực tiếp, lưu trữ dạng cột trên engine DuckDB, tăng tốc truy vấn phân tích. [[2026-11-25_radar_Show_HN_Mason_A_lightweight_Po|nguồn]]
+- Mason (Show HN): read-replica [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] nhẹ thay thế trực tiếp, lưu trữ dạng cột trên engine DuckDB, tăng tốc truy vấn phân tích. [[2026-11-25_radar_Show_HN_Mason_A_lightweight_Po|nguồn]]
 - NVIDIA và DuckLabs ra Sirius thành extension lõi của DuckDB, đưa tăng tốc GPU vào engine truy vấn phân tích. [[2026-11-24_radar_Get_Started_with_GPU-Accelerat|nguồn]]
 - IBM [[Radar — Công cụ và Nền tảng Nghiên cứu & Phân tích|Research]]: mô hình [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|chuỗi thời gian]] chạy trong 'streamhouse' (kiến trúc dữ liệu dòng) — hướng mới và các tình huống ứng dụng. [[2026-11-21_radar_Time-Series_Models_in_the_Stre|nguồn]]
 

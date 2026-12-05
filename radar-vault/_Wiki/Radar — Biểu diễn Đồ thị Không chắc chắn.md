@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["Uncertain Graphs", "Sketch-EWL", "Weisfeiler-Lehman", "Graph Embeddings", "Possible World Semantics"]
-updated: 2026-12-04
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- Uncertain Graphs
+- Sketch-EWL
+- Weisfeiler-Lehman
+- Graph Embeddings
+- Possible World Semantics
+updated: '2026-12-05'
 status: draft
 source_count: 1
 ---
@@ -23,3 +32,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-04_radar_E-WL_Sampling-Free_Uncertain_G|E-WL: Sampling-Free Uncertain Graph Embeddings]] · [link](https://arxiv.org/abs/2612.03503) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Trích xuất Tri thức, Phân tích Ngôn ngữ và Ứng dụng AI Chuyên ngành]]

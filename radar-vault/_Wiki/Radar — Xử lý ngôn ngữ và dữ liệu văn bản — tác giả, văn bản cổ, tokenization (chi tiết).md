@@ -25,7 +25,7 @@ updated: 2026-12-04
 - NightmareDiscourseBench: bộ dữ liệu kiểm thử pipeline nhận diện lời thoại trực tiếp trong tiểu thuyết tiếng Anh. [[2026-11-24_radar_NightmareDiscourseBench_A_Benc|nguồn]]
 - Mô hình BPE đã 'thấy' bao nhiêu byte? Ước lượng mức tiếp xúc token byte trong pretraining của Qwen3.8 từ thống kê kho và chuẩn embedding. [[2026-11-24_radar_How_Many_Bytes_Has_a_BPE_Model|nguồn]]
 - Truy xuất trích dẫn các Giáo phụ và mô hình chủ đề trong thư từ thời Cải cách của Heinrich Bullinger (1504–1575). [[2026-11-21_radar_Retrieving_Patristic_Reference|nguồn]]
-- ICARE: phân loại văn bản xuyên miền với biểu diễn nhận biết lớp tăng dần và chưng cất. [[2026-11-21_radar_ICARE_cross-domain_text_classi|nguồn]]
+- ICARE: [[Radar — Xử lý ngôn ngữ và dữ liệu văn bản — tác giả, văn bản cổ, tokenization|phân loại văn bản]] xuyên miền với biểu diễn nhận biết lớp tăng dần và chưng cất. [[2026-11-21_radar_ICARE_cross-domain_text_classi|nguồn]]
 - Từ phiên âm tới phân tích ngữ liệu ngữ nghĩa: học biểu diễn câu không giám sát cho văn bản ngôn ngữ cổ (nhiều nhiễu từ nhận dạng chữ tự động). [[2026-11-21_radar_From_transcription_to_semantic|nguồn]]
 - Merge có tạo thành đại số Hopf không? Xét tiền đề trong tuyên bố của Marcolli, Chomsky, Berwick (2025) rằng ngôn ngữ và vật lý tuân cùng cấu trúc đại số. [[2026-11-21_radar_Does_Merge_Form_a_Hopf_Algebra|nguồn]]
 

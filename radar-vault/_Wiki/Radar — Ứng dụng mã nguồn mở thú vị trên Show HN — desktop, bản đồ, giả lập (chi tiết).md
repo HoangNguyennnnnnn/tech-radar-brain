@@ -27,7 +27,7 @@ updated: 2026-12-03
 - Show HN: ba máy ảo Linux trong một tab trình duyệt, mỗi máy chạy một trình duyệt khác. [[2026-11-27_radar_Show_HN_Three_Linux_VMs_in_a_b|nguồn]]
 - Rchive (Show HN): app desktop lập danh mục và tìm kiếm mọi ổ đĩa từng dùng (USB, thẻ SD, CD, đĩa mềm, Zip…) trong một cửa sổ. [[2026-11-27_radar_Show_HN_Rchive_Every_drive_Ive|nguồn]]
 - Winedroid: chạy ứng dụng Android mà không cần Android (demo [[Radar — Ứng dụng mã nguồn mở thú vị trên Show HN — desktop, bản đồ, giả lập|WASM]], 113 điểm HN). [[2026-11-21_radar_Winedroid_run_Android_apps_wit|nguồn]]
-- HippoMaps (Show HN): app bản đồ trên OpenStreetMap với engine Overpass tự viết, tìm kiếm ngôn ngữ tự nhiên tất định và nhanh, nhắm thay Google Maps. [[2026-11-21_radar_Show_HN_Fast_deterministic_nat|nguồn]]
+- HippoMaps (Show HN): app bản đồ trên [[Radar — Ứng dụng mã nguồn mở thú vị trên Show HN — desktop, bản đồ, giả lập|OpenStreetMap]] với engine Overpass tự viết, tìm kiếm ngôn ngữ tự nhiên tất định và nhanh, nhắm thay Google Maps. [[2026-11-21_radar_Show_HN_Fast_deterministic_nat|nguồn]]
 - Show HN: tháo rời tàu Voyager 1 tới từng chip nhớ — xem vị trí hai tàu, pin hạt nhân, máy tính dữ liệu, đĩa Vàng; Voyager 1 vừa cách Trái Đất 1 ngày ánh sáng. [[2026-11-21_radar_Show_HN_Take_Voyager_1_apart_d|nguồn]]
 
 ## Nguồn (11)

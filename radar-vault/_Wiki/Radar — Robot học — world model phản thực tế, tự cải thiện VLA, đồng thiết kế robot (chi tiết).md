@@ -30,7 +30,7 @@ updated: '2026-12-04'
 **🔄 Bổ sung 2026-12-04:**
 2 bài arXiv (3/12) về học chính sách robot và UAV.
 
-- CHORD: tái dùng chuỗi khử nhiễu ngoài chính sách để huấn luyện diffusion policy tiết kiệm mẫu; DPPO sụp còn 0,05 thành công trên robomimic TRANSPORT với 10 môi trường song song [[2026-12-03_radar_CHORD_Rollout-Free_Off-Policy_|nguồn]]
+- [[Radar — Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot|CHORD]]: tái dùng chuỗi khử nhiễu ngoài chính sách để huấn luyện diffusion policy tiết kiệm mẫu; DPPO sụp còn 0,05 thành công trên robomimic TRANSPORT với 10 môi trường song song [[2026-12-03_radar_CHORD_Rollout-Free_Off-Policy_|nguồn]]
 - CoLSI: benchmark cho UAV hạ cánh phối hợp — nhận mốc và ước lượng độ nghiêng bề mặt, vì mặt nghiêng gây trượt, lật, va cánh quạt [[2026-12-03_radar_CoLSI_A_benchmark_for_cooperat|nguồn]]
 
 ## Nguồn (10)

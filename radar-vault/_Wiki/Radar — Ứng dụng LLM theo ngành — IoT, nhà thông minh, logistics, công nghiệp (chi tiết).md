@@ -25,7 +25,7 @@ updated: 2026-12-04
 - Sports Agent: hệ agent [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|tự tiến hoá]] cho phân tích dữ liệu thể thao bằng hội thoại, [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|tiến hoá]] có kiểm soát dựa trên bằng chứng lúc chạy. [[2026-11-27_radar_Sports_Agent_A_Self-Evolving_S|nguồn]]
 - LogToPersona: benchmark và cách dự đoán thuộc tính [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|persona]] người dùng từ log hoạt động điện thoại trong một ngày bằng lọc log theo ngữ nghĩa. [[2026-11-27_radar_LogToPersona_New_Benchmark_and|nguồn]]
 - Xét lại LoRA toàn trọng số với scaling adapter miền/tác vụ cho hỏi đáp trên báo cáo khoan giếng tiếng Bồ Đào Nha (ít dữ liệu [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|gán nhãn]]). [[2026-11-24_radar_Rethinking_Full-Weight_LoRA_wi|nguồn]]
-- Chuyển tính tổng quát từ mô hình sang 'người dựng mô hình': agent LLM tự dựng mô hình cho từng tác vụ dự báo và quản lý sức khoẻ thiết bị (PHM) trên benchmark kiểu triển khai. [[2026-11-21_radar_Moving_Generality_from_Model_t|nguồn]]
+- Chuyển tính tổng quát từ mô hình sang 'người dựng mô hình': agent LLM tự dựng mô hình cho từng tác vụ dự báo và quản lý sức khoẻ thiết bị ([[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|PHM]]) trên benchmark kiểu triển khai. [[2026-11-21_radar_Moving_Generality_from_Model_t|nguồn]]
 - GLIDE: dự báo quy nạp có nhận biết sự kiện trên đồ thị logistics thay đổi liên tục, cho ghép đơn giao đồ ăn theo yêu cầu. [[2026-11-21_radar_GLIDE_Scalable_and_Event-Aware|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**

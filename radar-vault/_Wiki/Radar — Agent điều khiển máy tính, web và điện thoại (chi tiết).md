@@ -29,7 +29,7 @@ Tin và nghiên cứu về agent dùng máy tính, trình duyệt và điện th
 **🔄 Bổ sung 2026-12-04:**
 3 bài arXiv (3/12) về agent điều khiển giao diện: môi trường thử, chi phí attention và chạy trên máy cá nhân.
 
-- CUAnything: biến bài thi agent dạng API thành môi trường giao diện đồ hoạ để thử agent nhìn màn hình, giữ nguyên tiêu chí chấm [[2026-12-03_radar_CUAnything_Turning_Programmati|nguồn]]
+- [[Radar — Agent điều khiển máy tính, web và điện thoại|CUAnything]]: biến bài thi agent dạng API thành môi trường giao diện đồ hoạ để thử agent nhìn màn hình, giữ nguyên tiêu chí chấm [[2026-12-03_radar_CUAnything_Turning_Programmati|nguồn]]
 - SparseGUI: attention thưa học được giúp agent GUI dài hạn giữ chi tiết ảnh màn hình từ nhiều bước trước mà không tốn chi phí attention đầy đủ [[2026-12-03_radar_SparseGUI_Accelerating_Long-Ho|nguồn]]
 - Đo agent điều khiển máy tính chạy trên máy cá nhân (UI-TARS, OSWorld) bằng độ trễ, token, [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ|VRAM]] thay vì chỉ đúng/sai; phát hiện 3 nút cổ chai, trong đó trạng thái phục vụ chiếm [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ|VRAM]] hơn cả trọng số [[2026-12-03_radar_Beyond_Binary_Benchmarks_Telem|nguồn]]
 

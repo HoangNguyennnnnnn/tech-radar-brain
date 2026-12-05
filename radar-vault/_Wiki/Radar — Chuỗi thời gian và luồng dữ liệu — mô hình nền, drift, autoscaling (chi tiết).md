@@ -18,7 +18,7 @@ updated: 2026-12-04
 
 9 bài arXiv về dự báo [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|chuỗi thời gian]] và học trên [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|luồng dữ liệu]].
 
-- Benchmark có nguyên tắc cho bộ phát hiện concept drift trong học luồng dữ liệu — thay giao thức lỏng, ngữ nghĩa cảnh báo mơ hồ. [[2026-11-27_radar_Yet_Another_Concept_Drift_Benc|nguồn]]
+- Benchmark có nguyên tắc cho bộ phát hiện [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|concept drift]] trong học luồng dữ liệu — thay giao thức lỏng, ngữ nghĩa cảnh báo mơ hồ. [[2026-11-27_radar_Yet_Another_Concept_Drift_Benc|nguồn]]
 - Thích ứng thưa cho in-context learning trên luồng dữ liệu [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|IoT]] với mô hình nền dạng bảng. [[2026-11-27_radar_Sparse_Adaptation_for_In-Conte|nguồn]]
 - Kiểm định tuần tự và phát hiện điểm thay đổi trên luồng dữ liệu phức tạp nhiều chiều (vd metadata lưu lượng mạng) dựa trên lỗi của mô hình không giám sát. [[2026-11-27_radar_Sequential_Testing_on_Complex_|nguồn]]
 - Pretraining cho dự báo trên CSDL quan hệ (log giao dịch [[Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng|bất đồng bộ]]) thay vì huấn luyện riêng mô hình cho từng mục tiêu dự báo. [[2026-11-27_radar_Pretraining_for_Forecasting_in|nguồn]]

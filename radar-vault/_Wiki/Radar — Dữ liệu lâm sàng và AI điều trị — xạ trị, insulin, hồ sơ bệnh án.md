@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - dữ liệu lâm sàng
 - xạ trị
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-05'
 ---
 
 # Dữ liệu lâm sàng và AI điều trị — xạ trị, insulin, hồ sơ bệnh án
@@ -47,3 +47,6 @@ updated: 2026-12-04
 - [[2026-11-21_radar_Statistical_Machine_Learning_a|Statistical, Machine Learning and Deep Learning Methods for Missing Covariates: An Empirical Evaluation with Applications to Alzheimer's Disease Research]] · [link](https://arxiv.org/abs/2611.25219) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_LusoClin_A_Synthetic_Clinical_|LusoClin: A Synthetic Clinical Note Dataset for Medical Information Retrieval in European Portuguese]] · [link](https://arxiv.org/abs/2611.23454) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_LongBEL_Long-Context_and_Docum|LongBEL: Long-Context and Document-Consistent Biomedical Entity Linking]] · [link](https://arxiv.org/abs/2605.13451) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Ứng dụng AI trong Chẩn đoán Y tế, Dinh dưỡng và Hỗ trợ Pháp lý]]

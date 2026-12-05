@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - alignment
 - reward hacking
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-04'
+updated: '2026-12-05'
 ---
 
 # Căn chỉnh và an toàn mô hình — giám sát, reward hacking, chuẩn mực văn hoá
@@ -53,4 +53,5 @@ updated: '2026-12-04'
 - [[2026-11-21_radar_Can_you_make_models_believe_fa|Can you make models believe false facts in the prompt?]] · [link](https://arxiv.org/abs/2611.23938) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tiến bộ trong Chẩn đoán, Giám sát và Kiểm soát AI Agent]]
 - [[Radar — An toàn AI, Khả năng Giám sát & Độ Tin cậy Lý giải]]

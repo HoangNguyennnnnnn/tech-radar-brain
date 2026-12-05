@@ -28,7 +28,7 @@ updated: 2026-12-04
 - Giáo trình thực hành nghiên cứu NLP có hệ thống: từ tách token, biểu diễn vector, học máy cổ điển tới [[Radar — Lý thuyết, Tiền huấn luyện & Cơ chế Hoạt động của LLM|transformer]], LLM, hệ đa phương thức và agentic. [[2026-11-21_radar_Natural_Language_Processing_An|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
-3 bài arXiv (3/12) về AI kèm học, trợ giảng và thi thích ứng.
+3 bài arXiv (3/12) về [[Radar — AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh|AI kèm học]], trợ giảng và thi thích ứng.
 
 - AI kèm học có cấu trúc có thể rút ngắn thời gian đạt chuẩn năng lực; ở Mỹ thời gian từ cử nhân tới tiến sĩ tăng từ 8,7 năm (1975) lên 10,9 năm (1995) rồi giảm còn 8,6 năm (2025) [[2026-12-03_radar_Beyond_the_Implant_AI_and_the_|nguồn]]
 - Kết hợp CNN với lý thuyết đáp ứng câu hỏi (IRT) trong thi thích ứng trên máy để ước lượng năng lực chính xác hơn khi ít dữ liệu [[2026-12-03_radar_Convolutional_Neural_Network-D|nguồn]]

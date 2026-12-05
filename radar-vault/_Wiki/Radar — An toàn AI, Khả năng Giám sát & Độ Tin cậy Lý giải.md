@@ -12,7 +12,7 @@ aliases:
 - GRCS
 - Unfaithful Reasoning
 - AI Oversight
-updated: '2026-12-04'
+updated: '2026-12-05'
 status: draft
 source_count: 2
 ---
@@ -42,6 +42,7 @@ source_count: 2
 - [[2026-12-04_radar_Evidence_and_Trends_in_AI_Moni|Evidence and Trends in AI Monitorability]] · [link](https://arxiv.org/abs/2612.03862) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Bất cập Bảo mật và Sai lệch Ngôn ngữ-Chữ viết trên các Mô hình AI]]
 - [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent]]
 - [[Radar — Rủi ro chuỗi cung ứng và giám sát AI agent — mô hình tải về, skill, runtime]]
 - [[Radar — Căn chỉnh và an toàn mô hình — giám sát, reward hacking, chuẩn mực văn hoá]]

@@ -26,7 +26,7 @@ updated: '2026-11-03'
 - FreeToken cho phép chạy các mô hình Mixture-of-Experts (MoE) quy mô 290B+ cục bộ trên phần cứng máy tính cá nhân.
 - Anthropic phát hành Sandbox Runtime (`srt`) giúp giới hạn quyền truy cập hệ thống tệp và mạng của AI Agent ở cấp HĐH.
 - Jan tiếp tục hoàn thiện nền tảng chạy LLM offline 100% thay thế ChatGPT trên máy tính.
-- [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak|AiSOC]] cung cấp giải pháp SOC mã nguồn mở sử dụng LLM agent để phân loại, điều tra sự cố an ninh mạng có ghi lại nhật ký lập luận.
+- [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak|AiSOC]] cung cấp giải pháp SOC mã nguồn mở sử dụng [[Radar — Kiến trúc Bộ nhớ và Quản lý Ngữ cảnh cho AI Agent|LLM agent]] để phân loại, điều tra sự cố an ninh mạng có ghi lại nhật ký lập luận.
 
 ## Chi tiết
 

@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 5
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-10-05'
-status: draft
-source_count: 5
 ---
 
 # Ứng dụng di động và Trình quản lý đa phương tiện — Chi tiết

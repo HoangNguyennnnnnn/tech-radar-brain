@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Qwen4-35B-A3B", "Qwen4-Max", "vLLM", "Qwen Cloud", "Mã nguồn mở"]
-updated: 2026-12-04
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Qwen4-35B-A3B
+- Qwen4-Max
+- vLLM
+- Qwen Cloud
+- Mã nguồn mở
+updated: '2026-12-05'
 status: draft
 source_count: 1
 ---
@@ -24,3 +33,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-04_radar_Qwen4-35B-A3B|Qwen4-35B-A3B]] · [link](https://huggingface.co/Qwen/Qwen4-35B-A3B) · 📅 Fri, 04 Dec 2026 02:12:12 +0000
+
+## Liên quan
+- [[Radar — Kỹ thuật Tối ưu Thuật toán, Hợp nhất Mô hình và Giải mã Tri thức (LLM]]

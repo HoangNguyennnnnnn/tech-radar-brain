@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-05
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.05574
+published: "Fri, 04 Dec 2026 00:00:00 -0500"
+---
+
+# SIREN: Semantic Index for REcognition of aNything
+
+> Nguồn: https://arxiv.org/abs/2612.05574 · 📅 Fri, 04 Dec 2026 00:00:00 -0500
+
+arXiv:2612.05574v1 Announce Type: new 
+Abstract: Semantic world representations must preserve the identity of particular entities across observations, not merely encode their categories. We ask whether the visual evidence needed to find an enrolled instance can be compressed into a few discrete tokens. We introduce \textbf{SIREN} (\textbf{S}emantic \textbf{I}ndex for \textbf{RE}cognition of a\textbf{N}ything), a framework that encodes multiple boxed reference views as an ordered Semantic ID (SID). A reference encoder computes this code once, and a 0.8B grounding decoder reuses it to localize the target or reject it as absent without rereading the references. SIREN learns the interface through straight-through Gumbel--Softmax routing and a conditional-entropy regularizer that discourages different identities from sharing a SID. We introduce SIREN-B, a two-tier benchmark spanning four visual domains with target-present queries and target-absent queries containing fine-grained distractors. We retain the original benchmark comparison for context and report a subsequent archive audit that limits its interpretation: one matching checkpoint archive lists all evaluation signatures among its configured continuation inputs. The historical table describes the original evaluation and query input counts; it does not establish held-out performance or an end-to-end speedup.

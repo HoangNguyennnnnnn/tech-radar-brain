@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - RAG
 - embedding
@@ -16,8 +17,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-05'
 ---
 
 # Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker
@@ -58,3 +58,6 @@ updated: 2026-12-04
 - [[2026-11-21_radar_From_Fragmentation_to_Fusion_A|From Fragmentation to Fusion: A Survey and Roadmap for Omnimodal Embeddings]] · [link](https://arxiv.org/abs/2611.00172) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_DEO_Training-Free_Direct_Embed|DEO: Training-Free Direct Embedding Optimization for Negation-Aware Retrieval]] · [link](https://arxiv.org/abs/2603.09185) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Asking_but_Missing_Decision_Co|Asking but Missing: Decision Coverage in Natural-Language Data Querying]] · [link](https://arxiv.org/abs/2611.23864) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Trích xuất Tri thức, Phân tích Ngôn ngữ và Ứng dụng AI Chuyên ngành]]

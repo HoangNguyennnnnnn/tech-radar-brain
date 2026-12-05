@@ -1,8 +1,20 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["ASR", "agent giọng nói", "Rumble-2-Flash", "Open ASR Leaderboard", "timestamp", "Whisper", "phương ngữ Hy Lạp", "SpeechLLM"]
-updated: 2026-12-04
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- ASR
+- agent giọng nói
+- Rumble-2-Flash
+- Open ASR Leaderboard
+- timestamp
+- Whisper
+- phương ngữ Hy Lạp
+- SpeechLLM
+updated: '2026-12-05'
 status: draft
 source_count: 9
 ---
@@ -32,3 +44,7 @@ source_count: 9
 - [[2026-11-26_radar_An_Indic_Voice_Agent_with_CUGA|An Indic Voice Agent with CUGA]] · [link](https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga) · 📅 Wed, 25 Nov 2026 10:22:09 GMT
 - [[2026-11-21_radar_Rumble-2-Flash_an_open_05B_spe|Rumble-2-Flash: an open 0.5B speech model for 40+ languages]] · [link](https://huggingface.co/blog/rumble-2-flash) · 📅 Wed, 18 Nov 2026 00:00:00 GMT
 - [[2026-11-21_radar_Show_HN_An_API_for_word_timest|Show HN: An API for word timestamps from speech, 75% within 20ms]] · [link](https://quebec.yarn.so) · 📅 Tue, 17 Nov 2026 15:16:45 +0000
+
+## Liên quan
+- [[Radar — Mô hình Hoá Giọng nói, Xử lý Âm thanh và Hiệu chỉnh Chuỗi Văn bản Trực tiếp]]
+- [[Radar — Xử lý Ngôn ngữ Tự nhiên, Xử lý Giọng nói và Retrieval cho Ngôn ngữ Ít tài nguyên]]

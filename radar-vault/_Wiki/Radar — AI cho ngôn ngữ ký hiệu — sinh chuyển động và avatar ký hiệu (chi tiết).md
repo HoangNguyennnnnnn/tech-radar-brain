@@ -19,7 +19,7 @@ updated: 2026-12-03
 3 bài arXiv trong cùng tháng về công nghệ [[Radar — AI cho ngôn ngữ ký hiệu — sinh chuyển động và avatar ký hiệu|ngôn ngữ ký hiệu]] cho người khiếm thính.
 
 - Optimal transport phổ cho sinh [[Radar — AI cho ngôn ngữ ký hiệu — sinh chuyển động và avatar ký hiệu|ngôn ngữ ký hiệu]] có nhận biết động học (từ văn bản sang chuỗi tư thế). [[2026-11-28_radar_Spectral_Optimal_Transport_for|nguồn]]
-- SEEL: sinh ngôn ngữ ký hiệu 3D end-to-end bằng mô hình ngôn ngữ, thay cho quy trình hai giai đoạn tokenizer chuyển động + mô hình ngôn ngữ. [[2026-11-27_radar_SEEL_Towards_End-to-End_3D_Sig|nguồn]]
+- SEEL: sinh [[Radar — AI cho ngôn ngữ ký hiệu — sinh chuyển động và avatar ký hiệu|ngôn ngữ ký hiệu]] 3D end-to-end bằng mô hình ngôn ngữ, thay cho quy trình hai giai đoạn tokenizer chuyển động + mô hình ngôn ngữ. [[2026-11-27_radar_SEEL_Towards_End-to-End_3D_Sig|nguồn]]
 - OrdiHand-GS: theo dõi có dẫn đường thứ tự và avatar Gaussian tinh chỉnh bàn tay cho người ký hiệu số, xử lý lỗi khi hai tay bắt chéo. [[2026-11-27_radar_OrdiHand-GS_Ordinal-Guided_Tra|nguồn]]
 
 ## Nguồn (3)

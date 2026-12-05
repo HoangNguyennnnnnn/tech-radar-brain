@@ -26,7 +26,7 @@ Một tin và 5 bài arXiv về giảm chi phí chạy LLM và agent.
 - [[Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt|DoorDash]] giảm 98% chi phí tìm kiếm dùng LLM mà không mất độ chính xác (227 điểm HN). [[2026-12-01_radar_DoorDash_reduced_LLM_search_co|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
-1 bài arXiv (3/12) về tối ưu prompt.
+1 bài arXiv (3/12) về [[Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt|tối ưu prompt]].
 
 - DualBO: tối ưu prompt hộp đen bằng sinh ứng viên đa dạng và [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu Bayes]] gắn cả ngữ nghĩa lẫn hành vi [[2026-12-03_radar_DualBO_Diversity-Aware_Candida|nguồn]]
 

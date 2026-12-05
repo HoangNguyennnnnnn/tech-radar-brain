@@ -11,7 +11,7 @@ aliases:
 - Multi-Surface Attack
 - Privacy Leakage
 - Mechanical Conscience
-updated: '2026-12-04'
+updated: '2026-12-05'
 status: draft
 source_count: 5
 ---
@@ -46,6 +46,7 @@ source_count: 5
 - [[2026-12-04_radar_I_Know_Better_Than_You_Evaluat|"I Know Better Than You" : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows]] · [link](https://arxiv.org/abs/2612.03914) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Bất cập Bảo mật và Sai lệch Ngôn ngữ-Chữ viết trên các Mô hình AI]]
 - [[Radar — Lỗi Nhận thức và Sự Cố Đáng Tin Cậy của AI Agent]]
 - [[Radar — An toàn AI, Khả năng Giám sát & Độ Tin cậy Lý giải]]
 - [[Radar — Hạn chế và sai số tồn tại trong đánh giá và thực thi của LLM]]

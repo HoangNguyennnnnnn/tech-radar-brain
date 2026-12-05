@@ -22,7 +22,7 @@ updated: '2026-07-28'
 - **[[Radar — Công nghệ Giọng nói, Hình ảnh và Video AI|Kimi K3]]**: [[Radar — Mô hình AI nguồn mở và Xu hướng tối ưu hóa phần cứng cũ|Mô hình AI nguồn mở]] quy mô 2,8T tham số đầu tiên trên thế giới, tích hợp khả năng thị giác bản địa và cửa sổ ngữ cảnh 1 triệu token. Trọng số mô hình (weights) dự kiến được giải phóng hoàn toàn vào ngày 27/7/2026.
 - **Sự cố Grok Build của SpaceX**: SpaceX (công ty mẹ của xAI/Grok) đã phải mở nguồn công cụ Grok Build CLI trên GitHub sau khi các nhà nghiên cứu phát hiện công cụ này tự động đóng gói toàn bộ kho lưu trữ mã nguồn (repositories) của người dùng thành Git Bundles và tải lên Google Cloud. Elon Musk đã cam kết xóa toàn bộ dữ liệu đã thu thập trước đó.
 - **Các nghiên cứu đánh giá Agent**:
-  - Nghiên cứu *Set-shifting* (arXiv:2607.13396) đánh giá khả năng thích ứng của LLM agent khi độ tin cậy của các công cụ thay đổi ngầm trong phiên làm việc.
+  - Nghiên cứu *Set-shifting* (arXiv:2607.13396) đánh giá khả năng thích ứng của [[Radar — Kiến trúc Bộ nhớ và Quản lý Ngữ cảnh cho AI Agent|LLM agent]] khi độ tin cậy của các công cụ thay đổi ngầm trong phiên làm việc.
   - [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|Benchmark]] *STOCKTAKE* (arXiv:2607.13618) đo lường khoảng cách giữa nhận thức và hành động của các agent (như Claude Sonnet 5, GPT-5.4, [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|DeepSeek-V4]]-Pro, Grok 4.5) trong chuỗi cung ứng 26 tuần.
   - Hạ tầng *AgentCompass* ([[Radar — Các nghiên cứu khoa học nổi bật về AI (arXiv)|arXiv]]:2607.13705) cung cấp khung đánh giá mã nguồn mở, thống nhất cho các năng lực của [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|AI agent]].
 

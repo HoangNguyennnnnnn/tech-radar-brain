@@ -1,5 +1,10 @@
 ---
-aliases: ["OpenAI", "Anthropic", "Jensen Huang", "Thượng viện Mỹ", "Vòng gọi vốn 20 tỷ USD"]
+aliases:
+- OpenAI
+- Anthropic
+- Jensen Huang
+- Thượng viện Mỹ
+- Vòng gọi vốn 20 tỷ USD
 source_count: 2
 status: draft
 tags:
@@ -8,7 +13,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-12-04'
+updated: '2026-12-05'
 ---
 
 # Thị trường, Tài chính và Địa chính trị Ngành AI
@@ -20,7 +25,7 @@ updated: '2026-12-04'
 - OpenAI gặp khó khăn trong việc đóng vòng gọi vốn 20 tỷ USD dù đã giảm mục tiêu từ mức 30 tỷ USD ban đầu.
 - Nhà đầu tư quan ngại về tốc độ đốt tiền và sự thiếu minh bạch tài chính của OpenAI.
 - Anthropic thành công gọi vốn kỷ lục 81 tỷ USD sau khi lên sàn đại chúng (IPO) với định giá 1,5 nghìn tỷ USD.
-- CEO [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Jensen Huang]] của [[NVIDIA]] đối mặt với các câu hỏi gay gắt từ Thượng viện Mỹ liên quan đến thị trường Trung Quốc và các quy định an ninh.
+- CEO [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Jensen Huang]] của [[NVIDIA]] đối mặt với các câu hỏi gay gắt từ Thượng viện Mỹ liên quan đến thị trường [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]] và các quy định an ninh.
 
 ## Chi tiết
 
@@ -31,6 +36,7 @@ updated: '2026-12-04'
 - [[2026-12-04_radar_Jensen_Huangs_defiant_approach|Jensen Huang’s defiant approach during appearance before Senate committee]] · [link](https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031) · 📅 Thu, 03 Dec 2026 23:09:47 +0000
 
 ## Liên quan
+- [[Radar — Giới hạn Tăng trưởng Mô hình và Báo cáo Tài chính NVIDIA]]
 - [[Radar — Cập nhật thị trường AI- Nous Research gọi vốn, Anthropic giảm giá tại Ấn Độ và t]]
 - [[Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI]]
 - [[Radar — Đầu tư, Nhân sự & Xu hướng thị trường Công nghệ-AI]]

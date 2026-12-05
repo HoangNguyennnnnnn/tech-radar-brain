@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["PMC-InterCPT", "Multimodal Continued Pretraining", "Context-Grounded Reconstruction", "Qwen3.5", "Medical MLLM"]
-updated: 2026-12-04
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- PMC-InterCPT
+- Multimodal Continued Pretraining
+- Context-Grounded Reconstruction
+- Qwen3.5
+- Medical MLLM
+updated: '2026-12-05'
 status: draft
 source_count: 1
 ---
@@ -23,3 +32,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-04_radar_Beyond_Captions_Context-Ground|Beyond Captions: Context-Grounded Reconstruction for Biomedical Multimodal Continued Pretraining]] · [link](https://arxiv.org/abs/2606.01049) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Trích xuất Tri thức, Phân tích Ngôn ngữ và Ứng dụng AI Chuyên ngành]]

@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: '2026-07-23'
+updated: '2026-12-05'
 ---
 
 # Sự hoài nghi về AI và Hành vi của Bot trên Internet — Chi tiết
@@ -28,4 +28,5 @@ updated: '2026-07-23'
 - [[2026-07-16_radar_Optimization_Is_Not_All_You_Ne|Optimization Is Not All You Need]] · [link](https://arxiv.org/abs/2607.11977) · 📅 Wed, 15 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Rủi ro Lừa đảo, Tấn công Trọng số và Vi phạm Quyền Phép Truy cập Web của AI]]
 - [[Radar — Thảo luận, Triết lý & Góc nhìn về Trí tuệ Nhân tạo]]

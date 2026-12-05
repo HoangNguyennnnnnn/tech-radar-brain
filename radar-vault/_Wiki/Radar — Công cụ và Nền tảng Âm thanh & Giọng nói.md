@@ -23,7 +23,7 @@ updated: '2026-09-17'
 ## Điểm chính
 
 - Các công nghệ mới đang cải thiện khả năng tạo và sử dụng âm thanh, giọng nói.
-- VoxCPM2 là hệ thống Text-to-Speech (TTS) không dùng token, hỗ trợ [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] và clone giọng nói.
+- VoxCPM2 là hệ thống [[Radar — Mô hình Hoá Giọng nói, Xử lý Âm thanh và Hiệu chỉnh Chuỗi Văn bản Trực tiếp|Text-to-Speech]] (TTS) không dùng token, hỗ trợ [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] và clone giọng nói.
 - AndroidMic biến điện thoại Android thành micro cho PC.
 
 ## Chi tiết

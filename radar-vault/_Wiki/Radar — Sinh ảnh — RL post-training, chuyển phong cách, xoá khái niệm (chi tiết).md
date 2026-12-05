@@ -24,7 +24,7 @@ updated: 2026-12-04
 - StyleID++: truy xuất phong cách tách khỏi vị trí, giữ nhất quán cấu trúc trên nhiều kiến trúc diffusion — chuyển phong cách bằng attention injection có lỗi do tín hiệu vị trí. [[2026-11-27_radar_StyleID_Position-Decoupled_and|nguồn]]
 - Chọn token ảnh bằng suy luận MAP với cùng [[Radar — Công cụ lập trình & Tối ưu hóa hiệu năng|tokenizer]] — gán mã gần nhất độc lập cho từng [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] không tối ưu cho bộ giải mã. [[2026-11-27_radar_Same_Tokenizer_Better_Tokens_C|nguồn]]
 - MotifFlow: chuyển phong cách không cần huấn luyện từ màu sắc đến hoạ tiết trong rectified flow transformer (FLUX). [[2026-11-27_radar_MotifFlow_Training-Free_Self-C|nguồn]]
-- RL đáng giá bao nhiêu mẫu? So best-of-N với RL [[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|post-training]] cho mô hình text-to-image trên phần thưởng kiểm tra tự động được. [[2026-11-27_radar_How_Many_Samples_Is_RL_Worth_B|nguồn]]
+- RL đáng giá bao nhiêu mẫu? So best-of-N với RL [[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|post-training]] cho mô hình [[Radar — Sinh ảnh — RL post-training, chuyển phong cách, xoá khái niệm|text-to-image]] trên phần thưởng kiểm tra tự động được. [[2026-11-27_radar_How_Many_Samples_Is_RL_Worth_B|nguồn]]
 - Z-Erase: xoá khái niệm cho diffusion transformer một luồng (single-stream) — cơ chế an toàn gỡ khái niệm không mong muốn khỏi mô hình text-to-image. [[2026-11-21_radar_Z-Erase_Enabling_Concept_Erasu|nguồn]]
 - StyleQoRA: LoRA nhận biết chất lượng cho chỉnh sửa ảnh đa phong cách với ít mẫu. [[2026-11-21_radar_StyleQoRA_Quality-Aware_Low-Ra|nguồn]]
 - 'Show, Don't Tell': biến suy luận tiềm ẩn thành chính quá trình sinh ảnh, cho mô hình text-to-image suy luận và tinh chỉnh ngay trong lúc sinh. [[2026-11-21_radar_Show_Dont_Tell_Morphing_Latent|nguồn]]
@@ -34,7 +34,7 @@ updated: 2026-12-04
 6 bài arXiv (3/12) về tăng tốc, gỡ học và chỉnh sửa trong mô hình sinh ảnh.
 
 - Hiểu và gỡ học các đặc trưng thị giác chi tiết (biểu cảm, màu, kết cấu, trạng thái vật) trong mô hình khuếch tán, thay vì xoá cả khái niệm [[2026-12-03_radar_What_Where_and_How_Understandi|nguồn]]
-- fwDiT: chuyển tiếp đặc trưng nội bộ giữa các bước lấy mẫu của diffusion transformer, thay vì chỉ truyền qua latent ít chiều [[2026-12-03_radar_fwDiT_Boosting_Diffusion_Trans|nguồn]]
+- fwDiT: chuyển tiếp [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] nội bộ giữa các bước lấy mẫu của diffusion transformer, thay vì chỉ truyền qua latent ít chiều [[2026-12-03_radar_fwDiT_Boosting_Diffusion_Trans|nguồn]]
 - Bộ đệm bỏ bước cho mô hình khuếch tán: bỏ bước trước rồi bù sai sau để mẫu không trôi khỏi bản không dùng đệm [[2026-12-03_radar_Skip_Now_Correct_Later_Hindsig|nguồn]]
 - Linked flow: sau một bước tiền huấn luyện, flow matching sinh mẫu một bước nhanh và chính xác, tránh giải phương trình vi phân tốn kém [[2026-12-03_radar_Linked_flows_-_accelerating_fl|nguồn]]
 - Huấn luyện mô hình khuếch tán trên đa tạp cong theo kiểu khử nhiễu (DSM) nhờ thêm động lượng và tách bước, thay cho cách khớp điểm ngầm tốn kém [[2026-12-03_radar_Enabling_Denoising_Score_Match|nguồn]]

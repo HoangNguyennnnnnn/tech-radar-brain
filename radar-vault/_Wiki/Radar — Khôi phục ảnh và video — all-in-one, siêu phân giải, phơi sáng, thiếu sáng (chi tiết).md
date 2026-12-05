@@ -21,7 +21,7 @@ updated: 2026-12-04
 - Thiết kế attention và feed-forward hiệu quả cho [[Radar — Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng|khôi phục ảnh]] all-in-one ở các tầng độ phân giải cao vốn tốn tính toán. [[2026-11-27_radar_What_Is_Redundant_at_High_Reso|nguồn]]
 - Tách dịch chuyển môi trường/cảm biến khỏi giao thức thu thập trong benchmark thị giác vật lý (chọn tham số camera theo môi trường). [[2026-11-27_radar_Separating_Environment_and_Sen|nguồn]]
 - [[Radar — Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng|Siêu phân giải]] dựa trên ảnh tham chiếu chính xác hơn: chỉ chuyển phần chi tiết tin cậy, tránh chi tiết trông thuyết phục nhưng sai nội dung. [[2026-11-27_radar_Recovering_What_Matters_Transf|nguồn]]
-- Trình mô phỏng 3D sinh dữ liệu có nhãn cho camera SPAD thụ động (photon đơn, phơi sáng ngắn cho thiếu sáng) vốn khan hiếm dữ liệu. [[2026-11-27_radar_A_3D_Simulator_for_Passive_SPA|nguồn]]
+- Trình mô phỏng 3D sinh dữ liệu có nhãn cho [[Radar — Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng|camera SPAD]] thụ động (photon đơn, phơi sáng ngắn cho thiếu sáng) vốn khan hiếm dữ liệu. [[2026-11-27_radar_A_3D_Simulator_for_Passive_SPA|nguồn]]
 - Khôi phục và tăng cường video zero-shot với sự hỗ trợ của mô hình khuếch tán video, tránh nhấp nháy theo thời gian khi áp phương pháp ảnh lên video. [[2026-11-21_radar_Zero-Shot_Video_Restoration_an|nguồn]]
 - Xét lại hiệu chỉnh phơi sáng cho suy giảm không đồng đều theo không gian — nhiều lỗi phơi sáng cùng tồn tại trong một ảnh thực. [[2026-11-21_radar_Rethinking_Exposure_Correction|nguồn]]
 

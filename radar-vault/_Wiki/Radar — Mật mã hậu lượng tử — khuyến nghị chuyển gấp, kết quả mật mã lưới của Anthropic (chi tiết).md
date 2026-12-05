@@ -18,10 +18,10 @@ updated: 2026-12-03
 
 Bảy tin trong hai tuần về chuyển đổi sang [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic|mật mã hậu lượng tử]] và kết quả [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic|mật mã lưới]] đến từ một lab AI.
 
-- Jason Donenfeld (WireGuard) công bố hướng WireGuard hậu lượng tử và WireGuard v2, viện dẫn các tiến bộ toán học nhờ AI có thể ảnh hưởng an ninh mật mã. [[2026-12-03_radar_Post_Quantum_WireGuard_WireGua|nguồn]]
+- Jason Donenfeld ([[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic|WireGuard]]) công bố hướng WireGuard hậu lượng tử và WireGuard v2, viện dẫn các tiến bộ toán học nhờ AI có thể ảnh hưởng an ninh mật mã. [[2026-12-03_radar_Post_Quantum_WireGuard_WireGua|nguồn]]
 - OpenSSH khuyến nghị mọi kết nối SSH dùng trao đổi khoá hậu lượng tử; mặc định từ bản 9.0 (4/2022, sntrup761x25519-sha512), bổ sung thuật toán mới từ 9.9. [[2026-12-03_radar_OpenSSH_Post-Quantum_Cryptogra|nguồn]]
 - NSA khuyến nghị chuyển NGAY sang mật mã hậu lượng tử để bảo vệ hệ thống quốc gia (tin 560 điểm trên HN). [[2026-12-02_radar_NSA_Advises_Immediate_Transiti|nguồn]]
-- Bài 'Post-quantum cryptography is still safe': ngày 30/11 Anthropic công bố 4 bài toán học về mật mã lưới kèm chứng minh Lean; bài chính đưa chiến lược mới cho bài toán lưới nền của ML-DSA/ML-KEM nhưng thuần lý thuyết, không ảnh hưởng hệ đang triển khai. [[2026-12-01_radar_Post-quantum_cryptography_is_s|nguồn]]
+- Bài '[[Radar — Cảnh báo Lỗ hổng Mật mã ECC P-256 và Nguy cơ Giải mã từ AI|Post-quantum cryptography]] is still safe': ngày 30/11 Anthropic công bố 4 bài toán học về mật mã lưới kèm chứng minh Lean; bài chính đưa chiến lược mới cho bài toán lưới nền của ML-DSA/ML-KEM nhưng thuần lý thuyết, không ảnh hưởng hệ đang triển khai. [[2026-12-01_radar_Post-quantum_cryptography_is_s|nguồn]]
 - Đánh giá ban đầu của các nhà mật mã được Anthropic chia sẻ kết quả từ 16/11: hoan nghênh nghiên cứu mật mã của lab AI có công bố trách nhiệm, đánh giá tác động lên mật mã lưới (họ PQC chủ đạo). [[2026-12-01_radar_Initial_Assessment_of_Anthropi|nguồn]]
 - Cloudflare Radar công bố số liệu mức áp dụng mã hoá hậu lượng tử (147 điểm HN). [[2026-11-30_radar_Post-Quantum_Encryption_Adopti|nguồn]]
 - Andrew Curran: Anthropic đạt đột phá lớn về phân tích mã lý thuyết, trình bày 17/11 tại Lattice Frontier Workshop kín ở MIT CSAIL, có chuyên gia chuẩn hậu lượng tử của NIST tham dự. [[2026-11-30_radar_Anthropic_has_made_a_major_bre|nguồn]]

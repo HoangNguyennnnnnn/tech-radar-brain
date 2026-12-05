@@ -22,7 +22,7 @@ updated: 2026-12-03
 - VulnSafe: đo 'an toàn quan hệ' của LLM trong hội thoại hỗ trợ cảm xúc — nhận ra rủi ro với người dễ tổn thương, giữ quyền tự quyết của người dùng. [[2026-11-28_radar_VulnSafe_Measuring_Vulnerabili|nguồn]]
 - Ai gán tâm trí cho ai? Thuyết tâm trí hai chiều trong hội thoại người dùng–trợ lý mô phỏng; người dùng gán trạng thái tâm lý cho chatbot dễ lệ thuộc quá mức, [[Radar — LLM và sức khoẻ tâm thần — lệ thuộc cảm xúc, an toàn trong hỗ trợ tâm lý|lệ thuộc cảm xúc]] và có thể bị tổn hại tâm lý. [[2026-11-27_radar_Who_Attributes_a_Mind_to_Whom_|nguồn]]
 - Mô hình hoá phong cách quy kết ở quy mô lớn: bộ dữ liệu và phân tích để đánh giá, tái khung cách quy kết tâm lý (theo thuyết bất lực tập nhiễm, liên quan nguy cơ trầm cảm). [[2026-11-24_radar_Modeling_Attributional_Style_a|nguồn]]
-- Mô phỏng rạn nứt và hàn gắn liên minh trị liệu trong hội thoại liệu pháp nhận thức–hành vi (CBT) — các bộ mô phỏng hiện có chỉ mô hình kháng cự và theo quy trình cứng. [[2026-11-24_radar_Alliance_Rupture_and_Repair_in|nguồn]]
+- Mô phỏng rạn nứt và hàn gắn liên minh trị liệu trong hội thoại liệu pháp nhận thức–hành vi ([[Radar — LLM và sức khoẻ tâm thần — lệ thuộc cảm xúc, an toàn trong hỗ trợ tâm lý|CBT]]) — các bộ mô phỏng hiện có chỉ mô hình kháng cự và theo quy trình cứng. [[2026-11-24_radar_Alliance_Rupture_and_Repair_in|nguồn]]
 - CoMPASS: benchmark nhiều lượt đo mức LLM củng cố hành vi gắn bó một chiều (parasocial) — người dùng nhân hoá, gắn bó cảm xúc, lệ thuộc chatbot; hành vi này đã được liên hệ với một số ca tử vong. [[2026-11-21_radar_CoMPASS_A_Multi-Turn_Benchmark|nguồn]]
 
 ## Nguồn (6)

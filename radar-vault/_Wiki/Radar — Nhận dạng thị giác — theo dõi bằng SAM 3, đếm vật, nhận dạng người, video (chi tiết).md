@@ -29,7 +29,7 @@ Một tin và 11 bài arXiv về nhận dạng và hiểu hình ảnh, video.
 - Identity World Model: [[Radar — Nhận dạng thị giác — theo dõi bằng SAM 3, đếm vật, nhận dạng người, video|nhận dạng người]] trong một thế giới tiềm ẩn 'tưởng tượng', gắn danh tính với đặc điểm bền thay vì quần áo, tư thế, góc nhìn. [[2026-11-21_radar_Identity_World_Model_Recognizi|nguồn]]
 - Phân đoạn vật thể ngụy trang trong điều kiện ảnh suy giảm thực tế bằng tách nhân tố nội dung và suy giảm. [[2026-11-21_radar_Beyond_Restoration_Content-Deg|nguồn]]
 - Mô hình nền thị giác có thật sự 'nền tảng' cho phân đoạn ảnh kính hiển vi điện tử dị loại không. [[2026-11-21_radar_Are_Vision_Foundation_Models_F|nguồn]]
-- tamserve (Show HN): theo dõi đối tượng thời gian thực trên camera trực tiếp bằng SAM 3 — gõ 'forklift' là tìm và bám; SAM 3 gốc chỉ ~8 fps và hết bộ nhớ với video dài. [[2026-11-21_radar_Show_HN_Open-source_real-time_|nguồn]]
+- tamserve (Show HN): [[Radar — Nhận dạng thị giác — theo dõi bằng SAM 3, đếm vật, nhận dạng người, video|theo dõi đối tượng]] thời gian thực trên camera trực tiếp bằng SAM 3 — gõ 'forklift' là tìm và bám; SAM 3 gốc chỉ ~8 fps và hết bộ nhớ với video dài. [[2026-11-21_radar_Show_HN_Open-source_real-time_|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 4 bài arXiv (3/12) về phân đoạn và nhận dạng ảnh.

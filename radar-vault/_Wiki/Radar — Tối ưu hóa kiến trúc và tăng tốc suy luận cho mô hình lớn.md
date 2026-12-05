@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Millie 2
 - MAB-Sparse
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-04'
+updated: '2026-12-05'
 ---
 
 # Tối ưu hóa kiến trúc và tăng tốc suy luận cho mô hình lớn
@@ -39,6 +39,7 @@ updated: '2026-12-04'
 - [[2026-12-04_radar_InfiX-V1_New_Progressive_Train|InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence]] · [link](https://arxiv.org/abs/2611.41324) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Nâng cấp Kiến trúc Mô hình và Nhúng Thuật toán vào Trọng số Mô hình Ngôn ngữ]]
 - [[Radar — Mô hình looped và recurrent-depth — lặp lớp để suy luận nhiều hơn mỗi token]]
 - [[Radar — Tăng tốc và tối ưu hóa kiến trúc Transformer và Diffusion Language Models]]
 - [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention]]

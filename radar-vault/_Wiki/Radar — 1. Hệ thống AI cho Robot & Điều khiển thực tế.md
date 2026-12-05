@@ -22,7 +22,7 @@ updated: '2026-12-04'
 
 ## Điểm chính
 
-- Các mô hình [[Radar — Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot|VLA]] (Vision-Language-Action) đang được cải tiến để xử lý tốt hơn trong môi trường thực tế (thời tiết xấu, thay đổi ánh sáng).
+- Các mô hình [[Radar — Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot|VLA]] ([[Radar — AI trong Robot Tự chủ (Physical AI) và Giao diện Người dùng (GUI Agents)|Vision-Language-Action]]) đang được cải tiến để xử lý tốt hơn trong môi trường thực tế (thời tiết xấu, thay đổi ánh sáng).
 - Xu hướng sử dụng "World Models" để dự đoán tương lai và lập kế hoạch hành động cho robot/UAV.
 - Ứng dụng AI vào phần cứng cũ (ví dụ: xe Jeep 1994) thông qua vi điều khiển (ESP32) để tự động hóa.
 - Giải pháp định tuyến (routing) chuyên biệt cho các tình huống khẩn cấp trong xe tự lái giúp giảm tỷ lệ va chạm.

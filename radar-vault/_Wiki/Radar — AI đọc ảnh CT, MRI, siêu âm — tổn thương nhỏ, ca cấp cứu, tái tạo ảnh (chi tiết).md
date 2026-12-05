@@ -20,7 +20,7 @@ updated: 2026-12-04
 
 - MLLM có học được từ chính lần bỏ sót để tìm di căn não nhỏ không — ở 384 px, tổn thương 0,1 mL chiếm chưa tới một phần tư token thị giác. [[2026-11-28_radar_Can_Its_Own_Misses_Teach_an_ML|nguồn]]
 - CHD-Bench: chẩn đoán bệnh tim bẩm sinh qua khám tương tác như bác sĩ (cuộn lát CT/[[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI]], xoay ảnh [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera|tái dựng 3D]]). [[2026-11-28_radar_CHD-Bench_Diagnosing_Congenita|nguồn]]
-- Siêu âm cơ: hình học khung lưu, cách ngoại suy bó cơ ra ngoài ảnh và việc overfit bảng xếp hạng công khai làm sai lệch số đo tự động. [[2026-11-27_radar_Frame_geometry_fascicle_extrap|nguồn]]
+- [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|Siêu âm]] cơ: hình học khung lưu, cách ngoại suy bó cơ ra ngoài ảnh và việc overfit bảng xếp hạng công khai làm sai lệch số đo tự động. [[2026-11-27_radar_Frame_geometry_fascicle_extrap|nguồn]]
 - 'Đừng để tiên nghiệm chữa lành bất thường': tiên nghiệm sinh khôi phục ảnh y khoa từ đo đạc thiếu có thể xoá chính tổn thương cần phát hiện — đề xuất neo chọn lọc phần đo tin cậy. [[2026-11-27_radar_Do_Not_Let_the_Prior_Heal_the_|nguồn]]
 - CROSS-Calib: hiệu chuẩn kênh có chọn lọc cho tái tạo ảnh siêu âm, loại nhiễu thoáng qua mà vẫn giữ tiếng vọng hợp lệ. [[2026-11-27_radar_CROSS-Calib_Selective_Channel_|nguồn]]
 - BreathSplat: neo một chuyển động mượt vào pha thở cho chụp CT chùm nón 4D, khi mỗi pha chỉ được chụp từ vài góc. [[2026-11-27_radar_BreathSplat_Grounding_One_Smoo|nguồn]]

@@ -22,7 +22,7 @@ Tin và nghiên cứu về datacenter AI: điểm chuẩn hiệu năng, vận h�
 - GreenDynaMix: suy luận MoE LLM với độ chính xác hỗn hợp động nhận biết nhiệt — suy luận liên tục sinh nhiệt làm silicon lão hoá nhanh, giảm [[Radar — Hạ tầng AI quy mô lớn — hiệu năng, chi phí, nhiệt và sự cố phần cứng|độ tin cậy GPU]]. [[2026-11-27_radar_GreenDynaMix_Thermal-Aware_Dyn|nguồn]]
 - HardwareDx: hệ mô hình đồ thị nền cho sửa chữa máy trong datacenter — lỗi phần cứng ở cụm AI siêu lớn có thể làm đình trệ job huấn luyện trị giá hàng triệu USD. [[2026-11-21_radar_HardwareDx_A_Foundational_Grap|nguồn]]
 - [[NVIDIA]] Mission Control [[Radar — Chính sách và Quản lý AI|quản lý AI]] factory [[Radar — Hạ tầng bán dẫn, Làm mát & Trung tâm dữ liệu (Semiconductor, Cooling & Data Cent|làm mát]] bằng chất lỏng ([[Radar — Hạ tầng AI quy mô lớn — hiệu năng, chi phí, nhiệt và sự cố phần cứng|Vera Rubin NVL72]]): phối hợp tính toán, điện và làm mát; xử lý rò rỉ cần dừng tải, cô lập node, điều khiển mạch điện và van. [[2026-11-26_radar_Manage_Liquid-Cooled_AI_Factor|nguồn]]
-- MLPerf Training v6.1: kiến trúc NVIDIA Vera Rubin ra mắt và thắng cả 7 bài; Vera Rubin NVL72 nhanh tới 2 lần Blackwell Ultra. [[2026-11-21_radar_NVIDIA_Vera_Rubin_NVL72_Achiev|nguồn]]
+- [[Radar — Hạ tầng AI quy mô lớn — hiệu năng, chi phí, nhiệt và sự cố phần cứng|MLPerf]] Training v6.1: kiến trúc NVIDIA Vera Rubin ra mắt và thắng cả 7 bài; Vera Rubin NVL72 nhanh tới 2 lần Blackwell Ultra. [[2026-11-21_radar_NVIDIA_Vera_Rubin_NVL72_Achiev|nguồn]]
 - MLPerf Endpoints v1.0 (đo suy luận agentic: coding, workflow doanh nghiệp): NVIDIA Vera Rubin NVL72 dẫn đầu. [[2026-11-21_radar_NVIDIA_Vera_Rubin_NVL72_Leads_|nguồn]]
 
 ## Nguồn (6)

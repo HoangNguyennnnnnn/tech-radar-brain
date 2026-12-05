@@ -29,7 +29,7 @@ updated: 2026-12-04
 - Đối xứng hoá lúc test: luật scaling cho học không phụ thuộc mô hình khi bài toán có cấu trúc đối xứng. [[2026-11-21_radar_Test-Time_Symmetrization_Scali|nguồn]]
 - Đường tắt hay ghi nhớ? Xét lại việc làm hỏng dữ liệu (bỏ danh từ, xáo trộn từ) trong các tác vụ hiểu ngôn ngữ với LLM. [[2026-11-21_radar_Shortcuts_or_Memorisation_Revi|nguồn]]
 - 'Partition, Prompt, Aggregate': tự nhất quán thống kê khi dùng LLM làm suy luận có điều kiện qua in-context learning. [[2026-11-21_radar_Partition_Prompt_Aggregate_Sta|nguồn]]
-- Học 'đọc' sự kiện để theo dõi trạng thái chính xác với LLM đóng băng: bộ chọn đọc từng chuyển tiếp, thanh ghi số nguyên bên ngoài ghép kết quả. [[2026-11-21_radar_Learning_to_Read_Events_for_Ex|nguồn]]
+- Học 'đọc' sự kiện để [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|theo dõi trạng thái]] chính xác với LLM đóng băng: bộ chọn đọc từng chuyển tiếp, thanh ghi số nguyên bên ngoài ghép kết quả. [[2026-11-21_radar_Learning_to_Read_Events_for_Ex|nguồn]]
 - Thăm dò tối giản năng lực 'mô hình hoá nhiệm vụ' của LLM — làm việc mà bước kế tiếp phụ thuộc vào mọi thứ đã xảy ra, như agent chạy dài. [[2026-11-21_radar_A_minimal_probe_of_task_modeli|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**

@@ -36,7 +36,7 @@ updated: 2026-12-03
 - Sự bùng nổ của các môi trường làm việc đa agent (Multi-agent workspace) cho phép phân công công việc giữa Chỉ huy (Commander) và các Agent chuyên trách.
 - Runtime chuyên biệt như [[Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent|Herdr]] giúp duy trì phiên làm việc của agent dưới dạng server chạy ngầm, không bị gián đoạn khi ngắt kết nối SSH hay đóng ứng dụng.
 - Trí nhớ dùng chung giữa các agent được giải quyết thông qua sổ nhật ký chung (logbook) lưu dưới dạng file [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] ([[Radar — AI Cục bộ, Thực thi An toàn và Bộ nhớ Agent|Obsidian Second Brain]] Crew).
-- Ra mắt chuẩn giao thức kết nối mở UHP (Unified Harness Protocol) và hạ tầng HarnessRouter giúp hợp nhất các CLI agent như Claude Code, Codex, Hermes.
+- Ra mắt chuẩn giao thức kết nối mở UHP (Unified [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|Harness]] Protocol) và hạ tầng HarnessRouter giúp hợp nhất các CLI agent như Claude Code, Codex, Hermes.
 - Xu hướng phát triển ứng dụng desktop cục bộ quản lý đa agent như OpenBot, Orkas, OpenMausBot, KiroCrew.
 - Các mô hình phân công agent chuyên biệt bùng nổ: cấu trúc 49 agent theo phân cấp studio game, cơ chế ủy quyền subagent trong Pi, điều phối tmux song song qua CAO.
 - Tối ưu hóa hiệu năng khung làm việc agent nhẹ: mini-swe-agent chỉ với 100 dòng Python đạt điểm số trên 74% trên [[Radar — Môi trường phát triển và Huấn luyện Agentic|SWE-bench]] Verified.

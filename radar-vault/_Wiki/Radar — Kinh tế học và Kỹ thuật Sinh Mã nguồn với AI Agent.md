@@ -28,7 +28,7 @@ updated: '2026-12-04'
 - Xây dựng engine vật lý kỹ thuật 300k dòng code solo nhờ sử dụng coding agent và bộ giải định tính (deterministic solver).
 - PreVision đề xuất World Model dự báo trạng thái sản phẩm thay vì dự báo quan sát ngắn hạn cho coding agent.
 - Paper2Frame tự động chuyển đổi thuật toán từ bài báo khoa học thành mã nguồn tích hợp chuẩn vào các framework sẵn có.
-- Quy luật mở rộng bộ nhớ agent (Agent Memory [[Radar — Nghiên cứu Lý thuyết Mô hình AI và Khoa học Hành vi|Scaling Laws]]) giúp tăng tốc gấp 2,9 lần chi phí tìm kiếm kernel [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention|Trainium]] đã xác thực.
+- Quy luật mở rộng [[Radar — Bộ nhớ dài hạn và quản lý ngữ cảnh cho agent LLM|bộ nhớ agent]] (Agent Memory [[Radar — Nghiên cứu Lý thuyết Mô hình AI và Khoa học Hành vi|Scaling Laws]]) giúp tăng tốc gấp 2,9 lần chi phí tìm kiếm kernel [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention|Trainium]] đã xác thực.
 
 ## Chi tiết
 

@@ -30,7 +30,7 @@ Một tin và 6 bài arXiv về hệ nhiều agent LLM phối hợp.
 3 bài arXiv (3/12) về cách các agent tranh luận, thiết kế workflow và giao tiếp với nhau.
 
 - DISSENT: trong tranh luận nhiều agent, xu nịnh và a dua có thể dập ý kiến trái chiều hữu ích và kéo agent về đa số sai; bài điều khiển quá trình dựa trên bằng chứng để giữ bất đồng có ích [[2026-12-03_radar_DISSENT_Breaking_False_Consens|nguồn]]
-- ReMAS: tìm thiết kế workflow đa agent tái dùng được giữa nhiều tình huống, giảm chi phí token thực thi khi tìm kiếm [[2026-12-03_radar_ReMAS_Cross-Scenario_Reusable_|nguồn]]
+- [[Radar — Hệ đa agent — điều phối, quản trị, thông đồng và đánh giá|ReMAS]]: tìm thiết kế workflow đa agent tái dùng được giữa nhiều tình huống, giảm chi phí token thực thi khi tìm kiếm [[2026-12-03_radar_ReMAS_Cross-Scenario_Reusable_|nguồn]]
 - PreLat: các mô hình khác họ trao đổi trạng thái prefill như thông điệp ẩn thay vì văn bản, khỏi giải mã từng token [[2026-12-03_radar_PreLat_Prefill_States_as_Laten|nguồn]]
 
 ## Nguồn (10)

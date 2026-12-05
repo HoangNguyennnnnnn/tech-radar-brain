@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Vela
 - Data Formulator
 - PipePipe
 - Vega-App
-updated: '2026-10-05'
-status: draft
 source_count: 4
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-05'
 ---
 
 # Đồ họa, Phân tích dữ liệu & Đa phương tiện (Graphics, Data & Media)

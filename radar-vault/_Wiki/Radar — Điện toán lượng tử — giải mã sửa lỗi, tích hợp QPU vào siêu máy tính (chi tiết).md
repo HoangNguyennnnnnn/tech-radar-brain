@@ -19,7 +19,7 @@ updated: '2026-12-04'
 Hai tin và một bài arXiv về [[Radar — Điện toán lượng tử — giải mã sửa lỗi, tích hợp QPU vào siêu máy tính|điện toán lượng tử]].
 
 - Học máy lượng tử phát hiện chữ ký viết tay giả từ ảnh tĩnh (thiếu áp lực bút, thời gian, thứ tự nét). [[2026-11-27_radar_Quantum_Machine_Learning_for_S|nguồn]]
-- NVIDIA [[Radar — Điện toán lượng tử — giải mã sửa lỗi, tích hợp QPU vào siêu máy tính|Groq 3 LPX]] (LPU cho suy luận độ trễ thấp) được dùng để giải mã sửa lỗi lượng tử (QEC) — khâu then chốt của máy lượng tử chịu lỗi. [[2026-12-02_radar_Run_Low-Latency_Quantum_Worklo|nguồn]]
+- NVIDIA [[Radar — Điện toán lượng tử — giải mã sửa lỗi, tích hợp QPU vào siêu máy tính|Groq 3 LPX]] (LPU cho suy luận độ trễ thấp) được dùng để giải mã sửa lỗi lượng tử ([[Radar — Điện toán lượng tử — giải mã sửa lỗi, tích hợp QPU vào siêu máy tính|QEC]]) — khâu then chốt của máy lượng tử chịu lỗi. [[2026-12-02_radar_Run_Low-Latency_Quantum_Worklo|nguồn]]
 - NVIDIA tích hợp QPU vào trung tâm siêu máy tính qua plugin Slurm HRES — các chương trình quốc gia ở Bắc Mỹ, châu Âu, châu Á đang lắp QPU cạnh HPC, hướng tới siêu máy tính lai lượng tử–cổ điển. [[2026-11-21_radar_Integrating_QPUs_into_Supercom|nguồn]]
 
 ## Nguồn (3)

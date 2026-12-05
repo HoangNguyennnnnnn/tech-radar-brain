@@ -19,7 +19,7 @@ updated: 2026-12-04
 6 bài arXiv về phương pháp và lý thuyết học tăng cường.
 
 - Sửa cục bộ chứng chỉ rào cản để giữ an toàn khi triển khai hệ điều khiển bằng mạng nơ-ron, lúc xuất hiện chướng ngại hay ràng buộc mới. [[2026-11-28_radar_Ensuring_Deployment-Time_Safet|nguồn]]
-- EXPOSURE: giải thích nguồn bất định trong học tăng cường — đặc trưng quan sát nào ảnh hưởng tới từng nguồn bất định của phần thưởng (mở rộng giá trị [[Radar — Phương pháp diễn giải AI — influence function, quy kết, nhân quả|Shapley]]). [[2026-11-28_radar_EXPOSURE_Explaining_Sources_of|nguồn]]
+- EXPOSURE: giải thích nguồn bất định trong học tăng cường — [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] quan sát nào ảnh hưởng tới từng nguồn [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]] của phần thưởng (mở rộng giá trị [[Radar — Phương pháp diễn giải AI — influence function, quy kết, nhân quả|Shapley]]). [[2026-11-28_radar_EXPOSURE_Explaining_Sources_of|nguồn]]
 - φTD: học tăng cường phân phối dùng hàm [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]], tính loss trong miền tần số để học được nhiều lớp phân phối phần thưởng hơn. [[2026-11-21_radar_phiTD_Distributional_Reinforce|nguồn]]
 - UCB thích ứng phương sai cho bandit nhiều tay khi phần thưởng là xác suất sống tại một mốc thời gian, ước lượng bằng Kaplan–Meier từ dữ liệu bị kiểm duyệt phải. [[2026-11-21_radar_Variance-Adaptive_Upper_Confid|nguồn]]
 - κ-Explorer dạng Bayes cho khám phá chủ động nhằm ước lượng mô hình chuyển trạng thái minimax trong MDP chưa biết. [[2026-11-21_radar_Bayesian_kappa-Explorer_for_Mi|nguồn]]

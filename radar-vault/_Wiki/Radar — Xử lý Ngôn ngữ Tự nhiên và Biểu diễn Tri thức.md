@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Xử lý Ngôn ngữ Tự nhiên
 - Biểu diễn Tri thức
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-07-02'
+updated: '2026-12-05'
 ---
 
 # Xử lý Ngôn ngữ Tự nhiên và Biểu diễn Tri thức
@@ -35,6 +35,7 @@ updated: '2026-07-02'
 - [[2026-07-02_radar_Visualizing_High-Dimensional_G|Visualizing High-Dimensional Graph Embeddings via Informed Multi-View Projections]] · [link](https://arxiv.org/abs/2606.31119) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Xử lý Ngôn ngữ Tự nhiên, Xử lý Giọng nói và Retrieval cho Ngôn ngữ Ít tài nguyên]]
 - [[Radar — Giới hạn Đo lường và Đạo đức trong AI Nhận diện Cảm xúc]]
 - [[Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM)]]
 - [[Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết)]]

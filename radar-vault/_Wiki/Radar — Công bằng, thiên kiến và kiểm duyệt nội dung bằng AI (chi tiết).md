@@ -27,7 +27,7 @@ updated: 2026-12-04
 - Polar: benchmark 4.026 câu trắc nghiệm đo thiên kiến chính trị của LLM một cách tái lập được qua nhiều bối cảnh chính trị và ngôn ngữ. [[2026-11-21_radar_Polar_A_Benchmark_for_Evaluati|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
-3 bài arXiv (3/12) về kiểm duyệt nội dung và phản ngôn.
+3 bài arXiv (3/12) về [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|kiểm duyệt nội dung]] và phản ngôn.
 
 - LIM-Fuse: phát hiện phát ngôn thù ghét theo từ ngữ, tự xác định từ bị nhắm và gộp nhiều nguồn định nghĩa (từ điển, LLM) [[2026-12-03_radar_LIM-Fuse_Automatic_Lexical_Hat|nguồn]]
 - Bài dự GermEval 2026 về nội dung độc hại tiếng Đức trên mạng xã hội: so sánh ML cổ điển, ModernGBERT và LLM few-shot ở cả 4 nhiệm vụ con [[2026-12-03_radar_OOMGermEval_Shared_Task_2026_C|nguồn]]

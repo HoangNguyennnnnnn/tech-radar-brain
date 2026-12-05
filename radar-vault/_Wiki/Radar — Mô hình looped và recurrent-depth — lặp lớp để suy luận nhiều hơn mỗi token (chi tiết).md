@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-12-04'
+updated: '2026-12-05'
 ---
 
 # Mô hình looped và recurrent-depth — lặp lớp để suy luận nhiều hơn mỗi token — Chi tiết
@@ -28,7 +28,7 @@ Hai mô hình thương mại và ba bài arXiv trong cùng tháng về kiến tr
 3 bài arXiv (3/12) về mô hình lặp lớp: bộ nhớ, kiến trúc và hậu huấn luyện.
 
 - [[Radar — Mô hình looped và recurrent-depth — lặp lớp để suy luận nhiều hơn mỗi token|DLA]]: nén bộ nhớ KV của mô hình ngôn ngữ lặp lớp (looped) bằng cách lưu trung bình đầy đủ giữa các vòng và nén phần chênh [[2026-12-03_radar_DLA_Decomposed_Latent_Attentio|nguồn]]
-- Recurloop [[Radar — Lý thuyết, Tiền huấn luyện & Cơ chế Hoạt động của LLM|Transformer]]: chồng chập tính toán theo cả chiều sâu lẫn chiều token, tái dùng trọng số để tăng hiệu quả ở số tham số cố định [[2026-12-03_radar_Recurloop_Transformer_Superpos|nguồn]]
+- [[Radar — Mô hình looped và recurrent-depth — lặp lớp để suy luận nhiều hơn mỗi token|Recurloop]] [[Radar — Lý thuyết, Tiền huấn luyện & Cơ chế Hoạt động của LLM|Transformer]]: chồng chập tính toán theo cả chiều sâu lẫn chiều token, tái dùng trọng số để tăng hiệu quả ở số tham số cố định [[2026-12-03_radar_Recurloop_Transformer_Superpos|nguồn]]
 - [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|Fine-tune]] theo phần thưởng cho mô hình lặp lớp (Looped-DiT, Ouro...): huấn luyện ở độ sâu nông vẫn cải thiện tính toán sâu khi triển khai [[2026-12-03_radar_Shallow_Training_Deep_Gains_Sc|nguồn]]
 
 ## Nguồn (8)
@@ -42,4 +42,5 @@ Hai mô hình thương mại và ba bài arXiv trong cùng tháng về kiến tr
 - [[2026-11-21_radar_Inkling_2_Mini|Inkling 2 Mini]] · [link](https://thinkingmachines.ai/news/inkling-2-mini/) · 📅 Fri, 20 Nov 2026 20:12:19 +0000
 
 ## Liên quan
+- [[Radar — Nâng cấp Kiến trúc Mô hình và Nhúng Thuật toán vào Trọng số Mô hình Ngôn ngữ]]
 - [[Radar — Tăng tốc và tối ưu hóa kiến trúc Transformer và Diffusion Language Models]]

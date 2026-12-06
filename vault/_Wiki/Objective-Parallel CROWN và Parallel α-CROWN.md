@@ -17,7 +17,7 @@ summary: "Chạy CROWN/α-CROWN trên nhiều GPU bằng cách chia các hàng m
 
 # Objective-Parallel CROWN và Parallel α-CROWN
 
-Hai thành phần của Distributed αβ-CROWN dùng để chạy **một** phép tính [[CROWN và α-CROWN (lan truyền chặn tuyến tính)|CROWN / α-CROWN]] trên nhiều GPU. Theo tác giả, đây là bản song song nhiều GPU đầu tiên của CROWN **chính xác** và của α-CROWN ([arXiv 2612.06067](https://arxiv.org/abs/2612.06067)).
+Hai thành phần của [[Distributed αβ-CROWN]] dùng để chạy **một** phép tính [[CROWN và α-CROWN (lan truyền chặn tuyến tính)|CROWN / α-CROWN]] trên nhiều GPU. Theo tác giả, đây là bản song song nhiều GPU đầu tiên của CROWN **chính xác** và của α-CROWN ([arXiv 2612.06067](https://arxiv.org/abs/2612.06067)).
 
 ## Vì sao không dùng cách song song hoá của LLM
 
@@ -57,11 +57,11 @@ $$M_{\alpha\text{-CROWN}}=M_{\text{net}}+M_{\text{bounds}}+M_{\alpha}^{\text{dup
 
 Chỉ số hạng $\alpha$ bị cắt giảm khi thêm GPU; phần còn lại do mạng và kích thước khúc $k$ quyết định. Gradient trùng với α-CROWN một GPU, chỉ khác thứ tự cộng dấu phẩy động. Ngoài phần giao tiếp của Parallel CROWN, mỗi vòng chỉ All-Reduce gradient của $\alpha$ nhân bản và gradient tích luỹ tại biên; ma trận A không bao giờ được gửi qua mạng.
 
-**Thực nghiệm xác nhận công thức:** trên VGGNet, mỗi lần gấp đôi số GPU, bộ nhớ $\alpha$ mỗi GPU giảm 40–48%, còn phần đỉnh khác chỉ đổi tối đa 2.9 GiB. Phép tối ưu biến chặn dưới âm ban đầu thành chứng nhận dương sau 11–20 lần cập nhật tham số, và chặn dưới tăng ở mọi lần cập nhật. Bảng kết quả đầy đủ nằm ở Distributed αβ-CROWN.
+**Thực nghiệm xác nhận công thức:** trên VGGNet, mỗi lần gấp đôi số GPU, bộ nhớ $\alpha$ mỗi GPU giảm 40–48%, còn phần đỉnh khác chỉ đổi tối đa 2.9 GiB. Phép tối ưu biến chặn dưới âm ban đầu thành chứng nhận dương sau 11–20 lần cập nhật tham số, và chặn dưới tăng ở mọi lần cập nhật. Bảng kết quả đầy đủ nằm ở [[Distributed αβ-CROWN]].
 
 ## Liên quan
 
 - [[CROWN và α-CROWN (lan truyền chặn tuyến tính)]]
-- Distributed αβ-CROWN
-- Scalable Branch-and-Bound (D3L)
+- [[Distributed αβ-CROWN]]
+- [[Scalable Branch-and-Bound (D3L)]]
 - [[Kiểm chứng mạng nơ-ron]]

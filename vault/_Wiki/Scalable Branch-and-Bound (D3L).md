@@ -17,7 +17,7 @@ summary: Chạy branch-and-bound kiểm chứng trên nhiều GPU với một fr
 
 # Scalable Branch-and-Bound (D3L)
 
-**Scalable BaB** là thành phần của Distributed αβ-CROWN dùng để chạy [[Branch-and-Bound trong kiểm chứng mạng nơ-ron|branch-and-bound]] trên một hệ phân tán nhiều GPU, nhiều máy. Mỗi worker bên trong vẫn gọi CROWN để giải một lô miền ([arXiv 2612.06067](https://arxiv.org/abs/2612.06067)).
+**Scalable BaB** là thành phần của [[Distributed αβ-CROWN]] dùng để chạy [[Branch-and-Bound trong kiểm chứng mạng nơ-ron|branch-and-bound]] trên một hệ phân tán nhiều GPU, nhiều máy. Mỗi worker bên trong vẫn gọi CROWN để giải một lô miền ([arXiv 2612.06067](https://arxiv.org/abs/2612.06067)).
 
 ## Vấn đề của các cách đơn giản
 
@@ -94,7 +94,6 @@ Trên một máy hai cách gần ngang nhau; càng nhiều máy thì danh sách 
 
 ## Liên quan
 - [[CROWN và α-CROWN (lan truyền chặn tuyến tính)]]
-
 - [[Branch-and-Bound trong kiểm chứng mạng nơ-ron]]
-- Distributed αβ-CROWN
+- [[Distributed αβ-CROWN]]
 - [[Objective-Parallel CROWN và Parallel α-CROWN]]

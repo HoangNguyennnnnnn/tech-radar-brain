@@ -45,7 +45,7 @@ với $\operatorname{clampmult}(\mathbf{A};\mathbf{P},\mathbf{N}):=\max(\mathbf{
 
 $$\mathbf{R}^{-}\mathbf{h}'+\mathbf{b}^{-}\leq f(\mathbf{h}')\leq\mathbf{R}^{+}\mathbf{h}'+\mathbf{b}^{+}.$$
 
-**Tính chất then chốt: độc lập theo hàng.** Mỗi hàng của kết quả chỉ phụ thuộc cùng hàng đó của đầu vào. Đây là chỗ Distributed αβ-CROWN khai thác để chia việc cho nhiều GPU.
+**Tính chất then chốt: độc lập theo hàng.** Mỗi hàng của kết quả chỉ phụ thuộc cùng hàng đó của đầu vào. Đây là chỗ [[Distributed αβ-CROWN]] khai thác để chia việc cho nhiều GPU.
 
 ## Cụ thể hoá chặn (concretization)
 
@@ -64,9 +64,8 @@ $$\max_{0\leq\alpha\leq 1}\ \sum_{j,b}\ell_{jb}(\alpha).$$
 **Cái giá về bộ nhớ:** tối ưu cần gradient qua toàn bộ quá trình lan truyền, nên mọi chặn tuyến tính trung gian phải được giữ lại. Chia bộ nhớ theo lớp không hiệu quả vì nhu cầu bộ nhớ mỗi lớp chênh nhau rất nhiều do cấu trúc đệ quy.
 
 ## Liên quan
-- [[Scalable Branch-and-Bound (D3L)]]
-
 - [[Kiểm chứng mạng nơ-ron]]
-- Branch-and-Bound trong kiểm chứng mạng nơ-ron
-- Objective-Parallel CROWN và Parallel α-CROWN
-- Distributed αβ-CROWN
+- [[Branch-and-Bound trong kiểm chứng mạng nơ-ron]]
+- [[Objective-Parallel CROWN và Parallel α-CROWN]]
+- [[Scalable Branch-and-Bound (D3L)]]
+- [[Distributed αβ-CROWN]]

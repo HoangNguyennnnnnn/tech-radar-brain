@@ -45,11 +45,11 @@ Bài báo nêu ba đặc tính của loại tải này:
 2. **Frontier co giãn:** số miền sẵn sàng để tính thay đổi liên tục theo thời gian.
 3. **Dữ liệu nặng:** mỗi miền mang chặn và ràng buộc chia, nên phải chuyển nhiều dữ liệu giữa frontier và GPU.
 
-Hệ quả là mất cân bằng tải giữa các worker. Theo bài báo, việc mở rộng BaB cho kiểm chứng mạng nơ-ron trên hệ phân tán nhiều GPU trước đó chưa được nghiên cứu. Lời giải của họ: Scalable Branch-and-Bound (D3L).
+Hệ quả là mất cân bằng tải giữa các worker. Theo bài báo, việc mở rộng BaB cho kiểm chứng mạng nơ-ron trên hệ phân tán nhiều GPU trước đó chưa được nghiên cứu. Lời giải của họ: [[Scalable Branch-and-Bound (D3L)]].
 
 ## Liên quan
 
 - [[Kiểm chứng mạng nơ-ron]]
 - [[CROWN và α-CROWN (lan truyền chặn tuyến tính)]]
-- Scalable Branch-and-Bound (D3L)
-- Distributed αβ-CROWN
+- [[Scalable Branch-and-Bound (D3L)]]
+- [[Distributed αβ-CROWN]]

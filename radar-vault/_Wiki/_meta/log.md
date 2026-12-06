@@ -6286,3 +6286,7 @@ orphan=0 broken=0 stale=0
 
 ## [2026-12-06] radar | merge
 [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic]] ← [[Radar — OpenAI và Anthropic phát hiện lỗ hổng mật mã internet và thúc đẩy chuyển đổi]]
+
+## [2026-12-06] lint | 2282 trang
+
+## [2026-12-06] query | DSG Decoupled Search Grounding DoorDash

@@ -8270,3 +8270,7 @@ orphan=0 broken=0 stale=206
 → REPLACE [[Bộ nhớ ưu tiên episode thô (gated consolidation)]]
 
 ## [2026-12-06] query | Bộ nhớ ưu tiên episode thô gated consolidation integrate rewrite_guard
+
+## [2026-12-06] query | vì sao truy hồi wiki thiếu số liệu golden raw longctx hybrid semantic cửa sổ raw
+
+## [2026-12-06] lint | 616 trang

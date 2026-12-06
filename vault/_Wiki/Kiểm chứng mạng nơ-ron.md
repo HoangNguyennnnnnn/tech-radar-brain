@@ -35,7 +35,7 @@ $$\boldsymbol{\ell}\leq\mathbf{g}(\mathbf{x})\leq\mathbf{u},\qquad\forall\mathbf
 - Chặn dưới âm thì **chưa kết luận được**: có thể do chặn còn lỏng, không nhất thiết tính chất sai.
 - Một **phản ví dụ** (counterexample) hợp lệ thì bác bỏ tính chất.
 
-Cách tính chặn chính là CROWN và α-CROWN (lan truyền chặn tuyến tính); khi một lần tính chặn chưa đủ chặt thì dùng Branch-and-Bound trong kiểm chứng mạng nơ-ron để chia nhỏ miền.
+Cách tính chặn chính là [[CROWN và α-CROWN (lan truyền chặn tuyến tính)]]; khi một lần tính chặn chưa đủ chặt thì dùng [[Branch-and-Bound trong kiểm chứng mạng nơ-ron]] để chia nhỏ miền.
 
 ## Ví dụ tính chất trong bài
 
@@ -45,10 +45,10 @@ Cách tính chặn chính là CROWN và α-CROWN (lan truyền chặn tuyến t�
 
 ## Vì sao khó
 
-Các bài toán khó vẫn mất hàng giờ đến hàng ngày, hoặc hết bộ nhớ, vì các bộ kiểm chứng hiện đại không tận dụng được nhiều GPU. Trên một GPU, chứng nhận một bộ điều khiển Lyapunov bằng αβ-CROWN mất 12 đến 47 giờ, còn mô hình nền lớn như VLA thì vướng cả bộ nhớ lẫn tính toán. αβ-CROWN là bộ kiểm chứng đã thắng cuộc thi VNN-COMP. Cách mở rộng lên nhiều GPU: Distributed αβ-CROWN.
+Các bài toán khó vẫn mất hàng giờ đến hàng ngày, hoặc hết bộ nhớ, vì các bộ kiểm chứng hiện đại không tận dụng được nhiều GPU. Trên một GPU, chứng nhận một bộ điều khiển Lyapunov bằng αβ-CROWN mất 12 đến 47 giờ, còn mô hình nền lớn như VLA thì vướng cả bộ nhớ lẫn tính toán. αβ-CROWN là bộ kiểm chứng đã thắng cuộc thi VNN-COMP. Cách mở rộng lên nhiều GPU: [[Distributed αβ-CROWN]].
 
 ## Liên quan
-- CROWN và α-CROWN (lan truyền chặn tuyến tính)
-- Branch-and-Bound trong kiểm chứng mạng nơ-ron
-- Distributed αβ-CROWN
+- [[CROWN và α-CROWN (lan truyền chặn tuyến tính)]]
+- [[Branch-and-Bound trong kiểm chứng mạng nơ-ron]]
+- [[Distributed αβ-CROWN]]
 - [[CEGAR (Counterexample-Guided Abstraction Refinement)]]

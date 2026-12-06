@@ -1,5 +1,12 @@
 ---
 type: concept
+aliases:
+- Gated consolidation
+- Episodic-first memory
+- Episodic-only baseline
+- gated consolidation
+- episode-first memory
+summary: "Episode thô là bằng chứng hạng nhất; trừu tượng hoá phải có cổng, trì hoãn, và bám quỹ đạo còn khôi phục được."
 tags:
 - type/concept
 sources:
@@ -7,12 +14,6 @@ sources:
 updated: '2026-12-06'
 status: draft
 source_count: 1
-aliases:
-- Gated consolidation
-- Episodic-first memory
-- Episodic-only baseline
-summary: 'Nguyên tắc thiết kế bộ nhớ agent: giữ episode thô làm bằng chứng hạng nhất,
-  tách kho episode và kho bài học, chỉ consolidate khi có cổng chặn.'
 ---
 
 # Bộ nhớ ưu tiên episode thô (gated consolidation)
@@ -43,15 +44,19 @@ Theo *Complementary Learning Systems* (McClelland và cộng sự, 1995): kho ep
 
 Thêm: prompt optimization (GEPA) chỉ gỡ lại một phần thiệt hại, và làm vậy bằng cách bảo solver **đừng tin** bộ nhớ; độn prompt tới **~790K** token đổi độ chính xác chưa tới **4** điểm → không phải lỗi độ dài ngữ cảnh.
 
-> [!note] Đối chiếu với Second Brain (không từ nguồn)
+> [!note] Đối chiếu với Second Brain (không từ nguồn; cập nhật 2026-12-06)
 > - Nguồn thô trong `00_Inbox` **bất biến** = "episode thô là bằng chứng hạng nhất".
-> - `wiki_update` **chỉ nối thêm** khối mới (không LLM viết lại trang) = biến thể (A); `consolidate` biên dịch lại **từ nguồn thô** chứ không từ bản đã gộp.
-> - Điểm lệch: radar `_integrate_detail` cho LLM gộp tin mới vào bản chi tiết **đã gộp** mỗi đêm — đúng chế độ "viết đè, thấy kho cũ". Từ 2026-11-30 có cổng số liệu 0-LLM (bản gộp có số lạ hoặc làm rơi số cũ → nối thêm thay vì viết lại); đo lại lịch sử 60 đêm / 675 lần đổi: cổng chỉ chặn 1 lần. Hướng sau: cho trang chi tiết chỉ nối thêm, còn LLM viết lại trang tóm tắt từ tin thô.
+> - Cập nhật trang wiki = **sửa tại chỗ** (`wiki.integrate_page` / `merge_page(integrate=True)` / MCP `wiki_update`): LLM viết lại vào đúng mục; cổng 0-LLM `rewrite_guard` chặn co ngắn dưới 85%, rơi số liệu hoặc wikilink, bịa số → nếu bị chặn thì **lùi về nối thêm** (không mất tin). Lịch sử nằm ở `log.md` (`**Update**`), không còn mục cập nhật theo ngày trong thân trang.
+> - `consolidate` / `recompile` biên dịch lại **từ nguồn thô** khi cần độ phủ fact — không chưng cất từ bản wiki đã gộp.
+> - Truy hồi Reactive CEGAR (bitter lesson, gated): wiki vẫn L0/L1; khi wiki nông / bị cắt thân / đào sâu thì `search_raw(windows=True)` chỉ nhét **cửa sổ semantic** từ nguồn gắn trang (`embed_cached`, ngân sách chung khoảng 8k ký tự), không nhét nguyên paper — thẳng hàng "giữ episode thô khôi phục được, trừu tượng có cổng".
+> - Điểm lệch còn lại: radar `_integrate_detail` cho LLM gộp tin mới vào bản chi tiết **đã gộp** mỗi đêm. Từ 2026-11-30 có cổng số liệu 0-LLM (bản gộp có số lạ hoặc làm rơi số cũ → nối thêm); đo 60 đêm / 675 lần đổi: cổng chỉ chặn 1 lần.
 
 ## Liên quan
 - [[Agentic Memory and Consolidation Failure]]
 - [[Decoupling before aggregation (tách bằng chứng trước, gộp nhóm sau)]]
 - [[EvoMemBench]]
+- [[Episodic-only Control and Baseline Comparisons]]
+- [[Iterative Consolidation and Rollout Dynamics]]
 - [[Phân loại tiến hoá bộ nhớ agent (phạm vi × nội dung)]]
 - [[Kiến trúc — Trí nhớ hội thoại (chọn hướng SOTA)]]
 - [[A-MEM (Agentic Memory)]]

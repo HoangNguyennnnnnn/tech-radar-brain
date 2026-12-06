@@ -259,7 +259,10 @@ def answer_multihop(
             pf = wiki_dir(vault) / f"{safe_title(t)}.md"
             if pf.exists():
                 prefer.extend(load_note(pf).meta.get("sources") or [])
-        raw_hits = search_raw(vault, seed_q, k=max(5, k), prefer_sources=prefer)
+        # Cửa sổ semantic trên sources= wiki (bitter lesson) — ngân sách chung, không full paper.
+        raw_hits = search_raw(
+            vault, seed_q, k=max(5, k), prefer_sources=prefer, body_limit=8_000,
+        )
         if raw_hits:
             used_fallback = True
             for h in raw_hits:

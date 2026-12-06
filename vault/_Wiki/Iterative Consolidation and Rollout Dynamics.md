@@ -7,7 +7,8 @@ sources:
 updated: '2026-12-06'
 status: draft
 source_count: 1
-summary: "Phân tích động lực của quá trình củng cố bộ nhớ lặp lại và tác động đến hiệu suất rollout của agent."
+summary: Phân tích động lực của quá trình củng cố bộ nhớ lặp lại và tác động đến hiệu
+  suất rollout của agent.
 aliases: []
 ---
 
@@ -93,6 +94,7 @@ Các memory được lưu trữ định nghĩa các hành động đóng góp ho
 - **Memory #16 (Làm bột nhào):** Cần kết hợp bột mì và nước; đổ mục phẩm không liên quan hoặc dùng dụng cụ trống là vô ích.
 
 ## Liên quan
+- [[Bộ nhớ ưu tiên episode thô (gated consolidation)]]
 - [[Compaction agent]]
 - [[Các kiểu hỏng của consolidation bộ nhớ]]
 - [[Experimental Settings and Datasets (Table 1)]]

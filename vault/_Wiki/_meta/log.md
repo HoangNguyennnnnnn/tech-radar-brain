@@ -8254,3 +8254,19 @@ orphan=0 broken=0 stale=206
 
 ## [2026-12-06] save | Distributed αβ-CROWN
 → [[Distributed αβ-CROWN]] (created)
+
+## [2026-12-06] query | Bộ nhớ ưu tiên episode thô gated consolidation integrate rewrite_guard
+
+## [2026-12-06] save | Bộ nhớ ưu tiên episode thô (gated consolidation)
+→ REPLACE [[Bộ nhớ ưu tiên episode thô (gated consolidation)]]
+
+## [2026-12-06] evolve | Bộ nhớ ưu tiên episode thô (gated consolidation)
+→ nối Episodic-only Control and Baseline Comparisons, Mở rộng ngữ cảnh theo mức giảm bất định (truy hồi 2 giai đoạn), Iterative Consolidation and Rollout Dynamics
+
+## [2026-12-06] save | Bộ nhớ ưu tiên episode thô (gated consolidation)
+→ REPLACE [[Bộ nhớ ưu tiên episode thô (gated consolidation)]]
+
+## [2026-12-06] save | Bộ nhớ ưu tiên episode thô (gated consolidation)
+→ REPLACE [[Bộ nhớ ưu tiên episode thô (gated consolidation)]]
+
+## [2026-12-06] query | Bộ nhớ ưu tiên episode thô gated consolidation integrate rewrite_guard

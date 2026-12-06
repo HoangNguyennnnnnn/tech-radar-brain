@@ -53,6 +53,7 @@ Chỉ thêm $s$ khi $\Delta U>0$; tương tự cho từng tin nhắn $m$. Dừng
 > Đường trả lời `answer` của hệ này có cấu trúc tương tự: đọc trang wiki (cấp cao) trước; chỉ khi `_judge_answerable` chấm đủ-chưa dưới ngưỡng mới **rơi xuống nguồn thô** (`raw_fallback`). Khác biệt: tín hiệu dừng ở đây là điểm LLM-judge, không phải mức giảm entropy; và ngân sách truy hồi cắt trang theo **mục khớp query** chứ chưa đo đóng góp biên của từng mục.
 
 ## Liên quan
+- [[Bộ nhớ ưu tiên episode thô (gated consolidation)]]
 - [[Phân loại tiến hoá bộ nhớ agent (phạm vi × nội dung)]]
 - [[Thoái hoá bộ nhớ khi LLM gộp liên tục]]
 - [[MemSkill]]

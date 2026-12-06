@@ -1,4 +1,8 @@
-"""Truy hồi: hybrid BM25 + cosine + PPR + rerank (`search`), `query_context`, `search_raw`."""
+"""Truy hồi: hybrid BM25 + cosine + PPR + rerank (`search`), `query_context`, `search_raw`.
+
+``search_raw(..., windows=True)`` — bitter lesson gated: wiki L0/L1; khi đào RAW chỉ nhét
+cửa sổ semantic (nguồn ``prefer_sources``) / keyword, không nguyên paper.
+"""
 
 from __future__ import annotations
 
@@ -18,6 +22,7 @@ from .base import (
     index_path,
     iter_wiki_pages,
     log_event,
+    meta_dir,
     read_snapshot,
     wiki_dir,
 )
@@ -832,6 +837,139 @@ def _enrich_page_bodies(
     return out
 
 
+# Cửa sổ RAW (bitter lesson / Hatchery): wiki L0 → đào nguồn thô gắn sources, không nhét cả paper.
+_RAW_CHUNK = 1_200          # ký tự/chunk khi chọn cửa sổ ngữ nghĩa
+_RAW_WIN_BUDGET = 8_000     # ngân sách CHUNG mọi cửa sổ raw trong 1 lượt fallback
+_RAW_MAX_NOTES = 4          # tối đa note thô đưa vào pool chunk (ưu tiên sources= wiki)
+_RAW_MAX_CHUNKS = 80        # trần embed mỗi lượt — tránh O(paper dài)
+
+
+def _paragraph_chunks(body: str, chunk: int = _RAW_CHUNK) -> list[str]:
+    """Ghép đoạn văn thành khối ≤ ``chunk`` — ranh giới đọc được, không cắt giữa câu HTML/PDF.
+
+    Soft-flush ở ~85% chunk: tránh dính đoạn lạc đề vào đuôi cửa sổ gần đầy (đoạn số liệu
+    ngắn hay bị ghép sau khối padding dài).
+    """
+    paras = [p for p in re.split(r"\n\s*\n|\n", body or "") if p.strip()]
+    if not paras:
+        return []
+    soft = max(200, int(chunk * 0.85))
+    out: list[str] = []
+    buf = ""
+    for p in paras:
+        need = len(p) + (1 if buf else 0)
+        if buf and (len(buf) + need > chunk or (len(buf) >= soft and need > 40)):
+            out.append(buf)
+            buf = ""
+        buf = f"{buf}{p}\n" if buf else f"{p}\n"
+    if buf.strip():
+        out.append(buf)
+    return out
+
+
+def _keyword_best_window(body: str, q_terms: set[str], width: int) -> str:
+    """Cửa sổ khớp từ-query nhất (0 embed) — fallback khi tắt semantic / embed lỗi."""
+    if width <= 0:
+        return ""
+    if len(body) <= width:
+        return body
+    if not q_terms:
+        return _clip(body, width)
+    paras = [p for p in re.split(r"\n\s*\n|\n", body) if p.strip()]
+    best, best_sc = "", -1
+    for i in range(len(paras)):
+        buf, j = "", i
+        while j < len(paras) and len(buf) + len(paras[j]) + 1 <= width:
+            buf += paras[j] + "\n"
+            j += 1
+        if not buf:
+            buf = paras[i][:width]
+        low = buf.lower()
+        sc = sum(low.count(t) for t in q_terms)
+        if sc > best_sc:
+            best, best_sc = buf, sc
+    return best or _clip(body, width)
+
+
+def _rawwin_cache_path(vault: str | Path) -> Path:
+    """Cache embed cửa sổ raw — TÁCH khỏi `.embcache` wiki (embed_cached prune theo lô hiện tại)."""
+    return meta_dir(vault) / ".rawwin.embcache.json"
+
+
+def _semantic_windows(
+    vault: str | Path,
+    query: str,
+    notes: list[Note],
+    *,
+    budget: int,
+    chunk: int = _RAW_CHUNK,
+    max_chunks: int = _RAW_MAX_CHUNKS,
+) -> list[dict]:
+    """Chọn cửa sổ cosine-cao nhất từ note thô đã gắn wiki (bitter-lesson L1→L2).
+
+    Trả [{title, path, body, score}] — mỗi note tối đa 1 hit (các chunk thắng nối lại).
+    Embed lỗi → [] để caller lùi keyword window.
+    """
+    if budget <= 0 or not notes or not (query or "").strip():
+        return []
+    from .. import embeddings
+
+    cands: list[tuple[Note, str]] = []
+    for n in notes:
+        for c in _paragraph_chunks(n.body, chunk)[:max_chunks]:
+            cands.append((n, c))
+            if len(cands) >= max_chunks:
+                break
+        if len(cands) >= max_chunks:
+            break
+    if not cands:
+        return []
+    try:
+        cache = _rawwin_cache_path(vault)
+        texts = [query] + [c for _, c in cands]
+        vecs = embeddings.embed_cached(texts, cache)
+        qv, cvs = vecs[0], vecs[1:]
+        order = sorted(
+            range(len(cands)),
+            key=lambda i: embeddings.cosine(qv, cvs[i]),
+            reverse=True,
+        )
+    except Exception:  # noqa: BLE001 — không có onnx/model → caller dùng keyword
+        return []
+
+    # Gom chunk theo note rồi nối trong ngân sách chung — chỉ giữ chunk gần điểm tốt nhất
+    # của note (tránh nhồi nốt padding cosine thấp cho đủ budget).
+    picked: dict[str, dict] = {}
+    left = budget
+    for i in order:
+        n, c = cands[i]
+        key = str(n.path.resolve())
+        sc = embeddings.cosine(qv, cvs[i])
+        if key in picked:
+            cur = picked[key]
+            if sc < max(0.35, 0.85 * cur["score"]):
+                continue
+            if left < 80 or len(c) > left:
+                continue
+            if c in cur["body"]:
+                continue
+            cur["body"] = f"{cur['body'].rstrip()}\n\n{c}"
+            left -= len(c)
+            continue
+        if len(c) > left:
+            continue
+        picked[key] = {
+            "title": n.title,
+            "path": _ledger_key(vault, n.path),
+            "body": c,
+            "score": round(sc, 3),
+        }
+        left -= len(c)
+        if left < 300:
+            break
+    return sorted(picked.values(), key=lambda h: h["score"], reverse=True)
+
+
 def search_raw(
     vault: str | Path,
     query: str,
@@ -839,15 +977,24 @@ def search_raw(
     *,
     prefer_sources: list[str] | None = None,
     body_limit: int | None = None,
+    windows: bool = True,
 ) -> list[dict]:
     """Hybrid Wiki-RAG: tìm note RAW (00_Inbox…) theo keyword (+ ưu tiên sources= trang wiki).
 
-    Trả [{title, path, body, score}] — 0 embedding. ``body_limit=None`` → full body.
+    Trả [{title, path, body, score}].
+
+    ``windows=True`` (mặc định, bitter lesson): thay vì cắt đầu note / nhét cả paper, chọn
+    **cửa sổ** khớp câu hỏi — ưu tiên cosine trên nguồn wiki đang trỏ (`prefer_sources`),
+    thiếu thì cửa sổ keyword. ``body_limit`` = ngân sách CHUNG (mặc định
+    ``_RAW_WIN_BUDGET``); ``windows=False`` giữ hành vi cũ (cắt đầu mỗi note, ``None`` = full).
     """
     hits: list[dict] = []
     seen: set[str] = set()
+    q_terms = {t for t in _tok(query) if len(t) > 1}
+    budget = body_limit if body_limit is not None else (_RAW_WIN_BUDGET if windows else None)
 
     # 1) Ưu tiên raw gắn sources= của trang wiki vừa hit (agent "đào source").
+    prefer_notes: list[Note] = []
     for cite in prefer_sources or []:
         rp = _resolve_source_cite(vault, str(cite))
         if rp is None:
@@ -855,32 +1002,61 @@ def search_raw(
         key = str(rp.resolve())
         if key in seen:
             continue
-        seen.add(key)
         try:
             n = load_note(rp)
         except (OSError, ValueError):
             continue
-        hits.append({
-            "title": n.title,
-            "path": _ledger_key(vault, rp),
-            "body": _clip(n.body, body_limit),
-            "score": 1.0,
-        })
+        if is_sensitive_note(n):
+            continue
+        seen.add(key)
+        prefer_notes.append(n)
+        if len(prefer_notes) >= _RAW_MAX_NOTES:
+            break
 
-    # 2) Keyword overlap trên mọi note ngoài _Wiki.
-    q_terms = {t for t in _tok(query) if len(t) > 1}
-    if not q_terms and not hits:
-        return hits
+    if windows and prefer_notes and budget:
+        sem = _semantic_windows(vault, query, prefer_notes, budget=budget)
+        if sem:
+            hits.extend(sem)
+        else:
+            # Embed lỗi / không chunk → cửa sổ keyword trên từng note ưu tiên.
+            left = budget
+            for n in prefer_notes:
+                if left < 200:
+                    break
+                w = _keyword_best_window(n.body, q_terms, min(_RAW_CHUNK * 2, left))
+                if not w.strip():
+                    continue
+                hits.append({
+                    "title": n.title,
+                    "path": _ledger_key(vault, n.path),
+                    "body": w,
+                    "score": 1.0,
+                })
+                left -= len(w)
+    else:
+        for n in prefer_notes:
+            hits.append({
+                "title": n.title,
+                "path": _ledger_key(vault, n.path),
+                "body": _clip(n.body, body_limit),
+                "score": 1.0,
+            })
+
+    # 2) Keyword overlap trên mọi note ngoài _Wiki (bổ sung khi chưa đủ k / ngân sách).
     if not q_terms:
-        return hits
+        return hits[:k]
     from .rawindex import raw_term_hits
 
     # Đếm số từ khớp bằng chỉ mục FTS5 (không đọc 18,5k file/câu như trước — 9,46 s ở radar-vault);
     # thứ tự đồng điểm theo đường dẫn như vòng quét cũ, rồi chỉ NẠP các note thắng.
     ranked = sorted(raw_term_hits(vault, q_terms).items(), key=lambda x: x[0])
     ranked.sort(key=lambda x: x[1], reverse=True)
+    used = sum(len(h.get("body") or "") for h in hits) if windows else 0
+    left = (budget - used) if (windows and budget is not None) else None
     for path, cnt in ranked:
         if len(hits) >= k:
+            break
+        if left is not None and left < 200:
             break
         key = str(path.resolve())
         if key in seen:
@@ -889,12 +1065,19 @@ def search_raw(
             n = load_note(path)
         except (OSError, ValueError):
             continue
+        if is_sensitive_note(n):
+            continue
         sc = cnt / len(q_terms)
         seen.add(key)
+        if windows and left is not None:
+            body = _keyword_best_window(n.body, q_terms, min(_RAW_CHUNK * 2, left))
+            left -= len(body)
+        else:
+            body = _clip(n.body, body_limit)
         hits.append({
             "title": n.title,
             "path": _ledger_key(vault, n.path),
-            "body": _clip(n.body, body_limit),
+            "body": body,
             "score": round(sc, 3),
         })
     return hits[:k]

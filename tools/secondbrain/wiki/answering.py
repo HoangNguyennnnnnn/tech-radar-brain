@@ -34,7 +34,7 @@ def _recent_activity_block(vault: str | Path, *, log_n: int = 15, pages_n: int =
 
 # Câu follow-up muốn ĐÀO SÂU → luôn thử RAW dù judge wiki đã ≥ threshold.
 _WIDE_BUDGET = 36_000   # nới ngân sách wiki khi trọng tài nói thiếu (3× mặc định) — xem answer()
-_RAW_LIMIT = 8_000      # tối đa mỗi note THÔ đưa vào prompt fallback (paper toàn văn ~50 KB)
+_RAW_LIMIT = 8_000      # ngân sách CHUNG cửa sổ RAW (bitter lesson) — không nhét nguyên paper 50 KB
 _DEEPER_MARKERS = (
     "cụ thể", "chi tiết hơn", "giải thích sâu", "đào sâu", "nói rõ hơn", "thêm số liệu",
     "more detail", "elaborate", "explain more", "go deeper", "deep dive", "be specific",
@@ -270,7 +270,7 @@ def answer(
                     prefer.extend(load_note(pf).meta.get("sources") or [])
         raw_hits = search_raw(
             vault, question, k=max(5, k // 2), prefer_sources=prefer,
-            body_limit=_RAW_LIMIT,     # note thô có thể là paper TOÀN VĂN 50 KB → chặn từng note
+            body_limit=_RAW_LIMIT,     # ngân sách cửa sổ RAW (semantic/keyword), không full paper
         )
         if raw_hits:
             used_fallback = True

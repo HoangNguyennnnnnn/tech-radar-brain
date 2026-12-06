@@ -10,7 +10,8 @@ source_count: 1
 aliases:
 - Episodic-only Memory
 - Trajectory Log Baselines
-summary: "Trang trình bày phương pháp episodic-only control và so sánh baseline đính kèm raw rollouts so với lesson-style consolidators."
+summary: Trang trình bày phương pháp episodic-only control và so sánh baseline đính
+  kèm raw rollouts so với lesson-style consolidators.
 ---
 
 # Episodic-only Control and Baseline Comparisons
@@ -67,3 +68,6 @@ Theo Table 27, mức sụt giảm của các phương pháp khác nhau trên cá
 - **AWM**: AppWorld GPT-5.4-mini $14$, AppWorld Sonnet 5 $4$, WebShop GPT-5.4-mini $6.4$, WebShop Sonnet 5 $3.3$, SciWorld GPT-5.4-mini (succ. / rew.) $6 / 13.6$ ^{ref:00_Inbox/2026-11-30_arxiv_260512978_Useful_Memories_Become_Faulty_.md#chunk_21}.
 - **Letta**: AppWorld GPT-5.4-mini $12$, AppWorld Sonnet 5 $12$, WebShop GPT-5.4-mini $8.5$, WebShop Sonnet 5 $0.9$, SciWorld GPT-5.4-mini (succ. / rew.) $14 / 20.1$ ^{ref:00_Inbox/2026-11-30_arxiv_260512978_Useful_Memories_Become_Faulty_.md#chunk_21}.
 - **Dynamic Cheatsheet**: AppWorld GPT-5.4-mini $20$, AppWorld Sonnet 5 $14$, WebShop GPT-5.4-mini $16.0$, WebShop Sonnet 5 $5.0$, SciWorld GPT-5.4-mini $\dagger$ ^{ref:00_Inbox/2026-11-30_arxiv_260512978_Useful_Memories_Become_Faulty_.md#chunk_21}.
+
+## Liên quan
+- [[Bộ nhớ ưu tiên episode thô (gated consolidation)]]

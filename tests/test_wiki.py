@@ -2450,6 +2450,50 @@ def test_search_raw_prefers_page_sources(tmp_path: Path):
     assert "0.911" in hits[0]["body"]
 
 
+def test_search_raw_semantic_windows_prefer_relevant_chunk(tmp_path: Path, monkeypatch):
+    """Bitter lesson: prefer_sources → cửa sổ cosine, không cắt đầu paper lạc đề."""
+    from secondbrain import embeddings
+
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    # Đoạn đầu lệch chủ đề; khối giữa đủ dài để đứng riêng; đuôi lại lạc đề.
+    body = (
+        "Intro unrelated padding about cats and weather.\n\n" * 40
+        + ("Discount rate gamma equals 0.99 in the RL setup. " * 25 + "\n\n")
+        + "More padding about cooking recipes and travel.\n\n" * 20
+    )
+    (inbox / "rl.md").write_text(f"---\ntags: []\n---\n{body}\n", encoding="utf-8")
+
+    def fake_embed(texts, **k):
+        out = []
+        for t in texts:
+            low = t.lower()
+            if "0.99" in low and "discount" in low:
+                out.append([1.0, 0.0, 0.0])
+            elif "cats" in low or "weather" in low or "cooking" in low:
+                out.append([0.0, 1.0, 0.0])
+            else:
+                out.append([0.9, 0.1, 0.0] if "discount" in low or "gamma" in low
+                           else [0.1, 0.1, 0.1])
+        return out
+
+    monkeypatch.setattr(embeddings, "embed", fake_embed)
+    hits = wiki.search_raw(
+        tmp_path, "discount rate gamma", k=3,
+        prefer_sources=["[[rl]]"], body_limit=3_000, windows=True,
+    )
+    assert hits and hits[0]["title"] == "rl"
+    assert "0.99" in hits[0]["body"]
+    assert "cats and weather" not in hits[0]["body"]
+    assert len(hits[0]["body"]) < len(body) // 2
+    # windows=False vẫn cắt đầu (hành vi cũ, có padding).
+    head = wiki.search_raw(
+        tmp_path, "discount rate gamma", k=1,
+        prefer_sources=["[[rl]]"], body_limit=200, windows=False,
+    )
+    assert head and "cats" in head[0]["body"]
+
+
 def test_wants_deeper_and_cite_pages_drop_graph():
     assert wiki._wants_deeper("cụ thể hơn đi", history="Improved MeanFlow…")
     assert wiki._wants_deeper("giải thích sâu hơn", "")

@@ -250,6 +250,50 @@ def test_radar_crawl_enrich_fetches_article(tmp_path: Path, monkeypatch):
     assert "Full article content" in f.read_text(encoding="utf-8")  # đã fetch bài báo bù nội dung
 
 
+def _teaser_rss(link: str) -> str:
+    teaser = "Tuning each open model for inference can take weeks of manual work " * 5 + "…"
+    return (f'<?xml version="1.0"?><rss version="2.0"><channel><item><title>Teaser AI</title>'
+            f"<link>{link}</link><description>{teaser}</description></item></channel></rss>")
+
+
+def test_radar_crawl_enrich_fetches_teaser_and_keeps_long_article(tmp_path: Path, monkeypatch):
+    article = "<html><body><p>" + "Full NIM tuning sentence. " * 1000 + "END</p></body></html>"
+
+    def fake(url, timeout=15):
+        return article if "ex.com/nim" in url else _teaser_rss("https://ex.com/nim")
+
+    monkeypatch.setattr(capture, "_fetch_url", fake)
+    radar.crawl(tmp_path, feeds=["http://feed"], enrich=True)        # teaser > enrich_min vẫn fetch
+    text = next(iter((tmp_path / "00_Inbox").glob("*_radar_*.md"))).read_text(encoding="utf-8")
+    assert "END" in text                                    # bài > 15.000 ký tự không bị cắt
+
+
+def test_radar_crawl_teaser_rule_skips_arxiv(tmp_path: Path, monkeypatch):
+    calls: list[str] = []
+
+    def fake(url, timeout=15):
+        calls.append(url)
+        return _teaser_rss("https://arxiv.org/abs/2612.00001")
+
+    monkeypatch.setattr(capture, "_fetch_url", fake)
+    radar.crawl(tmp_path, feeds=["http://feed"], enrich=True)
+    assert calls == ["http://feed"]                                 # không fetch trang abs arXiv
+
+
+def test_radar_enrich_inbox_refetches_legacy_capped(tmp_path: Path, monkeypatch):
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    cut = ("Long article sentence that was cut by the old cap. " * 400)[:15_000]
+    (inbox / "2026-12-06_radar_Long.md").write_text(
+        f"---\nsource: https://ex.com/long\n---\n# Long\n\n> Nguồn: https://ex.com/long\n\n{cut}\n",
+        encoding="utf-8")
+    full = "<html><body><p>" + "Long article sentence. " * 1200 + "THE END</p></body></html>"
+    monkeypatch.setattr(capture, "_fetch_url", lambda url, timeout=15: full)
+    res = radar.enrich_inbox(tmp_path, sleep_sec=0)
+    assert res["enriched"] == 1
+    assert "THE END" in (inbox / "2026-12-06_radar_Long.md").read_text(encoding="utf-8")
+
+
 _LLM_CLUSTERS = """### Phần cứng AI tăng tốc
 BÀI: 1
 LOẠI: nghiên cứu

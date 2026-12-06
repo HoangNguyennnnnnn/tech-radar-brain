@@ -58,9 +58,14 @@ DEFAULT_FEEDS: list[str] = [
     "http://export.arxiv.org/rss/cs.CL",                # NLP / ngôn ngữ (LLM)
     "http://export.arxiv.org/rss/cs.CV",                # computer vision
     "http://export.arxiv.org/rss/cs.SE",                # software engineering
+    "https://rss.arxiv.org/rss/cs.RO",                  # robotics / physical AI (export.* trả 403)
     # --- Model/phần cứng mới: blog kỹ thuật của hãng (ít PR) ---
     "https://huggingface.co/blog/feed.xml",             # Hugging Face — model/release mới
     "https://developer.nvidia.com/blog/feed/",          # NVIDIA — GPU/CUDA/kỹ thuật
+    # --- Robot / Physical AI ---
+    "https://spectrum.ieee.org/feeds/topic/robotics.rss",       # IEEE Spectrum Robotics
+    "https://www.therobotreport.com/feed/",                     # The Robot Report
+    "https://blogs.nvidia.com/blog/category/robotics/feed/",    # NVIDIA robotics (Isaac, Cosmos)
 ]
 
 
@@ -85,11 +90,31 @@ _TOPIC_TERMS = [
     "nvidia", "amd", "intel", "arm", "tsmc", "gpus?", "tpu", "cpu", "npu",
     "chips?", "silicon", "semiconductors?", "datacenter", "data center", r"supercomput\w+",
     r"quantum comput\w+", "robots?", "robotics", "autonomous", "automation",
+    "humanoids?", "embodied", "physical ai", "vla",
     "blockchain", "crypto", "startups?",
 ]
 
 
 _TOPIC_RE = re.compile(r"\b(?:" + "|".join(_TOPIC_TERMS) + r")\b", re.IGNORECASE)
+
+# Raw phải giữ ĐỦ bài như capture._capture_web_page. Trần cũ 15.000 cắt giữa câu bài 23 KB
+# 'The bitter lesson for agent memory' (2026-12-06). ponytail: trần này chỉ chặn trang rác khổng
+# lồ; bài thật dài hơn → nâng trần.
+_ARTICLE_MAX = 200_000
+_LEGACY_CAP = 15_000
+
+# Feed chỉ đưa ĐOẠN MỞ ĐẦU ('…', '[...]', 'Continue reading', 'appeared first on') dù dài > 200 ký
+# tự — feed NVIDIA từng làm bài NIM Tuning chỉ còn 400 ký tự trong raw.
+_TEASER_TAIL = re.compile(
+    r"…|\.\.\.|\[(?:…|\.\.\.)\]|continue reading|read more|appeared first on", re.IGNORECASE)
+
+
+def _looks_truncated(text: str, link: str = "") -> bool:
+    """Tóm tắt chỉ là đoạn mở đầu → cần lấy bài gốc. arXiv bỏ qua: feed đã có abstract đầy đủ,
+    còn trang abs toàn menu điều hướng."""
+    if "arxiv.org/" in link:
+        return False
+    return bool(_TEASER_TAIL.search(text.rstrip()[-200:]))
 
 
 def _is_relevant(*texts: str) -> bool:
@@ -230,11 +255,12 @@ def crawl(
             if topic_filter and not _is_relevant(item["title"], summary):   # chỉ giữ AI/IT
                 rep.off_topic += 1
                 continue
-            if enrich and len(summary) < enrich_min and link.startswith("http"):
+            thin = len(summary) < enrich_min or _looks_truncated(summary, link)
+            if enrich and thin and link.startswith("http"):
                 try:                                          # tin thiếu nội dung → lấy từ bài báo
                     _, full = capture._strip_html(capture._fetch_url(link, timeout=10))
                     if len(full) > len(summary):
-                        summary = full[:15000]                # lấy gần như toàn bài, không cắt cụt
+                        summary = full[:_ARTICLE_MAX]
                 except Exception:  # noqa: BLE001 — paywall/timeout/chặn → giữ summary gốc
                     pass
             pub = (item.get("published") or "").replace('"', "'").strip()
@@ -315,7 +341,7 @@ def _recent_radar_records(vault: str | Path, limit: int) -> list[dict]:
 
 
 def enrich_inbox(
-    vault: str | Path, *, min_len: int = 400, max_chars: int = 15000,
+    vault: str | Path, *, min_len: int = 400, max_chars: int = _ARTICLE_MAX,
     timeout: int = 12, limit: int | None = None, force: bool = False, sleep_sec: float = 0.5,
 ) -> dict:
     """Bù nội dung: tin radar nào nội dung < ``min_len`` → fetch lại TRANG GỐC lấy nội dung đầy đủ.
@@ -343,10 +369,14 @@ def enrich_inbox(
             ln for ln in lines
             if ln.strip() and not ln.startswith("#") and not ln.lstrip().startswith(">")
         ).strip()
-        if not force and len(prose) >= min_len:    # đã đủ nội dung → bỏ qua (trừ khi --force)
+        src = str(post.get("source", ""))
+        head_i = next((i for i, ln in enumerate(lines) if ln.lstrip().startswith(">")), 0)
+        stored = "\n".join(lines[head_i + 1:]).strip()
+        legacy_cut = _LEGACY_CAP - 300 <= len(stored) <= _LEGACY_CAP   # bị trần cũ cắt cụt
+        if not force and len(prose) >= min_len and not legacy_cut \
+                and not _looks_truncated(prose, src):   # đã đủ nội dung → bỏ qua
             continue
         res["checked"] += 1
-        src = str(post.get("source", ""))
         if not src.startswith("http"):
             continue
         if sleep_sec > 0:                          # lịch sự: giãn cách giữa các lần fetch

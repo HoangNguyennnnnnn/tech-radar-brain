@@ -43,6 +43,13 @@ def test_boundary_no_substring_match(tmp_path: Path):
     assert "[[RAG]]" in wikilink.link_pass("Kỹ thuật RAG rất tốt.", idx).new_text
 
 
+def test_acronym_alias_needs_uppercase_mention(tmp_path: Path):
+    _page(tmp_path, "Tối ưu hoá tổ hợp", summary="bộ giải SAT", aliases="[SAT]")
+    idx = wikilink.build_alias_index(tmp_path)
+    assert "[[" not in wikilink.link_pass("📅 Sat, 05 Dec 2026 17:22:31 +0000", idx).new_text
+    assert "[[Tối ưu hoá tổ hợp|SAT]]" in wikilink.link_pass("Bộ giải SAT mới.", idx).new_text
+
+
 def test_cjk_longest_match(tmp_path: Path):
     _page(tmp_path, "検索拡張生成", summary="RAG tiếng Nhật")
     _page(tmp_path, "検索", summary="search")

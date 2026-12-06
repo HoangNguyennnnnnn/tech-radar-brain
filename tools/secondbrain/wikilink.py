@@ -59,6 +59,12 @@ def _too_short(key: str) -> bool:
     return len(key) < (_MIN_LEN_CJK if _has_cjk(key) else _MIN_LEN_LATIN)
 
 
+def _is_acronym(name: str) -> bool:
+    """Viết tắt in hoa một khối ('SAT', 'RAG', 'GPT-5'): chỉ được khớp khi mention CŨNG in hoa —
+    khớp không phân biệt hoa thường từng nối 'Sat' trong '📅 Sat, 05 Dec' vào trang bộ giải SAT."""
+    return name.isupper() and not any(c.isspace() for c in name)
+
+
 def _aliases_of(page) -> list[str]:
     a = page.meta.get("aliases") or []
     if isinstance(a, str):
@@ -73,6 +79,7 @@ class AliasIndex:
     automaton: object                       # ahocorasick.Automaton
     alias_pages: dict[str, list[str]]       # norm alias → [page title]
     profiles: dict[str, str]                # page title → profile text (title + summary) cho T1
+    acronyms: set[str] = field(default_factory=set)   # norm key chỉ đến từ viết tắt in hoa
 
 
 def build_alias_index(vault: str | Path, *, blocklist: set[str] | None = None) -> AliasIndex:
@@ -103,6 +110,7 @@ def build_alias_index(vault: str | Path, *, blocklist: set[str] | None = None) -
 
     alias_pages: dict[str, list[str]] = {}
     profiles: dict[str, str] = {}
+    cased_only: dict[str, bool] = {}        # key → mọi tên sinh ra key đều là viết tắt in hoa?
     for p in pages:
         profiles[p.title] = f"{p.title}\n{p.meta.get('summary', '')}"
         for name in [p.title, *_aliases_of(p)]:
@@ -114,12 +122,13 @@ def build_alias_index(vault: str | Path, *, blocklist: set[str] | None = None) -
             alias_pages.setdefault(key, [])
             if p.title not in alias_pages[key]:
                 alias_pages[key].append(p.title)
+            cased_only[key] = cased_only.get(key, True) and _is_acronym(name.strip())
     a = ahocorasick.Automaton()
     for key, titles in alias_pages.items():
         a.add_word(key, (key, titles))
     if alias_pages:
         a.make_automaton()
-    return AliasIndex(a, alias_pages, profiles)
+    return AliasIndex(a, alias_pages, profiles, {k for k, v in cased_only.items() if v})
 
 
 def _load_blocklist(vault: str | Path) -> set[str]:
@@ -206,6 +215,8 @@ def link_pass(
         start = end_i - len(key) + 1
         seg = hay[start:end_i + 1]
         if _MASK in seg or not _ok_boundary(hay, start, end_i + 1):
+            continue
+        if key in index.acronyms and not text[start:end_i + 1].isupper():
             continue
         raw.append((start, end_i + 1, titles))
 

@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - CMS
 - Graph Database
 - Agent Skills
 - Codebase Intelligence
-updated: '2026-10-24'
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-10-24'
 ---
 
 # Công cụ phát triển & Quản lý mã nguồn
@@ -23,7 +23,7 @@ source_count: 9
 
 - Chuyển đổi từ các kiến trúc cũ (WordPress) sang nền tảng hiện đại (Astro, TypeScript, Serverless).
 - Sử dụng cơ sở dữ liệu đồ thị (Graph Database) để quản lý tri thức và ngữ cảnh cho AI.
-- Các "Agent Skills" (kỹ năng cho AI) giúp agent hiểu sâu về codebase hoặc các lĩnh vực chuyên biệt (SwiftUI, Supabase).
+- Các "Agent Skills" (kỹ năng cho AI) giúp agent hiểu sâu về [[Radar — Mistral ra mắt AI Agent -Vibe- tối ưu cho mã nguồn quy mô lớn|codebase]] hoặc các lĩnh vực chuyên biệt (SwiftUI, Supabase).
 
 ## Chi tiết
 

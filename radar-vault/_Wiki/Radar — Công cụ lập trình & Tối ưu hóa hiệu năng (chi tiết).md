@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-16
-status: draft
 source_count: 16
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-10-16
 ---
 
 # Công cụ lập trình & Tối ưu hóa hiệu năng — Chi tiết
@@ -18,7 +22,7 @@ source_count: 16
   - **Neomacs**: Dự án đầy tham vọng tái cấu trúc Emacs bằng Rust với engine hiển thị trên GPU.
 
 - **Tối ưu hóa & Phân tích Codebase cho AI:**
-  - **codebase-memory-mcp**: Giải quyết bài toán "hiểu" codebase lớn bằng cách sử dụng đồ thị tri thức (knowledge graph) dựa trên Tree-sitter, giúp agent truy vấn thông tin trong vài mili giây với lượng token tối thiểu.
+  - **codebase-memory-mcp**: Giải quyết bài toán "hiểu" [[Radar — Mistral ra mắt AI Agent -Vibe- tối ưu cho mã nguồn quy mô lớn|codebase]] lớn bằng cách sử dụng đồ thị tri thức (knowledge graph) dựa trên Tree-sitter, giúp agent truy vấn thông tin trong vài mili giây với lượng token tối thiểu.
   - **Repowise**: Lập chỉ mục code, lịch sử git và các quyết định kiến trúc để AI hiểu codebase mà không cần gọi API liên tục.
 
 - **Tối ưu hóa LLM:**

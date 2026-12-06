@@ -25,7 +25,7 @@ updated: 2026-12-04
 - OpenTME: bộ dữ liệu mở hồ sơ vi môi trường khối u định lượng, tạo bằng AI từ ảnh nhuộm H&E của TCGA. [[2026-11-21_radar_OpenTME_An_Open_Dataset_of_AI-|nguồn]]
 - MADJEPA: kiến trúc JEPA đa giai đoạn cho phát hiện bất thường ảnh y khoa chỉ học từ dữ liệu người khoẻ. [[2026-11-21_radar_MADJEPA_Enhanced_Multi-Stage_J|nguồn]]
 - LoC-Path: học nén cho MLLM bệnh học — ảnh tiêu bản gigapixel sinh hàng nghìn token thị giác dư thừa. [[2026-11-21_radar_LoC-Path_Learning_to_Compress_|nguồn]]
-- [[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu|ECG]] được hướng dẫn bởi [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI]] tim cho phép phát hiện bệnh cơ tim có cơ sở sinh học — [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI]] tim đắt và khó [[Radar — AI cho ngôn ngữ ký hiệu — sinh chuyển động và avatar ký hiệu|tiếp cận]], ECG thì phổ biến. [[2026-11-21_radar_Cardiac_MRI-informed_electroca|nguồn]]
+- [[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu|ECG]] được hướng dẫn bởi [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI]] tim cho phép phát hiện bệnh cơ tim có cơ sở sinh học — [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI]] tim đắt và khó [[Radar — AI cho ngôn ngữ ký hiệu — sinh chuyển động và avatar ký hiệu|tiếp cận]], [[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu|ECG]] thì phổ biến. [[2026-11-21_radar_Cardiac_MRI-informed_electroca|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 3 bài arXiv (3/12) về AI cho tiêu bản bệnh học, điện tâm đồ và nha khoa.

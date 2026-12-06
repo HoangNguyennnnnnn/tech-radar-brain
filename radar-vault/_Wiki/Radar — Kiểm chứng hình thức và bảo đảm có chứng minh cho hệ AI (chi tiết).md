@@ -26,7 +26,7 @@ updated: 2026-12-03
 - Agentic [[Radar — Kiểm chứng hình thức và bảo đảm có chứng minh cho hệ AI|model checking]]: kiểm chứng phần mềm lớn bằng agent khi không có đặc tả hình thức và các giả định nằm ngầm ở nơi gọi hàm. [[2026-11-27_radar_Agentic_Model_Checking|nguồn]]
 - Mở rộng tổng hợp GR(1) bằng khung tổ hợp cho điều khiển hệ sự kiện rời rạc với mục tiêu logic thời gian tuyến tính (LTL). [[2026-11-21_radar_Scaling_GR1_Synthesis_via_a_Co|nguồn]]
 - RefinementGuard: kiểm định phép dịch có dẫn hướng phản ví dụ cho thực thi tool ẩn của agent — runtime hạ thao tác agent chọn thành đồ thị song song ẩn, có thể dịch sai ngữ nghĩa. [[2026-11-21_radar_RefinementGuard_Counterexample|nguồn]]
-- Bộ giải quy hoạch nửa xác định (SDP) bậc nhất bằng Rust được kiểm chứng hình thức: tác giả viết tay solver rồi để Claude sinh toàn bộ phần chứng minh trong Verus. [[2026-11-21_radar_Formally_Verified_Semidefinite|nguồn]]
+- Bộ giải quy hoạch nửa xác định (SDP) bậc nhất bằng Rust được [[Radar — Kiểm chứng hình thức và bảo đảm có chứng minh cho hệ AI|kiểm chứng hình thức]]: tác giả viết tay solver rồi để Claude sinh toàn bộ phần chứng minh trong Verus. [[2026-11-21_radar_Formally_Verified_Semidefinite|nguồn]]
 - Formal Atlas: [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới|hình thức hoá]] ngữ nghĩa học hình thức bằng trợ lý chứng minh để kiểm dự đoán và so sánh các lý thuyết ngữ nghĩa. [[2026-11-21_radar_Formalizing_Formal_Semantics_T|nguồn]]
 
 ## Nguồn (10)

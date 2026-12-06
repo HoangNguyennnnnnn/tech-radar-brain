@@ -21,7 +21,7 @@ updated: 2026-12-03
 - Đưa chứng minh [[Radar — LLM và agent trong thiết kế, kiểm chứng phần cứng|RTL]] từ có giới hạn sang không giới hạn nhờ agent xây helper assertion — có thuộc tính đích chạy engine hàng tháng vẫn chưa giải được. [[2026-12-01_radar_From_Bounded_to_Unbounded_RTL_|nguồn]]
 - SpecRead: benchmark đo LLM có hiểu đặc tả phần cứng không, tách lỗi đọc sai đặc tả khỏi lỗi viết [[Radar — LLM và agent trong thiết kế, kiểm chứng phần cứng|RTL]]. [[2026-11-27_radar_SpecRead_A_Benchmark_for_Measu|nguồn]]
 - REFORGE: sửa lỗi [[Radar — LLM và agent trong thiết kế, kiểm chứng phần cứng|RTL]] có LLM hỗ trợ với ngữ cảnh có cấu trúc và phản hồi kiểm chứng — biên dịch hay qua testbench chưa chứng minh lỗi đã được gỡ. [[2026-11-27_radar_REFORGE_LLM-Assisted_RTL_Bug_R|nguồn]]
-- RFBench: benchmark đa phương thức dựa trên mô phỏng cho thiết kế và hiểu layout RF thụ động — nối ý đồ thiết kế, hình học layout và hành vi điện từ. [[2026-11-21_radar_RFBench_A_Simulator-Grounded_M|nguồn]]
+- RFBench: benchmark đa phương thức dựa trên mô phỏng cho thiết kế và hiểu [[Radar — LLM và agent trong thiết kế, kiểm chứng phần cứng|layout RF]] thụ động — nối ý đồ thiết kế, hình học layout và hành vi điện từ. [[2026-11-21_radar_RFBench_A_Simulator-Grounded_M|nguồn]]
 - DVBench: benchmark end-to-end cho agent kiểm chứng thiết kế phần cứng theo UVM thực tế — kiểm chứng thiết kế (DV) là nút thắt lớn, tốn nhiều công sức. [[2026-11-21_radar_DVBench_End-to-End_Benchmark_f|nguồn]]
 
 ## Nguồn (5)

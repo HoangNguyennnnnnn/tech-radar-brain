@@ -16,7 +16,7 @@ updated: '2026-07-24'
 
 ## Tổng hợp đầy đủ
 
-- **Hệ sinh thái Rust cho Web**: `Dioxus` cho phép xây dựng ứng dụng đa nền tảng từ một cơ sở mã duy nhất, tích hợp quản lý trạng thái dựa trên signal và tính năng `dx serve --hotpatch` để cập nhật mã Rust trong thời gian thực. `Topcoat` render toàn bộ markup trên server nhưng dịch các biểu thức `$(...)` thành JavaScript chạy trực tiếp trên trình duyệt, loại bỏ nhu cầu về bundle WASM hoặc bước build phía client.
+- **Hệ sinh thái Rust cho Web**: `Dioxus` cho phép xây dựng ứng dụng đa nền tảng từ một cơ sở mã duy nhất, tích hợp quản lý trạng thái dựa trên signal và tính năng `dx serve --hotpatch` để cập nhật mã Rust trong thời gian thực. `Topcoat` render toàn bộ markup trên server nhưng dịch các biểu thức `$(...)` thành [[Radar — Thách thức nguồn lực trong việc chuyển đổi mã nguồn ESLint sang Rust|JavaScript]] chạy trực tiếp trên trình duyệt, loại bỏ nhu cầu về bundle WASM hoặc bước build phía client.
 - **Hệ thống thiết kế & Mẫu dự án**: `Astryx` là hệ thống thiết kế lớn nhất của Meta (được sử dụng trong hơn 13.000 ứng dụng nội bộ) nay được mở mã nguồn. Nó cung cấp hơn 150 thành phần có thể truy cập, hỗ trợ ghi đè lớp CSS bằng Tailwind hoặc CSS modules. Mẫu dự án `full-stack-fastapi-template` tích hợp sẵn xác thực JWT, kiểm thử Playwright, Traefik làm reverse proxy và quy trình CI/CD qua GitHub Actions.
 
 ## Nguồn (5)

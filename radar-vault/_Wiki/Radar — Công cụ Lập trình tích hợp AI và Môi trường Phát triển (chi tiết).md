@@ -24,7 +24,7 @@ updated: '2026-08-28'
     - **Desktop Commander MCP**: Server MCP cung cấp cho Claude khả năng kiểm soát terminal, tìm kiếm hệ thống tệp và chỉnh sửa file diff trực quan.
     - **Wecom-cli**: Công cụ dòng lệnh cho doanh nghiệp WeChat (WeCom), cho phép cả con người và [[AI Agent]] thao tác các tính năng như tin nhắn, tài liệu, lịch trình, cuộc họp trực tiếp từ terminal.
     - **AI Job Search**: Framework tìm kiếm [[Radar — AI và việc làm — lập trình viên, freelancer, tổ chức|việc làm]] tự động chạy trên máy cục bộ dựa trên Claude Code, giúp đánh giá tin tuyển dụng, tùy chỉnh CV, viết cover letter và chuẩn bị phỏng vấn.
-    - **DBX**: Client quản lý database siêu nhẹ (20 MB, không cần Java/Python/Chromium) hỗ trợ hơn 80 loại cơ sở dữ liệu, tích hợp sẵn AI hỗ trợ viết SQL và MCP Server để các agent (Claude Code, Cursor) truy vấn trực tiếp.
+    - **DBX**: Client quản lý database siêu nhẹ (20 MB, không cần Java/Python/Chromium) hỗ trợ hơn 80 loại cơ sở dữ liệu, tích hợp sẵn AI hỗ trợ viết [[Radar — Kiến trúc bộ nhớ AI Agent dựa trên truy vấn nhật ký sự kiện|SQL]] và MCP Server để các agent (Claude Code, Cursor) truy vấn trực tiếp.
 
 ## Nguồn (8)
 - [[2026-08-22_radar_zed-industrieszed|zed-industries/zed]] · [link](https://github.com/zed-industries/zed)

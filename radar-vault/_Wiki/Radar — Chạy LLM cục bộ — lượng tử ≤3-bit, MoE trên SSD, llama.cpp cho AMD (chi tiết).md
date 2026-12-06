@@ -22,7 +22,7 @@ Sáu tin cho thấy chạy mô hình mạnh trên phần cứng cá nhân ngày 
 - ggml-org ra dashboard benchmark llama.cpp cho [[Radar — Chạy LLM cục bộ — lượng tử ≤3-bit, MoE trên SSD, llama.cpp cho AMD|AMD]] Ryzen và Radeon trên [[Hugging Face]] — theo dõi tốc độ xử lý prompt và sinh văn bản theo bản build, mô hình, phần cứng. [[2026-11-27_radar_Introducing_the_llamacpp_bench|nguồn]]
 - [[Hugging Face]] tối ưu suy luận Inkling 2 Mini trên một RTX PRO 6000 — mô hình ~26B tham số (3B active), đa phương thức, ngữ cảnh 1M token, đang dẫn đầu nhóm kích thước cho [[Radar — Chạy LLM cục bộ — lượng tử ≤3-bit, MoE trên SSD, llama.cpp cho AMD|AI cục bộ]]. [[2026-11-26_radar_Hill-climbing_Inkling_2_Mini_i|nguồn]]
 - NariQ: lượng tử hoá Qwen3.8-27B xuống ≤3-bit (file ~10 GB) mà giữ chất lượng gần BF16 trên tác vụ agentic, toán, đa ngôn ngữ, hình ảnh; DeepSWE: BF16 39,8 · 3-bit 41,0 · 2,5-bit 41,9 · 2-bit 28,6. [[2026-11-24_radar_NariQ_BF16-level_Qwen38-27B_in|nguồn]]
-- Hướng dẫn cho người mới chạy AI cục bộ với Inkling, [[Radar — Công cụ Sáng tạo & Biên tập Video tự động bằng AI|Qwen]] và Unsloth — 'ChatGPT riêng' miễn phí, riêng tư, cả nhà cùng dùng. [[2026-11-23_radar_A_Beginners_Guide_to_Local_AI_|nguồn]]
+- Hướng dẫn cho người mới chạy [[Radar — Chạy LLM cục bộ — lượng tử ≤3-bit, MoE trên SSD, llama.cpp cho AMD|AI cục bộ]] với Inkling, [[Radar — Công cụ Sáng tạo & Biên tập Video tự động bằng AI|Qwen]] và Unsloth — 'ChatGPT riêng' miễn phí, riêng tư, cả nhà cùng dùng. [[2026-11-23_radar_A_Beginners_Guide_to_Local_AI_|nguồn]]
 - Chạy MoE 180B tham số với 32 GB RAM bằng thư viện transformers, stream expert từ SSD — tốc độ sinh token chỉ kém Strata 6%. [[2026-11-21_radar_180B_Parameters_32GB_of_RAM_Pu|nguồn]]
 
 ## Nguồn (6)

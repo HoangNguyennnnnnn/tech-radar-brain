@@ -27,7 +27,7 @@ updated: 2026-12-04
 - RL đáng giá bao nhiêu mẫu? So best-of-N với RL [[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|post-training]] cho mô hình [[Radar — Sinh ảnh — RL post-training, chuyển phong cách, xoá khái niệm|text-to-image]] trên phần thưởng kiểm tra tự động được. [[2026-11-27_radar_How_Many_Samples_Is_RL_Worth_B|nguồn]]
 - Z-Erase: xoá khái niệm cho diffusion transformer một luồng (single-stream) — cơ chế an toàn gỡ khái niệm không mong muốn khỏi mô hình text-to-image. [[2026-11-21_radar_Z-Erase_Enabling_Concept_Erasu|nguồn]]
 - StyleQoRA: LoRA nhận biết chất lượng cho chỉnh sửa ảnh đa phong cách với ít mẫu. [[2026-11-21_radar_StyleQoRA_Quality-Aware_Low-Ra|nguồn]]
-- 'Show, Don't Tell': biến suy luận tiềm ẩn thành chính quá trình sinh ảnh, cho mô hình text-to-image suy luận và tinh chỉnh ngay trong lúc sinh. [[2026-11-21_radar_Show_Dont_Tell_Morphing_Latent|nguồn]]
+- 'Show, Don't Tell': biến suy luận tiềm ẩn thành chính quá trình sinh ảnh, cho mô hình [[Radar — Sinh ảnh — RL post-training, chuyển phong cách, xoá khái niệm|text-to-image]] suy luận và tinh chỉnh ngay trong lúc sinh. [[2026-11-21_radar_Show_Dont_Tell_Morphing_Latent|nguồn]]
 - CalibCache: hiệu chỉnh động lực [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] giữa bước cache và bước tính đầy đủ cho diffusion transformer, giữ chất lượng khi tăng tốc sinh ảnh. [[2026-11-21_radar_CalibCache_Cache-to-Full_Featu|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**

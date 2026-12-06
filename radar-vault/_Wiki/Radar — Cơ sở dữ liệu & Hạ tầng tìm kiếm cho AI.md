@@ -27,7 +27,7 @@ updated: '2026-08-31'
 - Qdrant cung cấp cơ sở dữ liệu vector hiệu năng cao viết bằng Rust, tích hợp sẵn các kỹ năng chuyên biệt cho AI agent.
 - Lance giới thiệu định dạng hồ dữ liệu (Lakehouse) mở tối ưu cho AI đa phương thức, cho phép truy cập ngẫu nhiên nhanh hơn Parquet 100 lần.
 - Neon tiếp tục phát triển nền tảng [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] [[Radar — Công cụ Phát triển và Triển khai Ứng dụng|serverless]] với kiến trúc tách biệt lưu trữ và tính toán, hỗ trợ tự động co giãn và phân nhánh mã nguồn.
-- [[Radar — Cơ sở dữ liệu, Xử lý dữ liệu & Hạ tầng lưu trữ|Apache DataFusion]] cung cấp công cụ truy vấn SQL mở rộng viết bằng Rust, sử dụng định dạng bộ nhớ Apache Arrow.
+- [[Radar — Cơ sở dữ liệu, Xử lý dữ liệu & Hạ tầng lưu trữ|Apache DataFusion]] cung cấp công cụ truy vấn [[Radar — Kiến trúc bộ nhớ AI Agent dựa trên truy vấn nhật ký sự kiện|SQL]] mở rộng viết bằng Rust, sử dụng định dạng bộ nhớ Apache Arrow.
 
 ## Chi tiết
 

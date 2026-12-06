@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - MoLF
 - LoRA
@@ -12,9 +6,15 @@ aliases:
 - LLM Adaptation
 - Qwen2.5
 - Gemma-3
-updated: '2026-12-04'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-04'
 ---
 
 # Định tuyến tối ưu hóa trong tinh chỉnh mô hình ngôn ngữ lớn
@@ -26,7 +26,7 @@ source_count: 1
 - Đề xuất MoLF (Mixture of LoRA and Full Fine-Tuning), khung kết hợp linh hoạt giữa tinh chỉnh toàn bộ tham số (FFT) và LoRA.
 - MoLF thực hiện định tuyến cập nhật ở cấp độ bộ tối ưu hóa (optimizer level), đảm bảo tín hiệu đạo hàm chính xác được truyền tới cả hai chế độ.
 - Biến thể MoLF-Efficient giúp tiết kiệm bộ nhớ bằng cách đóng băng trọng số cơ sở và chỉ định tuyến cập nhật giữa các cặp LoRA có rank khác nhau.
-- Thử nghiệm trên các tác vụ SQL, Y tế và Tri thức phản thực tế thể hiện hiệu năng vượt trội hoặc tương đương phương pháp tốt nhất trong từng bài toán.
+- Thử nghiệm trên các tác vụ [[Radar — Kiến trúc bộ nhớ AI Agent dựa trên truy vấn nhật ký sự kiện|SQL]], Y tế và Tri thức phản thực tế thể hiện hiệu năng vượt trội hoặc tương đương phương pháp tốt nhất trong từng bài toán.
 
 ## Chi tiết
 

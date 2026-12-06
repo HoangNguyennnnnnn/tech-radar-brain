@@ -27,7 +27,7 @@ Một tin và 9 bài arXiv về kiến trúc mô hình ngôn ngữ.
 - 'Physics of Language Models' phần 4.2 — Canon layers ở quy mô lớn: 64 lần pretrain từ đầu (Transformer và ba họ mô hình tuyến tính, 1,3–8B, 1–2T token Nemotron-CC, ~100k USD mỗi lần 8B) để xem benchmark chuẩn có thấy khác biệt kiến trúc quan trọng không. [[2026-11-21_radar_Physics_of_Language_Models_Par|nguồn]]
 - [[Radar — Kiến trúc mô hình ngôn ngữ — linear attention, bảng n-gram, RoPE, residual|RoPE]] tuần hoàn và tuần hoàn điều hoà để ngoại suy độ dài — với [[Radar — Kiến trúc mô hình ngôn ngữ — linear attention, bảng n-gram, RoPE, residual|RoPE]] thường, ngữ cảnh dài khiến mô hình gặp góc quay chưa từng thấy khi huấn luyện. [[2026-11-21_radar_Periodic_and_Harmonic_Periodic|nguồn]]
 - Chorus: [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|embedding]] N-gram dùng chung với thích ứng theo lớp — bảng n-gram tăng dung lượng mô hình với chi phí tính toán thấp. [[2026-11-21_radar_Chorus_Shared_N-gram_Embedding|nguồn]]
-- Google Research DeepCrossAttention (DCA): kết hợp đầu ra các lớp trước bằng trọng số học được và cross-attention theo chiều sâu, chống loãng thông tin ở residual; chất lượng tương đương, nhanh hơn tới 3 lần. [[2026-11-28_radar_Googles_DeepCrossAttention_ach|nguồn]]
+- Google Research [[Radar — Kiến trúc mô hình ngôn ngữ — linear attention, bảng n-gram, RoPE, residual|DeepCrossAttention]] (DCA): kết hợp đầu ra các lớp trước bằng trọng số học được và cross-attention theo chiều sâu, chống loãng thông tin ở residual; chất lượng tương đương, nhanh hơn tới 3 lần. [[2026-11-28_radar_Googles_DeepCrossAttention_ach|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 3 bài arXiv (3/12) về kiến trúc attention, MoE và bộ mã hoá đa phương thức.

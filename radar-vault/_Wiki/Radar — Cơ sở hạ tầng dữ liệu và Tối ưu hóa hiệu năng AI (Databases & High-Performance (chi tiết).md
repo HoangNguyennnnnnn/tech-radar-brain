@@ -22,7 +22,7 @@ updated: '2026-09-09'
   - **Miles** (bài 20) là framework học tăng cường (Reinforcement Learning) cấp doanh nghiệp dành cho quá trình post-training mô hình quy mô lớn. Miles kết hợp SGLang để tạo dữ liệu đầu ra (rollout) tốc độ cao và Megatron-LM để huấn luyện phân tán, hỗ trợ các định dạng số chính xác thấp như MXFP8 và NVFP4 trên kiến trúc Blackwell.
 - **Lưu trữ hiệu năng cao**:
   - **RustFS** (bài 37) là hệ thống lưu trữ đối tượng phân tán, tương thích S3 viết bằng Rust dưới giấy phép Apache 2.0. Thử nghiệm cho thấy RustFS đạt tốc độ nhanh hơn 2.3 lần so với MinIO đối với các payload đối tượng nhỏ (4KB), tối ưu cho data lake và tải công việc AI.
-  - **GreptimeDB** (bài 40) là cơ sở dữ liệu quan sát (observability) mã nguồn mở, cho phép lưu trữ đồng thời metrics, logs và traces trên một công cụ lưu trữ dạng cột duy nhất chạy trên hạ tầng lưu trữ đối tượng, hỗ trợ truy vấn SQL và PromQL trực tiếp mà không cần di chuyển dữ liệu giữa các DB khác nhau.
+  - **GreptimeDB** (bài 40) là cơ sở dữ liệu quan sát (observability) mã nguồn mở, cho phép lưu trữ đồng thời metrics, logs và traces trên một công cụ lưu trữ dạng cột duy nhất chạy trên hạ tầng lưu trữ đối tượng, hỗ trợ truy vấn [[Radar — Kiến trúc bộ nhớ AI Agent dựa trên truy vấn nhật ký sự kiện|SQL]] và PromQL trực tiếp mà không cần di chuyển dữ liệu giữa các DB khác nhau.
 
 ---
 

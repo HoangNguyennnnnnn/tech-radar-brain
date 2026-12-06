@@ -23,7 +23,7 @@ updated: '2026-10-13'
 ## Điểm chính
 
 - Sự chuyển dịch sang "Generative UI": giao diện được tạo và render trực tiếp từ luồng dữ liệu của AI (OpenUI).
-- Các framework đa nền tảng (Dioxus, Expo) tiếp tục thống trị việc xây dựng ứng dụng web/mobile từ một codebase duy nhất.
+- Các framework đa nền tảng (Dioxus, Expo) tiếp tục thống trị việc xây dựng ứng dụng web/mobile từ một [[Radar — Mistral ra mắt AI Agent -Vibe- tối ưu cho mã nguồn quy mô lớn|codebase]] duy nhất.
 - Công cụ hỗ trợ thiết kế [[Radar — Cơ sở dữ liệu Đồ thị và Ontology|ontology]] (Ontology Playground) giúp trực quan hóa dữ liệu phức tạp mà không cần backend.
 
 ## Chi tiết

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Bảo mật, Quyền riêng tư và Mạng — Chi tiết
@@ -23,7 +27,7 @@ Phát triển các công cụ hạ tầng mạng và dịch vụ phân tán ưu 
 - **AIVPN** (Bài 13): Dự án nghiên cứu kỹ thuật kết hợp đường hầm UDP mã hóa với ngụy trang lưu lượng (traffic masking), sử dụng cơ chế O(1) session lookup qua DashMap để vượt qua các công cụ kiểm tra gói tin sâu (DPI).
 - **honk** (Bài 15): Engine proxy trong suốt cho Linux viết bằng Rust. Sử dụng eBPF datapath của `dae` và nhóm outbound của `sing-box`, hỗ trợ nhiều giao thức như SOCKS5, Shadowsocks, Trojan, Hysteria2, TUIC.
 - **Mailu** (Bài 42): Hệ thống máy chủ email mã nguồn mở đóng gói dạng Docker images, cung cấp đầy đủ IMAP, SMTP, Webmail, chống spam (DMARC, SPF), mã hóa TLS/DKIM và đăng nhập Passkey.
-- **Redlib** (Bài 51): Giao diện front-end riêng tư, siêu nhẹ viết bằng Rust dành cho Reddit (kế thừa Libreddit). Không chứa JavaScript, không quảng cáo, proxy toàn bộ yêu cầu qua server để chống theo dõi.
+- **Redlib** (Bài 51): Giao diện front-end riêng tư, siêu nhẹ viết bằng Rust dành cho Reddit (kế thừa Libreddit). Không chứa [[Radar — Thách thức nguồn lực trong việc chuyển đổi mã nguồn ESLint sang Rust|JavaScript]], không quảng cáo, proxy toàn bộ yêu cầu qua server để chống theo dõi.
 ---
 
 ## Nguồn (10)

@@ -6260,3 +6260,23 @@ orphan=0 broken=0 stale=0
 ## [2026-12-05] query | Bản tin công nghệ AI mới nhất ngày 2026-12-05
 
 ## [2026-12-05] query | warm up cache
+
+## [2026-12-06] radar | 6 note
+→ mode=llm · 0 cập nhật · 4 archived · hàng đợi: 6 tin (6 vào chủ đề, 0 bỏ sót) · còn chờ 0
+
+## [2026-12-06] evolve | Radar — Kiến trúc bộ nhớ AI Agent dựa trên truy vấn nhật ký sự kiện
+→ nối Radar — Hệ thống bộ nhớ & Cơ sở dữ liệu vector cho AI Agent
+
+## [2026-12-06] evolve | Radar — Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic
+→ nối Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người, Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic (chi tiết)
+
+## [2026-12-06] evolve | Radar — OpenAI và Anthropic phát hiện lỗ hổng mật mã internet và thúc đẩy chuyển đổi
+→ nối Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic, Radar — Cảnh báo Lỗ hổng Mật mã ECC P-256 và Nguy cơ Giải mã từ AI (chi tiết), Radar — Cảnh báo Lỗ hổng Mật mã ECC P-256 và Nguy cơ Giải mã từ AI
+
+## [2026-12-06] evolve | Radar — Nghiên cứu về nền kinh tế lừa đảo do AI điều khiển và lỗ hổng người dùng
+→ nối Radar — Rủi ro Lừa đảo, Tấn công Trọng số và Vi phạm Quyền Phép Truy cập Web của AI (chi tiết), Radar — Rủi ro Lừa đảo, Tấn công Trọng số và Vi phạm Quyền Phép Truy cập Web của AI
+
+## [2026-12-06] link | 194 link / 175 trang
+→ cascade T0/T1 · 1467 gray
+
+## [2026-12-06] repair | 2 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

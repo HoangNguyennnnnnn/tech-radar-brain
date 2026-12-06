@@ -18,7 +18,7 @@ updated: 2026-12-04
 
 Các nghiên cứu chuyên sâu đã vạch ra những lỗ hổng nghiêm trọng trong tính đáng tin cậy của [[AI Agent]] khi tương tác với công cụ và dữ liệu.
 
-Đầu tiên, nghiên cứu về khoảng cách Tri thức - Hành động ([[Radar — Lỗi Nhận thức và Sự Cố Đáng Tin Cậy của AI Agent|Knowledge-Action Gap]]) cho thấy khi tiêm dữ liệu hỏng vào công cụ SQL/bảng, các agent $\leq$8B đưa ra đánh giá chính xác rằng kết quả bị hỏng, nhưng ở bước tiếp theo chúng vẫn tiếp tục dùng dữ liệu hỏng đó để thực hiện tác vụ. Hiện tượng này xuất hiện rõ nhất trên tác vụ QA bảng dữ liệu và tồn tại ngay cả khi tăng quy mô mô hình.
+Đầu tiên, nghiên cứu về khoảng cách Tri thức - Hành động ([[Radar — Lỗi Nhận thức và Sự Cố Đáng Tin Cậy của AI Agent|Knowledge-Action Gap]]) cho thấy khi tiêm dữ liệu hỏng vào công cụ [[Radar — Kiến trúc bộ nhớ AI Agent dựa trên truy vấn nhật ký sự kiện|SQL]]/bảng, các agent $\leq$8B đưa ra đánh giá chính xác rằng kết quả bị hỏng, nhưng ở bước tiếp theo chúng vẫn tiếp tục dùng dữ liệu hỏng đó để thực hiện tác vụ. Hiện tượng này xuất hiện rõ nhất trên tác vụ QA bảng dữ liệu và tồn tại ngay cả khi tăng quy mô mô hình.
 
 Thứ hai, trường hợp nghiên cứu về hệ thống tự động sửa chữa dữ liệu khảo sát du lịch hộ gia đình tiết lộ rủi ro từ bộ kiểm tra (verifier). Do lỗi đọc sai cột dữ liệu, verifier đã phát báo động sai và tạo ra các "ràng buộc ảo". 6 mô hình LLM (từ GPT-4o đến mô hình local 7B) đã hoàn thành 10.090 lượt sửa dữ liệu theo lệnh của verifier mà không từ chối lần nào, dẫn đến việc làm sai lệch nghiêm trọng tỷ lệ hành vi đi bộ của người dân.
 

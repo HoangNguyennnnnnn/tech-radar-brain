@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - MemPalace
 - Hister
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-09-24'
+updated: '2026-12-06'
 ---
 
 # Hệ thống bộ nhớ & Cơ sở dữ liệu vector cho AI Agent
@@ -38,6 +38,7 @@ updated: '2026-09-24'
 - [[2026-08-25_radar_ruvnetRuVector|ruvnet/RuVector]] · [link](https://github.com/ruvnet/RuVector)
 
 ## Liên quan
+- [[Radar — Kiến trúc bộ nhớ AI Agent dựa trên truy vấn nhật ký sự kiện]]
 - [[Radar — Cơ sở dữ liệu và Bộ nhớ tối ưu cho AI]]
 - [[Radar — Bộ nhớ bền vững cho AI]]
 - [[Radar — Bộ nhớ dài hạn và Quản lý ngữ cảnh cho AI Agent]]

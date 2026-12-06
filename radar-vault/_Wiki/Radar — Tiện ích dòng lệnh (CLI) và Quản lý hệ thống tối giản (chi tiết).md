@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 6
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-10-06'
-status: draft
-source_count: 6
 ---
 
 # Tiện ích dòng lệnh (CLI) và Quản lý hệ thống tối giản — Chi tiết

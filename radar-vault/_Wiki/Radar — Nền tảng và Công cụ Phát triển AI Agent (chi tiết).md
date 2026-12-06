@@ -70,7 +70,7 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **TencentDB-Agent-[[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Memory]]** (41): Tạo "bộ nhớ" cho nhóm [[AI Agent]], biến tài liệu và mã nguồn thành tài sản tái sử dụng.
 - **CodeGraph**: Đồ thị tri thức mã nguồn được lập chỉ mục trước hoàn toàn cục bộ, giảm token và số lượng cuộc gọi công cụ.
 - **XERJ** (35): Công cụ tìm kiếm AI cục bộ lập chỉ mục thư mục (mã nguồn, log, PDF), giảm 40 lần token so với grep, tương thích Elasticsearch và tích hợp với Claude Code/Cursor.
-- **Repowise** (9): Cung cấp thông tin tình báo codebase (điểm sức khỏe, tài liệu tự động, phân tích git, mã chết) thông qua MCP, giúp giảm 31.6% đầu ra của agent.
+- **Repowise** (9): Cung cấp thông tin tình báo [[Radar — Mistral ra mắt AI Agent -Vibe- tối ưu cho mã nguồn quy mô lớn|codebase]] (điểm sức khỏe, tài liệu tự động, phân tích git, mã chết) thông qua MCP, giúp giảm 31.6% đầu ra của agent.
 - **[[Radar — AI Cục bộ, Thực thi An toàn và Bộ nhớ Agent|Obsidian Second Brain]]** (13): Giải pháp bộ nhớ bền vững cho nhiều [[AI Agent]], lưu trữ dưới dạng các tệp Markdown trong Obsidian.
 - **Model Context Protocol (MCP) Integrations** (15, 28, 29, 37, 56, 59): Giao thức mở rộng khả năng tương tác hệ thống của agent, hỗ trợ kết nối trực tiếp với Home Assistant (15), Firebase (29) và nhiều nền tảng khác.
 

@@ -32,7 +32,7 @@ Lĩnh vực AI tiếp tục chứng kiến những tiến bộ đáng kể trong
 - `anatomy` (18) là một trình khám phá giải phẫu người 3D tương tác được xây dựng bằng three.js và GPT 5.6 Sol, cung cấp một cách tiếp cận mới để học và khám phá cơ thể người.
 
 **Hạ tầng AI:**
-- `DeepGEMM` (34) của DeepSeek-AI là thư viện kernel tensor core hiệu suất cao, thống nhất các phép tính cốt lõi của các mô hình ngôn ngữ lớn hiện đại (GEMMs FP8, FP4, BF16, MoE hợp nhất, MQA scoring, HyperConnection) vào một codebase [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]] duy nhất, được biên dịch tại runtime thông qua DeepJIT. Nó đạt hiệu suất ngang hoặc vượt trội so với các thư viện chuyên biệt.
+- `DeepGEMM` (34) của DeepSeek-AI là thư viện kernel tensor core hiệu suất cao, thống nhất các phép tính cốt lõi của các mô hình ngôn ngữ lớn hiện đại (GEMMs FP8, FP4, BF16, MoE hợp nhất, MQA scoring, HyperConnection) vào một [[Radar — Mistral ra mắt AI Agent -Vibe- tối ưu cho mã nguồn quy mô lớn|codebase]] [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]] duy nhất, được biên dịch tại runtime thông qua DeepJIT. Nó đạt hiệu suất ngang hoặc vượt trội so với các thư viện chuyên biệt.
 
 **Giao diện Chat Đa mô hình:**
 - `G0DM0D3` (27) là giao diện chat đa mô hình mã nguồn mở, minh bạch về quyền riêng tư, được xây dựng cho các hacker, nhà triết học và những người mày mò hệ thống. Nó hỗ trợ hơn 60 mô hình OpenRouter, 44 mô hình Venice hoặc các [[Radar — Tranh luận về triết lý phát triển AI và mô hình cục bộ|mô hình cục bộ]], với các tính năng như GODMODE CLASSIC và ULTRAPLINIAN để đánh giá phản hồi.

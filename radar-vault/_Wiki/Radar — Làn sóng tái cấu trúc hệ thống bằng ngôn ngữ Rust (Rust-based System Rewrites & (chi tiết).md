@@ -21,7 +21,7 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
 *   **[[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &|pgrust]]**:
     *   Dự án viết lại PostgreSQL bằng Rust nhằm trình diễn kiến trúc cơ sở dữ liệu hiện đại của năm 2026.
     *   Khắc phục triệt để các điểm yếu của [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] về quản lý bộ nhớ (OOM) và lập lịch truy vấn.
-    *   Tương thích hoàn toàn với giao thức và cú pháp SQL của [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]], vượt qua toàn bộ 46.066 bài kiểm tra hồi quy của [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]].
+    *   Tương thích hoàn toàn với giao thức và cú pháp [[Radar — Kiến trúc bộ nhớ AI Agent dựa trên truy vấn nhật ký sự kiện|SQL]] của [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]], vượt qua toàn bộ 46.066 bài kiểm tra hồi quy của [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]].
     *   Vượt trội về tốc độ nhờ vào bộ thực thi vectorized push-based biên dịch JIT, mô hình luồng (thread-based concurrency) và bộ kiểm soát tràn bộ nhớ (OOM killer) tích hợp sẵn.
 *   **[[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &|SurrealDB]]**:
     *   Cơ sở dữ liệu đa mô hình phân tán (hỗ trợ tài liệu, đồ thị, quan hệ, vector) viết bằng Rust.
@@ -50,7 +50,7 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
 *   **Dioxus Blitz**:
     *   Trình kết xuất HTML/CSS siêu mô-đun viết bằng Rust sử dụng Stylo.
     *   Hướng tới việc hiển thị giao diện người dùng nhẹ nhàng, mượt mà mà không bị phình to bộ máy như các trình duyệt truyền thống.
-- **pgrust**: Dự án viết lại Postgres bằng Rust nhằm tận dụng các kiến trúc hiện đại của năm 2026. pgrust sở hữu bộ thực thi vector hóa biên dịch JIT, mô hình đồng thì dựa trên luồng (thread-based), bộ điều phối truy vấn an toàn và cơ chế tự hủy khi thiếu bộ nhớ (OOM killer) để tránh sập toàn bộ DB. Dự án đã vượt qua toàn bộ 46.066 bài kiểm tra hồi quy của Postgres.
+- **pgrust**: Dự án viết lại [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] bằng Rust nhằm tận dụng các kiến trúc hiện đại của năm 2026. pgrust sở hữu bộ thực thi vector hóa biên dịch JIT, mô hình đồng thì dựa trên luồng (thread-based), bộ điều phối truy vấn an toàn và cơ chế tự hủy khi thiếu bộ nhớ (OOM killer) để tránh sập toàn bộ DB. Dự án đã vượt qua toàn bộ 46.066 bài kiểm tra hồi quy của Postgres.
 - **SurrealDB**: Kết hợp tài liệu (document), đồ thị (graph), quan hệ (relational) và tìm kiếm vector trong một công cụ duy nhất. Có thể chạy nhúng, trên trình duyệt qua WASM hoặc phân cụm trên đám mây.
 - **OpenCADStudio (OCS)**: Hỗ trợ các định dạng DWG/DXF (R13 đến R2018), xuất STL/STEP, và các lệnh vẽ 2D/3D nâng cao với khả năng tăng tốc phần cứng bằng GPU.
 - **RustPython**: Trình thông dịch tương thích với CPython >= 3.14.0, yêu cầu phiên bản Rust ổn định gần đây để biên dịch cục bộ hoặc chạy bản demo trực tuyến.

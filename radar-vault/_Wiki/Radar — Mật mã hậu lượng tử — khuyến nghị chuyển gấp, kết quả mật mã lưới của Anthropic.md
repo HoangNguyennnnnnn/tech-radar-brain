@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - mật mã hậu lượng tử
 - NSA
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-05'
+updated: '2026-12-06'
 ---
 
 # Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic
@@ -45,4 +45,5 @@ updated: '2026-12-05'
 - [[2026-11-30_radar_Anthropic_has_made_a_major_bre|Anthropic has made a major breakthrough in theoretical cryptanalysis]] · [link](https://twitter.com/AndrewCurran_/status/2127127873802911864) · 📅 Sun, 29 Nov 2026 19:54:02 +0000
 
 ## Liên quan
+- [[Radar — OpenAI và Anthropic phát hiện lỗ hổng mật mã internet và thúc đẩy chuyển đổi]]
 - [[Radar — Cảnh báo Lỗ hổng Mật mã ECC P-256 và Nguy cơ Giải mã từ AI]]

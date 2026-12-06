@@ -20,7 +20,7 @@ updated: 2026-12-04
 
 - Bandit hiệu chỉnh sai lệch khi mô hình proxy nhỏ xếp hạng dữ liệu khác mô hình đích lớn trong việc [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|chọn dữ liệu]] huấn luyện. [[2026-11-28_radar_When_the_Proxy_Is_Wrong_Mismat|nguồn]]
 - PersonaFactory: tăng cường prompt người dùng tổng hợp theo phong cách nhờ ngân hàng [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|persona]] — prompt tổng hợp mặc định thường đơn ngữ và phẳng phong cách. [[2026-11-28_radar_PersonaFactory_Stylistic_User_|nguồn]]
-- Trợ giúp AI giữ hay làm sụp bất đồng? Tiền gán nhãn do AI sinh khi gán nhãn video mơ hồ có thể neo người gán vào tiên nghiệm mô hình, làm mất bất đồng có giá trị. [[2026-11-21_radar_Does_AI_Assistance_Preserve_or|nguồn]]
+- Trợ giúp AI giữ hay làm sụp bất đồng? Tiền [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|gán nhãn]] do AI sinh khi gán nhãn video mơ hồ có thể neo người gán vào tiên nghiệm mô hình, làm mất bất đồng có giá trị. [[2026-11-21_radar_Does_AI_Assistance_Preserve_or|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) về sửa bộ nhãn dựa trên bất đồng.

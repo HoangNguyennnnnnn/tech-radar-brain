@@ -27,7 +27,7 @@ Các phát triển công nghệ tập trung vào tính bản địa hóa và hi�
   - `SQLConsensus` kết hợp sự đồng thuận về cấu trúc câu lệnh và kết quả thực thi để ước tính độ chính xác của Text-to-SQL, tăng chỉ số AUROC thêm 7.0 điểm.
   - `QS-Graph` kết hợp Query-Shot Augmentation với mở rộng đồ thị liên kết giúp truy xuất công cụ (tool retrieval) chính xác ở quy mô lớn mà không cần gọi LLM lúc online.
   - `TurnMaster` cung cấp dữ liệu hội thoại tiếng nói tổng hợp để huấn luyện phát hiện lượt dừng (End-Of-Turn) cho Voicebot real-time.
-  - `Online Active Testing (OAT)` xây dựng phương pháp tầm soát lấy mẫu quan trọng adaptive để đánh giá mô hình học máy theo [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|luồng dữ liệu]] thời gian thực (data streams).
+  - `Online Active Testing (OAT)` xây dựng phương pháp tầm soát lấy mẫu quan trọng adaptive để [[Radar — Nghiên cứu tối ưu hóa thuật toán, Đánh giá mô hình và Khoa học máy tính|đánh giá mô hình]] học máy theo [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|luồng dữ liệu]] thời gian thực (data streams).
 
 ---
 

@@ -8216,3 +8216,13 @@ trên 7 trang
 
 ## [2026-12-06] lint | 610 trang
 orphan=0 broken=0 stale=206
+
+## [2026-12-06] dream | 15 weak-tie · 0 nguồn quên · 19 thiếu nguồn
+
+## [2026-12-06] lint | 610 trang
+orphan=0 broken=0 stale=206
+
+## [2026-12-06] repair | 2 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-12-06] persona | _Persona.md
+→ cập nhật từ 150 trang + 4 note

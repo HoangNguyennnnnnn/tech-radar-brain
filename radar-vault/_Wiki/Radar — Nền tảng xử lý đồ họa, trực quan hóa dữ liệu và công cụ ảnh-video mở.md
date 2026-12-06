@@ -1,10 +1,24 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["deck.gl", "Perspective", "Kornia", "CalibRaw", "Concat", "Motion", "ScanRuler", "OpenScreen", "spektrafilm", "Spektrafilm"]
-updated: 2026-12-03
-status: draft
+aliases:
+- deck.gl
+- Perspective
+- Kornia
+- CalibRaw
+- Concat
+- Motion
+- ScanRuler
+- OpenScreen
+- spektrafilm
+- Spektrafilm
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở
@@ -30,7 +44,7 @@ source_count: 9
 - Thư viện xử lý thị giác máy tính vi phân (Differentiable Computer Vision) cho PyTorch (Kornia).
 - Engine hiển thị và phân tích dữ liệu dạng lưới/bảng xoay luồng thời gian thực chạy qua WebAssembly (Perspective).
 - Trình đo đạc, kiểm tra và đảo ngược thiết kế từ file quét 3D ngay trên trình duyệt (ScanRuler).
-- Thư viện chuyển động và hoạt họa hiện đại cho React, Vue và JavaScript (Motion).
+- Thư viện chuyển động và hoạt họa hiện đại cho React, Vue và [[Radar — Thách thức nguồn lực trong việc chuyển đổi mã nguồn ESLint sang Rust|JavaScript]] (Motion).
 
 ## Chi tiết
 

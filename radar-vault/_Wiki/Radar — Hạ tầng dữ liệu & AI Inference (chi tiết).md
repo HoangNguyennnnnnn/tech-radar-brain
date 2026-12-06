@@ -16,7 +16,7 @@ updated: '2026-08-02'
 
 ## Tổng hợp đầy đủ
 
-Hạ tầng AI đang tiến tới sự chuyên biệt hóa cao. `SGLang` (bài 43) và `Dynamo` (bài 21) là các lớp điều phối inference giúp tối ưu hóa tài nguyên GPU. `Burn` (bài 40) giải quyết vấn đề mất mát dữ liệu khi chuyển đổi mô hình giữa huấn luyện và sản xuất. Đồng thời, các hệ thống quản lý dữ liệu như `Directus` (bài 3) và `Hasura` (bài 9) đã bổ sung các tính năng Native MCP, cho phép [[AI Agent]] tương tác trực tiếp với cơ sở dữ liệu SQL mà không cần qua các lớp trung gian phức tạp.
+Hạ tầng AI đang tiến tới sự chuyên biệt hóa cao. `SGLang` (bài 43) và `Dynamo` (bài 21) là các lớp điều phối inference giúp tối ưu hóa tài nguyên GPU. `Burn` (bài 40) giải quyết vấn đề mất mát dữ liệu khi chuyển đổi mô hình giữa huấn luyện và sản xuất. Đồng thời, các hệ thống quản lý dữ liệu như `Directus` (bài 3) và `Hasura` (bài 9) đã bổ sung các tính năng Native MCP, cho phép [[AI Agent]] tương tác trực tiếp với cơ sở dữ liệu [[Radar — Kiến trúc bộ nhớ AI Agent dựa trên truy vấn nhật ký sự kiện|SQL]] mà không cần qua các lớp trung gian phức tạp.
 
 ## Nguồn (14)
 - [[2026-08-01_radar_strapistrapi|strapi/strapi]] · [link](https://github.com/strapi/strapi)

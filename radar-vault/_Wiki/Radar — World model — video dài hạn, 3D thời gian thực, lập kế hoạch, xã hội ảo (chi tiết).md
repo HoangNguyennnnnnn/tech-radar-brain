@@ -29,7 +29,7 @@ updated: 2026-12-04
 2 bài arXiv (3/12) về thế giới 3D sinh ra để khám phá và mô phỏng.
 
 - UnboundRun: thế giới parkour vô tận sinh theo thời gian thực, dùng bộ nhớ 3D dựa trên tầm nhìn để giữ nguyên bề mặt đã thấy khi quay lại [[2026-12-03_radar_UnboundRun_Real-Time_Endless_P|nguồn]]
-- EnterCity: sinh thành phố 3D đi vào được cả trong nhà lẫn ngoài trời, dùng chung giao diện BIM, cho di chuyển và mô phỏng vật lý liền mạch [[2026-12-03_radar_EnterCity_Observation-Grounded|nguồn]]
+- [[Radar — World model — video dài hạn, 3D thời gian thực, lập kế hoạch, xã hội ảo|EnterCity]]: sinh thành phố 3D đi vào được cả trong nhà lẫn ngoài trời, dùng chung giao diện BIM, cho di chuyển và mô phỏng vật lý liền mạch [[2026-12-03_radar_EnterCity_Observation-Grounded|nguồn]]
 
 ## Nguồn (8)
 - [[2026-12-03_radar_UnboundRun_Real-Time_Endless_P|UnboundRun: Real-Time Endless Parkour Worlds with 3D Visibility-Guided Memory]] · [link](https://arxiv.org/abs/2612.02942) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

@@ -43,7 +43,7 @@ updated: 2026-12-03
 - Xu hướng tích hợp trực tiếp vào IDE hoặc terminal (cmux, Claude Code) để tối ưu hóa quy trình làm việc của lập trình viên.
 - Bùng nổ các công cụ "Agent-first": tập trung vào việc tối ưu hóa ngữ cảnh (context), bộ nhớ dài hạn và khả năng điều phối đa tác nhân.
 - Xu hướng nén dữ liệu (compression) để tiết kiệm token và tăng tốc độ xử lý cho các agent ([[Radar — Tối ưu hóa và Mô hình AI chuyên biệt|billion-context]], Headroom, XERJ).
-- Các bộ khung (framework) mới giúp agent hiểu codebase, quản lý tác vụ và tự động hóa quy trình làm việc (Repowise, [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|Cindy]], Dyad, FounderOS).
+- Các bộ khung (framework) mới giúp agent hiểu [[Radar — Mistral ra mắt AI Agent -Vibe- tối ưu cho mã nguồn quy mô lớn|codebase]], quản lý tác vụ và tự động hóa quy trình làm việc (Repowise, [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|Cindy]], Dyad, FounderOS).
 - Sự xuất hiện của các "kỹ năng" (skills) chuyên biệt cho agent (SwiftUI, Video production, Reverse Engineering).
 - Sự bùng nổ của các công cụ "Agent Skill" và "MCP Server" giúp AI tương tác sâu hơn với hệ điều hành và codebase.
 - Xu hướng chuyển dịch từ RAG truyền thống sang các hệ thống lập chỉ mục (indexing) cục bộ để tiết kiệm token và tăng độ chính xác.

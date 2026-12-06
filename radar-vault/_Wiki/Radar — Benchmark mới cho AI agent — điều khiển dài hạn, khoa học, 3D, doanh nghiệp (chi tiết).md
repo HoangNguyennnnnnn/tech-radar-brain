@@ -19,7 +19,7 @@ updated: '2026-12-04'
 7 bài arXiv giới thiệu benchmark và khung đánh giá agent ở những bối cảnh mới.
 
 - [[Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp|LongBusBench]]: [[Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp|benchmark agent]] LLM điều khiển dài hạn hệ thống xe buýt công cộng, nơi hành động (giữ xe) có hệ quả trễ và tương tác. [[2026-12-01_radar_LongBusBench_Benchmarking_LLM_|nguồn]]
-- [[Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp|GUITAR-Bench]]: benchmark agent GUI kiểm thử duyệt giao diện không cần oracle, dùng lỗi tổng hợp — khi agent viết được app, nút thắt chuyển sang kiểm chứng. [[2026-12-01_radar_GUITAR-Bench_Benchmarking_GUI_|nguồn]]
+- [[Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp|GUITAR-Bench]]: [[Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp|benchmark agent]] GUI kiểm thử duyệt giao diện không cần oracle, dùng lỗi tổng hợp — khi agent viết được app, nút thắt chuyển sang kiểm chứng. [[2026-12-01_radar_GUITAR-Bench_Benchmarking_GUI_|nguồn]]
 - ForecastBench-Sim: benchmark dự báo trên thế giới mô phỏng, khắc phục việc benchmark thực tế giải quyết chậm và ít bằng chứng. [[2026-12-01_radar_ForecastBench-Sim_Forecasting_|nguồn]]
 - DeltaScience: nền tảng đánh giá mở cho mô hình và agent AI trên vấn đề khoa học thật, kiểm tra sản phẩm có đạt chuẩn nghiệm thu khoa học không. [[2026-12-01_radar_DeltaScience_Benchmarking_AI_A|nguồn]]
 - Asset4D-Bench: đánh giá coding agent tái dựng cảnh 3D/4D chỉnh sửa được trong Blender từ tham chiếu hình ảnh (114 điều kiện). [[2026-11-28_radar_Asset4D-Bench_Benchmarking_Cod|nguồn]]

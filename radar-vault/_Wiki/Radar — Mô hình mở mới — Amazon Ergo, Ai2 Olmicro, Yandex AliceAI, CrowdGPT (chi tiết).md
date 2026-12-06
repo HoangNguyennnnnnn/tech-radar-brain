@@ -21,7 +21,7 @@ Bốn mô hình và dự án [[Radar — Tranh luận kiểm soát AI — mô h�
 - [[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT|AliceAI]]-Foundation-80B-A3B-Base (Yandex): MoE 80B tham số tổng, ~3B active, huấn luyện từ đầu, Apache 2.0, kết hợp Kimi Delta Attention với full attention. [[2026-11-28_radar_AliceAI-Foundation-80B-A3B-Bas|nguồn]]
 - [[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT|Amazon Ergo]]: mô hình suy luận agentic open-weights, tối ưu cho agent doanh nghiệp và phát triển phần mềm, nhắm tốc độ cao và chi phí thấp. [[2026-12-02_radar_Amazon_Ergo_A_fast_cost-effect|nguồn]]
 - CrowdGPT: dự án AI huấn luyện cộng tác, không cần trung tâm dữ liệu — người dùng chạy app trên máy cá nhân để góp GPU cho mô hình. [[2026-12-01_radar_CrowdGPT_A_Collaboratively_Tra|nguồn]]
-- Ai2 [[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT|Olmicro]]: 5 mô hình nền mở hoàn toàn 275M–2,7B tham số, kiến trúc lai, phục vụ nghiên cứu và thử nghiệm. [[2026-12-01_radar_Introducing_Olmicro_Small_effi|nguồn]]
+- Ai2 [[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT|Olmicro]]: 5 [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|mô hình nền]] mở hoàn toàn 275M–2,7B tham số, kiến trúc lai, phục vụ nghiên cứu và thử nghiệm. [[2026-12-01_radar_Introducing_Olmicro_Small_effi|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 5 tin (3/12): ba mô hình mở mới, một mô hình vật lý chuyên ngành và một phân tích khoảng cách giữa mô hình mở và mô hình đóng.
@@ -30,7 +30,7 @@ Bốn mô hình và dự án [[Radar — Tranh luận kiểm soát AI — mô h�
 - Prelude 9B: mô hình đầu tiên của liên minh OpenEuroLLM, công khai cả dữ liệu, code, log huấn luyện theo Apache 2.0; khoảng 10 nghìn tỉ token, 35 ngôn ngữ, huấn luyện trên siêu máy tính Leonardo (1.024 GPU); bản instruct chưa ra [[2026-12-03_radar_Prelude_9B_open_European_model|nguồn]]
 - Molmo 3 (Ai2): VLM mở cả trọng số, dữ liệu, code, hiểu hình học 3D — ước lượng khoảng cách, hướng bề mặt, nhận cùng một điểm qua nhiều góc nhìn kể cả khi bị che [[2026-12-03_radar_Molmo_3_Bringing_3D_understand|nguồn]]
 - Mistral Crashtral: mô hình nền vật lý đầu tiên của Mistral, dự đoán trong vài giây thân xe biến dạng khi đâm trực diện, dùng cho nhiều mẫu xe; bản xem trước, trọng số mở dự kiến tháng 1/2027 [[2026-12-03_radar_Mistral_Crash_Dynamics_aka_Cra|nguồn]]
-- Raschka đo độ trễ của mô hình mở theo Artificial [[Radar — Công cụ và Nền tảng Nghiên cứu & Phân tích|Analysis]] Progress Index: ngày 3/12 Kimi K3.1 Pro (337) ngang mức Claude Fable 5.1 đạt 93 ngày trước; Amazon Ergo (323) chậm 177 ngày; Claude Fable 5.2 dẫn đầu với 368 [[2026-12-03_radar_How_Far_Behind_Are_Open-Weight|nguồn]]
+- Raschka đo độ trễ của mô hình mở theo Artificial [[Radar — Công cụ và Nền tảng Nghiên cứu & Phân tích|Analysis]] Progress Index: ngày 3/12 [[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT|Kimi K3.1 Pro]] (337) ngang mức Claude Fable 5.1 đạt 93 ngày trước; Amazon Ergo (323) chậm 177 ngày; Claude Fable 5.2 dẫn đầu với 368 [[2026-12-03_radar_How_Far_Behind_Are_Open-Weight|nguồn]]
 
 ## Nguồn (9)
 - [[2026-12-03_radar_MiniMax-M4_an_open-weight_nati|MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model]] · [link](https://github.com/MiniMax-AI/MiniMax-M4) · 📅 Thu, 03 Dec 2026 15:52:34 +0000

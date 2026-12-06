@@ -28,7 +28,7 @@ Tin và nghiên cứu về tăng tốc [[Radar — Đo và hiểu năng lực su
 - TrnRT (Show HN, RunAnywhere): engine [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|suy luận LLM]] mã nguồn mở cho AWS [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention|Trainium]], đang phục vụ GLM-5.3 flash FP8 trên trn2.48xlarge sau 3 tuần phát triển. [[2026-11-21_radar_Show_HN_TrnRT_An_open-source_L|nguồn]]
 - NVIDIA tối ưu attention NVFP4 trên RTX Blackwell bằng tái sử dụng thanh ghi — attention là nút cổ chai khi phục vụ world foundation model với chuỗi dài. [[2026-11-26_radar_How_to_Optimize_NVFP4_Attentio|nguồn]]
 - NVIDIA hướng dẫn dùng AI agent viết parser tool-calling bằng Rust cho mô hình mới (xử lý tool call bị cắt, tham số dở dang, markup riêng rò vào câu trả lời). [[2026-11-21_radar_Build_Tool-Calling_Parsers_in_|nguồn]]
-- NVIDIA đồng thiết kế sparse attention cho suy luận ngữ cảnh dài (hàng trăm nghìn token) — ở 128K token, attention dày có thể chiếm phần lớn thời gian prefill. [[2026-11-21_radar_Co-Designing_Sparse_Attention_|nguồn]]
+- NVIDIA đồng thiết kế [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention|sparse attention]] cho suy luận ngữ cảnh dài (hàng trăm nghìn token) — ở 128K token, attention dày có thể chiếm phần lớn thời gian prefill. [[2026-11-21_radar_Co-Designing_Sparse_Attention_|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 5 bài arXiv (3/12) về tăng tốc và giám sát khi [[LLM Serving|phục vụ LLM]].

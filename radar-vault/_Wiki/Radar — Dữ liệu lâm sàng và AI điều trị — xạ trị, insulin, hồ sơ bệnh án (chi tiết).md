@@ -24,7 +24,7 @@ updated: 2026-12-04
 - XRL4T1D: khung giải thích hậu kiểm cho RL định liều insulin tự động trong tiểu đường type 1 (trên bộ mô phỏng UVA/Padova). [[2026-11-27_radar_XRL4T1D_A_Post-hoc_Explainabil|nguồn]]
 - Lỗi tài liệu tồn tại lâu trong bộ dữ liệu Bệnh tim UCI: biến đau ngực bị lưu ngược với mô tả ở cả 4 cơ sở (mã 'không triệu chứng' thực ra là đau thắt ngực điển hình). [[2026-11-27_radar_Typical_Angina_Reversed_A_Long|nguồn]]
 - JHealthBench-L: bản địa hoá HealthBench cho Nhật Bản có bác sĩ duyệt — tiêu chí gốc giả định cơ sở y tế, thuốc và quy trình chăm sóc của nước nguồn. [[2026-11-27_radar_JHealthBench-L_Clinician-Revie|nguồn]]
-- DoseSteer: lái mô hình dự đoán liều xạ trị dựa trên diffusion về đúng mục tiêu lâm sàng từng cấu trúc bằng dẫn hướng phản hồi kép. [[2026-11-27_radar_DoseSteer_Steering_diffusion-b|nguồn]]
+- DoseSteer: lái mô hình dự đoán liều [[Radar — Dữ liệu lâm sàng và AI điều trị — xạ trị, insulin, hồ sơ bệnh án|xạ trị]] dựa trên diffusion về đúng mục tiêu lâm sàng từng cấu trúc bằng dẫn hướng phản hồi kép. [[2026-11-27_radar_DoseSteer_Steering_diffusion-b|nguồn]]
 - Thiên lệch quan sát trong đánh giá AI lâm sàng: hồ sơ y tế chỉ ghi những gì bác sĩ nhận thấy, xét nghiệm và ghi lại; thiên lệch này lan vào bài báo và tri thức tham chiếu. [[2026-11-24_radar_Observed_Curated_Reused_Observ|nguồn]]
 - Đánh giá thực nghiệm các phương pháp thống kê, học máy, học sâu xử lý biến thiếu, ứng dụng trong nghiên cứu Alzheimer (dấu ấn dịch não tuỷ đắt và xâm lấn). [[2026-11-21_radar_Statistical_Machine_Learning_a|nguồn]]
 - LusoClin: bộ ghi chú lâm sàng tổng hợp tiếng Bồ Đào Nha (châu Âu) cho nghiên cứu truy xuất thông tin y khoa, vì ghi chú thật hiếm khi được công bố. [[2026-11-21_radar_LusoClin_A_Synthetic_Clinical_|nguồn]]

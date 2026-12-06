@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Coolify
 - Logto
@@ -12,9 +6,15 @@ aliases:
 - Honk
 - Motion
 - Umami
-updated: '2026-11-03'
-status: draft
 source_count: 12
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-11-03'
 ---
 
 # Hạ tầng Mã nguồn mở, Công cụ Web, Mạng và Xác thực
@@ -26,7 +26,7 @@ source_count: 12
 - Coolify nâng cấp nền tảng PaaS tự quản lý mã nguồn mở thay thế Vercel và Heroku trên máy chủ cá nhân.
 - Logto xây dựng hạ tầng xác thực OIDC/OAuth 2.1 hỗ trợ kiến trúc Multi-tenancy, SSO và giao thức MCP cho AI.
 - AIVPN và Honk phát triển các giải pháp proxy và đường ống mã hóa mạng nhằm ngụy trang lưu lượng chống DPI trên Linux.
-- Thư viện Motion (tiền thân là Framer Motion) nâng cấp engine lai hỗ trợ React, JavaScript và Vue.
+- Thư viện Motion (tiền thân là Framer Motion) nâng cấp engine lai hỗ trợ React, [[Radar — Thách thức nguồn lực trong việc chuyển đổi mã nguồn ESLint sang Rust|JavaScript]] và Vue.
 
 ## Chi tiết
 

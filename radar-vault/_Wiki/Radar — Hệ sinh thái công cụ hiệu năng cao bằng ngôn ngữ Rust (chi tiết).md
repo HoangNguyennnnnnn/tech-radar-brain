@@ -18,7 +18,7 @@ updated: 2026-08-22
 
 Dưới đây là bản cập nhật tích hợp đầy đủ thông tin cũ và mới theo đúng các yêu cầu của bạn:
 
-- **Hệ sinh thái [[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust|VoidZero]] (Oxc & Rolldown)**: Nằm trong tầm nhìn của [[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust|VoidZero]] về một chuỗi công cụ (toolchain) hiệu năng cao cho JavaScript và TypeScript.
+- **Hệ sinh thái [[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust|VoidZero]] (Oxc & Rolldown)**: Nằm trong tầm nhìn của [[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust|VoidZero]] về một chuỗi công cụ (toolchain) hiệu năng cao cho [[Radar — Thách thức nguồn lực trong việc chuyển đổi mã nguồn ESLint sang Rust|JavaScript]] và TypeScript.
     - **Rolldown**: Bộ đóng gói (bundler) thế hệ mới viết bằng Rust với phạm vi hoạt động tương tự esbuild nhưng giữ nguyên khả năng tương thích API với Rollup. Đây là nhân tố cốt lõi được định hướng thay thế trình đóng gói hiện tại của Vite nhằm tối ưu hóa asset tĩnh cho production với tốc độ vượt trội.
     - **Oxc (Oxidation Compiler)**: Tập hợp các công cụ JS/TS hiệu năng cao viết bằng Rust. Oxc cung cấp bộ phân tích cú pháp (parser) cho Rolldown và Nuxt, bộ phân giải (resolver) cho Nova và [[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust|swc]]-node, công cụ định dạng (oxfmt), và linter (oxlint) đang được sử dụng bởi các tên tuổi lớn như Shopify, ByteDance, Shopee.
 - **Vite**: Công cụ phát triển frontend thế hệ mới nổi tiếng với tốc độ khởi động server tức thì và Hot Module Replacement (HMR) cực nhanh, đang dần chuyển dịch hạ tầng sang các công cụ viết bằng Rust của [[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust|VoidZero]].

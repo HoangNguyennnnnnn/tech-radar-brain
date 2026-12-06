@@ -25,7 +25,7 @@ updated: '2026-08-20'
 
 ## Điểm chính
 
-- Topcoat là full-stack framework cho Rust giúp loại bỏ boilerplate của API bằng cách biên dịch biểu thức Rust trực tiếp thành JavaScript chạy trên trình duyệt.
+- Topcoat là full-stack framework cho Rust giúp loại bỏ boilerplate của API bằng cách biên dịch biểu thức Rust trực tiếp thành [[Radar — Thách thức nguồn lực trong việc chuyển đổi mã nguồn ESLint sang Rust|JavaScript]] chạy trên trình duyệt.
 - turbovec là chỉ mục vector hiệu năng cao viết bằng Rust, nén dữ liệu 10 triệu tài liệu từ 31 GB xuống còn 4 GB RAM nhờ thuật toán TurboQuant.
 - Meetily cung cấp trợ lý họp hành AI bảo mật, xử lý 100% cục bộ với tốc độ dịch thuật nhanh gấp 4 lần dựa trên Rust.
 - Tantivy, Vector, quiche và Yazi tiếp tục khẳng định ưu thế của Rust trong các mảng tìm kiếm toàn văn, đường ống dữ liệu quan sát, giao thức mạng và quản lý tệp tin terminal.

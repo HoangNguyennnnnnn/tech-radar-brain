@@ -30,7 +30,7 @@ updated: 2026-12-04
 - Merge có tạo thành đại số Hopf không? Xét tiền đề trong tuyên bố của Marcolli, Chomsky, Berwick (2025) rằng ngôn ngữ và vật lý tuân cùng cấu trúc đại số. [[2026-11-21_radar_Does_Merge_Form_a_Hopf_Algebra|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
-4 bài arXiv (3/12) về tokenization, phân tích văn bản và ngôn ngữ học.
+4 bài arXiv (3/12) về [[Radar — Xử lý ngôn ngữ và dữ liệu văn bản — tác giả, văn bản cổ, tokenization|tokenization]], phân tích văn bản và ngôn ngữ học.
 
 - Ancoda: tokenizer chữ Devanagari giữ nguyên đơn vị chữ cái, dùng ít token nhất ở cả 4 cỡ từ vựng; bài kiểm tra ở cấp mô hình xem ít token có đồng nghĩa chất lượng tốt hơn không [[2026-12-03_radar_Fewer_Tokens_Are_Not_Enough_A_|nguồn]]
 - Coh-Metrix cho tiếng Đức: xây dựng, kiểm định bộ chỉ số phân tích văn bản nhiều tầng và so sánh xuyên ngôn ngữ [[2026-12-03_radar_Coh-Metrix_for_German_Developm|nguồn]]

@@ -24,7 +24,7 @@ updated: '2026-11-22'
 - **[[Radar — Tối ưu hóa Hiệu năng & Hạ tầng Tính toán LLM|TokenSpeed]]**: Công cụ suy luận (inference) LLM tốc độ cao, tối ưu cho các tác vụ Agentic, đạt hiệu suất ấn tượng trên phần cứng [[NVIDIA]]/[[Radar — Chạy LLM cục bộ — lượng tử ≤3-bit, MoE trên SSD, llama.cpp cho AMD|AMD]].
 - **Candle**: Framework học máy tối giản viết bằng Rust, tập trung vào hiệu năng và hỗ trợ GPU.
 - **[[Radar — Cổng kết nối API và Tối ưu hóa chi phí LLM|FreeLLMAPI]]**: [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống|Proxy]] tổng hợp các gói miễn phí từ 28 nhà cung cấp LLM, giúp tối ưu chi phí cho cá nhân.
-- **[[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust|Rolldown]]**: Trình đóng gói (bundler) JavaScript/[[Radar — Công cụ Lập trình, Tối ưu hóa và Đóng gói Ứng dụng|TypeScript]] viết bằng Rust, hướng tới tương lai của hệ sinh thái [[Radar — Hệ sinh thái công cụ hiệu năng cao bằng ngôn ngữ Rust|Vite]].
+- **[[Radar — Công cụ phát triển Web hiệu năng cao dựa trên Rust|Rolldown]]**: Trình đóng gói (bundler) [[Radar — Thách thức nguồn lực trong việc chuyển đổi mã nguồn ESLint sang Rust|JavaScript]]/[[Radar — Công cụ Lập trình, Tối ưu hóa và Đóng gói Ứng dụng|TypeScript]] viết bằng Rust, hướng tới tương lai của hệ sinh thái [[Radar — Hệ sinh thái công cụ hiệu năng cao bằng ngôn ngữ Rust|Vite]].
 
 ## Chi tiết
 

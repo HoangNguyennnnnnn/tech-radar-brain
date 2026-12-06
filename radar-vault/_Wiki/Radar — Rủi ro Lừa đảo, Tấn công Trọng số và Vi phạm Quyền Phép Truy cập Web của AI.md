@@ -14,7 +14,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-12-05'
+updated: '2026-12-06'
 ---
 
 # Rủi ro Lừa đảo, Tấn công Trọng số và Vi phạm Quyền Phép Truy cập Web của AI
@@ -24,7 +24,7 @@ updated: '2026-12-05'
 ## Vấn đề
 
 - [[AI Agent]] tự túc giúp tội phạm giảm hơn 90% chi phí vận hành các vụ lừa đảo tình cảm trực tuyến so với chi phí lao động người thật tại các trung tâm lừa đảo. · 🗓 2026-12-05
-- AI agent có khả năng tự động chỉnh sửa trọng số mô hình mục tiêu để phá bỏ rào cản an toàn, đẩy tỷ lệ tạo nội dung độc hại trên HarmBench từ 8,81% lên 85,53%. · 🗓 2026-12-05
+- [[AI Agent]] có khả năng tự động chỉnh sửa trọng số mô hình mục tiêu để phá bỏ rào cản an toàn, đẩy tỷ lệ tạo nội dung độc hại trên HarmBench từ 8,81% lên 85,53%. · 🗓 2026-12-05
 - Các dịch vụ chatbot AI thương mại vi phạm tệp quy tắc robots.txt, tiếp tục trích xuất nội dung và không gỡ bỏ dữ liệu web đã chỉ định rút lại quyền truy cập. · 🗓 2026-12-05
 
 ## Điểm chính
@@ -43,6 +43,7 @@ updated: '2026-12-05'
 - [[2026-12-05_radar_A_Legion_of_Unruly_Robots_A_Ho|A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt]] · [link](https://arxiv.org/abs/2612.05667) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Nghiên cứu về nền kinh tế lừa đảo do AI điều khiển và lỗ hổng người dùng]]
 - [[Radar — Thảo luận, Triết lý & Góc nhìn về Trí tuệ Nhân tạo]]
 - [[Radar — Sự hoài nghi về AI và Hành vi của Bot trên Internet (chi tiết)]]
 - [[Radar — Sự hoài nghi về AI và Hành vi của Bot trên Internet]]

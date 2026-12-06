@@ -32,7 +32,7 @@ updated: 2026-09-07
   - **Microsoft PowerToys** (bài 45) bổ sung hơn 30 tiện ích nâng cao năng suất cho người dùng Windows (Advanced Paste, FancyZones, Keyboard Manager...).
   - **FingerprintJS** (bài 7) cung cấp thư viện định danh trình duyệt phía client, tạo ra mã băm định danh khách truy cập ổn định ngay cả trong chế độ ẩn danh hoặc khi xóa dữ liệu duyệt web.
 - **Xử lý tài liệu và mạng**:
-  - **Sätteri** (bài 18) là monorepo Rust + TypeScript giúp xử lý, biên dịch Markdown và MDX với hiệu năng cực cao, tích hợp tốt với hệ sinh thái JavaScript qua NAPI bindings.
+  - **Sätteri** (bài 18) là monorepo Rust + TypeScript giúp xử lý, biên dịch Markdown và MDX với hiệu năng cực cao, tích hợp tốt với hệ sinh thái [[Radar — Thách thức nguồn lực trong việc chuyển đổi mã nguồn ESLint sang Rust|JavaScript]] qua NAPI bindings.
   - **Pingora** (bài 60) của Cloudflare là framework Rust phục vụ hơn 40 triệu yêu cầu mỗi giây, cung cấp giải pháp thay thế an toàn bộ nhớ cho các hệ thống proxy viết bằng C/C++.
   - **Bevy** (bài 51) là game engine hướng dữ liệu (ECS) viết bằng Rust, đang trong giai đoạn phát triển tích cực với chu kỳ cập nhật API mỗi 3 tháng.
   - **ASP.NET Core** (bài 58) tiếp tục là framework mã nguồn mở, đa nền tảng của Microsoft để xây dựng các ứng dụng web và dịch vụ đám mây hiện đại.

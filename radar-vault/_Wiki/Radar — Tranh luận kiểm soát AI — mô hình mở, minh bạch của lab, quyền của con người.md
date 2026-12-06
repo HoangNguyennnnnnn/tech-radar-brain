@@ -1,10 +1,18 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["mô hình mở", "Anthropic", "OpenAI", "siêu trí tuệ"]
-updated: 2026-12-03
-status: draft
+aliases:
+- mô hình mở
+- Anthropic
+- OpenAI
+- siêu trí tuệ
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-06'
 ---
 
 # Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người
@@ -13,7 +21,7 @@ source_count: 6
 
 ## Vấn đề
 
-- Bất đồng công khai chưa ngã ngũ về mô hình mở: Yann LeCun cáo buộc Dario Amodei thổi phồng nguy cơ để mô hình mở bị cấm [[2026-11-24_radar_Dario_is_hyping_the_dangers_so|nguồn]]. · 🗓 2026-12-03
+- Bất đồng công khai chưa ngã ngũ về mô hình mở: Yann LeCun cáo buộc [[Radar — Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic|Dario Amodei]] thổi phồng nguy cơ để mô hình mở bị cấm [[2026-11-24_radar_Dario_is_hyping_the_dangers_so|nguồn]]. · 🗓 2026-12-03
 - Năng lực của các lab dẫn đầu thiếu minh bạch: có lời kêu gọi Anthropic và OpenAI công bố các mô hình nội bộ đang giữ kín [[2026-12-03_radar_Anthropic_and_OpenAI_should_re|nguồn]]. · 🗓 2026-12-03
 - Lo ngại con người mất kiểm soát khi AI vượt trội: OpenAI đề xuất giới hạn năng lực siêu trí tuệ so với người [[2026-12-01_radar_People_must_remain_in_control_|nguồn]]; một phân tích cho rằng quan hệ cộng sinh người–AI không bền khi năng lực bất cân xứng [[2026-11-21_radar_Human-AI_Mutualism_Is_Unstable|nguồn]]. · 🗓 2026-12-03
 
@@ -35,3 +43,6 @@ source_count: 6
 - [[2026-11-28_radar_Michael_Nielsen_took_down_his_|Michael Nielsen took down his book on neural nets]] · [link](https://neuralnetworksanddeeplearning.com/) · 📅 Fri, 27 Nov 2026 19:31:01 +0000
 - [[2026-11-24_radar_Dario_is_hyping_the_dangers_so|"Dario is hyping the dangers so OSS models are illegal and he stays in control"]] · [link](https://twitter.com/ylecun/status/2124550037912920090) · 📅 Mon, 23 Nov 2026 17:07:26 +0000
 - [[2026-11-23_radar_Perplexity_and_Intelligence|Perplexity and Intelligence]] · [link](https://openai.com/index/perplexity-and-intelligence/) · 📅 Sun, 22 Nov 2026 17:06:27 +0000
+
+## Liên quan
+- [[Radar — Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic]]

@@ -28,7 +28,7 @@ Một tin và 5 bài arXiv về giảm chi phí chạy LLM và agent.
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) về [[Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt|tối ưu prompt]].
 
-- DualBO: tối ưu prompt hộp đen bằng sinh ứng viên đa dạng và [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu Bayes]] gắn cả ngữ nghĩa lẫn hành vi [[2026-12-03_radar_DualBO_Diversity-Aware_Candida|nguồn]]
+- [[Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt|DualBO]]: tối ưu prompt hộp đen bằng sinh ứng viên đa dạng và [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu Bayes]] gắn cả ngữ nghĩa lẫn hành vi [[2026-12-03_radar_DualBO_Diversity-Aware_Candida|nguồn]]
 
 ## Nguồn (7)
 - [[2026-12-03_radar_DualBO_Diversity-Aware_Candida|DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search]] · [link](https://arxiv.org/abs/2612.02673) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

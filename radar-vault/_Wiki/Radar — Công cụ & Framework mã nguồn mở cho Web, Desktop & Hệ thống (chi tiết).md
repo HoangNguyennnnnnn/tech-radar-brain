@@ -17,7 +17,7 @@ updated: 2026-08-03
 ## Tổng hợp đầy đủ
 
 - **Framework & Công cụ Web**:
-  - *[[Radar — Công cụ & Framework mã nguồn mở cho Web, Desktop & Hệ thống|Vue.js]] Core*: Framework JavaScript lũy tiến do Evan You sáng lập tiếp tục nhận được sự đóng góp lớn từ cộng đồng mã nguồn mở dưới giấy phép MIT.
+  - *[[Radar — Công cụ & Framework mã nguồn mở cho Web, Desktop & Hệ thống|Vue.js]] Core*: Framework [[Radar — Thách thức nguồn lực trong việc chuyển đổi mã nguồn ESLint sang Rust|JavaScript]] lũy tiến do Evan You sáng lập tiếp tục nhận được sự đóng góp lớn từ cộng đồng mã nguồn mở dưới giấy phép MIT.
   - *styled-components*: Thư viện CSS-in-JS phổ biến cho React hỗ trợ Server Components, streaming SSR và React Native với kích thước nén dưới 13kB.
   - *Sätteri*: Công cụ xử lý Markdown và MDX hiệu năng cao viết bằng Rust và TypeScript, hỗ trợ biên dịch MDX sang JS thông qua trình biên dịch tối ưu hóa.
   - *FingerprintJS*: Thư viện tạo dấu vân tay trình duyệt (browser fingerprinting) phía máy khách giúp xác định định danh khách truy cập ngay cả trong chế độ ẩn danh.

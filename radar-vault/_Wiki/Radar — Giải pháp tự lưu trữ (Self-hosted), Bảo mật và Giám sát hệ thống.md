@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Vaultwarden
 - Firecracker
@@ -7,12 +6,13 @@ aliases:
 - PayloadsAllTheThings
 - Ghost
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-06'
 ---
 

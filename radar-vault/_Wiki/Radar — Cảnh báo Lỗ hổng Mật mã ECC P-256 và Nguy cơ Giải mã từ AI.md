@@ -12,7 +12,7 @@ aliases:
 - NSA
 - Post-Quantum Cryptography
 - AI Cryptanalysis
-updated: '2026-12-05'
+updated: '2026-12-06'
 status: draft
 source_count: 2
 ---
@@ -42,6 +42,7 @@ source_count: 2
 - [[2026-12-05_radar_Did_AI_rediscover_a_cryptograp|Did AI rediscover a cryptographic attack NSA had known since 2015?]] · [link](https://an.dywa.ng/ecc.html) · 📅 Fri, 04 Dec 2026 16:00:11 +0000
 
 ## Liên quan
+- [[Radar — OpenAI và Anthropic phát hiện lỗ hổng mật mã internet và thúc đẩy chuyển đổi]]
 - [[Radar — Bảo mật Hạ tầng Web và Chống Hacking Agent bằng Honeypot (chi tiết)]]
 - [[Radar — Bảo mật Hạ tầng Web và Chống Hacking Agent bằng Honeypot]]
 - [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic]]

@@ -1,9 +1,9 @@
-# Radar — sức khoẻ (2026-12-05, 0 LLM)
+# Radar — sức khoẻ (2026-12-06, 0 LLM)
 
 | Bất biến | Trạng thái | Chi tiết |
 |---|:--:|---|
 | Phủ tin mới | ✅ | 0 tin còn chờ trong 14 ngày |
-| Không gom lặp | ⚠️ | 19 tin mới (≤14 ngày) bị ≥3 trang trích |
+| Không gom lặp | ⚠️ | 2 tin mới (≤14 ngày) bị ≥3 trang trích |
 | Không trùng chủ đề | ✅ | 0 cặp chung nguồn (Jaccard ≥ 0.5) |
 | Nhãn ⚠️ có thật | ✅ | 0 trang ⚠️ thiếu mục Vấn đề |
 
@@ -11,12 +11,12 @@
 
 | Nguồn | Tin | Đã tổng hợp | LLM bỏ qua | Còn chờ | Phủ |
 |---|--:|--:|--:|--:|--:|
-| arXiv | 1180 | 1163 | 17 | 0 | 100% |
-| GitHub | 49 | 49 | 0 | 0 | 100% |
-| Tin (HN/blog) | 196 | 195 | 1 | 0 | 100% |
+| arXiv | 967 | 950 | 17 | 0 | 100% |
+| GitHub | 27 | 27 | 0 | 0 | 100% |
+| Tin (HN/blog) | 167 | 166 | 1 | 0 | 100% |
 
-- Quá hạn chưa tổng hợp (rơi khỏi cửa sổ trong 30 ngày qua): 1613
-- Trang tóm tắt đang hoạt động: 460
-- Tin CŨ bị trích ở ≥3 trang (di chứng lỗi chọn tin trước, giảm dần): 249
+- Quá hạn chưa tổng hợp (rơi khỏi cửa sổ trong 30 ngày qua): 1349
+- Trang tóm tắt đang hoạt động: 465
+- Tin CŨ bị trích ở ≥3 trang (di chứng lỗi chọn tin trước, giảm dần): 266
 - Cặp chủ đề chung nguồn chờ gộp/phán (bỏ cặp đã phán KHÁC): 0
 - Trang ⚠️ chưa có mục Vấn đề (chờ `radar rekind`): 0

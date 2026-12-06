@@ -23,7 +23,7 @@ updated: 2026-12-04
 - [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|Chưng cất on-policy]] thích ứng cho agent dài hạn: thu thập để phủ tình huống, phát lại có bằng chứng từ lịch sử (prefix replay) thay vì luôn chạy rollout mới tốn kém. [[2026-11-28_radar_Collect_for_Coverage_Replay_wi|nguồn]]
 - Hai thang thời gian của [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|quên]] khi [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]]: hành vi bị ức chế nhanh, còn biểu diễn trôi chậm. [[2026-11-27_radar_Two_Timescales_of_Forgetting_i|nguồn]]
 - Học tuần tự tri thức khái niệm để dẫn dắt học liên tục, cân bằng giữa tiếp thu mới và giữ kiến thức cũ. [[2026-11-27_radar_Sequentially_Acquiring_Concept|nguồn]]
-- Search-Native Pretraining: đưa năng lực dùng công cụ tìm kiếm vào ngay từ pretraining thay vì chỉ thêm ở post-training. [[2026-11-24_radar_Search_From_the_Start_Search-N|nguồn]]
+- [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|Search-Native Pretraining]]: đưa năng lực dùng công cụ tìm kiếm vào ngay từ pretraining thay vì chỉ thêm ở post-training. [[2026-11-24_radar_Search_From_the_Start_Search-N|nguồn]]
 - Sinh miền không cần huấn luyện cho học liên kết một lượt nhờ mô hình khuếch tán phía server. [[2026-11-21_radar_Training-Free_Domain_Generatio|nguồn]]
 - TALD: tách logit có nhận biết khả năng chuyển giao cho chưng cất tri thức xuyên phương thức, tránh chuyển giao âm. [[2026-11-21_radar_TALD_Transferability-Aware_Log|nguồn]]
 - InflEns: phân bổ dữ liệu theo lý thuyết trò chơi để chuyên môn hoá expert, và dùng chính phân bổ đó để định tuyến lúc suy luận. [[2026-11-21_radar_Game-Theoretic_Data_Allocation|nguồn]]

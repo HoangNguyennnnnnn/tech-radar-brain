@@ -1,11 +1,13 @@
 ---
-type: rss-capture
-created: 2026-12-06
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-12-06
+published: Sat, 05 Dec 2026 13:19:55 +0000
 source: https://github.com/eslint/eslint/discussions/21626
-published: "Sat, 05 Dec 2026 13:19:55 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
+type: rss-capture
 ---
 
 # Why not rewrite ESLint in Rust?
@@ -17,7 +19,7 @@ Unanswered nzakas asked this question in General
 
 Why not rewrite ESLint in Rust? #21626 
 nzakas 
-Dec 3, 2026 · 15 comments · 1 reply 
+Dec 3, 2026 · 16 comments · 1 reply 
 
 Return to top 
 
@@ -34,7 +36,7 @@ You must be logged in to vote
 
 All reactions 
 
-Replies: 15 comments · 1 reply 
+Replies: 16 comments · 1 reply 
 
 Comment options 
 Uh oh! 
@@ -267,6 +269,21 @@ All reactions
 
 0 replies 
 
+Comment options 
+Uh oh! 
+There was an error while loading. Please reload this page . 
+
+quininer 
+Dec 6, 2026 
+
+| In Node.js, you can enable the V8 compile cache so JavaScript doesn’t have to be recompiled when it hasn’t changed. Unfortunately, this isn't true: v8 js only has a bytecode cache and no JIT cache (but wasm does). |
+|---| 
+You must be logged in to vote 
+
+All reactions 
+
+0 replies 
+
 Sign up for free to join this conversation on GitHub .
 Already have an account? Sign in to comment 
 
@@ -277,8 +294,21 @@ General
 Labels 
 None yet 
 
-17 participants 
+18 participants 
 
 Heading 
 Bold 
-Italic
+Italic 
+Quote 
+Code 
+Link 
+Numbered list 
+Unordered list 
+Task list 
+Attach files 
+Mention 
+Reference 
+
+Menu 
+
+reacted with thumbs up emoji reacted with thumbs down emoji reacted with laugh emoji reacted with hooray emoji reacted with confused emoji reacted with heart emoji reacted with rocket emoji reacted with eyes emoji

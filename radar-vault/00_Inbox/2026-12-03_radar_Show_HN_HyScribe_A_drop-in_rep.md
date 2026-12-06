@@ -1,11 +1,13 @@
 ---
-type: rss-capture
-created: 2026-12-03
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-12-03
+published: Thu, 03 Dec 2026 12:28:00 +0000
 source: https://github.com/hyscaler/HyScribe
-published: "Thu, 03 Dec 2026 12:28:00 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
+type: rss-capture
 ---
 
 # Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust
@@ -13,609 +15,229 @@ published: "Thu, 03 Dec 2026 12:28:00 +0000"
 > Nguồn: https://github.com/hyscaler/HyScribe · 📅 Thu, 03 Dec 2026 12:28:00 +0000
 
 Branches Tags 
- 
- 
- 
- 
- 
- 
- 
- Open more actions menu 
- 
- 
- 
- Latest commit 
- 
- 
- History 
- 1,743 Commits 
- 1,743 Commits 
- 
- 
- 
- 
- Folders and files 
- Name Name Last commit message 
- Last commit date 
- 
- .cargo 
- 
- 
- 
- .cargo 
- 
- 
- 
- 
- 
- 
- 
- .github 
- 
- 
- 
- .github 
- 
- 
- 
- 
- 
- 
- 
- brand 
- 
- 
- 
- brand 
- 
- 
- 
- 
- 
- 
- 
- crates 
- 
- 
- 
- crates 
- 
- 
- 
- 
- 
- 
- 
- docker 
- 
- 
- 
- docker 
- 
- 
- 
- 
- 
- 
- 
- docs 
- 
- 
- 
- docs 
- 
- 
- 
- 
- 
- 
- 
- fixtures 
- 
- 
- 
- fixtures 
- 
- 
- 
- 
- 
- 
- 
- fuzz 
- 
- 
- 
- fuzz 
- 
- 
- 
- 
- 
- 
- 
- packaging 
- 
- 
- 
- packaging 
- 
- 
- 
- 
- 
- 
- 
- reference 
- 
- 
- 
- reference 
- 
- 
- 
- 
- 
- 
- 
- scripts 
- 
- 
- 
- scripts 
- 
- 
- 
- 
- 
- 
- 
- supply-chain 
- 
- 
- 
- supply-chain 
- 
- 
- 
- 
- 
- 
- 
- themes 
- 
- 
- 
- themes 
- 
- 
- 
- 
- 
- 
- 
- wordpress 
- 
- 
- 
- wordpress 
- 
- 
- 
- 
- 
- 
- 
- .env.example 
- 
- 
- 
- .env.example 
- 
- 
- 
- 
- 
- 
- 
- .gitattributes 
- 
- 
- 
- .gitattributes 
- 
- 
- 
- 
- 
- 
- 
- .gitignore 
- 
- 
- 
- .gitignore 
- 
- 
- 
- 
- 
- 
- 
- .gitleaksignore 
- 
- 
- 
- .gitleaksignore 
- 
- 
- 
- 
- 
- 
- 
- AGENTS.md 
- 
- 
- 
- AGENTS.md 
- 
- 
- 
- 
- 
- 
- 
- CLAUDE.md 
- 
- 
- 
- CLAUDE.md 
- 
- 
- 
- 
- 
- 
- 
- CODE_OF_CONDUCT.md 
- 
- 
- 
- CODE_OF_CONDUCT.md 
- 
- 
- 
- 
- 
- 
- 
- CONTRIBUTING.md 
- 
- 
- 
- CONTRIBUTING.md 
- 
- 
- 
- 
- 
- 
- 
- Cargo.lock 
- 
- 
- 
- Cargo.lock 
- 
- 
- 
- 
- 
- 
- 
- Cargo.toml 
- 
- 
- 
- Cargo.toml 
- 
- 
- 
- 
- 
- 
- 
- GEMINI.md 
- 
- 
- 
- GEMINI.md 
- 
- 
- 
- 
- 
- 
- 
- GOALS.md 
- 
- 
- 
- GOALS.md 
- 
- 
- 
- 
- 
- 
- 
- HISTORY.md 
- 
- 
- 
- HISTORY.md 
- 
- 
- 
- 
- 
- 
- 
- LICENSE 
- 
- 
- 
- LICENSE 
- 
- 
- 
- 
- 
- 
- 
- NOTICE 
- 
- 
- 
- NOTICE 
- 
- 
- 
- 
- 
- 
- 
- PROGRESS.md 
- 
- 
- 
- PROGRESS.md 
- 
- 
- 
- 
- 
- 
- 
- README.md 
- 
- 
- 
- README.md 
- 
- 
- 
- 
- 
- 
- 
- SECURITY.md 
- 
- 
- 
- SECURITY.md 
- 
- 
- 
- 
- 
- 
- 
- clippy.toml 
- 
- 
- 
- clippy.toml 
- 
- 
- 
- 
- 
- 
- 
- coverage-exclusions.md 
- 
- 
- 
- coverage-exclusions.md 
- 
- 
- 
- 
- 
- 
- 
- deny.toml 
- 
- 
- 
- deny.toml 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- Repository files navigation 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- HyScribe 
- 
- A drop-in replacement for WordPress, written in Rust. 
- 
- Website · Docs · Install · Latest release · Porting help 
- Point the hyscribe binary at an existing WordPress database and wp-content folder, answer a short setup wizard, and the site is served by a single native process. No PHP runtime, no schema migration, and the database stays readable by PHP WordPress, so you can switch back at any time. 
- PHP2Shell (October 2026) showed that every WordPress site can be compromised through the PHP runtime itself, with no plugin at fault. HyScribe keeps WordPress's data, URLs and ecosystem, and replaces the runtime with memory-safe Rust and sandboxed plugins. See docs/VISION.md . 
- Warning 
- Not yet production ready. HyScribe is an early release in active development: it has had no external security audit, parts of hs-admin and the REST API still answer 501 Not Implemented , and behaviour may change between releases. Try it on a copy of a site, not on a live one, and keep backups. See PROGRESS.md for where it stands. 
- 
- 
- Why HyScribe 
- 
- 
- Your site, unchanged The same database, the same URLs, the same content and users. Nothing is migrated and no table is altered 
- No PHP to attack A memory-safe Rust core with secure defaults. No PHP file is ever run, and every parser of untrusted input is fuzzed ( docs/SECURITY_MODEL.md ) 
- Plugins in a sandbox Extensions run as WebAssembly packages with declared permissions, time and memory limits, instead of code with the run of the server 
- One binary A static build with no runtime dependency but the database. Unpack, start, finish setup in the browser 
- Checked against WordPress PHP WordPress is the test oracle: pages, REST answers and database writes are compared with what PHP produces 
- A way back PHP WordPress can read everything HyScribe wrote. A test suite proves it on every release 
- What it can do 
- 
- v0.1.0 (2026-11-26) is the current release. On the default WordPress install it drops in against the same database, serves it, writes to it through hs-admin and the REST API with the same checks as PHP, and hands it back to PHP WordPress with no check failing. The acceptance runs are recorded in docs/ACCEPTANCE.md . 
- Legend: ✅ working today, 🚧 in progress, 🔜 coming up, ❌ not supported. 
- Area Status What you get 
- Drop in on an existing site ✅ One binary and a setup wizard serve a WordPress 7.0 or 7.1 site from its database and wp-content , with no schema change 
- Pages match PHP WordPress ✅ On the default install, pages match PHP WordPress byte for byte 
- Switch back to PHP WordPress ✅ The database stays readable by PHP WordPress; checked by its own test suite 
- Block themes ✅ Twenty Twenty-Two to Twenty-Five are built in and switch from Appearance; a site on another theme is served with Twenty Twenty-Five 
- Blocks and formatting ✅ Core blocks, global styles and WordPress's text formatting, checked against PHP 
- hs-admin ( /hs-admin/ ) ✅ The default install's screens: posts, pages, media, comments, categories and tags, users, settings 
- Block editor and site editor ✅ Writing and editing posts and pages; templates, template parts, patterns and global styles 
- Media and uploads ✅ Images with their sizes made, and documents, spreadsheets, presentations, archives, text and CSV, Word, Excel and PowerPoint 97 to 2003 files, PDFs (kept without preview images), MP3 files with their tags and cover pictures, and MP4, M4A, M4V, QuickTime and 3GPP files with their cover pictures; Ogg, FLAC, Windows Media, Matroska, AVI and FLV files answer 501 until their readers are ported 
- REST API ✅ Reads for most core routes; writes for posts, pages, templates, global styles, menus, patterns, terms, settings, comments and users 
- Login and users ✅ Login at /hs-login with existing accounts, lost and reset password, registration, roles and capabilities; logged in users see their private posts, drafts and previews on the site as each role does in PHP WordPress 
- Comments ✅ Posting and moderating 
- Mail ✅ Through an SMTP relay you configure 
- Scheduled jobs ✅ WordPress's six core jobs run in the service 
- Release archives ✅ Reproducible static builds for Linux x86_64 and arm64, and, from the release after v0.1.0, builds for macOS (Apple Silicon and Intel, not yet signed by Apple), with checksums, SBOMs and build provenance 
- Quickstart 
- 
- Linux (x86_64 or arm64), or from the release after v0.1.0 macOS 11 and later (Apple Silicon or Intel) and Windows 10 and later (x86_64). You need an existing WordPress 7.0 or 7.1 site's database (MariaDB or MySQL) and its wp-content folder; try it on a copy. 
- # Linux: linux-amd64 or linux-arm64. macOS: darwin-arm64 (Apple Silicon) or darwin-amd64 (Intel) curl -fLO https://github.com/hyscaler/HyScribe/releases/latest/download/hyscribe-latest-linux-amd64.tar.gz
+
+Open more actions menu 
+
+Latest commit 
+
+History 
+1,901 Commits 
+1,901 Commits 
+
+Folders and files 
+
+| Name | Name | Name | Last commit message | Last commit date |
+|---|---|---|---|---|
+| .cargo | .cargo | .cargo | | |
+| .github | .github | .github | | |
+| brand | brand | brand | | |
+| crates | crates | crates | | |
+| docker | docker | docker | | |
+| docs | docs | docs | | |
+| fixtures | fixtures | fixtures | | |
+| fuzz | fuzz | fuzz | | |
+| packaging | packaging | packaging | | |
+| reference | reference | reference | | |
+| scripts | scripts | scripts | | |
+| supply-chain | supply-chain | supply-chain | | |
+| themes | themes | themes | | |
+| wordpress | wordpress | wordpress | | |
+| .env.example | .env.example | .env.example | | |
+| .gitattributes | .gitattributes | .gitattributes | | |
+| .gitignore | .gitignore | .gitignore | | |
+| .gitleaksignore | .gitleaksignore | .gitleaksignore | | |
+| AGENTS.md | AGENTS.md | AGENTS.md | | |
+| CLAUDE.md | CLAUDE.md | CLAUDE.md | | |
+| CODE_OF_CONDUCT.md | CODE_OF_CONDUCT.md | CODE_OF_CONDUCT.md | | |
+| CONTRIBUTING.md | CONTRIBUTING.md | CONTRIBUTING.md | | |
+| Cargo.lock | Cargo.lock | Cargo.lock | | |
+| Cargo.toml | Cargo.toml | Cargo.toml | | |
+| GEMINI.md | GEMINI.md | GEMINI.md | | |
+| GOALS.md | GOALS.md | GOALS.md | | |
+| HISTORY.md | HISTORY.md | HISTORY.md | | |
+| LICENSE | LICENSE | LICENSE | | |
+| NOTICE | NOTICE | NOTICE | | |
+| PROGRESS.md | PROGRESS.md | PROGRESS.md | | |
+| README.md | README.md | README.md | | |
+| SECURITY.md | SECURITY.md | SECURITY.md | | |
+| clippy.toml | clippy.toml | clippy.toml | | |
+| coverage-exclusions.md | coverage-exclusions.md | coverage-exclusions.md | | |
+| deny.toml | deny.toml | deny.toml | | |
+| View all files | View all files | View all files | | | 
+
+Repository files navigation 
+
+HyScribe 
+
+A drop-in replacement for WordPress, written in Rust. 
+
+Website · Docs · Install · Latest release · Porting help 
+Point the hyscribe binary at an existing WordPress database and wp-content folder, answer a short setup wizard, and the site is served by a single native process. No PHP runtime, no schema migration, and the database stays readable by PHP WordPress, so you can switch back at any time. 
+PHP2Shell (October 2026) showed that every WordPress site can be compromised through the PHP runtime itself, with no plugin at fault. HyScribe keeps WordPress's data, URLs and ecosystem, and replaces the runtime with memory-safe Rust and sandboxed plugins. See docs/VISION.md . 
+Warning 
+Not production ready. HyScribe supports only a standard WordPress database with no plugins: the core tables as WordPress itself creates them, with no plugin installed and no tables or data a plugin added. A site that uses plugins is not supported. It is an early release in active development: it has had no external security audit, parts of hs-admin and the REST API still answer 501 Not Implemented , and behaviour may change between releases. Try it on a copy of a site, not on a live one, and keep backups. See PROGRESS.md for where it stands. 
+
+Why HyScribe 
+
+| Your site, unchanged | The same database, the same URLs, the same content and users. Nothing is migrated and no table is altered |
+|---|---|
+| No PHP to attack | A memory-safe Rust core with secure defaults. No PHP file is ever run, and every parser of untrusted input is fuzzed ( docs/SECURITY_MODEL.md ) |
+| Plugins in a sandbox | Extensions run as WebAssembly packages with declared permissions, time and memory limits, instead of code with the run of the server |
+| One binary | A static build with no runtime dependency but the database. Unpack, start, finish setup in the browser |
+| Checked against WordPress | PHP WordPress is the test oracle: pages, REST answers and database writes are compared with what PHP produces |
+| A way back | PHP WordPress can read everything HyScribe wrote. A test suite proves it on every release | 
+Plugins: the HyScribe SDK 
+
+The HyScribe SDK is what a plugin author writes against: the Rust crate hyscribe-sdk (in crates/hyscribe-sdk , imported as hyscribe_sdk ). It builds plugins and, with its theme feature, classic themes ( ADR 0023 ), each compiled to a sandboxed WebAssembly component for wasm32-wasip2 . The HyScribe SDK has its own version, 0.7 in the latest release, which is not the HyScribe release number; a package's manifest names the SDK version it needs in sdk = "0.7" , and the host refuses a component built for another one. WordPress's PHP plugins never run as they are, and HyScribe supports only a standard WordPress database with no plugins installed. A plugin is a port to the HyScribe SDK. 
+What is in the latest release, v0.2.3 with HyScribe SDK 0.7: 
+WordPress's names: hooks keep their WordPress names and argument order. hooks::on_filter is add_filter , shortcodes::register is add_shortcode , and the rest of the HyScribe SDK follows the same pattern ( options , meta , query , rest , admin , assets , mail , cron and more). The table is in docs/EXTENSIONS.md 
+Deny by default: a plugin's manifest, hyscribe.ext.toml , lists what it asks for, and an administrator approves it on the Plugins screen. Grants cover hooks, options, post types, meta keys, taxonomies, REST namespaces, transients, roles, outbound HTTP hosts, mail, folders for attachments, the client's address, users' profiles and logins, and database tables. A call outside the grants is refused 
+Limits: each call and each request has a CPU time budget, and each plugin has a memory limit. A plugin that goes over is stopped and, if it keeps failing, disabled. The defaults and ceilings are in ADR 0022 
+What a plugin can do: hook the front end, filter the_content , add to the head, register shortcodes, blocks and post types, serve REST routes, add admin pages and settings with the settings API, enqueue scripts and styles, send mail, and read posts, terms, users and options within its grants. It can keep its own database tables, created through a port of dbDelta() and used through a guarded $wpdb that checks every statement against its grants ( ADR 0025 ) 
+Signed packages: a plugin ships as a .hyx package with a signature. hyscribe plugin install <file> checks the signature, and hyscribe plugin install <name> , hyscribe plugin update and hyscribe plugin delete <id> work from the hosted registry and the installed folder ( ADR 0024 ). Since v0.2.2, extensions also read and write WordPress's options, meta tables and users within their grants 
+Your licence: the HyScribe SDK is Apache-2.0 OR MIT, so a plugin author chooses the plugin's licence. HyScribe itself stays AGPL-3.0-or-later 
+A plugin that adds a filter and a shortcode, in the shape of the test extension in crates/hyscribe-ext/guest : 
+#! [ no_std ] extern crate alloc ; use alloc :: { format , string :: { String , ToString } , vec :: Vec } ; use hyscribe_sdk :: { Plugin , Value , hooks , shortcodes } ; hyscribe_sdk :: callbacks! { enum Callback { Content => content , Hello => hello , } } fn content ( args : Vec < Value > ) -> Result < Value , String > { match args . into_iter ( ) . next ( ) { Some ( Value :: Text ( text ) ) => Ok ( Value :: Text ( format ! ( "{text}<!-- seen -->" ) ) ) , other => Ok ( other . unwrap_or ( Value :: Null ) ) , } } fn hello ( _args : Vec < Value > ) -> Result < Value , String > { Ok ( Value :: Text ( "<b>Hello</b>" . to_string ( ) ) ) } struct Mine ; impl Plugin for Mine { fn init ( ) -> Result < ( ) , String > { hooks :: on_filter ( "the_content" , Callback :: Content , 10 , 1 ) . map_err ( |e| format ! ( "{e:?}" ) ) ? ; shortcodes :: register ( "hello" , Callback :: Hello ) . map_err ( |e| format ! ( "{e:?}" ) ) } fn activate ( ) -> Result < ( ) , String > { Ok ( ( ) ) } fn deactivate ( ) -> Result < ( ) , String > { Ok ( ( ) ) } fn invoke ( callback : u32 , args : Vec < Value > ) -> Result < Value , String > { Callback :: invoke ( callback , args ) } } hyscribe_sdk :: plugin! ( Mine ) ; 
+Its manifest names the the_content filter under [hooks] filters and hello under shortcodes ; crates/hyscribe-ext/guest/hyscribe.ext.toml is a complete manifest. Build for the wasm32-wasip2 target: 
+rustup target add wasm32-wasip2
+crates/hyscribe-ext/guest/build.sh # builds the test extension and prints the path of its .wasm 
+For your own plugin, cargo build --release --target wasm32-wasip2 on a crate with crate-type = ["cdylib"] and a dependency on hyscribe-sdk does the same (the crate is not on crates.io, so depend on it by path or by git from this repository; hyscribe-sdk = { path = "...", features = ["theme"] } with theme! in place of plugin! builds a classic theme, as in crates/hyscribe-ext/guest/theme ). docs/EXTENSIONS.md has the manifest, the package format and the table of the HyScribe SDK's calls against WordPress's functions. The design is in ADR 0002 , ADR 0022 , ADR 0024 and ADR 0025 . 
+What it can do 
+
+v0.2.3 (2026-12-05) is the current release; it follows v0.2.2 (2026-12-04), v0.2.1 (2026-12-03), v0.2.0 (2026-12-02) and v0.1.0 (2026-11-26, the first). v0.2.0 added archives for macOS and Windows, a container image, the extension SDK with sandboxed grants and CPU time limits, database access for extensions with their own tables, and uploads up to UPLOAD_MAX_SIZE . v0.2.1 supports MySQL 8.4 as MariaDB's equal, with TLS to the database, and shows the toolbar to a logged in user on block themes. v0.2.2 is a security release: it serves and is checked against WordPress 7.1.5, with the security fixes of WordPress 7.1.4 and 7.1.5 ported, and a site installed with 7.1.3 keeps working unchanged. v0.2.3 is the speed release: an object cache of database reads in memory ( OBJECT_CACHE , ADR 0026), a page cache of visitors' pages on disk ( PAGE_CACHE , ADR 0027), mimalloc as the allocator of the Linux musl builds in its secure mode (ADR 0028), fewer and better indexed database queries per page, less CPU per request on the slow routes, static files served before the site loads, and a fix for the scripts hs-admin prints. It also moves the extension host to wasmtime 50.0.4 for its security fixes. Both caches are on by default in primary mode and off in shadow mode, where PHP WordPress writes; OBJECT_CACHE_SIZE , OBJECT_CACHE_TTL , PAGE_CACHE_TTL and PAGE_CACHE_MAX_SIZE bound them, OBJECT_CACHE=off and PAGE_CACHE=off turn them off, and hyscribe cache flush empties them after a write made to the database by other means ( docs/operators/configuration.md ). On the default WordPress install it drops in against the same database, serves it, writes to it through hs-admin and the REST API with the same checks as PHP, and hands it back to PHP WordPress with no check failing. The acceptance runs are recorded in docs/ACCEPTANCE.md . 
+Legend: ✅ working today, ❌ not supported. 
+
+| Area | Status | What you get |
+|---|---|---|
+| Drop in on an existing site | ✅ | One binary and a setup wizard serve a WordPress 7.0 or 7.1 site from its database and wp-content , with no schema change |
+| Pages match PHP WordPress | ✅ | On the default install, pages match PHP WordPress byte for byte |
+| Switch back to PHP WordPress | ✅ | The database stays readable by PHP WordPress; checked by its own test suite |
+| Block themes | ✅ | Twenty Twenty-Two to Twenty-Five are built in and switch from Appearance; a site on another theme is served with Twenty Twenty-Five |
+| Blocks and formatting | ✅ | Core blocks, global styles and WordPress's text formatting, checked against PHP |
+| hs-admin ( /hs-admin/ ) | ✅ | The default install's screens: posts, pages, media, comments, categories and tags, users, settings |
+| Block editor and site editor | ✅ | Writing and editing posts and pages; templates, template parts, patterns and global styles |
+| Media and uploads | ✅ | Images with their sizes made, and documents, spreadsheets, presentations, archives, text and CSV, Word, Excel and PowerPoint 97 to 2003 files, PDFs (kept without preview images), MP3 files with their tags and cover pictures, and MP4, M4A, M4V, QuickTime and 3GPP files with their cover pictures; Ogg, FLAC, Windows Media, Matroska, AVI and FLV files answer 501 until their readers are ported |
+| REST API | ✅ | Reads for most core routes; writes for posts, pages, templates, global styles, menus, patterns, terms, settings, comments and users |
+| Login and users | ✅ | Login at /hs-login with existing accounts, lost and reset password, registration, roles and capabilities; logged in users see their private posts, drafts and previews on the site as each role does in PHP WordPress |
+| Comments | ✅ | Posting and moderating |
+| Mail | ✅ | Through an SMTP relay you configure |
+| Scheduled jobs | ✅ | WordPress's six core jobs run in the service |
+| Release archives | ✅ | Reproducible static builds for Linux x86_64 and arm64, Windows x86_64 and macOS (Apple Silicon and Intel, not yet signed by Apple), with checksums, SBOMs and build provenance | 
+Quickstart 
+
+Linux (x86_64 or arm64), macOS 11 and later (Apple Silicon or Intel) and Windows 10 and later (x86_64). You need an existing WordPress 7.0 or 7.1 site's database (MariaDB or MySQL) and its wp-content folder; try it on a copy. 
+# Linux: linux-amd64 or linux-arm64. macOS: darwin-arm64 (Apple Silicon) or darwin-amd64 (Intel) curl -fLO https://github.com/hyscaler/HyScribe/releases/latest/download/hyscribe-latest-linux-amd64.tar.gz
 curl -fLO https://github.com/hyscaler/HyScribe/releases/latest/download/SHA256SUMS.txt
 sha256sum -c SHA256SUMS.txt --ignore-missing # macOS: shasum -a 256 -c SHA256SUMS.txt --ignore-missing gh attestation verify hyscribe-latest-linux-amd64.tar.gz --repo hyscaler/HyScribe
 tar -xzf hyscribe-latest-linux-amd64.tar.gz && cd hyscribe
 ./hyscribe service start # then finish setup in the browser 
- On macOS the binary is not signed by Apple yet, and the platform is tested less than Linux: read On macOS first. On Windows take hyscribe-latest-windows-amd64.zip and run hyscribe.exe service start , after reading On Windows . 
- Try it with Docker 
- 
- On Linux, macOS or Windows with Docker, from the release after v0.1.0: the same binary in an image for amd64 and arm64, with a MariaDB beside it. 
- curl -fLO https://raw.githubusercontent.com/hyscaler/HyScribe/main/docker/compose.yaml printf ' DB_PASSWORD=%s\n ' " $( openssl rand -hex 24 ) " > .env
+On macOS the binary is not signed by Apple yet, and the platform is tested less than Linux: read On macOS first. On Windows take hyscribe-latest-windows-amd64.zip and run hyscribe.exe service start , after reading On Windows . 
+Try it with Docker 
+
+On Linux, macOS or Windows with Docker: the same binary in an image for amd64 and arm64, with a MariaDB beside it. 
+curl -fLO https://raw.githubusercontent.com/hyscaler/HyScribe/main/docker/compose.yaml printf ' DB_PASSWORD=%s\n ' " $( openssl rand -hex 24 ) " > .env
 docker compose up -d
 docker compose cp hyscribe:/hyscribe/logs/setup-secret . && cat setup-secret 
- Open http://127.0.0.1:8080/ , enter the secret and tick "This is a new site" (database host db , name and user wordpress , the password from .env ). The image is docker.io/hyscribe/hyscribe , also on GitHub Container Registry as ghcr.io/hyscaler/hyscribe . Docker covers a copy of an existing site, upgrades, backups and security. 
- The operator documentation, also shipped in the archive as hyscribe/docs/ , covers installing, configuration, running the service, switching a site over and back, backups, upgrades, security and what is not supported yet: docs/operators/ . The design behind it is in docs/DEPLOYMENT.md . 
- Coming from WordPress 
- 
- Your themes: the block themes Twenty Twenty-Two to Twenty Twenty-Five are built in. A site on another theme is served with Twenty Twenty-Five for now; classic themes are under way. 
- Your plugins: PHP plugins do not run, because there is no PHP. A plugin needs a port to the extension runtime, and no popular plugin is ported yet. 
- Need a custom theme or plugin ported? Write to contact@hyscribe.com . 
- Changed your mind? Stop HyScribe and start PHP WordPress on the same database. Switching a site over and back has the steps. 
- Status and roadmap 
- 
- In progress 
- 
- Area Status Where it stands 
- Classic themes 🚧 The host side is under way (the template hierarchy, the first template tags, the head and footer); the first port, Hello Elementor, is being built as a separate package 
- Plugins on the extension runtime 🚧 Plugins run as sandboxed WebAssembly packages: installing a signed local package, activating and deactivating work; the SDK is at 0.5, with admin pages, the settings API and REST routes, and no popular plugin is ported yet 
- Signed packages and the hosted registry 🚧 Signing, install by name and the update check are built ( ADR 0024 ); they start working once the registry has its keys and address 
- The rest of hs-admin and the REST API 🚧 What is not ported answers 501 Not Implemented and still works in PHP WordPress on the same database: docs/operators/not-supported.md 
- Not supported 
- 
- Area Status Note 
- WordPress's PHP plugins ❌ They never run: HyScribe has no PHP runtime. A plugin needs a port to the extension runtime 
- Multisite ❌ Refused at start; planned (M9) 
- XML-RPC ❌ Planned (M9) 
- Database TLS ❌ Not supported yet 
- Roadmap 
- 
- No dates: each step ships when its checks against PHP WordPress pass. The plan is in docs/MVP.md (phases) and docs/ROADMAP.md (milestones, with what is done and left in each). 
- Coming up 
- 
- Order What Status 
- 1 Classic themes: Hello Elementor, then Twenty Twenty-One with nav menus, widget areas, theme mods and the Customizer 🚧 
- 2 Installing themes 🔜 
- 3 The rest of the plugin SDK: uploads, rewrite rules, plugins' own tables (admin pages and the settings API are in SDK 0.4, REST routes in 0.5) 🚧 
- 4 Ports of three reference plugins: Contact Form 7, Yoast SEO, Elementor (its front end, then its editor) 🔜 
- 5 A security review of the extension runtime, and the MVP's checks rerun with each theme and plugin 🔜 
- 6 The hosted registry's keys and address, so install by name and update checks work 🔜 
- 7 The compatibility scanner, hyscribe doctor and the new site installer 🔜 
- 8 Agent porting of WordPress plugins and themes, with a public registry of ports 🔜 
- 9 Multisite, XML-RPC, translations and caching 🔜 
- 10 1.0: an external security audit, long fuzzing, benchmarks against PHP WordPress, more platforms and the upgrade path 🔜 
- Milestones 
- 
- Milestone Status Note 
- MVP: a drop-in replacement for a default install ✅ Met 2026-11-20, docs/ACCEPTANCE.md 
- M1 Foundations 🚧 The gates, configuration, service and release pipeline are done 
- M2 Setup wizard and compatibility scanner 🚧 The wizard for an existing site is done 
- M3 Read-only front end 🚧 The default install matches PHP 
- M4 Authentication and users 🚧 Login, sessions, roles and capabilities are done 
- M5 Write path (REST API, admin, media) 🚧 Most writes are done 
- M6 Extension SDK and runtime 🚧 The runtime, SDK 0.5 and signed packages are built 
- M7 Theme system 🚧 Block themes are done; classic themes are under way 
- M8 Agent porting pipeline 🔜 Not started 
- M9 Breadth 🚧 Cron runs in the service 
- M10 1.0 hardening and release 🔜 Not started 
- The live checklist is PROGRESS.md . 
- FAQ 
- 
- Is it ready for my live site? Not yet. v0.1.0 is an early release with no external security audit, and parts of the admin and the REST API still answer 501 Not Implemented . Run it on a copy of a site and keep backups. 
- Does it change my database? No table is altered and nothing is migrated. HyScribe writes only what PHP WordPress would write, which is checked against PHP for every kind of write. 
- Can I go back to PHP WordPress? Yes, at any time. The database stays readable by PHP WordPress, and a switch-back test suite runs on every release. 
- Will my plugins work? Not as they are. WordPress's PHP plugins never run on HyScribe. Plugins are ported to sandboxed WebAssembly packages on HyScribe's extension SDK; the runtime and SDK 0.5 are in this release, and the first ports are on the roadmap. For help porting your own, write to contact@hyscribe.com . 
- Which WordPress versions and themes? Sites on WordPress 7.0 or 7.1. The block themes Twenty Twenty-Two to Twenty Twenty-Five are built in; classic themes are in progress. 
- What does it cost? Nothing. HyScribe is open source under the AGPL-3.0-or-later licence. 
- Built with 
- 
- Rust throughout: one static binary serves the site, hs-admin and the REST API over MariaDB or MySQL. Extensions run on a WebAssembly component runtime. PHP WordPress is used only as the test oracle. 
- Going further 
- 
- docs.hyscribe.com and docs/operators : installing, configuration, running the service, switching a site over and back, backups, upgrades and security. 
- What is not supported : the full list of what still answers 501 or differs from WordPress. 
- docs/SECURITY_MODEL.md and docs/COMPATIBILITY.md : the security rules and the compatibility contract. 
- docs/EXTENSIONS.md : writing plugins for the extension runtime. 
- docs/ROADMAP.md and PROGRESS.md : the plan and the live checklist. 
- Build from source 
- 
- reference/default-install/db.sh up # MariaDB with a fresh WordPress 7.1 install
+Open http://127.0.0.1:8080/ , enter the secret and tick "This is a new site" (database host db , name and user wordpress , the password from .env ). The image is docker.io/hyscribe/hyscribe , also on GitHub Container Registry as ghcr.io/hyscaler/hyscribe . Docker covers a copy of an existing site, upgrades, backups and security. 
+The operator documentation, also shipped in the archive as hyscribe/docs/ , covers installing, configuration, running the service, switching a site over and back, backups, upgrades, security and what is not supported: docs/operators/ . The design behind it is in docs/DEPLOYMENT.md . 
+Coming from WordPress 
+
+Your themes: the block themes Twenty Twenty-Two to Twenty Twenty-Five are built in. A site on another theme is served with Twenty Twenty-Five, and classic themes are served only in part. 
+Your plugins: PHP plugins do not run, because there is no PHP. A plugin needs a port to the extension runtime, and no popular plugin is ported yet. 
+Need a custom theme or plugin ported? Write to contact@hyscribe.com . 
+Changed your mind? Stop HyScribe and start PHP WordPress on the same database. Switching a site over and back has the steps. 
+Status 
+
+The current release is v0.2.3 (2026-12-05); every release is listed on the releases page , and docs/ROADMAP.md states what works today by area and the known limits. What answers 501 Not Implemented and still works in PHP WordPress on the same database is listed in docs/operators/not-supported.md . 
+What works of the extension runtime today: plugins, written with the HyScribe SDK, run as sandboxed WebAssembly packages, installed from a signed local package, activated and deactivated as PHP does. The HyScribe SDK is at 0.7, with admin pages, the settings API, REST routes, uploads and database access with a plugin's own tables. Since v0.2.2, extensions read and write WordPress's options, meta tables and users limited to the rows their grants allow, with secrets never served. No popular plugin is ported. Classic themes work in part: the template hierarchy, the first template tags, the head and footer, and the toolbar on block themes in v0.2.1; a classic theme's pages show no toolbar to a logged in user. The macOS archives are not signed by Apple, and HyScribe has had no external security audit. 
+Not supported 
+
+| Area | Status | Note |
+|---|---|---|
+| WordPress's PHP plugins | ❌ | They never run: HyScribe has no PHP runtime. A plugin needs a port to the extension runtime |
+| Multisite | ❌ | Refused at start |
+| XML-RPC | ❌ | Not supported |
+| Database client certificates | ❌ | TLS to the database is used when the server offers it ( DB_SSL_MODE , DB_SSL_CA ); client certificates are not supported | 
+FAQ 
+
+Is it ready for my live site? No. HyScribe supports only a standard WordPress database with no plugins: no plugin installed, and no tables or data a plugin added. The latest release, v0.2.3, has no external security audit, and parts of the admin and the REST API still answer 501 Not Implemented . Run it on a copy of a site and keep backups. 
+Does it change my database? No table is altered and nothing is migrated. HyScribe writes only what PHP WordPress would write, which is checked against PHP for every kind of write. 
+Can I go back to PHP WordPress? Yes, at any time. The database stays readable by PHP WordPress, and a switch-back test suite runs on every release. 
+Will my plugins work? Not as they are. WordPress's PHP plugins never run on HyScribe. Plugins are ported to sandboxed WebAssembly packages written with the HyScribe SDK, which also builds classic themes; the runtime and HyScribe SDK 0.7 are in the latest release (v0.2.3), and no popular plugin is ported yet. For help porting your own, write to contact@hyscribe.com . 
+Which WordPress versions and themes? Sites on WordPress 7.0 or 7.1. The block themes Twenty Twenty-Two to Twenty Twenty-Five are built in; classic themes are served only in part. 
+What does it cost? Nothing. HyScribe is open source under the AGPL-3.0-or-later licence. 
+Built with 
+
+Rust throughout: one static binary serves the site, hs-admin and the REST API over MariaDB or MySQL. Extensions run on a WebAssembly component runtime. PHP WordPress is used only as the test oracle. 
+Going further 
+
+docs.hyscribe.com and docs/operators : installing, configuration, running the service, switching a site over and back, backups, upgrades and security. 
+What is not supported : the full list of what still answers 501 or differs from WordPress. 
+docs/SECURITY_MODEL.md and docs/COMPATIBILITY.md : the security rules and the compatibility contract. 
+docs/EXTENSIONS.md : writing plugins for the extension runtime. 
+docs/ROADMAP.md and PROGRESS.md : the releases, what works today and the live checklist. 
+Build from source 
+
+reference/default-install/db.sh up # MariaDB with a fresh WordPress 7.1 install
 cargo build --release -p hyscribe
 mkdir -p try && cp target/release/hyscribe try/
 printf 'DB_HOST=127.0.0.1\nDB_PORT=33061\nDB_NAME=wordpress\nDB_USER=wordpress\nDB_PASSWORD=reference-only\nWP_HOME=http://127.0.0.1:8080\n' > try/.env
 chmod 600 try/.env && try/hyscribe service start # then open http://127.0.0.1:8080/ 
- The build downloads the pinned WordPress release from wordpress.org with curl and unpacks its wp-includes with tar , after checking its SHA-256, so the build host needs both and network access. For an offline build, point HYSCRIBE_WORDPRESS_TARBALL at a copy of wordpress-7.1.3.tar.gz . 
- Development 
- 
- Rust stable 1.99 or later. 
- cargo test --workspace # all tests
+The build downloads the pinned WordPress release from wordpress.org with curl and unpacks its wp-includes with tar , after checking its SHA-256, so the build host needs both and network access. For an offline build, point HYSCRIBE_WORDPRESS_TARBALL at a copy of wordpress-7.1.5.tar.gz . 
+Development 
+
+Rust stable 1.99 or later. 
+cargo test --workspace # all tests
 cargo llvm-cov --workspace --ignore-filename-regex '/tests/' \
- --fail-under-lines 100 --fail-under-regions 100 # the coverage gate
+--fail-under-lines 100 --fail-under-regions 100 # the coverage gate
 cargo mutants --workspace # mutation testing
 cargo deny check # licenses, advisories, sources
 reference/default-install/build.sh # rebuild the default install fixture
-scripts/package.sh x86_64-unknown-linux-musl dist # release archi
+scripts/package.sh x86_64-unknown-linux-musl dist # release archive (on a Mac: aarch64-apple-darwin)
+scripts/smoke-test.sh dist/hyscribe_*_linux_amd64.tar.gz # install it and run the service 
+Every change ships with tests, and coverage stays at 100% ( docs/TESTING.md ). 
+Contributing 
+
+Bug reports, compatibility reports, docs fixes, tests and code are welcome: see CONTRIBUTING.md and the Code of Conduct . Report vulnerabilities privately, as SECURITY.md says. 
+License 
+
+The code is AGPL-3.0-or-later. See LICENSE and ADR 0004 . 
+HyScribe is developed and supported by HyScaler . A copy or a fork keeps that attribution, as NOTICE says. 
+The HyScribe name and logo are not covered by that licence; see brand/README.md . 
+WordPress is a registered trademark of the WordPress Foundation. HyScribe is an independent project and is not affiliated with, sponsored by or endorsed by the WordPress Foundation or Automattic. 
+
+About 
+HyScribe: Drop-in WordPress Rust replacement 
+hyscribe.com 
+Topics 
+agpl block-editor blog cms drop-in-replacement gutenberg rest-api rust security self-hosted webassembly wordpress wordpress-alternative 
+Resources 
+Readme 
+AGPL-3.0 license 
+Code of conduct 
+Code of conduct 
+Contributing 
+Contributing 
+Security policy 
+Security policy 
+Activity 
+Custom properties 
+
+Stars 
+689 stars 
+Watchers 
+8 watching 
+Forks 
+23 forks 
+
+Report repository 
+
+Releases 
+
+Packages 
+
+Used by 
+
+Contributors 
+
+Languages

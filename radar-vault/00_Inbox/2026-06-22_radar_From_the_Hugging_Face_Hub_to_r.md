@@ -1,5 +1,4 @@
 ---
-type: rss-capture
 confidence: low
 created: 2026-06-22
 published: Wed, 17 Jun 2026 10:18:05 GMT
@@ -8,6 +7,7 @@ status: draft
 tags:
 - type/rss-capture
 - radar
+type: rss-capture
 ---
 
 # From the Hugging Face Hub to robot hardware with Strands Agents and LeRobot
@@ -15,146 +15,184 @@ tags:
 > Nguồn: https://huggingface.co/blog/amazon/strands-lerobot-hub-to-hardware · 📅 Wed, 17 Jun 2026 10:18:05 GMT
 
 Back to Articles 
- From the Hugging Face Hub to robot hardware with Strands Agents and LeRobot 
- Enterprise Article Published
- June 17, 2026 
- 
- 
- Upvote 14 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- Sundar Raghavan rsundaraws 
- 
- 
- 
- amazon 
- 
- 
- Cagatay Cali cagataydev 
- 
- 
- 
- amazon 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- A walkthrough of the LeRobot integration in Strands Robots - one agent loop, from a Hub dataset to a physical robot, with sim-to-real datasets in the same on-disk format and policies you swap with a string. 
- You have a robot, a folder of demonstration data on the Hugging Face Hub , and a new task you want it to learn. Today that takes five separate tools: one to record new demonstrations, another to train, a third to test in simulation, custom code to deploy on hardware, and yet another to coordinate when you have more than one robot. The pieces work on their own. They don't talk to each other. 
- Strands Robots is an open source SDK from AWS ( Apache 2.0 ) that exposes robot abstractions, simulation, and the LeRobot stack as AgentTools that you compose into a single Strands agent. The integration is deliberately thin: LeRobot's own scripts handle hardware recording and calibration, and the Strands AgentTools come in for the parts an agent actually orchestrates. The simulation tool records LeRobotDatasets in the same format LeRobot writes on hardware. GR00T and LerobotLocal serve policy inference behind a common interface, and MolmoAct2 checkpoints run through the LerobotLocal path. A peer mesh fans the agent out to remote robots. The dataset format stays exactly as LeRobot wrote it; the agent loop is the glue. 
- This post walks you through five steps inside a single agent: build the agent over the LeRobot AgentTools, record a demonstration as a LeRobotDataset in simulation, run a policy on the same robot, deploy the same agent code to a physical SO-101 with one keyword argument change, and broadcast commands across a fleet over the Zenoh mesh. At the end, you can clone the working sample application from GitHub and run it on your laptop in simulation. No hardware, no GPU, no Hugging Face credentials needed for the default path. The runnable companion to this post lives at examples/lerobot/hub_to_hardware.py and hub_to_hardware.ipynb . The notebook is sim-only and Mock-policy by default. 
- What you'll build 
- The Strands Robots SDK exposes the LeRobot stack as AgentTools that you compose into one Strands agent. The example agent in this post does four things: record new demonstrations in simulation, push the result to the Hub as a LeRobotDataset, run a policy in simulation against that same format, and deploy the same agent code to a physical robot with one keyword argument change. When you have more than one robot, the agent can coordinate the whole fleet through a built-in peer mesh. For hardware recording and calibration, LeRobot's own CLIs ( lerobot-record , lerobot-calibrate ) handle the bring-up; the agent picks up from there. 
- 
- Figure 1. Robot("so100") defaults to a MuJoCo-backed simulation; mode="real" returns a hardware robot driven by LeRobot. Both modes share the same DatasetRecorder and the same policy providers, so a dataset captured in sim and a dataset captured on hardware use the same on-disk LeRobotDataset format. 
- Two design choices make this work. First, Robot("so100") returns a simulation by default (no hardware, no risk), and mode="real" returns a hardware-backed robot driven by LeRobot. The agent code is identical across both modes. Second, the DatasetRecorder that writes a LeRobotDataset is shared between the simulation path and LeRobot's own hardware recording, so a dataset captured in MuJoCo and one captured from a physical SO-101 are in the same format. 
- The whole workflow in five lines of Python: 
- from strands_robots import Robot from strands import Agent
+From the Hugging Face Hub to robot hardware with Strands Agents and LeRobot 
+Enterprise Article Published
+June 17, 2026 
 
-arm = Robot( "so100" ) # mode="sim" (default - safe, no hardware) agent = Agent(tools=[arm])
-agent( "Pick up the red cube" ) What follows is what's actually happening inside that call, step by step. 
- Prerequisites 
- Minimal (default simulation path) 
- Python 3.12+, on Linux or macOS (Apple Silicon supported for the MuJoCo backend). 
- A Strands-compatible model provider for the agent's reasoning. Amazon Bedrock with AWS credentials, the Anthropic API , OpenAI, or Ollama running locally. 
- Strands Robots installed with the install extras : uv pip install "strands-robots[sim-mujoco,lerobot,mesh]" 
- That's it. The example in this post runs end-to-end on a laptop with these three. 
- Advanced (hardware deployment, real policies, Hub push) 
- A Hugging Face account and token with write permission, for pushing datasets and pulling policy checkpoints from the Hub. 
- For the hardware path: an SO-101 follower and leader pair, or any other LeRobot-supported robot. Both devices need calibration files under ~/.cache/huggingface/lerobot/calibration/ . 
- For local GR00T inference: an NVIDIA GPU with at least 16 GB of video memory and Docker installed. The post uses the gr00t_inference tool's lifecycle="full" action, which pulls the image, downloads a checkpoint, and starts the container in one call. 
- Step 1 - Set up the example 
- Install Strands Robots and get the example files: 
- uv pip install "strands-robots[sim-mujoco,lerobot,mesh]" git clone https://github.com/strands-labs/robots.git cd robots Export your Hugging Face token if you want the agent to push datasets or pull policies from the Hub. This is optional for the default simulation path in this post; the example runs end-to-end with the Mock policy and writes the dataset to your local cache without needing Hub access. 
- export HF_TOKEN=hf_... The runnable example lives at examples/lerobot/hub_to_hardware.py (Python script) and hub_to_hardware.ipynb (notebook), in the strands-labs/robots repository alongside the MuJoCo and LIBERO examples. The notebook is the recommended starting point: open it in JupyterLab and run cells top-to-bottom in simulation mode without any hardware connected. 
- Step 2 - Record demonstrations and push to the Hub 
- The simulation tool records LeRobotDatasets in the same format LeRobot writes on hardware. No hardware required. The Simulation tool's start_recording action writes through the same DatasetRecorder class: same parquet schema for joint states and actions, same per-camera MP4 layout. The agent prompt is almost identical: 
- from strands import Agent from strands_robots import Robot
+Upvote 18 
 
-robot = Robot( "so100" ) # mode="sim" by default agent = Agent(tools=[robot])
+Sundar Raghavan rsundaraws 
 
-agent( "Record a demonstration of 'pick the red cube and place it in the box' " "using the Mock policy provider at FPS 30. Write the dataset to " "my_user/cube_picking_sim and push to the Hub when done." ) 
- Figure 2. The recording scene in MuJoCo simulation: the SO-100 arm reaching toward a red cube on the ground plane, captured to a LeRobotDataset. No hardware, no GPU, no Hugging Face credentials needed for this default path. 
- The Mock policy is intentional: it generates placeholder joint actions so the workflow runs end-to-end without a trained checkpoint. The robot moves through random motions rather than completing the grasp, and the recording is structurally complete (valid joint states, valid camera frames, a well-formed LeRobotDataset episode), but the demonstration itself isn't useful as training data. Step 3 below swaps in GR00T or LerobotLocal for real grasping behavior. To see actual cube-picking in this step, run --policy lerobot_local --checkpoint allenai/MolmoAct2-SO100_101 (a MolmoAct2 checkpoint , auto-detected from its config.json and routed through the LerobotLocal path); the prompt, dataset format, and agent code stay the same. 
- The proof is what happens next. LeRobot's own dataset loader reads the sim-recorded data with no Strands-specific code path: 
- from lerobot.datasets.lerobot_dataset import LeRobotDataset
+amazon 
 
-dataset = LeRobotDataset( "my_user/cube_picking_sim" ) print (dataset.features) # {'observation.state': Sequence(...), # 'observation.images.front': VideoFrame(...), # 'action': Sequence(...), # 'episode_index': Value(...), 'frame_index': Value(...), ...} This features dict is identical in shape to any LeRobot dataset on the Hub: same column names, same parquet+MP4 layout, same loader path. Training scripts that consume hardware-recorded data consume the sim-recorded data without modification. Datasets pushed from sim sit alongside hardware recordings in the same Hub repository if you want them to. 
- 
- A single episode from a recorded LeRobotDataset, played back from the per-camera MP4 the recorder wrote, the same on-disk video a training script reads. 
- Recording on hardware 
- To record demonstrations on a physical SO-101 instead of simulation, use LeRobot's record CLI directly. The Strands integration doesn't wrap that command as an AgentTool because LeRobot already does the job cleanly: 
- lerobot-calibrate --robot.type=so101_follower --robot.id=my_follower
+Cagatay Cali cagataydev 
+
+amazon 
+
+A walkthrough of the LeRobot integration in Strands Robots - one agent loop, from a Hub dataset to a physical robot, with sim-to-real datasets in the same on-disk format and policies you swap with a string. 
+Updated for Strands Robots 0.6, which rewrote the library around three classes: Simulation , Robot and Policy . 
+You have a robot, a folder of demonstration data on the Hugging Face Hub , and a new task you want it to learn. Today that takes five separate tools: one to record new demonstrations, another to train, a third to test in simulation, custom code to deploy on hardware, and yet another to coordinate when you have more than one robot. The pieces work on their own. They don't talk to each other. 
+Strands Robots is an open source SDK from AWS ( Apache 2.0 ) that gives you a robot, its simulation, and the LeRobot stack behind agent tools that you hand to a single Strands agent. The integration is deliberately thin: LeRobot's own scripts handle hardware recording and calibration, and Strands Robots comes in for the parts an agent actually orchestrates. A robot in simulation records LeRobotDatasets with LeRobot's own writer, in the same format LeRobot writes on hardware. A Policy loads LeRobot checkpoints in-process behind one interface, including ACT, SmolVLA, pi0, GR00T and MolmoAct2. A peer mesh fans the agent out to remote robots. The dataset format stays exactly as LeRobot wrote it; the agent loop is the glue. 
+This post walks you through five steps inside a single agent: build the agent over the robot's tools, record a demonstration as a LeRobotDataset in simulation, run a policy from the Hub on the same robot, deploy the same agent code to a physical SO-101 with one keyword argument change, and reach the robot over the Zenoh mesh. At the end, you can clone the working sample from GitHub and run it on your laptop in simulation. No hardware, no GPU, no Hugging Face credentials needed for the default path. The runnable companion to this post is the notebook notebooks/11_hub_to_hardware.ipynb . 
+What you'll build 
+Strands Robots gives you the LeRobot stack behind agent tools that you hand to one Strands agent. The example agent in this post does four things: drive a simulated SO-101 while your code records a demonstration and pushes it to the Hub as a LeRobotDataset, run a policy from the Hub on that robot, and deploy the same agent code to a physical robot with one keyword argument change. When you have more than one robot, the agent can coordinate the whole fleet through a built-in peer mesh. For hardware recording and calibration, LeRobot's own CLIs ( lerobot-record , lerobot-calibrate ) handle the bring-up; the agent picks up from there. 
+
+Figure 1. Robot("so101") is an SO-101 in a MuJoCo world by default; Robot("so101", port=...) drives the physical arm through the same safety chain. The agent holds the robot's tools, run(record=...) writes a LeRobot v3 dataset with LeRobot's own writer, and a Policy loads a checkpoint from the Hub by name, so a dataset captured in sim and a dataset captured on hardware use the same on-disk format. 
+Two design choices make this work. First, Robot("so101") is a robot in a simulated world by default (no hardware, no risk), and Robot("so101", port=...) is the same class driving a physical arm. The agent code is identical across both, and every command from the agent passes the robot's safety chain: a target outside a joint's range is refused, never clipped. Second, recording goes through LeRobot's own dataset writer on both the simulation path and hardware, so a dataset captured in MuJoCo and one captured from a physical SO-101 are in the same format. 
+The whole workflow in five lines of Python: 
+from strands import Agent from strands_robots import Robot
+
+arm = Robot( "so101" ) # an SO-101 in a MuJoCo world (no hardware) agent = Agent(tools=[arm.tool])
+agent( "Raise the arm halfway, then tell me the joint positions" ) What follows is what's actually happening inside that call, step by step. 
+Prerequisites 
+Minimal (default simulation path) 
+Python 3.12, on Linux or macOS (Apple Silicon supported for the MuJoCo backend). 
+A Strands-compatible model provider for the agent's reasoning. Amazon Bedrock with AWS credentials, the Anthropic API , OpenAI, or Ollama running locally. 
+Strands Robots with the install extras : uv pip install "strands-robots[mujoco,lerobot,mesh,tools]>=0.6,<0.7" . The lerobot extra installs LeRobot 0.7 from PyPI. 
+That's it. The example in this post runs end-to-end on a laptop with these three. 
+Advanced (hardware deployment, real policies, Hub push) 
+A Hugging Face account and token with write permission, for pushing datasets to the Hub ( hf auth login ). 
+For the hardware path: an SO-101 follower and leader pair, or any other LeRobot-supported robot, and the feetech extra ( uv pip install "strands-robots[feetech]>=0.6,<0.7" ). Both devices need calibration files under ~/.cache/huggingface/lerobot/calibration/ . 
+For larger checkpoints such as GR00T N1.7, SmolVLA or MolmoAct2: an NVIDIA GPU. They load in-process through LeRobot, so no container or Docker is needed. 
+Step 1 - Set up the example 
+Install Strands Robots and get the example files: 
+uv pip install "strands-robots[mujoco,lerobot,mesh,tools]>=0.6,<0.7" git clone https://github.com/strands-labs/robots.git cd robots Sign in to Hugging Face if you want to push datasets to the Hub. This is optional for the default simulation path in this post; the example runs end-to-end with a placeholder motion and writes the dataset to a local folder without needing Hub access. 
+hf auth login The runnable example lives at notebooks/11_hub_to_hardware.ipynb , with the same code as a script in notebooks/scripts/11_hub_to_hardware.py , in the strands-labs/robots repository alongside the other numbered notebooks. The notebook is the recommended starting point: open it in JupyterLab and run cells top-to-bottom in simulation without any hardware connected. 
+Step 2 - Record demonstrations and push to the Hub 
+A robot in simulation records LeRobotDatasets in the same format LeRobot writes on hardware. No hardware required. robot.run(policy, record=...) writes a LeRobot v3 dataset through LeRobot's own writer, one episode per run: same parquet schema for joint states and actions, same per-camera MP4 layout. Recording is an argument your code passes, not something the agent decides, so the operator chooses what is kept: 
+import math from strands_robots import Robot
+
+arm = Robot( "so101" ) # an SO-101 in a MuJoCo world arm.sim.add_object( "red_cube" , shape= "box" , size=[ 0.015 ] * 3 , position=[ 0.0 , - 0.2 , 0.015 ], color=[ 0.85 , 0.1 , 0.1 , 1 ])
+arm.sim.camera( "front" , position=( 0.5 , - 0.6 , 0.42 ), target=(- 0.08 , - 0.05 , 0.08 ), size=( 320 , 240 ), attach=arm)
+arm.sim.camera( "wrist" , position=( 0.0 , 0.0 , 0.05 ), target=( 0.0 , - 0.1 , - 0.05 ), size=( 640 , 480 ), attach= "so101/gripper" ) def wave ( obs ): # a placeholder motion, so the workflow runs before you have a trained policy return { "shoulder_pan" : 0.6 * math.sin( 3.0 * obs.t), "elbow_flex" : 0.5 + 0.3 * math.sin( 2.0 * obs.t)}
+
+arm.run(wave, hz= 30 , seconds= 3 , record= "hf://my_user/cube_picking_sim" , push= True ,
+instruction= "pick up the red cube" ) Pass a folder ( record="data/cube_picking_sim" ) instead to keep the dataset local. 
+
+Figure 2. The recording scene in MuJoCo simulation: the SO-101 arm and a red cube on the ground plane, captured to a LeRobotDataset. No hardware, no GPU, no Hugging Face credentials needed for this default path. 
+The placeholder motion is intentional: it moves the arm so the workflow runs end-to-end without a trained checkpoint. The robot waves rather than completing the grasp, and the recording is structurally complete (valid joint states, valid camera frames, a well-formed LeRobotDataset episode), but the demonstration itself isn't useful as training data. Step 3 below swaps in a trained policy from the Hub; the recording call, dataset format, and agent code stay the same. 
+The proof is what happens next. LeRobot's own dataset loader reads the sim-recorded data with no Strands-specific code path: 
+from lerobot.datasets.lerobot_dataset import LeRobotDataset
+
+dataset = LeRobotDataset( "my_user/cube_picking_sim" ) print (dataset.num_episodes, dataset.fps, list (dataset.features)) # 1 30 ['observation.state', 'action', 'time.measured', 'observation.images.front', # 'observation.images.wrist', 'timestamp', 'frame_index', 'episode_index', 'index', 'task_index'] These features are the same as any LeRobot dataset on the Hub: same column names, same parquet+MP4 layout, same loader path, plus time.measured , the time each frame was actually read, so a stall shows up in the data. Training scripts that consume hardware-recorded data consume the sim-recorded data without modification. Datasets pushed from sim sit alongside hardware recordings in the same Hub repository if you want them to. 
+
+A single episode from a recorded LeRobotDataset, played back from the per-camera MP4 LeRobot's writer produced, the same on-disk video a training script reads. 
+Recording on hardware 
+To record demonstrations on a physical SO-101 instead of simulation, use LeRobot's record CLI directly. Strands Robots doesn't wrap that command because LeRobot already does the job cleanly: 
+lerobot-calibrate --robot.type=so101_follower --robot.id=my_follower
 lerobot-calibrate --robot.type=so101_leader --robot.id=my_leader
 
 lerobot-record \
- --robot.type=so101_follower --robot.id=my_follower \
- --teleop.type=so101_leader --teleop.id=my_leader \
- --dataset.repo_id=my_user/cube_picking \
- --dataset.single_task= 'Pick up the red cube and place it in the box' \
- --dataset.num_episodes=25 \
- --dataset.push_to_hub= true The dataset that lands on the Hub from this command is in the same format as the simulation recording. To fine-tune a policy on it, run LeRobot's training CLI ( lerobot-train ); training itself is out of scope for this post and follows the standard LeRobot workflow. From Step 3 onward, the agent picks up either the original or a fine-tuned checkpoint interchangeably. For full SO-101 hardware setup, calibration walkthroughs, and troubleshooting, see the README in the example folder . 
- Step 3 - Run a policy in simulation 
- With the dataset on the Hub, the next step is to run a policy. The example uses the Robot() factory in its default sim mode, then attaches gr00t_inference so the agent can manage the inference container: 
- from strands import Agent from strands_robots import Robot, gr00t_inference
+--robot.type=so101_follower --robot.id=my_follower \
+--teleop.type=so101_leader --teleop.id=my_leader \
+--dataset.repo_id=my_user/cube_picking \
+--dataset.single_task= 'Pick up the red cube and place it in the box' \
+--dataset.num_episodes=25 \
+--dataset.push_to_hub= true The dataset that lands on the Hub from this command is in the same format as the simulation recording. To fine-tune a policy on it, run LeRobot's training CLI ( lerobot-train ); training itself is out of scope for this post and follows the standard LeRobot workflow. From Step 3 onward, the agent picks up either the original or a fine-tuned checkpoint interchangeably. For full SO-101 hardware setup, calibration, and cameras, see the hardware guide . 
+Step 3 - Run a policy in simulation 
+With the dataset on the Hub, the next step is to run a policy. A Hub repo id is a policy: Policy("<owner>/<repo>") loads a LeRobot checkpoint in-process with LeRobot's own loader. You hand it to the robot's tool by name, and the agent runs it the same way it would run any other policy: 
+from strands import Agent from strands_robots import Policy
 
-robot = Robot( "so100" ) # mode="sim" by default agent = Agent(tools=[robot, gr00t_inference])
+act = Policy( "robotfuel/act_so101_t16b" , device= "cpu" , norm={ "*" : "degrees" , "gripper" : "range_0_100" })
+agent = Agent(tools=[arm.tool(policies={ "wave" : wave, "act" : act}), arm.sim.tool])
 
-agent( "Start GR00T inference on port 5555 with the cube-picking checkpoint " "from my_user/cube-picker. Then ask the robot to pick up the red cube." ) Under the hood, the agent runs gr00t_inference(action="lifecycle", lifecycle="full", ...) to pull the GR00T container image , download the checkpoint from the Hub, and start the inference service. It then runs a run_policy action on the simulated robot with policy_provider="groot" , passing the GR00T service's host and port in the policy_config dict (the container is reachable on port 5555). The simulation steps with the policy's action chunks, and a render of the result is available via Simulation.render . 
- 
- Figure 3. With a trained policy (a GR00T or MolmoAct2 checkpoint), the agent drives the SO-100 to grasp the red cube in simulation, the behavior the Mock policy stands in for. 
- For developers who prefer in-process inference (no container, no ZeroMQ (ZMQ)), swap gr00t_inference for a LerobotLocalPolicy instance loaded from a Hub repository. The provider routes any model ID under the lerobot/ organization to the in-process path: 
- from strands_robots.policies import create_policy
-policy = create_policy( "lerobot/act_aloha_sim_transfer_cube_human" ) LerobotLocalPolicy supports ACT , Diffusion Policy , SmolVLA , π0 , and π0.5 , anything LeRobot's own policy registry can resolve from a config.json . Real-Time Chunking turns on automatically for flow-matching policies that ship an rtc_config (π0, SmolVLA). 
- NVIDIA's recently released Cosmos 3 is also available as a policy provider behind the same interface, so the agent code stays the same whichever provider you point it at. 
- Note: LerobotLocalPolicy loads Hugging Face models with trust_remote_code=True. Set STRANDS_TRUST_REMOTE_CODE=1 to opt in, and only load checkpoints from organizations you trust. 
- Step 4 - Deploy the policy to physical hardware 
- This is the same code as Step 3, with one keyword argument changed. The Robot factory returns a hardware-backed robot driven by LeRobot's make_robot_from_config : 
- robot = Robot( "so100" ,
- mode= "real" ,
- port= "/dev/ttyACM0" ,
- data_config= "so100_dualcam" ,
- cameras={ "front" : { "type" : "opencv" , "index_or_path" : "/dev/video0" , "fps" : 30 }, "wrist" : { "type" : "opencv" , "index_or_path" : "/dev/video2" , "fps" : 30 },
- },
+agent( "Run the act policy for 3 seconds with the instruction 'pick up the red cube', " "then tell me in one sentence what the run reported." ) Under the hood, the agent calls the robot tool's run action with policy="act" . The robot steps the simulation with the policy's action chunks, and every action passes the same safety chain as a command from the agent. norm= states the units the checkpoint was trained in, and the library checks it against the checkpoint's saved statistics before the first step, naming the joint and the fix if they disagree. The chain applies to the policy too: in one of our runs it stopped the checkpoint after 1.3 seconds, when it asked for the gripper 0.0002 rad past its range, and the robot refused the step instead of clipping it. To run inference on a separate GPU machine instead, serve the checkpoint with LeRobot's lerobot-policy-server and point the robot at it with Policy("zenoh://gpu-box:7447/<deployment>") . 
+
+Figure 3. The Hub ACT checkpoint driving the simulated SO-101. It was trained on a real SO-101 with a wrist camera, so here it moves the arm; a checkpoint trained on your own demonstrations swaps in by changing the string. 
+A different checkpoint is a different string. Policy runs ACT, Diffusion, SmolVLA , π0 , π0.5 , GR00T and MolmoAct2 checkpoints, anything LeRobot's own policy registry can load. The policy guide lists the families and the options. 
+Note: Loading a checkpoint runs code its publisher chose. A Policy your own code builds loads directly; a Hub checkpoint the agent asks for by name loads only if the operator lists it in STRANDS_POLICY_REPOS (for example STRANDS_POLICY_REPOS=lerobot/smolvla_base,my_user/* ). Only load checkpoints from organizations you trust. 
+Step 4 - Deploy the policy to physical hardware 
+This is the same code as Step 3, with one keyword argument changed. port= gives the same Robot class a Feetech driver for the physical arm, with LeRobot's calibration file: 
+arm = Robot( "so101" ,
+port= "/dev/ttyACM0" , id = "my_follower" , # the LeRobot calibration file to load cameras={ "wrist" : { "index" : 0 , "width" : 640 , "height" : 480 , "fps" : 30 }},
+operator= lambda request: input ( f" {request} ? [y/N] " ) == "y" ,
 )
-agent = Agent(tools=[robot, gr00t_inference])
+agent = Agent(tools=[arm.tool(policies={ "act" : act})])
 
-agent( "Start GR00T inference on port 5555 with the cube-picking checkpoint " "from my_user/cube-picker. Then ask the robot to pick up the red cube." ) The same agent prompt now runs against a physical arm. The hardware path uses LeRobot's robot abstraction for joint commands and camera reads, and the GR00T container reachable on port 5555 generates the action chunks. 
- Before this runs against your SO-101, calibration for both follower and leader has to be in place. Run LeRobot's calibration command ( lerobot-calibrate ) once per device; the files land under ~/.cache/huggingface/lerobot/calibration/ and any Strands code path that touches the hardware reads them from there. If a calibration is missing, the agent surfaces the error from the LeRobot driver layer. 
- Step 5 - Coordinate multiple robots with the mesh 
- Up to now we've driven one robot at a time. The mesh is how Strands Robots handles more than one. Picture a leader arm on your desk teleoperating a follower arm in another room, or five SO-101s running the same warehouse task in parallel, or a humanoid coordinating with a mobile base. All of those are mesh patterns. The mesh is built on Zenoh, an open source peer-to-peer protocol, and you don't manage IP addresses, write discovery code, or pick a broker; new robots show up on the mesh the moment they come up, and the agent can talk to all of them at once. 
- Every Robot() and every Simulation() joins a Zenoh peer mesh automatically. The robot_mesh tool gives the agent a vocabulary for fleet operations such as discovery, structured commands, broadcasts, and emergency stop: 
- agent = Agent(tools=[robot_mesh])
+agent( "Run the act policy for 10 seconds with the instruction 'pick up the red cube'." ) The same agent prompt now runs against a physical arm. The camera names are the image keys the policy sees, and on a real arm nothing moves without the operator: operator= is asked once for every move a tool requests, and once for a policy run's plan. The same checkpoint, loaded in-process, generates the action chunks. 
+Before this runs against your SO-101, calibration for both follower and leader has to be in place. Run LeRobot's calibration command ( lerobot-calibrate ) once per device; the files land under ~/.cache/huggingface/lerobot/calibration/ and Robot(..., id=...) reads them from there. If a calibration is missing, the robot says which file it looked for. 
+Step 5 - Coordinate multiple robots with the mesh 
+Up to now we've driven one robot at a time. The mesh is how Strands Robots handles more than one. Picture five SO-101s running the same warehouse task in parallel, a humanoid coordinating with a mobile base, or an arm in another room that an agent on your laptop drives. All of those are mesh patterns. The mesh is built on Zenoh, an open source peer-to-peer protocol, and you don't manage IP addresses, write discovery code, or pick a broker; robots show up on the mesh the moment they're mounted, and the agent can talk to all of them at once. 
+A robot joins a mesh when you mount it, and the agent reaches every robot on the mesh through one tool, use_mesh : 
+from strands import Agent from strands_robots.mesh import Mesh
 
-agent( "List every robot and simulation on the mesh. " "Then send 'go to home pose' to each one in parallel." ) The agent calls robot_mesh(action="peers") to enumerate locals and discovered peers, then robot_mesh(action="broadcast", ...) to send the structured command to every peer with a timeout. Add the [mesh-iot] extra to route this traffic over AWS IoT Core for cross-network fleets. The robot_mesh tool's action reference in the project documentation covers the full vocabulary: subscribe, watch, inbox, and structured peer-to-peer commands. 
- By default, every physically-actuating mesh action pauses for a human approval interrupt before it runs: the fleet-wide broadcast and emergency_stop, plus the single-peer
+bench = Mesh( "zenoh://" , tenant= "lab" ) # where the robot runs bench.mount(arm, labels={ "role" : "arm" }) # the simulated arm from Steps 2-3; a real arm needs mesh certificates (see below) me = Mesh( "zenoh://" , tenant= "lab" ) # where the agent runs, on any machine on the LAN agent = Agent(tools=[me.tool])
+agent( "List every arm on the mesh, then send each one to its home pose (every joint at 0 rad) over one second." ) The agent lists the devices on the mesh, reads each one's manifest, and invokes the same actions the robot's own tool has: observe , act , run , stop and estop . Use Mesh("iot://us-west-2") with the iot extra to route the same calls over AWS IoT Core for cross-network fleets; the agent code doesn't change. 
+Safety goes with the robot, not the transport. An agent can always press e-stop, on one robot or with a broadcast to all of them, but it can never resume one: only a named operator can, with resume(approved_by=...) . A plain zenoh:// mesh is one any machine on the network can join, so a real robot on it is observe-only until you give the lab certificates ( python -m strands_robots.mesh ca and cert ); simulated robots take commands on it freely. 
+The transport scales without touching agent code. On the LAN, Zenoh peers find each other with no broker. Across subnets, run a zenohd router with its own certificate, and for cloud fleets the iot:// mesh carries the same calls over AWS IoT Core with an X.509 certificate per robot. 
+Try it using the sample application 
+The full sample is on GitHub at strands-labs/robots in the notebooks/ folder. Notebook 11 packages all five steps, with the same code as a script in notebooks/scripts/11_hub_to_hardware.py . It runs in simulation with a placeholder motion and a small ACT checkpoint from the Hub. No GPU, no Docker, no Hugging Face credentials needed. 
+uv pip install "strands-robots[mujoco,lerobot,mesh,tools]>=0.6,<0.7" jupyter
+git clone https://github.com/strands-labs/robots.git cd robots
+
+jupyter notebook notebooks/11_hub_to_hardware.ipynb The agent steps use Amazon Bedrock with your AWS credentials; set STRANDS_MODEL_ID to the model you want. The recorded dataset lands in a temporary folder the notebook prints. To push it to the Hugging Face Hub instead of keeping it local, set HF_USER=<your-user> after hf auth login with write scope. 
+Security Considerations 
+The code snippets shown in this setup represent a “hello world” example of setting up Strands Robots with HuggingFace. For more serious, production-ready use cases there are some important considerations users should be aware of: 
+Prompt Injection 
+Supplying untrusted data into agents can lead to prompt injection, where untrustworthy context is treated as LLM instructions. Given the actuation of these robots in physical space, this is an important risk to track. To mitigate this behavior, developers should be careful to feed the robots only data that comes from a trusted source. If not all input data can be trusted, developers should restrict the tools available to the agent to prevent the robots from making safety-critical actions. 
+Robot Mesh Auth Behavior 
+A plain zenoh:// mesh, as in the snippets in this post, has no access control: any device on the same network can join it, and the peer id in a request is only a claim. That is why a real robot on it answers only describe , observe , stop and estop . For untrusted networks or production environments, give each machine a lab certificate ( python -m strands_robots.mesh ca , then cert ), so the mesh runs over mutual TLS and only machines with a certificate can reach a robot. On AWS IoT Core, give each robot its own X.509 certificate and an IoT policy limited to its own topics. 
+Operator approval for physical actions 
+On a real robot, operator= is the gate: one function answers every move a tool, the dashboard or the mesh asks for, and every policy run's plan, once, before anything moves. The agent's approval never comes from its own tool arguments, so a prompt-injection attempt that slips an approval into a command cannot bypass it. An agent can always press e-stop but can never release one, calibrate, record, push, or choose a policy address on the network, and it loads a Hub checkpoint by name only if the operator lists it in STRANDS_POLICY_REPOS . 
+Clean up 
+The preceding workflow opens serial ports on hardware and writes a local dataset cache. To return your environment to a clean state: 
+Release the serial ports: if you ran the hardware path, call arm.close() (it holds the arm with torque on, so a loaded arm doesn't drop), then disconnect the SO-101 follower and leader. 
+Optionally remove the local datasets: the recorded dataset lives in the folder you passed to record= , and Hub downloads under ~/.cache/huggingface/ . Datasets you pushed to the Hub are unaffected. 
+How this fits together 
+The integration's central design choice is that Strands Robots doesn't reimplement what LeRobot already provides. Calibration, the dataset format, and the policies stay upstream. Strands adds the agent tools, the safety chain and the mesh that make them composable from natural language. 
+Two consequences follow. For users, every dataset on the Hub is an asset an agent can extend, fine-tune from, and deploy against with no conversion step. For developers, simulation data and hardware data share a single file format, so training scripts written for one consume the other unchanged. The line between sim and real becomes a deployment detail, not an architectural divide. 
+Where to go from here 
+
+Figure 4. The Strands Robots catalog spans arms, humanoids, mobile bases, and hands, all in the same MuJoCo simulation and behind the same Robot class. The SO-101 in this post is one of its 76 robot presets. 
+The full Strands Robots documentation covers the robot catalog , simulation, policies, recording, and the mesh in depth. For larger workloads, Strands Robots also runs GPU simulation: MuJoCo-Warp with Simulation("mujoco", physics="newton") and Isaac Sim with Simulation("isaac") . Both sit behind the same Robot class shown in this post, so the agent code stays the same as you scale up. 
+Contributions are welcome under Apache 2.0. If you build something with this workflow, open an issue with what worked and what didn't. The SDK improves fastest when developer feedback lands directly on the surface that needs it. 
+Resources 
+Strands Robots (SDK, agent tools, Robot , Simulation , Policy ): github.com/strands-labs/robots , Apache 2.0 
+Strands Robots docs (full documentation): strands-labs.github.io/robots 
+The example: notebooks/11_hub_to_hardware.ipynb and the script 
+How to Build Physical AI Agents: Natural Language for Real-World Robotics : Live Stream and Blog 
+Diving Deep on Physical AI | S1E4 | Automate with NVIDIA NeMo Agent Toolkit and Bedrock AgentCore : Live Stream 
+LeRobot : github.com/huggingface/lerobot - datasets, policies, hardware drivers 
+Strands Agents SDK : github.com/strands-agents/harness-sdk 
+SmolVLA : SmolVLA 
+Pi0 : Pi0 
+NVIDIA Isaac-GR00T N1.7 : GR00T N1.7 
+The ACT checkpoint used in Step 3 : robotfuel/act_so101_t16b 
+Authors 
+Cagatay Cali is a Research Engineer at AWS focused on Agentic AI and robotics. He designs interfaces that connect AI agents to physical robots, enabling developers to control robotic systems through natural language and making agents and robotics development accessible to builders at any skill level. 
+Sundar Raghavan is a Sr Solutions Architect at AWS on the Agentic AI Foundations team. He leads the developer experience for Amazon Bedrock AgentCore, owning the SDK and CLI, and drives the framework and ecosystem integrations strategy. He focuses on how developers build, deploy, and scale production AI agents on AWS. He is currently extending that focus into physical AI, collaborating on Strands Robots to bring the same agent developer experience to robotics. 
+
+Models mentioned in this article 4 
+
+More from this author 
+
+Your Experts Have Partners. There's HOPE for Keeping Them Together 
+
+7 
+November 9, 2026 
+
+Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium. 
+
+13 
+October 21, 2026 
+
+Community 
+
+atsyplikhin 
+Jun 17 
+
+Fantastic to see! The single-kwarg flip from MuJoCo sim to mode="real" (same agent code, same LeRobotDataset format end to end) is exactly the friction-removal that gets robotics agents into real labs. Work like this lifts all the ships: the easier and more open we make agent-to-hardware control, the faster the whole industry moves. The Device Connect team at Arm is excited to collaborate! 
+
+sondhiArm 
+Jun 18 
+
+Very cool! 
+
+Upload images, audio, and videos by dragging in the text input, pasting, or clicking here . 
+Tap or paste here to upload images 
+
+· Sign up or log in to comment 
+
+Upvote 18 
+
+Models mentioned in this article 4

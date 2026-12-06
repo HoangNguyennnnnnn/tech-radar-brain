@@ -1,11 +1,13 @@
 ---
-type: rss-capture
-created: 2026-08-13
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-08-13
+published: Thu, 13 Aug 2026 17:16:04 GMT
 source: https://huggingface.co/blog/amazon/strands-lerobot-streaming-data-loop
-published: "Thu, 13 Aug 2026 17:16:04 GMT"
+status: draft
+tags:
+- type/rss-capture
+- radar
+type: rss-capture
 ---
 
 # Record, train, and deploy from one place with Strands Agents, LeRobot, and Hugging Face Storage Buckets
@@ -13,130 +15,207 @@ published: "Thu, 13 Aug 2026 17:16:04 GMT"
 > Nguồn: https://huggingface.co/blog/amazon/strands-lerobot-streaming-data-loop · 📅 Thu, 13 Aug 2026 17:16:04 GMT
 
 Back to Articles 
- Record, train, and deploy from one place with Strands Agents, LeRobot, and Hugging Face Storage Buckets 
- Enterprise Article Published
- August 13, 2026 
- 
- 
- Upvote 6 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- Sundar Raghavan rsundaraws 
- 
- 
- 
- amazon 
- 
- 
- Steven Palma imstevenpmwork 
- 
- 
- 
- amazon 
- 
- 
- Cagatay Cali cagataydev 
- 
- 
- 
- amazon 
- 
- 
- AWS Arron awsarron 
- 
- 
- 
- amazon 
- 
- 
- Yin Song yinsong1986 
- 
- 
- 
- amazon 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- A walkthrough of the streaming data loop in Strands Robots, one agent loop that records robot demonstrations, trains on them by reading straight from the Hub, and deploys the policy back to hardware, with the dataset in the same on-disk LeRobot format the whole way through. 
- You have an agent that can already record a demonstration and push it to the Hugging Face Hub . Now you want to run that loop continuously: collect episodes through the day, train a policy on the growing dataset, deploy it, and pull the next batch back to improve it. Run that loop once and every piece works. Run it every day and you start paying for the same byte transfers over and over. The recordings you upload keep growing, each training run copies the whole dataset to the GPUs before it starts, and every new checkpoint ships out while the next batch of recordings comes back. 
- The first post in this series introduced Strands Robots , an open source SDK from AWS ( Apache 2.0 ) that exposes robot abstractions, simulation, and the LeRobot stack as AgentTools you compose into a single Strands agent. It covered the Robot() factory, recording a demonstration in simulation, running a policy, and deploying the same agent code to a physical SO-101. That factory resolves a name against a registry of arms, humanoids, mobile bases, and hands, so the SO-100 used throughout this post is one of many supported embodiments. The robot catalog lists every robot the factory knows about. LeRobot's dataset format is already used by over 90,000 datasets and models on the Hub from more than 8,000 publishers ( LeRobot Project Pulse ). A Strands Robots recording is one more of them, so anything built to read LeRobot data can read it without conversion. If you are new to Strands Robots, start there; this post assumes that setup. 
- That post followed the agent loop in one direction, from a Hub dataset to a physical robot. This one follows the data the other way, from the first recorded frame back to the deployed policy, over Hugging Face Storage Buckets - a mutable, non-versioned, Xet -backed object-storage repository type announced in March 2026 . A bucket sits beside your dataset repositories in the same hf:// namespace and uses the hf CLI you already have, so it becomes the working layer that holds your data between the day you record it and the day you train on it. 
- Someone has to decide which episodes to keep, when the scene has drifted far enough to re-record, whether today's batch is enough to train on, and which checkpoint replaces the one on the arm. Each of those decisions comes up dozens of times over a collection campaign, and each one needs a look at what came back before the next command goes out. That is the work an agent is for. This post walks you through the data loop inside a single agent: record a demonstration into a Storage Bucket, store it so that each sync uploads only the bytes that changed, train by streaming the dataset straight from the Hub instead of downloading it, and deploy the checkpoint back to hardware with one keyword argument change. The runnable companion to this post lives at examples/notebooks/05_streaming_data_loop.ipynb . 
- What you'll build 
- Where the first post recorded a dataset and pushed it to the Hub, the agent you build here records a LeRobotDataset from a natural-language prompt, syncs it into a Storage Bucket, and streams that same dataset back frame by frame, decoding camera video on the fly, with no local copy. You read it back in the same process that wrote it: the same Strands Robots Robot() that recorded the dataset streams it. Your trained checkpoint then deploys to that same Robot() with one keyword argument change, and the demonstrations it records on hardware return to the same bucket. 
- Figure 1. The four stages share one backend. Robot("so100") records a LeRobotDataset through the shared DatasetRecorder ; sync_dataset_to_bucket(...) syncs it into a Storage Bucket; stream_dataset(...) reads it back over the Hub with no full download; and the trained checkpoint deploys to the same Robot with mode="real" . The on-disk format stays exactly as LeRobot wrote it. 
- Because one Robot() both records a dataset and reads it back, collecting data and training on it are two methods on one object over one backend. The agent decides to run an episode and invokes one tool; the rollout then proceeds at the robot's control frequency until the episode ends, with the trained policy producing every action. The whole loop, in a handful of lines: 
- from strands import Agent from strands_robots import Robot
+Record, train, and deploy from one place with Strands Agents, LeRobot, and Hugging Face Storage Buckets 
+Enterprise Article Published
+August 13, 2026 
 
-sim = Robot( "so100" ) # mode="sim" (default - safe, no hardware) agent = Agent(tools=[sim]) # Record a demonstration and sync it to a bucket. agent( "Record a pick-the-cube demo and sync it to my-org/robot-fave." ) # Stream it back from the bucket to train, without downloading it first. for batch in sim.stream_dataset( "my-org/robot-fave/cube_pick" , repo_type= "bucket" ).dataloader(batch_size= 64 ):
- ... What follows is what's actually happening inside that loop, step by step. 
- Prerequisites 
- Minimal (default simulation path) 
- Python 3.12+, on Linux or macOS (Apple Silicon supported for the MuJoCo backend). 
- A Strands-compatible model provider for the agent's reasoning. Amazon Bedrock with AWS credentials, the Anthropic API , OpenAI, or Ollama running locally. 
- Strands Robots with the dataset extras: uv pip install -U "strands-robots[sim-mujoco,lerobot]>=0.5.1" . The lerobot extra pulls in LeRobot (>=0.6.1), datasets , av , and torchcodec , so recording and video decode both work without further setup. Refer to installation guide . 
- That's it. Every stage in this post runs on a laptop with these three. What runs is the loop, not a working policy: the default path uses a mock policy, which records a valid dataset but not a useful one. 
- Advanced (buckets, hardware, real policies) 
- A Hugging Face account and a token with write permission, plus the hf CLI for creating buckets and syncing datasets: pip install -U "huggingface-hub>=1.6.0,<2.0.0" , then hf auth login . 
- For the hardware path: an SO-101 follower and leader pair, or any other LeRobot-supported robot, with calibration files under ~/.cache/huggingface/lerobot/calibration/ . 
- For local vision-language-action (VLA) inference: an NVIDIA GPU. For training at scale, a GPU cluster reading from the Hub. 
- To run the training step: uv pip install "lerobot[training]" . Recording and streaming do not need it. If you skip it, trainer.train() returns an error result rather than a checkpoint. The troubleshooting guide names that error and the install that fixes it. 
- Step 1 - Record a demonstration into a bucket 
- You record new episodes through the day, each a continuous run of camera frames and joint state-action telemetry. LeRobot writes that as a small set of large files that grow as you record. Push them into a versioned dataset repository and every append becomes a commit, and every revision is retained. Collection wants the reverse: somewhere to write bytes and overwrite them in place. That is a Storage Bucket , which lives inside your Hugging Face workspace and uses the permissions you already have. There are no identity and access management (IAM) roles to configure, no cross-origin resource sharing (CORS) rules, and no upload service to maintain. 
- Your agent records a LeRobotDataset in the same format LeRobot writes on hardware. Record the episode, then sync the finished dataset into a bucket. The prompt asks for the mock policy, a stand-in that produces joint actions without a trained model, so you can run the whole loop before you have a checkpoint to run: 
- from strands import Agent from strands_robots import Robot, sync_dataset_to_bucket
+Upvote 36 
 
-sim = Robot( "so100" ) # mode="sim" by default agent = Agent(tools=[sim]) # One prompt drives scene setup, cameras, policy, and recording. agent( "Create a world with the so100 robot, add a red cube and a front camera, " "start recording (repo_id='local/cube_pick', root='/tmp/cube_pick', fps=30, " "overwrite=True, task='pick up the red cube'), run the mock policy for " "60 steps, then stop recording." ) # Sync the finished on-disk dataset into the bucket (no live recording session needed). sync_dataset_to_bucket( "/tmp/cube_pick" , "my-org/robot-fave" ) # -> {"status": "success", "bucket_uri": "hf://buckets/my-org/robot-fave/cube_pick"} The sync writes to hf://buckets/{bucket}/{run_id} , where run_id defaults to the dataset directory name. The streaming read in Step 3 names the run too: the first two segments of the id are the bucket, and everything after them is the path inside it. 
- sync_dataset_to_bucket(root, bucket, run_id=...) validates the dataset and syncs it through the hf CLI, decoupled from the recording lifecycle. The same capability is on DatasetRecorder.sync_to_bucket(bucket, run_id=...) if you drive an open recorder directly, and stop_recording(bucket=...) syncs at the moment you stop an active recording. The bucket is the working layer you write to through the day; for the versioned, published artifact you still call push_to_hub() . Both hold the same format. 
- The episode is structurally complete, but the actions are placeholders, so it is not training data you would want. Swap in a real policy with create_policy("<hf_repo>") for actual grasping; the prompt, the format, and the bucket sync stay identical. 
- Recording on hardware 
- To record on a physical SO-101, LeRobot's record CLI handles the leader-follower bring-up: 
- lerobot-record \
- --robot.type=so101_follower --robot.id=my_follower \
- --teleop.type=so101_leader --teleop.id=my_leader \
- --dataset.repo_id=my_user/cube_picking \
- --dataset.single_task='Pick up the red cube' The dataset lands on disk in the same format as the simulation recording, so the same sync call takes it to a bucket: sync_dataset_to_bucket("./recordings", "my-org/robot-fave", run_id="run-021") (or the hf sync ./recordings hf://buckets/my-org/robot-fave/run-021 CLI it wraps). Collection runs append into one place, and your published repositories only get the versions you choose to publish. 
- Step 2 - Store with byte-level deduplication 
- Now that a dataset is in the bucket, the question is what the next sync costs you. Point two fixed cameras at an arm clearing the same table for eight hours and most of what you record is pixels you already have: the same lighting, the same chassis, the same background, across thousands of episodes. On a versioned repository it gets worse, because changing one frame in a multi-gigabyte video shard re-uploads the whole file. 
- Buckets are backed by Xet , which deduplicates your uploads at the byte level using content-defined chunking. Chunk boundaries follow the content, so inserting a few bytes changes only the chunk it lands in instead of shifting every boundary after it. In Hugging Face's own measurements ( HF Storage ), content-defined chunking reduces data transferred per upload by about four times across the Hub, and on Enterprise plans billing is on the deduplicated footprint. Their bucket benchmarks show what that looks like on a single file. Starting from a 500 MB upload, changing 1% of the bytes and re-uploading moved 5.5 MB, changing 5% moved 27.5 MB, and changing 10% moved 55 MB. Without chunk-level deduplication, overwriting an object means sending all of its bytes again, whether or not they changed. 
- How much that saves you depends on the file layout, and the Strands Robots recorder uses LeRobot's. Episodes go into Parquet shards ( data/chunk-000/file-000.parquet ) and per-camera MP4 shards ( videos/observation.images.front/chunk-000/file-000.mp4 ), rolling to a new file only when the current one fills, at LeRobot's defaults of 100 MB for data Parquet and 200 MB for video MP4. So a sync after a day of recording uploads the new trailing shards plus the one partially-filled shard that grew, rather than the whole dataset. Sync the same bucket again tomorrow and Xet handles the deduplication. 
- 
- Figure 2. A sync uploads only what changed. The first sync of a fresh dataset uploads every chunk; after recording more episodes, Xet's content-defined chunking means the next sync uploads only the new chunks and skips the ones already stored. 
- Step 3 - Train by streaming from the Hub 
- To train, you point GPUs at your dataset. Download it first and those GPUs sit idle until hundreds of gigabytes finish copying. Streaming straight from the Hub works here because of the shard layout from Step 2: a batch becomes a few byte-range reads over large shards rather than thousands of small fetches. LeRobot's StreamingLeRobotDataset turns that into a drop-in torch iterable, and Strands Robots exposes it through stream_dataset() : 
- Figure 3. Stream, don't download. The download path copies the whole dataset to local disk first, so the GPU waits; stream_dataset() reads batches straight from the bucket with nothing on local disk, so the GPU trains from the first batch. 
- reader = sim.stream_dataset( "my-org/robot-fave/cube_pick" , repo_type= "bucket" ,
- shuffle= False , max_num_shards= 1 , buffer_size= 1 , # one episode, in capture order ) print (reader.num_episodes, reader.num_frames, reader.fps) for frame in reader:
- frame[ "observation.images.front" ] # (3, H, W) tensor, decoded on the fly from the MP4 shard frame[ "observation.state" ] # joint vector, from the Parquet shard frame[ "action" ] break Nothing lands on local disk except the small meta/ folder of schema, statistics, and episode index. Camera frames are decoded from the remote MP4 shards as you iterate; state and action come from the Parquet shards. That loop reads one frame at a time, which suits inspecting an episode. To train, pass the reader to a DataLoader and iterate batches instead. The streaming dataset shuffles internally through a bounded reservoir buffer, so video decoding parallelizes across worker processes, and the training step itself is the ordinary PyTorch one: 
- # policy here is a LeRobot policy you constructed, such as ACTPolicy. for batch in reader.dataloader(batch_size= 64 , num_workers= 4 ):
- loss, _ = policy(batch) # lerobot ACTPolicy.forward returns (loss, loss_dict) loss.backward() If you would rather not write the loop at all, LeRobot's own trainer reads through the same engine, so the dataset your agent collected trains without a line of new code. It takes a bucket through the same keyword argument the in-process reader uses: 
- lerobot-train --policy.type=act \
- --dataset.repo_id=my-org/robot-
+Sundar Raghavan rsundaraws 
+
+amazon 
+
+Steven Palma imstevenpmwork 
+
+amazon 
+
+Cagatay Cali cagataydev 
+
+amazon 
+
+Arron Bailiss arronbailiss 
+
+amazon 
+
+Yin Song yinsong1986 
+
+amazon 
+
+A walkthrough of the streaming data loop in Strands Robots, one loop that records robot demonstrations, trains on them by reading straight from the Hub, and deploys the policy back to hardware, with the dataset in the same on-disk LeRobot format the whole way through. 
+Updated for Strands Robots 0.6 and LeRobot 0.7. 
+You have an agent that can already drive a robot while your code records a demonstration and pushes it to the Hugging Face Hub . Now you want to run that loop continuously: collect episodes through the day, train a policy on the growing dataset, deploy it, and pull the next batch back to improve it. Run that loop once and every piece works. Run it every day and you start paying for the same byte transfers over and over. The recordings you upload keep growing, each training run copies the whole dataset to the GPUs before it starts, and every new checkpoint ships out while the next batch of recordings comes back. 
+The first post in this series introduced Strands Robots , an open source SDK from AWS ( Apache 2.0 ) that exposes robot abstractions, simulation, and the LeRobot stack as AgentTools you compose into a single Strands agent. That post followed the agent loop in one direction, from a Hub dataset to a physical robot. This one follows the data the other way, from the first recorded frame back to the deployed policy, over Hugging Face Storage Buckets - a mutable, non-versioned, Xet -backed object-storage repository type announced in March 2026 . A bucket sits beside your dataset repositories in the same hf:// namespace and uses the hf CLI you already have, so it becomes the working layer that holds your data between the day you record it and the day you train on it. 
+Someone has to decide which episodes to keep, when the scene has drifted far enough to re-record, whether today's batch is enough to train on, and which checkpoint replaces the one on the arm. Each of those decisions comes up dozens of times over a collection campaign, and each one needs a look at what came back before the next command goes out. That is the work an agent is for: it drives the robot and reads the results, while the recording itself stays one line of your code. This post walks you through the data loop: record a demonstration into a Storage Bucket, store it so that each sync uploads only the bytes that changed, train by streaming the dataset straight from the Hub instead of downloading it, and deploy the checkpoint back to hardware with one keyword argument change. The runnable companion to this post lives at notebooks/12_streaming_data_loop.ipynb . 
+What you'll build 
+Where the first post recorded a dataset and pushed it to the Hub, the loop you build here records a LeRobotDataset with one run(record=...) call, syncs it into a Storage Bucket, and streams that same dataset back frame by frame, decoding camera video on the fly, with no local copy. You read it back with LeRobot's own streaming reader, so the dataset Robot() recorded is exactly the one LeRobot trains on. Your trained checkpoint then deploys to that same Robot() with one keyword argument change, and the demonstrations it records on hardware return to the same bucket. 
+Figure 1. The four stages share one backend. Robot("so101") records a LeRobotDataset with run(record=...) ; hf sync syncs it into a Storage Bucket; lerobot-train reads it back over the Hub through LeRobot's StreamingLeRobotDataset with no full download; and the trained checkpoint deploys to the same Robot with a port= . The on-disk format stays exactly as LeRobot wrote it. 
+When the agent runs an episode, it invokes one tool, and the rollout then proceeds at the robot's control frequency until the episode ends, with the policy producing every action. Stripped down to the code, the whole loop is a handful of lines: 
+import math from huggingface_hub import HfApi from lerobot.datasets.streaming_dataset import StreamingLeRobotDataset from strands_robots import Robot
+
+arm = Robot( "so101" ) # an SO-101 in a MuJoCo world (default - safe, no hardware) arm.sim.camera( "front" , position=( 0.5 , - 0.6 , 0.42 ), target=(- 0.08 , - 0.05 , 0.08 ), size=( 320 , 240 ), attach=arm) def wave ( obs ): # a placeholder policy: joint targets from time return { "shoulder_pan" : 0.6 * math.sin( 3.0 * obs.t), "elbow_flex" : 0.5 + 0.3 * math.sin( 2.0 * obs.t)} # Record a demonstration. arm.run(wave, hz= 30 , seconds= 4 , record= "/tmp/cube_pick" , instruction= "pick up the red cube" ) # Sync it to a bucket. HfApi().sync_bucket( "/tmp/cube_pick" , "hf://buckets/my-org/robot-fave/cube_pick" ) # Stream it back from the bucket to train, without downloading it first. for frame in StreamingLeRobotDataset( "my-org/robot-fave/cube_pick" , repo_type= "bucket" ):
+... What follows is what's actually happening inside that loop, step by step. 
+Prerequisites 
+Minimal (default simulation path) 
+Python 3.12, on Linux or macOS (Apple Silicon supported for the MuJoCo backend). 
+A Strands-compatible model provider for the agent's reasoning. Amazon Bedrock with AWS credentials, the Anthropic API , OpenAI, or Ollama running locally. 
+Strands Robots with the dataset extras: uv pip install -U "strands-robots[mujoco,lerobot,tools]>=0.6,<0.7" . The lerobot extra pulls in LeRobot 0.7 with its dataset support, so recording and video decode both work without further setup. Refer to installation guide . 
+That's it. Every stage in this post runs on a laptop with these three, plus the bucket and training items under Advanced. What runs is the loop, not a working policy: the default path uses a placeholder wave function, which records a valid dataset but not a useful one. 
+Advanced (buckets, hardware, real policies) 
+A Hugging Face account and a token with write permission, for creating buckets and syncing datasets with the hf CLI, which LeRobot 0.7 already installs. Sign in with hf auth login . 
+For the hardware path: an SO-101 follower and leader pair, or any other LeRobot-supported robot, the feetech extra ( uv pip install "strands-robots[feetech]>=0.6,<0.7" ), and calibration files under ~/.cache/huggingface/lerobot/calibration/ . 
+For local vision-language-action (VLA) inference: an NVIDIA GPU. For training at scale, a GPU cluster reading from the Hub. 
+To run the training step: uv pip install "lerobot[training]>=0.7,<0.8" . Recording and streaming do not need it. If you skip it, lerobot-train stops on a missing accelerate import rather than writing a checkpoint. 
+Step 1 - Record a demonstration into a bucket 
+You record new episodes through the day, each a continuous run of camera frames and joint state-action telemetry. LeRobot writes that as a small set of large files that grow as you record. Push them into a versioned dataset repository and every append becomes a commit, and every revision is retained. Collection wants the reverse: somewhere to write bytes and overwrite them in place. That is a Storage Bucket , which lives inside your Hugging Face workspace and uses the permissions you already have. There are no identity and access management (IAM) roles to configure, no cross-origin resource sharing (CORS) rules, and no upload service to maintain. 
+Strands Robots records a LeRobotDataset in the same format LeRobot writes on hardware: pass record= to run() , and each run adds one episode. Record the episodes, then sync the finished dataset into a bucket. The wave function is a placeholder that produces joint targets without a trained model, so you can run the whole loop before you have a checkpoint to run: 
+import math from huggingface_hub import HfApi from strands_robots import Robot
+
+arm = Robot( "so101" ) # simulation by default arm.sim.add_object( "red_cube" , shape= "box" , size=[ 0.015 ] * 3 , position=[ 0.0 , - 0.2 , 0.015 ], color=[ 0.85 , 0.1 , 0.1 , 1 ])
+arm.sim.camera( "front" , position=( 0.5 , - 0.6 , 0.42 ), target=(- 0.08 , - 0.05 , 0.08 ), size=( 320 , 240 ), attach=arm) def wave ( obs ): return { "shoulder_pan" : 0.6 * math.sin( 3.0 * obs.t), "elbow_flex" : 0.5 + 0.3 * math.sin( 2.0 * obs.t)} for _ in range ( 2 ): # two episodes, 120 steps each arm.run(wave, hz= 30 , seconds= 4 , record= "/tmp/cube_pick" , instruction= "pick up the red cube" ) # Sync the finished on-disk dataset into the bucket (no live recording session needed). api = HfApi()
+api.create_bucket( "my-org/robot-fave" , private= True , exist_ok= True )
+api.sync_bucket( "/tmp/cube_pick" , "hf://buckets/my-org/robot-fave/cube_pick" ) The sync writes to hf://buckets/{bucket}/{run_id} , where run_id is the folder name that follows the bucket, cube_pick here. The streaming read in Step 3 names the run too: the first two segments of the id are the bucket, and everything after them is the path inside it. 
+Each sync uploads only the files that changed. Write to the bucket through the day, and publish a versioned copy to a dataset repository when you want one: record="hf://my_user/cube_picking", push=True does that at the end of a run. The placeholder episodes are not useful training data. Pass a trained Policy("<hf_repo>") to run() instead. 
+Recording on hardware 
+To record on a physical SO-101, LeRobot's record CLI handles the leader-follower bring-up: 
+lerobot-record \
+--robot.type=so101_follower --robot.id=my_follower \
+--teleop.type=so101_leader --teleop.id=my_leader \
+--dataset.repo_id=my_user/cube_picking \
+--dataset.single_task='Pick up the red cube' The dataset lands on disk in the same format as the simulation recording, so the same sync takes it to a bucket: hf sync ~/.cache/huggingface/lerobot/my_user/cube_picking hf://buckets/my-org/robot-fave/run-021 . Collection runs append into one place, and your published repositories only get the versions you choose to publish. 
+Step 2 - Store with byte-level deduplication 
+Now that a dataset is in the bucket, the question is what the next sync costs you. Point two fixed cameras at an arm clearing the same table for eight hours and most of what you record is pixels you already have: the same lighting, the same chassis, the same background, across thousands of episodes. On a versioned repository it gets worse, because changing one frame in a multi-gigabyte video shard re-uploads the whole file. 
+Buckets are backed by Xet , which deduplicates your uploads at the byte level using content-defined chunking. Chunk boundaries follow the content, so inserting a few bytes changes only the chunk it lands in instead of shifting every boundary after it. In Hugging Face's own measurements ( HF Storage ), content-defined chunking reduces data transferred per upload by about four times across the Hub, and on Enterprise plans billing is on the deduplicated footprint. Their bucket benchmarks show what that looks like on a single file. Starting from a 500 MB upload, changing 1% of the bytes and re-uploading moved 5.5 MB, changing 5% moved 27.5 MB, and changing 10% moved 55 MB. Without chunk-level deduplication, overwriting an object means sending all of its bytes again, whether or not they changed. 
+How much that saves you depends on the file layout, and the Strands Robots recorder uses LeRobot's. Episodes go into Parquet shards ( data/chunk-000/file-000.parquet ) and per-camera MP4 shards ( videos/observation.images.front/chunk-000/file-000.mp4 ), rolling to a new file when the current one fills, at LeRobot's defaults of 100 MB for data Parquet and 200 MB for video MP4. Each run(record=...) starts its own shards, and a lerobot-record session grows its open shard until it fills. Either way, a sync after a day of recording uploads the new trailing shards plus, at most, the one partially-filled shard that grew, rather than the whole dataset. Sync the same bucket again tomorrow and Xet handles the deduplication. 
+
+Figure 2. A sync uploads only what changed. The first sync of a fresh dataset uploads every chunk; after recording more episodes, Xet's content-defined chunking means the next sync uploads only the new chunks and skips the ones already stored. 
+Step 3 - Train by streaming from the Hub 
+To train, you point GPUs at your dataset. Download it first and those GPUs sit idle until hundreds of gigabytes finish copying. Streaming straight from the Hub works here because of the shard layout from Step 2: a batch becomes a few byte-range reads over large shards rather than thousands of small fetches. LeRobot's StreamingLeRobotDataset turns that into a drop-in torch iterable, and it opens a bucket with repo_type="bucket" : 
+Figure 3. Stream, don't download. The download path copies the whole dataset to local disk first, so the GPU waits; StreamingLeRobotDataset reads batches straight from the bucket with only metadata on local disk, so the GPU trains from the first batch. 
+from lerobot.datasets.streaming_dataset import StreamingLeRobotDataset
+
+reader = StreamingLeRobotDataset( "my-org/robot-fave/cube_pick" , repo_type= "bucket" ,
+shuffle= False , max_num_shards= 1 , buffer_size= 1 , # one episode, in capture order ) print (reader.num_episodes, reader.num_frames, reader.fps) # 2 240 30 for frame in reader:
+frame[ "observation.images.front" ] # (3, H, W) tensor, decoded on the fly from the MP4 shard frame[ "observation.state" ] # joint vector, from the Parquet shard frame[ "action" ] break Nothing lands on local disk except the small meta/ folder of schema, statistics, and episode index, plus a seek index for the video shards: a full streaming read of the 86 MB lerobot/svla_so101_pickplace dataset left under 1 MB on disk. Camera frames are decoded from the remote MP4 shards as you iterate; state and action come from the Parquet shards. That loop reads one frame at a time, which suits inspecting an episode. To train, pass the reader to a DataLoader and iterate batches instead. The streaming dataset shuffles internally through a bounded reservoir buffer, so video decoding parallelizes across worker processes: 
+import torch
+
+reader = StreamingLeRobotDataset( "my-org/robot-fave/cube_pick" , repo_type= "bucket" ) for batch in torch.utils.data.DataLoader(reader, batch_size= 64 , num_workers= 4 ):
+batch[ "observation.images.front" ] # (64, 3, H, W) batch[ "action" ] # (64, 6) On macOS, run that from a script with an if __name__ == "__main__": guard, because DataLoader workers start by re-importing the script. 
+If you would rather not write the loop at all, LeRobot's own trainer reads through the same engine, so the dataset you collected trains without a line of new code. It takes a bucket through the same keyword argument the in-process reader uses: 
+lerobot-train --policy.type=act --policy.push_to_hub=false \
+--dataset.repo_id=my-org/robot-fave/cube_pick \
+--dataset.repo_type=bucket \
+--dataset.streaming=true \
+--num_workers=4 \
+--output_dir=outputs/cube_pick_act Buckets are streaming-only, so --dataset.repo_type=bucket requires --dataset.streaming=true and the config rejects the combination otherwise. --policy.push_to_hub=false keeps the checkpoint local; name a --policy.repo_id to publish it instead. Reach for StreamingLeRobotDataset directly when you want the loop in your own process: validating an episode, replaying it in simulation, or feeding a custom evaluation loop. 
+The checkpoint lerobot-train writes loads straight back through the same entry point used to run any other policy, so the record-train-deploy loop closes in a few lines: 
+from strands_robots import Policy
+
+policy = Policy( "outputs/cube_pick_act/checkpoints/last/pretrained_model" , device= "cuda" )
+arm.run(policy, hz= 30 , seconds= 3 , instruction= "pick up the red cube" ) A 20-step CPU run of ACT over the two-episode dataset above, streamed from a private bucket, wrote a checkpoint that Policy() loaded and ran on the simulated arm. Twenty steps over placeholder episodes check that the loop connects; it does not train a policy that grasps. Training time scales with dataset size, batch size, and step count, and a useful ACT policy needs real demonstrations and a GPU. 
+Hugging Face's pre-warming caches bucket data at edge locations near the cloud and region where your jobs run, so your cluster reads locally and the dataloader stays ahead of the GPU. In Hugging Face's own bucket benchmarks , a warm content delivery network (CDN) read hit about 1,086 MB/s on a 10 GB payload against 780 MB/s cold, and roughly 1,124 MB/s warm at 100 GB, measured on an m5dn.24xlarge in us-east-1 . The full comparison against plain object storage, upload as well as download, is on that dashboard. Choosing where that data lives is a Storage Regions setting on Team and Enterprise plans, as of this writing US and EU, with Asia-Pacific and Gulf Cooperation Council (GCC) regions announced as coming; outside those plans repositories are stored in the US. 
+Step 4 - Deploy the policy and return data to the loop 
+In this step you take the checkpoint you just trained, run it on a physical robot, and record the next round of demonstrations with it. This is the same agent code from the first post . The keyword argument that changes is port= , which selects the physical arm; id= names its LeRobot calibration, cameras= names the image keys the policy was trained on, and operator= approves its moves. 
+from strands import Agent from strands_robots import Policy, Robot
+
+robot = Robot( "so101" , port= "/dev/ttyACM0" , id = "my_follower" ,
+cameras={ "front" : { "index" : 0 , "width" : 640 , "height" : 480 , "fps" : 30 }},
+operator= lambda request: input ( f" {request} ? [y/N] " ) == "y" )
+policy = Policy( "outputs/cube_pick_act/checkpoints/last/pretrained_model" , device= "cuda" )
+agent = Agent(tools=[robot.tool(policies={ "act" : policy})])
+agent( "Run the act policy for 10 seconds with the instruction 'pick up the red cube'." ) Nothing moves on the real arm until operator= approves it. The demonstrations it records with record= are in the same LeRobot format you started with, ready to sync back to the bucket for the next training run. 
+If your data already lives on Amazon Simple Storage Service (Amazon S3) , nothing in this post changes: a LeRobotDataset is a directory of Parquet and MP4 shards, and every step reads it wherever it sits. A bucket adds the Hub-native path, the sync and the streaming read, with no storage to provision first. 
+Run the loop again tomorrow and you record into the same bucket, sync only what changed, and stream it to the GPUs without waiting for a download. The data never leaves the LeRobot format. 
+Try it using the sample application 
+The full Strands Robots sample is on GitHub at strands-labs/robots in notebooks/12_streaming_data_loop.ipynb . It walks you through the full loop cell by cell: record, sync to a bucket, stream back, train, and load the checkpoint. Every cell runs in simulation on the placeholder policy, so no GPU and no Docker are needed, and without a bucket set it needs no Hugging Face credentials either. 
+git clone https://github.com/strands-labs/robots.git
+cd robots
+uv pip install -U "strands-robots[mujoco,lerobot,tools]>=0.6,<0.7" "lerobot[training]>=0.7,<0.8" jupyter
+jupyter notebook notebooks/12_streaming_data_loop.ipynb Run the cells top to bottom. To sync to a bucket, set HF_BUCKET=my-org/robot-fave before starting Jupyter (after hf auth login ); each run syncs under its own folder, nb12-<id> , and the notebook streams back from it. Without HF_BUCKET it trains from the local folder instead. To train on a GPU, raise --steps and drop --policy.device=cpu in the training cell. 
+Security Considerations 
+The snippets here are a "hello world" of the Strands Robots data loop. Five things change once you run it against real data. 
+Prompt injection. Supplying untrusted data to an agent can lead to prompt injection, where untrustworthy context is treated as LLM instructions. These agents actuate robots, so this is an important risk to track. Feed the agent only data from trusted sources. If not all input can be trusted, restrict the tools available to the agent so it cannot take safety-critical actions. In Strands Robots an agent cannot record, push, or calibrate, and on a real robot operator= answers every move and every policy run's plan before anything moves. 
+
+Training data is a trust boundary. Anything that can write into the collection bucket can also write episodes that a policy later trains on, and that policy drives a physical arm. Keep the credential that writes collection data separate from the one a training job reads with, sync each run under its own run_id so an episode can be traced to the run that produced it and removed on its own, and treat the versioned dataset repository as the reviewed artifact, because the bucket keeps no revisions to audit against. 
+
+Bucket credentials and scope. hf sync and StreamingLeRobotDataset use the token from hf auth login . Use a token scoped to the specific namespace you are writing to, prefer --private buckets for collection data, and keep the bucket distinct from the versioned dataset repository you publish and share. 
+
+Overwrite in place keeps no revisions. A bucket overwrites in place and retains no revisions, which is what makes it a working layer and also means a repeated run_id replaces the run already stored there. Sync each collection run to its own path, as in hf sync ./recordings hf://buckets/my-org/robot-fave/run-021 . For anything you need to be able to return to, push to a versioned dataset repository, where every revision is retained. 
+
+Only use trusted Hugging Face orgs. Loading a checkpoint runs code its publisher chose. A Policy your own code builds loads directly; a Hub checkpoint the agent asks for by name loads only if the operator lists it in STRANDS_POLICY_REPOS (for example STRANDS_POLICY_REPOS=lerobot/smolvla_base,my_user/* ). Only load checkpoints from organizations you trust. Model weights can contain arbitrary code (pickle-based checkpoints). Prefer safetensors-format checkpoints where available. 
+
+Clean up 
+The loop leaves a bucket, datasets under /tmp , and a checkpoint on disk. Bucket contents count toward your stored volume, so remove what you no longer need: 
+hf buckets rm my-org/robot-fave/cube_pick/ --recursive --dry-run # lists, removes nothing
+hf buckets rm my-org/robot-fave/cube_pick/ --recursive # --yes skips the prompt
+hf buckets delete my-org/robot-fave # takes everything in it
+rm -rf /tmp/cube_pick outputs/cube_pick_act Stop any training process still on a GPU instance, and stop the instance. If you ran the notebook, its last cell prints the command that removes its run. Anything you published to a dataset repository is versioned and is untouched. 
+Where to go from here 
+The Strands Robots documentation covers the robot catalog, simulation, policies, recording, and the mesh in depth. The recording guide documents run(record=...) and reading a dataset back with LeRobot. 
+If you collect from more than one robot, give each one its own run_id and they write into the same bucket in parallel. The multi-robot mesh fans one agent out across those robots, so the same loop becomes a fleet collecting through the day into shared storage. A streaming reader reads one run at a time, so point each training run at the run_id it should learn from. 
+If you want a larger policy than ACT, lerobot-train fine-tunes LeRobot's vision-language-action (VLA) policies, such as SmolVLA and pi0, on the dataset you just streamed, and the checkpoint loads as a Policy the same way. For heavier simulation to generate that data, the Newton ( newton ) and Isaac Sim ( isaac ) backends sit behind the same Robot() , so the agent code does not change as you scale up. 
+Bucket streaming reached LeRobot through contributions from both the Strands Robots and LeRobot teams, upstream in LeRobot itself, so the datasets your agent collects are readable by every tool in that ecosystem. That runs both ways: the reader in Step 3 opens any of the LeRobot datasets already published on the Hub, so you can replay and evaluate against existing demonstrations before you record any of your own. 
+Contributions are welcome under Apache 2.0. If you build something with this loop, open an issue with what worked and what didn't. 
+Resources 
+Strands Robots 
+SDK, AgentTools, and the Robot() class : github.com/strands-labs/robots , Apache 2.0 
+Documentation : strands-labs.github.io/robots 
+Recording guide : strands-labs.github.io/robots/recording 
+The notebook for this post : notebooks/12_streaming_data_loop.ipynb - run the full loop cell by cell 
+Strands Agents SDK : github.com/strands-agents/harness-sdk 
+LeRobot and the Hub 
+LeRobot : github.com/huggingface/lerobot - datasets, policies, hardware drivers 
+Hugging Face Storage Buckets : Storage Buckets documentation 
+Xet deduplication : From Files to Chunks 
+A pick-and-place dataset in the format this post records: lerobot/svla_so101_pickplace 
+Policies 
+SmolVLA : lerobot/smolvla_base 
+Pi0 : lerobot/pi0_base 
+NVIDIA Isaac-GR00T N1.7 : nvidia/GR00T-N1.7-3B 
+MolmoAct2 , trained for the SO-100/101: allenai/MolmoAct2-SO100_101 - loads through Policy 
+Background 
+First post in this series : From the Hugging Face Hub to robot hardware with Strands Agents and LeRobot 
+The physical-AI data loop that this workflow follows: The Physical AI Data Loop , Steven Palma, Hugging Face, 2026 
+Bucket throughput and dedup measurements : hf-buckets-benchmark 
+
+Models mentioned in this article 4 
+
+Datasets mentioned in this article 1 
+
+Spaces mentioned in this article 2 
+
+More from this author 
+
+Your Experts Have Partners. There's HOPE for Keeping Them Together 
+
+7 
+November 9, 2026 
+
+Profiling TorchNeuron (Part 1): System-level profiling on AWS Trainium. 
+
+13 
+October 21, 2026 
+
+Community 
+
+ajayyadav031853 
+Aug 28 
+
+What makes this architecture particularly compelling is that the agent isn’t just executing a task—it’s sitting inside a continuous data, learning, and deployment loop. Connecting data collection, streaming, training, evaluation, and deployment through one agent workflow opens up some fascinating possibilities for adaptive systems. At the same time, the trust boundaries around data, credentials, and agent actions become critical. This is where custom AI agent development and enterprise AI agent solutions need to be designed as complete systems rather than isolated agent features. I came across Mobisoft Infotech while exploring this space: https://mobisoftinfotech.com/services/ai-agent-development-company 
+
+MichSmith98 
+Aug 31 
+
+¡Qué buena onda! Esta integración de Strands Robots con los Storage Buckets de Hugging Face está perrísima para automatizar todo el flujo de trabajo en robótica sin perder tiempo ni dinero. La verdad, la deduplicación de datos a nivel de bytes con Xet y el poder entrenar modelos mediante streaming directo desde la nube nos aligera un buen el trabajo con las GPU. ¡Es una chulada total para acelerar la recolección de demostraciones y el despliegue en hardware real sin complicarse la vida! https://starzbet.mx/ 
+
+Upload images, audio, and videos by dragging in the text input, pasting, or clicking here . 
+Tap or paste here to upload images 
+
+· Sign up or log in to comment 
+
+Upvote 36 
+
+Models mentioned in this article 4 
+
+Datasets mentioned in this article 1 
+
+Spaces mentioned in this article 2

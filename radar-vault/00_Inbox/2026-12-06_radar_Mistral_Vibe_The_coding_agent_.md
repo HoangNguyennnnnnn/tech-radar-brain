@@ -1,11 +1,13 @@
 ---
-type: rss-capture
-created: 2026-12-06
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-12-06
+published: Sat, 05 Dec 2026 15:38:36 +0000
 source: https://mistral.ai/products/vibe/
-published: "Sat, 05 Dec 2026 15:38:36 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
+type: rss-capture
 ---
 
 # Mistral Vibe: The coding agent for chonky codebases
@@ -258,4 +260,16 @@ Le Chat is now Vibe. All your conversations, settings, and plans carry over.
 
 Get quick answers, search the web, and handle simple tasks. Upgrade to Pro for agents, long-horizon tasks, and all-day coding. 
 
-Yes. Vibe s
+Yes. Vibe supports voice input powered by Voxtral. 
+
+Yes, Vibe integrates with 100+ tools including email, calendar, Slack, GitHub, Jira, and more through connectors and full MCP compatibility. 
+
+Install the CLI from your terminal, launch in VS Code, JetBrains or Zed via ACP, or launch coding tasks directly in Vibe with remote agents and teleport back to the CLI to continue. 
+
+Enterprise customers can deploy Vibe on-premises, in a private cloud, or on Mistral Cloud with full data residency. 
+
+Fine-tuning is available for enterprise deployments through Mistral Forge. 
+
+Get started. 
+
+Vibe for work

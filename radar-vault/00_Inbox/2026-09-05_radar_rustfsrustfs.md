@@ -1,237 +1,334 @@
 ---
-type: rss-capture
-created: 2026-09-05
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-09-05
 source: https://github.com/rustfs/rustfs
+status: draft
+tags:
+- type/rss-capture
+- radar
+type: rss-capture
 ---
 
 # rustfs/rustfs
 
 > Nguồn: https://github.com/rustfs/rustfs
 
-🚀2.3x faster than MinIO for 4KB object payloads. RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph. 
- https://rustfs.com/download/ 
- 
- RustFS is a high-performance, distributed object storage system built in Rust. 
- 
- 
- Getting Started · Docs · Bug reports · Discussions 
- English | 简体中文 | Deutsch | Español | français | 日本語 | 한국어 | Portuguese | Русский 
- RustFS is a high-performance, distributed object storage system built in Rust—one of the most loved programming languages worldwide. RustFS combines the simplicity of MinIO with the memory safety and raw performance of Rust. It offers broad S3 API compatibility for supported features, is completely open-source, and is optimized for data lakes, AI, and big data workloads. 
- Unlike other storage systems, RustFS is released under the permissible Apache 2.0 license, avoiding the restrictions of AGPL. With Rust as its foundation, RustFS delivers superior speed and secure distributed features for next-generation object storage. 
- Feature & Status 
- High Performance : Built with Rust to ensure maximum speed and resource efficiency. 
- Distributed Architecture : Scalable and fault-tolerant design suitable for large-scale deployments. 
- S3 Compatibility : Seamless integration with common S3-compatible applications and tools; current coverage is tracked in the S3 compatibility matrix . 
- OpenStack Swift API : Native support for Swift protocol with Keystone authentication. 
- OpenStack Keystone Integration : Native support for OpenStack Keystone authentication with X-Auth-Token headers. 
- Data Lake Support : Optimized for high-throughput big data and AI workloads. 
- Open Source : Licensed under Apache 2.0, encouraging unrestricted community contributions and commercial usage. 
- User-Friendly : Designed with simplicity in mind for easy deployment and management. 
- Status legend: ✅ Available — shipped and covered by CI gates; 🧪 Preview — shipped behind an opt-in flag or with a bounded compatibility claim. 
- Feature Status Feature Status 
- S3 Core Features ✅ Available Distributed Mode ✅ Available 
- Upload / Download ✅ Available Single Node Mode ✅ Available 
- Versioning ✅ Available Bitrot Protection ✅ Available 
- Object Lock (WORM) ✅ Available Healing & Scanner ✅ Available 
- Server-Side Encryption ✅ Available Pool Expansion / Decommission ✅ Available 
- RustFS KMS ✅ Available Bucket Replication ✅ Available 
- Lifecycle Management (ILM) ✅ Available Site Replication ✅ Available 
- ILM Tiering (Remote S3) ✅ Available Bucket Quota ✅ Available 
- S3 Select ✅ Available Event Notifications ✅ Available 
- S3 Tables (Iceberg REST) 🧪 Preview Audit Logging ✅ Available 
- IAM / Policies ✅ Available Logging & Observability ✅ Available 
- OIDC / SSO ✅ Available Web Console ✅ Available 
- Keystone Auth ✅ Available K8s Helm Charts ✅ Available 
- Swift API ✅ Available FTPS / WebDAV ✅ Available 
- Multi-Tenancy ✅ Available SFTP ✅ Available 
- MinIO On-Disk Compatibility 🧪 Preview 
- Notes: 
- RustFS KMS : Vault (KV2 / Transit) and AWS KMS backends are supported for production. The Local and Static backends are for development and testing only. See KMS backend security properties . 
- Swift API / SFTP : opt-in cargo features ( --features swift , --features sftp , or full ). FTPS and WebDAV are enabled in the default build. 
- S3 Tables : ships as an Iceberg REST Catalog with automated PyIceberg and DuckDB coverage; other engines and vendor profiles carry bounded claims listed in the S3 Tables support matrix . 
- MinIO On-Disk Compatibility : gated behind the rio-v2 feature and not part of the default build. Objects MinIO encrypted are not readable by RustFS. See MinIO file-format interoperability . 
- RustFS vs MinIO Performance 
- Stress Test Environment: 
- Type Parameter Remark 
- CPU 2 Core Intel Xeon (Sapphire Rapids) Platinum 8475B, 2.7/3.2 GHz 
- Memory 4GB 
- Network 15Gbps 
- Drive 40GB x 4 IOPS 3800 / Drive 
- https://github.com/user-attachments/assets/2e4979b5-260c-4f2c-ac12-c87fd558072a 
- RustFS vs Other Object Storage 
- Feature RustFS Other Object Storage 
- Console Experience Powerful Console 
- Comprehensive management interface. Basic / Limited Console 
- Often overly simple or lacking critical features. 
- Language & Safety Rust-based 
- Memory safety by design. Go or C-based 
- Potential for memory GC pauses or leaks. 
- Data Sovereignty No Telemetry / Full Compliance 
- Guards against unauthorized cross-border data egress. Compliant with GDPR (EU/UK), CCPA (US), and APPI (Japan). Potential Risk 
- Possible legal exposure and unwanted data telemetry. 
- Licensing Permissive Apache 2.0 
- Business-friendly, no "poison pill" clauses. Restrictive AGPL v3 
- Risk of license traps and intellectual property pollution. 
- Compatibility S3-Compatible Core 
- Works with common S3-compatible clients, with coverage tracked in the compatibility matrix. Variable Compatibility 
- May lack support for local cloud vendors or specific APIs. 
- Edge & IoT Strong Edge Support 
- Ideal for secure, innovative edge devices. Weak Edge Support 
- Often too heavy for edge gateways. 
- Risk Profile Enterprise Risk Mitigation 
- Clear IP rights and safe for commercial use. Legal Risks 
- Intellectual property ambiguity and usage restrictions. 
- Staying ahead 
- Star RustFS on GitHub and be instantly notified of new releases. 
- Quickstart 
- To get started with RustFS, follow these steps: 
- 1. One-click Installation (Option 1) 
- curl -O https://rustfs.com/install_rustfs.sh && bash install_rustfs.sh 2. Docker Quick Start (Option 2) 
- The RustFS container runs as a non-root user rustfs (UID/GID 10001:10001 ). If you bind-mount host directories with Docker or Compose, every mounted path must be writable by that user, otherwise startup may fail with permission denied errors. This applies to data directories, log directories, and TLS certificate directories when RUSTFS_TLS_PATH is enabled. 
- # Create data and logs directories
-mkdir -p data logs
+Branches Tags 
 
-# Change the owner of these directories
-chown -R 10001:10001 data logs
+Open more actions menu 
 
-# Using latest version
-docker run -d -p 9000:9000 -p 9001:9001 -v $(pwd)/data:/data -v $(pwd)/logs:/logs rustfs/rustfs:latest
+Latest commit 
 
-# Using specific version
-docker run -d -p 9000:9000 -p 9001:9001 -v $(pwd)/data:/data -v $(pwd)/logs:/logs rustfs/rustfs:1.0.0-rc.5 If you use podman instead of docker, you can install the RustFS with the below command 
- # Create data and logs directories
-mkdir -p data logs
+History 
+8,726 Commits 
+8,726 Commits 
 
-# Run the container (podman will automatically set the folders ownership)
-podman run -d -p 9000:9000 -p 9001:9001 -v $(pwd)/data:/data:Z,U -v $(pwd)/logs:/logs:Z,U rustfs/rustfs:latest If you enable TLS with a bind-mounted certificate directory, prepare that mount the same way: 
- mkdir -p certs
-chown -R 10001:10001 certs You can also use Docker Compose. Using the docker-compose-simple.yml file in the root directory: 
- docker compose -f docker-compose-simple.yml up -d Before running Compose with host bind mounts: 
- Ensure every mounted host path is writable by 10001:10001 . 
- If you enable TLS, ensure the certificate mount for /opt/tls is also readable by 10001:10001 . 
- If matching host ownership is not practical, run the rustfs service with user: "<host-uid>:<host-gid>" instead. 
- docker-compose-simple.yml includes a volume-permission-helper service for named volumes. docker-compose-simple.yml relies on you to prepare bind-mounted host paths in advance. 
- Similarly, you can run the command with podman 
- podman compose -f docker-compose-simple.yml up -d Webhook notification quick start (Docker): 
- docker run -d --name rustfs -p 9000:9000 \
- -e RUSTFS_NOTIFY_ENABLE=true \
- -e RUSTFS_NOTIFY_WEBHOOK_ENABLE_PRIMARY=on \
- -e RUSTFS_NOTIFY_WEBHOOK_ENDPOINT_PRIMARY=http://<host-ip>:3020/webhook \
- -e RUSTFS_NOTIFY_WEBHOOK_QUEUE_DIR_PRIMARY=/tmp/rustfs-events \
- -e RUSTFS_OUTBOUND_ALLOW_ORIGINS=http://<host-ip>:3020 \
- rustfs/rustfs:latest Notes: 
- RUSTFS_NOTIFY_ENABLE=true enables the global notify module switch. 
- For ARN arn:rustfs:sqs::primary:webhook , use instance-scoped env vars with _PRIMARY . 
- If queue dir is omitted, default is /opt/rustfs/events ; ensure it is writable by the container runtime user. 
- RUSTFS_NOTIFY_WEBHOOK_SKIP_TLS_VERIFY_PRIMARY defaults to false ; enabling it skips webhook TLS certificate verification, allows MITM attacks, and emits a startup warning. Prefer RUSTFS_NOTIFY_WEBHOOK_CLIENT_CA_PRIMARY for private CAs. 
- Since 1.0.0-beta.11 , webhook endpoints on private or container networks ( Docker Compose service names , host.docker.internal , RFC 1918 addresses) are blocked unless their exact scheme://host:port origin is listed in RUSTFS_OUTBOUND_ALLOW_ORIGINS (the origin only, without the path). See Outbound Connection Policy . 
- NOTE : We recommend reviewing the docker-compose.yml file before running. It defines several services including Grafana, Prometheus, and Jaeger, which are helpful for RustFS observability. If you wish to start Redis or Nginx containers, you can specify the corresponding profiles. 
- 3. Build from Source (Option 3) - Advanced Users 
- For developers who want to build RustFS Docker images from source with multi-architecture support: 
- # Build multi-architecture images locally
-./docker-buildx.sh --build-arg RELEASE=latest
+Folders and files 
 
-# Build and push to registry
-./docker-buildx.sh --push
+| Name | Name | Name | Last commit message | Last commit date |
+|---|---|---|---|---|
+| .agents | .agents | .agents | | |
+| .cargo | .cargo | .cargo | | |
+| .claude | .claude | .claude | | |
+| .config | .config | .config | | |
+| .docker | .docker | .docker | | |
+| .gemini | .gemini | .gemini | | |
+| .github | .github | .github | | |
+| .vscode | .vscode | .vscode | | |
+| bootstrap | bootstrap | bootstrap | | |
+| crates | crates | crates | | |
+| deploy | deploy | deploy | | |
+| docs | docs | docs | | |
+| fuzz | fuzz | fuzz | | |
+| helm | helm | helm | | |
+| nix | nix | nix | | |
+| protocol/ agent/ v1 | protocol/ agent/ v1 | protocol/ agent/ v1 | | |
+| rustfs | rustfs | rustfs | | |
+| scripts | scripts | scripts | | |
+| testdata/ release-gate | testdata/ release-gate | testdata/ release-gate | | |
+| tools/ bench | tools/ bench | tools/ bench | | |
+| vendor | vendor | vendor | | |
+| .dockerignore | .dockerignore | .dockerignore | | |
+| .envrc | .envrc | .envrc | | |
+| .gitignore | .gitignore | .gitignore | | |
+| .pre-commit-config.yaml | .pre-commit-config.yaml | .pre-commit-config.yaml | | |
+| AGENTS.md | AGENTS.md | AGENTS.md | | |
+| ARCHITECTURE.md | ARCHITECTURE.md | ARCHITECTURE.md | | |
+| CHANGELOG.md | CHANGELOG.md | CHANGELOG.md | | |
+| CLA.md | CLA.md | CLA.md | | |
+| CODE_OF_CONDUCT.md | CODE_OF_CONDUCT.md | CODE_OF_CONDUCT.md | | |
+| CONTRIBUTING.md | CONTRIBUTING.md | CONTRIBUTING.md | | |
+| Cargo.lock | Cargo.lock | Cargo.lock | | |
+| Cargo.toml | Cargo.toml | Cargo.toml | | |
+| Dockerfile | Dockerfile | Dockerfile | | |
+| Dockerfile.decommission-local | Dockerfile.decommission-local | Dockerfile.decommission-local | | |
+| Dockerfile.glibc | Dockerfile.glibc | Dockerfile.glibc | | |
+| Dockerfile.source | Dockerfile.source | Dockerfile.source | | |
+| Justfile | Justfile | Justfile | | |
+| LICENSE | LICENSE | LICENSE | | |
+| Makefile | Makefile | Makefile | | |
+| README.md | README.md | README.md | | |
+| README_ZH.md | README_ZH.md | README_ZH.md | | |
+| SECURITY.md | SECURITY.md | SECURITY.md | | |
+| _typos.toml | _typos.toml | _typos.toml | | |
+| build-rustfs.sh | build-rustfs.sh | build-rustfs.sh | | |
+| deny.toml | deny.toml | deny.toml | | |
+| docker-buildx.sh | docker-buildx.sh | docker-buildx.sh | | |
+| docker-compose-simple.yml | docker-compose-simple.yml | docker-compose-simple.yml | | |
+| docker-compose.decommission.yml | docker-compose.decommission.yml | docker-compose.decommission.yml | | |
+| docker-compose.yml | docker-compose.yml | docker-compose.yml | | |
+| entrypoint.sh | entrypoint.sh | entrypoint.sh | | |
+| flake.lock | flake.lock | flake.lock | | |
+| flake.nix | flake.nix | flake.nix | | |
+| rust-toolchain.toml | rust-toolchain.toml | rust-toolchain.toml | | |
+| rustfmt.toml | rustfmt.toml | rustfmt.toml | | |
+| rustfs.spec | rustfs.spec | rustfs.spec | | |
+| View all files | View all files | View all files | | | 
 
-# Build specific version
-./docker-buildx.sh --release v1.0.0 --push
+Repository files navigation 
 
-# Build for custom registry
-./docker-buildx.sh --registry your-registry.com --namespace yourname --push The docker-buildx.sh script supports: 
- Multi-architecture builds : linux/amd64 , linux/arm64 
- Automatic version detection : Uses git tags or commit hashes 
- Registry flexibility : Supports Docker Hub, GitHub Container Registry, etc. 
- Build optimization : Includes caching and parallel builds 
- You can also use Make targets for convenience: 
- make docker-buildx # Build locally
-make docker-buildx-push # Build and push
-make docker-buildx-version VERSION=v1.0.0 # Build specific version
-make help-docker # Show all Docker-related commands Heads-up (macOS cross-compilation) : macOS keeps the default ulimit -n at 256, so cargo zigbuild or ./build-rustfs.sh --platform ... may fail with ProcessFdQuotaExceeded when targeting Linux. The build script attempts to raise the limit automatically, but if you still see the warning, run ulimit -n 4096 (or higher) in your shell before building. 
- 4. Build with Helm Chart (Option 4) - Cloud Native 
- Follow the instructions in the Helm Chart README to install RustFS on a Kubernetes cluster. 
- For scanner pacing, cycle budgets, bitrot cadence, lifecycle transition status, and single-node single-disk idle CPU tuning, see Scanner Runtime Controls . For repeatable scanner-pressure validation, see Scanner Benchmark Runbook . For drive timeout knobs on slow storage — including the walk stall budget that governs ListObjects on large prefixes — see Drive Timeout Tuning . 
- 5. Nix Flake (Option 5) 
- If you have Nix with flakes enabled : 
- # Run directly without installing
-nix run github:rustfs/rustfs
+RustFS is a high-performance, distributed object storage system built in Rust. 
 
-# Build the binary
-nix build github:rustfs/rustfs
-./result/bin/rustfs --help
+Getting Started · Docs · Bug reports · Discussions 
+English | 简体中文 | Deutsch | Español | français | 日本語 | 한국어 | Portuguese | Русский 
+RustFS is a high-performance, distributed object storage system built in Rust—one of the most loved programming languages worldwide. RustFS combines the simplicity of MinIO with the memory safety and raw performance of Rust. It offers broad S3 API compatibility for supported features, is completely open-source, and is optimized for data lakes, AI, and big data workloads. 
+Unlike other storage systems, RustFS is released under the permissible Apache 2.0 license, avoiding the restrictions of AGPL. With Rust as its foundation, RustFS delivers superior speed and secure distributed features for next-generation object storage. 
+Feature & Status 
 
-# Or from a local checkout
-nix build
-nix run The flake also exports a NixOS module and the RustFS rc client. Add the module to your system and provide credentials through runtime files (for example, sops-nix or agenix) so secrets are never stored in the Nix store: 
- imports = [ inputs.rustfs.nixosModules.rustfs ];
+High Performance : Built with Rust to ensure maximum speed and resource efficiency. 
+Distributed Architecture : Scalable and fault-tolerant design suitable for large-scale deployments. 
+S3 Compatibility : Seamless integration with common S3-compatible applications and tools; current coverage is tracked in the S3 compatibility matrix . 
+OpenStack Swift API : Native support for Swift protocol with Keystone authentication. 
+OpenStack Keystone Integration : Native support for OpenStack Keystone authentication with X-Auth-Token headers. 
+Data Lake Support : Optimized for high-throughput big data and AI workloads. 
+Open Source : Licensed under Apache 2.0, encouraging unrestricted community contributions and commercial usage. 
+User-Friendly : Designed with simplicity in mind for easy deployment and management. 
+Status legend: ✅ Available — shipped and covered by CI gates; 🧪 Preview — shipped behind an opt-in flag or with a bounded compatibility claim. 
 
-services.rustfs = {
- enable = true;
- accessKeyFile = "/run/secrets/rustfs-access-key";
- secretKeyFile = "/run/secrets/rustfs-secret-key";
- volumes = [ "/var/lib/rustfs" ];
-}; Install the S3-compatible client with nix profile install github:rustfs/rustfs#rustfs-client (the executable is named rc ), or use inputs.rustfs.packages.${pkgs.system}.rustfs-client in a system configuration. 
- 6. X-CMD (Option 6) 
- If you are an x-cmd user: 
- # Run directly without installing
-x rustfs
+| Feature | Status | Feature | Status |
+|---|---|---|---|
+| S3 Core Features | ✅ Available | Distributed Mode | ✅ Available |
+| Upload / Download | ✅ Available | Single Node Mode | ✅ Available |
+| Versioning | ✅ Available | Bitrot Protection | ✅ Available |
+| Object Lock (WORM) | ✅ Available | Healing & Scanner | ✅ Available |
+| Server-Side Encryption | ✅ Available | Pool Expansion / Decommission | ✅ Available |
+| RustFS KMS | ✅ Available | Bucket Replication | ✅ Available |
+| Lifecycle Management (ILM) | ✅ Available | Site Replication | ✅ Available |
+| ILM Tiering (Remote S3) | ✅ Available | Bucket Quota | ✅ Available |
+| S3 Select | ✅ Available | Event Notifications | ✅ Available |
+| S3 Tables (Iceberg REST) | 🧪 Preview | Audit Logging | ✅ Available |
+| IAM / Policies | ✅ Available | Logging & Observability | ✅ Available |
+| OIDC / SSO | ✅ Available | Web Console | ✅ Available |
+| Keystone Auth | ✅ Available | K8s Helm Charts | ✅ Available |
+| Swift API | ✅ Available | FTPS / WebDAV | ✅ Available |
+| Multi-Tenancy | ✅ Available | SFTP | ✅ Available |
+| MinIO On-Disk Compatibility | 🧪 Preview | | | 
+Notes: 
+RustFS KMS : Vault (KV2 / Transit) and AWS KMS backends are supported for production. The Local and Static backends are for development and testing only. See KMS backend security properties . 
+Swift API / SFTP : opt-in cargo features ( --features swift , --features sftp , or full ). FTPS and WebDAV are enabled in the default build. 
+S3 Tables : ships as an Iceberg REST Catalog with automated PyIceberg and DuckDB coverage; other engines and vendor profiles carry bounded claims listed in the S3 Tables support matrix . 
+MinIO On-Disk Compatibility : gated behind the m-compatible feature and not part of the default build. Objects MinIO encrypted are not readable by RustFS. See MinIO file-format interoperability . 
+RustFS vs MinIO Performance 
 
-# Download the binary and install it to the global environment
-x env use rustfs
-rustfs --help Accessing RustFS 
- Access the Console : Open your web browser and navigate to http://localhost:9001 to access the RustFS console. Default credentials: rustfsadmin / rustfsadmin 
- 
- Create a Bucket : Use the console to create a new bucket for your objects. 
- Upload Objects : You can upload files directly through the console or use S3-compatible APIs/clients to interact with your RustFS instance. 
- NOTE : To access the RustFS instance via https , please refer to the TLS Configuration Docs . 
- OIDC Roles Claim (Microsoft Entra ID) 
- RustFS supports mapping an OIDC claim containing role values into the existing authorization pipeline. The roles_claim setting is optional : when unset or empty, only the groups claim contributes to authorization (same as older RustFS releases). For Microsoft Entra ID app roles, set roles_claim=roles so both console admin checks and bucket IAM policies can evaluate those roles. 
- Example environment configuration (opt-in roles claim): 
- RUSTFS_IDENTITY_OPENID_ENABLE=on
-RUSTFS_IDENTITY_OPENID_CONFIG_URL="https://login.microsoftonline.com/<tenant-id>/v2.0/.well-known/openid-configuration"
-RUSTFS_IDENTITY_OPENID_CLIENT_ID="<client-id>"
-RUSTFS_IDENTITY_OPENID_CLIENT_SECRET="<client-secret>"
-RUSTFS_IDENTITY_OPENID_SCOPES="openid,profile,email"
-RUSTFS_IDENTITY_OPENID_GROUPS_CLAIM="groups"
-RUSTFS_IDENTITY_OPENID_ROLES_CLAIM="roles" Policy condition example (evaluate app roles directly with jwt:roles ; when roles_claim is configured, RustFS also merges those values into jwt:groups for backward compatibility with older policies): 
- {
- "Version": "2012-10-17",
- "Statement": [
- {
- "Effect": "Allow",
- "Action": ["admin:*"],
- "Resource": ["arn:aws:s3:::*"],
- "Condition": {
- "ForAnyValue:StringEquals": {
- "jwt:roles": ["RustFS.ConsoleAdmin"]
- }
- }
- }
- ]
-} Documentation 
- For detailed documentation, including configuration options, API references, and advanced usage, please visit our Documentation . 
- Getting Help 
- If you have any questions or need assistance: 
- Check the FAQ for common issues and solutions. 
- Join our GitHub Discussions to ask questions and share your experiences. 
- Open an issue on our GitHub Issues page for bug reports or feature requests. 
- Links 
- Documentation - The manual you should read 
- Changelog - What we broke and fixed 
- GitHub Discussions - Where the community lives 
- Discord - Chat with the RustFS community 
- Contact 
- Bugs : GitHub Issues 
- Business : hello@rustfs.com 
- Jobs : jobs@rustfs.com 
- General Discussion : GitHub Discussions 
- Contributing : CONTRIBUTING.md 
- Contributors 
- RustFS is a community-driven project, and we appreciate all contributions. Check out the Contributors page to see the amazing people who have helped make RustFS better. 
- Star History 
- License 
- Apache 2.0 
- RustFS is a trademark of RustFS, Inc. All other trademarks are the property of their respective owners.
+Stress Test Environment: 
+
+| Type | Parameter | Remark |
+|---|---|---|
+| CPU | 2 Core | Intel Xeon (Sapphire Rapids) Platinum 8475B, 2.7/3.2 GHz |
+| Memory | 4GB | |
+| Network | 15Gbps | |
+| Drive | 40GB x 4 | IOPS 3800 / Drive | 
+rustfs.mp4 RustFS vs Other Object Storage 
+
+| Feature | RustFS | Other Object Storage |
+|---|---|---|
+| Console Experience | Powerful Console Comprehensive management interface. | Basic / Limited Console Often overly simple or lacking critical features. |
+| Language & Safety | Rust-based Memory safety by design. | Go or C-based Potential for memory GC pauses or leaks. |
+| Data Sovereignty | No Telemetry / Full Compliance Guards against unauthorized cross-border data egress. Compliant with GDPR (EU/UK), CCPA (US), and APPI (Japan). | Potential Risk Possible legal exposure and unwanted data telemetry. |
+| Licensing | Permissive Apache 2.0 Business-friendly, no "poison pill" clauses. | Restrictive AGPL v3 Risk of license traps and intellectual property pollution. |
+| Compatibility | S3-Compatible Core Works with common S3-compatible clients, with coverage tracked in the compatibility matrix. | Variable Compatibility May lack support for local cloud vendors or specific APIs. |
+| Edge & IoT | Strong Edge Support Ideal for secure, innovative edge devices. | Weak Edge Support Often too heavy for edge gateways. |
+| Risk Profile | Enterprise Risk Mitigation Clear IP rights and safe for commercial use. | Legal Risks Intellectual property ambiguity and usage restrictions. | 
+Staying ahead 
+
+Star RustFS on GitHub and be instantly notified of new releases. 
+Quickstart 
+
+Important 
+Pool expansion notice: 
+A single-node single-drive (SNSD) deployment is supported only as a standalone local path. It cannot expand in place or be added as a Pool. To move to a multi-drive topology, create a new deployment and migrate data through S3. 
+Keep an existing multi-drive Pool's endpoints and Erasure Set width unchanged; expand by appending a new Pool. With ellipsis-based expansion, every Pool argument must contain an ellipsis expression and expand to at least two drive endpoints. 
+Single-node multi-drive Pools and multi-node Pools with one drive per node are allowed, subject to valid Erasure Set geometry and EC settings; acceptance does not guarantee host-failure tolerance. 
+These topology rules follow MinIO, but automatic parity selection differs between the projects. See the Pool layout compatibility and regression tests before expanding a deployment. 
+
+To get started with RustFS, follow these steps: 
+1. One-click Installation (Option 1) 
+
+curl -O https://rustfs.com/install_rustfs.sh && bash install_rustfs.sh 
+2. Docker Quick Start (Option 2) 
+
+The RustFS container runs as a non-root user rustfs (UID/GID 10001:10001 ). If you bind-mount host directories with Docker or Compose, every mounted path must be writable by that user, otherwise startup may fail with permission denied errors. This applies to data directories, log directories, and TLS certificate directories when RUSTFS_TLS_PATH is enabled. 
+Upgrading an existing data volume: some older images ran as root. Replacing the image does not change ownership of mounted files. Before upgrading to a non-root image, stop the instances using the volume, confirm the actual host mount paths and runtime UID/GID, and grant that identity access to all existing data and log directories. For ordinary Docker bind mounts using the default identity, run sudo chown -R 10001:10001 /actual/data /actual/logs on the host. Repeat for each data mount; do not apply this recursively to unrelated shared directories. Kubernetes, NFS, ACLs, and rootless UID mappings may require a different ownership or access-control adjustment. 
+RustFS checks creation, writing, and deletion of a small temporary file in each data root and fixed internal metadata directories when opening a local disk. A failed check rejects that disk through the existing startup/quorum rules and logs the filesystem error; permission diagnostics include the runtime UID/GID and path owner on Unix. This is not a recursive scan of existing buckets or objects: permissions must also allow access to their contents. RustFS does not change ownership automatically. After migration, verify upload, download, and deletion rather than relying only on a green health endpoint. 
+# Create data and logs directories mkdir -p data logs # Change the owner of these directories chown -R 10001:10001 data logs # Using latest version docker run -d -p 9000:9000 -p 9001:9001 -v $( pwd ) /data:/data -v $( pwd ) /logs:/logs rustfs/rustfs:latest # Using specific version docker run -d -p 9000:9000 -p 9001:9001 -v $( pwd ) /data:/data -v $( pwd ) /logs:/logs rustfs/rustfs:1.0.5 
+If you use podman instead of docker, you can install the RustFS with the below command 
+# Create data and logs directories mkdir -p data logs # Run the container (podman will automatically set the folders ownership) podman run -d -p 9000:9000 -p 9001:9001 -v $( pwd ) /data:/data:Z,U -v $( pwd ) /logs:/logs:Z,U rustfs/rustfs:latest 
+If you enable TLS with a bind-mounted certificate directory, prepare that mount the same way: 
+mkdir -p certs
+chown -R 10001:10001 certs 
+You can also use Docker Compose. Using the docker-compose-simple.yml file in the root directory: 
+docker compose -f docker-compose-simple.yml up -d 
+Before running Compose with host bind mounts: 
+Ensure every mounted host path is writable by 10001:10001 . 
+If you enable TLS, ensure the certificate mount for /opt/tls is also readable by 10001:10001 . 
+If matching host ownership is not practical, run the rustfs service with user: "<host-uid>:<host-gid>" instead. 
+docker-compose-simple.yml includes a volume-permission-helper service for named volumes. docker-compose-simple.yml relies on you to prepare bind-mounted host paths in advance. 
+Similarly, you can run the command with podman 
+podman compose -f docker-compose-simple.yml up -d 
+Webhook notification quick start (Docker): 
+docker run -d --name rustfs -p 9000:9000 \
+-e RUSTFS_NOTIFY_ENABLE=true \
+-e RUSTFS_NOTIFY_WEBHOOK_ENABLE_PRIMARY=on \
+-e RUSTFS_NOTIFY_WEBHOOK_ENDPOINT_PRIMARY=http:// < host-ip > :3020/webhook \
+-e RUSTFS_NOTIFY_WEBHOOK_QUEUE_DIR_PRIMARY=/tmp/rustfs-events \
+-e RUSTFS_OUTBOUND_ALLOW_ORIGINS=http:// < host-ip > :3020 \
+rustfs/rustfs:latest 
+Notes: 
+RUSTFS_NOTIFY_ENABLE=true enables the global notify module switch. 
+For ARN arn:rustfs:sqs::primary:webhook , use instance-scoped env vars with _PRIMARY . 
+If queue dir is omitted, the official image maps /opt/rustfs/events into the persistent /data volume so it is writable by the runtime user and pending events survive container recreation. Override queue_dir when using another deployment layout, or set RUSTFS_TARGET_STORE_DIR to move every default queue; native Windows defaults to %ProgramData%\RustFS . See Target queue storage . 
+RUSTFS_NOTIFY_WEBHOOK_SKIP_TLS_VERIFY_PRIMARY defaults to false ; enabling it skips webhook TLS certificate verification, allows MITM attacks, and emits a startup warning. Prefer RUSTFS_NOTIFY_WEBHOOK_CLIENT_CA_PRIMARY for private CAs. 
+Since 1.0.0-beta.11 , webhook endpoints on private or container networks
+( Docker Compose service names , host.docker.internal , RFC 1918 addresses) are
+blocked unless their exact scheme://host:port origin is listed in RUSTFS_OUTBOUND_ALLOW_ORIGINS (the origin only, without the path). See Outbound Connection Policy . 
+NOTE : We recommend reviewing the docker-compose.yml file before running. It defines several services including Grafana, Prometheus, and Jaeger, which are helpful for RustFS observability. If you wish to start Redis or Nginx containers, you can specify the corresponding profiles. 
+3. Build from Source (Option 3) - Advanced Users 
+
+For developers who want to build RustFS Docker images from source with multi-architecture support: 
+# Build multi-architecture images locally ./docker-buildx.sh # Build a single-platform image locally ./docker-buildx.sh -p linux/amd64 # Build and push to registry ./docker-buildx.sh --push # Build specific version ./docker-buildx.sh --release 1.0.5 --push # Build for custom registry ./docker-buildx.sh --registry your-registry.com --namespace yourname --push 
+The docker-buildx.sh script supports: 
+Multi-architecture builds : linux/amd64 , linux/arm64 
+Automatic version detection : Uses git tags or commit hashes 
+Registry flexibility : Supports Docker Hub, GitHub Container Registry, etc. 
+Build optimization : Includes caching and parallel builds 
+You can also use Make targets for convenience: 
+make docker-buildx # Build locally make docker-buildx-push # Build and push make docker-buildx-version VERSION=1.0.5 # Build specific version make help-docker # Show all Docker-related commands 
+Heads-up (macOS cross-compilation) : macOS keeps the default ulimit -n at 256, so cargo zigbuild or ./build-rustfs.sh --platform ... may fail with ProcessFdQuotaExceeded when targeting Linux. The build script attempts to raise the limit automatically, but if you still see the warning, run ulimit -n 4096 (or higher) in your shell before building. 
+4. Build with Helm Chart (Option 4) - Cloud Native 
+
+Follow the instructions in the Helm Chart README to install RustFS on a Kubernetes cluster. 
+For scanner pacing, cycle budgets, bitrot cadence, lifecycle transition status,
+and single-node single-disk idle CPU tuning, see Scanner Runtime Controls . For
+repeatable scanner-pressure validation, see Scanner Benchmark Runbook . For
+drive timeout knobs on slow storage — including the walk stall budget that
+governs ListObjects on large prefixes — see Drive Timeout Tuning . 
+5. Nix Flake (Option 5) 
+
+If you have Nix with flakes enabled : 
+# Run directly without installing nix run github:rustfs/rustfs # Build the binary nix build github:rustfs/rustfs
+./result/bin/rustfs --help # Or from a local checkout nix build
+nix run 
+The flake also exports a NixOS module and the RustFS rc client. Add the
+module to your system and provide credentials through runtime files (for
+example, sops-nix or agenix) so secrets are never stored in the Nix store: 
+imports = [ inputs . rustfs . nixosModules . rustfs ] ; services . rustfs = { enable = true ; accessKeyFile = "/run/secrets/rustfs-access-key" ; secretKeyFile = "/run/secrets/rustfs-secret-key" ; volumes = [ "/var/lib/rustfs" ] ; } ; 
+Install the S3-compatible client with nix profile install github:rustfs/rustfs#rustfs-client (the executable is named rc ), or use inputs.rustfs.packages.${pkgs.system}.rustfs-client in a system
+configuration. 
+6. X-CMD (Option 6) 
+
+If you are an x-cmd user: 
+# Run directly without installing x rustfs # Download the binary and install it to the global environment x env use rustfs
+rustfs --help 
+7. Docker Swarm with the SwarmCLI chart (Option 7) 
+
+Follow the SwarmCLI chart guide to run RustFS on Docker Swarm, as a single-node service or a distributed, erasure-coded cluster with one peer per node, with the open-source SwarmCLI rustfs chart . The chart keeps the root credentials in Docker secrets and refuses the default rustfsadmin keys, upgrades and rolls back as versioned releases, and can serve the S3 API over HTTPS through Traefik. Its Console stays off until you enable it. The chart and SwarmCLI are maintained by Eldara Tech, not by the RustFS project. 
+Accessing RustFS 
+
+Access the Console : Open your web browser and navigate to http://localhost:9001 to access the RustFS console. Default credentials: rustfsadmin / rustfsadmin 
+
+Create a Bucket : Use the console to create a new bucket for your objects. 
+Upload Objects : You can upload files directly through the console or use S3-compatible APIs/clients to interact with your RustFS instance. 
+NOTE : To access the RustFS instance via https , please refer to the TLS Configuration Docs . 
+OIDC Roles Claim (Microsoft Entra ID) 
+
+RustFS supports mapping an OIDC claim containing role values into the existing
+authorization pipeline. The roles_claim setting is optional : when unset or
+empty, only the groups claim contributes to authorization (same as older
+RustFS releases). For Microsoft Entra ID app roles, set roles_claim=roles so
+both console admin checks and bucket IAM policies can evaluate those roles. 
+Example environment configuration (opt-in roles claim): 
+RUSTFS_IDENTITY_OPENID_ENABLE=on
+RUSTFS_IDENTITY_OPENID_CONFIG_URL= " https://login.microsoftonline.com/<tenant-id>/v2.0/.well-known/openid-configuration " RUSTFS_IDENTITY_OPENID_CLIENT_ID= " <client-id> " RUSTFS_IDENTITY_OPENID_CLIENT_SECRET= " <client-secret> " RUSTFS_IDENTITY_OPENID_SCOPES= " openid,profile,email " RUSTFS_IDENTITY_OPENID_GROUPS_CLAIM= " groups " RUSTFS_IDENTITY_OPENID_ROLES_CLAIM= " roles " 
+Policy condition example (evaluate app roles directly with jwt:roles ; when roles_claim is configured, RustFS also merges those values into jwt:groups for backward compatibility with older policies): 
+{ "Version" : " 2012-10-17 " , "Statement" : [
+{ "Effect" : " Allow " , "Action" : [ " admin:* " ], "Resource" : [ " arn:aws:s3:::* " ], "Condition" : { "ForAnyValue:StringEquals" : { "jwt:roles" : [ " RustFS.ConsoleAdmin " ]
+}
+}
+}
+]
+} 
+Documentation 
+
+For detailed documentation, including configuration options, API references, and advanced usage, please visit our Documentation . 
+Getting Help 
+
+If you have any questions or need assistance: 
+Check the FAQ for common issues and solutions. 
+Join our GitHub Discussions to ask questions and share your experiences. 
+Open an issue on our GitHub Issues page for bug reports or feature requests. 
+Links 
+
+Documentation - The manual you should read 
+Changelog - What we broke and fixed 
+GitHub Discussions - Where the community lives 
+Discord - Chat with the RustFS community 
+Contact 
+
+Bugs : GitHub Issues 
+Business : hello@rustfs.com 
+Jobs : jobs@rustfs.com 
+General Discussion : GitHub Discussions 
+Contributing : CONTRIBUTING.md 
+Contributors 
+
+RustFS is a community-driven project, and we appreciate all contributions. Check out the Contributors page to see the amazing people who have helped make RustFS better. 
+Star History 
+
+License 
+
+Apache 2.0 
+RustFS is a trademark of RustFS, Inc. All other trademarks are the property of their respective owners. 
+
+About 
+RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph. 
+rustfs.com/download/ 
+Topics 
+ai-native ai-storage amazon-s3 bigdata cloud-native filesystem minio multi-cloud object-storage objectstorage rust s3 
+Resources 
+Readme 
+Apache-2.0 license 
+Code of conduct 
+Code of conduct 
+Contributing 
+Contributing 
+Security policy 
+Security policy 
+Activity 
+Custom properties 
+
+Stars 
+37.0k stars 
+Watchers 
+94 watching 
+Forks 
+1.7k forks 
+
+Report repository 
+
+Releases 
+
+Used by 
+
+Contributors 
+
+Languages

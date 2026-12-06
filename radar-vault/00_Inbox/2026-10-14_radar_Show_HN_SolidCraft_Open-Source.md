@@ -1,11 +1,13 @@
 ---
-type: rss-capture
-created: 2026-10-14
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-10-14
+published: Tue, 13 Oct 2026 00:11:04 +0000
 source: https://github.com/bherbruck/solidcraft
-published: "Tue, 13 Oct 2026 00:11:04 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
+type: rss-capture
 ---
 
 # Show HN: SolidCraft – Open-Source Parametric CAD in Rust (With MCP Support)
@@ -13,649 +15,277 @@ published: "Tue, 13 Oct 2026 00:11:04 +0000"
 > Nguồn: https://github.com/bherbruck/solidcraft · 📅 Tue, 13 Oct 2026 00:11:04 +0000
 
 Branches Tags 
- 
- 
- 
- 
- 
- 
- 
- Open more actions menu 
- 
- 
- 
- Latest commit 
- 
- 
- History 
- 944 Commits 
- 944 Commits 
- 
- 
- 
- 
- Folders and files 
- Name Name Last commit message 
- Last commit date 
- 
- .cargo 
- 
- 
- 
- .cargo 
- 
- 
- 
- 
- 
- 
- 
- .config 
- 
- 
- 
- .config 
- 
- 
- 
- 
- 
- 
- 
- .github 
- 
- 
- 
- .github 
- 
- 
- 
- 
- 
- 
- 
- apps 
- 
- 
- 
- apps 
- 
- 
- 
- 
- 
- 
- 
- assets 
- 
- 
- 
- assets 
- 
- 
- 
- 
- 
- 
- 
- crates 
- 
- 
- 
- crates 
- 
- 
- 
- 
- 
- 
- 
- docs 
- 
- 
- 
- docs 
- 
- 
- 
- 
- 
- 
- 
- examples 
- 
- 
- 
- examples 
- 
- 
- 
- 
- 
- 
- 
- packaging 
- 
- 
- 
- packaging 
- 
- 
- 
- 
- 
- 
- 
- skills 
- 
- 
- 
- skills 
- 
- 
- 
- 
- 
- 
- 
- tests 
- 
- 
- 
- tests 
- 
- 
- 
- 
- 
- 
- 
- tools 
- 
- 
- 
- tools 
- 
- 
- 
- 
- 
- 
- 
- vendor 
- 
- 
- 
- vendor 
- 
- 
- 
- 
- 
- 
- 
- xtask 
- 
- 
- 
- xtask 
- 
- 
- 
- 
- 
- 
- 
- .gitignore 
- 
- 
- 
- .gitignore 
- 
- 
- 
- 
- 
- 
- 
- AGENTS.md 
- 
- 
- 
- AGENTS.md 
- 
- 
- 
- 
- 
- 
- 
- ATTRIBUTION.md 
- 
- 
- 
- ATTRIBUTION.md 
- 
- 
- 
- 
- 
- 
- 
- CLAUDE.md 
- 
- 
- 
- CLAUDE.md 
- 
- 
- 
- 
- 
- 
- 
- CONTRIBUTING.md 
- 
- 
- 
- CONTRIBUTING.md 
- 
- 
- 
- 
- 
- 
- 
- Cargo.lock 
- 
- 
- 
- Cargo.lock 
- 
- 
- 
- 
- 
- 
- 
- Cargo.toml 
- 
- 
- 
- Cargo.toml 
- 
- 
- 
- 
- 
- 
- 
- LICENSE-APACHE 
- 
- 
- 
- LICENSE-APACHE 
- 
- 
- 
- 
- 
- 
- 
- LICENSE-MIT 
- 
- 
- 
- LICENSE-MIT 
- 
- 
- 
- 
- 
- 
- 
- NOTICE 
- 
- 
- 
- NOTICE 
- 
- 
- 
- 
- 
- 
- 
- README.md 
- 
- 
- 
- README.md 
- 
- 
- 
- 
- 
- 
- 
- ROADMAP.md 
- 
- 
- 
- ROADMAP.md 
- 
- 
- 
- 
- 
- 
- 
- SECURITY.md 
- 
- 
- 
- SECURITY.md 
- 
- 
- 
- 
- 
- 
- 
- THIRD-PARTY-LICENSES.txt 
- 
- 
- 
- THIRD-PARTY-LICENSES.txt 
- 
- 
- 
- 
- 
- 
- 
- clippy.toml 
- 
- 
- 
- clippy.toml 
- 
- 
- 
- 
- 
- 
- 
- deny.toml 
- 
- 
- 
- deny.toml 
- 
- 
- 
- 
- 
- 
- 
- flake.lock 
- 
- 
- 
- flake.lock 
- 
- 
- 
- 
- 
- 
- 
- flake.nix 
- 
- 
- 
- flake.nix 
- 
- 
- 
- 
- 
- 
- 
- rustfmt.toml 
- 
- 
- 
- rustfmt.toml 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- Repository files navigation 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- SolidCraft 
- 
- An open-source parametric 3D CAD application built in pure Rust. 
- Sketch, constrain, and build solids with a parametric feature timeline. Change a dimension
+
+Open more actions menu 
+
+Latest commit 
+
+History 
+29,708 Commits 
+29,708 Commits 
+
+Folders and files 
+
+| Name | Name | Name | Last commit message | Last commit date |
+|---|---|---|---|---|
+| .agents/ skills | .agents/ skills | .agents/ skills | | |
+| .cargo | .cargo | .cargo | | |
+| .claude | .claude | .claude | | |
+| .config | .config | .config | | |
+| .github | .github | .github | | |
+| apps | apps | apps | | |
+| assets | assets | assets | | |
+| attribution/ pending | attribution/ pending | attribution/ pending | | |
+| crates | crates | crates | | |
+| docs | docs | docs | | |
+| examples | examples | examples | | |
+| packaging | packaging | packaging | | |
+| python | python | python | | |
+| scripts | scripts | scripts | | |
+| skills | skills | skills | | |
+| solidcore | solidcore | solidcore | | |
+| tests | tests | tests | | |
+| tools | tools | tools | | |
+| typescript | typescript | typescript | | |
+| vendor | vendor | vendor | | |
+| xtask | xtask | xtask | | |
+| .coderabbit.yaml | .coderabbit.yaml | .coderabbit.yaml | | |
+| .gitattributes | .gitattributes | .gitattributes | | |
+| .gitignore | .gitignore | .gitignore | | |
+| AGENTS.md | AGENTS.md | AGENTS.md | | |
+| ATTRIBUTION.md | ATTRIBUTION.md | ATTRIBUTION.md | | |
+| CLAUDE.md | CLAUDE.md | CLAUDE.md | | |
+| CONTRIBUTING.md | CONTRIBUTING.md | CONTRIBUTING.md | | |
+| Cargo.lock | Cargo.lock | Cargo.lock | | |
+| Cargo.toml | Cargo.toml | Cargo.toml | | |
+| DISCLAIMER.md | DISCLAIMER.md | DISCLAIMER.md | | |
+| LICENSE-APACHE | LICENSE-APACHE | LICENSE-APACHE | | |
+| LICENSE-BRAND | LICENSE-BRAND | LICENSE-BRAND | | |
+| LICENSE-MIT | LICENSE-MIT | LICENSE-MIT | | |
+| NOTICE | NOTICE | NOTICE | | |
+| README.md | README.md | README.md | | |
+| ROADMAP.md | ROADMAP.md | ROADMAP.md | | |
+| SECURITY.md | SECURITY.md | SECURITY.md | | |
+| THIRD-PARTY-LICENSES.txt | THIRD-PARTY-LICENSES.txt | THIRD-PARTY-LICENSES.txt | | |
+| clippy.toml | clippy.toml | clippy.toml | | |
+| deny.toml | deny.toml | deny.toml | | |
+| flake.lock | flake.lock | flake.lock | | |
+| flake.nix | flake.nix | flake.nix | | |
+| pixi.lock | pixi.lock | pixi.lock | | |
+| pixi.toml | pixi.toml | pixi.toml | | |
+| rust-toolchain.toml | rust-toolchain.toml | rust-toolchain.toml | | |
+| rustfmt.toml | rustfmt.toml | rustfmt.toml | | |
+| View all files | View all files | View all files | | | 
+
+Repository files navigation 
+
+SolidCraft 
+
+An open-source parametric 3D CAD application built in pure Rust. Sketch, constrain, and build solids with a parametric feature timeline. Change a dimension
 and watch your model rebuild. Run it on your desktop, in your browser, or let AI agents
 model through the built-in MCP server. 
- 
- A Raspberry Pi 4 case from an empty design: a sketch dimensioned with the board's parameters, extrude, fillet, shell, the rim rounded in one pick, an M2.5 standoff patterned on the 58 × 49 mm hole rectangle, port cut-outs, vent slots, "Pi 4" engraved in DejaVu Sans Bold and a PETG material defined in the design, with its mass in Properties, then height 24 → 32 mm in Parameters and it all rebuilds. 9× playback. Full video , recorded with the demo script . 
- Download 
- 
- 
- Windows: download and run the installer .
-Also for ARM64 and 32-bit PCs, or as a portable zip that runs without installing. 
- macOS: open the disk image and drag SolidCraft into Applications
-(Apple silicon and Intel). 
- Linux: download the AppImage , allow it to run as a program and open it.
-Or install the .deb (Ubuntu, Debian, Mint) or .rpm (Fedora,
-openSUSE), or use Flatpak .
-With Snap: sudo snap install solidcraft ( Snap Store , or the .snap file ).
-For ARM64: AppImage , .deb , .rpm . 
- Web: try it in your browser , no install. 
- The downloads aren't signed yet. On Windows, if SmartScreen warns you, choose More info , then Run anyway . On macOS, the first time, right-click SolidCraft in Applications and choose Open . 
- Older versions, checksums and other formats are on the releases page .
-Install details, upgrading from earlier builds and building from source are in Getting started . 
- Documentation: the SolidCraft book (user guide,
-developer guide and command reference; sources in docs/book ). 
- Status: early but usable for simple parts. 75 of 76 public reference parts
-match their analytic or FreeCAD-computed volume, area, centre of mass and bounding box
-( docs/oracle.md ); the other is a tracked bug.
-These checks do not establish complete geometric or workflow equivalence. The commands SolidCraft has
-are listed by area in docs/features.md ; status and plans are in ROADMAP.md .
-Open work and known bugs are in GitHub issues ,
-and help is welcome: see CONTRIBUTING.md . 
- Built with SolidCraft 
- 
- 
- SELENE, a scientific rover built entirely through SolidCraft's MCP server by @0xlillith : 3,323 editable timeline steps that
-rebuild with no errors, replayed here at 2× speed. Full video · download the editable model . 
- What works 
- 
- Sketches on origin planes, offset planes or planar faces: lines, rectangles, circles,
-arcs, polygons, slots, ellipses, fit/control splines, conics and text; construction geometry,
-projection, trimming, fillets and chamfers, including corners at the origin.
-New face attachments retain supported construction identities and chosen occurrences;
-missing sources expose an explicit plane repair workflow. See face attachments .
-Explicitly closed fit splines and closed associative offsets use periodic C2 interpolation.
-Supported convex line-and-arc offsets retain their identity when an inset consumes corner
-arcs, and linked extrusions follow the current boundary. Breaking the association freezes
-the boundary and keeps existing extrusions usable.
-Curve drawing and picking adapt together to zoom and display scale, including small circles
-at Fit and sketches in placed components. 
- Constraints and dimensions solved by our own solver. Points the constraints fix relative
-to known geometry are placed exactly by construction (loci intersections and rigid-cluster
-decomposition, after Owen 1991 and Fudos–Hoffmann 1997); Levenberg–Marquardt solves the rest,
-and the rank of its Jacobian gives the remaining degrees of freedom. Constraints: coincident,
-point on curve, horizontal/vertical, parallel, perpendicular, tangent, curvature (G2), equal,
-concentric, collinear, midpoint, symmetry, fix; linear, aligned, horizontal, vertical,
-point-to-line, radius, diameter, angle, arc sweep, arc length and slot length dimensions driven
-by parameters. Over-constraining edits are rejected; fully constrained geometry turns black.
-Dragging solves the sketch every frame and rebuilds the model once, when the drag ends.
-Select a line or its two endpoints, type its dimension and press Enter to commit one undo
-step; with Sketch Dimension it's D, click, type, Enter. Fit keeps sketch geometry clear of the palette and navigation controls. 
- Profiles found automatically, including regions split by lines and holes inside outlines.
-Newly captured complete adaptive boundaries retain their outer and hole source identities
-when spline span counts change. Partial or ambiguous boundaries do not qualify. 
- Features on a parametric timeline: extrude, revolve, sweep, loft, fillet/chamfer,
-shell, draft, holes, threads, patterns, mirror, split, combine, move and construction geometry.
-The timeline rebuilds incrementally; features can be edited, suppressed, renamed, reordered
-and deleted. Supported geometry and current limitations are described in ROADMAP.md .
-New revolves preserve symmetric and two-sided angular placement across reversed axes;
-older designs retain their saved convention when reopened or edited. 
- Parameters and configurations with unit-aware expressions ( 2 * width + 5 mm , angle / 2 ), ordered rules, feature suppression and per-row body materials/appearances. 
- Assemblies with nested components and occurrences, joints, motion studies, contact sets,
-interference and material-aware mass properties. Recorded body transfers preserve modelling
-history and world placement; 3D sketch wires retain their coordinate frames through edits. 
- Sheet metal with flanges, hems, fold/unfold/refold, material cutouts, flat patterns,
-retained shallow prismatic pockets, exact line/arc/circle DXF outlines and bend tables;
-plastic enclosure features and rules. Pocket depth and side survive unfold/refold and appear
-separately from through-hole outlines in the flat preview and DXF. 
- Files : design containers ( .solidcraft ) with lossless binary mesh payloads;
-plain JSON remains supported for opening, Save As and export. Desktop Open can show a saved
-provisional picture from warm geometry caches while rebuilding before editing; caches never
-replace the parametric design. Export to STEP (AP242 with body names, colours and
-components as assemblies; revolved faces as native planes, cylinders, cones, spheres and tori),
-IGES 5.3 (manifold solid B-reps with names and colours), 3MF, STL (binary/ASCII) and OBJ;
-3MF, STL and OBJ import as mesh bodies (they render, measure, move and export; solid features
-need B-rep bodies). Convert Mesh reconstructs supported closed constant-section parts
-as parametric solids with planar and circular cylindrical faces;
-STEP import (AP203/AP214/AP242 solids, assemblies, units, names, colours) and IGES import
-(manifold solid B-reps, or trimmed and bounded surfaces sewn into solids) as a base feature
-that later features build on — open a .step / .stp / .igs / .iges file, insert one into a
-design, or drop it on the window ( docs/step-import.md ). 
- Desktop app (egui + wgpu): toolbar with workspace tabs, browser, timeline, 3D viewport with
-axis view and navigation bar, sketch tools, feature dialogs, command palette, and a JSON-lines
-control channel so agents and tests can drive it.
-Feature errors and Help can open an editable Create Issue draft with relevant context
-and an optional reviewed screenshot; opening GitHub does not submit the report. 
- Headless CLI solidcraft-cli : run command scripts, measure (volume, area, centre of mass,
-face/edge/vertex counts), export, render PNG snapshots and replay reference recipes. 
- MCP server solidcraft-cli mcp : AI agents model, measure and look at parts headless or
-in the running app (see below). 
- Build and run 
- 
- cargo run --release -p solidcraft -- --sample # desktop app with a sample part cargo run --release -p solidcraft-cli -- commands # the command registry cargo run --release -p solidcraft-cli -- run examples/bracket.json --out bracket.step
-cargo run --release -p solidcraft-cli -- snapshot examples/bracket.json --out bracket.png
-cargo run --release -p solidcraft -- part.step # open a STEP file as a new design cargo run --release -p solidcraft-cli -- eval part.step # measure an imported STEP file cargo xtask ci # fmt, clippy, tests, assets, layers, wasm 
- Windows builds: cargo xwin build --release --target x86_64-pc-windows-msvc -p solidcraft . 
- On Windows and Linux, SolidCraft detects a connected 3Dconnexion SpaceNavigator or SpaceMouse through its
-multi-axis HID interface. Move the cap to pan and zoom, and tilt or twist it to rotate the 3D view.
-While editing a sketch, the cap pans and zooms without changing the sketch view. The Navigation
-page in Preferences has an on/off switch and a speed control for the 3D mouse. 
- On Linux SolidCraft reads /dev/hidrawN directly, so the logged-in user needs access to the
-device. A udev rule that adds the uaccess tag does that, for example /etc/udev/rules.d/70-3d-mouse.rules for devices with 3Dconnexion's vendor id: 
- SUBSYSTEM=="hidraw", ATTRS{idVendor}=="256f", TAG+="uaccess" 
- Older SpaceNavigators use Logitech's vendor id 046d ; add a rule with their product id (see lsusb )
-instead of matching every Logitech device. Reload with sudo udevadm control --reload && sudo udevadm trigger , then replug the device. The Flatpak
-sandbox does not expose hidraw devices, so the 3D mouse only works with native builds there for now.
-Devices that send all six axes in HID report 1 (some homemade ones do) are recognised from their
-report descriptor, so they work as well. 
- In the browser: cd apps/solidcraft-web && trunk build --release --public-url ./ (WebGPU, or
-WebGL2 with ?webgl ; ?sample opens the sample part). 
- Scripts 
- 
- A script is a JSON list of commands, the same ones the UI runs: 
- { "commands" : [
- { "command" : " sketch.create " , "params" : { "plane" : " XY " }},
- { "command" : " sketch.rectangle.two_point " , "params" : { "p0" : [ 0 , 0 ], "p1" : [ 40 , 30 ]}},
- { "command" : " solid.extrude " , "params" : { "distance" : 20 }},
- { "command" : " solid.fillet " , "params" : { "edges" : [[ 0 , 0 , 10 ]], "radius" : 3 }}
-]} 
- AI agents (MCP) 
- 
- solidcraft-cli mcp is a Model Context Protocol server on
-stdio. Headless it runs its own design session; with --connect 127.0.0.1:PORT it drives the app
-started with solidcraft --control PORT , so you can watch the agent model. Tools: list_commands , execute , batch , inspect_design , measure , body_topology , set_parameter , screenshot (returns the image), export , undo , redo , new_design , open , save . Tool calls reach files only in the open design's folder (when it lies inside your home
-folder, never home itself or a hidden folder), SolidCraft's recovery folder and folders given with --allow-path DIR . Claude Code: claude mcp add solidcraft -- solidcraft-cli mcp . Details, client
-configuration and an example session: docs/mcp.md . 
- Architecture 
- 
- Layer Crates Role 
- L0 geom vectors, planes, profiles, meshes and their measures 
- L1 sketch , kernel , render constraint solver and profiles; the B-rep kernel boundary (truck); view math and CPU rasterizer 
- L2 doc parameters, expressions, the feature timeline and its incremental evaluation 
- L3 io design files, STL/OBJ/STEP/3MF export, STEP and 3MF/STL import features 
- L4 engine the session and the command registry (everything is a command) 
- L5 ui-egui , mcp the swappable desktop front end; the MCP server (headless or bridged to the app) 
- apps solidcraft , solidcraft-cli desktop app, headless CLI 
- Contributing 
- 
- Coming from Autodesk Fusion? SolidCraft uses familiar parametric CAD workflows: constrained
-sketches, solid features, an editable timeline, parameters and assemblies. See the roadmap for supported operations and current limitations. 
- See CONTRIBUTING.md : how to build and test, the code map, the clean-room
-and licence rules, and where help is wanted most. 
- Licence 
- 
- MIT OR Apache-2.0, at your option. Developed under the clean-room contribution rules ; third-party code and assets retain their
+
+Website · Download · Try it in the browser · Documentation · Discord · SolidCore 
+
+A Raspberry Pi 4 case from an empty design: a sketch dimensioned with the board's parameters, extrude, fillet, shell, the rim rounded in one pick, an M2.5 standoff patterned on the 58 × 49 mm hole rectangle, port cut-outs, vent slots, "Pi 4" engraved in DejaVu Sans Bold and a PETG material defined in the design, with its mass in Properties, then height 24 → 32 mm in Parameters and it all rebuilds. 6× playback with the idle pauses cut. Full video , recorded with the demo script . 
+Download 
+
+Windows: the installer . 
+macOS: the disk image (Apple silicon and Intel). 
+Linux: the AppImage , or a Snap package ( installation instructions , including ARM64). 
+Web: try it in your browser , no install. 
+ARM64 and 32-bit builds, portable zip, .deb, .rpm, Flatpak and the other packages are on the downloads page . The macOS app is signed with a Developer ID and notarized by
+Apple. The Windows files are unsigned for now ( code signing and privacy ),
+so SmartScreen may warn: choose More info , then Run anyway . On SolidCraft 0.11 to 0.14, download once by hand; see updating . 
+What works 
+
+Early but usable for simple parts: 75 of 76 public reference parts match their analytic or
+FreeCAD-computed volume, area, centre of mass and bounding box ( oracle ); the
+other is a tracked bug. 
+Sketches and constraints: lines, arcs, splines, text and more, solved by our own constraint solver, with parameter-driven dimensions. 
+Features: extrude, revolve, sweep, loft, fillet, chamfer, shell, draft, holes, threads, patterns, mirror, split and combine on an editable parametric timeline. 
+Parameters and configurations with unit-aware expressions. 
+Assemblies with joints, motion studies, contact sets, interference and mass properties. 
+Sheet metal with flanges, hems, fold/unfold and flat patterns. Choose how two edge flanges
+meet at a corner: Butt , Partial overlap or Full overlap . 
+Plastic enclosure features. 
+Files: STEP, IGES, 3MF, STL, OBJ and glTF in and out where supported, URDF export, .sc designs ( .solidcraft files from earlier releases still open). 
+Desktop app, browser app, headless CLI and MCP server , all running the same commands. 
+The full list is in docs/capabilities.md and docs/features.md ;
+status and plans are in ROADMAP.md . See also what people built , 3D mouse support and the architecture . 
+Build from source 
+
+cargo run --release -p solidcraft -- --sample # desktop app with a sample part cargo run --release -p solidcraft-cli -- commands # the command registry cargo run --release -p solidcraft-cli -- run examples/bracket.json --out bracket.step
+cargo xtask ci # fmt, clippy, tests, icons, assets, layers, wasm 
+More commands, the Windows cross-build and the browser build are in docs/building.md . 
+AI agents (MCP) 
+
+solidcraft-cli mcp is a Model Context Protocol server. Headless it
+runs its own design session, or with --connect it drives the running app so you can watch.
+Claude Code: claude mcp add solidcraft -- solidcraft-cli mcp . If a terminal doesn't find solidcraft-cli (older Windows installers don't put it on PATH ), give its full path (by default "C:\\Program Files\\SolidCraft\\solidcraft-cli.exe" ). Tools, access rules and an example session: docs/mcp.md . 
+Scripts 
+
+A script is a JSON list of the same commands the UI runs, executed with solidcraft-cli run .
+Format and example: docs/scripts.md . Pages can also be driven through the browser command API . 
+Plugins (experimental desktop runtime) 
+
+Plugins add separately distributed behaviour without compiling that behaviour into SolidCraft.
+The initial runtime loads WebAssembly components , explicitly requested by the user. Merely
+installing a folder, enabling it in Preferences, or opening a design never executes plugin code.
+The interface is experimental: WIT package craft:plugin@0.2.0 , capability commands@0.2 (plugins built for 0.1 still run). While
+it is 0.x a minor version may break the one before it; the host refuses a plugin that needs a
+capability it does not have, in plain words. Review a plugin again after an update. The desktop app and headless CLI use the same commands. Browser
+execution, automatic downloads and updates, custom panels, and plugin-defined parametric feature
+types are future work. 
+Install and inspect 
+
+A package is a folder named after its id, containing plugin.json and a .wasm component.
+Preferences > Plugins lists packages under the per-user data folder: %LOCALAPPDATA%/SolidCraft/plugins on Windows, ~/Library/Application Support/SolidCraft/plugins on macOS, and ${XDG_DATA_HOME:-~/.local/share}/solidcraft/plugins on Linux. Show in folder opens this location.
+You can also inspect and explicitly run a package in another folder. Nothing is downloaded by the host. 
+A minimal manifest looks like this. Plugin packages and examples are maintained outside this
+repository, as specified in the plugin RFC . 
+{ "id" : " example-box " , "name" : " Example box " , "version" : " 0.1.0 " , "description" : " Create an ordinary editable box from dimensions. " , "capabilities" : [ " commands@0.1 " ], "runtime" : { "module" : " plugin.wasm " , "entries" : [ " make " ], "commands" : [ " solid.box " ], "limits" : { "fuel" : 10000000 , "memory_mib" : 64 , "deadline_ms" : 5000 }
+}
+} 
+Run plugin.inspect with {"path":"/path/to/example-box"} through the CLI's JSON scripts, MCP execute , or the desktop control channel's engine.execute . It reads the manifest and component
+without executing them, returning the declared commands, limits and an approval SHA-256 hash.
+Review the author, code and declared rights before using that hash. Inspection does not approve a
+package. Existing metadata-only packages remain listable but cannot run until they declare a runtime. 
+Run explicitly 
+
+After reviewing the inspected package, execute: 
+{ "command" : " plugin.run " , "params" : { "path" : " /path/to/example-box " , "approval" : " <exact approval hash returned by plugin.inspect> " , "entry" : " make " , "params" : { "length" : 20 , "width" : 10 , "height" : 3 }
+}
+} 
+For example, save that command in a JSON array and use solidcraft-cli run commands.json .
+For the running desktop app, send it as the command and params of a standalone engine.execute request (see control protocol ). The native host runs
+it on a worker and keeps the window responsive. Stop or a design change discards the pending
+result; the host does not automatically rerun external code. Desktop batches and scripts must send plugin.run separately. Headless CLI scripts may include it as a normal command. 
+The hash binds both the exact manifest bytes and the component bytes , so an updated package
+requires a fresh inspection and permission review. It is a content identity, not a signature or an
+author's reputation. Agent chat asks before executing external plugin code. MCP and the control
+channel keep their existing file scopes: allow the package folder explicitly where needed. Naming
+a package never grants access to another folder. 
+User resource ceilings 
+
+The invocation defaults remain 10,000,000 fuel, 64 MiB of guest memory and 5000 ms .
+The default host ceilings remain 100,000,000,000 fuel and 128 MiB . A package can declare
+larger fuel, memory, command host-call or guest compute time budgets, but execution is refused until you explicitly raise the host
+ceilings and approve that exact package content. plugin.inspect is inert and reports the
+requested limits, current host_limits , within_host_limits and any limits_error even when
+a request is too large. 
+In the native GUI, open Preferences > Plugins , enter Max plugin fuel , Max plugin memory (MiB) , Max plugin host calls and Max plugin guest time (ms) ,
+then choose Apply or OK . Enter also accepts the values; Cancel reverts changes since the last Apply and Restore defaults resets this page.
+The settings persist in your user preferences and do not travel with saved designs. 
+For standalone CLI or headless MCP sessions, create a UTF-8 JSON file, for example plugin-limits.json containing: 
+{ "max_fuel" : 200000000000 , "max_memory_mib" : 512 , "max_host_calls" : 2000 , "max_deadline_ms" : 120000 } 
+Pass it explicitly when starting the process: 
+solidcraft-cli --plugin-limits plugin-limits.json run inspect-plugin.json --results
+solidcraft-cli --plugin-limits plugin-limits.json mcp --headless --allow-path /path/to/plugins 
+Missing fields use the original host ceilings. Connected desktop sessions use the GUI's
+preferences; CLI settings cannot override them. Positive integer fuel, host-call and guest
+deadline millisecond values up to u64::MAX are accepted without rounding. Guest memory is limited to 4096 MiB by the current Wasm32 ABI;
+that technical boundary requires a different runtime ABI to change. These settings do not change
+a package's declared budget, executes it, adds permissions, or retries a failed invocation.
+Review its manifest and component, obtain the content approval hash, and explicitly invoke it.
+A changed manifest budget requires a fresh approval hash. Keep the selected ceilings within your
+machine's available resources; they are limits on guest execution, not total SolidCraft memory
+or native CAD work. The guest compute deadline pauses during native host work. Its command
+ceiling defaults to 30 seconds, and the command host-call ceiling defaults to 256;
+larger approved requests need these ceilings raised. Existing requests still default to
+256 calls and 5 seconds of guest compute. 
+Standalone CLI runs and headless MCP use the plugins installed for the desktop app; approvals
+given there last for the run. Add --keep-plugin-approvals to keep them between runs, shared
+with the desktop app, so a plugin is installed and approved once, and --plugins-dir DIR to use
+a separate set of plugins and approvals, for example in CI. List kept approvals with solidcraft-cli --keep-plugin-approvals exec plugin.grants and take one back with solidcraft-cli --keep-plugin-approvals exec plugin.revoke '{"id":"PLUGIN_ID"}' ( Headless use ). 
+Permissions, results and saved designs 
+
+A plugin can call any command in the MCP catalog whose exact id its manifest lists. Commands that
+reach past the open design are grouped: file (saving, exporting, importing, inserting from files,
+libraries), doc (opening or switching designs), app (settings, window, diagnostics) and plugin (inspecting or running plugins). Each group is refused unless the manifest requests it in runtime.permissions.command_groups and the user grants it; this version has no grant UI yet.
+Filesystem calls require matching manifest permissions and approved folder grants. The clock
+requires its manifest permission; otherwise it returns a fixed epoch. No WASI, socket or process
+API is linked. A design container reserves plugins/<plugin-id>/ for a plugin's own data, kept
+and saved back untouched when the plugin is missing; plugins cannot read or write it until the storage capability arrives.
+Inspection commands can disclose model data, so review them as permissions too. In particular, the optional model.mesh permission exposes the requested body's evaluated vertices and triangles in its owning
+component's coordinates (millimetres), with explicit transfer limits. It performs no conversion. 
+Edits run against an isolated copy of the design. Only a successful call is adopted, as one Undo
+step . A trap, exhausted fuel, memory limit, invalid result or refused host call discards the
+transaction, preserving the previous design and undo/redo history. The host validates produced
+native features before accepting them. A plugin that catches a refused host call cannot commit an
+earlier partial edit. CPU-heavy guest loops are bounded by fuel and a deadline; the guide explains
+the separate cost of compiling a component and executing a granted native command. 
+The result is ordinary native features: they save, undo, redo and rebuild without the plugin.
+Removing the package disables future invocations; it does not remove the features already created.
+Changing the plugin's own parameters means another invocation in this first version; there is no
+plugin-owned timeline evaluation hook yet. Turn an installed plugin off in Preferences > Plugins
+to refuse subsequent desktop calls. Disabling it or changing resource ceilings during a pending
+call prevents adoption. CLI
+processes have their own session policy and do not read the desktop app's preferences. 
+See the runtime and author guide for the complete manifest, supported
+command boundary, limits, build options, tests and current restrictions.
+For step-by-step package checks and expected results, see the English test guide . The existing parametric plugin design remains a separate future phase. 
+Contributing 
+
+Help is welcome. CONTRIBUTING.md covers how to build and test, the code map,
+the clean-room and licence rules, and where help is wanted most. Open work is in GitHub issues ; chat is on Discord . 
+Sponsors 
+
+SolidCraft's continuous integration runs on Blacksmith , which
+sponsors its CI minutes. 
+Disclaimer 
+
+The files in this repository are provided as is, without warranty, liability or indemnity, and
+Tangency Labs and the contributors accept no responsibility for any harmful or unlawful use of
+them: read DISCLAIMER.md . 
+Licence 
+
+MIT OR Apache-2.0, at your option. Developed under the clean-room contribution rules ; third-party code and assets retain their
 documented licences and attribution. 
- SolidCraft is independent. Behaviour is designed from public documentation, general CAD
+That includes the user interface code: the UI kit, the theme's design tokens, the look's glyphs,
+themes and icon code. SolidCraft's branding and artwork are licensed separately, under LICENSE-BRAND : the SolidCraft name, logo, app icon and brand kit, and the
+interface icon artwork (the SVG masters in crates/look/icons/design/svg ). Use them freely as part
+of SolidCraft. Using them in another program or product needs the maintainers' written permission
+first. ATTRIBUTION.md lists the licence of every asset file. 
+SolidCraft is independent. Behaviour is designed from public documentation, general CAD
 conventions and user feedback. Reference tests use analytic values and open-source tools.
-SolidCraft is not affiliated with, sponsored by or endorsed by Autodesk. Autodesk and
-Fusion are trademarks of Autodesk, Inc. 
- 
- 
- 
- 
- 
- 
- 
- 
- About 
- SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. 
- bherbruck.github.io/solidcraft/ 
- Topics 
- 3d-modeling brep cad egui mcp parametric-cad rust step wasm 
- Resources 
- Readme 
- 
- Contributing 
- Contributing 
- Security policy 
- Security policy 
- Activity 
- 
- Stars 
- 1.8k stars 
- Watchers 
- 18 watching 
- Forks 
- 173 forks 
- 
- 
- Report repository 
- 
- Releases 
- 
- 
- 
- Sponsor this project 
- 
- 
- Packages 
- 
- 
- Used by 
- 
- 
- Contributors 
- 
- 
- Languages
+SolidCraft is not affiliated with, sponsored by or endorsed by Autodesk, Dassault Systèmes, PTC,
+Siemens or any other CAD vendor. Fusion, AutoCAD, Inventor, SolidWorks, CATIA, Onshape, Creo, Blender and
+Tinkercad are trademarks of their respective owners, named only to describe compatibility
+(see NOTICE ). 
+
+About 
+SolidCraft: an open-source parametric 3D CAD application built in pure Rust. Desktop, web, and automation through MCP. 
+solidcraft.io 
+Topics 
+3d-modeling brep cad egui mcp parametric-cad rust step wasm 
+Resources 
+Readme 
+
+Contributing 
+Contributing 
+Security policy 
+Security policy 
+Activity 
+Custom properties 
+
+Stars 
+20.1k stars 
+Watchers 
+127 watching 
+Forks 
+2.9k forks 
+
+Report repository 
+
+Releases 
+
+Sponsor this project 
+
+Packages 
+
+Used by 
+
+Contributors 
+
+Languages

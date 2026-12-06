@@ -1,11 +1,13 @@
 ---
-type: rss-capture
-created: 2026-07-31
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-07-31
+published: Thu, 30 Jul 2026 14:29:27 +0000
 source: https://hackerpublicradio.org/
-published: "Thu, 30 Jul 2026 14:29:27 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
+type: rss-capture
 ---
 
 # Hacker Public Radio
@@ -13,24 +15,25 @@ published: "Thu, 30 Jul 2026 14:29:27 +0000"
 > Nguồn: https://hackerpublicradio.org/ · 📅 Thu, 30 Jul 2026 14:29:27 +0000
 
 Hacker Public Radio is a technology focused podcast that releases shows every weekday Monday to Friday. Our shows are produced by listeners like you and can be on any topic that is of interest to hackers, hobbyists, makers, etc. We are a welcoming community that offers positive feedback and encourages respectful debate. 
- 
- 
- 
- Record 
- Schedule 
- Subscribe 
- Listen 
- 
- 
- 
- Hosts 
- Series 
- About 
- Search 
- 
- 
- 
- hpr4694 (2026-07-30) :: HPR Beer Garden 16 - Belgian Blonde by Kevie Kevie and Dave talk about Belgian Blonde Ales hpr4693 (2026-07-29) :: Amateur Radio Field Days by Archer72 Archer72 talks briefly about the worldwide Amateur Radio Field Days hpr4692 (2026-07-28) :: Noise Music Tutorial 2: Using Audacity to Make Noise by TheDUDE A tutorial and explainging different ways to make Noise music using audacity hpr4691 (2026-07-27) :: Viva la Coda by Lee or C++ and all its friends hpr4690 (2026-07-24) :: Playing Civilization V, Part 14 by Ahuka We conclude a sample game of Civilization V hpr4689 (2026-07-23) :: Cheap Yellow Display Project Part 8: Writing the code by Trey How we wrote the code to make this whole thing work hpr4688 (2026-07-22) :: Downloading Podcasts with a Shell Script by Whiskeyjack The basic principles of downloading podcasts using your own shell scripts. hpr4687 (2026-07-21) :: UNIX Curio #11 - Merging Files by Vance Bringing your data together hpr4686 (2026-07-20) :: Debugging Security Cameras: Firmware Updates, Python Scripts and Windows Workarounds by operat0r Debug a Uniview camera using Python scripts, firmware updates and Windows hacks. hpr4685 (2026-07-17) :: Listening to SSB stations in the early 1980s by Lennart Benschop Lennart tells how he could listen to SSB stations on shortwave on a radio without SSB capability. More Episodes… 
- 
- 
- Comment 1: Jim DeVore on 2026-07-28 03:43:23: "Great episode!" on hpr4684 (2026-07-16) "Sim Racing on the cheap!" by operat0r Comment 2: Whiskeyjack on 2026-07-23 19:14:55: "Response to candycanearter07 in HPR4688" on hpr4688 (2026-07-22) "Downloading Podcasts with a Shell Script" by Whiskeyjack Comment 1: candycanearter07 on 2026-07-22 23:14:22: "cool solution" on hpr4688 (2026-07-22) "Downloading Podcasts with a Shell Script" by Whiskeyjack Comment 1: Archer72 on 2026-07-22 13:43:46: "Reading" on hpr4681 (2026-07-13) "My Disabilities" by Antoine Comment 1: The_Dud3 on 2026-07-22 02:07:59: "Favorite Malt Liquores/Super Strong Lagers" on hpr4669 (2026-06-25) "HPR Beer Garden 14 - Super Strong Lager" by Kevie Comment 1: Lucinda on 2026-07-21 10:53:42: "Thank you" on hpr4685 (2026-07-17) "Listening to SSB stations in the early 1980s" by Lennart Benschop Comment 4: Vance on 2026-07-12 03:20:02: "Sorry, xmanmonk" on hpr4677 (2026-07-07) "UNIX Curio #10 - Checksums and Hashes" by Vance Comment 2: Whiskeyjack on 2026-07-09 22:48:47: "Reply to candycanearter07 on HPR4678" on hpr4678 (2026-07-08) "High Resolution Elapsed Time in Shell Scripts" by Whiskeyjack Comment 1: candycanearter07 on 2026-07-09 14:38:32: "cool ep" on hpr4678 (2026-07-08) "High Resolution Elapsed Time in Shell Scripts" by Whiskeyjack Comment 3: Vance on 2026-07-09 01:50:23: "Thanks, and systemd as a future topic" on hpr4677 (2026-07-07) "UNIX Curio #10 - Checksums and Hashes" by Vance More Comments…
+
+Welcome every TimeZone ! 
+If you keep talking, we'll keep recording. 
+For those who don't know, on New Year's Eve 2026-12-31 10:00 UTC (5:00 AM EST) , we will have a recording going on the HPR Mumble server for anyone to come on 
+and say "Happy New Year" and talk about whatever they want. 
+We will leave the recording going until at least 2027-01-01 12:00 UTC (7:00 AM EST) , and keep recording until the conversation stops. 
+So please stop in. Say "Hi" and maybe join in the conversation with other HPR listeners and contributors. It's always a good time!! 
+More information… 
+
+Record 
+Schedule 
+Subscribe 
+Listen 
+
+Hosts 
+Series 
+About 
+Search 
+
+hpr4785 (2026-12-04) :: Software Defined Radio by Lee Lee runs SDR++ on Linux and listens to classical music on an FM station hpr4784 (2026-12-03) :: HPR Beer Garden 24 - Trappist Ale by Kevie Kevie, Paul and Dave talk about Trappist Ales hpr4783 (2026-12-02) :: District Watch. by Antoine Wordplay (à la trollercoaster, almost at its feet?) hpr4782 (2026-12-01) :: Doctor Who Episodes Found by Ahuka Two episodes of classic Doctor Who have been found hpr4781 (2026-11-30) :: Open Source, Games and Driving by Elsbeth A conversation between Elsbeth and Lee hpr4780 (2026-11-27) :: Robert A. Heinlein: Other Short Works by Ahuka We look at the shorter works Heinlein produced that are very notable. hpr4779 (2026-11-26) :: Clarification on the use of neural networks on HPR by Ken Fallon Ken discusses the AI and requests shows for and against. hpr4778 (2026-11-25) :: Programmable Logic Controls - Episode 8 by Whiskeyjack A brief overview of industrial control systems. hpr4777 (2026-11-24) :: Improvements to the HPR Community News by Ken Fallon Ken reflects on the history and the future of the HPR Community News. TL;DL You can help hpr4776 (2026-11-23) :: Just filling in the schedule by TheDUDE I have been sick all month , so had to delay recording my normal show, so here's this More Episodes… 
+
+Comment 12: Ken Fallon on 2026-12-03 17:40:44: "stuff you need to know" on hpr4776 (2026-11-23) "Just filling in the schedule " by TheDUDE Comment 11: Steve Barnes on 2026-12-02 22:57:30: "Right…" on hpr4776 (2026-11-23) "Just filling in the schedule " by TheDUDE Comment 1: Sergeo on 2026-12-02 15:45:10: "Thanks for the heads up" on hpr2225 (2017-02-10) "FOSDEM 2017 K (level 2 Stands 10 to 19)" by Ken Fallon Comment 10: Ken Fallon on 2026-12-01 20:24:46: "Yes several but ..." on hpr4776 (2026-11-23) "Just filling in the schedule " by TheDUDE Comment 9: Steve Barnes on 2026-12-01 19:38:29: ""HPR first…"" on hpr4776 (2026-11-23) "Just filling in the schedule " by TheDUDE Comment 8: Ken Fallon on 2026-12-01 15:07:32: "We do have a HPR first policy" on hpr4776 (2026-11-23) "Just filling in the schedule " by TheDUDE Comment 7: Kevin O'Brien on 2026-11-30 22:57:57: "I think you misunderstood" on hpr4776 (2026-11-23) "Just filling in the schedule " by TheDUDE Comment 2: Whiskeyjack on 2026-11-30 18:15:17: "Reply to Archer72 on electrical frequency" on hpr4788 (2026-12-09) "Electrical Power Frequency Standards" by Whiskeyjack Comment 6: candycanearter07 on 2026-11-30 13:44:14: "new eps" on hpr4776 (2026-11-23) "Just filling in the schedule " by TheDUDE Comment 1: Archer72 on 2026-11-29 22:47:31: "Opinion on use of certain voice clones" on hpr4779 (2026-11-26) "Clarification on the use of neural networks on HPR" by Ken Fallon More Comments…

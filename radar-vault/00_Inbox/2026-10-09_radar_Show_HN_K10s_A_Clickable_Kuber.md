@@ -1,11 +1,13 @@
 ---
-type: rss-capture
-created: 2026-10-09
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-10-09
+published: Thu, 08 Oct 2026 18:29:06 +0000
 source: https://github.com/p10node/k10s
-published: "Thu, 08 Oct 2026 18:29:06 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
+type: rss-capture
 ---
 
 # Show HN: K10s – A Clickable Kubernetes TUI (Go, Bubble Tea)
@@ -13,334 +15,150 @@ published: "Thu, 08 Oct 2026 18:29:06 +0000"
 > Nguồn: https://github.com/p10node/k10s · 📅 Thu, 08 Oct 2026 18:29:06 +0000
 
 Branches Tags 
- 
- 
- 
- 
- 
- 
- 
- Open more actions menu 
- 
- 
- 
- Latest commit 
- 
- 
- History 
- 28 Commits 
- 28 Commits 
- 
- 
- 
- 
- Folders and files 
- Name Name Last commit message 
- Last commit date 
- 
- .github/ workflows 
- 
- 
- 
- .github/ workflows 
- 
- 
- 
- 
- 
- 
- 
- assets 
- 
- 
- 
- assets 
- 
- 
- 
- 
- 
- 
- 
- cmd/ shot 
- 
- 
- 
- cmd/ shot 
- 
- 
- 
- 
- 
- 
- 
- docs 
- 
- 
- 
- docs 
- 
- 
- 
- 
- 
- 
- 
- examples 
- 
- 
- 
- examples 
- 
- 
- 
- 
- 
- 
- 
- internal 
- 
- 
- 
- internal 
- 
- 
- 
- 
- 
- 
- 
- .gitignore 
- 
- 
- 
- .gitignore 
- 
- 
- 
- 
- 
- 
- 
- Justfile 
- 
- 
- 
- Justfile 
- 
- 
- 
- 
- 
- 
- 
- LICENSE 
- 
- 
- 
- LICENSE 
- 
- 
- 
- 
- 
- 
- 
- README.md 
- 
- 
- 
- README.md 
- 
- 
- 
- 
- 
- 
- 
- go.mod 
- 
- 
- 
- go.mod 
- 
- 
- 
- 
- 
- 
- 
- go.sum 
- 
- 
- 
- go.sum 
- 
- 
- 
- 
- 
- 
- 
- install.sh 
- 
- 
- 
- install.sh 
- 
- 
- 
- 
- 
- 
- 
- main.go 
- 
- 
- 
- main.go 
- 
- 
- 
- 
- 
- 
- 
- main_test.go 
- 
- 
- 
- main_test.go 
- 
- 
- 
- 
- 
- 
- 
- uninstall.sh 
- 
- 
- 
- uninstall.sh 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- 
- Repository files navigation 
- 
- 
- 
- 
- 
- 
- 
- The Kubernetes terminal UI you can click . 
- 
- k9s taught us to live in the terminal. k10s makes that terminal
-point-and-click, instantly searchable, themeable - and gives it an AI that
-already knows your cluster, namespace and selected object. 
- 
- Install · Try it with no cluster · Features · k9s → k10s · Docs · Build log 
- 
- A real terminal capture of k10s demo running - just screenshot , on the offline demo backend. Every frame in these docs comes out of the running binary, never hand-drawn. 
- 
- Why k10s 
- 
- A cluster dashboard is something you open twenty times a day, usually while
+
+Open more actions menu 
+
+Latest commit 
+
+History 
+141 Commits 
+141 Commits 
+
+Folders and files 
+
+| Name | Name | Name | Last commit message | Last commit date |
+|---|---|---|---|---|
+| .github | .github | .github | | |
+| assets | assets | assets | | |
+| cmd/ shot | cmd/ shot | cmd/ shot | | |
+| docs | docs | docs | | |
+| examples | examples | examples | | |
+| internal | internal | internal | | |
+| packaging/ homebrew | packaging/ homebrew | packaging/ homebrew | | |
+| .gitignore | .gitignore | .gitignore | | |
+| Justfile | Justfile | Justfile | | |
+| LICENSE | LICENSE | LICENSE | | |
+| README.md | README.md | README.md | | |
+| SECURITY.md | SECURITY.md | SECURITY.md | | |
+| go.mod | go.mod | go.mod | | |
+| go.sum | go.sum | go.sum | | |
+| install.sh | install.sh | install.sh | | |
+| main.go | main.go | main.go | | |
+| main_test.go | main_test.go | main_test.go | | |
+| uninstall.sh | uninstall.sh | uninstall.sh | | |
+| View all files | View all files | View all files | | | 
+
+Repository files navigation 
+
+The Kubernetes terminal UI you can click . 
+
+k9s taught us to live in the terminal. k10s makes that terminal
+point-and-click, searchable and themeable. The experimental AI prompt is
+disabled in this build; it is not an available cluster investigation tool. 
+
+Install · Try it with no cluster · Features · k9s → k10s · Docs · Build log 
+
+A real terminal capture of k10s demo running - just screenshot , on the offline demo backend. Every frame in these docs comes out of the running binary, never hand-drawn. 
+
+Why k10s 
+
+A cluster dashboard is something you open twenty times a day, usually while
 something is on fire. The two things that matter are how fast it opens and how little you have to remember . 
- Nothing is hidden behind memorised keys. The actions that apply to the
+Nothing is hidden behind memorised keys. The actions that apply to the
 thing you selected are listed, right there, in their own pane. Click one,
 or press the letter next to it. 
- Your mouse works. Click a row, click a pane, click [ zoom ] , click ns default ▾ , scroll the table. Every border button is real. 
- One search box for the whole cluster. ctrl+p searches resource kinds and objects together. No prefix language to learn. 
- It opens instantly. Startup registers zero watches and waits for
+Your mouse works. Click a row, click a pane, click [ zoom ] , click ns default ▾ , scroll the table. Every border button is real. 
+One search box for the whole cluster. ctrl+p searches resource kinds and objects together. No prefix language to learn. 
+It opens instantly. Startup registers zero watches and waits for
 nothing - informers start lazily, per kind, the first time you look at
 one. Opening Pods watches pods, not every Secret and Event you own.
 ( how, and the regression guards ) 
- AI that can see the screen. ctrl+a , ask in plain English. The current
-context, namespace, kind and selected object are injected into the prompt,
-so "why is this pod unhealthy?" means this pod. 
- It updates itself. /update installs the newest release over the
-running binary - checksum-verified, atomic, offers to restart into it. 
- Your k9s-style command plugins fit. Put scoped shortcuts in ~/.k10s/plugins.yaml ; they appear beside built-in actions and receive the
+Explicit feature status. The AI integration is being reworked and is
+disabled. ctrl+a explains that status rather than sending a request. 
+It updates itself. /update installs the newest release over the
+running binary - checksum-verified, atomic, offers to restart into it. On
+a Homebrew install it points at brew upgrade k10s instead. 
+Your k9s-style command plugins fit. Put scoped shortcuts in ~/.config/k10s/plugins.yaml ; they appear beside built-in actions and receive the
 selected object, namespace, context and column values. 
- Try it in 30 seconds (no cluster required) 
- 
- k10s ships an offline demo backend: a realistic cluster to click around in,
+Try it in 30 seconds (no cluster required) 
+
+k10s ships an offline demo backend: a realistic cluster to click around in,
 including a CrashLoopBackOff to poke at. It is opt-in , because sample
 data should never be mistaken for your machine. 
- git clone https://github.com/p10node/k10s && cd k10s
+git clone https://github.com/p10node/k10s && cd k10s
 go run . demo # the sample cluster - fake data, clearly labelled go run . # your real cluster, or "No cluster" if there isn't one 
- The demo is a context , not a mode. k10s demo opens on it, /demo switches to it from anywhere, and :ctx always lists it (labelled k10s demo · sample data , with a legend under the list). To leave it,
+The demo is a context , not a mode. k10s demo opens on it, /demo switches to it from anywhere, and :ctx always lists it (labelled k10s demo · sample data , with a legend under the list). To leave it,
 pick any other context - there is no separate exit. While it is up the
 header carries a DEMO marker, so no frame of it can be mistaken for a real
 cluster. 
- Plain k10s reads the same kubeconfig kubectl does ( $KUBECONFIG , else ~/.kube/config ) and shows what that context can reach - and nothing else.
+Plain k10s reads the same kubeconfig kubectl does ( $KUBECONFIG , else ~/.kube/config ) and shows what that context can reach - and nothing else.
 With no kubeconfig, or a context whose API server does not answer, the main
 panel says No cluster and points at the way in: r retries, :ctx picks
 another context, /setup has the kubectl and kubeconfig links. docs/cluster-setup.md is the same guide, longer. 
- Install 
- 
- curl -fsSL https://p10node.com/k10s/install.sh | sh 
- macOS and Linux, amd64 and arm64 . It picks the right prebuilt binary,
+Install 
+
+curl -fsSL https://p10node.com/k10s/install.sh | sh 
+macOS and Linux, amd64 and arm64 . It picks the right prebuilt binary,
 verifies its sha256 against the release manifest, and installs it into /usr/local/bin (or ~/.local/bin when that needs a password it cannot
 ask for). --dir , --version and --no-sudo are in docs/install.md ,
-along with how to read it before you run it and the matching uninstall.sh . 
- With Go on the box: 
- go install github.com/p10node/k10s@latest 
- Or from a clone, which also stamps the version into the binary: 
- git clone https://github.com/p10node/k10s && cd k10s
+along with how to read it before you run it, how to check a release's signed
+build provenance, and the matching uninstall.sh . 
+With Homebrew, on macOS or Linux: 
+brew install p10node/tap/k10s 
+It installs the same prebuilt binary, checked against the release's sha256,
+and brew upgrade k10s keeps it current. Installing by the full name trusts
+that one formula, which Homebrew 6 and later ask of a tap; docs/install.md has the short-name and Brewfile
+versions. 
+With Go on the box: 
+go install github.com/p10node/k10s@latest 
+Or from a clone, which also stamps the version into the binary: 
+git clone https://github.com/p10node/k10s && cd k10s
 just install # → $GOBIN/k10s, version-stamped 
- Prebuilt static binaries for darwin/amd64, darwin/arm64, linux/amd64,
+Prebuilt static binaries for darwin/amd64, darwin/arm64, linux/amd64,
 linux/arm64 and windows/amd64 are published on every tag — Windows is the
 one platform the installer script sends to the release page instead. Every later
 upgrade is just: 
- k10s update 
- Then run it: 
- k10s # your current kubeconfig context k10s demo # the built-in sample cluster, no cluster needed k10s --readonly # look, never touch: nothing that changes the cluster k10s --version # which build is this 
- What you get 
- 
- Every resource, grouped the way you think about them 
- 
- 30 kinds across Workloads · Network · Config · Storage · RBAC · Cluster ·
+k10s update 
+On a Homebrew install that is brew upgrade k10s : k10s update says so and
+leaves Homebrew's copy alone. 
+Then run it: 
+k10s # your current kubeconfig context k10s demo # the built-in sample cluster, no cluster needed k10s --readonly # look, never touch: nothing that changes the cluster k10s --version # which build is this 
+What you get 
+
+Every resource, grouped the way you think about them 
+
+30 kinds across Workloads · Network · Config · Storage · RBAC · Cluster ·
 Custom Resources , each with a live row count for the current namespace.
 Your CRDs are discovered automatically - no configuration. 
- Groups fold: space , left or a click on the header, remembered across
+Groups fold: space , left or a click on the header, remembered across
 restarts, with Config/Storage/RBAC folded to begin with. A folded group also
 asks your cluster for nothing - the sidebar is what decides which kinds get
 counted, and counting is one limit=1 request per visible kind, six at a
 time, with refusals remembered. 
- Pods · Deployments · ReplicaSets · StatefulSets · DaemonSets · Jobs ·
+Pods · Deployments · ReplicaSets · StatefulSets · DaemonSets · Jobs ·
 CronJobs · HPAs · Services · Endpoints · Ingresses · NetworkPolicies ·
 ConfigMaps · Secrets · ResourceQuotas · LimitRanges · PDBs · PVCs · PVs ·
 StorageClasses · ServiceAccounts · Roles · RoleBindings · ClusterRoles ·
 ClusterRoleBindings · Nodes · Namespaces · Events · CRDs · Custom Resources 
- The whole day-2 toolkit, on single keys 
- 
- 
- d describe real kubectl describe output, from the API 
- y YAML the live object 
- l logs follows ( -f ), newest at the bottom, scroll back 500 lines 
- s shell a real interactive exec session - raw TTY, resize-aware, in-panel 
- p port-forward real SPDY forward, start/stop from the pane 
- m top pod/node metrics, per container, with requests vs limits 
- e edit · r restart · c scale rollout restart, scale, $EDITOR 
- o / u cordon-uncordon / drain - offered only when Nodes is selected 
- D delete red confirm modal, because it should be scary 
- Add your own scoped actions with the core k9s plugins.yaml format. They can
+The whole day-2 toolkit, on single keys 
+
+| d describe | real kubectl describe output, from the API |
+|---|---|
+| y YAML | the live object |
+| l logs | follows ( -f ), newest at the bottom, scroll back 500 lines |
+| s shell | a real interactive exec session - raw TTY, resize-aware, 2000-line scrollback + wheel, in-panel |
+| S shell (terminal) | quits k10s into the same shell, in your own terminal |
+| p port-forward | real SPDY forward, start/stop from the pane |
+| m top | pod/node metrics, per container, with requests vs limits |
+| e edit · r restart · c scale | rollout restart, scale, $EDITOR |
+| o / u | cordon-uncordon / drain - offered only when Nodes is selected |
+| D delete | red confirm modal, because it should be scary | 
+Add your own scoped actions with the core k9s plugins.yaml format. They can
 run foreground or background commands, request confirmation, override a
 built-in shortcut deliberately, and are clickable in the same pane. See the plugin guide and installable example . 
- Logs that follow, in the pane you were already looking at ( z to zoom) 
- 
- ╭─ logs -f billing-worker-6f8d9c5b7-qq91x ────────────────────────────────── [ close ] [ restore ] ╮
+Logs that follow, in the pane you were already looking at ( z to zoom) 
+
+╭─ logs -f billing-worker-6f8d9c5b7-qq91x ────────────────────────────────── [ close ] [ restore ] ╮
 │ 8 2026-08-25T08:12:18.331Z INFO http GET /v1/users/me 200 3.1ms │
 │ trace=44b1e2f9 │
 │ 7 2026-08-25T08:12:21.660Z INFO worker flushed batch size=250 dur=41ms │
@@ -354,77 +172,84 @@ built-in shortcut deliberately, and are clickable in the same pane. See the plug
 │ 1 2026-08-25T08:12:51.008Z INFO http GET /healthz 200 0.3ms │
 │ ● following newest at bottom 500 loaded · ↑ for older │
 ╰──────────────────────────────────────────────────────────────────────────────────────────────────╯ 
- An AI prompt that already has the context 
- 
- ╭─ Prompt · plain text → AI · /commands still work · esc close ─ [ grow ] [ AI · claude-sonnet-5 ] ╮
+AI prompt — disabled in this build 
+
+The mockup below documents the retained experimental design, not a currently
+available feature. The underlying integration supplies identity labels only;
+it does not inspect logs, YAML, events or pod health automatically. 
+╭─ Prompt · plain text → AI · /commands still work · esc close ─ [ grow ] [ AI · claude-sonnet-5 ] ╮
 │ ✦ ask about your cluster… · /settings to change provider/model │
 ╰──────────────────────────────────────────────────────────────────────────────────────────────────╯
- ● AI mode — plain text goes to claude-sonnet-5 tab panes · enter open · ctrl+p search · f find… 
- ctrl+a toggles it. Bring your own key - OpenAI-compatible (so also
-Groq, Together, OpenRouter, vLLM, Ollama, LM Studio, any local gateway) or Anthropic . Answers open as a normal text view you can scroll, zoom and
-close. No cluster data leaves your machine unless you press enter in AI
-mode. The only other network call k10s makes on its own is the once-a-day
-update check, which asks GitHub for a version number and nothing else. 
- Eight built-in themes, plus your own — previewed live 
- 
- tokyo-night (default) · catppuccin-mocha · dracula · nord · gruvbox-dark · solarized-dark · solarized-light · matrix 
- T cycles, /theme opens a picker that applies each theme as you move
-through the list - you judge it on the real UI, not on a name - and esc puts back whatever you had. Drop a YAML palette into ~/.k10s/themes , restart,
+● AI mode — plain text goes to claude-sonnet-5 tab panes · enter open · ctrl+p search · f find… 
+ctrl+a displays an unavailable notice. The retained provider code supports
+OpenAI-compatible endpoints and Anthropic, but the UI does not invoke it.
+Normal Kubernetes API traffic and the optional GitHub update check are separate
+from this disabled integration. 
+Eight built-in themes, plus your own — previewed live 
+
+tokyo-night (default) · catppuccin-mocha · dracula · nord · gruvbox-dark · solarized-dark · solarized-light · matrix 
+T cycles, /theme opens a picker that applies each theme as you move
+through the list - you judge it on the real UI, not on a name - and esc puts back whatever you had. Drop a YAML palette into ~/.config/k10s/themes , restart,
 and it appears in the same picker — no rebuild needed. See the custom-theme guide and installable demo . 
- Details that only show up after a long day 
- 
- Copy mode ( ctrl+s ) releases the mouse so your terminal can drag-select
+Details that only show up after a long day 
+
+Copy mode ( ctrl+s ) releases the mouse so your terminal can drag-select
 and copy - the one thing every mouse-capturing TUI breaks. 
- An honest loading state instead of "no resources found" while a watch
+An honest loading state instead of "no resources found" while a watch
 is still syncing. 
- Namespace and context pickers that never ask you to type a name. 
- No setup screen. First run opens the cluster; every setting has a
+Namespace and context pickers that never ask you to type a name. 
+No setup screen. First run opens the cluster; every setting has a
 working default and /settings is one keystroke away when you want it. 
- A grow-able prompt ( ctrl+z ) - because a long kubectl line or an AI
+A grow-able prompt ( ctrl+z ) - because a long kubectl line or an AI
 question does not fit in a one-row field that scrolls sideways. 
- A terminal-too-small notice instead of a garbled layout. 
- Coming from k9s 
- 
- k10s exists because of k9s . Credit where
+A terminal-too-small notice instead of a garbled layout. 
+Coming from k9s 
+
+k10s exists because of k9s . Credit where
 it is due: k9s is mature, enormous in scope, plugin-extensible, and it is the
 reason a whole generation of us stopped typing kubectl get pods all day. 
- k10s is younger and deliberately narrower. The difference is philosophy: 
- k9s k10s 
- Primary input keyboard-first, command-driven mouse and keyboard, equally 
- Discovery you learn the commands the actions for the selected object are listed on screen 
- Search per-view filter, plus : to jump between views one box ( ctrl+p ) over kinds and objects 
- AI plugin territory built in, with cluster context injected 
- Scope very large, plugin ecosystem small, opinionated, core command-plugin compatibility 
- Upgrades your package manager k10s update , self-replacing 
- Use k9s if you want the biggest feature surface, its full plugin ecosystem,
+k10s is younger and deliberately narrower. The difference is philosophy: 
+
+| | k9s | k10s |
+|---|---|---|
+| Primary input | keyboard-first, command-driven | mouse and keyboard, equally |
+| Discovery | you learn the commands | the actions for the selected object are listed on screen |
+| Search | per-view filter, plus : to jump between views | one box ( ctrl+p ) over kinds and objects |
+| AI | plugin territory | experimental integration, disabled in this build |
+| Scope | very large, plugin ecosystem | small, opinionated, core command-plugin compatibility |
+| Upgrades | your package manager | k10s update , self-replacing | 
+Use k9s if you want the biggest feature surface, its full plugin ecosystem,
 and years of production mileage. Use k10s if you want something you can hand
 to a teammate who has never opened a TUI, and have them find logs on their
 own in ten seconds. 
- Keys 
- 
- The short version - the full reference is here . 
- Key Action 
- tab / shift+tab cycle panes 
- ↑↓ ( j / k ) · pgup/pgdn · g / G move · page · first/last 
- type (Resources focused) instant kind filter · esc clears 
- f find: search every column of the open table 
- ctrl+p search everything - kinds and objects in one box 
- enter / double-click open it: logs if it has them, else describe 
- z zoom / restore the centre pane 
- : / / command prompt (with a suggestions popup) 
- ctrl+a AI prompt mode ✦ 
- T / ctrl+t cycle themes 
- ctrl+s copy mode - release the mouse to select & copy 
- click / wheel anywhere in a pane selects it, blank space included 
- q / ctrl+c quit 
- Commands 
- 
- Two prefixes, and each one only ever shows its own set. / is k10s itself
+Keys 
+
+The short version - the full reference is here . 
+
+| Key | Action |
+|---|---|
+| tab / shift+tab | cycle panes |
+| left / right | resource list / main pane |
+| ↑↓ · pgup/pgdn · g / G | move · page · first/last |
+| type (Resources focused) | instant kind filter · esc clears |
+| f | find: search every column of the open table |
+| ctrl+p | search everything - kinds and objects in one box |
+| enter / double-click | open it: logs if it has them, else describe |
+| z | zoom / restore the centre pane |
+| : / / | command prompt (with a suggestions popup) |
+| ctrl+a | AI unavailable notice |
+| T / ctrl+t | cycle themes |
+| ctrl+s | copy mode - release the mouse to select & copy |
+| click / wheel | anywhere in a pane selects it, blank space included |
+| q / ctrl+c | quit | 
+Commands 
+
+Two prefixes, and each one only ever shows its own set. / is k10s itself
 (theme, settings, updates). : is the cluster, in the k9s vocabulary - a
 resource view, the namespace, the context, or something acting on what is on
 screen. enter runs the highlighted suggestion immediately - no second trip
 through the prompt. 
- /theme /settings /mouse /update /version /demo /setup /help k10s itself
+/theme /settings /mouse /update /version /demo /setup /help k10s itself
 
 :po :deploy :rs :sts :ds :job :cj :hpa workloads
 :svc :ep :ing :netpol network
@@ -442,40 +267,100 @@ and `:aliases` prints the lot
 :ns :ctx namespace / context picker
 :ns <name> :ctx <name> switch either outright
 :aliases :search <term> :filter <term> :scale <n> :q 
- / is k10s, : is the cluster - namespace and context are :ns and :ctx , not /ns and /context . :aliases prints the whole : vocabulary. 
- Anything that is not a / or : command runs as a shell command and its
+/ is k10s, : is the cluster - namespace and context are :ns and :ctx , not /ns and /context . :aliases prints the whole : vocabulary. 
+Anything that is not a / or : command runs as a shell command and its
 output opens in the main panel - date , kubectl get pods -o wide , helm list . Run through your own $SHELL , capped at 30s, with no terminal
 attached (use s on a pod for an interactive shell). Full command reference . 
- Config 
- 
- k10s opens on kubeconfig's current-context — the cluster kubectl would
+Config 
+
+k10s opens on kubeconfig's current-context — the cluster kubectl would
 talk to. :ctx <name> switches for the session without touching kubeconfig; kubectl config use-context is what changes where it opens next time. 
- Theme, namespace, folded sidebar groups, AI settings and the update check
-persist to ~/.k10s/config.yaml (override with K10S_CONFIG ), saved on
+Theme, namespace, folded sidebar groups, AI settings and the update check
+persist to ~/.config/k10s/config.yaml ( $XDG_CONFIG_HOME/k10s when set; override with K10S_CONFIG ), saved on
 every change.
 See config.md . 
- Note: the AI API key is stored as plain text in that file (mode 0600)
-and masked in the UI. If that is not acceptable in your environment, leave
-it empty and AI mode simply stays off. 
- Docs 
- 
- 
- architecture.md packages, the Source boundary, render pipeline, mouse zones 
- performance.md lazy watches, cheap counts, and the guards that keep it fast 
- ui.md layout, panes, focus, zoom, overlays 
- keybindings.md full key + mouse reference 
- commands.md prompt modes, slash commands, AI settings 
- themes.md theme list, picker, palette contract 
- config.md · update.md what persists · how self-update works 
- cluster-setup.md no cluster? installing kubectl and getting a ~/.kube/config 
- backends.md · dev.md live vs demo backend · build, tests, headless renderer 
- roadmap.md what is done, what is missing, and the known limits 
- marketing.md · build-in-public.md how this project is being shared 
- Contributing 
- 
- The barrier is low on purpose. just lists every recipe: 
- just dev # run from source just shot 140 44 # render one frame headlessly - no TTY, no cluster just screenshot # capture the README hero from a real terminal (vhs) just check # fmt + vet + test, in the order that fails fastest 
- cmd/shot is why UI work here is pleasant: you can iterate on layout, replay
+Note: legacy AI settings can include a plain-text API key (mode 0600).
+AI stays disabled regardless of those settings. Do not configure a key for
+this build. 
+Docs 
+
+| architecture.md | packages, the Source boundary, render pipeline, mouse zones |
+|---|---|
+| performance.md | lazy watches, cheap counts, and the guards that keep it fast |
+| ui.md | layout, panes, focus, zoom, overlays |
+| keybindings.md | full key + mouse reference |
+| commands.md | prompt modes, slash commands, AI settings |
+| themes.md | theme list, picker, palette contract |
+| config.md · update.md | what persists · how self-update works |
+| cluster-setup.md | no cluster? installing kubectl and getting a ~/.kube/config |
+| backends.md · dev.md | live vs demo backend · build, tests, headless renderer |
+| roadmap.md | what is done, what is missing, and the known limits |
+| marketing.md · build-in-public.md | how this project is being shared | 
+Contributing 
+
+The barrier is low on purpose. just lists every recipe: 
+just dev # run from source just shot 140 44 # render one frame headlessly - no TTY, no cluster just screenshot # capture the README hero from a real terminal (vhs) just check # fmt + vet + test, in the order that fails fastest 
+cmd/shot is why UI work here is pleasant: you can iterate on layout, replay
 keystrokes ( just shot 140 44 j,j,d ) and diff frames without a terminal or a
 cluster. Nothing in these docs is drawn by hand - the frames come from that
-renderer, the hero image from just
+renderer, the hero image from just screenshot driving the real binary in a
+real terminal. 
+Maintainers: docs/maintaining.md is how pull
+requests, CI, the rulesets and releases are run. 
+Good first issues live in roadmap.md → possible next
+steps : more kinds, click-to-sort
+columns, multi-select bulk delete, grep inside the log stream, saved views. 
+Honest status: every live path is implemented against the real
+client-go/kubectl APIs and covered by tests with fake clientsets, but this
+tree has not yet been smoke-tested against a production cluster by its
+author. Try it on kind first. The known limits are listed in the roadmap rather than buried. 
+Thanks 
+
+To my colleagues - the people whose questions, over-the-shoulder debugging
+sessions and "can you just check if that pod is up?" pings are the entire
+reason this exists. k10s was not built to be a project; it was built so that
+looking at our clusters would stop being the annoying part of your day. Every
+pane in it is an answer to something one of you asked me. Thank you for the
+inspiration, the patience, and for being the first users. 
+Cảm ơn các đồng nghiệp của tôi - repo này được viết ra để phục vụ các bạn,
+và chính các bạn là nguồn cảm hứng cho k10s. 
+To @derailed and k9s , for proving a
+Kubernetes TUI could be something you actually want to open. 
+To Charm - Bubble Tea , Lip Gloss , Bubbles - and to BubbleZone ,
+which is the reason any of this is clickable at all. 
+License 
+
+Apache-2.0 - the same license as Kubernetes, Helm and k9s. Use it,
+fork it, ship it inside your company. 
+
+About 
+Kubernetes TUI you can click. Instant search, logs/exec/port-forward, 7 themes, context-aware AI. Single Go binary. 
+github.com/p10node/k10s 
+Topics 
+cli k8s tui 
+Resources 
+Readme 
+Apache-2.0 license 
+Security policy 
+Security policy 
+Activity 
+Custom properties 
+
+Stars 
+311 stars 
+Watchers 
+3 watching 
+Forks 
+15 forks 
+
+Report repository 
+
+Releases 
+
+Packages 
+
+Used by 
+
+Contributors 
+
+Languages

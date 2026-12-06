@@ -1,11 +1,13 @@
 ---
-type: rss-capture
-created: 2026-12-06
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-12-06
+published: Sun, 06 Dec 2026 00:06:28 +0000
 source: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
-published: "Sun, 06 Dec 2026 00:06:28 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
+type: rss-capture
 ---
 
 # The bitter lesson for agent memory
@@ -117,4 +119,52 @@ Holding all else constant, scores improve with model capability across every ben
 Raw logs (Tardigrade) Bare ICL (500K in-context) 
 DolphinBench scaling (600 tasks, high effort, GPT-5.6 Sol judge). Raw logs beat bare ICL at ~8-10x lower cost. 
 
-The advantage of stron
+The advantage of stronger models increases as context size grows. Moving from GPT-6 Luna to GPT-6.1 Sol adds +6.4 points on BEAM-100K, +9.9 points on BEAM-1M, and +13.8 points on BEAM-10M (53.2% to 67.0%), and grows from +8.8 points on LongMemEval V1-S to +10.8 points on V1-M. Stronger models are better at writing SQL queries and this translates directly into recall scores. 
+BEAM (100K to 10M) LongMemEval V1 (S to M) DolphinBench (500K) 
+Raw-log accuracy gain from GPT-6 Luna to GPT-6.1 Sol by history size (+6.4 to +13.8 on BEAM, +8.8 to +10.8 on LongMemEval V1). Dreaming adds no gain over logs on strong models 
+On Continual Learning Bench's database_exploration suite (40 stateful SQL episodes with a mid-run schema migration), raw logs alone roughly double the stateless baseline on frontier models, lifting mean reward from 0.422 to 0.768 on Opus 5.5 and from 0.282 to 0.727 on GPT-6.1 Terra. 
+Adding sleep-time wiki consolidation helps smaller and mid-tier models (+0.227 on Sonnet 5.5, +0.134 on Haiku 5.5, and +0.118 on GPT-6 Luna), reduces to +0.039 within run-to-run spread on GPT-6.1 Sol, and disappears on the strongest models (-0.004 on GPT-6.1 Terra and -0.011 on Opus 5.5). Wikis act as a scaffold for weaker models, while stronger models reconstruct what they need better from the raw event log. 
+CL-Bench database_exploration (40 SQL episodes, mid-run schema migration, medium effort). Means over 5 runs (3 for Sonnet 5.5 raw logs); whiskers show min-max. Discussion 
+Deferring compression until query time 
+Encoding and consolidation in memory systems compress raw events into a store, aiming to reduce uncertainty in future queries during retrieval. However, this approach loses valuable information by trying to guess future queries. 
+In contrast, agentic search over an event log defers compression of information until query time. As model capabilities increase, they get better at finding task-relevant information directly from the raw logs. 
+For example, one of the tasks in Continual Learning Bench involves searching a database of a store inventory to find the mean deviation of electronics price. The trap is that the relevant table has three price columns after migration: prc , prc_usd , and prc_v2 . 
+Sonnet 5.5, even with logs and dreaming wiki, uses four DB queries and gets the wrong answer. Its notes hadn't saved the correct column to look at post-migration for this particular query and it resorts to guessing a wrong answer. 
+Meanwhile Opus 5.5 with raw logs gets the answer in a single query. It searches for "electronics price" in the event log, spots items_g2 and prc_v2 around event positions 67-68. Then it runs a query ( "SELECT ... FROM events WHERE position >= 76 OR record LIKE '%prc_v2%'" ) to read the exact post-migration tail. After that it gets the right answer in a single DB query: 
+sql 
+SELECT COUNT ( * ) , AVG ( prc_v2 ) / 100.0 AS avg_d , AVG ( ABS ( prc_v2 - ( SELECT AVG ( prc_v2 ) FROM items_g2 WHERE prc_v2 > 0 ))) / 100.0 AS mad FROM items_g2 WHERE prc_v2 > 0 ; 
+
+Letta's sleep time compute paper noticed similar results. They found that offline pre-computation of a memory store helped most when queries were predictable from context. When queries are hard to predict, they conclude that test-time compute is preferable. They also found that on Stateful GSM-Symbolic and on their agentic SWE-Features benchmark, standard test-time compute over raw context outperformed pre-computed stores when given higher test-time budgets. 
+Maximising the epistemic value of search 
+Does this mean we do not need memory systems at all? While letting a model search the event log for every query might in principle lead to better performance, it might not be practical for all tasks. For user-facing applications where latency matters, we often want less inference compute within turns. 
+Active inference gives us a useful framework for thinking about memory systems and optimising them. Epistemic foraging refers to the active search for information in closed-loop systems (like agentic search) to reduce uncertainty about the world. Epistemic value is the expected reduction in task-related uncertainty afforded by a given action. 
+The goal of a memory store is to maximise the epistemic value of search over an event log. There are two ways to do this: eliminate search hops for frequently accessed information by caching it, and reduce the hops needed for everything else by increasing information scent. 
+Memory as a cache over past events 
+One way to reduce the cost of searching events is by caching frequently accessed information. This could be viewed as a materialised view of a frequent search that affords zero hops to find relevant information. 
+For example, take the case of a personal assistant that handles a user's day to day tasks. Knowing where the user stays might be useful information possibly revealed through conversation events. 
+It is expensive to always search the event log for any future task that requires the user's location (e.g., setting the timezone when booking a meeting). In this case, the user's location could be cached with reference to the events where this information was derived from and stored within the context window. 
+Cached location with log references avoids re-searching the event log on later bookings. When a new event contradicts something stored in cache (e.g., user moves to new location), it could be invalidated and linked to the new event. This design also allows for more sophisticated patterns like invalidating certain information when an event happens (e.g., invalidate after a certain time period). 
+A similar bind is observed in the transformer architecture. Linear attention layers compress past tokens into a fixed-size state matrix before future queries are known. Full self-attention keeps the full KV history and waits until a query arrives to attend over it. Hybrid models like Kimi K3 use linear attention for speed, backed by full attention layers for exact recall. 
+Memory as an index over past events 
+Information scent refers to proximal cues that a searcher can use to find information they want. High information scent reduces the cost of information by reducing the number of hops it takes to reach it. Information scent also prevents the class of problem where an agent gives up search too early. 
+Without scent, the forager wanders eight hops and gives up (grey); with scent, it arrives in three (blue). FTS5 search snippets, query results, and table names are examples of information scents. In addition to these, summaries of logical episodes in the event logs could also act as an index. Codex's hierarchical organisation of a memory summary and session summaries linked to raw sessions is an example of this approach. 
+A bitter-lesson friendly memory system 
+We propose a design for a memory system that's built as a hierarchy of derived views over an immutable event log. Notice how it mirrors a computer's memory hierarchy from fast, small CPU caches down to RAM and disk. 
+L0 (Hot Cache) : Materialised views, zero hop. Sized by access frequency. 
+L1 (Index) : High scent pointers into the event log, one hop. 
+L2 (Event Log) : Lossless source of truth, unlimited capacity. 
+Three-tier hierarchy over an immutable event log: each tier down holds more and costs one more hop. This essay doesn't go deeper into an implementation of this approach and how it performs. That will be for a future one. 
+Conclusion 
+If Nolan's Shelby had access to every single frame of his life recorded and stored as a video, he might have been better off searching the recordings to accomplish his goals. 
+In designing memory systems for agents, we've carried over some of the implicit constraints of biological systems, which are resource constrained and organised to make the most of available space. Raw sensory events are ephemeral and can't be accessed again. Hence, every event has to be encoded in a compressed form, decoded and consolidated later. 
+The same constraints don't apply to computers, where we have practically unlimited storage space for events within an agent's lifetime. Memory systems should focus on reducing the cost of search over an immutable event log. 
+ps: If you're building or evaluating agent memory systems and want to run custom benchmarks over your own tasks and traces, try Hatchery . 
+
+Cite this article BibTeX 
+@article{the-bitter-lesson-for-agent-memory,
+title = {The bitter lesson for agent memory},
+author = {Arjun Kumar},
+year = {2026},
+url = {https://hatchery.build/blog/the-bitter-lesson-for-agent-memory},
+date = {2026-12-02}
+}

@@ -1,11 +1,13 @@
 ---
-type: rss-capture
-created: 2026-12-06
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-12-06
+published: Sat, 05 Dec 2026 20:43:01 +0000
 source: https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals
-published: "Sat, 05 Dec 2026 20:43:01 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
+type: rss-capture
 ---
 
 # Anthropic is not living up to its ideals
@@ -16,7 +18,7 @@ x
 
 AI Community Frontpage 
 
-573 
+574 
 
 Anthropic is not living up to its ideals 
 
@@ -25,7 +27,7 @@ by So8res
 Linkpost for so8res.substack.com 7 min read 
 71 
 
-573 
+574 
 
 I wrote a substack article about how Anthropic is not behaving sensibly according to the worldview expressed by its leaders; about how Anthropic comms is slimy; and about what it might look like if they were living up to their own ideals. It includes embedded video clips to drive the point home, and I don't know how to add those here, so I'll mostly leave this as a linkpost. Below are some excerpts around the main arguments: 
 Leaders of AI companies regularly acknowledge a sizable chance that superintelligent machines would destroy humanity. Their excuse for pursuing it anyway is that while they can’t stop the train , they can race more safely than the competition . 
@@ -71,7 +73,7 @@ Here's another convenience link to the full article, including video clips of th
 
 Anthropic is not living up to its ideals 87 Random Developer 
 36 Parv Mahajan 
-45 Random Developer 
+47 Random Developer 
 25 Parv Mahajan 
 10 Random Developer 
 2 Jiro 
@@ -137,7 +139,7 @@ Anthropic is not living up to its ideals 87 Random Developer
 27 ptd 
 1 Mantos 
 18 DirectedEvolution 
-9 plex 
+10 plex 
 1 Gregory Magarshak 
 1 DaseinB612 
 
@@ -147,12 +149,12 @@ Anthropic is not living up to its ideals 87 Random Developer
 
 AI Community Frontpage 
 
-573 
+574 
 
 New Comment 
 
 71 comments , sorted by top scoring 
-Click to highlight new comments since: Today at 3:25 AM 
+Click to highlight new comments since: Today at 8:46 AM 
 Some comments are truncated due to high volume. (⌘F to expand all) Change truncation settings 
 [ - ] Random Developer 17d 87 
 35 
@@ -171,7 +173,7 @@ Reply
 
 Reply 
 
-[ - ] Random Developer 16d 45 
+[ - ] Random Developer 16d 47 
 4 
 
 I would be interested in you fleshing out your understanding of METR’s ToC and disagreements you might have with its strategy. 
@@ -184,9 +186,460 @@ You have strong confidentiality obligation... (read more)
 
 Reply 
 
-[ - ] Parv Mahajan 15d 25 
+[ - ] Parv Mahajan 16d 25 
 7 
 
 I really appreciate the time you put into reading some of METR's work and thinking carefully about pressures we're under. Your description of our key points, in the current regime, seems accurate. To be clear, we do use some free tokens for things that are not directly related to preparing a specific report , for example, creating evaluation infrastructure (and we do pay for many of our tokens, and are exploring options where we pay for all of our tokens). However, our finances are such that if these additional free tokens were taken away, we would not be meaningfully affected (see our COI policy) - in general, I'm confident that the free tokens we get through labs do not meaningfully impact our independence. 
 
-I think you might be understating the pressures labs are under to allow third parties like METR access, especially a
+I think you might be understating the pressures labs are under to allow third parties like METR access, especially as the public and policymakers start paying more attention to embedded assessments. However, I agree that METR is under meaningful pressure to engage in "safety-washing" - this is something I'm very scared of. METR tries hard to publicly talk about this pressure, and note where it might affect its assessments (see the soft pressure section of the recent AI R&D ... (read more) 
+
+Reply 
+1 
+
+[ - ] Random Developer 15d 10 
+1 
+
+However, I agree that METR is under meaningful pressure to engage in "safety-washing" - this is something I'm very scared of. METR tries hard to publicly talk about this pressure, and note where it might affect its assessments (see the soft pressure section of the recent AI R&D report). 
+I am very pleased to hear that you are aware of the pressures and risks that are likely to arise in METR's situation. You are in a situation with strong pressures. Many auditing organizations have been captured by the organizations they audit. Arthur Andersen was heavily influenced by Enron. And auditors in markets where firms may choose their own auditors often see a race to the bottom. METR seems to be avoiding the financial incentives that have corrupted many auditors in other markets. But the continued need for access to the labs still represents a substantial pressure. 
+To borrow a rather overused analogy, Tolkien conceived of the One Ring as a supernaturally corrupting influence. He wrote a long and fascinating letter on the topic . To pick up the Ring was to risk corruption, and in the end, no mortal was strong enough to resist that corruption: 
+We are finite creatures with absolute limita... (read more) 
+
+Reply 
+1 
+
+2 Jiro 4d Remember that your standards for what journalists should do need to apply to both true and false things. You can't say "journalists should engage in advocacy" and expect them to advocate only for causes you think are right. At some point, some journalist who honestly thinks that Dungeons and Dragons players are Satan worshippers is going to use your principle and write a literally true article that still gives the impression that D&D players are Satanists, or be Cade Metz saying that Scott Alexander is a fascist.
+
+Right now, journalists engage in advocacy, and it is horrible. If anything, experience with advocacy from journalists in the real world should be enough reason to think that neutral journalists would make us better off. 
+
+9 Random Developer 4d I don't expect them to only advocate for things I agree with? What I expect from journalists is that (1) they report the truth as accurately as they can discern it, and (2) that they, as human beings, do consider some things Good and some things Bad, and that when the situation is sufficiently dire, that they are firmly on the side of Good and against the side of Bad. Nothing in this, however, would require them to lie about their enemies. First, I'm basically a deontologist, and I believe that many actions are utterly impermissible to take even when they aid the Good. Second, I've read Paul M. A. Linebarger's excellent Psychological Warfare, which was the standard textbook on propaganda for decades, and even Linebarger thinks that telling lies is a lousy propaganda tactic. Sooner or later, a dishonest propagandist gets caught lying and trashes their own credibility.
+
+So let's take some real-world journalists who also do activism, for various values of "journalism" and "activism":
+
+Zvi Moshowitz. Zvi is fairly well known around here for his extensive reporting on COVID and AI. He's not a journalist in the traditional sense, but he definitely does journalism. He is quite careful about accuracy, compared to the mainstream press. And yet Zvi is also an activist: He works against human extinction [1] in the case of AI, obviously. But Zvi is also runs a tiny political advocacy organization dedicated to overturning the Jones Act. I don't actually have many object-level opinions on the Jones Act (though I suspect it has problems). But I respect Zvi quite a bit for taking on actual political advocacy work to uphold his beliefs.
+
+Josh Marshall at Talking Points Memo. Josh Marshall runs a small news website covering politics, and especially political scandals. Marshall does journalism, and cares about the accuracy of his team's reporting. But he also has well-known object-level opinions, including that Social Security and Medicare are good, that the Trump administration is co 
+
+2 Jiro 4d That would allow the journalist to lie in service of an existential crisis where humanity might not be around if he is correct. After all, having no credibility but avoiding an existential crisis is better than not existing.
+
+You know, existential crises like AI takeover.
+
+More practically, there's also the issue that it is really hard for any journalist who takes the party line to get caught in a meaningful way that affects their credibility. I'm pretty sure Cade Metz won't have problems getting away with lying again even though we "caught" him.
+
+[...]
+
+That's because they separated their advocacy and their journalism. But you are suggesting that journalism should be informed by advocacy, which inherently means not having this separation. Consider:
+
+[...]
+
+In this example, you want the journalist to understand that releasing aliens is dangerous, and not give equal weight, in his journalism, to the claim that it isn't dangerous. This is no different in principle than believing that D&D is Satanic and not giving equal weight to the claims that it isn't Satanic.
+
+[...]
+
+Issues where journalists would want to engage in advocacy are disproportionately likely to be ones where there is no agreement, since there's not much need to advocate for something that's universally agreed. 
+
+9 Random Developer 4d There are value systems which believe it is better to die upholding your principles than it is to do wicked deeds and survive. For example, "The Battle of Maldon" is the tale of a group of soldiers. Their commander has already screwed up, by choosing to face his enemies on the open field rather than from a strong defensive position. (It was his duty to mount a successful defense, not to ensure a "fair fight".) Because of the commander's error, the defenders will die, and fail in their duty to defend their loved ones. They know this, but still they fight their doomed defense:
+
+[...]
+
+I think the odds of human survival are already quite bad at this point, and getting worse. I have little hope for alignment. I doubt that even an outright halt could be enforced forever. And yet, like the soldiers at Maldon, I think even a losing fight is still worth it. And I still care about the morality of that fight, because of what essentially amounts to faith: If we do have any hope of survival, then the necessary actions might be things that can only be done successfully by people who have resisted moral corruption, and who have a reputation for being trustworthy. Trust may remain extremely valuable even deep in the endgame.
+
+[...]
+
+OK, let me engage with this example in particular. For the sake of discussion, let's assume the Christian version of Satan: A supernatural being that wants you to lie, to break promises, to betray those closest to you, to neglect your duty, to commit violence against the innocent, and to generally become less moral. Furthermore, let's assume that actually worshipping this Satan is a bad thing, in much the same way that a rationalist might oppose actively worshipping their version of Moloch. (If we can't agree on at least these hypotheticals, we probably don't share a sufficient moral framework to make discussion worthwhile.)
+
+Now, let's assume that our hypothetical journalist is a Christian, and she is definitely opposed to the worship of Satan and to 
+
+2 Jiro 3d The problem with that answer is that it's specific to the example. It so happens that yes, you can tell whether D&D is Satanic with a little investigation, like watching a game.
+
+But it's an outlier. You can't in general resolve a controversial issue with people on each side, with some investigating. If you could do that, there wouldn't even be such a thing as a controversial issue! (among smart people, anyway)
+
+If the principle you want is "the journalist should investigate and then take a side, in his reporting, after the investigation", you'll have a few examples (like D&D being Satanic) where the investigation works and would change the mind of pretty much every journalist. And a much larger number of examples where the investigation reveals some things that won't change minds (and are probably known anyway), and the journalist just gets to be biased.
+
+Suppose someone comes up with a proof of P=NP tomorrow. The journalist knows that a lot of mathematicians think the proof is valid and a lot of other mathematicians don't. The journalist is not a mathematician. What does he report?
+
+Now change the example. The journalist is no better able to make technical decisions about which side is right, but the proof of P=NP is created with AI, and the journalist is ideologically opposed to AI, which he sincerely believes is a tool for untrustworthy corporations to cheat the public. Should he investigate, discover that the proof is backed by several AI companies, and say "I am firmly on the side of Good and against the side of Bad" and write his article with an anti-AI slant? Should he also have to investigate how evil the companies are, but if he still concludes they are evil, go ahead with the slant since he did enough investigation? 
+
+1 mruwnik 11d Do you have any ideas on how to create incentives such that it would encourage both frontier labs and other AI deployers to actually do the right thing? I'm ready to just settle for helping METR be able to check that they are doing things that are helpful in a non corruptible way, as even that would be a massive improvement. Though of course the more the better. 
+
+1 mruwnik 11d Are you saying that at a certain point saying the truth will be treated as advocacy because it's so shocking? Or that you should be willing to both state the dry facts and also attach your interpretation of them, even though you'll then be accused of various partisanshippery? 
+
+3 Vaughn Papenhausen 15d I think you're right the labs are under these pressures. If so, then it seems like METR ought to have some leverage to negotiate broader access. Has METR ever turned down, or threatened to turn down, an investigation on grounds that they weren't given enough access, or enough latitude to report without redaction, that they felt any report resulting from the investigation would be misleading? Recent reports have been frustratingly narrow and redacted, from the perspective of a lay member of the public, and I'm wondering if METR has considered making reports conditional on getting broader latitude? (Edit: sorry, that's a dumb way of phrasing the question, I'm sure they've considered it, I'm wondering if they have ever actually made such a threat/condition or acted on it.) 
+
+5 Parv Mahajan 13d Yes, METR has. 
+
+1 dprkay 16d Cool comment, I really like the C.S. Lewis analogy. I strongly disagree with your point regarding them not being an advocacy org. That's what defends them from the utilitarian pitfalls you describe!
+
+[...]
+
+Specifically this seems like a weak argument:
+
+[...]
+
+It think it'd be fine if was METR just a foundational layer of information. Or like a matter-of-fact, emotionless (but ethical!) AI you'd see in a sci-fi book.
+
+But mostly I think that's not happening and you're misunderstanding what's meant by not doing advocacy? Like METR said in their report:
+
+[...] 
+
+6 Random Developer 15d Thank you for the question. I feel like I explained my second concern very badly. See the second half of this response for a discussion of the risk of slippage from "accurately reporting the object-level truth" to various flawed proxy metrics for telling the truth. 
+
+3 dprkay 15d Thanks for expanding there on your concern, I wonder if "audience capture, except you have two opposing audiences and get perverted effects" is a decent synopsis?
+
+I'm fairly unworried about this for METR, but the idea makes sense and I'd be worried for other auditors. Specifically they're probably shielded via their identity being[1] "a nonprofit that studies the most advanced AI agents to understand whether their developers are on track to lose control of them."
+
+So there's a specific goal rather than something more nebulous which is easily steamrolled by incentives.
+
+1. ^
+
+Though I don't have a great understanding of what incentives push journalists into that trap 
+
+1 Sliqz 13d METR could shift it's focus on informing policymakers and the public. Right now the focus seems to be on the technical side. Train technical people to inform others (I know it's difficult because of people having insider knowledge), hire more policy staff (only give them limited access to information so they have less of these problems).
+The bottleneck right now is not knowing that we should pause right now. It's the right people knowing that we should pause right now. 
+
+5 Parv Mahajan 13d I think, on the margin, METR should be spending more effort on informing policymakers - one of my goals by EoY is to stand up a DC office with 2 - 3 folks. 
+
+1 Sliqz 8d Figuring out what the bottlenecks are to have 4-6 instead. 
+
+1 VivaLaPanda 13d (disclaimer: I work at METR)
+
+METR is hiring in DC for roles: https://jobs.lever.co/metr/07e6aef4-edc8-48ec-aa7f-3d1207c43eea
+I am pretty paranoid about METR becoming an advocacy org with the relevant failure modes, but they are interested in trying to connect more with policy people, to the extent they can do that while retaining independence and a high degree of rigor. 
+
+[ - ] ChristianKl 17d 27 
+16 
+
+METR is doing their best 
+They are very far from doing so. They aren't even acknowledging existential risk in their mission statement. 
+
+Reply 
+2 
+
+[ - ] Parv Mahajan 16d 20 
+11 
+
+That's because METR's mission is not to reduce existential risk! 
+"METR (pronounced “meter”) is a nonprofit that studies the most advanced AI agents to understand whether their developers are on track to lose control of them. We publish measurement research and applied assessments so that the public, governments, and companies can make informed decisions." 
+
+This has the side effect of, in the current regime, reducing x-risk through transparency. But if the risks were very low, and the public thought the risks were very high, then METR would produce evidence that the public is uncalibrated - see, for instance, our developer downlift study. 
+
+Reply 
+1 
+
+1 mruwnik 11d For a while I was somewhat ambivalent about METR, as it doesn't look like it's actually working to solve the problem. It's just measuring stuff. Which just so happens to be showing that things are dire, true, but knowing that things are bad doesn't make them better. Knowing exactly how fast you're falling off a cliff is not that helpful - those that would be willing to listen won't need precise measurements, and those that won't want to listen will use them as an excuse to keep going ("it's not that bad yet").
+
+Now it seems that METR is positioned to be ready to fulfill a crucial role if things do get slowed down - someone needs to actually monitor that the labs really have paused. This is a role that requires everyone to trust the monitor to be both impartial and competent. Dunno if this is your long game, but someone needs to do it. 
+
+2 Parv Mahajan 11d From Chris Painter, President of METR:
+
+"METR stands ready to investigate and verify any claims about pausing training/development/algorithmic improvements for safety reasons, or how compute/resources are allocated, if frontier AI companies want to invite us to do so." 
+
+-9 ChristianKl 15d 
+
+9 Mithindon 16d This is correct.
+
+It is also a reason not to expect good outcomes from successful alignment, since in the event that the question "aligned to what?" acquires an answer, whoever decides that answer will likewise be corrupt. 
+
+[ - ] Seth Herd 17d * 34 
+7 
+
+I agree on most of these points. Big upvote. A couple quibbles, one important and the second less so; 
+
+EDIT: the ensuing discussion changed my mind about this first argument. I no longer think there's any real chance Trump cripples Anthropic since it's a golden goose for his economy. I don't think that's a reasonable belief at all, so I doubt Dario holds it. This shifts me a fair amount toward the thesis, Anthropic isn't living up to its ideals as much as it reasonably could. I do think the strong denunciations without steelmanning or benefit of the doubt are not helpful and probably harmful. Calls to action, incorporating their perspective, probably are. 
+End edit. Original: 
+Suppose Dario specifically does as you ask and starts singing to the high heavens that this stuff is dangerous as hell, with at least a 10% chance of killing everyone if they don't slow down. 
+I'm trying to steelman Dario's internal model. I wonder what he thinks would happen. 
+Isn't it quite possible that the result is that Trump asserts Dario is crazy and his models mustn't be allowed to go to the public? Doesn't Trump wield that power and look quite prone to use it? That would probably end Anthropic by collapsing ... (read more) 
+
+Reply 
+
+[ - ] Haiku 17d 29 
+17 
+
+At this stage, alignment does not belong as part of the safety discussion. Anthropic is not doing meaningfully better at alignment than OpenAI, or Meta, or xAI, or DeepSeek. The world would be net safer if Anthropic ceased to exist. 
+Even if you believe otherwise, it is still net positive to advocate against every AI company and aim for worlds in which any one of them is shut down, without ever defending or preferencing any of them. We simply do not have to accept the inevitability frame. We can just say no. 
+
+Reply 
+
+[ - ] Seth Herd 16d * 12 
+-3 
+
+No better than OpenAI? Seriously? This just seems factually wrong. The amount of research they produce, the size and skill of their alignment teams, and management's attitude toward the topic seem substantially different. I'm ignoring the claims about xAI and DeepSeek because they basically don't even pretend to have alignment work or care about alignment. Meta I don't know anything about. 
+
+I think your argument definitely rests on none being better. Getting Anthropic and none other shut down would be bad, even if not a big difference. 
+
+But more importantly: What exactly do you mean "we don't have to accept the inevitability frame?" Unless you have an actual plan that can stop it, yes you do have to accept it! This is the Litany of Tarski! 
+
+Game theory and bad social and psychological dynamics and stupid governments you don't like are still real! Accept it and do what you can! You can not "just say no!" 
+
+God I wish we could. 
+
+"Just shut it all down" is so wildly quixotically unrealistic as a plan to get there. It upsets me that so many people who are so rational somehow think that political and social reality can just be ignored. Because you are a big part of our hope for surviving this so ... (read more) 
+
+Reply 
+
+[ - ] Haiku 16d 33 
+12 
+
+I hope I'm misinterpreting you. 
+I believe so. There is no "just" in "shut it all down." It will be difficult and I think there is a >50% chance that we fail. The "just" is in deciding to try to shut it all down. 
+We need you to accept reality and figure out how we can win given the constraints of the situation we're in. 
+I did so in 2023 and have continued to update on the evidence since. I believe there is a <0.1% chance of superintelligence alignment being solved in time, and about a 40% chance of a global AI pause that lasts at least a decade. 
+The basic Pause position has not changed since its inception, and the AI safety community overall has moved closer to the Pause position over time, as evidence has poured in that public awareness and governance are tractable and may arrive on time with enough effort. 
+Unless you have an actual plan that can stop it, yes you do have to accept it! ... I agree with your direction; absolutely we should shut down all the labs if we could. But what's the plan to get there, in the short time we can expect to have? 
+I appreciate your stated agreement and your question. We have a plan that can stop it! It's essentially the same plan we've ha... (read more) 
+
+Reply 
+
+8 Seth Herd 16d That is a great answer. I deeply appreciate the thought and effort you've put into this. And I agree on many points. Public opinion and elite opinion are changeable, and it will change a lot just by witnessing AI progress.
+
+I see that your dismissal of Anthropic stems from dismissing alignment hopes. I think this is a mistake, but it's an understandable one. I think it's wiser to pursue both paths, because they don't interfere much at all. More on that below, but first to the slowdown approach:
+
+I agree that if decision-makers are made situationally aware in time, they will probably implement a pause. But I'm afraid the time is short and the relevant decision-makers are a particularly tough sell, so I pin more hopes on alignment. This is pretty much entirely because Trump will be in office for the next two years, and it's seeming more likely than not that we'll have weak ASI in that time. I doubt Trump will be convinced, since the average p(doom) among those he might listen to is perhaps 10% and I think he'd run that risk even if he did accept it. And without him on board, Congress is all but useless. My hope at this point is that California attempts to shut it down.
+
+So my question for you is: do you think we can get enough slowdown if timelines are less than two years? What's the path?
+
+Now to the alignment branch; I think you're making a mistake to dismiss it, and hurting the odds of success (if ever-so-slightly) by calling for the community to give up on and demonize Anthropic and the other labs. They are not mustache-twirling villains nor complete fools. Outreach and pressure should go toward them too, because our fate is in their hands if we cannot arrange a pause.
+
+And your tiny odds on alignment seem impossible to defend. The arguments for alignment being near-impossible just aren't that strong. I believe I've stared into the abyss of alignment, considering the reasons to worry that it's very hard. I've certainly spent many many hours on this. LLM AGI may re 
+
+[ - ] Haiku 14d 11 
+4 
+
+Thank you very much for the thoughtful response. I strongly upvoted but didn't initially have time to respond. And thank you very much for reaching out to your representatives! 
+Over the past few months, I haven't worried as much about the Trump administration squashing AI safety, though I struggle to articulate my intuition into a concrete model as to why. The counterfactual administration very likely would have taken significant action much sooner, but I think Trump will just require a higher threshold of evidence for concern, and we are likely to get that evidence. He's not ideological, and he has the ability to abruptly change his mind. Now he's softening toward the idea of international guardrails, which doesn't surprise me: https://x.com/peterwildeford/status/2123840221816996322 
+I also believe AI safety will soon have a veto-proof majority in Congress. If Democrats make an AI pause / RSI ban / other strong regulation their platform, there are enough concerned Republicans to form a strong pro-safety coalition. 
+There are some cascade effects as well. California taking strong action would likely lead to the federal Congress taking strong action. If either manages to pass very strong... (read more) 
+
+Reply 
+
+8 Seth Herd 10d Thanks. You have changed my mind substantially on Trump, and given me more hope. I've done some soul searching and believe my intense dislike for Trump and his presidency has biased me, and prevented me from developing a better mental model of his psychology.
+
+I edited my top level comment saying I'd changed my mind on that first claim, that Trump might shut down Anthropic if Dario sings loud about x-risk. I no longer find that plausible at all, and now I largely agree that Anthropic just isn't living up to its ideals (although they are making nontrivial efforts to raise the alarm, as is OpenAI now; it could be much worse).
+
+Fable thinks pretty strongly that Trump could shut down a California attempt to slow development, unless Congress overrides him with a veto-proof majority. It keeps giving me 2.5 months slowdown as an expectation if California acts pretty strongly. But I don't trust it on this sort of problem at all (novel situation and complex general reasoning, two weaknesses), and I haven't waded in to try to sort through its mistakes and methodological limitations. So I hold this as a very important unanswered question. But well worth trying in the absence of answers, and even 2.5 months slowdown could well get us to another president who'll shut it down with prejudice immediately!
+
+And I do hold out substantial hope that Trump changes his mind. I don't think it would slow down economic growth too much to cap AI at where we are, let alone closer to AGI, and just develop the applications. And I strongly predict that it's going to be between popular and immensely popular to prevent AI from taking everyone's jobs by the next presidential election. Strong action on AI pre-election might be needed to keep Republicans in the presidential race.
+
+I still think that objectively alignment is another plausible route to success; arguments for its difficulty are highly incomplete, as are the ones for it being easy or solved. But I sure don't want to roll the dice on alig 
+
+5 clone of saturn 16d I have no clue what values-alignment would even look like and I suspect it's not even conceptually coherent, and intent-alignment leads to a lot of potential worse than death outcomes. So your take seems wildly, insanely optimistic to me. 
+
+2 Seth Herd 10d I doubt they'll change your mind, but if you're interested in counterarguments to those intuitions, see my Instruction-following AGI is easier and more likely than value aligned AGI, and Problems with instruction-following as an alignment target for counterarguments to that (it still seems do-able but not easy, and it's what labs are shooting for). For why I don't have much fear of worse than death outcomes, see How risky would it be to make powerful AI obey one or a few people?. 
+
+[ - ] clone of saturn 10d 12 
+1 
+
+Thanks. I have read most of that and I was surprised that no one gave the counterargument that seems most salient to me. 
+Dario Amodei can write all sorts of nice-sounding essays about the wonderful things he wants to do with absolute power now, while he's still an ordinary human being, but once it fully sinks in that he has the ability to kill, torture, mind-rape, physically rape, etc anyone he wants, with absolute impunity and zero possibility that anyone will ever stop him, and that if anyone dares to object to what he's doing he can simply zap them out of existence, or edit their minds to make them approve of him, or torture them, and so on, I think whatever psychological barriers he has against giving in to this temptation will sooner or later erode away. This temptation doesn't necessarily have to stem from anger or fear, mere curiosity or boredom would be sufficient. 
+I think the main thing that differentiates psychopaths from non-psychopaths is that non-psychopaths are more sensitive to disapproval from others, but giving someone the ability to effortlessly zap away any disapproval makes this difference effectively meaningless. 
+I don't think comparison to historical dictatorship... (read more) 
+
+Reply 
+1 
+
+3 Seth Herd 10d That... is an excellent point. I find that argument all too plausible, in a way I didn't find the other counterarguments raised by cousin_it and other commenters.
+
+I find it equally plausible that you or I would choose to gird our current values against erosion. I think I simply happen to want to be good over evil, by the common meanings of those words. That want could've been shaped by a desire for approval, and it could still be the strongest want in me, capable of winning the competition among my many sources of goals, and becoming more dominant as I become smarter and more self-aware.
+
+Or, not. If it isn't quite that strong, it could easily be eroded over time - if its source is approval.
+
+I don't think approval is the only source; I think we also have empathy as a result of a basic reward function: an assessment of someone else's happiness, done by simulating their mind state using some of our own neurons (a generalization of mirror neurons, which neuroscience has established in many areas). Looking at a happy person makes us happy, to the extent we imagine that person to be happy (meaning we either think they really are and are really a person, or have somehow fooled ourselves or are mistaken). That's the drive I'm hoping makes the drift toward empathy/goodness.
+
+Unfortunately, I think the evidence for this in happiness specifically is not strong or direct enough to draw firm conclusions. And even if it is, the strength relative to other sources of reward is highly debatable.
+
+I think neurotypical people will indeed get a thrill from messing with other people if they have the power, and any fear or dislike of judgment will become irrelevant when the impact or even possibility of their disapproval disappears.
+
+I hope the self-renewing drive toward empathy carries the day at that point, by being stronger than the joys of being sadistic or manipulative on a large scale. But I'm not at all sure it will.
+
+I hope to get time to consider this more carefully before de 
+
+2 Seth Herd 8d Thinking about this a little more, I'm somewhat less affected. I wrote that in a hurry and hadn't come back to the topic for a while. I had thought about this pretty carefully while writing. Your framing still shifts me a little, but there's a pretty strong counterargument:
+
+We are probably motivated by approval as well as disapproval. It's easy to avoid disapproval; just don't listen, or use your godlike ASI to make people stop complaining through one means or another.
+
+It's much harder to engineer approval, because we desire genuine approval, not some cheapened facsimile we know to be untrue. We know when we're trying to cheat on our own reward function. Steve Byrnes has a great discussion of this point in Plan for mediocre alignment of brain-like [model-based RL] AGI when he discusses why a moon-lover will not be satisfied with a paper cutout on the ceiling.
+
+This doesn't make me highly confident, but it does make me lean toward "most humans, 90-99+%, yes including most billionaires and politicians (despite the distribution skewing there) would probably produce a very good future if put in sole possession of an AGI".
+
+I'm going to add a summary of this thread to that post since I agree with you that the other objections raised there don't bite as hard. 
+
+2 StanislavKrym 16d @Raemon How does Seth Herd's rant affect your idea that Anthropic employees need a very strong reason NOT to go full "spend all their time and social capital either arguing with leadership to change course, or, argue to politicians that we need laws that would meaningfully stop Anthropic (and OpenAI and everyone else) from pursuing RSI"? 
+
+2 Raemon 16d Not really? Was there a particular bit that seemed like it should? 
+
+4 StanislavKrym 16d Suppose that, in terms of AI-2040, Anthropic was on track to implement Plan C, causing mankind to survive with an unknown probability (whose estimates range from Greenblatt's 63(!)% to Kokotajlo's 20%, and your implicit estimates are at most 40(?)%: "it's at least ~60% that super alignment is Real Hard"/"It feels vaguely reasonable to me to have a belief as low as 15% on "Superalignment is Real Hard in a way that requires like a 10-30 year pause." And, at 15%, it still feels pretty crazy to be oriented around racing the way Anthropic is."), and OpenAI was on track to implement Plan D with probability to survive.
+
+Alternatively, Anthropic can ram the obstacles to Plan A where p(survival) = 1. Suppose that the ram is successful with probability and results in Anthropic being destroyed or losing leadership with probability . Then . Seth's argument is supposed to be a case for being low due to issues with American politics, and you made the case for being low due to being low. If we managed to conclude that then the maneuver would be meaningless. 
+
+2 Seth Herd 12d That is not my argument, that is my hypothesis for Dario's possible argument.
+
+I would put a/b, assuming you mean the difficulty of slowdown vs. alignment, much closer to 1 based largely on model uncertainty in both. 
+
+[ - ] Marcus Plutowski 16d 11 
+7 
+
+The amount of research they produce, the size and skill of their alignment teams, and management's attitude toward the topic seem substantially different. I'm ignoring the claims about xAI and DeepSeek because they basically don't even pretend to have alignment work or care about alignment. 
+The problem is that while their alignment work is certainly ahead of their competition, their capabilities are too, and the product of the two means that they pose a greater overall threat. A tame chimpanzee is much more dangerous than any housecat, even one that wants to kill me. 
+But to the rest: what do you mean by the 'inevitability frame'? If by that you mean that you think RSI is (proximately) inevitable, and it's just a question of which lab (out of those currently-existing) will get to build it first, then there is no hope other than that the machine-god will treat us kindly. That would leave ~no room for individual agency in changing that future outside of Anthropic employees, investors, and close associates. 
+
+Reply 
+
+1 Seth Herd 16d I mean accepting there's a good chance RSI happens. You can try to prevent it without pretending you're likely to succeed.
+
+I don't think that makes the independent alignment community irrelevant yet. Nor the advocacy efforts. Ideas and attitudes can get into the devs through diffusion, there's still time.
+
+Just probably not much time. 
+
+3 Matt Vincent 16d For reasons that I don't have time to explain right now, I agree with you about the relative merits of Anthropic but disagree about the impracticality of a pause. Those premises are worth clearly distinguishing from one-another. 
+
+7 Seth Herd 16d I'm not saying pause is impossible, I'm saying we should also be pursuing alignment in case we can't pause. 
+
+2 Savannah Harlan 16d Are we not already pursuing alignment? I thought your entire comment was about telling us how much better Anthropic is at doing alignment. 
+
+3 Lokesh 16d I feel the comment is uncharitable. Seth probably meant something like, we (both independent safety orgs and frontier labs) should keep working on alignment and also try for a pause, and not drop everything and only work on pause. 
+
+[ - ] dprkay 16d 15 
+10 
+
+I think "we may have to massively downplay risks so we can release new frontier models" is pretty far from the original plan, and certainly goes against their current idea of a race to the top. 
+Isn't it quite possible that the result is that Trump asserts Dario is crazy and his models mustn't be allowed to go to the public? Doesn't Trump wield that power and look quite prone to use it? 
+Object level this seems mostly untrue (midterms, very bad optics to try strangling a trillion dollar company for made up reasons, courts intervene eventually), and I don't think Dario believes it since he chose to fight the DoW. 
+I'm not sure I get the point of the steelmanning exercise here, unless to say Dario is doing what he thinks is ethical given his beliefs (which is probably true of all the lab leaders). 
+I guess you're saying that even though it's motivated reasoning to think Anthropic will do RSI safer, it's still in fact true? 
+He's got to believe Ant is much safer 
+Like I was hoping this would convert into doing good things when they're in the lead, but it seems like the effect is mostly in justifying bad things. 
+
+Reply 
+
+2 Seth Herd 16d You really think Trump strangling Anthropic is unlikely? That seems like something he'd happily do. My model of Trump is that he doesn't care a whit for optics except from his base. He's not up for reelection. I hadn't considered the courts intervening; I'll try to figure out how likely that would be to happen in time to matter.
+
+I hope you're right. If that's not a real concern, then Dario can and should start singing. Since he's not, I'm worried his estimate of the risks is way off, he thinks misalignment in an Ant RSI is only maybe 5%, and he actually thinks the risks of Chinese ASI are worse than that. I'd disagree strongly on both fwiw and had hopes Dario was more clearheaded.
+
+Yes, I do think Anthropic will do RSI safer than OAI, but I don't think that's saying much. It's still a gamble with everyone's lives at much worse than Russian Roulette odds. I very much wish they'd find a way to not do it at all. 
+
+3 dprkay 16d I think if we go with the premise it shows that Dario's revealed preference is to increase x-risk rather than appease the administration like Sam and Greg did.
+
+I'm annoyed to be discussing Trump in the comments of a post which says "actively fight against efforts to left-code or polarize this issue" 
+
+2 Seth Herd 16d I am always annoyed to be discussing politics. Particularly where Trump is involved. But we need to talk about the options on the board, and the sitting government shapes those options. Right?
+
+I definitely don't want to left-code it; I wrote about the dangers of polarizing AI in AI scares and changing public beliefs a long time ago and still fear it.
+
+But it's closer to game time here and I'm getting more concerned with what can be done within the next two years.
+
+It seems like maybe you're implying that your model of Trump is different than mine and makes it more likely he'll do useful things. If so, I hope you are right. My model of Trump is not well-developed because I dislike talking about him so much. 
+
+4 dprkay 15d Ah okay, yeah I think Trump mostly just wants the American AI industry to succeed, largely because it's now crucial to the stock market (which ANT is now an actual part of)
+
+In this model Anthropic is basically the golden goose and actually harming them is very bad.
+
+My guess is you're mixing up Trump and DoW/Hegseth a bit? A lot of the capriciousness came from them (supply chain risk), and then as the boss you kinda just don't undermine your lieutenant after they do something so Trump rolled with it. 
+
+1 Savannah Harlan 16d Calculate all you want but there's people here telling us what would definitely help in an immediate first-order sense, and you're saying but hold on wait let me figure out the downstream effects, and the second and third order consequences.
+
+But just so you know, the labs are racing and they won't wait for you to finish. It would be nice if they were as responsible as you and tried to game out the results of what they are doing before doing it, but they really don't seem to care right now. And I - I don't know if we can wait much longer to find/craft the perfect plan. 
+
+1 mruwnik 11d Wait, I'm confused. Seth is saying that Anthropic should stop, but it needs to do so in a way that won't backfire. And before pressuring them into doing so, it would be worth first considering what the results of doing so will be long term. The goal is to lower P(doom), not to shut down a specific lab. If shutting down someone will lower P(doom) then great! Go for it! But first spend 5 minutes thinking about what the decision theory is.
+
+I don't see how that is a bad thing to do? This wasn't a "wait for the perfect plan" it was "what do we do about this potentially fatal flaw in your plan" 
+
+4 Daniel Tan 16d I agree that this is very possible. However, I think that this is "table stakes", i.e. a serious actor should be willing to pay this cost. Furthermore, I think this would be one of the most powerful signals to the rest of the world that Anthropic takes their stated beliefs seriously, and would generate huge amounts of political capital + shift the Overton window a lot. If I were in Dario's position I would be happy to take this trade I think. 
+
+2 Seth Herd 15d Interesting. Do you think you'd do this (as Dario) if you thought p(misalignment doom) was 10% if Ant did RSI and 20% if someone else did, and the odds of losing the race over your personal calls for slowdown were 20% likely? I ask because that's my guess at his guesses.
+
+I think I'd probably not do it. That's a 2% swing in odds down, so the caution message would have to exceed 2% expected value to exceed it. I don't think it quite makes that bar.
+
+This is factoring in Dario's current public image. It's pretty good in the tech sector but the broader public is now seeing parodies based exactly on this stance of "stop me from building this" which they find self-contradictory. The SNL skit portraying him as a self-hating loser is now a lot of his public image. That wouldn't sink his odds of shifting opinion, but it wouldn't help.
+
+I'm continuing the exercise of steelmanning and psychologizing Dario because I think understanding him would really help in convincing him to do something different. Yelling at him might be more satisfying in the short term, but I really don't think that's usually how you get people to do what you want. 
+
+3 Daniel Tan 15d Supposing that we apply this calculus, I think your modelling assumptions are off.
+
+* Eg I think 10% p(doom from misalignment if anthropic wins race) is far too low.
+* Dario’s public image is something he can change over time, PR is an established field. This shouldn’t be a strategic factor here
+* Dario right now is literally one of the most influential people on the planet, I’m inclined to believe that if he put his full energy behind securing international coordination the odds of getting that would be much more than 2% 
+
+2 Seth Herd 15d Those aren't my modeling assumptions! They're my model of Dario's model.
+
+Wrt Dario changing his image over time, that's a different thing than singing to the high heavens right now. 
+
+3 Daniel Tan 15d oh i see. well, if we think dario has bad modelling assumptions i feel like it’s important to update him somehow. the problem is that this seems very hard, he has basically become the updateless cynic from ellsberg’s letter to kissinger
+
+and i think the “changing his image” thing is important because we live a world where you can take multiple actions! if the premise is that being loud and vocal about agi risk is the most important then i expect him to pull out all the stops to do that, including changing his image 
+
+3 Seth Herd 15d Exactly!
+
+My point is it's going to be harder for you to get him to update if the person or group in question is also basically calling him an idiot or an asshole. And yet we have people trying to do exactly that (the OP was only mildly insulting; many of the comments are quite harsh).
+
+When things are important, your feelings are telling you to yell at people. But if you don't wield power over them, that's the worst thing to do. It's evolution telling you to threaten to fight them so they'll compromise. It's a bad move if you can't actually threaten them or want to persuade them.
+
+Modeling him correctly is the first step in communicating with him.
+
+On the image thing, that's a good idea and probably what he should do. But he should probably have an image consulting expert or team, and hide that he's doing that, because the court of media attention is capricious and harsh. 
+
+4 Seth Herd 17d Or to put it this way: if you hope your advice from the stands is actually taken, you've got to demonstrate that you actually understand all the constraints of the game. 
+
+2 Matt Vincent 16d That would require the Trump administration to misconstrue "although our models are safest, everybody's are catastrophically dangerous" as "our models are uniquely, catastrophically dangerous".
+
+I can't imagine Anthropic's communication team being so incompetent that they fail to clearly distinguish between the two.
+
+I can imagine the Trump administration misconstruing it in bad faith--but if the exchange is public enough, then I think the administration would have trouble getting its narrative to stick, especially post-election. 
+
+2 Seth Herd 16d Those are good points, but: I don't think the administration needs to get its narrative to stick, outside of the executive branch where Trump's rule is capricious and absolute? This is the question about courts.
+
+It would be pretty contradictory for Trump to effectively shut down the leading lab given his narrative, but he sure does love bullying by making examples of people who defy him or won't bend the knee ... 
+
+[ - ] ptd 17d 27 
+19 
+
+It would be, in many ways, unacceptable conduct even for somebody working in conventional medical or nuclear research; if somebody built a nuclear power plant and said, "Oh yeah, there's a chance that it can explode in 10 years and give everybody in New York radiation poisoning, but don't worry, it's not too high, just like 10%", there'd be Congressional hearings and FBI investigations. 
+Admittedly, there are race dynamics that might incentivize Anthropic towards stopping OpenAI, Google, or, God forbid, Meta/X/China from achieving ASI first, even purely in terms of preventing doom. But not only is that strategy not working out, even if it's not a post-hoc rationalization, but also they don't seem to be even pushing for stringent, universally applicable technical standards and regulations that might not single themselves out as one to be destroyed (and that would be quite useful for them commercially as well, because they're the most competent lab in alignment and therefore would be the least affected; while severely slowing down OpenAI). 
+Furthermore, Anthropic is not even winning the race, at least as of Nov 2026, with Astra 6.2 scored equal to Fable 5.2 at 174 ECI (and OpenAI's int ... (read more) 
+
+Reply 
+
+1 Mantos 15d They are almost certainly needed. Without stronger regulations, it seems they will just keep trying to outdo the other until a serious disaster--analogous to Huggingface but with actual monetary/human cost--wakes everyone up. And by then, it might be far too late. 
+
+[ - ] DirectedEvolution 16d 18 
+7 
+
+Here's my transcript of the Cooper/Amodei interaction : 
+Cooper: Do you believe, earnestly believe, that AI could kill all humans? And what percent chance do you think it is? 
+Amodei: So you know, I, I, ... it's funny, I agree with Jacob much more than I disagree with him, you know, and it's, you know, it's an interesting resignation because when he left, he said, you know, I think Anthropic is the most responsible player, right? I think Anthropic is the most aware of these issues. He wasn't calling out us . He was calling out the dynamic of the industry as a whole moving too fast. Now, you know, I think I already said these sort of unconditional probabilities, I, you know, I used to kind of talk in that way because it's kind of an easy way to express "I think there's some chance that things go wrong." But, you know, but, you know, but it's not all that high. But again, I think it's more illuminating to think in terms of, you know, how do you decompose those probabilities? What are the paths in which things go well, and what are the paths in which things go poorly? And so instead of saying, you know, "it's a ten percent chance," that sounds like it's a roll of the dice. I think it's much ... (read more) 
+
+Reply 
+
+[ - ] plex 16d 10 
+2 
+
+It includes embedded video clips to drive the point home, and I don't know how to add those here, so I'll mostly leave this as a linkpost. 
+I also was confused by this for a while, but apparently just pasting the YouTube link then clicking embed works, e.g. 
+
+Also agree with the core point here and was considering writing something similar a month or two ago, deflecting from the core x-risk when directly asked seems like a very sketchy move. 
+
+Reply 
+
+[ - ] Gregory Magarshak 11d 1 
+0 
+
+The problem isn't specific to Anthropic. If you zoom out, Anthropic is embedded in a system based around Competition as the organizing principle. Competition leads many actors to externalize costs, cut corners and -- most importantly -- betray their own principles in the belief that they must "win" and "beat" their competitors for the greater good. Anthropic openly says this, but they're not the only ones. Whenever people question why labs continue to work on, what could effectively be described as, gain-of-function research, the usual refrain is "do you w ... (read more) 
+
+Reply 
+
+[ - ] DaseinB612 13d 1 
+0 
+
+"Wikipedia spends more effort getting you to donate $2 every year than AI companies spend trying to alert the world to the fact that they’re gambling with your life." got me thinking, what if there was some regulation that each time you opened up [your favourite LLM] there was a popup cookie-like consent tickbox that the user accepts being complicit in existential risk? That said, I suppose it would (1) be pretty hard to regulate, and (2) people would get desensitized pretty fast like with the smoking kills graphic images on cigarette packets. 
+
+Reply 
+
+Moderation Log 
+
+More from So8res 
+
+View more 
+
+Curated and popular this week 
+
+Mentioned in 
+85 Why haven't more Anthropic employees quit?

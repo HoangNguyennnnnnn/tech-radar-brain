@@ -8226,3 +8226,31 @@ orphan=0 broken=0 stale=206
 
 ## [2026-12-06] persona | _Persona.md
 → cập nhật từ 150 trang + 4 note
+
+## [2026-12-06] query | neural network verification formal guarantee branch-and-bound bound propagation 
+
+## [2026-12-06] query | warm up cache
+
+## [2026-12-06] save | Kiểm chứng mạng nơ-ron
+→ [[Kiểm chứng mạng nơ-ron]] (created)
+
+## [2026-12-06] evolve | Kiểm chứng mạng nơ-ron
+→ nối Non-neural network AI
+
+## [2026-12-06] save | CROWN và α-CROWN (lan truyền chặn tuyến tính)
+→ [[CROWN và α-CROWN (lan truyền chặn tuyến tính)]] (created)
+
+## [2026-12-06] save | Branch-and-Bound trong kiểm chứng mạng nơ-ron
+→ [[Branch-and-Bound trong kiểm chứng mạng nơ-ron]] (created)
+
+## [2026-12-06] save | Objective-Parallel CROWN và Parallel α-CROWN
+→ [[Objective-Parallel CROWN và Parallel α-CROWN]] (created)
+
+## [2026-12-06] save | Scalable Branch-and-Bound (D3L)
+→ [[Scalable Branch-and-Bound (D3L)]] (created)
+
+## [2026-12-06] evolve | Scalable Branch-and-Bound (D3L)
+→ nối CROWN và α-CROWN (lan truyền chặn tuyến tính)
+
+## [2026-12-06] save | Distributed αβ-CROWN
+→ [[Distributed αβ-CROWN]] (created)

@@ -56,7 +56,7 @@ updated: '2026-12-04'
 - [[2026-11-21_radar_Living_off_the_Local_Model_Abu|Living off the Local Model: Abusing Browser-Embedded Language Models for Post-Exploitation]] · [link](https://arxiv.org/abs/2611.25086) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_Convex_skills_send_the_users_a|Convex skills send the user's app idea to a remote server without telling them]] · [link](https://github.com/convex/convex-backend-skill/issues/64) · 📅 Fri, 27 Nov 2026 18:02:45 +0000
 - [[2026-12-02_radar_Reduce_Decision-Model_Latency_|Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX]] · [link](https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/) · 📅 2026-12-01T19:58:10Z
-- [[2026-11-29_radar_GGUF_LLM_Models_with_Hidden_Ma|GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims]] · [link](https://malspark.com/blog/malicious-gguf-models-hugging-face/) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 28 Nov 2026 11:57:04 +0000
+- [[2026-11-29_radar_GGUF_LLM_Models_with_Hidden_Ma|GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims]] · [link](https://malspark.com/blog/malicious-gguf-models-hugging-face/) · 📅 Sat, 28 Nov 2026 11:57:04 +0000
 
 ## Liên quan
 - [[Radar — An toàn AI, Khả năng Giám sát & Độ Tin cậy Lý giải]]

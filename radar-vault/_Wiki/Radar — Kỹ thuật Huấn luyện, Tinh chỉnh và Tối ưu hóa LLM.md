@@ -39,10 +39,10 @@ updated: '2026-07-19'
 - [[2026-07-18_radar_A_Minimal_Interpretable_Archit|A Minimal Interpretable Architecture for Zero-Shot Reconstruction of Dynamical Systems]] · [link](https://arxiv.org/abs/2607.14937) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_NexForge_Scaling_Executable_Ag|NexForge: Scaling Executable Agent Tasks via Requirement-First Synthesis]] · [link](https://arxiv.org/abs/2607.14186) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_CoEvoT_Co-Evolving_Chain-of-Th|CoEvoT: Co-Evolving Chain-of-Thought Prompting for Graph-LLM Reasoning]] · [link](https://arxiv.org/abs/2607.14114) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
-- [[2026-07-18_radar_Automatically_Evolving_Prompt_|Automatically Evolving Prompt Guidelines for Task-Specific Optimization]] · [link](https://arxiv.org/abs/2607.14105) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 18 Jul 2026 00:00:00 -0400
+- [[2026-07-18_radar_Automatically_Evolving_Prompt_|Automatically Evolving Prompt Guidelines for Task-Specific Optimization]] · [link](https://arxiv.org/abs/2607.14105) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_Long-Context_Fine-Tuning_with_|Long-Context Fine-Tuning with Limited VRAM]] · [link](https://arxiv.org/abs/2607.15105) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_Introspection_Fine-Tuning_IFT_|Introspection Fine-Tuning (IFT): Training Small LLMs to Introspect]] · [link](https://arxiv.org/abs/2607.14111) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
-- [[2026-07-18_radar_LongStraw_Long-Context_RL_Beyo|LongStraw: Long-Context RL Beyond 2M Tokens under a Fixed GPU Budget]] · [link](https://arxiv.org/abs/2607.14952) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 18 Jul 2026 00:00:00 -0400
+- [[2026-07-18_radar_LongStraw_Long-Context_RL_Beyo|LongStraw: Long-Context RL Beyond 2M Tokens under a Fixed GPU Budget]] · [link](https://arxiv.org/abs/2607.14952) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
 - [[Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L]]

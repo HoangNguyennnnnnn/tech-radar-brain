@@ -28,7 +28,7 @@ updated: '2026-07-20'
 - [[2026-06-28_radar_The_Open_Source_Economic_Index|The Open Source Economic Index of AI Adoption and Capability]] · [link](https://arxiv.org/abs/2606.26118) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_Dream_machine_--_the_next_crea|Dream machine -- the next creative economy]] · [link](https://arxiv.org/abs/2606.26114) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_Assert_dont_describe_Linguisti|Assert, don't describe: Linguistic features that shift LLM reasoning about animal welfare]] · [link](https://arxiv.org/abs/2606.26104) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
-- [[2026-06-28_radar_From_Lexicon_to_AI_A_Structure|From Lexicon to AI: A Structured-Data Pipeline for Specialized Conversational Systems in Low-Resource Languages]] · [link](https://arxiv.org/abs/2606.26112) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 27 Jun 2026 00:00:00 -0400
+- [[2026-06-28_radar_From_Lexicon_to_AI_A_Structure|From Lexicon to AI: A Structured-Data Pipeline for Specialized Conversational Systems in Low-Resource Languages]] · [link](https://arxiv.org/abs/2606.26112) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 
 ## Liên quan
 - [[Radar — AI trong Điện ảnh, Nghệ thuật và Giải trí]]

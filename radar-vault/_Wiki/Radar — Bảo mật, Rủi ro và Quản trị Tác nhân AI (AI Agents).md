@@ -40,7 +40,7 @@ updated: '2026-09-03'
 - [[2026-07-18_radar_Falsifiable_Release_Gates_for_|Falsifiable Release Gates for Self-Improving Systems]] · [link](https://arxiv.org/abs/2607.13070) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_When_Words_Are_Safe_But_Action|When Words Are Safe But Actions Kill: Probing Physical Danger Beyond Text Safety in Hidden-State Risk Space]] · [link](https://arxiv.org/abs/2607.15218) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_NexForge_Scaling_Executable_Ag|NexForge: Scaling Executable Agent Tasks via Requirement-First Synthesis]] · [link](https://arxiv.org/abs/2607.14186) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
-- [[2026-07-18_radar_SearchOS-V1_Towards_Robust_Ope|SearchOS-V1: Towards Robust Open-Domain Information-Seeking Agent Collaboration]] · [link](https://arxiv.org/abs/2607.15257) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 18 Jul 2026 00:00:00 -0400
+- [[2026-07-18_radar_SearchOS-V1_Towards_Robust_Ope|SearchOS-V1: Towards Robust Open-Domain Information-Seeking Agent Collaboration]] · [link](https://arxiv.org/abs/2607.15257) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
 - [[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent]]

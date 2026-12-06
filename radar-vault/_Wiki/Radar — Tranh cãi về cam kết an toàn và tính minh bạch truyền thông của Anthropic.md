@@ -37,7 +37,7 @@ updated: '2026-12-06'
 📖 Đọc bản đầy đủ: [[Radar — Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic (chi tiết)|Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic — chi tiết]]
 
 ## Nguồn (1)
-- [[2026-12-06_radar_Anthropic_is_not_living_up_to_|Anthropic is not living up to its ideals]] · [link](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 05 Dec 2026 20:43:01 +0000
+- [[2026-12-06_radar_Anthropic_is_not_living_up_to_|Anthropic is not living up to its ideals]] · [link](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals) · 📅 Sat, 05 Dec 2026 20:43:01 +0000
 
 ## Liên quan
 - [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic (chi tiết)]]

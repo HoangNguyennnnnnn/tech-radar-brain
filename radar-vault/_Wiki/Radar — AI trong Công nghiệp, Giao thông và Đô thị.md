@@ -40,7 +40,7 @@ updated: '2026-07-19'
 - [[2026-07-18_radar_DiMaS_Distribution_Matching_fo|DiMaS: Distribution Matching for Steering Vision-Language-Action Models]] · [link](https://arxiv.org/abs/2607.14280) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_BadWAM_When_World-Action_Model|BadWAM: When World-Action Models Dream Right but Act Wrong]] · [link](https://arxiv.org/abs/2607.15207) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_Deep-learning_Causal_Retrieval|Deep-learning Causal Retrieval Optimization for Efficient e-commerce Distribution in Pinterest]] · [link](https://arxiv.org/abs/2607.14161) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
-- [[2026-07-18_radar_Concept-Guided_Spatial_Regular|Concept-Guided Spatial Regularization for World Models in Atari Pong]] · [link](https://arxiv.org/abs/2607.15142) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 18 Jul 2026 00:00:00 -0400
+- [[2026-07-18_radar_Concept-Guided_Spatial_Regular|Concept-Guided Spatial Regularization for World Models in Atari Pong]] · [link](https://arxiv.org/abs/2607.15142) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
 - [[Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết)]]

@@ -6280,3 +6280,9 @@ orphan=0 broken=0 stale=0
 → cascade T0/T1 · 1467 gray
 
 ## [2026-12-06] repair | 2 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-12-06] radar | merge
+[[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic]] ← [[Radar — Cảnh báo Lỗ hổng Mật mã ECC P-256 và Nguy cơ Giải mã từ AI]]
+
+## [2026-12-06] radar | merge
+[[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic]] ← [[Radar — OpenAI và Anthropic phát hiện lỗ hổng mật mã internet và thúc đẩy chuyển đổi]]

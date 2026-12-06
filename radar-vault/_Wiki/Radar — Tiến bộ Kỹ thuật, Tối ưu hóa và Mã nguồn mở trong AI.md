@@ -42,9 +42,9 @@ updated: '2026-07-20'
 - [[2026-07-18_radar_GPT-56_used_a_prompt_to_close_|GPT-5.6 used a prompt to close a 30-year gap in convex optimization]] · [link](https://old.reddit.com/r/math/comments/1uxj3cy/after_openais_cdc_proof_announcement_gpt56_used_a/) · 📅 Sat, 18 Jul 2026 13:00:52 +0000
 - [[2026-07-18_radar_Fable_5_vs_GPT-56_Sol_on_an_NP|Fable 5 vs. GPT-5.6 Sol on an NP-Hard Problem: Does /goal help?]] · [link](https://charlesazam.com/blog/fable-5-gpt-5-6-sol-goal/) · 📅 Sat, 18 Jul 2026 11:00:29 +0000
 - [[2026-07-18_radar_Stop_Thinking_Start_Looking_Ef|Stop Thinking, Start Looking: Efficient Post-Training for Multimodal Document Question Answering via Reasoning-Free Alignment]] · [link](https://arxiv.org/abs/2607.14682) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
-- [[2026-07-18_radar_CoEvoT_Co-Evolving_Chain-of-Th|CoEvoT: Co-Evolving Chain-of-Thought Prompting for Graph-LLM Reasoning]] · [link](https://arxiv.org/abs/2607.14114) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 18 Jul 2026 00:00:00 -0400
-- [[2026-07-18_radar_SmartRAG_Native_Graph-Based_RA|SmartRAG: Native Graph-Based RAG for Mobile Device]] · [link](https://arxiv.org/abs/2607.14661) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 18 Jul 2026 00:00:00 -0400
-- [[2026-07-18_radar_Long-Context_Fine-Tuning_with_|Long-Context Fine-Tuning with Limited VRAM]] · [link](https://arxiv.org/abs/2607.15105) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 18 Jul 2026 00:00:00 -0400
+- [[2026-07-18_radar_CoEvoT_Co-Evolving_Chain-of-Th|CoEvoT: Co-Evolving Chain-of-Thought Prompting for Graph-LLM Reasoning]] · [link](https://arxiv.org/abs/2607.14114) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
+- [[2026-07-18_radar_SmartRAG_Native_Graph-Based_RA|SmartRAG: Native Graph-Based RAG for Mobile Device]] · [link](https://arxiv.org/abs/2607.14661) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
+- [[2026-07-18_radar_Long-Context_Fine-Tuning_with_|Long-Context Fine-Tuning with Limited VRAM]] · [link](https://arxiv.org/abs/2607.15105) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
 - [[Radar — Kỷ nguyên Tác nhân AI (Agentic AI)- Từ phần cứng chuyên dụng đến tối ưu hóa hệ t]]

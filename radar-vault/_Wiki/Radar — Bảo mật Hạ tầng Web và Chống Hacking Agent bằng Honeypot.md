@@ -37,4 +37,4 @@ updated: '2026-12-05'
 - [[2026-12-04_radar_Keeping_HTTPS_Connections_Safe|Keeping HTTPS Connections Safe in Chrome]] · [link](https://blog.google/security/keeping-https-connections-safe-in-chrome/) · 📅 Fri, 04 Dec 2026 05:16:56 +0000
 
 ## Liên quan
-- [[Radar — Cảnh báo Lỗ hổng Mật mã ECC P-256 và Nguy cơ Giải mã từ AI]]
+- [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic]]

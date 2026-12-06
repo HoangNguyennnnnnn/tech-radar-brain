@@ -39,7 +39,7 @@ updated: '2026-07-20'
 - [[2026-07-18_radar_NeuralChaos_Optimal_Adapted_Ap|NeuralChaos: Optimal Adapted Approximation of Square Integrable Predictable Processes]] · [link](https://arxiv.org/abs/2607.14361) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_CrimeNER_Demo_Named-Entity_Rec|CrimeNER Demo: Named-Entity Recognition in the Crime Domain]] · [link](https://arxiv.org/abs/2607.14800) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_Spectral_Concentration_and_Rec|Spectral Concentration and Recovery in Sparse High-Dimensional Random Geometric Graphs]] · [link](https://arxiv.org/abs/2607.14304) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
-- [[2026-07-18_radar_Generalized_Neural_Distributio|Generalized Neural Distributional Regression]] · [link](https://arxiv.org/abs/2607.14122) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 18 Jul 2026 00:00:00 -0400
+- [[2026-07-18_radar_Generalized_Neural_Distributio|Generalized Neural Distributional Regression]] · [link](https://arxiv.org/abs/2607.14122) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
 - [[Radar — Phát triển Phần mềm, Phần cứng truyền thống và An ninh mạng]]

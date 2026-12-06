@@ -34,7 +34,7 @@ updated: '2026-07-20'
 - [[2026-06-28_radar_Post-Mythos_Cybersecurity_Keep|Post-Mythos Cybersecurity: Keep calm and carry on]] · [link](https://cephalosec.com/blog/cybersecurity-in-the-post-mythos-era-keep-calm-and-carry-on/) · 📅 Sat, 27 Jun 2026 14:23:40 +0000
 - [[2026-06-28_radar_Asian_AI_startups_launch_Mytho|Asian AI startups launch Mythos-like models]] · [link](https://techcrunch.com/2026/06/27/asian-ai-startups-launch-mythos-like-models-as-anthropics-export-ban-drags-on/) · 📅 Sat, 27 Jun 2026 13:10:21 +0000
 - [[2026-06-28_radar_Its_looking_like_a_hot_messy_s|It's looking like a hot, messy summer for security teams as AI finds countless previously hidden vulns]] · [link](https://www.theregister.com/security/2026/06/27/its-looking-like-a-hot-messy-summer-for-security-teams-as-ai-finds-countless-previously-hidden-vulns/5260478) · 📅 Sat, 27 Jun 2026 08:59:00 +0200
-- [[2026-06-28_radar_Trump_Admin_releases_Anthropic|Trump Admin releases Anthropic Mythos to be used by more than 100 US companies, agencies]] · [link](https://techcrunch.com/2026/06/26/trump-admin-releases-anthropic-mythos-to-be-used-by-more-than-100-us-companies-agencies/) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 27 Jun 2026 01:01:37 +0000
+- [[2026-06-28_radar_Trump_Admin_releases_Anthropic|Trump Admin releases Anthropic Mythos to be used by more than 100 US companies, agencies]] · [link](https://techcrunch.com/2026/06/26/trump-admin-releases-anthropic-mythos-to-be-used-by-more-than-100-us-companies-agencies/) · 📅 Sat, 27 Jun 2026 01:01:37 +0000
 
 ## Liên quan
 - [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI]]

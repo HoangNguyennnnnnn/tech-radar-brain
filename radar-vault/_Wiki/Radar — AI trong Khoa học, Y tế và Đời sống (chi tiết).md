@@ -36,7 +36,7 @@ updated: 2026-07-20
 - [[2026-07-18_radar_Multi-Axis_MaxK_Reinforcement_|Multi-Axis Max@K Reinforcement Learning for Representative Diversity in Text-to-Image Generation]] · [link](https://arxiv.org/abs/2607.14962) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_A_vision_foundation_model_for_|A vision foundation model for single-cell biology via spatial gene cartography]] · [link](https://arxiv.org/abs/2607.14163) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_Full-data_accuracy_with_fewer_|Full-data accuracy with fewer labels for training and fine-tuning machine-learning force fields]] · [link](https://arxiv.org/abs/2607.14486) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
-- [[2026-07-18_radar_Can_Tokens_Compete_Token_Repre|Can Tokens Compete? Token Representations against Supervised CNN Backbones for BirdCLEF+ 2026]] · [link](https://arxiv.org/abs/2607.14474) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 18 Jul 2026 00:00:00 -0400
+- [[2026-07-18_radar_Can_Tokens_Compete_Token_Repre|Can Tokens Compete? Token Representations against Supervised CNN Backbones for BirdCLEF+ 2026]] · [link](https://arxiv.org/abs/2607.14474) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ---
 
@@ -64,7 +64,7 @@ updated: 2026-07-20
 - [[2026-07-18_radar_RTS_Smoother-Guided_Learning_o|RTS Smoother-Guided Learning of Physics-Based Neural Differential Models]] · [link](https://arxiv.org/abs/2607.15180) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_A_vision_foundation_model_for_|A vision foundation model for single-cell biology via spatial gene cartography]] · [link](https://arxiv.org/abs/2607.14163) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_Full-data_accuracy_with_fewer_|Full-data accuracy with fewer labels for training and fine-tuning machine-learning force fields]] · [link](https://arxiv.org/abs/2607.14486) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
-- [[2026-07-18_radar_Can_Tokens_Compete_Token_Repre|Can Tokens Compete? Token Representations against Supervised CNN Backbones for BirdCLEF+ 2026]] · [link](https://arxiv.org/abs/2607.14474) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 18 Jul 2026 00:00:00 -0400
+- [[2026-07-18_radar_Can_Tokens_Compete_Token_Repre|Can Tokens Compete? Token Representations against Supervised CNN Backbones for BirdCLEF+ 2026]] · [link](https://arxiv.org/abs/2607.14474) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
 - [[Radar — Các nghiên cứu khoa học nổi bật về AI (arXiv)]]

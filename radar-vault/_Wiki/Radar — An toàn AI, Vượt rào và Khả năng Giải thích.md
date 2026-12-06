@@ -40,7 +40,7 @@ updated: '2026-11-21'
 - [[2026-07-18_radar_MedFailBench_A_Clinician-Built|MedFailBench: A Clinician-Built Open-Source Benchmark for Medical AI Safety Boundary Inspection]] · [link](https://arxiv.org/abs/2607.15166) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_Random_Logit_Scaling_Defending|Random Logit Scaling: Defending Deep Neural Networks Against Black-Box Score-Based Adversarial Example Attacks]] · [link](https://arxiv.org/abs/2607.14921) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_Breaking_Refusal_in_the_First_|Breaking Refusal in the First Half: A Mechanistic Study of the Prefill Jailbreak]] · [link](https://arxiv.org/abs/2607.14147) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
-- [[2026-07-18_radar_Transcoders_for_Investigating_|Transcoders for Investigating Deception in Language Models]] · [link](https://arxiv.org/abs/2607.14791) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 18 Jul 2026 00:00:00 -0400
+- [[2026-07-18_radar_Transcoders_for_Investigating_|Transcoders for Investigating Deception in Language Models]] · [link](https://arxiv.org/abs/2607.14791) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
 - [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]]

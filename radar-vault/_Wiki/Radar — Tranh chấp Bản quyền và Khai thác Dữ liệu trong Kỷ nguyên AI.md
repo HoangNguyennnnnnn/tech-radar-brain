@@ -28,7 +28,7 @@ updated: '2026-07-06'
 
 ## Nguồn (2)
 - [[2026-07-05_radar_Midjourney_wants_Hollywood_stu|Midjourney wants Hollywood studios to reveal the details of their AI usage]] · [link](https://techcrunch.com/2026/07/04/midjourney-wants-hollywood-studios-to-reveal-the-details-of-their-ai-usage/) · 📅 Sat, 04 Jul 2026 18:00:05 +0000
-- [[2026-07-05_radar_Google_Books_or_similar_all_bo|Google Books (or similar) all book scans – $200k bounty (2025)]] · [link](https://software.annas-archive.gl/AnnaArchivist/annas-archive/-/work_items/234) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 04 Jul 2026 16:51:26 +0000
+- [[2026-07-05_radar_Google_Books_or_similar_all_bo|Google Books (or similar) all book scans – $200k bounty (2025)]] · [link](https://software.annas-archive.gl/AnnaArchivist/annas-archive/-/work_items/234) · 📅 Sat, 04 Jul 2026 16:51:26 +0000
 
 ## Liên quan
 - [[Radar — Quyền riêng tư và Tuân thủ Pháp lý trong Kỷ nguyên AI (chi tiết)]]

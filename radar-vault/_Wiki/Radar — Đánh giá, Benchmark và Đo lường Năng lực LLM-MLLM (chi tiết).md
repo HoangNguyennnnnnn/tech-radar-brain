@@ -38,7 +38,7 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
 - [[2026-07-18_radar_MedFailBench_A_Clinician-Built|MedFailBench: A Clinician-Built Open-Source Benchmark for Medical AI Safety Boundary Inspection]] · [link](https://arxiv.org/abs/2607.15166) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_Benchmarking_Multimodal_Large_|Benchmarking Multimodal Large Language Models for Scientific Visualization Literacy]] · [link](https://arxiv.org/abs/2607.15176) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_ChronoQG_Towards_a_Temporally_|ChronoQG: Towards a Temporally Expressive and Hop-Bounded Benchmark for Temporal Knowledge Graph Question Generation]] · [link](https://arxiv.org/abs/2607.14770) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
-- [[2026-07-18_radar_AI_vs_Human_Expert_Reasoning_A|AI vs Human Expert Reasoning: Assessing Agreements in Building Typology Predictions based on Street View Imagery]] · [link](https://arxiv.org/abs/2607.14756) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 18 Jul 2026 00:00:00 -0400
+- [[2026-07-18_radar_AI_vs_Human_Expert_Reasoning_A|AI vs Human Expert Reasoning: Assessing Agreements in Building Typology Predictions based on Street View Imagery]] · [link](https://arxiv.org/abs/2607.14756) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
 - [[Radar — Nghiên cứu Tối ưu hóa, Căn chỉnh & Đánh giá LLM]]

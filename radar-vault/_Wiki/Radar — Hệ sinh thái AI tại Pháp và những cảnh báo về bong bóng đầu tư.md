@@ -33,7 +33,7 @@ updated: '2026-07-07'
 - [[2026-07-07_radar_Station_F_ramps_up_as_a_launch|Station F ramps up as a launchpad for Europe’s hottest AI startups]] · [link](https://techcrunch.com/2026/07/06/station-f-ramps-up-as-a-launchpad-for-europes-hottest-ai-startups/) · 📅 Mon, 06 Jul 2026 13:00:00 +0000
 - [[2026-07-07_radar_Even_banks_and_hyperscalers_ar|Even banks and hyperscalers are now sounding the alarm about the AI bubble]] · [link](https://www.theregister.com/ai-and-ml/2026/07/06/even-banks-and-hyperscalers-are-now-sounding-the-alarm-about-the-ai-bubble/5266123) · 📅 Mon, 06 Jul 2026 15:00:00 +0200
 - [[2026-07-07_radar_Insert_token_to_continue_says_|Insert token to continue, says AI. Yeah, about that...]] · [link](https://www.theregister.com/columnists/2026/07/06/insert-token-to-continue-says-ai-yeah-about-that/5266319) · 📅 Mon, 06 Jul 2026 10:30:00 +0200
-- [[2026-07-05_radar_What_is_Mistral_AI_Everything_|What is Mistral AI? Everything to know about the OpenAI competitor]] · [link](https://techcrunch.com/2026/07/04/what-is-mistral-ai-everything-to-know-about-the-openai-competitor/) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 04 Jul 2026 15:51:32 +0000
+- [[2026-07-05_radar_What_is_Mistral_AI_Everything_|What is Mistral AI? Everything to know about the OpenAI competitor]] · [link](https://techcrunch.com/2026/07/04/what-is-mistral-ai-everything-to-know-about-the-openai-competitor/) · 📅 Sat, 04 Jul 2026 15:51:32 +0000
 
 ## Liên quan
 - [[Radar — Quyền riêng tư và Tuân thủ Pháp lý trong Kỷ nguyên AI (chi tiết)]]

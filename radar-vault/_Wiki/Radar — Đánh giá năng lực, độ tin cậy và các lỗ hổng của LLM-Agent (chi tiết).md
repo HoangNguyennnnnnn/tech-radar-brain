@@ -34,15 +34,15 @@ updated: '2026-06-30'
 - [[2026-06-28_radar_CyberChainBench_Can_AI_Agents_|CyberChainBench: Can AI Agents Secure Smart Contracts Against Real-World On-Chain Vulnerabilities?]] · [link](https://arxiv.org/abs/2606.26216) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_OpenRCA_20_From_Outcome_Labels|OpenRCA 2.0: From Outcome Labels to Causal Process Supervision]] · [link](https://arxiv.org/abs/2606.27154) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_Benchmarking_Open-Weight_Found|Benchmarking Open-Weight Foundation Models for Global AI Technical Governance]] · [link](https://arxiv.org/abs/2606.26099) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
-- [[2026-06-28_radar_Where_Do_CoT_Training_Gains_La|Where Do CoT Training Gains Land in LLM based Agents?]] · [link](https://arxiv.org/abs/2606.26935) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 27 Jun 2026 00:00:00 -0400
+- [[2026-06-28_radar_Where_Do_CoT_Training_Gains_La|Where Do CoT Training Gains Land in LLM based Agents?]] · [link](https://arxiv.org/abs/2606.26935) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_Investigating_LLMs_Problem_Sol|Investigating LLM's Problem Solving Capability -- a Study on Statics Questions]] · [link](https://arxiv.org/abs/2606.26103) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_When_Does_Combining_Language_M|When Does Combining Language Models Help? A Co-Failure Ceiling on Routing, Voting, and Mixture-of-Agents Across 67 Frontier Models]] · [link](https://arxiv.org/abs/2606.27288) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_Ask_Dont_Judge_Binary_Question|Ask, Don't Judge: Binary Questions for Interpretable LLM Evaluation and Self-Improvement]] · [link](https://arxiv.org/abs/2606.27226) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_Know2Guess_A_Contamination-Awa|Know2Guess: A Contamination-Aware Multi-Zone Benchmark for Knowledge-Boundary Evaluation in Large Language Models]] · [link](https://arxiv.org/abs/2606.26101) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_Semantic_Early-Stopping_for_It|Semantic Early-Stopping for Iterative LLM Agent Loops]] · [link](https://arxiv.org/abs/2606.27009) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 - [[2026-06-28_radar_Diagnosing_Task_Insensitivity_|Diagnosing Task Insensitivity in Language Agents]] · [link](https://arxiv.org/abs/2606.26918) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
-- [[2026-06-28_radar_TOPS_First-Principles_Visual_T|TOPS: First-Principles Visual Token Pruning via Constructing Token Optimal Preservation Sets for Efficient MLLM Inference]] · [link](https://arxiv.org/abs/2606.27161) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 27 Jun 2026 00:00:00 -0400
-- [[2026-06-28_radar_Helpfulness_Hurts_Domain-Depen|Helpfulness Hurts: Domain-Dependent Degradation of Mid-Trained Compassion Values Under Post-Training]] · [link](https://arxiv.org/abs/2606.26102) · 📅 [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|Sat]], 27 Jun 2026 00:00:00 -0400
+- [[2026-06-28_radar_TOPS_First-Principles_Visual_T|TOPS: First-Principles Visual Token Pruning via Constructing Token Optimal Preservation Sets for Efficient MLLM Inference]] · [link](https://arxiv.org/abs/2606.27161) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
+- [[2026-06-28_radar_Helpfulness_Hurts_Domain-Depen|Helpfulness Hurts: Domain-Dependent Degradation of Mid-Trained Compassion Values Under Post-Training]] · [link](https://arxiv.org/abs/2606.26102) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 
 ## Liên quan
 - [[Radar — Nghiên cứu Hệ thống Đa đại lý & Môi trường Đánh giá (Multi-Agent Systems & Evalu]]

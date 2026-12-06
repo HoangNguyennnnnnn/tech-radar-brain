@@ -273,7 +273,7 @@ updated: 2026-12-06
 - [[Radar — AI Tự chủ Khám phá Tri thức Khoa học ngoài Yêu cầu]] — 2 nguồn · 1 ngày trước · *thông tin*
 - [[Radar — An toàn AI, Khả năng Giám sát & Độ Tin cậy Lý giải]] — 2 nguồn · 1 ngày trước · *vấn đề*
 - [[Radar — Bảo mật Hạ tầng Web và Chống Hacking Agent bằng Honeypot]] — 2 nguồn · 1 ngày trước · *xu hướng*
-- [[Radar — Cảnh báo Lỗ hổng Mật mã ECC P-256 và Nguy cơ Giải mã từ AI]] — 2 nguồn · 1 ngày trước · *vấn đề*
+- [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic]] — 2 nguồn · 1 ngày trước · *vấn đề*
 - [[Radar — Giới hạn Tăng trưởng Mô hình và Báo cáo Tài chính NVIDIA]] — 2 nguồn · 1 ngày trước · *thông tin*
 - [[Radar — Thị trường, Tài chính và Địa chính trị Ngành AI]] — 2 nguồn · 1 ngày trước · *xu hướng*
 - [[Radar — AI kiểm tra hạ tầng và thiết bị — vạch kẻ đường, hỏng ổ lăn]] — 2 nguồn · 2 ngày trước · *nghiên cứu*
@@ -300,7 +300,7 @@ updated: 2026-12-06
 - [[Radar — Kiến trúc bộ nhớ AI Agent dựa trên truy vấn nhật ký sự kiện]] — 1 nguồn · mới hôm nay · *nghiên cứu*
 - [[Radar — Mistral ra mắt AI Agent -Vibe- tối ưu cho mã nguồn quy mô lớn]] — 1 nguồn · mới hôm nay · *thông tin*
 - [[Radar — Nghiên cứu về nền kinh tế lừa đảo do AI điều khiển và lỗ hổng người dùng]] — 1 nguồn · mới hôm nay · *nghiên cứu*
-- [[Radar — OpenAI và Anthropic phát hiện lỗ hổng mật mã internet và thúc đẩy chuyển đổi]] — 1 nguồn · mới hôm nay · *thông tin*
+- [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic]] — 1 nguồn · mới hôm nay · *thông tin*
 - [[Radar — Thách thức nguồn lực trong việc chuyển đổi mã nguồn ESLint sang Rust]] — 1 nguồn · mới hôm nay · *thông tin*
 - [[Radar — Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic]] — 1 nguồn · mới hôm nay · *vấn đề*
 - [[Radar — Tài nguyên học tập & Jailbreak]] — 2 nguồn · 10 ngày trước · *nghiên cứu*
@@ -343,7 +343,7 @@ updated: 2026-12-06
 - [[Radar — Công cụ Phát triển & Nền tảng Hệ thống]] — *xu hướng*
 - [[Radar — Công cụ Phát triển và Triển khai Ứng dụng]] — *xu hướng*
 - [[Radar — Công cụ tự lưu trữ (Self-hosted) & Quản trị hệ thống]] — *xu hướng*
-- [[Radar — Cảnh báo Lỗ hổng Mật mã ECC P-256 và Nguy cơ Giải mã từ AI]] — *vấn đề*
+- [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic]] — *vấn đề*
 - [[Radar — Cộng đồng mã nguồn mở đặt ranh giới với đóng góp dùng AI]] — *xu hướng*
 - [[Radar — Hạn chế và sai số tồn tại trong đánh giá và thực thi của LLM]] — *vấn đề*
 - [[Radar — Hạn chế về ảo giác và xung đột tri thức ở mô hình Video-LLM]] — *vấn đề*

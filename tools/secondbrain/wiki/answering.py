@@ -12,9 +12,9 @@ from .consolidation import _extract_quantitative_blocks
 from .ingestion import _diagnose_lost
 from .memory import merge_page
 from .pages import safe_title
-from .retrieval import _enrich_page_bodies, query_context, search_raw
+from .retrieval import _enrich_page_bodies, _query_needles, query_context, search_raw
 from .templates import _REPORT_TEMPLATES, _TEMPLATE_QA, _apply_lang, detect_mode
-from .text import _norm_name, _page_age_days
+from .text import _norm_name, _page_age_days, _tok
 
 
 def _recent_activity_block(vault: str | Path, *, log_n: int = 15, pages_n: int = 8) -> str:
@@ -39,6 +39,36 @@ _DEEPER_MARKERS = (
     "cụ thể", "chi tiết hơn", "giải thích sâu", "đào sâu", "nói rõ hơn", "thêm số liệu",
     "more detail", "elaborate", "explain more", "go deeper", "deep dive", "be specific",
 )
+
+
+_FACTOID_MARKERS = (
+    "bao nhiêu", "tỷ lệ", "giá", "usd", "chi phí", "how many", "how much",
+    "what is the", "which", "là bao nhiêu", "mức giá", "số liệu",
+)
+
+
+def _looks_factoid(question: str) -> bool:
+    """Câu hỏi kim (số/giá/ID) — wiki tóm tắt hay thiếu → đào RAW dù judge điểm cao."""
+    q = (question or "").strip().lower()
+    if not q:
+        return False
+    if _query_needles(question):
+        return True
+    return any(m in q for m in _FACTOID_MARKERS)
+
+
+def _wiki_lacks_anchors(wiki_src: str, question: str) -> bool:
+    """True khi wiki context không chứa kim / neo từ câu hỏi → đào RAW dù score ≥ threshold."""
+    low = (wiki_src or "").lower()
+    if not low.strip():
+        return True
+    needles = _query_needles(question)
+    if needles:
+        return not any(n.lower() in low for n in needles)
+    terms = [t for t in _tok(question) if len(t) > 4][:8]
+    if not terms:
+        return False
+    return sum(1 for t in terms if t in low) < max(1, (len(terms) + 2) // 3)
 
 
 def _wants_deeper(question: str, history: str = "") -> bool:
@@ -257,12 +287,23 @@ def answer(
                 pages, wiki_src, wiki_score = wide, wide_src, wide_score
                 if activity:
                     wiki_src = f"{activity}\n\n{wiki_src}"
+    # Factoid + wiki thiếu neo (số/ID/tên hiếm) → đào RAW dù judge wiki ≥ threshold.
+    # Đo bitter_llm: abstain ~50% vì wiki nông mà judge vẫn "đủ" với đoạn khái niệm.
+    factoid_dig = (
+        raw_fallback and not force_raw and pages
+        and wiki_score >= suff_threshold
+        and _looks_factoid(question)
+        and _wiki_lacks_anchors(wiki_src, question)
+    )
+    if factoid_dig:
+        wiki_score = min(wiki_score, suff_threshold - 1)
+
     if raw_fallback and (wiki_score < suff_threshold or not pages or force_raw):
         prefer: list[str] = []
         # force_raw = "đào sâu CÙNG chủ đề" → sources của trang đang bàn là manh mối DUY NHẤT
         # khi follow-up ngắn ("cụ thể hơn đi") không có từ khoá trùng raw. Cùng luật với
-        # answer_multihop (vốn luôn gom prefer).
-        if wiki_score >= 3 or force_raw:
+        # answer_multihop (vốn luôn gom prefer). Factoid dig cũng cần prefer.
+        if wiki_score >= 3 or force_raw or factoid_dig:
             for p in pages:
                 prefer.extend(p.get("sources") or [])
                 pf = wiki_dir(vault) / f"{safe_title(p['title'])}.md"

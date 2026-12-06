@@ -7,7 +7,15 @@ from pathlib import Path
 
 from .. import wiki as _w  # tra qua package → monkeypatch còn hiệu lực
 from ..vault_io import Note, load_note
-from .answering import _cite_pages, _llm_answer, _raw_refs, _refine, _wants_deeper
+from .answering import (
+    _cite_pages,
+    _llm_answer,
+    _looks_factoid,
+    _raw_refs,
+    _refine,
+    _wants_deeper,
+    _wiki_lacks_anchors,
+)
 from .base import _is_active, index_path, iter_wiki_pages, log_query_stream, wiki_dir
 from .ledger import _ledger_key, _resolve_in_vault, _resolve_source_cite
 from .pages import safe_title, title_resolver
@@ -249,9 +257,15 @@ def answer_multihop(
     raw_hits: list[dict] = []
     used_fallback = False
 
-    # Evaluate lại; thiếu / force_raw → đào raw (kể cả khi chưa có page wiki).
-    wiki_score = 5 if sufficient and not force_raw else 1
-    if raw_fallback and (not sufficient or force_raw):
+    # Evaluate lại; thiếu / force_raw / factoid thiếu neo → đào raw.
+    wiki_src = "\n\n".join(f"## {t}\n{b}" for t, b in evidence)
+    factoid_dig = (
+        raw_fallback and sufficient and not force_raw
+        and _looks_factoid(question)
+        and _wiki_lacks_anchors(wiki_src, question)
+    )
+    wiki_score = 5 if sufficient and not force_raw and not factoid_dig else 1
+    if raw_fallback and (not sufficient or force_raw or factoid_dig):
         prefer: list[str] = []
         for t, _ in evidence:
             if t == "index":
@@ -259,7 +273,7 @@ def answer_multihop(
             pf = wiki_dir(vault) / f"{safe_title(t)}.md"
             if pf.exists():
                 prefer.extend(load_note(pf).meta.get("sources") or [])
-        # Cửa sổ semantic trên sources= wiki (bitter lesson) — ngân sách chung, không full paper.
+        # Cửa sổ kim+fusion trên sources= wiki (bitter lesson) — ngân sách chung, không full paper.
         raw_hits = search_raw(
             vault, seed_q, k=max(5, k), prefer_sources=prefer, body_limit=8_000,
         )

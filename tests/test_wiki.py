@@ -2494,6 +2494,69 @@ def test_search_raw_semantic_windows_prefer_relevant_chunk(tmp_path: Path, monke
     assert head and "cats" in head[0]["body"]
 
 
+def test_search_raw_needle_beats_misleading_cosine(tmp_path: Path, monkeypatch):
+    """Số/ID trong câu hỏi → ghim cửa sổ kim dù cosine thích đoạn mở đầu lạc đề."""
+    from secondbrain import embeddings
+
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    body = (
+        "OOLONG-Query_212 is a hard long-context coding task used in the paper.\n\n" * 30
+        + "Trajectory cost for Qwen3-Coder on OOLONG-Query_212 was exactly $0.38.\n\n"
+        + "More discussion of recursive language models without the price.\n\n" * 20
+    )
+    (inbox / "rlm.md").write_text(f"---\ntags: []\n---\n{body}\n", encoding="utf-8")
+
+    def fake_embed(texts, **k):
+        # Cosine cố ý ưu tiên đoạn chỉ nhắc tên task, không có giá.
+        return [
+            [1.0, 0.0] if "0.38" not in t and "OOLONG" in t else
+            [0.2, 0.8] if "0.38" in t else [0.1, 0.1]
+            for t in texts
+        ]
+
+    monkeypatch.setattr(embeddings, "embed", fake_embed)
+    hits = wiki.search_raw(
+        tmp_path,
+        "Chi phí quỹ đạo Qwen3-Coder trên OOLONG-Query_212 là bao nhiêu?",
+        k=3, prefer_sources=["[[rlm]]"], body_limit=3_000, windows=True,
+    )
+    blob = "\n".join(h["body"] for h in hits)
+    assert "$0.38" in blob or "0.38" in blob
+
+
+def test_answer_factoid_digs_raw_when_wiki_lacks_anchors(tmp_path: Path, monkeypatch):
+    """Judge wiki=5 nhưng thiếu ID/số trong câu → vẫn đào RAW (factoid dig)."""
+    inbox = tmp_path / "00_Inbox"
+    inbox.mkdir()
+    (inbox / "price.md").write_text(
+        "---\ntags: []\n---\nDGX Spark launch price starts at 4.999 USD.\n",
+        encoding="utf-8",
+    )
+    _page(
+        tmp_path, "NVIDIA hardware",
+        "Tóm tắt về máy chủ GPU cho huấn luyện mô hình lớn.\n",
+        sources='["[[price]]"]',
+    )
+    import secondbrain.llm as llm
+
+    def fake(p, **k):
+        if "Chấm điểm 1–5" in p:
+            return "5"
+        if "Fact nào bị thiếu" in p:
+            return "- 4.999 USD DGX Spark\n"
+        return "Giá khởi điểm 4.999 USD. [[NVIDIA hardware]]\n"
+
+    monkeypatch.setattr(llm, "complete", fake)
+    res = wiki.answer(
+        tmp_path, "Mức giá khởi điểm của thiết bị Nvidia DGX Spark là bao nhiêu?",
+        refine=False,
+    )
+    assert res["raw_fallback"] is True
+    assert any(h["title"] == "price" for h in res.get("raw_pages") or [])
+    assert "4.999" in (res.get("answer") or "")
+
+
 def test_wants_deeper_and_cite_pages_drop_graph():
     assert wiki._wants_deeper("cụ thể hơn đi", history="Improved MeanFlow…")
     assert wiki._wants_deeper("giải thích sâu hơn", "")

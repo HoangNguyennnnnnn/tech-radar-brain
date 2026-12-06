@@ -842,6 +842,94 @@ _RAW_CHUNK = 1_200          # ký tự/chunk khi chọn cửa sổ ngữ nghĩa
 _RAW_WIN_BUDGET = 8_000     # ngân sách CHUNG mọi cửa sổ raw trong 1 lượt fallback
 _RAW_MAX_NOTES = 4          # tối đa note thô đưa vào pool chunk (ưu tiên sources= wiki)
 _RAW_MAX_CHUNKS = 80        # trần embed mỗi lượt — tránh O(paper dài)
+_NEEDLE_BUDGET_CAP = 2_500  # dành sẵn cho cửa sổ khớp kim (số/%/ID) trước cosine
+# Kim trong câu hỏi: số, %, $, chuỗi ngoặc kép, path, token có chữ+số/gạch dưới (OOLONG-Query_212).
+_NEEDLE_RE = re.compile(
+    r"\"([^\"\n]{2,80})\"|'([^'\n]{2,80})'|"
+    r"\$\d+(?:[.,]\d+)*%?|\d+(?:[.,]\d+)+%?|\d+%|"
+    r"\./[\w.-]+|[\w.-]+/[\w./-]{2,}|"
+    r"\b(?=[A-Za-z0-9_-]*\d)[A-Za-z][A-Za-z0-9_-]{3,}\b"
+)
+
+
+def _query_needles(query: str) -> list[str]:
+    """Tách 'kim' từ câu hỏi — Direct Corpus Interaction: grep thắng cosine ở số liệu/ID."""
+    found: list[str] = []
+    for m in _NEEDLE_RE.finditer(query or ""):
+        g = next((x for x in m.groups() if x), m.group(0))
+        g = (g or "").strip()
+        if len(g) >= 2:
+            found.append(g)
+    out, seen = [], set()
+    for n in found:
+        key = n.lower()
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append(n)
+    return out
+
+
+def _window_around(body: str, idx: int, width: int) -> str:
+    """Cắt cửa sổ quanh vị trí khớp, cố bám ranh giới dòng."""
+    if width <= 0 or not body:
+        return ""
+    if len(body) <= width:
+        return body
+    start = max(0, idx - width // 3)
+    end = min(len(body), start + width)
+    if start > 0:
+        nl = body.rfind("\n", start, idx)
+        if nl != -1 and idx - nl < width // 2:
+            start = nl + 1
+    if end < len(body):
+        nl = body.find("\n", end - width // 10, end + width // 5)
+        if nl != -1:
+            end = nl
+    return body[start:end]
+
+
+def _needle_windows(
+    notes: list[Note],
+    needles: list[str],
+    *,
+    budget: int,
+    width: int = 2_400,
+) -> list[dict]:
+    """Ghim cửa sổ quanh kim trong nguồn ưu tiên — trước khi cosine chọn đoạn chủ đề lạc số."""
+    if budget <= 0 or not notes or not needles:
+        return []
+    hits: list[dict] = []
+    left = budget
+    seen_body: set[str] = set()
+    for n in notes:
+        if left < 200:
+            break
+        low = (n.body or "").lower()
+        best_pos, best_n = -1, ""
+        for needle in needles:
+            pos = low.find(needle.lower())
+            if pos < 0:
+                continue
+            # Ưu tiên kim dài/hiếm (ID) hơn số ngắn trùng nhiều chỗ.
+            if best_pos < 0 or len(needle) > len(best_n):
+                best_pos, best_n = pos, needle
+        if best_pos < 0:
+            continue
+        w = _window_around(n.body, best_pos, min(width, left))
+        if not w.strip() or w in seen_body:
+            continue
+        seen_body.add(w)
+        hits.append({
+            "title": n.title,
+            "path": "",  # caller điền ledger key
+            "body": w,
+            "score": 2.0,  # cao hơn cosine thuần → luôn đứng đầu khi merge
+            "_note": n,
+            "_needle": best_n,
+        })
+        left -= len(w)
+    return hits
 
 
 def _paragraph_chunks(body: str, chunk: int = _RAW_CHUNK) -> list[str]:
@@ -896,6 +984,24 @@ def _rawwin_cache_path(vault: str | Path) -> Path:
     return meta_dir(vault) / ".rawwin.embcache.json"
 
 
+def _chunk_fusion_score(
+    cosine: float,
+    chunk: str,
+    q_terms: set[str],
+    needles: list[str],
+) -> float:
+    """Cosine + từ khoá + kim — golden_raw hay hỏi số/ID mà cosine chọn đoạn mở đầu lạc đề."""
+    low = (chunk or "").lower()
+    kw = 0.0
+    if q_terms:
+        kw = sum(1 for t in q_terms if t in low) / len(q_terms)
+    needle = 0.0
+    for n in needles:
+        if n.lower() in low:
+            needle += 0.35 + 0.05 * min(len(n), 20)
+    return float(cosine) + 0.30 * kw + needle
+
+
 def _semantic_windows(
     vault: str | Path,
     query: str,
@@ -904,8 +1010,9 @@ def _semantic_windows(
     budget: int,
     chunk: int = _RAW_CHUNK,
     max_chunks: int = _RAW_MAX_CHUNKS,
+    needles: list[str] | None = None,
 ) -> list[dict]:
-    """Chọn cửa sổ cosine-cao nhất từ note thô đã gắn wiki (bitter-lesson L1→L2).
+    """Chọn cửa sổ fusion (cosine+keyword+kim) từ note thô gắn wiki (bitter-lesson L1→L2).
 
     Trả [{title, path, body, score}] — mỗi note tối đa 1 hit (các chunk thắng nối lại).
     Embed lỗi → [] để caller lùi keyword window.
@@ -914,6 +1021,8 @@ def _semantic_windows(
         return []
     from .. import embeddings
 
+    needles = needles if needles is not None else _query_needles(query)
+    q_terms = {t for t in _tok(query) if len(t) > 1}
     cands: list[tuple[Note, str]] = []
     for n in notes:
         for c in _paragraph_chunks(n.body, chunk)[:max_chunks]:
@@ -929,11 +1038,11 @@ def _semantic_windows(
         texts = [query] + [c for _, c in cands]
         vecs = embeddings.embed_cached(texts, cache)
         qv, cvs = vecs[0], vecs[1:]
-        order = sorted(
-            range(len(cands)),
-            key=lambda i: embeddings.cosine(qv, cvs[i]),
-            reverse=True,
-        )
+        fused = [
+            _chunk_fusion_score(embeddings.cosine(qv, cvs[i]), cands[i][1], q_terms, needles)
+            for i in range(len(cands))
+        ]
+        order = sorted(range(len(cands)), key=lambda i: fused[i], reverse=True)
     except Exception:  # noqa: BLE001 — không có onnx/model → caller dùng keyword
         return []
 
@@ -944,7 +1053,7 @@ def _semantic_windows(
     for i in order:
         n, c = cands[i]
         key = str(n.path.resolve())
-        sc = embeddings.cosine(qv, cvs[i])
+        sc = fused[i]
         if key in picked:
             cur = picked[key]
             if sc < max(0.35, 0.85 * cur["score"]):
@@ -984,13 +1093,14 @@ def search_raw(
     Trả [{title, path, body, score}].
 
     ``windows=True`` (mặc định, bitter lesson): thay vì cắt đầu note / nhét cả paper, chọn
-    **cửa sổ** khớp câu hỏi — ưu tiên cosine trên nguồn wiki đang trỏ (`prefer_sources`),
-    thiếu thì cửa sổ keyword. ``body_limit`` = ngân sách CHUNG (mặc định
+    **cửa sổ** khớp câu hỏi — kim (số/ID) ghim trước, rồi fusion cosine+keyword trên
+    `prefer_sources`, thiếu thì cửa sổ keyword. ``body_limit`` = ngân sách CHUNG (mặc định
     ``_RAW_WIN_BUDGET``); ``windows=False`` giữ hành vi cũ (cắt đầu mỗi note, ``None`` = full).
     """
     hits: list[dict] = []
     seen: set[str] = set()
     q_terms = {t for t in _tok(query) if len(t) > 1}
+    needles = _query_needles(query)
     budget = body_limit if body_limit is not None else (_RAW_WIN_BUDGET if windows else None)
 
     # 1) Ưu tiên raw gắn sources= của trang wiki vừa hit (agent "đào source").
@@ -1014,25 +1124,56 @@ def search_raw(
             break
 
     if windows and prefer_notes and budget:
-        sem = _semantic_windows(vault, query, prefer_notes, budget=budget)
-        if sem:
-            hits.extend(sem)
-        else:
-            # Embed lỗi / không chunk → cửa sổ keyword trên từng note ưu tiên.
-            left = budget
-            for n in prefer_notes:
-                if left < 200:
-                    break
-                w = _keyword_best_window(n.body, q_terms, min(_RAW_CHUNK * 2, left))
-                if not w.strip():
-                    continue
-                hits.append({
-                    "title": n.title,
-                    "path": _ledger_key(vault, n.path),
-                    "body": w,
-                    "score": 1.0,
-                })
-                left -= len(w)
+        # 1a) Ghim kim trước — golden_raw: cosine hay chọn đoạn chủ đề, bỏ dòng có số/ID.
+        needle_cap = min(_NEEDLE_BUDGET_CAP, budget // 3) if needles else 0
+        for h in _needle_windows(prefer_notes, needles, budget=needle_cap):
+            n = h.pop("_note")
+            h.pop("_needle", None)
+            h["path"] = _ledger_key(vault, n.path)
+            hits.append(h)
+        used = sum(len(h.get("body") or "") for h in hits)
+        left = max(0, budget - used)
+        # 1b) Fusion semantic trên phần ngân sách còn lại (bỏ note đã ghim kim đủ dày).
+        sem_notes = [
+            n for n in prefer_notes
+            if not any(
+                h.get("path") == _ledger_key(vault, n.path) and len(h.get("body") or "") > 800
+                for h in hits
+            )
+        ] or prefer_notes
+        if left >= 200:
+            sem = _semantic_windows(
+                vault, query, sem_notes, budget=left, needles=needles,
+            )
+            if sem:
+                for h in sem:
+                    key = h["path"]
+                    if any(x.get("path") == key for x in hits):
+                        # Đã có cửa sổ kim → nối thêm chunk fusion nếu còn chỗ và khác nội dung.
+                        cur = next(x for x in hits if x["path"] == key)
+                        extra = h["body"]
+                        if extra and extra not in cur["body"] and used + len(extra) <= budget:
+                            cur["body"] = f"{cur['body'].rstrip()}\n\n{extra}"
+                            used += len(extra)
+                        continue
+                    hits.append(h)
+                    used += len(h.get("body") or "")
+            elif not hits:
+                # Embed lỗi / không chunk → cửa sổ keyword trên từng note ưu tiên.
+                left = budget
+                for n in prefer_notes:
+                    if left < 200:
+                        break
+                    w = _keyword_best_window(n.body, q_terms, min(_RAW_CHUNK * 2, left))
+                    if not w.strip():
+                        continue
+                    hits.append({
+                        "title": n.title,
+                        "path": _ledger_key(vault, n.path),
+                        "body": w,
+                        "score": 1.0,
+                    })
+                    left -= len(w)
     else:
         for n in prefer_notes:
             hits.append({
@@ -1053,6 +1194,35 @@ def search_raw(
     ranked.sort(key=lambda x: x[1], reverse=True)
     used = sum(len(h.get("body") or "") for h in hits) if windows else 0
     left = (budget - used) if (windows and budget is not None) else None
+    # Kim chưa thấy trong prefer → quét FTS trước theo kim (DCI), rồi mới keyword thường.
+    if windows and needles and left is not None and left >= 200:
+        for path, cnt in ranked:
+            if left < 200 or len(hits) >= k:
+                break
+            key = str(path.resolve())
+            if key in seen:
+                continue
+            try:
+                n = load_note(path)
+            except (OSError, ValueError):
+                continue
+            if is_sensitive_note(n):
+                continue
+            low = (n.body or "").lower()
+            hit_n = next((nd for nd in needles if nd.lower() in low), None)
+            if not hit_n:
+                continue
+            w = _window_around(n.body, low.find(hit_n.lower()), min(_RAW_CHUNK * 2, left))
+            if not w.strip():
+                continue
+            seen.add(key)
+            hits.append({
+                "title": n.title,
+                "path": _ledger_key(vault, n.path),
+                "body": w,
+                "score": round(1.5 + cnt / max(len(q_terms), 1), 3),
+            })
+            left -= len(w)
     for path, cnt in ranked:
         if len(hits) >= k:
             break

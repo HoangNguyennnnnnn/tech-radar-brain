@@ -148,6 +148,49 @@ def raw_term_hits(vault: str | Path, terms: set[str]) -> dict[Path, int]:
     return {root / p: c for p, c in rows}
 
 
+def raw_term_scores(
+    vault: str | Path, terms: set[str], *, title_boost: float = 1.0,
+) -> tuple[dict[Path, float], dict[str, float]]:
+    """Note thô → điểm BM25-lite: Σ IDF(từ khớp) (+ thưởng khi từ nằm trong TIÊU ĐỀ).
+
+    Vì sao (đo 2026-12-07, radar-vault 24k note, 40 câu sinh từ nguồn thô): xếp theo SỐ từ khớp
+    (`raw_term_hits`) coi 'ai'/'model'/'trong' nặng ngang 'catmil'/'nfs2root' → đúng note chỉ lọt
+    top-5 ở 30/40 câu. IDF hạ từ phổ biến về ~0, tên riêng hiếm nổi lên. Vẫn so CHUỖI CON (giữ ca
+    'hermes' trong 'NousResearchHermes'), cùng một câu SQL `instr()` ở tầng C. Trả (điểm, idf)
+    để caller chấm cửa sổ bằng cùng trọng số."""
+    import math
+
+    toks = sorted({t for t in terms if t})
+    if not toks:
+        return {}, {}
+    con = refresh(vault)
+    try:
+        n_total = con.execute("SELECT COUNT(*) FROM notes").fetchone()[0] or 1
+        cols = ", ".join("(instr(blob, ?) > 0)" for _ in toks)
+        tcols = ", ".join("(instr(lower(title), ?) > 0)" for _ in toks)
+        any_hit = " OR ".join("instr(blob, ?) > 0" for _ in toks)
+        rows = con.execute(
+            f"SELECT path, {cols}, {tcols} FROM notes WHERE {any_hit}",
+            [*toks, *toks, *toks]).fetchall()
+    finally:
+        con.close()
+    k = len(toks)
+    df = [0] * k
+    for r in rows:
+        for i in range(k):
+            df[i] += r[1 + i]
+    idf = {t: math.log(1 + (n_total - df[i] + 0.5) / (df[i] + 0.5)) for i, t in enumerate(toks)}
+    root = Path(vault)
+    out: dict[Path, float] = {}
+    for r in rows:
+        sc = 0.0
+        for i, t in enumerate(toks):
+            if r[1 + i]:
+                sc += idf[t] * (1.0 + (title_boost if r[1 + k + i] else 0.0))
+        out[root / r[0]] = sc
+    return out, idf
+
+
 def raw_grep(vault: str | Path, rx: re.Pattern[str], literal: str = "") -> dict[Path, int]:
     """Note thô KHÔNG nhạy cảm có khớp `rx` (phải IGNORECASE: `blob` đã hạ chữ thường) → số lần
     khớp. `literal` (chữ thường): lọc trước bằng `instr()` ở tầng C, chỉ chạy regex Python trên note

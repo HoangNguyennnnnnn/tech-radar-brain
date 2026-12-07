@@ -99,7 +99,9 @@ def test_search_raw_ranks_like_full_scan(tmp_path: Path):
     _raw(tmp_path, "n3", "nothing relevant here")
     out = search_raw(tmp_path, "attention cache memory", k=5)
     assert [h["title"] for h in out] == ["n1", "n2"]
-    assert out[0]["score"] == 1.0 and round(out[1]["score"], 3) == 0.333
+    # BM25-lite: n1 khớp đủ mọi từ → 1.0; n2 chỉ khớp 'attention' (có ở 2 note → IDF thấp hơn
+    # 'cache'/'memory') nên điểm < 1/3 của cách đếm từ cũ.
+    assert out[0]["score"] == 1.0 and 0 < out[1]["score"] < 0.333
 
 
 def test_term_hits_match_substrings_like_old_scan(tmp_path: Path):

@@ -955,8 +955,13 @@ def _paragraph_chunks(body: str, chunk: int = _RAW_CHUNK) -> list[str]:
     return out
 
 
-def _keyword_best_window(body: str, q_terms: set[str], width: int) -> str:
-    """Cửa sổ khớp từ-query nhất (0 embed) — fallback khi tắt semantic / embed lỗi."""
+def _keyword_best_window(
+    body: str, q_terms: set[str], width: int, weights: dict[str, float] | None = None,
+) -> str:
+    """Cửa sổ khớp từ-query nhất (0 embed) — fallback khi tắt semantic / embed lỗi.
+
+    ``weights`` (IDF từ `raw_term_scores`): chấm Σ idf(từ CÓ MẶT) thay vì đếm số lần lặp — đếm
+    lặp làm đoạn nhắc 'model' 9 lần thắng đoạn duy nhất chứa 'CATMIL' + '0.873'."""
     if width <= 0:
         return ""
     if len(body) <= width:
@@ -973,10 +978,53 @@ def _keyword_best_window(body: str, q_terms: set[str], width: int) -> str:
         if not buf:
             buf = paras[i][:width]
         low = buf.lower()
-        sc = sum(low.count(t) for t in q_terms)
+        if weights:
+            sc = sum(weights.get(t, 0.0) for t in q_terms if t in low)
+        else:
+            sc = sum(low.count(t) for t in q_terms)
         if sc > best_sc:
             best, best_sc = buf, sc
     return best or _clip(body, width)
+
+
+def _keyword_chunks(
+    body: str, q_terms: set[str], width: int, weights: dict[str, float],
+    needles: list[str] | None = None, chunk: int = 600,
+) -> str:
+    """Ghép các KHỐI ~``chunk`` ký tự điểm cao nhất (Σ idf từ có mặt, kim cộng thêm) tới đủ
+    ``width``, giữ thứ tự gốc, nối bằng ' … '.
+
+    Vì sao (đo 2026-12-07, radar-vault, 40 câu từ nguồn thô): một cửa sổ LIỀN 2.400 ký tự trên
+    README/tin dài 10–30k ký tự trượt dòng chứa đáp án ở 14/40 câu dù note đã đứng hạng 1 —
+    tên riêng nằm ở đầu bài, con số ở giữa. Chọn nhiều khối rời bắt được cả hai."""
+    if width <= 0:
+        return ""
+    if len(body) <= width:
+        return body
+    parts = _paragraph_chunks(body, chunk)
+    if not parts:
+        return _clip(body, width)
+    nd = [n.lower() for n in (needles or []) if n]
+    top_w = max(weights.values()) if weights else 1.0
+    scored = []
+    for i, c in enumerate(parts):
+        low = c.lower()
+        sc = sum(weights.get(t, 0.0) for t in q_terms if t in low)
+        sc += sum(top_w for n in nd if n in low)
+        scored.append((sc, i))
+    scored.sort(key=lambda x: (-x[0], x[1]))
+    pick, used = [], 0
+    for sc, i in scored:
+        if sc <= 0 and pick:
+            break
+        if used + len(parts[i]) > width:
+            continue
+        pick.append(i)
+        used += len(parts[i]) + 3
+    if not pick:
+        return _keyword_best_window(body, q_terms, width, weights)
+    pick.sort()
+    return " … ".join(parts[i].strip() for i in pick)
 
 
 def _rawwin_cache_path(vault: str | Path) -> Path:
@@ -1186,12 +1234,14 @@ def search_raw(
     # 2) Keyword overlap trên mọi note ngoài _Wiki (bổ sung khi chưa đủ k / ngân sách).
     if not q_terms:
         return hits[:k]
-    from .rawindex import raw_term_hits
+    from .rawindex import raw_term_scores
 
-    # Đếm số từ khớp bằng chỉ mục FTS5 (không đọc 18,5k file/câu như trước — 9,46 s ở radar-vault);
-    # thứ tự đồng điểm theo đường dẫn như vòng quét cũ, rồi chỉ NẠP các note thắng.
-    ranked = sorted(raw_term_hits(vault, q_terms).items(), key=lambda x: x[0])
+    # Chấm BM25-lite (Σ IDF từ khớp, thưởng tiêu đề) trên chỉ mục SQLite — không đọc 18,5k
+    # file/câu; đồng điểm theo đường dẫn như vòng quét cũ, rồi chỉ NẠP các note thắng.
+    scores, idf = raw_term_scores(vault, q_terms)
+    ranked = sorted(scores.items(), key=lambda x: x[0])
     ranked.sort(key=lambda x: x[1], reverse=True)
+    idf_sum = sum(idf.values()) or 1.0
     used = sum(len(h.get("body") or "") for h in hits) if windows else 0
     left = (budget - used) if (windows and budget is not None) else None
     # Kim chưa thấy trong prefer → quét FTS trước theo kim (DCI), rồi mới keyword thường.
@@ -1212,7 +1262,10 @@ def search_raw(
             hit_n = next((nd for nd in needles if nd.lower() in low), None)
             if not hit_n:
                 continue
-            w = _window_around(n.body, low.find(hit_n.lower()), min(_RAW_CHUNK * 2, left))
+            # Khối điểm cao (kim + IDF) thay vì 1 cửa sổ quanh lần xuất hiện ĐẦU của kim — kim
+            # kiểu 'owner/repo' khớp ngay dòng tiêu đề, cửa sổ đó bỏ lỡ chi tiết ở giữa README.
+            cap = max(_RAW_CHUNK * 2, left // 2) if not hits else _RAW_CHUNK * 2
+            w = _keyword_chunks(n.body, q_terms, min(cap, left), idf, needles)
             if not w.strip():
                 continue
             seen.add(key)
@@ -1220,7 +1273,7 @@ def search_raw(
                 "title": n.title,
                 "path": _ledger_key(vault, n.path),
                 "body": w,
-                "score": round(1.5 + cnt / max(len(q_terms), 1), 3),
+                "score": round(1.5 + cnt / idf_sum, 3),
             })
             left -= len(w)
     for path, cnt in ranked:
@@ -1237,10 +1290,13 @@ def search_raw(
             continue
         if is_sensitive_note(n):
             continue
-        sc = cnt / len(q_terms)
+        sc = cnt / idf_sum
         seen.add(key)
         if windows and left is not None:
-            body = _keyword_best_window(n.body, q_terms, min(_RAW_CHUNK * 2, left))
+            # Note hạng đầu (chưa có hit nào) nhận nửa ngân sách: đo 40 câu, đáp án nằm ở note
+            # hạng 1 tới 27/36 lần — chia đều 5×2.400 bỏ phí chỗ cho note lạc đề.
+            cap = max(_RAW_CHUNK * 2, left // 2) if not hits else _RAW_CHUNK * 2
+            body = _keyword_chunks(n.body, q_terms, min(cap, left), idf, needles)
             left -= len(body)
         else:
             body = _clip(n.body, body_limit)

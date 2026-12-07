@@ -76,9 +76,9 @@ radar-vault/.obsidian/graph.json
 radar-vault/.obsidian/plugins/
 .trash/
 
-# ── Vault RAW — nguồn cá nhân (dữ liệu thật). KHÔNG version control. ─
-# _Wiki (LLM tổng hợp) + _Templates VẪN track — artifact giá trị + scaffold.
-vault/00_Inbox/*.md
+# ── Vault RAW — TRACK (2026-12-08) để máy nào clone về cũng có nguồn thô đầy đủ.
+# Nội dung hiện chỉ là paper/bài công khai. ĐỪNG capture note nhạy cảm vào vault/00_Inbox
+# khi repo còn public — để chúng ngoài repo hoặc ignore riêng từng file.
 # Tech-Radar: tin thô (tin công nghệ công khai) → TRACK để bạn thấy trong inbox sau khi pull.
 # (khác vault cá nhân: nguồn riêng tư nên gitignore)
 

@@ -1,0 +1,884 @@
+---
+type: paper
+created: 2026-11-30
+tags:
+- type/paper
+- type/web-capture
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2602.02474
+arxiv: '2602.02474'
+authors:
+- Haozhen Zhang
+- Quanyu Long
+- Jianzhu Bao
+- Tao Feng
+- Weizhi Zhang
+- Haodong Yue
+- Wenya Wang
+fulltext: true
+wiki_status: ingested
+ingested_at: '2026-12-06'
+ingested_hash: ad1f4eea1a841102d19d92dac77f5832c906ab95
+---
+
+# MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents
+
+> Nguồn: https://arxiv.org/abs/2602.02474 · arXiv:2602.02474
+> Haozhen Zhang, Quanyu Long, Jianzhu Bao, Tao Feng, Weizhi Zhang, Haodong Yue, Wenya Wang · 2026-02-02 · Accepted by NeurIPS 2026. Code is available at this https URL
+
+## Abstract
+
+Most Large Language Model (LLM) agent memory systems rely on a small set of static, hand-designed operations for extracting memory. These fixed procedures hard-code human priors about what to store and how to revise memory, making them rigid under diverse interaction patterns and inefficient on long histories. To this end, we present \textbf{MemSkill}, which reframes these operations as learnable and evolvable memory skills, structured and reusable routines for extracting, consolidating, and pruning information from interaction traces. Inspired by the design philosophy of agent skills, MemSkill employs a \emph{controller} that learns to select a small set of relevant skills, paired with an LLM-based \emph{executor} that produces skill-guided memories. Beyond learning skill selection, MemSkill introduces a \emph{designer} that periodically reviews hard cases where selected skills yield incorrect or incomplete memories, and evolves the skill set by proposing refinements and new skills. Together, MemSkill forms a closed-loop procedure that improves both the skill-selection policy and the skill set itself. Experiments on LoCoMo, LongMemEval, HotpotQA, and ALFWorld demonstrate that MemSkill improves task performance over strong baselines and generalizes well across settings. Further analyses shed light on how skills evolve, offering insights toward more adaptive, self-evolving memory management for LLM agents. Code is available at https://github.com/ViktorAxelsen/MemSkill
+
+## Toàn văn (arXiv HTML)
+
+MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents 
+Haozhen Zhang Affiliation: Nanyang Technological University Email: haozhen001@e.ntu.edu.sg Quanyu Long Affiliation: Nanyang Technological University Email: wangwy@ntu.edu.sg Jianzhu Bao Affiliation: Nanyang Technological University Tao Feng Affiliation: University of Illinois Urbana-Champaign Weizhi Zhang Affiliation: University of Illinois Chicago Haodong Yue Affiliation: Tsinghua University Wenya Wang Affiliation: Nanyang Technological University 
+## 1 Introduction 
+As Large Language Model (LLM) agents engage in longer, open-ended interactions, they must handle growing histories that are essential yet challenging to leverage, motivating memory for retaining experience and maintaining coherence ( Hu et al., 2025 ) .
+This need has driven rapid progress in agent memory, including approaches that summarize and retrieve past interactions or manage external memory stores ( Kang et al., 2025 ; Chhikara et al., 2025 ; Packer et al., 2023 ; Xu et al., 2025 ) .
+However, most methods still rely on static, hand-designed memory mechanisms, including fixed operation primitives (e.g., add/update/delete/skip) ( Wang et al., 2025a ; Yan et al., 2025 ) and heuristic modules that govern what to store, how to revise it ( Kang et al., 2025 ; Fang et al., 2025 ) , and when to prune it. Such designs bake in strong human assumptions and often suffer under diverse interaction patterns, scaling poorly as histories grow. 
+
+We argue that this formulation fundamentally limits the adaptability of agent memory.
+Rather than treating memory as the output of fixed operations or hand-designed modules, we propose to elevate memory extraction itself into a learnable abstraction .
+Concretely, we view memory construction as the outcome of applying a small set of generic, reusable memory skills : structured behaviors that specify when and how interaction traces should be transformed into memory and revised over time.
+This perspective reveals a key bottleneck of prior pipelines: they hard-code memory behaviors into fixed procedural workflows that interleave heuristics with LLM-mediated extraction and revision, making them brittle under distribution shift ( Fang et al., 2025 ) . 
+
+Under this view, an ideal agent memory system should satisfy three properties.
+(i) Minimal reliance on human priors. Instead of manually encoding what is worth remembering for a domain ( Zhong et al., 2024 ) , memory behaviors should be shaped by interaction data and updated as task demands evolve.
+(ii) Support for larger extraction granularity. Many approaches are tuned to a fixed unit, such as per-turn processing ( Fang et al., 2025 ) , and can weaken when applied to longer spans.
+A practical system should be able to operate at larger extraction granularity when needed.
+(iii) Skill-conditioned, compositional memory construction. Existing systems often decompose memory construction into specialized modules ( Kang et al., 2025 ) .
+In contrast, we prefer to select and compose a small set of relevant skills for the current context and apply them in one generation step, enabling flexible reuse and evolution of memory behaviors. 
+
+Figure 1 : Comparison between (a) prior turn-level, handcrafted operations and (b) MemSkill’s span-level, skill-conditioned generation. Prior methods interleave handcrafted operations with LLM calls to incrementally extract and revise memory turn by turn, while MemSkill selects a small set of skills from a shared skill bank and applies them in one pass to produce skill-guided memories. Based on the above observations, we introduce MemSkill , which reframes memory operations as a learnable and evolvable set of memory skills.
+MemSkill maintains a shared skill bank , where each skill captures a reusable way to extract, consolidate, or revise memories from interaction text (Figure 1 shows the template of a memory skill).
+Given the current context, a controller learns to select a small set of relevant skills, and an LLM-based executor conditions on these skills to generate skill-guided memories in one pass.
+This skill-conditioned formulation is not tied to a fixed extraction unit and can be applied to different span lengths when processing long interaction histories. 
+
+Crucially, MemSkill goes beyond learning how to use a fixed set of skills. We introduce a closed-loop evolution process that alternates between learning to use the current skill bank and evolving the skill bank itself.
+Specifically, we train the controller with reinforcement learning (RL) using downstream task signals as feedback for skill selection. Periodically, a designer aggregates the hardest cases produced during training, selects representative failures, and uses an LLM to refine existing skills and propose new ones.
+After each evolution step, the controller continues training on the evolved skill bank, with additional exploration to facilitate adopting newly introduced skills.
+Overall, this process gradually strengthens both the skill selection policy and the evolving skill bank, moving toward a more adaptive memory management system driven by interaction data. 
+
+Experiments on LoCoMo, LongMemEval, HotpotQA, and ALFWorld show that MemSkill consistently improves task performance and generalizes well. Further analyses validate key components and showcase representative evolved skills, offering insights toward more adaptive, self-evolving memory management for LLM agents. Our contributions can be summarized as follows. 
+• We propose MemSkill , an agent memory method that represents memory operations as an evolving skill bank, where each skill provides reusable guidance for selecting, extracting, and organizing useful memories. This turns memory construction from a fixed handcrafted pipeline into an adaptive skill-conditioned generation process. 
+
+• We introduce a closed-loop optimization recipe that combines reinforcement learning for skill selection with LLM-guided skill evolution from hard cases, enabling continual refinement of the skill bank and taking a step toward self-evolving agent memory systems. 
+
+• We evaluate MemSkill on LoCoMo, LongMemEval, HotpotQA, and ALFWorld, demonstrating consistent gains and strong transfer ability across conversational QA and embodied interaction settings, offering insights for self-evolving memory in LLM agents. 
+
+## 2 Related Work 
+### 2.1 LLM Agent Memory Systems 
+Prior work on agent memory focuses on constructing external memories from interaction histories and leveraging them to support downstream reasoning and decision making.
+Typical pipelines periodically extract salient information into a memory store, retrieve relevant entries for a new query, and update the store via consolidation or pruning ( Kang et al., 2025 ; Zhong et al., 2024 ; Xu et al., 2025 ; Packer et al., 2023 ; Chhikara et al., 2025 ; Fang et al., 2025 ) . More recently, learning-based approaches including Memory-R1 ( Yan et al., 2025 ) and Mem- $\alpha$ Wang et al. (2025a) optimize memory management with reinforcement learning (RL) using downstream task signals.
+Similarly, AgeMem ( Yu et al., 2026 ) employs RL to manage short- and long-term memory through predefined operations.
+Despite this progress, memory management is still largely governed by static, hand-crafted routines for extraction, consolidation, and pruning. 
+
+Several concurrent works also explore self-evolving memory in agent settings, but differ from our focus. Evo-Memory ( Wei et al., 2025 ) evaluates streaming memory evolution, MemEvolve ( Zhang et al., 2025b ) optimizes predefined memory architectures, MemGen ( Zhang et al., 2025a ) targets latent memory for reasoning, and ReasoningBank ( Ouyang et al., 2025 ) distills reasoning strategies from experience.
+By contrast, we target the evolution of memory skills themselves, enabling the system to refine and grow reusable memory operations over time. 
+
+### 2.2 Self-Evolving LLM Agents 
+Recent work on self-evolving LLM agents studies how agents can improve from interaction experience with minimal manual supervision.
+ExpeL ( Zhao et al., 2024 ) distills trajectories into editable natural-language insights and retrieves relevant experiences to guide future decisions, while EvolveR ( Wu et al., 2025 ) formalizes an experience lifecycle that consolidates interactions into reusable principles and closes the loop with reinforcement learning updates.
+A complementary line reduces reliance on curated data via self-play style curricula: Absolute Zero Reasoner ( Zhao et al., 2025 ) trains a proposer and solver with verifiable rewards from a code executor, and Multi-Agent Evolve ( Chen et al., 2025 ) extends this to a proposer solver judge triad with LLM-based evaluation; R-Zero ( Huang et al., 2025 ) follows a similar challenger solver co-evolution pattern.
+Beyond curricula, systems such as AgentEvolver ( Zhai et al., 2025 ) and RAGEN ( Wang et al., 2025b ) study efficient agent learning dynamics and stabilization in multi-turn RL settings, while ADAS ( Hu et al., 2024 ) and AlphaEvolve ( Novikov et al., 2025 ) explore automated discovery and evolutionary improvement of agent designs. Finally, SkillWeaver ( Zheng et al., 2025 ) shows that agents can discover and refine reusable skills for web interaction. In contrast, our focus is on self-evolving memory skills that govern how agents construct and revise memories over time. 
+
+## 3 Method 
+In this section, we first overview MemSkill (Section 3.1 ), followed by the skill bank (Section 3.2 ) and three core components: controller (Section 3.3.1 ), executor (Section 3.3.2 ), and designer (Section 3.4 ). We then describe the closed-loop optimization of skill selection and evolution (Section 3.5 ). 
+
+Figure 2 : MemSkill architecture overview. Given an interaction trace, MemSkill processes it span by span: the controller selects a Top- $K$ subset of skills from a shared skill bank conditioned on the current text span and retrieved memories, and an LLM executor applies the selected skills in one pass to update the trace-specific memory bank . The constructed memory is then evaluated on memory-dependent training queries to provide task reward for optimizing the controller, while query-centric failures are logged into a sliding hard-case buffer. Periodically, the designer mines representative hard cases to refine existing skills and propose new ones, yielding alternating phases of skill usage and skill evolution. More skill case study can be found in Section 4.5 and Appendix C . ### 3.1 Overview 
+As shown in Figure 2 , we propose MemSkill , which optimizes agent memory through two intertwined processes. First, it learns to use a given skill bank : a controller selects context-relevant skills, and an executor applies them to produce memory updates. Second, it improves the skill bank itself : a designer periodically revises existing skills and adds new ones based on challenging training cases. 
+
+To disentangle trace-specific memories from reusable memory management knowledge, MemSkill maintains two stores.
+The memory bank is trace-specific and stores memories for each training trace (e.g., a long dialogue).
+In contrast, the skill bank is shared across traces and contains reusable memory skills.
+During training, the controller and executor build each trace’s memory bank, while the designer updates the shared skill bank between phases. This alternating procedure gradually improves both the skill selection policy and the skill bank for memory construction. 
+
+### 3.2 Skill Bank 
+As shown in Figure 2 , a memory skill specifies a reusable memory operation as structured guidance, including when it is applicable and how it should be applied to the current context. Concretely, each skill $s\in\mathcal{S}$ contains (i) a short description for skill representation and selection, and (ii) a detailed content specification that instructs the executor on memory extraction or revision. 
+
+We start from a minimal set of general-purpose primitives to ensure a stable and functional initialization. Specifically, we initialize the skill bank with four basic skills corresponding to canonical memory operations: Insert , Update , Delete , and Skip . Starting from this minimal set, the designer progressively refines existing skills and expands the bank by proposing new skills that address uncovered failure modes. (Appendix C details skill description) 
+
+### 3.3 Learning to Use Memory Skills 
+In this part, we describe how MemSkill learns to use memory skills, covering (i) the skill-selection policy and (ii) skill-conditioned memory construction. 
+
+#### 3.3.1 Controller: Skill Selection Policy 
+To enable effective skill selection as the skill bank evolves, we introduce a controller that selects a small set of relevant memory skills for the current context.
+At each memory construction step, we update memory at the span level : we split each interaction trace (e.g., a dialogue) into fixed-length contiguous spans by token count and process them sequentially. For each span, the controller conditions its selection on (i) the current text span and (ii) the retrieved existing memories from the current trace’s memory bank (empty for the initial span), rather than operating turn by turn. 
+
+To remain compatible with a variable-size skill bank as it continuously evolves, the controller scores each skill by measuring the semantic distance between the current state and skill representations, naturally supporting a changing skill set while staying sensitive to what is already stored in memory. 
+
+State and skill representations. Formally, let $x_{t}$ denote the current text span at step $t$ , and let $M_{t}=\{m_{t,1},\dots,m_{t,R}\}$ be the retrieved memories from the current trace’s memory bank. We first encode $x_{t}$ and $M_{t}$ with a fixed embedding model $e(\cdot)$ , aggregate the retrieved memory embeddings by element-wise averaging, and concatenate it with the span embedding: 
+
+$h_{t}=f_{\theta}^{\mathrm{ctx}}\!\left([e(x_{t});\bar{m}_{t}]\right),\qquad u_{i}=f_{\theta}^{\mathrm{skill}}\!\left(e(\mathrm{desc}(s_{i}))\right),$ (1) 
+where $\bar{m}_{t}=\frac{1}{R}\sum_{r=1}^{R}e(m_{t,r})$ denotes the aggregated memory embedding, and is omitted when $M_{t}$ is empty. Here, $u_{i}$ is the representation of skill $s_{i}\in\mathcal{S}_{t}$ , computed from its description as a compact and stable semantic signal rather than the full skill content. The embedding model $e(\cdot)$ is shared and fixed, while $f_{\theta}^{\mathrm{ctx}}$ and $f_{\theta}^{\mathrm{skill}}$ are trainable neural networks in the controller for learnable skill selection. 
+
+Compatibility with an evolving skill bank. Instead of producing a fixed-dimensional action head tied to a fixed number of skills, the controller concatenates the state representation with each candidate skill representation and applies a shared scorer to all such state-skill pairs in parallel: 
+
+$z_{t,i}=f_{\theta}^{\mathrm{score}}\!\left([h_{t};u_{i}]\right),\qquad p_{\theta}(i\mid h_{t})=\mathrm{softmax}(z_{t})_{i},$ (2) 
+where $f_{\theta}^{\mathrm{score}}$ is a trainable neural network, and $z_{t}\in\mathbb{R}^{|\mathcal{S}_{t}|}$ adapts as the skill bank evolves. 
+
+Top- $K$ skill selection. Given the categorical distribution $p_{\theta}(i\mid h_{t})$ over the current skill bank $\mathcal{S}_{t}$ , the controller selects an ordered Top- $K$ set of skills
+$A_{t}=(a_{t,1},\dots,a_{t,K})$ (e.g., via Gumbel-Top- $K$ ( Kool et al., 2019 ) ), and only passes the selected skills to the executor, keeping the skill context concise and relevant. 
+
+#### 3.3.2 Executor: Skill-Conditioned Memory Extraction 
+Given the selected skills $A_{t}$ , the fixed executor constructs memory updates by conditioning an LLM on (i) the current text span $x_{t}$ , (ii) the retrieved memory items $M_{t}$ , and (iii) the selected skills $A_{t}$ . This mirrors skill-conditioned inference in agent systems, where a small set of relevant skills is provided to guide behavior for the current context.
+The executor produces structured memory updates, which are parsed and applied to the trace’s memory bank.
+By composing several skills for the same text span and extracting memory in one LLM call, MemSkill reduces repeated per-turn processing and scales better to long interaction histories.
+Appendix D details the executor prompt. 
+
+#### 3.3.3 Controller Optimization 
+We train the controller with reinforcement learning, using downstream task performance as feedback for its skill selections. For each training trace, the controller makes a sequence of Top- $K$ selections while the executor incrementally builds the trace-specific memory bank. After construction, we evaluate the resulting memory bank on the trace’s memory-dependent training queries and use the resulting task performance as the reward (e.g., F1 or success rate). 
+
+A key technical detail is that the controller’s action is an ordered Top- $K$ list selected without replacement, rather than a single discrete action. We therefore compute the joint log-probability $\log\pi_{\theta}(A_{t}\mid h_{t})$ under this selection process and use it in standard policy-gradient objectives ( Schulman et al., 2017 ) via importance weighting and clipping. Concretely, for $A_{t}=(a_{t,1},\dots,a_{t,K})$ , the joint probability is 
+
+$\pi_{\theta}(A_{t}\mid h_{t})=\prod_{j=1}^{K}\frac{p_{\theta}(a_{t,j}\mid h_{t})}{1-\sum_{\ell (3) 
+which reduces to the single-action case when $K=1$ . Appendix B.4 gives implementation details. 
+
+### 3.4 Skill Evolution through Designer Feedback 
+Beyond learning to select from a fixed set of skills, MemSkill evolves the skill bank using an LLM-based designer (fixed) that operates periodically during training. 
+
+Hard-case buffer. During controller training, we maintain a sliding-window buffer of challenging cases observed recently. Each case is query-centric, recording the query along with its ground-truth and metadata (e.g., retrieved memories and model prediction), as well as summary statistics such as task performance and the number of failures observed so far.
+The buffer uses two expiration rules: cases are removed if they become too old (exceeding a maximum training step gap) or if the buffer reaches its capacity limit, which tracks recent failure patterns without growing unbounded. 
+
+Selecting representative hard cases. To focus designer updates on impactful failures, we cluster cases (e.g., KMeans) into groups that naturally reflect different query or error types. Within each cluster, we prioritize representative cases using a difficulty score that increases when task performance is low and when the same case fails repeatedly. This produces a compact set of high-value cases for skill evolution while preserving diversity across error types. 
+
+Two-stage skill evolution. The designer updates the skill bank in two stages. First, it employs an LLM to analyze the selected hard cases and identify what memory behaviors are missing or mis-specified. Second, it uses the resulting analysis to propose concrete edits to existing skills and to introduce new skills. We keep the designer description concise and provide prompts in Appendix D . 
+
+Notably, we maintain snapshots of the best-performing skill bank and roll back if an update degrades performance, with early stopping when repeated designer updates fail to improve the training signal. After each evolution step, we also briefly increase exploration by biasing selection toward newly introduced skills, encouraging the controller to try them and facilitating efficient learning of their utility.
+Due to page limit, more details about the designer can be found in Appendix B.2 . 
+
+### 3.5 Closed-Loop Optimization 
+MemSkill alternates between (i) learning to select and apply skills to build memory banks and (ii) evolving the skill bank from hard cases mined during training. Each cycle begins with controller training on the current skill bank, where the executor constructs memories and accumulates challenging cases. The designer then updates the skill bank using representative hard cases, optionally rolling back to a prior snapshot if performance regresses. The next cycle resumes controller training on the updated skill bank, with additional exploration to encourage early use of new skills. Over cycles, this closed loop gradually improves how skills are selected, applied, and refined for memory construction. 
+
+## 4 Experiments 
+### 4.1 Experiment Setup 
+Datasets and Baselines. We evaluate MemSkill on four benchmarks: LoCoMo ( Maharana et al., 2024 ) , LongMemEval ( Wu et al., 2024 ) , HotpotQA Yang et al. (2018) , and ALFWorld Shridhar et al. (2020) , where HotpotQA is used in Section 4.3 to study skill transfer under distribution shift. The remaining three benchmarks cover two representative settings.
+(i) Conversational Benchmarks include LoCoMo and LongMemEval, which evaluate memory construction from long, dialogue-style interaction histories.
+For these datasets, we report F1-score (F1) and an LLM-based judge score (L-J).
+(ii) Embodied Interactive Tasks are evaluated on ALFWorld with two standard subsets, ALF-Seen and ALF-Unseen, and we report success rate (SR) and the number of environment interaction steps (#Stps).
+Appendix B.1 provides dataset splits. 
+
+We compare MemSkill against several strong baselines: (1) No-Memory , which answers directly without an external memory; (2) CoN ( Yu et al., 2024 ) ; (3) ReadAgent ( Lee et al., 2024 ) ; (4) MemoryBank ( Zhong et al., 2024 ) ; (5) A-MEM ( Xu et al., 2025 ) ; (6) Mem0 ( Chhikara et al., 2025 ) ; (7) LangMem ( LangChain, 2025 ) ; and (8) MemoryOS ( Kang et al., 2025 ) .
+Overall, this setup spans diverse benchmarks and baselines, enabling a broad and consistent comparison across diverse settings. 
+
+Implementation Details. We instantiate $f_{\theta}^{\mathrm{ctx}}$ , $f_{\theta}^{\mathrm{skill}}$ , and $f_{\theta}^{\mathrm{score}}$ as independent lightweight multilayer perceptrons (MLPs), and use LLaMA-3.3-70B-Instruct ( Grattafiori et al., 2024 ) and Qwen3-Next-80B-A3B-Instruct ( Yang et al., 2025 ) as the base LLMs, accessed through an API service. Unless otherwise specified, we train MemSkill on LLaMA and use Qwen only for transfer experiments. LongMemEval is also evaluated in a transfer setting, where we directly apply the skills learned on LoCoMo without further training. 
+
+During training, we optimize the controller with PPO Schulman et al. (2017) . MemSkill constructs memory at the span level; on conversational benchmarks, each dialogue session is a processing unit, and the controller selects $K{=}3$ skills per unit. We instantiate $e(\cdot)$ with Qwen3-Embedding-0.6B ( Yang et al., 2025 ) , also used as the memory retriever, and retrieve up to 20 memory items for MemSkill and all baselines for consistency. For the designer, skill evolution is triggered every 100 training steps, with at most 3 skill edits per evolution round. For ALFWorld, we cap environment interactions at 50 steps. 
+
+At evaluation time, we keep the same span-level formulation and set the span/chunk size to 512 by default, while keeping the overall procedure unchanged. Unless otherwise specified, we use $K{=}7$ skills for LoCoMo and LongMemEval at evaluation time, and $K{=}5$ for ALFWorld. Additional implementation details and prompt templates are provided in Appendix B and Appendix D . 
+
+Table 1 : Main comparison results on LoCoMo, LongMemEval, and ALFWorld. 
+| Model | Methods | Conversational Benchmarks | Conversational Benchmarks | Conversational Benchmarks | Conversational Benchmarks | Conversational Benchmarks | Embodied Interactive Tasks | Embodied Interactive Tasks | Embodied Interactive Tasks | Embodied Interactive Tasks | Embodied Interactive Tasks |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| | Methods | LoCoMo | LoCoMo | ▲ LongMemEval | ▲ LongMemEval | Avg. | ALF-Seen † | ALF-Seen † | ALF-Unseen † | ALF-Unseen † | Avg. |
+| | Methods | F1 | L-J | F1 | L-J | L-J | SR | #Stps $\downarrow$ | SR | #Stps $\downarrow$ | SR |
+| LLaMA3.3 70B-Instruct | No-Memory | - | - | - | - | - | 62.14 | 26.10 | 73.88 | 21.36 | 68.01 |
+| | CoN | 30.86 | 41.72 | 30.78 | 56.44 | 49.08 | 75.00 | 19.15 | 80.60 | 17.38 | 77.80 |
+| | ReadAgent | 28.63 | 38.25 | 24.48 | 42.62 | 40.44 | 62.86 | 26.14 | 71.64 | 22.88 | 67.25 |
+| | MemoryBank | 36.80 | 44.43 | 30.56 | 41.96 | 43.20 | 60.71 | 28.23 | 66.42 | 24.64 | 63.57 |
+| | A-MEM | 39.39 | 49.71 | 25.83 | 38.04 | 43.88 | 62.86 | 27.53 | 70.15 | 23.79 | 66.51 |
+| | Mem0 | 25.48 | 34.58 | 30.25 | 46.81 | 40.70 | 74.29 | 19.77 | 81.34 | 17.15 | 77.82 |
+| | LangMem | 30.91 | 35.82 | 18.36 | 24.35 | 30.09 | 72.86 | 21.25 | 79.85 | 18.30 | 76.36 |
+| | MemoryOS | 41.39 | 48.64 | 17.59 | 39.83 | 44.24 | 57.86 | 27.94 | 65.67 | 24.46 | 61.77 |
+| | MemSkill | 44.21 | 53.82 | 31.12 | 60.89 | 57.36 | 77.14 | 18.91 | 83.58 | 16.63 | 80.36 |
+| ▲ Qwen3-Next 80B-A3B-Instruct | No-Memory | - | - | - | - | - | 63.57 | 24.61 | 60.45 | 26.57 | 62.01 |
+| | CoN | 38.46 | 50.96 | 29.19 | 44.06 | 47.51 | 77.14 | 17.59 | 70.90 | 20.74 | 74.02 |
+| | ReadAgent | 25.89 | 34.26 | 24.13 | 42.25 | 38.26 | 73.57 | 20.21 | 65.67 | 23.28 | 69.62 |
+| | MemoryBank | 29.56 | 44.15 | 8.45 | 26.37 | 35.26 | 63.57 | 23.68 | 52.24 | 29.01 | 57.91 |
+| | A-MEM | 36.43 | 50.30 | 13.84 | 36.59 | 43.45 | 55.71 | 27.42 | 54.48 | 28.60 | 55.10 |
+| | Mem0 | 23.29 | 33.68 | 27.36 | 46.20 | 39.94 | 71.43 | 19.89 | 64.93 | 23.32 | 68.18 |
+| | LangMem | 28.17 | 32.94 | 18.35 | 23.86 | 28.40 | 73.57 | 19.76 | 64.18 | 23.58 | 68.88 |
+| | MemoryOS | 39.86 | 47.37 | 15.97 | 39.25 | 43.31 | 62.14 | 25.64 | 50.75 | 30.35 | 56.45 |
+| | MemSkill | 42.08 | 54.14 | 25.29 | 60.40 | 57.27 | 85.71 | 13.84 | 76.87 | 18.16 | 81.29 |
+| Bold indicates the best score within each base model block; ▲ indicates transfer evaluation only. | Bold indicates the best score within each base model block; ▲ indicates transfer evaluation only. | Bold indicates the best score within each base model block; ▲ indicates transfer evaluation only. | Bold indicates the best score within each base model block; ▲ indicates transfer evaluation only. | Bold indicates the best score within each base model block; ▲ indicates transfer evaluation only. | Bold indicates the best score within each base model block; ▲ indicates transfer evaluation only. | Bold indicates the best score within each base model block; ▲ indicates transfer evaluation only. | Bold indicates the best score within each base model block; ▲ indicates transfer evaluation only. | Bold indicates the best score within each base model block; ▲ indicates transfer evaluation only. | Bold indicates the best score within each base model block; ▲ indicates transfer evaluation only. | Bold indicates the best score within each base model block; ▲ indicates transfer evaluation only. | Bold indicates the best score within each base model block; ▲ indicates transfer evaluation only. |
+| † indicates evaluation with in-context demonstrations. Appendix A reports more baselines and datasets. | † indicates evaluation with in-context demonstrations. Appendix A reports more baselines and datasets. | † indicates evaluation with in-context demonstrations. Appendix A reports more baselines and datasets. | † indicates evaluation with in-context demonstrations. Appendix A reports more baselines and datasets. | † indicates evaluation with in-context demonstrations. Appendix A reports more baselines and datasets. | † indicates evaluation with in-context demonstrations. Appendix A reports more baselines and datasets. | † indicates evaluation with in-context demonstrations. Appendix A reports more baselines and datasets. | † indicates evaluation with in-context demonstrations. Appendix A reports more baselines and datasets. | † indicates evaluation with in-context demonstrations. Appendix A reports more baselines and datasets. | † indicates evaluation with in-context demonstrations. Appendix A reports more baselines and datasets. | † indicates evaluation with in-context demonstrations. Appendix A reports more baselines and datasets. | † indicates evaluation with in-context demonstrations. Appendix A reports more baselines and datasets. | 
+
+### 4.2 Comparison Experiments 
+Effectiveness across conversational and embodied settings. Table 1 summarizes the main comparison results on LoCoMo, LongMemEval, and ALFWorld. Across these datasets, MemSkill achieves the strongest overall performance among all compared methods. On conversational benchmarks, MemSkill attains the best LLM-judge scores on both LoCoMo and LongMemEval within each base-model block, indicating higher-quality constructed memories.
+In comparison, prior methods such as MemoryBank, A-MEM, and MemoryOS use fixed, manually specified memory procedures for extraction and revision, whereas MemSkill learns and evolves its skills from interaction, enabling better adaptation across contexts.
+On ALFWorld, MemSkill achieves the highest success rates on both seen and unseen splits, indicating that skill-guided memory construction can benefit interactive decision making, whereas other baselines are less reliable at leveraging memory to support long-horizon action execution.
+Overall, the results show that MemSkill is effective across diverse settings. 
+
+Generalization across base models. A key advantage of MemSkill is strong generalization across base models. We train MemSkill only with LLaMA and directly transfer the learned skills to Qwen without retraining. Despite this strict transfer setting, MemSkill remains competitive and outperforms strong baselines on both conversational and embodied evaluations, showing that the evolved skills capture reusable memory behaviors that can be instantiated by different underlying LLMs. 
+
+Cross-dataset transfer. MemSkill also generalizes across datasets within the same broad setting. In particular, LongMemEval is evaluated purely by transferring the skill bank learned on LoCoMo, yet MemSkill achieves the best results among all methods, suggesting that the learned skills are not overfit to a single benchmark. Section 4.3 studies transfer under more pronounced distribution shifts. 
+
+Figure 3 : Skill generalization under distribution shift on HotpotQA. We transfer the LoCoMo-trained skill bank to HotpotQA and evaluate three context-length settings (50/100/200 concatenated documents) following ( Yu et al., 2025 ) . Bars show LLM-judge (L-J) under LLaMA with different Top- $K$ skill counts, compared to MemoryOS and A-MEM. 
+### 4.3 Skill Generalization Under Distribution Shift 
+Beyond transfer within dialogue-style memory benchmarks, we evaluate whether learned skills generalize under a distribution shift in interaction format and evidence structure.
+Concretely, we directly apply the skill bank trained on LoCoMo to HotpotQA, where inputs are long-form, document-style narratives rather than multi-turn dialogues.
+Following the protocol in ( Yu et al., 2025 ) , we test three context-length settings with increasing difficulty, corresponding to different numbers of concatenated documents (i.e., 50/100/200).
+All results in this section use LLaMA as the base model and report the LLM-judge score (L-J).
+For baselines, we include MemoryOS and A-MEM, the most competitive methods on conversational benchmarks in Table 1 , and omit weaker alternatives for clarity. 
+
+Figure 3 shows that MemSkill transfers strongly to HotpotQA across all three context sizes.
+MemSkill consistently outperforms strong baselines such as MemoryOS and A-MEM, with gains becoming more pronounced in the challenging long-context setting.
+These results suggest that the learned memory skills are not tied to dialogue-specific surface forms, but capture reusable extraction and revision behaviors that remain effective as input structure and retrieval demands change. 
+
+The same plots also reveal mild sensitivity to the number of selected skills $K$ . Increasing $K$ generally improves performance, with $K{=}7$ achieving the best results across all three settings, while smaller $K$ can under-utilize the skill bank under longer contexts. Overall, the trend indicates that MemSkill benefits from composing multiple skills when the context becomes longer and noisier, while still maintaining strong transfer without any HotpotQA-specific training. 
+
+### 4.4 Ablation Study 
+We perform ablations to disentangle the contributions of (i) learning to select skills and (ii) evolving the skill bank. Table 2 reports LLM Judge (L-J) results on LoCoMo under both base models (LLaMA and Qwen).
+As shown, w/o controller (w/o Ctrl) replaces the learned controller with random skill selection while keeping the rest of the pipeline unchanged. w/o designer (w/o Des) disables the designer and fixes the skill bank to the four initial primitives. Refine-only (Ref.-only) allows the designer to refine existing skills but prohibits adding new ones. 
+
+Table 2 : LoCoMo ablation (L-J). 
+| Variant | LLaMA | Qwen |
+|---|---|---|
+| MemSkill | 53.82 | 54.14 |
+| w/o Ctrl | 48.43 | 42.84 |
+| w/o Des | 46.50 | 36.15 |
+| Ref.-only | 47.45 | 48.88 | 
+Across both base models, removing either component consistently degrades performance, confirming that MemSkill benefits from both targeted skill selection and skill evolution.
+In particular, random skill selection leads to a clear drop from the default setting, highlighting the importance of learning to choose relevant skills rather than providing arbitrary ones.
+Disabling the designer yields an even larger degradation, especially under Qwen, suggesting that evolving the skill bank is important for learning reusable memory behaviors that generalize beyond a fixed, manually specified operation set.
+Finally, refinement-only consistently outperforms static skills on both LLaMA and Qwen, with a particularly large gain under Qwen, yet remains below the default setting, indicating that introducing new skills yields additional benefits beyond refining the initial primitives. 
+
+Figure 4 : Case study. We show representative evolved skills learned on LoCoMo and ALFWorld. 
+### 4.5 Discussion 
+Case study. To make MemSkill more interpretable, we inspect the final evolved skill bank and report representative skills from LoCoMo and ALFWorld.
+As shown in Figure 4 , the learned skills show clear domain specialization.
+LoCoMo skills emphasize temporal context and activity details, suggesting that dialogue memory benefits from lightweight event structure. In contrast, ALFWorld skills focus on action constraints and object locations, showing that embodied tasks require actionable world-state memories for multi-step execution.
+Overall, the evolved skill bank reflects recurring information needs from the data, rather than a fixed notion of what to remember. 
+
+Together, these skills show that MemSkill distills and refines reusable memory behaviors from interaction data, reducing reliance on hand-crafted memory designs. Appendix C gives more examples. 
+
+Cost analysis. We conduct a runtime cost analysis on LoCoMo using LLaMA, additionally including LightMem ( Fang et al., 2025 ) as a baseline. We report L-J, input/output tokens, and LLM calls, accounting for all inference-time LLM calls from memory extraction and query answering, excluding LLM-judge calls used only for evaluation. Since MemSkill learns and evolves the skill bank before deployment, this preparation cost is amortized over repeated use, with further evolution triggered only occasionally. We therefore focus on runtime cost as the practical efficiency measure. At inference time, MemSkill constructs memory at the span level rather than turn by turn, substantially reducing LLM calls. To show this trade-off, we vary the span size (SS) and report the quality-cost frontier in Table 3 . 
+
+Table 3 : Cost analysis on LoCoMo. 
+| Setting | L-J | In (K) | Out (K) | Calls |
+|---|---|---|---|---|
+| MemoryOS | 48.64 | 1013 | 165 | 1288 |
+| A-MEM | 49.71 | 2850 | 362 | 1548 |
+| LightMem | 51.95 | 789 | 209 | 685 |
+| Ours (SS=128) | 53.14 | 622 | 57 | 376 |
+| Ours (SS=256) | 51.61 | 390 | 19 | 270 |
+| Ours (SS=512) | 53.82 | 249 | 18 | 215 |
+| Ours (SS=1024) | 48.11 | 188 | 11 | 187 |
+| Ours (SS=2048) | 50.46 | 178 | 10 | 185 | 
+MemSkill achieves a stronger quality-cost trade-off than prior baselines. With moderate span sizes, it obtains higher L-J scores while using fewer input/output tokens and LLM calls. In particular, Span Size=512 offers the best overall balance, achieving the highest quality with much lower runtime cost than MemoryOS, A-MEM, and LightMem. This suggests span-level construction reduces redundant LLM calls without sacrificing memory quality.
+Non-monotonic performance reflects a granularity trade-off: smaller spans may fragment events, while larger spans may overlook details. Span size thus balances quality and efficiency. 
+
+## 5 Conclusion 
+We present MemSkill , an agent memory method that reframes memory operations as an evolving skill bank. MemSkill learns to select relevant skills for each context span and conditions an LLM executor on them to construct skill-guided memories. Beyond learning to use a fixed skill set, MemSkill introduces a designer that improves the skill bank by refining existing skills and proposing new ones from challenging cases, forming a closed-loop training procedure. Experiments on LoCoMo, LongMemEval, HotpotQA, and ALFWorld show consistent improvements over strong baselines, while qualitative analyses illustrate how evolving skills enable more adaptive memory management. We hope MemSkill encourages future work on self-improving agent memory systems that learn not only to use memory, but also to continually improve how memory is constructed and maintained. 
+
+## Acknowledgments and Disclosure of Funding 
+This research is supported by the National Research Foundation, Singapore under its National Cybersecurity R&D Programme (CRPO-GC5-NTU-011). Any opinions, findings and conclusions or recommendations expressed in this material are those of the authors and do not reflect the views of National Research Foundation, Singapore. 
+
+## Appendix Contents 
+
+## Appendix A More Experimental Results 
+### A.1 More Comparison Experiments 
+We further compare MemSkill with additional baselines on ALFWorld, including LightMem [ 3 ] , AWM [ 21 ] , and Expel [ 35 ] . As shown in Table 4 , MemSkill consistently achieves the best performance across both base models and evaluation splits. With LLaMA, MemSkill obtains an average success rate of 80.36, outperforming the strongest baseline LightMem by 5.53 points. The gain is especially clear on ALF-Unseen, where MemSkill improves the success rate from 75.37 to 83.58 while reducing the average number of steps from 20.69 to 16.63. 
+
+The advantage remains under transfer evaluation with Qwen, where MemSkill is not trained using this base model or dataset. MemSkill achieves an average success rate of 81.29, surpassing the strongest baseline Expel by 7.61 points. It also requires fewer interaction steps on both ALF-Seen and ALF-Unseen. These results suggest that the learned memory skills can capture reusable experience patterns for embodied decision-making, leading to both higher task success and more efficient execution across seen and unseen environments. 
+
+Table 4 : More comparison results on ALFWorld. 
+| Model | Methods | Embodied Interactive Tasks | Embodied Interactive Tasks | Embodied Interactive Tasks | Embodied Interactive Tasks | Embodied Interactive Tasks |
+|---|---|---|---|---|---|---|
+| | Methods | ALF-Seen † | ALF-Seen † | ALF-Unseen † | ALF-Unseen † | Avg. |
+| | Methods | SR | #Stps $\downarrow$ | SR | #Stps $\downarrow$ | SR |
+| LLaMA | LightMem | 74.29 | 21.69 | 75.37 | 20.69 | 74.83 |
+| | AWM | 66.43 | 23.25 | 68.66 | 22.25 | 67.55 |
+| | Expel | 67.14 | 23.26 | 66.42 | 22.40 | 66.78 |
+| | MemSkill | 77.14 | 18.91 | 83.58 | 16.63 | 80.36 |
+| ▲ Qwen | LightMem | 70.71 | 20.48 | 58.21 | 25.62 | 64.46 |
+| | AWM | 74.29 | 19.03 | 61.19 | 24.67 | 67.74 |
+| | Expel | 75.71 | 18.81 | 71.64 | 20.98 | 73.68 |
+| | MemSkill | 85.71 | 13.84 | 76.87 | 18.16 | 81.29 |
+| Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. |
+| ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. |
+| † indicates evaluation with in-context demonstrations. | † indicates evaluation with in-context demonstrations. | † indicates evaluation with in-context demonstrations. | † indicates evaluation with in-context demonstrations. | † indicates evaluation with in-context demonstrations. | † indicates evaluation with in-context demonstrations. | † indicates evaluation with in-context demonstrations. | 
+Table 5 : More comparison results on ALFWorld without in-context demonstrations. 
+| Model | Methods | Embodied Interactive Tasks | Embodied Interactive Tasks | Embodied Interactive Tasks | Embodied Interactive Tasks | Embodied Interactive Tasks |
+|---|---|---|---|---|---|---|
+| | Methods | ALF-Seen | ALF-Seen | ALF-Unseen | ALF-Unseen | Avg. |
+| | Methods | SR | #Stps $\downarrow$ | SR | #Stps $\downarrow$ | SR |
+| LLaMA3.3 70B-Instruct | No-Memory | 17.14 | 43.74 | 20.15 | 42.99 | 18.65 |
+| | CoN | 40.71 | 33.44 | 30.60 | 37.66 | 35.66 |
+| | ReadAgent | 32.86 | 37.09 | 38.06 | 34.78 | 35.46 |
+| | MemoryBank | 25.00 | 39.96 | 32.84 | 36.54 | 28.92 |
+| | A-MEM | 24.29 | 40.51 | 28.36 | 38.83 | 26.33 |
+| | Mem0 | 32.86 | 36.47 | 32.09 | 37.32 | 32.48 |
+| | LangMem | 37.86 | 34.39 | 35.07 | 35.70 | 36.47 |
+| | MemoryOS | 15.71 | 43.74 | 14.18 | 44.54 | 14.95 |
+| | LightMem | 45.71 | 31.76 | 46.27 | 30.66 | 45.99 |
+| | AWM | 35.71 | 35.87 | 39.55 | 34.93 | 37.63 |
+| | Expel | 42.14 | 34.61 | 43.28 | 33.25 | 42.71 |
+| | MemSkill | 55.71 | 26.87 | 59.70 | 25.88 | 57.71 |
+| ▲ Qwen3-Next 80B-A3B-Instruct | No-Memory | 18.57 | 42.48 | 26.12 | 39.35 | 22.35 |
+| | CoN | 57.86 | 25.81 | 53.73 | 28.40 | 55.80 |
+| | ReadAgent | 53.57 | 27.88 | 54.48 | 27.41 | 54.03 |
+| | MemoryBank | 37.86 | 35.15 | 38.06 | 34.99 | 37.96 |
+| | A-MEM | 25.00 | 40.28 | 29.10 | 39.04 | 27.05 |
+| | Mem0 | 38.57 | 33.64 | 41.04 | 33.16 | 39.81 |
+| | LangMem | 37.14 | 34.42 | 31.34 | 37.17 | 34.24 |
+| | MemoryOS | 19.29 | 42.43 | 18.66 | 42.95 | 18.98 |
+| | LightMem | 30.71 | 36.81 | 26.87 | 38.96 | 28.79 |
+| | AWM | 47.86 | 31.24 | 47.01 | 31.69 | 47.44 |
+| | Expel | 54.29 | 28.90 | 55.22 | 29.57 | 54.76 |
+| | MemSkill | 65.71 | 22.49 | 61.94 | 24.59 | 63.83 |
+| Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. |
+| ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | 
+Table 5 further reports ALFWorld results without in-context demonstrations. This setting is complementary to the main-table evaluation with demonstrations, but is more controlled for studying memory itself. Since in-context demonstrations can also act as an external form of memory, including them may confound the gains brought by each method’s constructed memory. Therefore, this setting decouples demonstrations from memory construction and isolates the contribution of the learned memory mechanism. 
+
+Under this stricter setting, MemSkill still consistently outperforms all baselines across both base models and both evaluation splits. With LLaMA, MemSkill achieves an average success rate of 57.71, outperforming the strongest baseline LightMem by 11.72 points. The improvement is larger on ALF-Unseen, where MemSkill improves the success rate from 46.27 to 59.70, suggesting stronger generalization to unseen environments. MemSkill also requires fewer interaction steps than all baselines, reducing the average steps on ALF-Seen and ALF-Unseen to 26.87 and 25.88, respectively. 
+
+The same trend holds in the transfer setting with Qwen, where MemSkill is not trained using this base model or dataset. MemSkill achieves an average success rate of 63.83, improving over the strongest baseline by 8.03 points. It also obtains the lowest number of steps on both ALF-Seen and ALF-Unseen. These results show that the gains of MemSkill do not rely on in-context demonstrations, and that the learned memory skills provide reusable task experience that improves both success rate and execution efficiency. 
+
+### A.2 More Results on Appworld 
+Table 6 : More comparison results on AppWorld with and without in-context demonstrations. 
+| Model | Methods | Interactive Tool-Use Benchmark | Interactive Tool-Use Benchmark | Interactive Tool-Use Benchmark | Interactive Tool-Use Benchmark | Interactive Tool-Use Benchmark | Interactive Tool-Use Benchmark | Interactive Tool-Use Benchmark | Interactive Tool-Use Benchmark | Interactive Tool-Use Benchmark | Interactive Tool-Use Benchmark |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| | Methods | Test-N | Test-N | Test-C | Test-C | Avg. | Test-N † | Test-N † | Test-C † | Test-C † | Avg. |
+| | Methods | PR | #Steps $\downarrow$ | PR | #Steps $\downarrow$ | PR | PR | #Steps $\downarrow$ | PR | #Steps $\downarrow$ | PR |
+| LLaMA3.3 70B-Instruct | No-Memory | 22.80 | 36.71 | 19.10 | 37.92 | 20.95 | 54.03 | 14.21 | 38.78 | 19.12 | 46.41 |
+| | ReadAgent | 23.43 | 34.82 | 20.49 | 31.36 | 21.96 | 53.76 | 14.54 | 38.67 | 19.24 | 46.22 |
+| | MemoryBank | 23.28 | 35.66 | 19.96 | 33.34 | 21.62 | 53.66 | 14.89 | 38.46 | 18.84 | 46.06 |
+| | A-MEM | 22.13 | 38.46 | 17.60 | 38.46 | 19.87 | 52.85 | 14.31 | 38.16 | 18.78 | 45.51 |
+| | Mem0 | 27.02 | 27.04 | 21.62 | 30.64 | 24.32 | 54.32 | 14.14 | 39.73 | 18.55 | 47.03 |
+| | MemoryOS | 23.24 | 38.26 | 19.17 | 36.17 | 21.21 | 53.14 | 13.62 | 38.52 | 17.83 | 45.83 |
+| | LightMem | 25.42 | 30.73 | 21.32 | 30.33 | 23.37 | 51.25 | 14.10 | 39.12 | 18.50 | 45.19 |
+| | AWM | 29.00 | 17.73 | 21.83 | 20.48 | 25.42 | 54.68 | 14.26 | 39.54 | 18.64 | 47.11 |
+| | Expel | 25.29 | 29.96 | 21.20 | 30.63 | 23.25 | 52.88 | 13.56 | 39.49 | 17.91 | 46.19 |
+| | MemSkill | 31.12 | 29.38 | 22.29 | 32.17 | 26.71 | 54.84 | 13.25 | 39.79 | 17.59 | 47.32 |
+| ▲ Qwen3-Next 80B-A3B-Instruct | No-Memory | 22.41 | 38.39 | 19.99 | 36.78 | 21.20 | 47.68 | 16.81 | 38.42 | 19.70 | 43.05 |
+| | ReadAgent | 26.29 | 34.77 | 20.36 | 35.07 | 23.33 | 46.83 | 17.59 | 37.65 | 21.12 | 42.24 |
+| | MemoryBank | 24.41 | 36.94 | 20.28 | 36.19 | 22.35 | 46.50 | 16.98 | 37.18 | 22.03 | 41.84 |
+| | A-MEM | 23.03 | 37.17 | 18.39 | 37.43 | 20.71 | 45.44 | 17.49 | 38.14 | 21.40 | 41.79 |
+| | Mem0 | 40.42 | 18.48 | 22.16 | 22.97 | 31.29 | 50.19 | 15.11 | 39.64 | 20.33 | 44.92 |
+| | MemoryOS | 25.00 | 35.98 | 21.46 | 35.20 | 23.23 | 50.98 | 16.11 | 38.03 | 21.32 | 44.51 |
+| | LightMem | 36.90 | 23.71 | 23.44 | 27.05 | 30.17 | 48.91 | 17.23 | 40.85 | 21.14 | 44.88 |
+| | AWM | 27.02 | 23.90 | 22.05 | 22.63 | 24.54 | 53.23 | 16.77 | 41.26 | 22.95 | 47.25 |
+| | Expel | 25.00 | 22.20 | 20.40 | 21.00 | 22.70 | 49.88 | 16.86 | 39.17 | 20.06 | 44.53 |
+| | MemSkill | 43.05 | 26.11 | 25.41 | 31.39 | 34.23 | 54.53 | 15.05 | 42.30 | 19.23 | 48.42 |
+| Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. |
+| ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. |
+| † indicates evaluation with in-context demonstrations. | † indicates evaluation with in-context demonstrations. | † indicates evaluation with in-context demonstrations. | † indicates evaluation with in-context demonstrations. | † indicates evaluation with in-context demonstrations. | † indicates evaluation with in-context demonstrations. | † indicates evaluation with in-context demonstrations. | † indicates evaluation with in-context demonstrations. | † indicates evaluation with in-context demonstrations. | † indicates evaluation with in-context demonstrations. | † indicates evaluation with in-context demonstrations. | † indicates evaluation with in-context demonstrations. | 
+To further evaluate whether memory skills generalize beyond conversational and embodied household settings, we extend our study to AppWorld [ 18 ] , a more challenging interactive tool-use benchmark. We report results on both Test-Normal (Test-N) and Test-Challenge (Test-C), using Pass Rate (PR) and the average number of execution steps as evaluation metrics. Our default setting follows the stronger evaluation protocol with in-context demonstrations. In addition, we also report a controlled variant without demonstrations, which helps isolate the contribution of each method’s constructed memory from the task guidance provided by demonstrations. 
+
+As shown in Table 6 , MemSkill achieves the best average PR across both base models under the default demonstration-based setting. With LLaMA, the No-Memory baseline already performs strongly, indicating that in-context demonstrations provide substantial task-specific guidance and make this setting partially saturated. As a result, the performance gaps among different memory methods become relatively small. Nevertheless, MemSkill still achieves the best overall pass rate and uses the fewest execution steps across both splits, suggesting that the learned memory skills can still improve efficiency even when demonstrations already provide strong external guidance. 
+
+The benefit of MemSkill is more evident with Qwen, where the demonstration-based setting leaves more room for memory-based improvement. In this case, MemSkill consistently outperforms prior memory methods and also improves over the No-Memory baseline. It further achieves the lowest execution steps on both Test-N and Test-C, indicating that MemSkill can effectively complement in-context demonstrations and support more efficient tool-use behavior. 
+
+The controlled setting without in-context demonstrations further confirms the independent contribution of learned memory skills. In this setting, MemSkill achieves the best average PR under both base models, with consistent gains on both Test-N and Test-C. This shows that MemSkill is not merely benefiting from demonstrations, but can provide useful experience abstraction when the agent must rely more directly on constructed memory. 
+
+Overall, these results show that MemSkill generalizes to interactive tool-use environments beyond conversational and embodied household tasks. Under the default demonstration-based setting, MemSkill remains competitive even when demonstrations provide strong task guidance, and brings clearer gains when the base model leaves more room for memory-based improvement. Under the controlled no-demonstration setting, MemSkill consistently improves pass rate over prior memory methods, further supporting the effectiveness of skill-conditioned memory construction for complex multi-step tool use. 
+
+### A.3 Experimental Results on Small Models 
+We further evaluate MemSkill with Llama-3.1-8B-Instruct to examine whether the learned memory skills remain effective when the base model has more limited capacity. As shown in Table 7 , MemSkill consistently achieves the best performance across both LoCoMo and LongMemEval. Compared with prior memory methods, MemSkill improves both F1 and L-J on the two conversational benchmarks, indicating that skill-conditioned memory construction can provide useful support even for smaller backbone models. 
+
+The improvement is also maintained on LongMemEval, where no training is performed using this base model or dataset. This suggests that the learned memory skills are not tightly coupled to a specific backbone, and can transfer to smaller models under long-context conversational settings. Overall, these results show that MemSkill does not rely solely on the capability of a large base model. Instead, its learned memory skills provide complementary gains that remain effective under a more resource-efficient model setting. 
+
+Table 7 : Experimental results on LoCoMo and LongMemEval using Llama-3.1-8B-Instruct. 
+| Model | Methods | Conversational Benchmarks | Conversational Benchmarks | Conversational Benchmarks | Conversational Benchmarks | Conversational Benchmarks |
+|---|---|---|---|---|---|---|
+| | Methods | LoCoMo | LoCoMo | ▲ LongMemEval | ▲ LongMemEval | Avg. |
+| | Methods | F1 | L-J | F1 | L-J | L-J |
+| LLaMA3.1 8B-Instruct | ReadAgent | 17.53 | 21.49 | 9.45 | 18.80 | 20.15 |
+| | MemoryBank | 18.84 | 22.36 | 13.27 | 24.59 | 23.48 |
+| | A-MEM | 19.95 | 25.62 | 16.12 | 25.71 | 25.67 |
+| | Mem0 | 14.26 | 17.12 | 14.59 | 26.38 | 21.75 |
+| | LangMem | 13.36 | 15.71 | 6.52 | 17.16 | 16.44 |
+| | MemoryOS | 17.68 | 23.08 | 7.88 | 18.24 | 20.66 |
+| | LightMem | 19.74 | 26.85 | 17.68 | 29.40 | 28.13 |
+| | MemSkill | 20.59 | 27.23 | 18.13 | 30.20 | 28.72 |
+| Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. | Bold indicates the best score within each base model block. |
+| ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | ▲ indicates no training using this base model or dataset. | 
+
+### A.4 Training Stability 
+MemSkill incorporates several mechanisms to improve the stability of skill learning and evolution. First, we maintain a snapshot of the skill bank after each evolution round. If the updated skill bank underperforms the best-performing snapshot observed so far, we roll back to the best snapshot and continue subsequent evolution from it. This prevents occasional harmful skill updates from permanently degrading the memory system. 
+
+Second, hard cases are selected according to difficulty scores, so the designer is guided by recurring failure patterns rather than noisy random examples. This encourages each evolution round to focus on systematic weaknesses of the current skill bank. Third, skill evolution is performed at controlled intervals, with a capped number of skill modifications in each round. This avoids abrupt changes to the skill bank and makes the learning process more gradual. 
+
+Together, these mechanisms make the evolution process less sensitive to noisy feedback and reduce the risk of unstable skill drift. In practice, we observe that the learned skill bank improves progressively over evolution rounds, suggesting that the snapshot rollback, hard-case selection, and controlled update strategy provide a stable basis for self-evolving memory skills.
+More details can be found in Appendix B.2 
+
+### A.5 Additional Analysis on Skill Selection 
+We further evaluate the learned controller against two alternative skill selection strategies on LoCoMo. Frozen Similarity selects Top- $K$ skills using cosine similarity between frozen state and skill embeddings. LLM Selector prompts the base LLM to select Top- $K$ skills given the current span, retrieved memories, and full skill index. Both baselines use the same skill bank and executor as MemSkill. 
+
+Table 8 : Comparison of skill selection strategies on LoCoMo using LLaMA. 
+| Method | F1 | L-J |
+|---|---|---|
+| Frozen Similarity | 40.97 | 50.80 |
+| LLM Selector | 39.16 | 48.73 |
+| MemSkill | 44.21 | 53.82 | 
+As shown in Table 8 , MemSkill consistently outperforms both alternatives, demonstrating that reward-optimized skill selection is more effective than static semantic similarity or direct LLM prompting. 
+
+### A.6 Comparison with Simplified Alternatives 
+We further compare MemSkill with two simplified alternatives on LoCoMo using LLaMA. 
+
+Gradient-Free Self-Correction. We replace the learned controller with a prompted LLM selector throughout training and inference. The Designer continues to evolve the skill bank from downstream failure cases, but no policy optimization is performed. 
+
+Static Well-Engineered Skill Set. Starting from MemSkill’s best-performing skill bank, we further optimize its instructions using GPT-5.6-Sol-Pro, guided by existing memory systems and benchmark feedback, followed by manual verification. The resulting skill bank is then frozen and evaluated with a prompted LLM selector, without PPO training or further evolution. 
+
+Table 9 : Comparison with simplified alternatives on LoCoMo using LLaMA. 
+| Method | F1 | L-J |
+|---|---|---|
+| Gradient-Free Self-Correction | 36.35 | 46.34 |
+| Static Well-Engineered Skills | 35.28 | 44.90 |
+| MemSkill | 44.21 | 53.82 | 
+As shown in Table 9 , MemSkill outperforms both alternatives, demonstrating the benefits of combining learned skill selection with feedback-driven skill evolution over purely prompted or static skill management. 
+
+## Appendix B More Implementation Details 
+### B.1 Evaluation Details 
+LLM judge and infrastructure. We use openai/gpt-oss-120b as the LLM judge (judge prompts can be found in Appendix D ). All API-based models are accessed through the NV NIM API 1 1 1 https://docs.nvidia.com/nim/ and Together API 2 2 2 https://docs.together.ai/ . Training is conducted on NVIDIA A6000 GPUs. 
+
+Training cost. On LoCoMo, a typical training run takes approximately 8–12 hours to converge in our setup, using a single NVIDIA A6000 GPU and consuming on the order of hundreds of millions of input tokens and tens of millions of output tokens. Training is primarily constrained by remote LLM inference and API latency, as PPO only optimizes lightweight MLPs. Skill evolution typically involves 5–6 rounds before convergence, with each Designer update taking a few minutes. These estimates may vary with API conditions and training configurations. 
+
+LoCoMo [ 12 ] . LoCoMo contains 10 long interaction samples, each paired with roughly 200 training queries on average. We split the dataset by sample into train, validation, and test sets with a 6/2/2 ratio. We further remove adversarial queries, since their supporting evidence is absent from the provided context and may introduce noisy supervision during training. 
+
+LongMemEval [ 23 ] . We use the LongMemEval-S split, where each example contains an ultra-long conversation of roughly 100K tokens. We remove abstention questions, since they do not require retrieving or constructing useful memory from the conversation history. We split the remaining data into train, validation, and test sets. Although the training split is not used for learning in this transfer setting, the validation split is used to tune dataset-specific configurations. We then conduct transfer evaluation on a stratified test sample of about one-fifth of the dataset, approximately 100 samples, ensuring coverage of different question types for a comprehensive assessment. 
+
+ALFWorld [ 17 ] . We first collect expert trajectories from the training split and use them as the corpus for memory or experience construction. We then evaluate on the official ALF-Seen and ALF-Unseen splits. More training configuration details can be found in Appendix B.3 . 
+
+HotpotQA [ 28 ] . We use HotpotQA to study transfer under distribution shift, following the evaluation protocol of [ 29 ] . Specifically, we evaluate on three context-length settings with increasing difficulty, corresponding to 50, 100, and 200 concatenated documents, denoted as eval_50 , eval_100 , and eval_200 . Unless otherwise specified, all results in this part use LLaMA as the base model and report the LLM-judge score (L-J). 
+
+Span-level evaluation. During evaluation, we construct memory at the span level with a default span size of 512 tokens, rather than updating memory turn by turn. This substantially reduces the number of LLM calls and improves evaluation efficiency. 
+
+### B.2 More Details of the Designer 
+#### Hard-case buffer and representative case mining. 
+The designer maintains a sliding hard-case buffer that tracks recently challenging evaluation cases without growing unbounded.
+Each case stores the query, the retrieved memories used to answer it, the model prediction, the reference answer, the resulting task reward (e.g., F1), and a failure counter that records how many times the case has been answered incorrectly.
+To prioritize cases that are both low-reward and repeatedly failed, we assign each case a difficulty score 
+
+$d(q)\;=\;\big(1-r(q)\big)\cdot c(q),$ (4) 
+where $r(q)\in[0,1]$ is the task reward for query $q$ and $c(q)$ is its cumulative failure count within the buffer window. Higher $d(q)$ indicates more critical cases that should be examined first. 
+
+To encourage coverage over diverse failure types, we further cluster hard cases by semantic similarity of their queries and mine representative cases from each cluster.
+For example, in LoCoMo, some queries focus on temporal cues (e.g., when an event happened) while others emphasize locations (e.g., where something occurred).
+Clustering helps separate these semantic types so the designer feedback is not dominated by a single frequent error mode, improving diversity and completeness of the mined supervision. 
+
+#### Exploration incentive for newly introduced skills. 
+After each evolution round, the designer may introduce new skills that the controller has not yet learned to utilize.
+To facilitate adoption, we apply a short post-update exploration phase by biasing the controller toward new skills directly at the logit level.
+Let $\mathcal{S}_{\text{new}}\subseteq\mathcal{S}_{t}$ denote the newly added skills, and let $p_{\theta}(i\mid h_{t})=\mathrm{softmax}(z_{t})_{i}$ be the controller distribution at step $t$ .
+We encourage the total probability mass assigned to new skills to reach a target threshold $\tau_{q}$ : 
+
+$\sum_{i\in\mathcal{S}_{\text{new}}}p_{\theta}(i\mid h_{t})\;\geq\;\tau_{q},\qquad\tau_{q}\in[0,1].$ (5) 
+When the constraint in Eq. ( 5 ) is violated, we add a uniform logit gain $\delta_{q}$ to all new skills, 
+
+$z^{\prime}_{t,i}\;=\;\begin{cases}z_{t,i}+\delta_{q},&i\in\mathcal{S}_{\text{new}},\\ z_{t,i},&\text{otherwise},\end{cases}\qquad p^{\prime}_{\theta}(\cdot\mid h_{t})=\mathrm{softmax}(z^{\prime}_{t}),$ (6) 
+where $\delta_{q}$ is chosen as the minimal value that makes $\sum_{i\in\mathcal{S}_{\text{new}}}p^{\prime}_{\theta}(i\mid h_{t})\geq\tau_{q}$ .
+By operating on logits, this mechanism preserves the controller architecture and provides a smooth probability-level encouragement toward new skills. 
+
+We apply this incentive for the first $T_{\text{explore}}{=}50$ training steps after each evolution round.
+To avoid persistent bias, the target threshold decays linearly within this window: 
+
+$\tau_{q}\;=\;\tau_{0}\cdot\Big(1-\frac{q}{T_{\text{explore}}}\Big),\qquad q=0,1,\dots,T_{\text{explore}}-1,$ (7) 
+with default $\tau_{0}{=}0.3$ .
+This schedule provides strong initial exploration and then gradually fades, yielding a smooth transition back to the controller’s learned selection behavior. 
+
+#### Early stopping and rollback based on stabilized rewards. 
+MemSkill performs skill evolution periodically, where each evolution cycle consists of a fixed number of controller-training steps (e.g., 100 steps) on the current skill bank. Because the reward signal can be volatile immediately after a skill-bank update, we assess whether a cycle improves performance using a stabilized reward estimate: we compute the average task reward over the last quarter of training steps within the cycle, and treat this value as the cycle’s score. 
+
+Let $L$ denote the number of controller-training steps per cycle and $\{r_{t}\}_{t=1}^{L}$ the step-level rewards within the cycle. We define the cycle score as 
+
+$\bar{r}_{\text{tail}}\;=\;\frac{1}{L/4}\sum_{t=3L/4+1}^{L}r_{t}.$ (8) 
+We compare $\bar{r}_{\text{tail}}$ against the best score observed so far. If the current cycle does not improve this criterion, then before performing the next skill evolution step, we roll back the skill bank to the previously best-performing snapshot and restart evolution from that snapshot. This rollback prevents compounding degradations from suboptimal designer updates. 
+
+Finally, if the stabilized reward fails to improve for several consecutive evolution cycles (we use a fixed patience), we early stop training and return the best skill bank snapshot encountered during training. 
+
+### B.3 Details on ALFWorld Training 
+ALFWorld differs from the other benchmarks in that it is an interactive environment rather than a static text corpus. To instantiate MemSkill in this setting, we first convert ALFWorld into an offline training protocol by collecting expert trajectories on the training split. Each trajectory records the agent’s interaction sequence (observations, actions, and outcomes) and serves as an interaction trace for memory construction. 
+
+#### Task-type grouping. 
+ALFWorld tasks naturally fall into a small number of recurring goal templates. Following common practice, we group trajectories by task type (i.e., goal template), such as Pick & Place (put an object into/on a target receptacle), Clean & Place (clean an object and then place it), Heat & Place (heat an object and then place it), and Cool & Place (cool an object and then place it). 3 3 3 We use the task template provided by the environment to define task types. 
+
+#### Experience corpus vs. evaluation cases. 
+To fit ALFWorld into our training framework, we construct per-type train-time data splits from the offline expert trajectories. For each task type, we randomly sample a subset of trajectories as the experience corpus used for memory construction, and sample another non-overlapping subset of trajectories from the same type as evaluation cases . During training, MemSkill builds a trajectory-specific memory bank from the experience corpus (span by span, via controller and executor), and then evaluates the constructed memory on the evaluation cases to obtain task reward and to log failure cases. 
+
+#### Motivation. 
+Using non-overlapping trajectories from the same task type for experience construction and evaluation provides a controlled generalization signal: trajectories within a type share goal structure and recurrent interaction patterns, making memories and skills more transferable across different instances of the same template. This setup encourages MemSkill to learn reusable memory skills that capture type-level regularities (e.g., relevant object states and action prerequisites) rather than overfitting to a single trajectory, while still ensuring that evaluation traces are held out from the traces used to build memory. 
+
+### B.4 Details on Training Objectives 
+This part details the reinforcement learning objective used to optimize the controller in MemSkill when each decision selects an ordered Top- $K$ set of skills without replacement. 
+
+#### Episode, states, and Top- $K$ actions. 
+Training iterates over interaction traces (episodes). For a trace, MemSkill processes spans sequentially.
+At step $t$ , the controller observes the raw state $s_{t}\triangleq(x_{t},M_{t})$ , represented by the learned state embedding $h_{t}$ defined in Section 3.3.1 .
+Let $\mathcal{S}_{t}=\{1,\dots,N_{t}\}$ denote the current skill bank, whose size $N_{t}$ may change as the designer evolves skills.
+The controller computes logits $z_{t}\in\mathbb{R}^{N_{t}}$ by applying the shared scorer to all state-skill pairs, and induces 
+
+$p_{\theta}(i\mid h_{t})=\mathrm{softmax}(z_{t})_{i}.$ (9) 
+Instead of sampling a single skill, the controller selects an ordered Top- $K$ set
+$A_{t}=(a_{t,1},\dots,a_{t,K})$ without replacement , implemented via Gumbel-Top- $K$ sampling [ 9 ] (i.e., adding i.i.d. Gumbel noise to logits and taking the top- $K$ indices). 
+
+#### Joint probability of Top- $K$ without-replacement selection. 
+For PPO-style policy optimization, we need the joint probability of sampling the ordered set $A_{t}$ under the without-replacement process. This probability can be written as 
+
+$\pi_{\theta}(A_{t}\mid h_{t})=\prod_{j=1}^{K}\frac{p_{\theta}(a_{t,j}\mid h_{t})}{1-\sum_{\ell (10) 
+with the corresponding joint log-probability 
+
+$\log\pi_{\theta}(A_{t}\mid h_{t})=\sum_{j=1}^{K}\Big(\log p_{\theta}(a_{t,j}\mid h_{t})-\log\big(1-\sum_{\ell (11) 
+When $K=1$ , Eq. 10 reduces to the standard single-action case. 
+
+#### Rewards from memory-dependent evaluation. 
+For each trace, after processing all spans and constructing the trace-specific memory bank, we evaluate the memory bank on the trace’s memory-dependent training queries and obtain a scalar task score (e.g., F1 or success rate). We treat this score as the episode-level reward: 
+
+$R\triangleq\mathrm{Eval}(\text{memory bank};\text{training queries})\in\mathbb{R}.$ (12) 
+This reward is then assigned to the sequence of controller decisions within the trace. Concretely, we use standard return computation with discount factor $\gamma$ : 
+
+$G_{t}=\sum_{\tau=t}^{T}\gamma^{\tau-t}r_{\tau},$ (13) 
+where $r_{\tau}$ is the per-step reward. In our default setting, reward is provided only after memory construction completes, i.e., $r_{T}=R$ and $r_{\tau}=0$ for $\tau 
+
+#### PPO objective with Top- $K$ actions. 
+We optimize the controller using proximal policy optimization (PPO) [ 16 ] , replacing the standard single-action log-probability with the Top- $K$ joint log-probability in Eq. 11 .
+Let $\theta_{\text{old}}$ denote the parameters of the behavior policy used to collect rollouts.
+For simplicity, we use $h_{t}$ to denote the state representation computed under the policy being evaluated.
+Define the importance ratio: 
+
+$r_{t}(\theta)=\frac{\pi_{\theta}(A_{t}\mid h_{t})}{\pi_{\theta_{\text{old}}}(A_{t}\mid h_{t})}=\exp\Big(\log\pi_{\theta}(A_{t}\mid h_{t})-\log\pi_{\theta_{\text{old}}}(A_{t}\mid h_{t})\Big).$ (14) 
+The clipped surrogate policy objective is 
+
+$\mathcal{L}_{\text{policy}}(\theta)=\mathbb{E}_{t}\Big[\min\big(r_{t}(\theta)\,\hat{A}_{t},\;\mathrm{clip}(r_{t}(\theta),1-\epsilon,1+\epsilon)\,\hat{A}_{t}\big)\Big].$ (15) 
+We additionally optimize a value function and include an entropy bonus for exploration: 
+
+$\displaystyle\mathcal{L}_{\text{value}}(\phi)$ $\displaystyle=\mathbb{E}_{t}\Big[\big(V_{\phi}(h_{t})-G_{t}\big)^{2}\Big],$ (16) $\displaystyle\mathcal{H}(\theta)$ $\displaystyle=\mathbb{E}_{t}\big[H(p_{\theta}(\cdot\mid h_{t}))\big],$ (17) 
+where $H(\cdot)$ is the entropy of the categorical distribution over all skills.
+The overall objective (to maximize) is 
+
+$\max_{\theta,\phi}\;\mathcal{L}_{\text{policy}}(\theta)-c_{v}\,\mathcal{L}_{\text{value}}(\phi)+c_{H}\,\mathcal{H}(\theta).$ (18) 
+In implementation, we minimize the negative of Eq. 18 . 
+
+#### Gumbel-Top- $K$ exploration. 
+To sample Top- $K$ skills without replacement during rollout collection, we use Gumbel-Top- $K$ sampling: at each step we draw i.i.d. Gumbel noise $\{g_{i}\}_{i=1}^{N_{t}}$ , form perturbed logits $\tilde{z}_{t,i}=z_{t,i}+g_{i}$ , and take the indices of the $K$ largest $\tilde{z}_{t,i}$ to obtain $A_{t}$ .
+This provides stochastic exploration over skill subsets while remaining compatible with PPO through the joint probability in Eq. 10 .
+For training stability, entropy regularization is computed from the base categorical distribution $p_{\theta}(\cdot\mid h_{t})$ over all skills (Eq. 17 ), which encourages exploration of the evolving skill bank even though the executed action is a Top- $K$ set. 
+
+## Appendix C Case Study 
+### C.1 Initial Primitive Skills 
+
+### C.2 Evolved Skills on LoCoMo 
+
+### C.3 Evolved Skills on ALFWorld 
+
+## Appendix D Prompts 
+
+## Appendix E Use of Large Language Models 
+LLMs are used as part of our method and evaluation pipeline. Specifically, MemSkill uses an LLM executor for skill-conditioned memory generation, an LLM designer for skill evolution, and an LLM judge for evaluation on tasks where automatic metrics are insufficient. The corresponding prompts are provided in Appendix D . 
+
+LLM-based tools may also be used for grammar polishing and code assistance. The authors take full responsibility for all scientific claims, experimental results, figures, and references in this paper. 
+
+## Appendix F Limitations and Societal Impact 
+#### Limitations. 
+This work focuses on benchmarked research settings for skill-conditioned memory construction. Practical deployments of agent memory systems may require additional mechanisms for privacy protection, user consent, access control, and data retention. These considerations are orthogonal to the core algorithmic contribution of MemSkill and are left for future deployment-oriented studies. 
+
+#### Societal impact. 
+MemSkill contributes toward more adaptive and reusable memory mechanisms for long-horizon LLM agents. Instead of repeatedly designing task-specific memory pipelines, the proposed skill-based formulation allows memory behaviors to be learned, reused, and evolved from interaction traces, which may lower the engineering barrier for building memory-augmented agents. This can benefit research and practical applications that require long-term context management, such as personalized assistants, educational agents, research support tools, and embodied task-solving systems. Since agent memory may involve user-provided or task-specific information, practical deployments should follow standard data governance practices, including user consent, privacy protection, data retention control, and mechanisms for inspecting or deleting stored memories. Our work focuses on benchmarked research settings and does not target surveillance, deception, or high-stakes decision making. 
+
+## NeurIPS Paper Checklist 
+1. Claims 
+
+Question: Do the main claims made in the abstract and introduction accurately reflect the paper’s contributions and scope? 
+
+Answer: [Yes] 
+
+Justification: The abstract and introduction summarize the proposed skill-conditioned memory construction formulation, the main components of MemSkill, and the empirical settings used to support the claims. 
+
+Guidelines: 
+• The answer [N/A] means that the abstract and introduction do not include the claims made in the paper. 
+
+• The abstract and/or introduction should clearly state the claims made, including the contributions made in the paper and important assumptions and limitations. A [No] or [N/A] answer to this question will not be perceived well by the reviewers. 
+
+• The claims made should match theoretical and experimental results, and reflect how much the results can be expected to generalize to other settings. 
+
+• It is fine to include aspirational goals as motivation as long as it is clear that these goals are not attained by the paper. 
+
+2. Limitations 
+
+Question: Does the paper discuss the limitations of the work performed by the authors? 
+
+Answer: [Yes] 
+
+Justification: We discuss the limitations of MemSkill in Appendix F , including benchmarked research settings and practical considerations such as privacy, user consent, access control, and data retention. 
+
+Guidelines: 
+• The answer [N/A] means that the paper has no limitation while the answer [No] means that the paper has limitations, but those are not discussed in the paper. 
+
+• The authors are encouraged to create a separate “Limitations” section in their paper. 
+
+• The paper should point out any strong assumptions and how robust the results are to violations of these assumptions (e.g., independence assumptions, noiseless settings, model well-specification, asymptotic approximations only holding locally). The authors should reflect on how these assumptions might be violated in practice and what the implications would be. 
+
+• The authors should reflect on the scope of the claims made, e.g., if the approach was only tested on a few datasets or with a few runs. In general, empirical results often depend on implicit assumptions, which should be articulated. 
+
+• The authors should reflect on the factors that influence the performance of the approach. For example, a facial recognition algorithm may perform poorly when image resolution is low or images are taken in low lighting. Or a speech-to-text system might not be used reliably to provide closed captions for online lectures because it fails to handle technical jargon. 
+
+• The authors should discuss the computational efficiency of the proposed algorithms and how they scale with dataset size. 
+
+• If applicable, the authors should discuss possible limitations of their approach to address problems of privacy and fairness. 
+
+• While the authors might fear that complete honesty about limitations might be used by reviewers as grounds for rejection, a worse outcome might be that reviewers discover limitations that aren’t acknowledged in the paper. The authors should use their best judgment and recognize that individual actions in favor of transparency play an important role in developing norms that preserve the integrity of the community. Reviewers will be specifically instructed to not penalize honesty concerning limitations. 
+
+3. Theory assumptions and proofs 
+
+Question: For each theoretical result, does the paper provide the full set of assumptions and a complete (and correct) proof? 
+
+Answer: [N/A] 
+
+Justification: The paper does not include formal theoretical results. We provide the RL training objective and optimization formulation in Appendix B.4 . 
+
+Guidelines: 
+• The answer [N/A] means that the paper does not include theoretical results. 
+
+• All the theorems, formulas, and proofs in the paper should be numbered and cross-referenced. 
+
+• All assumptions should be clearly stated or referenced in the statement of any theorems. 
+
+• The proofs can either appear in the main paper or the supplemental material, but if they appear in the supplemental material, the authors are encouraged to provide a short proof sketch to provide intuition. 
+
+• Inversely, any informal proof provided in the core of the paper should be complemented by formal proofs provided in appendix or supplemental material. 
+
+• Theorems and Lemmas that the proof relies upon should be properly referenced. 
+
+4. Experimental result reproducibility 
+
+Question: Does the paper fully disclose all the information needed to reproduce the main experimental results of the paper to the extent that it affects the main claims and/or conclusions of the paper (regardless of whether the code and data are provided or not)? 
+
+Answer: [Yes] 
+
+Justification: We provide the implementation details, model configurations, prompts, training objective, dataset settings, evaluation protocol, and hyperparameters needed to reproduce the main experiments in Section 4 and B . 
+
+Guidelines: 
+• The answer [N/A] means that the paper does not include experiments. 
+
+• If the paper includes experiments, a [No] answer to this question will not be perceived well by the reviewers: Making the paper reproducible is important, regardless of whether the code and data are provided or not. 
+
+• If the contribution is a dataset and/or model, the authors should describe the steps taken to make their results reproducible or verifiable. 
+
+• Depending on the contribution, reproducibility can be accomplished in various ways. For example, if the contribution is a novel architecture, describing the architecture fully might suffice, or if the contribution is a specific model and empirical evaluation, it may be necessary to either make it possible for others to replicate the model with the same dataset, or provide access to the model. In general. releasing code and data is often one good way to accomplish this, but reproducibility can also be provided via detailed instructions for how to replicate the results, access to a hosted model (e.g., in the case of a large language model), releasing of a model checkpoint, or other means that are appropriate to the research performed. 
+
+• While NeurIPS does not require releasing code, the conference does require all submissions to provide some reasonable avenue for reproducibility, which may depend on the nature of the contribution. For example 
+(a) If the contribution is primarily a new algorithm, the paper should make it clear how to reproduce that algorithm. 
+
+(b) If the contribution is primarily a new model architecture, the paper should describe the architecture clearly and fully. 
+
+(c) If the contribution is a new model (e.g., a large language model), then there should either be a way to access this model for reproducing the results or a way to reproduce the model (e.g., with an open-source dataset or instructions for how to construct the dataset). 
+
+(d) We recognize that reproducibility may be tricky in some cases, in which case authors are welcome to describe the particular way they provide for reproducibility. In the case of closed-source models, it may be that access to the model is limited in some way (e.g., to registered users), but it should be possible for other researchers to have some path to reproducing or verifying the results. 
+
+5. Open access to data and code 
+
+Question: Does the paper provide open access to the data and code, with sufficient instructions to faithfully reproduce the main experimental results, as described in supplemental material? 
+
+Answer: [No] 
+
+Justification: We do not provide codes at submission time to preserve anonymity, but the paper and appendix include detailed implementation details, prompts, dataset settings, hyperparameters, and evaluation protocols needed to reproduce the main results (Section 4 and B ). We will fully release the code upon publication. 
+
+Guidelines: 
+• The answer [N/A] means that paper does not include experiments requiring code. 
+
+• Please see the NeurIPS code and data submission guidelines ( https://neurips.cc/public/guides/CodeSubmissionPolicy ) for more details. 
+
+• While we encourage the release of code and data, we understand that this might not be possible, so [No] is an acceptable answer. Papers cannot be rejected simply for not including code, unless this is central to the contribution (e.g., for a new open-source benchmark). 
+
+• The instructions should contain the exact command and environment needed to run to reproduce the results. See the NeurIPS code and data submission guidelines ( https://neurips.cc/public/guides/CodeSubmissionPolicy ) for more details. 
+
+• The authors should provide instructions on data access and preparation, including how to access the raw data, preprocessed data, intermediate data, and generated data, etc. 
+
+• The authors should provide scripts to reproduce all experimental results for the new proposed method and baselines. If only a subset of experiments are reproducible, they should state which ones are omitted from the script and why. 
+
+• At submission time, to preserve anonymity, the authors should release anonymized versions (if applicable). 
+
+• Providing as much information as possible in supplemental material (appended to the paper) is recommended, but including URLs to data and code is permitted. 
+
+6. Experimental setting/details 
+
+Question: Does the paper specify all the training and test details (e.g., data splits, hyperparameters, how they were chosen, type of optimizer) necessary to understand the results? 
+
+Answer: [Yes] 
+
+Justification: The paper specifies the datasets and splits, model backbones, training setup, optimizer and hyperparameters, retrieval settings, prompts, and evaluation protocols in Section 4 and B . 
+
+Guidelines: 
+• The answer [N/A] means that the paper does not include experiments. 
+
+• The experimental setting should be presented in the core of the paper to a level of detail that is necessary to appreciate the results and make sense of them. 
+
+• The full details can be provided either with the code, in appendix, or as supplemental material. 
+
+7. Experiment statistical significance 
+
+Question: Does the paper report error bars suitably and correctly defined or other appropriate information about the statistical significance of the experiments? 
+
+Answer: [No] 
+
+Justification: We fix the seed for all our experiments, which ensures the reliability of our experiments. 
+
+Guidelines: 
+• The answer [N/A] means that the paper does not include experiments. 
+
+• The authors should answer [Yes] if the results are accompanied by error bars, confidence intervals, or statistical significance tests, at least for the experiments that support the main claims of the paper. 
+
+• The factors of variability that the error bars are capturing should be clearly stated (for example, train/test split, initialization, random drawing of some parameter, or overall run with given experimental conditions). 
+
+• The method for calculating the error bars should be explained (closed form formula, call to a library function, bootstrap, etc.) 
+
+• The assumptions made should be given (e.g., Normally distributed errors). 
+
+• It should be clear whether the error bar is the standard deviation or the standard error of the mean. 
+
+• It is OK to report 1-sigma error bars, but one should state it. The authors should preferably report a 2-sigma error bar than state that they have a 96% CI, if the hypothesis of Normality of errors is not verified. 
+
+• For asymmetric distributions, the authors should be careful not to show in tables or figures symmetric error bars that would yield results that are out of range (e.g., negative error rates). 
+
+• If error bars are reported in tables or plots, the authors should explain in the text how they were calculated and reference the corresponding figures or tables in the text. 
+
+8. Experiments compute resources 
+
+Question: For each experiment, does the paper provide sufficient information on the computer resources (type of compute workers, memory, time of execution) needed to reproduce the experiments? 
+
+Answer: [Yes] 
+
+Justification: We describe the compute resources used for the experiments in Section 4 and Appendix B . 
+
+Guidelines: 
+• The answer [N/A] means that the paper does not include experiments. 
+
+• The paper should indicate the type of compute workers CPU or GPU, internal cluster, or cloud provider, including relevant memory and storage. 
+
+• The paper should provide the amount of compute required for each of the individual experimental runs as well as estimate the total compute. 
+
+• The paper should disclose whether the full research project required more compute than the experiments reported in the paper (e.g., preliminary or failed experiments that didn’t make it into the paper). 
+
+9. Code of ethics 
+
+Question: Does the research conducted in the paper conform, in every respect, with the NeurIPS Code of Ethics https://neurips.cc/public/EthicsGuidelines ? 
+
+Answer: [Yes] 
+
+Justification: The research follows the NeurIPS Code of Ethics, uses standard public benchmarks and evaluation protocols, preserves submission anonymity, and does not involve human-subject experiments, sensitive personal data collection, or high-stakes decision making. 
+
+Guidelines: 
+• The answer [N/A] means that the authors have not reviewed the NeurIPS Code of Ethics. 
+
+• If the authors answer [No] , they should explain the special circumstances that require a deviation from the Code of Ethics. 
+
+• The authors should make sure to preserve anonymity (e.g., if there is a special consideration due to laws or regulations in their jurisdiction). 
+
+10. Broader impacts 
+
+Question: Does the paper discuss both potential positive societal impacts and negative societal impacts of the work performed? 
+
+Answer: [Yes] 
+
+Justification: We discuss broader impacts in Appendix F . 
+
+Guidelines: 
+• The answer [N/A] means that there is no societal impact of the work performed. 
+
+• If the authors answer [N/A] or [No] , they should explain why their work has no societal impact or why the paper does not address societal impact. 
+
+• Examples of negative societal impacts include potential malicious or unintended uses (e.g., disinformation, generating fake profiles, surveillance), fairness considerations (e.g., deployment of technologies that could make decisions that unfairly impact specific groups), privacy considerations, and security considerations. 
+
+• The conference expects that many papers will be foundational research and not tied to particular applications, let alone deployments. However, if there is a direct path to any negative applications, the authors should point it out. For example, it is legitimate to point out that an improvement in the quality of generative models could be used to generate Deepfakes for disinformation. On the other hand, it is not needed to point out that a generic algorithm for optimizing neural networks could enable people to train models that generate Deepfakes faster. 
+
+• The authors should consider possible harms that could arise when the technology is being used as intended and functioning correctly, harms that could arise when the technology is being used as intended but gives incorrect results, and harms following from (intentional or unintentional) misuse of the technology. 
+
+• If there are negative societal impacts, the authors could also discuss possible mitigation strategies (e.g., gated release of models, providing defenses in addition to attacks, mechanisms for monitoring misuse, mechanisms to monitor how a system learns from feedback over time, improving the efficiency and accessibility of ML). 
+
+11. Safeguards 
+
+Question: Does the paper describe safeguards that have been put in place for responsible release of data or models that have a high risk for misuse (e.g., pre-trained language models, image generators, or scraped datasets)? 
+
+Answer: [N/A] 
+
+Justification: The paper poses no such risks. 
+
+Guidelines: 
+• The answer [N/A] means that the paper poses no such risks. 
+
+• Released models that have a high risk for misuse or dual-use should be released with necessary safeguards to allow for controlled use of the model, for example by requiring that users adhere to usage guidelines or restrictions to access the model or implementing safety filters. 
+
+• Datasets that have been scraped from the Internet could pose safety risks. The authors should describe how they avoided releasing unsafe images. 
+
+• We recognize that providing effective safeguards is challenging, and many papers do not require this, but we encourage authors to take this into account and make a best faith effort. 
+
+12. Licenses for existing assets 
+
+Question: Are the creators or original owners of assets (e.g., code, data, models), used in the paper, properly credited and are the license and terms of use explicitly mentioned and properly respected? 
+
+Answer: [Yes] 
+
+Justification: We use several existing datasets in our work and have ensured that all are properly credited. 
+
+Guidelines: 
+• The answer [N/A] means that the paper does not use existing assets. 
+
+• The authors should cite the original paper that produced the code package or dataset. 
+
+• The authors should state which version of the asset is used and, if possible, include a URL. 
+
+• The name of the license (e.g., CC-BY 4.0) should be included for each asset. 
+
+• For scraped data from a particular source (e.g., website), the copyright and terms of service of that source should be provided. 
+
+• If assets are released, the license, copyright information, and terms of use in the package should be provided. For popular datasets, paperswithcode.com/datasets has curated licenses for some datasets. Their licensing guide can help determine the license of a dataset. 
+
+• For existing datasets that are re-packaged, both the original license and the license of the derived asset (if it has changed) should be provided. 
+
+• If this information is not available online, the authors are encouraged to reach out to the asset’s creators. 
+
+13. New assets 
+
+Question: Are new assets introduced in the paper well documented and is the documentation provided alongside the assets? 
+
+Answer: [N/A] 
+
+Justification: The paper does not release new assets. 
+
+Guidelines: 
+• The answer [N/A] means that the paper does not release new assets. 
+
+• Researchers should communicate the details of the dataset/code/model as part of their submissions via structured templates. This includes details about training, license, limitations, etc. 
+
+• The paper should discuss whether and how consent was obtained from people whose asset is used. 
+
+• At submission time, remember to anonymize your assets (if applicable). You can either create an anonymized URL or include an anonymized zip file. 
+
+14. Crowdsourcing and research with human subjects 
+
+Question: For crowdsourcing experiments and research with human subjects, does the paper include the full text of instructions given to participants and screenshots, if applicable, as well as details about compensation (if any)? 
+
+Answer: [N/A] 
+
+Justification: The paper does not involve crowdsourcing nor research with human subjects. 
+
+Guidelines: 
+• The answer [N/A] means that the paper does not involve crowdsourcing nor research with human subjects. 
+
+• Including this information in the supplemental material is fine, but if the main contribution of the paper involves human subjects, then as much detail as possible should be included in the main paper. 
+
+• According to the NeurIPS Code of Ethics, workers involved in data collection, curation, or other labor should be paid at least the minimum wage in the country of the data collector. 
+
+15. Institutional review board (IRB) approvals or equivalent for research with human subjects 
+
+Question: Does the paper describe potential risks incurred by study participants, whether such risks were disclosed to the subjects, and whether Institutional Review Board (IRB) approvals (or an equivalent approval/review based on the requirements of your country or institution) were obtained? 
+
+Answer: [N/A] 
+
+Justification: The paper does not involve crowdsourcing nor research with human subjects. 
+
+Guidelines: 
+• The answer [N/A] means that the paper does not involve crowdsourcing nor research with human subjects. 
+
+• Depending on the country in which research is conducted, IRB approval (or equivalent) may be required for any human subjects research. If you obtained IRB approval, you should clearly state this in the paper. 
+
+• We recognize that the procedures for this may vary significantly between institutions and locations, and we expect authors to adhere to the NeurIPS Code of Ethics and the guidelines for their institution. 
+
+• For initial submissions, do not include any information that would break anonymity (if applicable), such as the institution conducting the review. 
+
+16. Declaration of LLM usage 
+
+Question: Does the paper describe the usage of LLMs if it is an important, original, or non-standard component of the core methods in this research? Note that if the LLM is used only for writing, editing, or formatting purposes and does not impact the core methodology, scientific rigor, or originality of the research, declaration is not required. 
+
+Answer: [Yes] 
+
+Justification: We describe the use of LLMs in Appendix E , including their roles as the executor for skill-conditioned memory generation, the designer for skill evolution, and the judge for evaluation. 
+
+Guidelines: 
+• The answer [N/A] means that the core method development in this research does not involve LLMs as any important, original, or non-standard components. 
+
+• Please refer to our LLM policy in the NeurIPS handbook for what should or should not be described.

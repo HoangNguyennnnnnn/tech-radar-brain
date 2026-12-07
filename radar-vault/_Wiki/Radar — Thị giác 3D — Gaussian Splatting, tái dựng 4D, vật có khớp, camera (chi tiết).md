@@ -26,7 +26,7 @@ updated: '2026-12-04'
 - ArtTet: tái dựng [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera|vật có khớp]] thành mesh kín cho từng phần cứng kèm các khớp, từ quan sát đa góc ở hai trạng thái. [[2026-11-27_radar_ArtTet_Watertight_Part_Meshes_|nguồn]]
 - ArtKit: tái phân đoạn theo chuyển động và tái sinh liên kết để dựng mô hình [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera|vật có khớp]] (cây động học, loại khớp) từ video RGB-D. [[2026-11-27_radar_ArtKit_Motion-Driven_Re-Segmen|nguồn]]
 - 'Real Cameras are Radiometric': mô hình camera radiometric nâng mọi mô hình hình học trung tâm thêm khẩu độ hữu hạn, mặt lấy nét tự do và vignetting tổng quát. [[2026-11-21_radar_Real_Cameras_are_Radiometric|nguồn]]
-- Infer3D: mô hình sinh nghịch đảo cho tái dựng 3D bền ở góc nhìn lạ hoặc cực đoan, theo chiến lược suy luận từ trên xuống như nhận thức người. [[2026-11-21_radar_Infer3D_Inverse_Generative_Mod|nguồn]]
+- Infer3D: mô hình sinh nghịch đảo cho [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera|tái dựng 3D]] bền ở góc nhìn lạ hoặc cực đoan, theo chiến lược suy luận từ trên xuống như nhận thức người. [[2026-11-21_radar_Infer3D_Inverse_Generative_Mod|nguồn]]
 - HDR-GS: tổng hợp góc nhìn mới dải động cao (HDR) nhanh gấp 1.000 lần bằng [[Gaussian Splatting]]. [[2026-11-21_radar_HDR-GS_Efficient_High_Dynamic_|nguồn]]
 - Mô hình stereo sâu có học tiên nghiệm hình dạng không — biên vật thể khi bằng chứng ảnh cục bộ mơ hồ. [[2026-11-21_radar_Do_Deep_Stereo_Models_Learn_Sh|nguồn]]
 - Accord: định vị theo thước đo thật và lập bản đồ dày trực tuyến từ một camera cộng IMU. [[2026-11-21_radar_Accord_Universal_Online_Metric|nguồn]]

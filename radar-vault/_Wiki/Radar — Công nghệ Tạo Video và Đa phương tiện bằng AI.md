@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - FastVideo
 - Pixelle-Video
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-24'
+updated: '2026-12-07'
 ---
 
 # Công nghệ Tạo Video và Đa phương tiện bằng AI
@@ -37,6 +37,7 @@ updated: '2026-09-24'
 - [[2026-08-21_radar_ATH-MaaSPixelle-Video|ATH-MaaS/Pixelle-Video]] · [link](https://github.com/ATH-MaaS/Pixelle-Video)
 
 ## Liên quan
+- [[Radar — Mô hình và công cụ tạo-chỉnh sửa video bằng AI]]
 - [[Radar — Công cụ Sáng tạo & Biên tập Video tự động bằng AI]]
 - [[Radar — Mô hình AI tạo sinh Video và Âm thanh]]
 - [[Radar — Công cụ AI cho Truyền thông & Khoa học (chi tiết)]]

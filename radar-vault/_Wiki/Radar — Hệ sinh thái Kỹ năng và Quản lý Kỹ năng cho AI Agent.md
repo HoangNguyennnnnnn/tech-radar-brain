@@ -27,7 +27,7 @@ updated: 2026-12-03
 
 ## Điểm chính
 
-- Sự bùng nổ của các "kỹ năng" (Skills) chuyên biệt được thiết kế riêng cho các [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] agent như Claude Code, Cursor, Codex.
+- Sự bùng nổ của các "kỹ năng" ([[Radar — Tùy chỉnh và Mở rộng Khả năng AI|Skills]]) chuyên biệt được thiết kế riêng cho các [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] agent như Claude Code, Cursor, Codex.
 - Công cụ quản lý kỹ năng tập trung [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình|Skills Manager]] hỗ trợ đồng bộ và kích hoạt nhanh các gói kỹ năng trên hơn 50 công cụ lập trình.
 - Các bộ kỹ năng đa dạng từ thiết kế slide (open-slide, garden-skills), tối ưu hóa SEO (claude-seo), vẽ sơ đồ kiến trúc (archify), đến tối giản hóa mã nguồn (ponytail).
 - Xu hướng đóng gói kỹ năng thành các plugin mã nguồn mở giúp lập trình viên AI thực hiện các tác vụ phức tạp chỉ bằng câu lệnh tự nhiên.

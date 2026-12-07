@@ -23,7 +23,7 @@ updated: '2026-09-24'
 
 ## Điểm chính
 
-- Codex-X cung cấp giao diện trực quan để quản lý prompt, API provider, Skills và MCP cho OpenAI Codex.
+- Codex-X cung cấp giao diện trực quan để quản lý prompt, API provider, [[Radar — Tùy chỉnh và Mở rộng Khả năng AI|Skills]] và MCP cho OpenAI Codex.
 - [[Radar — Tiện ích mở rộng & Giao diện quản lý cho Claude Code và Codex|cc-haha]] (Claude Code Haha) là không gian làm việc desktop local-first hỗ trợ đa phiên làm việc, duyệt web trực tiếp và duyệt diff cho Claude Code.
 - Trail of Bits và wshobson ra mắt các chợ ứng dụng (marketplace) cung cấp hàng chục plugin và kỹ năng bảo mật, phát triển cho Claude Code và Codex.
 - Các kỹ năng chuyên biệt như viết tiểu thuyết (chinese-novelist-skill) và xem tử vi (bazi-skill) được tích hợp trực tiếp vào các dòng lệnh của agent.

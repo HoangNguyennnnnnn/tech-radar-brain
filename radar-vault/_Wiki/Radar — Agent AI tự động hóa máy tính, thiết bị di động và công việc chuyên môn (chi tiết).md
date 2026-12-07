@@ -26,7 +26,7 @@ Khả năng tự động hóa tác vụ end-to-end của [[AI Agent]] đang mở
   - Hỗ trợ iPhone thông qua ứng dụng iPhone Mirroring trên macOS 15+ (với iOS 18+) và Android thông qua kết nối ADB trên macOS, Linux, Windows.
   - Nhận diện văn bản và gửi lệnh vuốt/chạm/gõ; đồng thời cung cấp hạ tầng cloud điện thoại ảo hóa với số điện thoại thật và xác thực 2FA.
 - **[[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn|agent-desktop]] - Vercel Labs (Bài 19)**:
-  - Giải pháp CLI và thư viện C đa nền tảng (macOS, Windows, Linux) giúp [[AI Agent]] vận hành ứng dụng desktop thông qua cây truy cập ([[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn|Accessibility Tree]]) của hệ điều hành.
+  - Giải pháp CLI và thư viện C đa nền tảng ([[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính|macOS]], Windows, Linux) giúp [[AI Agent]] vận hành ứng dụng desktop thông qua cây truy cập ([[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn|Accessibility Tree]]) của hệ điều hành.
   - Trả về cấu trúc/ảnh chụp trạng thái dưới dạng JSON chứa các mã định danh/tham chiếu (`ref`) của thành phần tương tác. Agent thực hiện hành động qua `ref`, loại bỏ hoàn toàn việc khớp điểm ảnh (pixel matching) bằng hình ảnh và duy trì dữ liệu nhạy cảm cục bộ.
 - **Skill Recorder - Microsoft**:
   - Ứng dụng ghi lại màn hình và thao tác thực tế (click chuột, chuyển cửa sổ, nhập bàn phím, lệnh terminal, lời thoại).
@@ -46,7 +46,7 @@ Công nghệ [[AI Agent]] điều khiển thiết bị (Computer/Phone Use) ti�
 ---
 Các công cụ mở rộng khả năng điều khiển thiết bị (Computer/Phone Use) cho [[AI Agent]] đang phát triển mạnh mẽ nhằm thay thế tương tác hình ảnh (pixel matching) bằng dữ liệu cấu trúc:
 - **Phone Harness**: Cho phép các AI agent như Claude Code, Codex điều khiển điện thoại iOS (thông qua tính năng iPhone Mirroring trên macOS) hoặc Android (qua giao tiếp adb) từ xa. Agent có thể cuộn, chạm, gõ và đọc màn hình mà không cần cài đặt phần mềm trên thiết bị hay can thiệp hệ thống.
-- **[[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn|agent-desktop]]**: Công cụ mã nguồn mở từ Vercel Labs hỗ trợ các hệ điều hành macOS, Windows, Linux. Thay vì chụp màn hình và phân tích điểm ảnh, công cụ trích xuất cây truy cập (Accessibility Tree) dưới dạng dữ liệu JSON chứa mã định danh (`ref`) cho từng phần tử giao diện, giúp agent tương tác chính xác trong quy trình khép kín.
+- **[[Radar — Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn|agent-desktop]]**: [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất|Công cụ mã nguồn mở]] từ Vercel Labs hỗ trợ các hệ điều hành macOS, Windows, Linux. Thay vì chụp màn hình và phân tích điểm ảnh, công cụ trích xuất cây truy cập (Accessibility Tree) dưới dạng dữ liệu JSON chứa mã định danh (`ref`) cho từng phần tử giao diện, giúp agent tương tác chính xác trong quy trình khép kín.
 - **Skill Recorder**: Ứng dụng máy tính từ Microsoft cho phép người dùng ghi lại một phiên làm việc thực tế (chặt chẽ giữa cú nhấp chuột, chuyển đổi cửa sổ, lệnh terminal và lời thoại). Dựa trên GitHub Copilot CLI, công cụ tự động tái cấu trúc hành động thành các quy trình SKILL.md hoặc kịch bản tự động hóa tái sử dụng cho các trợ lý như Copilot Studio hoặc Microsoft Copilot Cowork.
 
 ## Nguồn (6)

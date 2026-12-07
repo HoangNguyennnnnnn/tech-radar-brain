@@ -28,7 +28,7 @@ updated: 2026-12-04
 - [[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu|ECG]] được hướng dẫn bởi [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI]] tim cho phép phát hiện bệnh cơ tim có cơ sở sinh học — [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI]] tim đắt và khó [[Radar — AI cho ngôn ngữ ký hiệu — sinh chuyển động và avatar ký hiệu|tiếp cận]], [[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu|ECG]] thì phổ biến. [[2026-11-21_radar_Cardiac_MRI-informed_electroca|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
-3 bài arXiv (3/12) về AI cho tiêu bản bệnh học, điện tâm đồ và nha khoa.
+3 bài arXiv (3/12) về AI cho tiêu bản bệnh học, [[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu|điện tâm đồ]] và nha khoa.
 
 - DUET: phát hiện 2 kiểu hỏng ngoài phân phối của mô hình phân đoạn khối u trên tiêu bản số, dựa vào chính [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|embedding]] của bộ mã hoá [[2026-12-03_radar_DUET_A_Dual_Horizon_Pipeline_f|nguồn]]
 - MCSP: sinh răng bị mất bằng mô hình khuếch tán có ràng buộc nhất quán nhiều góc nhìn và tiên nghiệm hình dạng [[2026-12-03_radar_MCSP_Incorporating_multi-view_|nguồn]]

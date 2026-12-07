@@ -11,7 +11,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-04'
+updated: '2026-12-07'
 ---
 
 # Nghiên cứu Thị giác máy tính, Xử lý Video & Mô hình Thế giới (Computer Vision, V
@@ -40,6 +40,7 @@ updated: '2026-12-04'
 - [[2026-06-30_radar_MASS_Motion-Aligned_Selective_|MASS: Motion-Aligned Selective Scan for Refinement in Flow-Based Video Frame Interpolation]] · [link](https://arxiv.org/abs/2606.27718) · 📅 Mon, 29 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Nghiên cứu AI ứng dụng trong xử lý video, ngôn ngữ và bộ nhớ]]
 - [[Radar — Thị giác Máy tính, Xử lý Video và Tái tạo Hình ảnh]]
 - [[Radar — Nghiên cứu tối ưu hóa thuật toán, Đánh giá mô hình và Khoa học máy tính]]
 - [[Radar — Nghiên cứu Mô hình Ngôn ngữ lớn (LLM) & Thị giác Máy tính (VLM) (chi tiết)]]

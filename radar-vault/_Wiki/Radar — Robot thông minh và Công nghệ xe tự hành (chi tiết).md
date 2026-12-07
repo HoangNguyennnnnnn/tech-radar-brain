@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 4
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-07-17
+updated: '2026-12-07'
 ---
 
 # Robot thông minh và Công nghệ xe tự hành — Chi tiết
@@ -26,3 +26,6 @@ updated: 2026-07-17
 - [[2026-07-17_radar_Zoox_issues_software_recall_af|Zoox issues software recall after a robotaxi got confused by heavy smoke]] · [link](https://techcrunch.com/2026/07/17/zoox-issues-software-recall-after-a-robotaxi-got-confused-by-heavy-smoke/) · 📅 Fri, 17 Jul 2026 14:12:02 +0000
 - [[2026-07-17_radar_3D_Lane_Detection_with_Odometr|3D Lane Detection with Odometry for High-Speed Vehicle Racing]] · [link](https://arxiv.org/abs/2607.14248) · 📅 Fri, 17 Jul 2026 00:00:00 -0400
 - [[2026-07-17_radar_WorkDrive_Roadwork_Chain_of_Ca|WorkDrive: Roadwork Chain of Causation for Autonomous Driving]] · [link](https://arxiv.org/abs/2607.14727) · 📅 Fri, 17 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Ứng dụng robot nhân dạng Digit trong quốc phòng và sản xuất]]

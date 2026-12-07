@@ -34,7 +34,7 @@ Một tin và 9 bài arXiv về kiến trúc mô hình ngôn ngữ.
 
 - Attention theo quy tắc Born (xác suất đo lượng tử) là nhân hữu hạn chính xác, cho attention dưới bậc hai và suy luận với trạng thái cố định [[2026-12-03_radar_Born_Attention_is_Linear_Exact|nguồn]]
 - MoE 'chuyên môn hoá trước định tuyến': cho các chuyên gia cạnh tranh không cần bộ định tuyến để đạt hiệu năng cao [[2026-12-03_radar_Specialization_Before_Routing_|nguồn]]
-- Đưa ngôn ngữ thành trung tâm của học biểu diễn đa phương thức để bộ mã hoá cảm nhận không bị trói vào một LLM cụ thể [[2026-12-03_radar_Language_as_a_First-Class_Citi|nguồn]]
+- Đưa ngôn ngữ thành trung tâm của học [[Radar — Kiến trúc mô hình ngôn ngữ — linear attention, bảng n-gram, RoPE, residual|biểu diễn đa phương thức]] để bộ mã hoá cảm nhận không bị trói vào một LLM cụ thể [[2026-12-03_radar_Language_as_a_First-Class_Citi|nguồn]]
 
 ## Nguồn (13)
 - [[2026-12-03_radar_Born_Attention_is_Linear_Exact|Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement]] · [link](https://arxiv.org/abs/2612.02459) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Nghiên cứu học thuật
 - Thuật toán AI tiên tiến
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-08-06'
+updated: '2026-12-07'
 ---
 
 # Nghiên cứu học thuật & Thuật toán AI tiên tiến
@@ -46,6 +46,7 @@ updated: '2026-08-06'
 - [[2026-07-01_radar_When_LLMs_Develop_Languages_Sy|When LLMs Develop Languages: Symbolic Communication for Efficient Multi-Agent Reasoning]] · [link](https://arxiv.org/abs/2606.29354) · 📅 Tue, 30 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Nghiên cứu AI ứng dụng trong xử lý video, ngôn ngữ và bộ nhớ]]
 - [[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI]]
 - [[Radar — Trích xuất dữ liệu & Lớp ngữ nghĩa cho AI-BI (Data Extraction & Semantic Layer)]]
 - [[Radar — Quản lý dữ liệu, Metadata và Phân tích cho AI]]

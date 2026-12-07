@@ -27,7 +27,7 @@ updated: '2026-09-06'
 - dbt Core v2.0 (Beta) được viết lại hoàn toàn bằng Rust, đóng vai trò là nền tảng cho Fusion engine giúp tăng tốc độ phân tích và biên dịch dự án.
 - Lance giới thiệu định dạng file/table mã nguồn mở cho Multimodal AI, hỗ trợ truy cập ngẫu nhiên nhanh gấp 100 lần so với Parquet.
 - Apache OpenDAL cung cấp một lớp truy cập dữ liệu thống nhất (One Layer, All Storage) cho nhiều ngôn ngữ lập trình đến mọi dịch vụ lưu trữ.
-- Directus tích hợp sẵn máy chủ MCP gốc (native MCP server), cho phép các AI Agent kết nối trực tiếp và thao tác an toàn với cơ sở dữ liệu [[Radar — Kiến trúc bộ nhớ AI Agent dựa trên truy vấn nhật ký sự kiện|SQL]].
+- Directus tích hợp sẵn máy chủ MCP gốc (native MCP server), cho phép các [[AI Agent]] kết nối trực tiếp và thao tác an toàn với cơ sở dữ liệu [[Radar — Kiến trúc bộ nhớ AI Agent dựa trên truy vấn nhật ký sự kiện|SQL]].
 
 ## Chi tiết
 

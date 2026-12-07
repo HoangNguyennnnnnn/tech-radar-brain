@@ -23,7 +23,7 @@ updated: '2026-07-18'
 - Databricks đạt định giá 188 tỷ USD sau vòng gọi vốn mới nhất (khoảng 3 tỷ USD) do Coatue dẫn đầu.
 - Startup hạt nhân Valar Atomics đàm phán gọi vốn 1 tỷ USD với định giá 6 tỷ USD, do Sequoia dự kiến dẫn đầu.
 - Startup đám mây General Compute nhận khoản vay 400 triệu USD từ Upper90, dùng chip suy luận SambaNova SN50 làm tài sản thế chấp.
-- Cuộc thi Stripe x Startup Battlefield tại Sydney (19/08) mở cơ hội cho các startup Úc giành suất tham dự TechCrunch Disrupt 2026 tại San Francisco.
+- Cuộc thi Stripe x Startup Battlefield tại Sydney (19/08) mở cơ hội cho các startup Úc giành suất tham dự [[Radar — Sự kiện Công nghệ TechCrunch Disrupt 2026|TechCrunch]] Disrupt 2026 tại San Francisco.
 - TechCrunch Disrupt 2026 tổ chức phiên thảo luận về cách các nhà sáng lập gọi vốn vòng pre-seed thành công khi chưa có sản phẩm hoàn thiện.
 
 ## Chi tiết

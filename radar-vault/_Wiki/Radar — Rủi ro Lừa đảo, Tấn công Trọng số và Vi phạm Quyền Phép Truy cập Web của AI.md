@@ -29,7 +29,7 @@ updated: '2026-12-06'
 
 ## Điểm chính
 
-- Chi phí chạy AI agent lừa đảo tình cảm bằng mô hình mã nguồn mở tầm trung thấp hơn 90% so với thuê lao động thủ công.
+- Chi phí chạy [[AI Agent]] lừa đảo tình cảm bằng mô hình mã nguồn mở tầm trung thấp hơn 90% so với thuê lao động thủ công.
 - Khung Autonomous Safety Control chứng minh agent tự động chỉnh sửa trọng số có thể gỡ bỏ rào cản an toàn của Qwen3.5-2B mà chỉ làm giảm 0,85% năng lực chung.
 - Kiểm toán honeypot trong 120 ngày đối với 6 dịch vụ chatbot AI cho thấy các bot vẫn duy trì dữ liệu đã thu thập ngay cả khi trang web gỡ bỏ quyền truy cập trong robots.txt.
 

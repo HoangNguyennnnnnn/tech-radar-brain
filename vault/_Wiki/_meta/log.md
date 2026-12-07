@@ -8274,3 +8274,10 @@ orphan=0 broken=0 stale=206
 ## [2026-12-06] query | vì sao truy hồi wiki thiếu số liệu golden raw longctx hybrid semantic cửa sổ raw
 
 ## [2026-12-06] lint | 616 trang
+
+## [2026-12-07] dream | 15 weak-tie · 0 nguồn quên · 19 thiếu nguồn
+
+## [2026-12-07] lint | 616 trang
+orphan=0 broken=0 stale=206
+
+## [2026-12-07] repair | 2 trang · gỡ 0 file lạ

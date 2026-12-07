@@ -23,7 +23,7 @@ Một tin và 9 bài arXiv về [[Radar — Sinh video, chuyển động và n�
 - LLMVC: nén video sinh tạo có LLM dẫn đường, tách ngữ nghĩa cấp cao khỏi chi tiết hình ảnh dày. [[2026-11-27_radar_LLMVC_Large_Language_Model-Gui|nguồn]]
 - JetDiffusion: đẩy tốc độ [[Radar — Sinh video, chuyển động và nội dung 3D|sinh video]] bằng [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention|sparse attention]] lượng tử NVFP4 huấn luyện được (VSQA) cùng kernel suy luận riêng. [[2026-11-27_radar_JetDiffusion_Pushing_the_Speed|nguồn]]
 - OMINI: thao tác vật thể 3D nhất quán từ một ảnh tĩnh (chỉnh hình học tới hoạt hình) bằng texturing sinh và chiếu sáng thích ứng. [[2026-11-21_radar_OMINI_Towards_Consistent_3D_Ob|nguồn]]
-- MotionGrounder: chuyển chuyển động của nhiều vật thể có định vị bằng diffusion transformer để sinh video có điều khiển. [[2026-11-21_radar_MotionGrounder_Grounded_Multi-|nguồn]]
+- MotionGrounder: chuyển chuyển động của nhiều vật thể có định vị bằng diffusion transformer để [[Radar — Sinh video, chuyển động và nội dung 3D|sinh video]] có điều khiển. [[2026-11-21_radar_MotionGrounder_Grounded_Multi-|nguồn]]
 - Make-It-Poseable: mô hình tạo dáng tiềm ẩn feed-forward cho nhân vật 3D, tránh lỗi trọng số skinning và topology mesh cố định. [[2026-11-21_radar_Make-It-Poseable_Feed-forward_|nguồn]]
 - Inhabitant: khung agent sinh tương tác người–cảnh 3D dài hạn theo một chỉ dẫn, có điều khiển không gian và phản hồi định lượng. [[2026-11-21_radar_Inhabitant_An_Agent_Framework_|nguồn]]
 - CoRelate: tổng hợp chuyển động người–vật phối hợp qua quan hệ tương tác, giữ tiếp xúc trong lúc vật di chuyển tới đích. [[2026-11-21_radar_CoRelate_Coordinated_Human-Obj|nguồn]]

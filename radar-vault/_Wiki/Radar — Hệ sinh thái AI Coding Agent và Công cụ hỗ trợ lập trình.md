@@ -43,7 +43,7 @@ updated: '2026-09-30'
 - Các giải pháp bảo mật ([[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|ADR]], [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Destructive Command Guard]]) nhằm ngăn chặn hành vi nguy hiểm từ AI.
 - Công cụ tối ưu hóa ngữ cảnh ([[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|LeanCTX]]) giúp giảm 60-90% token tiêu thụ.
 - [[Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)|Xu hướng phát triển]] các "Agentic IDE" (như [[Radar — IDE và Môi trường chạy song song cho AI Coding Agent|Proliferate]], [[Radar — IDE và Môi trường chạy song song cho AI Coding Agent|Superset]]) cho phép chạy hàng trăm coding agent song song trong các môi trường [[Radar — Quản lý luồng công việc song song và kiểm soát phiên bản cho AI|git worktree]] cô lập.
-- Sự bùng nổ của các thư viện kỹ năng (skills) và cấu hình (templates) cho AI (như `buildwithclaude`, `claude-code-templates`) giúp tối ưu hóa hành vi của agent.
+- Sự bùng nổ của các thư viện kỹ năng ([[Radar — Tùy chỉnh và Mở rộng Khả năng AI|skills]]) và cấu hình (templates) cho AI (như `buildwithclaude`, `claude-code-templates`) giúp tối ưu hóa hành vi của agent.
 - Giao thức MCP (Model Context Protocol) trở thành tiêu chuẩn kết nối dữ liệu và công cụ cho các agent.
 - Các giải pháp tối ưu hóa cửa sổ ngữ cảnh (như `context-mode`) giúp giảm thiểu tiêu thụ token và duy trì bộ nhớ phiên làm việc hiệu quả.
 - Các công cụ hỗ trợ [[AI Agent]] như Claude Code, [[Radar — Công cụ Lập trình AI và Coding Agents|Codex CLI]], Cursor và [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI đang bùng nổ với nhiều giải pháp tối ưu hóa hiệu năng và quản lý kỹ năng.

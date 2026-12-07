@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - NVIDIA GB300 NVL72
 - NVIDIA Vera CPU
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-07-24'
+updated: '2026-12-07'
 ---
 
 # Phần cứng & Kiến trúc hạ tầng tối ưu cho AI Agent
@@ -35,6 +35,7 @@ updated: '2026-07-24'
 - [[2026-07-21_radar_Inside_NVIDIA_Rubin_GPU_Archit|Inside NVIDIA Rubin GPU Architecture: Powering the Era of Agentic AI]] · [link](https://developer.nvidia.com/blog/inside-nvidia-rubin-gpu-architecture-powering-the-era-of-agentic-ai/feed/) · 📅 2026-07-21T19:15:30Z
 
 ## Liên quan
+- [[Radar — Phần cứng và hạ tầng điện toán cho Physical AI]]
 - [[Radar — Hệ sinh thái Phần cứng & Tính toán hiệu năng cao của NVIDIA]]
 - [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)]]
 - [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI]]

@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - PaperOrchestra
 - Doop
@@ -12,28 +6,41 @@ aliases:
 - Agent Sprite Forge
 - Harvey
 - Huashu Design
-updated: '2026-12-02'
+- ui-ux-pro-max-skill
+- edu-spec
+- WeChat Selkies
+- icm-architect
+source_count: 12
 status: draft
-source_count: 8
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-07'
 ---
 
 # AI Agent Chuyên biệt cho Thiết kế, Game, Bán hàng & Tự động hóa Dịch vụ
 
-> 📈 Xu hướng · 8 nguồn · 🗓 🆕 Mới 2026-11-23
+> 📄 Thông tin · 12 nguồn · 🗓 🔄 Cập nhật 2026-12-07
 
 ## Điểm chính
 
-- Xuất hiện các bộ Skill và Agent chuyên biệt đảm nhận toàn bộ quy trình phát triển trong các lĩnh vực dọc (vertical domains).
-- Hỗ trợ viết bài báo khoa học tự động xuất ra bản thảo LaTeX hoàn chỉnh kèm biểu đồ (PaperOrchestra).
-- Chuyển đổi mô hình làm việc đơn lẻ thành hãng sản xuất game trọn gói với 49 đại lý AI phân cấp (Claude Code Game Studios).
-- Thiết kế đồ họa và UI/UX HTML-native trực tiếp qua câu lệnh prompt trong agent (Huashu Design, Doop canvas).
-- Đại lý bán hàng tự vận hành tự tìm kiếm khách hàng, viết email và chốt lịch hẹn không tốn phí API (Harvey).
+- `ui-ux-pro-max-skill` ra mắt v2.0 bổ sung bộ tạo hệ thống thiết kế (Design System Generator) tự động cho agent.
+- Nghiên cứu `edu-spec` thiết lập phương pháp luận SDD (Specification-Driven Development) đóng gói thành 15 kỹ năng cho [[AI Agent]] hỗ trợ giảng viên.
+- Dự án `wechat-selkies` đóng gói WeChat/QQ Linux vào Docker, cho phép AI Agent điều khiển qua WebRTC và API.
+- Công cụ `icm-architect` biến cấu trúc thư mục máy tính thành kiến trúc hoạt động cho AI agent theo phương pháp ICM.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — AI Agent Chuyên biệt cho Thiết kế, Game, Bán hàng & Tự động hóa Dịch vụ (chi tiết)|AI Agent Chuyên biệt cho Thiết kế, Game, Bán hàng & Tự động hóa Dịch vụ — chi tiết]]
 
-## Nguồn (8)
+## Nguồn (12)
+- [[2026-12-07_radar_nextlevelbuilderui-ux-pro-max-|nextlevelbuilder/ui-ux-pro-max-skill]] · [link](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+- [[2026-12-04_radar_Specification-Driven_AI_Integr|Specification-Driven AI Integration for the Educational Component Lifecycle: Mapping Spec-Driven Development to AI-Agent Skills for Teachers]] · [link](https://arxiv.org/abs/2612.03603) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+- [[2026-12-07_radar_nickrunningwechat-selkies|nickrunning/wechat-selkies]] · [link](https://github.com/nickrunning/wechat-selkies)
+- [[2026-12-07_radar_RinDigicm-architect|RinDig/icm-architect]] · [link](https://github.com/RinDig/icm-architect)
 - [[2026-11-21_radar_google-researchpaper-orchestra|google-research/paper-orchestra]] · [link](https://github.com/google-research/paper-orchestra)
 - [[2026-11-04_radar_kgoedeckedoop|kgoedecke/doop]] · [link](https://github.com/kgoedecke/doop)
 - [[2026-11-03_radar_scenario-labsskills|scenario-labs/skills]] · [link](https://github.com/scenario-labs/skills)
@@ -44,7 +51,5 @@ source_count: 8
 - [[2026-10-28_radar_alchaincyfhuashu-design|alchaincyf/huashu-design]] · [link](https://github.com/alchaincyf/huashu-design)
 
 ## Liên quan
-- [[Radar — Công cụ sáng tạo nội dung & Đồ họa AI]]
-- [[Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent (chi tiết)]]
-- [[Radar — Khung đa agent và hệ thống điều phối AI tự động]]
-- [[Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent]]
+- [[Radar — Giao diện người dùng thế hệ mới cho AI]]
+- [[Radar — AI và Tương tác Người dùng-Giao diện]]

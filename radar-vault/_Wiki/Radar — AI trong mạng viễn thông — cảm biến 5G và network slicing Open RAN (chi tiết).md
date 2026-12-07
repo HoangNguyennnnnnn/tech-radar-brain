@@ -22,7 +22,7 @@ Một tin và một bài arXiv về AI trong hạ tầng viễn thông.
 - NVIDIA Aerial Sense: cảm biến tích hợp truyền thông ([[Radar — AI trong mạng viễn thông — cảm biến 5G và network slicing Open RAN|ISAC]]) — [[Radar — AI trong mạng viễn thông — cảm biến 5G và network slicing Open RAN|mạng 5G]] dùng tín hiệu phản xạ để phát hiện và theo dõi vật thể. [[2026-12-02_radar_NVIDIA_Aerial_Sense_Unlocking_|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
-2 bài arXiv (3/12) về AI trong mạng quang và vô tuyến.
+2 bài arXiv (3/12) về AI trong [[Radar — AI trong mạng viễn thông — cảm biến 5G và network slicing Open RAN|mạng quang]] và vô tuyến.
 
 - Biểu diễn bộ lọc khớp giúp chọn đúng mô hình chuyên gia theo môi trường khi ước lượng kênh MIMO từ tín hiệu pilot nhiễu, nhất là ở SNR thấp [[2026-12-03_radar_A_Matched_Filter_Representatio|nguồn]]
 - PolicyPolish: LLM sửa thẳng trọng số chính sách RL định tuyến–cấp phổ trong mạng quang đàn hồi dựa vào vài lần mô phỏng; giảm xác suất nghẽn tới 43% trên NSFNET và JPN48 mà không huấn luyện lại [[2026-12-03_radar_PolicyPolish_LLM-Guided_Weight|nguồn]]

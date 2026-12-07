@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP — Chi tiết
@@ -22,7 +26,7 @@ Lĩnh vực tự động hóa thiết bị bằng [[AI Agent]] có sự chuyển
 - **Phone Harness**: Cung cấp kỹ năng (skill) giúp AI agent điều khiển điện thoại thông qua tính năng iPhone Mirroring (macOS) hoặc kết nối adb (Android) trên macOS/Linux/Windows. Agent có thể nhìn màn hình, chạm, gõ phím và đọc kết quả để thực hiện các thao tác phức tạp như đặt xe Waymo hay xác thực 2FA.
 - **Windows-MCP**: Giải pháp nguồn mở đóng vai trò máy chủ MCP kết nối LLM với hệ điều hành Windows (từ Windows 7 đến 11). Hệ thống không phụ thuộc vào các mô hình thị giác máy tính truyền thống mà cho phép bất kỳ LLM nào thực hiện thao tác duyệt file, mở ứng dụng, điều khiển cửa sổ và kiểm thử QA.
 - **[[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP|Phone Harness]] (Bài 5):** Kết nối Claude Code, Codex hoặc các agent khác tới điện thoại di động mà không cần jailbreak hay Xcode. Hỗ trợ iPhone qua tính năng iPhone Mirroring trên Mac, Android qua ADB hoặc qua dịch vụ Phone Harness Cloud. Agent trực tiếp quan sát màn hình, thực hiện các thao tác tap/type để hoàn thành tác vụ (ví dụ đặt xe Waymo).
-- **MCP for Blender (Bài 6):** Plugin bên thứ ba (gói PyPI `mcp-for-blender`) giúp kết nối mọi LLM với phần mềm [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent|Blender]] 3D. Hỗ trợ cài đặt tự động trên macOS/Linux/Windows và tích hợp liền mạch vào các MCP client phổ biến ([[Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống|Claude Desktop]], Cursor, [[Radar — Công cụ phân tích và Thuật ngữ AI Coding|VS Code]], Windsurf,...).
+- **MCP for Blender (Bài 6):** Plugin bên thứ ba (gói PyPI `mcp-for-blender`) giúp kết nối mọi LLM với phần mềm [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent|Blender]] 3D. Hỗ trợ cài đặt tự động trên [[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính|macOS]]/Linux/Windows và tích hợp liền mạch vào các MCP client phổ biến ([[Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống|Claude Desktop]], Cursor, [[Radar — Công cụ phân tích và Thuật ngữ AI Coding|VS Code]], Windsurf,...).
 - **Windows-MCP (Bài 45):** Máy chủ MCP dành riêng cho hệ điều hành Windows (từ Windows 7 đến Windows 11). Cho phép agent thực hiện điều hướng tệp, kiểm soát ứng dụng, mô phỏng chuột/bàn phím và tương tác UI mà không phụ thuộc vào các mô hình thị giác máy tính truyền thống. Cán mốc 2 triệu+ người dùng trên Claude Desktop Extensions.
 
 ## Nguồn (4)

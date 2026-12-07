@@ -16,7 +16,7 @@ updated: '2026-09-07'
 
 ## Tổng hợp đầy đủ
 
-- **HumanLayer/skills (1)**: Cung cấp các kỹ năng cho Claude Code, bao gồm cải thiện adherence, thu hẹp prop types, xây dựng vòng lặp agentic, thiết kế control loop và hiển thị thông tin.
+- **HumanLayer/[[Radar — Tùy chỉnh và Mở rộng Khả năng AI|skills]] (1)**: Cung cấp các kỹ năng cho Claude Code, bao gồm cải thiện adherence, thu hẹp prop types, xây dựng vòng lặp agentic, thiết kế control loop và hiển thị thông tin.
 - **Google/skills (11)**: Tập hợp các Agent Skills cho các sản phẩm và công nghệ của Google, bao gồm [[Radar — Agent Skills và Công cụ Phát triển AI|Google Cloud]], kiến trúc giải pháp đa sản phẩm, và các quy trình làm việc [[AI Agent]].
 - **earthtojake/[[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent|text-to-cad]] (12)**: Thư viện Agent Skills cho [[Radar — Công cụ Phát triển & Nền tảng Hệ thống|CAD]], CAE và CAM, hỗ trợ tạo, xem, tìm kiếm và xử lý các tệp [[Radar — Công cụ Phát triển & Nền tảng Hệ thống|CAD]].
 - **anthropic/claude-code (15)**: Claude Code là công cụ code agentic chạy trên terminal, hiểu codebase và hỗ trợ code nhanh hơn thông qua ngôn ngữ tự nhiên.

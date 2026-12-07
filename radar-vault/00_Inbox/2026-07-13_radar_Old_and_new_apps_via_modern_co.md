@@ -57,37 +57,37 @@ Like Loading...
 
 Recent Comments 
 
-| | old-bielefelder on New SAIR competition: the Unde… |
+| | bengreen on More posts, letters, talks, pe… |
 |---|---|
-| | curious on Who owns the embedding of your… |
-| | twinheterodox on Who owns the embedding of your… |
-| | Anonymous on Even more of my interviews and… |
-| | Hernan on Unforced Euler singularity, un… |
-| | Celeste on Who owns the embedding of your… |
-| | Anonymous on Finite-Time Singularity Format… |
+| | Gurmeet Bagga on New SAIR competition: the Unde… |
+| | twinheterodox on More posts, letters, talks, pe… |
+| | Anonymous on New SAIR competition: the Unde… |
+| | just different on New SAIR competition: the Unde… |
+| | Kęstutis on More posts, letters, talks, pe… |
+| | Andrey Tsvetkov on A digestion of unit distance… |
+| | Anonymous on New SAIR competition: the Unde… |
+| | Grigori Avramidi on New SAIR competition: the Unde… |
+| | Anonymous on New SAIR competition: the Unde… |
 | | Anonymous on Who owns the embedding of your… |
-| | curious on Who owns the embedding of your… |
-| | Anonymous on Who owns the embedding of your… |
-| | Charlie Cummings on On a Physicist’s Version… |
-| | Richard Hule on Who owns the embedding of your… |
-| | Nic on Who owns the embedding of your… |
-| | Anonymous on Who owns the embedding of your… |
-| | Anonymous on Who owns the embedding of your… | 
+| | AC Evoy on A sketch of the proof of non-e… |
+| | Daniel Pezzi on New SAIR competition: the Unde… |
+| | jmdpark on New SAIR competition: the Unde… |
+| | old-bielefelder on New SAIR competition: the Unde… | 
 
 Top Posts 
-Who owns the embedding of your mathematics? 
-G.R.H. Polymath 
-Even more of my interviews and talks 
-A Severe Misalignment of AI in Mathematics 
-Unforced Euler singularity, unforced Navier-Stokes singularity, and the Generalized Riemann Hypothesis 
-On a Physicist's Version of Proofs and Prompts 
 New SAIR competition: the Understanding challenge 
-The Future of Mathematics 
+Who owns the embedding of your mathematics? 
+More posts, letters, talks, petitions, resources 
+A Severe Misalignment of AI in Mathematics 
+G.R.H. Polymath 
+Unforced Euler singularity, unforced Navier-Stokes singularity, and the Generalized Riemann Hypothesis 
+Career advice 
+Books 
 What mathematicians should know about the Lean Theorem Prover: questions of reliability and AI 
-Math 2.0 
+The Future of Mathematics 
 
 Archives 
-December 2026 (3) 
+December 2026 (4) 
 November 2026 (19) 
 October 2026 (43) 
 September 2026 (39) 
@@ -391,6 +391,7 @@ Logic reading seminar (8)
 
 The sciences (1) 
 travel (26) 
+Uncategorized (1) 
 
 additive combinatorics AI approximate groups arithmetic progressions Artificial Intelligence Ben Green Cauchy-Schwarz central limit theorem Chowla conjecture compressed sensing correspondence principle distributions divisor function eigenvalues Elias Stein Emmanuel Breuillard entropy equidistribution Erdos ergodic theory Euler equations exponential sums finite fields Fourier transform Freiman's theorem Gowers uniformity norm Gowers uniformity norms graph theory Gromov's theorem GUE Hilbert's fifth problem ICM incompressible Euler equations inverse conjecture Joni Teravainen Kaisa Matomaki Kakeya conjecture Lie algebras Lie groups Liouville function Littlewood-Offord problem Maksym Radziwill Mobius function Navier-Stokes equations nilpotent groups nilsequences nonstandard analysis Paul Erdos politics polymath1 polymath8 Polymath15 polynomial method polynomials prime gaps prime numbers prime number theorem random matrices randomness Ratner's theorem regularity lemma Ricci flow Riemann zeta function SAIR Schrodinger equation Shannon entropy sieve theory structure Szemeredi's theorem Tamar Ziegler UCLA ultrafilters universality Van Vu Yitang Zhang 
 The Polymath Blog 

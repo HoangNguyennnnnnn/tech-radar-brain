@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Robot thông minh
 - Công nghệ xe tự hành
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-07-18'
+updated: '2026-12-07'
 ---
 
 # Robot thông minh và Công nghệ xe tự hành
@@ -35,6 +35,7 @@ updated: '2026-07-18'
 - [[2026-07-17_radar_WorkDrive_Roadwork_Chain_of_Ca|WorkDrive: Roadwork Chain of Causation for Autonomous Driving]] · [link](https://arxiv.org/abs/2607.14727) · 📅 Fri, 17 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Ứng dụng robot nhân dạng Digit trong quốc phòng và sản xuất]]
 - [[Radar — Xe tự hành & Robot học (Autonomous Vehicles & Robotics) (chi tiết)]]
 - [[Radar — Xe tự hành & Robot học (Autonomous Vehicles & Robotics)]]
 - [[Radar — Xe tự hành và Mô phỏng Giao thông thông minh]]

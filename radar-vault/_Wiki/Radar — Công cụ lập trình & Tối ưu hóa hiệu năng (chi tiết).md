@@ -21,7 +21,7 @@ updated: 2026-10-16
   - **Mold**: Linker thay thế cho LLVM lld với tốc độ vượt trội.
   - **Neomacs**: Dự án đầy tham vọng tái cấu trúc Emacs bằng Rust với engine hiển thị trên GPU.
 
-- **Tối ưu hóa & Phân tích Codebase cho AI:**
+- **Tối ưu hóa & Phân tích [[Radar — Mistral ra mắt AI Agent -Vibe- tối ưu cho mã nguồn quy mô lớn|Codebase]] cho AI:**
   - **codebase-memory-mcp**: Giải quyết bài toán "hiểu" [[Radar — Mistral ra mắt AI Agent -Vibe- tối ưu cho mã nguồn quy mô lớn|codebase]] lớn bằng cách sử dụng đồ thị tri thức (knowledge graph) dựa trên Tree-sitter, giúp agent truy vấn thông tin trong vài mili giây với lượng token tối thiểu.
   - **Repowise**: Lập chỉ mục code, lịch sử git và các quyết định kiến trúc để AI hiểu codebase mà không cần gọi API liên tục.
 

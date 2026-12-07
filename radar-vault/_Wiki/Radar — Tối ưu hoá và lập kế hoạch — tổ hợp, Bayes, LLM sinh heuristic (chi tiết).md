@@ -25,7 +25,7 @@ updated: 2026-12-04
 - I-PRP: tinh chỉnh sau ủ cho [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu tổ hợp]], khai thác cả quần thể lời giải của annealer song song thay vì chỉ tinh chỉnh lời giải tốt nhất. [[2026-11-27_radar_Dont_Waste_the_Population_Post|nguồn]]
 - Scone: [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu tổ hợp]] bằng mạng nơ-ron nhận biết đối xứng cho bài toán tô màu đồ thị (NP-khó). [[2026-11-21_radar_Scone_Symmetry-aware_Neural_Co|nguồn]]
 - Học với lớp MCMC tìm kiếm cục bộ — tích hợp lớp [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu tổ hợp]] vào mạng nơ-ron có bảo đảm lý thuyết kể cả khi solver không chính xác. [[2026-11-21_radar_Learning_with_Local_Search_MCM|nguồn]]
-- HapBO: tối ưu Bayes khai thác prior chuyên gia diễn đạt bằng ngôn ngữ tự nhiên (trực giác, tài liệu) thay vì phân phối toán học. [[2026-11-21_radar_HapBO_Harnessed_alpha-pi_Bayes|nguồn]]
+- HapBO: [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu Bayes]] khai thác prior chuyên gia diễn đạt bằng ngôn ngữ tự nhiên (trực giác, tài liệu) thay vì phân phối toán học. [[2026-11-21_radar_HapBO_Harnessed_alpha-pi_Bayes|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 6 bài arXiv (3/12) về tối ưu tổ hợp, tối ưu Bayes và cân bằng.

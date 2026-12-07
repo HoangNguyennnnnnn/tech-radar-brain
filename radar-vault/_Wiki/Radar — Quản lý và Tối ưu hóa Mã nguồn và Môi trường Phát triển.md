@@ -36,7 +36,7 @@ updated: '2026-09-06'
 - **DeepSWE (27)**: [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|Benchmark]] đo lường [[Radar — Kinh tế học và Kỹ thuật Sinh Mã nguồn với AI Agent|coding agents]] trên các tác vụ kỹ thuật phần mềm dài hạn.
 - **portless (37)**, **agent-browser (39)**: Công cụ hỗ trợ phát triển local và tự động hóa trình duyệt cho agents.
 - **pnpm (45)**: Trình quản lý gói nhanh và hiệu quả dung lượng đĩa.
-- **[[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent|ArcBox]] (51)**: Runtime container và VM nhanh cho macOS, hỗ trợ AI agents.
+- **[[Radar — Hạ tầng, Bảo mật và Quản lý AI Agent|ArcBox]] (51)**: Runtime container và VM nhanh cho [[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính|macOS]], hỗ trợ AI agents.
 - **SIE (56)**: Máy chủ inference cho các mô hình AI.
 - **XianyuAutoAgent (59)**: Robot dịch vụ khách hàng AI cho nền tảng Xianyu.
 

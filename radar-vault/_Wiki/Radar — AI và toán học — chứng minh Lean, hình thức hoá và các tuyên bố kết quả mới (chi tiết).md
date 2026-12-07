@@ -26,7 +26,7 @@ Nhiều kết quả toán học gắn với AI được công bố cùng lúc, k
 - Kho artifact nghiên cứu của Anthropic (không bảo trì) công bố bản ngắn hơn nhiều của chứng minh Lean 4 cho Giả thuyết Riemann và GRH với hàm L Dirichlet — dựa trên Mathlib, chỉ dùng 3 tiên đề chuẩn, theo chứng minh của Levent Alpöge làm cùng Claude. [[2026-11-26_radar_Much_shorter_version_of_GRH_Le|nguồn]]
 - Bài (PDF trên GitHub) tuyên bố giả thuyết Hirsch dạng đa thức là sai. [[2026-11-26_radar_The_polynomial_Hirsch_conjectu|nguồn]]
 - Bài (PDF trên GitHub) tuyên bố độ phức tạp nhân ma trận là Θ(n^2.25). [[2026-11-25_radar_Matrix_Multiplication_is_Θn225|nguồn]]
-- Bản đồ tiến độ hình thức hoá bằng Lean một bản thảo toán học của Alessandro Masullo, đăng dưới dạng artifact Claude (168 điểm HN). [[2026-11-23_radar_Progress_map_for_the_Lean_form|nguồn]]
+- Bản đồ tiến độ [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới|hình thức hoá]] bằng Lean một bản thảo toán học của Alessandro Masullo, đăng dưới dạng artifact Claude (168 điểm HN). [[2026-11-23_radar_Progress_map_for_the_Lean_form|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) về kiểm tra bản hình thức hoá toán.

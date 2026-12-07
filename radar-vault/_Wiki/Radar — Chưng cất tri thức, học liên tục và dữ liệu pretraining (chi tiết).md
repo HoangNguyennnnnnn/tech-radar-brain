@@ -29,7 +29,7 @@ updated: 2026-12-04
 - InflEns: phân bổ dữ liệu theo lý thuyết trò chơi để chuyên môn hoá expert, và dùng chính phân bổ đó để định tuyến lúc suy luận. [[2026-11-21_radar_Game-Theoretic_Data_Allocation|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
-5 bài arXiv (3/12) về chưng cất, quên và học liên tục.
+5 bài arXiv (3/12) về chưng cất, [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|quên]] và học liên tục.
 
 - Chưng cất mạch suy luận bên trong của mô hình thầy sang mô hình trò, thay vì chỉ khớp phân phối đầu ra [[2026-12-03_radar_Distilling_Model-Inherent_Reas|nguồn]]
 - ECR-LoRA: học tăng dần lớp không cần lưu dữ liệu cũ cho ViT, dùng một LoRA lõi tiến hoá và các LoRA bổ sung [[2026-12-03_radar_ECR-LoRA_Evolving_Core_LoRA_an|nguồn]]

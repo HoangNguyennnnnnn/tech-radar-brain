@@ -20,7 +20,7 @@ updated: 2026-12-04
 
 - Học [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] thưa-sang-thưa (mở rộng SAE) cho phân tích và điều khiển mô hình xuyên lớp. [[2026-11-27_radar_Sparse-to-Sparse_Feature_Learn|nguồn]]
 - Mức 'chen chúc láng giềng' dự đoán [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] nào của [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|sparse autoencoder]] là ổn định thật hay chỉ là sản phẩm của khởi tạo. [[2026-11-27_radar_Neighbor_Crowding_Predicts_Fea|nguồn]]
-- MonoQPM: tách đặc trưng thành khái niệm để mô hình tự diễn giải được mà vẫn dự đoán tốt. [[2026-11-27_radar_MonoQPM_Splitting_Features_int|nguồn]]
+- MonoQPM: tách [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] thành khái niệm để mô hình tự diễn giải được mà vẫn dự đoán tốt. [[2026-11-27_radar_MonoQPM_Splitting_Features_int|nguồn]]
 - WaXup: trung bình trọng số các expert làm tăng cường dữ liệu để huấn luyện năng lực tự quan sát (introspection) bền vững. [[2026-11-24_radar_WaXup_Weight_Averaging_of_Expe|nguồn]]
 - 'Khác cấu trúc, bền chức năng': vùng tham số gắn với một năng lực có còn là đích can thiệp hiệu quả sau khi tối ưu mô hình (lượng tử, tỉa…) không. [[2026-11-24_radar_Structurally_Different_Functio|nguồn]]
 - Hình học thần kinh làm tín hiệu học: [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]] Llama-3.1-8B chỉ dựa trên cấu trúc hình học của biểu diễn, không cần giám sát đầu ra. [[2026-11-24_radar_Neural_Geometry_as_a_Learning_|nguồn]]

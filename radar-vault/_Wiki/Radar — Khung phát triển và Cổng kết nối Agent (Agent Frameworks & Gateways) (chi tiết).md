@@ -25,7 +25,7 @@ updated: 2026-08-28
   - `Link CLI` (Stripe): Cho phép [[AI Agent]] nhận thông tin thanh toán một lần an toàn từ ví Link để thực hiện mua sắm thay cho người dùng mà không làm lộ thông tin thẻ thực tế. Công cụ hỗ trợ xuất thẻ ảo (PAN) cho các biểu mẫu thanh toán web tiêu chuẩn hoặc Shared Payment Token (SPT) cho các giao thức thanh toán máy (MPP), đồng thời có thể chạy như một MCP server cục bộ.
   - `traycer`: Ứng dụng điều phối AI nâng cao, cho phép chạy song song nhiều agent từ các nhà cung cấp khác nhau, chia sẻ ngữ cảnh và thiết lập các vòng lặp giao tiếp trực tiếp giữa các agent để phản biện kiến trúc hoặc duyệt mã nguồn.
   - `open-webui`: Nền tảng AI tự lưu trữ (self-hosted) thân thiện với người dùng, hỗ trợ kết nối linh hoạt các mô hình cục bộ qua Ollama hoặc các API tương thích OpenAI, tích hợp sẵn công cụ RAG và phân quyền người dùng chi tiết (RBAC).
-  - `aisuite` & `OpenWorker` (Andrew Ng): Thư viện Python hợp nhất giao diện gọi API của nhiều nhà cung cấp AI và ứng dụng đồng nghiệp AI desktop [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)|OpenWorker]] thực hiện các tác vụ văn phòng tự động (đọc tệp, kết nối Slack/email, tạo tài liệu).
+  - `aisuite` & `OpenWorker` ([[Radar — Sự phát triển của các mô hình AI chạy cục bộ|Andrew Ng]]): Thư viện Python hợp nhất giao diện gọi API của nhiều nhà cung cấp AI và ứng dụng đồng nghiệp AI desktop [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)|OpenWorker]] thực hiện các tác vụ văn phòng tự động (đọc tệp, kết nối Slack/email, tạo tài liệu).
 
 ---
 

@@ -1,4 +1,4 @@
-# Nightly Dreaming — 2026-12-06
+# Nightly Dreaming — 2026-12-07
 
 ```
 🌙 Nightly Dreaming — báo cáo trầm tư (0 LLM)
@@ -40,7 +40,7 @@ Trang thiếu nguồn (coverage thấp) — 19:
     - Wiki Compiler Implementations (Insight)
 ```
 ✓ 4 note hợp lệ.
-Lint wiki: 610 trang
+Lint wiki: 616 trang
   ⚠️ Mâu thuẫn chưa giải quyết: 0
   Orphan (không inbound link): 0
   Broken link [[...]]: 0
@@ -61,8 +61,10 @@ Lint wiki: 610 trang
     - BatchWiCER and Academic References (updated 2026-07-24)
     - Bitcoin Whitepaper (updated 2026-07-24)
   Thiếu frontmatter type/updated: 0
-  Thiếu cross-ref (nhắc tên, chưa link): 6
+  Thiếu cross-ref (nhắc tên, chưa link): 8
     - AI Hermes (Nous Research) nhắc 'Modular RAG' → nên [[Modular RAG]]
+    - Bản đồ — Khái niệm tự xây từ radar nhắc 'KV Cache' → nên [[KV Cache]]
+    - Distributed αβ-CROWN nhắc 'Claude Code' → nên [[Claude Code]]
     - GPTQ nhắc 'NVIDIA' → nên [[NVIDIA]]
     - KV Cache nhắc 'NVIDIA' → nên [[NVIDIA]]
     - SV-WAM nhắc 'NVIDIA' → nên [[NVIDIA]]
@@ -86,7 +88,7 @@ https://huggingface.co/datasets/teknium/OpenHermes-2.5
   Trang BIẾN MẤT ngoài tool (log có tạo, không có merge/rename/archive → link 
 gãy): 0
   Trang nhiều SỐ ĐO mà KHÔNG có nguồn (không kiểm được — gắn nguồn hoặc khai 
-'nội bộ'): 141
+'nội bộ'): 143
     - 4-Signal Relevance Model (5 số: 3.0 · 4.0 · 1.5 · 1.0 · 0.15…)
     - A-MEM (Agentic Memory) — Bảng số liệu (nguồn) (805 số: 25.02 · 19.75 · 
 18.41 · 14.77 · 12.04…)
@@ -107,7 +109,7 @@ gãy): 0
     - Bandit Learning and Sub-Query Decomposition for Retrieval (19 số: 35 · 15 
 · 17 · 30 · 0.77…)
     - Blockchain (5 số: 20 · 13.5 · 1 · 8 · 600…)
-    - Bộ nhớ ưu tiên episode thô (gated consolidation) (7 số: 86 · 66 · 43.2 · 
+    - Bộ nhớ ưu tiên episode thô (gated consolidation) (9 số: 86 · 66 · 43.2 · 
 50.0 · 64.0…)
   Trang CÙNG KHÁI NIỆM (tên lõi trùng + chung nguồn → sb wiki merge): 0
   Trang MỎNG (< 40 từ văn xuôi — bổ sung từ nguồn hoặc gộp vào trang anh em): 63
@@ -131,7 +133,7 @@ từ)
 Error Book: 1 lỗi mở / 1 tổng (+1 mới) · 1 luật đang inject.
 # Error Book — sổ lỗi tự-tiến-hoá (LLM-Wiki SOTA)
 
-> `sb wiki errorbook` · 2026-12-06 · 1 lỗi mở / 1 tổng · 0 LLM.
+> `sb wiki errorbook` · 2026-12-07 · 1 lỗi mở / 1 tổng · 0 LLM.
 
 ## Lỗi mở theo loại (taxonomy 7 loại)
 | Loại | Số | Ví dụ |
@@ -162,9 +164,9 @@ thông số kỹ thuật, công thức toán học và danh sách liệt kê có
 tính kèm theo điều kiện đo lường hoặc cơ chế vận hành chi tiết được |
 
 File lạ ở _Wiki/: 0 · thiếu source_count: 0 · aliases gộp thêm: 2 · thân cần 
-dọn: 0 · stub radar đồng bộ: 0 · danh mục khái niệm: dựng lại · thiếu summary: 0
-(bỏ 0 trang nhạy cảm) · chưa rà alias: 0
-  Orca (ADE) ← aliases Orca ADE, stablyai/orca
+dọn: 0 · stub radar đồng bộ: 0 · danh mục khái niệm: ổn · thiếu summary: 0 (bỏ 0
+trang nhạy cảm) · chưa rà alias: 0
   Orca (LLM Serving Engine) ← aliases Orca Serving Engine, Orca LLM Serving 
-Engine, Orca
+Engine
+  Orca (ADE) ← aliases Orca ADE, stablyai/orca, Orca
 ✓ Sửa 2 trang · gỡ 0 file lạ · reindex.

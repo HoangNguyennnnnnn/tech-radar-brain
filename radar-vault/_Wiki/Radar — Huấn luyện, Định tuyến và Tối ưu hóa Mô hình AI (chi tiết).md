@@ -16,7 +16,7 @@ updated: '2026-09-25'
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI|Unsloth]] Desktop**: Ứng dụng bản địa dành cho Windows, macOS và Linux hỗ trợ chạy và huấn luyện các mô hình LLM, khuếch tán (diffusion), âm thanh và đa phương thức (như Qwen3.8, Kimi K3, Gemma 4, FLUX). Tích hợp sẵn khả năng gọi công cụ (tool calling) và tương thích với các MCP client.
+- **[[Radar — Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI|Unsloth]] Desktop**: Ứng dụng bản địa dành cho Windows, [[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính|macOS]] và Linux hỗ trợ chạy và huấn luyện các mô hình LLM, khuếch tán (diffusion), âm thanh và đa phương thức (như Qwen3.8, Kimi K3, Gemma 4, FLUX). Tích hợp sẵn khả năng gọi công cụ (tool calling) và tương thích với các MCP client.
 - **Fizgig 5.0**: Đột phá trong việc huấn luyện mô hình lớn trên phần cứng cá nhân. Công cụ này hỗ trợ cập nhật toàn bộ tham số (full-rank updates) cho MiniMax H3 và Krea 2 mà không cần adapter hay gặp nghẽn cổ chai về rank, chuyển đổi trực tiếp checkpoint thành file LoRA thông thường.
 - **Open Interpreter & Kimi K3**: Phiên bản fork tối ưu hóa hiệu năng của OpenAI Codex, tập trung vào việc giả lập các [[Radar — Harness và công cụ quanh coding agent (Show HN, Hugging Face)|agent harness]] để tận dụng tối đa sức mạnh của các mô hình chi phí thấp. Dự án đã viết lại [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]] khuyến nghị cho Kimi K3 bằng Rust.
 - **Weave Router**: Một proxy trung gian siêu nhanh (<50ms) tương thích với API của Anthropic, OpenAI và Gemini. Sử dụng bộ nhúng (embedder) nhỏ gọn trên máy để chấm điểm và định tuyến từng hành động (per-action) đến mô hình phù hợp nhất, giúp tiết kiệm đáng kể chi phí.

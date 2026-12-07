@@ -6290,3 +6290,47 @@ orphan=0 broken=0 stale=0
 ## [2026-12-06] lint | 2282 trang
 
 ## [2026-12-06] query | DSG Decoupled Search Grounding DoorDash
+
+## [2026-12-07] radar | 18 note
+→ mode=llm · 2 cập nhật · 4 archived · hàng đợi: 59 tin (58 vào chủ đề, 1 bỏ sót) · còn chờ 0
+
+## [2026-12-07] evolve | Radar — Trung Quốc áp đặt kiểm soát xuất khẩu công nghệ robot
+→ nối Radar — Sự thoái vốn và tái cấu trúc thương mại trong ngành robot, Radar — Robot nhân hình và làn sóng đổ vốn từ thị trường tài chính
+
+## [2026-12-07] evolve | Radar — Claude Code tự động tiêu tốn token của người dùng
+→ nối Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude) (chi tiết), Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude)
+
+## [2026-12-07] evolve | Radar — Ứng dụng robot nhân dạng Digit trong quốc phòng và sản xuất
+→ nối Radar — Robot thông minh và Công nghệ xe tự hành, Radar — Robot nhân hình và làn sóng đổ vốn từ thị trường tài chính, Radar — Robot thông minh và Công nghệ xe tự hành (chi tiết)
+
+## [2026-12-07] evolve | Radar — Sự thoái vốn và tái cấu trúc thương mại trong ngành robot
+→ nối Radar — Robot nhân hình và làn sóng đổ vốn từ thị trường tài chính, Radar — Robot nhân hình và làn sóng đổ vốn từ thị trường tài chính (chi tiết), Radar — Xe tự hành & Robot học (Autonomous Vehicles & Robotics)
+
+## [2026-12-07] evolve | Radar — Phần cứng và hạ tầng điện toán cho Physical AI
+→ nối Radar — Hệ sinh thái Phần cứng & Tính toán hiệu năng cao của NVIDIA, Radar — Phần cứng & Kiến trúc hạ tầng tối ưu cho AI Agent, Radar — Nền tảng kiểm thử an toàn và mô phỏng cho Physical AI
+
+## [2026-12-07] evolve | Radar — Ứng dụng robot và AI trong y tế và cứu hộ
+→ nối Radar — Robot mô phỏng sinh học và tự động hóa dân dụng
+
+## [2026-12-07] evolve | Radar — Robot mô phỏng sinh học và tự động hóa dân dụng
+→ nối Radar — Ứng dụng robot nhân dạng Digit trong quốc phòng và sản xuất, Radar — Cảm biến và phương pháp nhận thức cho robot di động và humanoid
+
+## [2026-12-07] evolve | Radar — Mô hình và công cụ tạo-chỉnh sửa video bằng AI
+→ nối Radar — Công nghệ Tạo Video và Đa phương tiện bằng AI
+
+## [2026-12-07] evolve | Radar — Sự phát triển của các mô hình AI chạy cục bộ
+→ nối Radar — Tối ưu hóa và Hiệu suất LLM cục bộ, Radar — Hạ tầng phần cứng và Chạy AI cục bộ, Radar — Tối ưu hóa LLM & Xử lý âm thanh trên Apple Silicon
+
+## [2026-12-07] evolve | Radar — AI Agent Chuyên biệt cho Thiết kế, Game, Bán hàng & Tự động hóa Dịch vụ
+→ nối Radar — AI và Tương tác Người dùng-Giao diện, Radar — Giao diện người dùng thế hệ mới cho AI
+
+## [2026-12-07] evolve | Radar — Nghiên cứu lý thuyết tối ưu hóa và kiến trúc mạng thần kinh
+→ nối Radar — Nghiên cứu Tối ưu hóa Kiến trúc Transformer & Học máy (Transformer Optimization, Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L, Radar — Nghiên cứu Lý thuyết Mô hình AI và Khoa học Hành vi
+
+## [2026-12-07] evolve | Radar — Nghiên cứu AI ứng dụng trong xử lý video, ngôn ngữ và bộ nhớ
+→ nối Radar — Nghiên cứu học thuật & Thuật toán AI tiên tiến, Radar — Nghiên cứu Thị giác máy tính, Xử lý Video & Mô hình Thế giới (Computer Vision, V
+
+## [2026-12-07] link | 196 link / 172 trang
+→ cascade T0/T1 · 1569 gray
+
+## [2026-12-07] repair | 1 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - A2UI
 - Hello-Agents
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-06'
+updated: '2026-12-07'
 ---
 
 # AI và Tương tác Người dùng/Giao diện
@@ -32,6 +32,7 @@ updated: '2026-09-06'
 - [[2026-09-04_radar_datawhalechinahello-agents|datawhalechina/hello-agents]] · [link](https://github.com/datawhalechina/hello-agents)
 
 ## Liên quan
+- [[Radar — AI Agent Chuyên biệt cho Thiết kế, Game, Bán hàng & Tự động hóa Dịch vụ]]
 - [[Radar — AI Agent & Hệ sinh thái công cụ hỗ trợ (chi tiết)]]
 - [[Radar — Hệ điều hành và Khung điều phối AI Agent (chi tiết)]]
 - [[Radar — Giao diện điều khiển & Nền tảng quản lý AI Agent (chi tiết)]]

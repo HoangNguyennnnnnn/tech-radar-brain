@@ -32,7 +32,7 @@ updated: 2026-12-04
 **🔄 Bổ sung 2026-12-04:**
 7 bài arXiv (3/12) về hiểu video và chuyển động của mô hình đa phương thức.
 
-- MEANDER: kiểm tra VLM có hiểu quỹ đạo chuyển động 3D qua nhiều góc nhìn hay chỉ dựa vào dấu hiệu 2D và ngoại hình, rồi đề xuất cách thu hẹp khoảng cách [[2026-12-03_radar_MEANDER_Diagnosing_and_Bridgin|nguồn]]
+- [[Radar — VLM cho video và suy luận không gian|MEANDER]]: kiểm tra VLM có hiểu quỹ đạo chuyển động 3D qua nhiều góc nhìn hay chỉ dựa vào dấu hiệu 2D và ngoại hình, rồi đề xuất cách thu hẹp khoảng cách [[2026-12-03_radar_MEANDER_Diagnosing_and_Bridgin|nguồn]]
 - Thêm nhiệm vụ dự đoán nội dung hình ảnh chưa thấy làm tín hiệu giám sát bổ sung cho video LLM, vốn chỉ được dạy bằng ngôn ngữ [[2026-12-03_radar_Prediction_Can_Benefit_Underst|nguồn]]
 - QUOTE: [[Radar — Nghiên cứu AI- Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving &|nén token]] video theo truy vấn bằng vận chuyển tối ưu không cân bằng, không cần tham số, cho bài toán định vị thời điểm trong video [[2026-12-03_radar_QUOTE_Query-Anchored_Unbalance|nguồn]]
 - Bộ nhớ cân bằng cho MLLM xem video phát trực tiếp siêu dài, tránh lệch về khung hình gần đây làm mờ nội dung cũ [[2026-12-03_radar_Remembering_What_Matters_Balan|nguồn]]

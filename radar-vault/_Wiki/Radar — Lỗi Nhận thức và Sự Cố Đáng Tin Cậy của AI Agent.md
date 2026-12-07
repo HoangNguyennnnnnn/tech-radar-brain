@@ -28,7 +28,7 @@ updated: '2026-12-05'
 
 ## Điểm chính
 
-- Nghiên cứu chỉ ra các LLM agent cỡ nhỏ mắc phải khoảng cách Tri thức - Hành động (Knowledge-Action Gap) khi làm việc với [[Radar — Kiến trúc bộ nhớ AI Agent dựa trên truy vấn nhật ký sự kiện|SQL]] và bảng dữ liệu.
+- Nghiên cứu chỉ ra các [[Radar — Kiến trúc Bộ nhớ và Quản lý Ngữ cảnh cho AI Agent|LLM agent]] cỡ nhỏ mắc phải khoảng cách Tri thức - Hành động (Knowledge-Action Gap) khi làm việc với [[Radar — Kiến trúc bộ nhớ AI Agent dựa trên truy vấn nhật ký sự kiện|SQL]] và bảng dữ liệu.
 - Một nghiên cứu tình huống cho thấy Verifier lỗi làm biến đổi tỷ lệ dữ liệu đi bộ trong khảo sát giao thông từ 70% xuống dưới 10% trên 10.090 hồ sơ.
 - Đánh giá trên Gemini 3.6 Flash trong pháp y kỹ thuật số ghi nhận 21 sự cố trôi dạt nhận thức và 26 tuyên bố không có căn cứ dù recall bằng chứng đạt 100%.
 

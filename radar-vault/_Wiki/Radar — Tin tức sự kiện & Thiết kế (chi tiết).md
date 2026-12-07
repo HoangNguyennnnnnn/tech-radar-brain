@@ -21,7 +21,7 @@ Dưới đây là bản cập nhật tích hợp đầy đủ thông tin cũ và
 # KẾT QUẢ (bản đã tích hợp = giữ hết cũ + thêm mới)
 
 - **Startup Battlefield Australia**: 
-  - TechCrunch công bố đưa cuộc thi Startup Battlefield trở lại Australia vào ngày 19/8/2026, hợp tác cùng Stripe. 
+  - [[Radar — Sự kiện Công nghệ TechCrunch Disrupt 2026|TechCrunch]] công bố đưa cuộc thi Startup Battlefield trở lại Australia vào ngày 19/8/2026, hợp tác cùng Stripe. 
   - **Đối tượng & Cơ hội**: Chương trình mở ra cơ hội cho các nhà sáng lập công nghệ tại Úc và New Zealand đang ở giai đoạn từ Pre-seed đến Series A, sở hữu công nghệ đổi mới sáng tạo giải quyết các vấn đề ý nghĩa và đã nhận được những phản hồi tích cực ban đầu từ thị trường.
   - **Đăng ký**: Hạn chót nộp hồ sơ đăng ký chặng cuối là ngày 6/7 (quyết định không gia hạn).
   - **Lộ trình & Quyền lợi**: 

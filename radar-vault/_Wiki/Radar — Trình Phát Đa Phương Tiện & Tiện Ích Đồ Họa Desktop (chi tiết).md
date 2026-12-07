@@ -16,7 +16,7 @@ updated: 2026-10-17
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Trình Phát Đa Phương Tiện & Tiện Ích Đồ Họa Desktop|HeliosGen]] (Bài 4):** Ứng dụng desktop (Tauri/macOS) thiết kế đường ống sinh ảnh/video AI dạng đồ họa không giới hạn canvas. Toàn bộ workflow, thư mục, tệp lưu trữ cục bộ, chỉ yêu cầu nhập API key (như kie.ai).
+- **[[Radar — Trình Phát Đa Phương Tiện & Tiện Ích Đồ Họa Desktop|HeliosGen]] (Bài 4):** Ứng dụng desktop (Tauri/[[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính|macOS]]) thiết kế đường ống sinh ảnh/video AI dạng đồ họa không giới hạn canvas. Toàn bộ workflow, thư mục, tệp lưu trữ cục bộ, chỉ yêu cầu nhập API key (như kie.ai).
 - **LibreTV (Bài 8):** Nền tảng tìm kiếm và xem video trực tuyến xây dựng trên Next.js 15, Tailwind CSS, ArtPlayer và hls.js. Hỗ trợ gộp kết quả từ nhiều nguồn,解析 danh sách IPTV (M3U/EPG), lọc quảng cáo và đồng bộ tiến độ xem qua IndexedDB.
 - **PlxNative (Bài 24):** Trình phát Plex không chính thức cho TV LG webOS. Thay thế app web gốc chậm chạp bằng mã Rust native vẽ trực tiếp qua GPU ở 60 fps, phát video qua bộ giải mã phần cứng của TV, hỗ trợ 4K HEVC và Dolby Vision.
 - **VERT (Bài 34):** Công cụ chuyển đổi tệp miễn phí chạy hoàn toàn trên thiết bị người dùng qua WebAssembly (Svelte/TypeScript). Hỗ trợ hơn 250 định dạng ảnh, âm thanh, tài liệu và video mà không giới hạn dung lượng.

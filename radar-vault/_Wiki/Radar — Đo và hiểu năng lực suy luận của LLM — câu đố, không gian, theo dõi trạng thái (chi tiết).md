@@ -35,7 +35,7 @@ updated: 2026-12-04
 **🔄 Bổ sung 2026-12-04:**
 2 bài arXiv (3/12) về những chỗ hỏng khó thấy trong suy luận và tính toán của LLM.
 
-- Thu nhỏ bộ [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|từ vựng đầu ra]] làm chuỗi suy luận (CoT) hỏng trong khi trả lời trực tiếp vẫn ổn; phép thử cắt từ vựng hiện chỉ đo trả lời trực tiếp [[2026-12-03_radar_Chain-of-Thought_Breaks_at_Sma|nguồn]]
+- Thu nhỏ bộ [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|từ vựng đầu ra]] làm [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|chuỗi suy luận]] (CoT) hỏng trong khi trả lời trực tiếp vẫn ổn; phép thử cắt từ vựng hiện chỉ đo trả lời trực tiếp [[2026-12-03_radar_Chain-of-Thought_Breaks_at_Sma|nguồn]]
 - Thử 180 phép tính với 3 mô hình (4.860 câu trả lời): 32,4–43,9% câu trả lời ghi thừa chữ số so với độ chính xác của số liệu đầu vào dù 1.619/1.620 đáp số đúng; nhắc quy tắc chữ số có nghĩa giảm lỗi ít nhất 32,2 điểm % [[2026-12-03_radar_Too_Many_Digits_A_Test_of_Fals|nguồn]]
 
 ## Nguồn (15)

@@ -29,7 +29,7 @@ updated: 2026-12-04
 - GLIDE: dự báo quy nạp có nhận biết sự kiện trên đồ thị [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|logistics]] thay đổi liên tục, cho ghép đơn giao đồ ăn theo yêu cầu. [[2026-11-21_radar_GLIDE_Scalable_and_Event-Aware|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
-1 bài arXiv (3/12) về LLM nhỏ cho tuyển dụng.
+1 bài arXiv (3/12) về LLM nhỏ cho [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|tuyển dụng]].
 
 - Hậu huấn luyện đa nhiệm mô hình ngôn ngữ nhỏ cho ghép việc–người trên nền tảng tuyển dụng, từ SFT khởi động tới RL, vì LLM lớn tốn kém và chậm [[2026-12-03_radar_Multi-Task_Post-Training_of_Sm|nguồn]]
 

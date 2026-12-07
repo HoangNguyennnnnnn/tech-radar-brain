@@ -21,7 +21,7 @@ Năm tin cho thấy LLM bắt đầu làm được việc ở tầng [[Radar —
 - Simon Willison: LLM tiên phong ra nửa cuối 2026 vẽ minh hoạ bằng code hữu ích hơn ảnh từ các mô hình sinh ảnh chuyên dụng. [[2026-12-02_radar_Code-driven_AI_illustrations_a|nguồn]]
 - Port [[Radar — Năng lực mới của LLM — mã máy, code golf, FPGA, minh hoạ bằng code|firmware]] Rockbox lên máy MP3 'YP3' giá 9 USD không có tài liệu (AliExpress) nhờ LLM. [[2026-11-26_radar_Porting_Rockbox_to_an_undocume|nguồn]]
 - [[Radar — Năng lực mới của LLM — mã máy, code golf, FPGA, minh hoạ bằng code|GPT-6.2 Astra]] là mô hình đầu tiên phá các kỷ lục code golf của nhóm kỹ sư Google (thử thách từ 2015). [[2026-11-26_radar_GPT-62_Astra_is_the_first_mode|nguồn]]
-- Nghiên cứu 'Programming in the Machine Code Space': [[Radar — Năng lực mới của LLM — mã máy, code golf, FPGA, minh hoạ bằng code|GPT-6.1 Sol]] đọc và viết file thực thi từng byte chỉ từ hex dump, không cần disassembler, compiler hay công cụ — dấu hiệu sớm LLM lập trình thẳng bằng mã máy. [[2026-11-22_radar_LLMs_can_read_and_write_execut|nguồn]]
+- Nghiên cứu 'Programming in the Machine Code Space': [[Radar — Năng lực mới của LLM — mã máy, code golf, FPGA, minh hoạ bằng code|GPT-6.1 Sol]] đọc và viết file thực thi từng byte chỉ từ hex dump, không cần disassembler, compiler hay công cụ — dấu hiệu sớm LLM lập trình thẳng bằng [[Radar — Năng lực mới của LLM — mã máy, code golf, FPGA, minh hoạ bằng code|mã máy]]. [[2026-11-22_radar_LLMs_can_read_and_write_execut|nguồn]]
 - Ankit Gupta dùng coding agent 'vibe-code' một FPGA chạy được LLM — agent mở đường vào lĩnh vực mới như ngôn ngữ mô tả phần cứng. [[2026-11-21_radar_Vibecoding_an_inference_chip|nguồn]]
 
 ## Nguồn (5)

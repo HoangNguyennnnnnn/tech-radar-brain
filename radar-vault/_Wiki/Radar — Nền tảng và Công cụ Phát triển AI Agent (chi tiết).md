@@ -82,7 +82,7 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **[[Radar — Bảo mật AI & Kiểm thử Xâm nhập Tự động (AI Security, Red-Teaming & Pentesting)|PentAGI]]** (48): Hệ thống [[AI Agent]] tự động cho kiểm thử thâm nhập.
 - **iFixAi**: Công cụ kiểm toán độc lập đánh giá vai trò agent dựa trên KPI doanh nghiệp, thực hiện 32 bài kiểm tra trong 120 giây.
 - **SkillOpt** (30): Trình tối ưu hóa không gian văn bản cho các "kỹ năng" LLM agent.
-- **awesome-claude-skills** (38): Danh sách 1000+ kỹ năng/plugin cho Claude qua Composio.
+- **awesome-claude-[[Radar — Tùy chỉnh và Mở rộng Khả năng AI|skills]]** (38): Danh sách 1000+ kỹ năng/plugin cho Claude qua Composio.
 - **[[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent|text-to-cad]]** (37): Thư viện kỹ năng chuyên biệt cho thiết kế [[Radar — Công cụ Phát triển & Nền tảng Hệ thống|CAD]], robot và phần cứng.
 - **[[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]]** (6) và **Agent Skills** (35, 37): Định dạng mở và bộ kỹ năng chuyên biệt giúp nâng cao và mở rộng khả năng của các framework lập trình và [[AI Agent]].
 - **[[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent|Expo Skills]]** (8) và **[[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent|Higgsfield AI]] Skills** (11): Các bộ kỹ năng theo định dạng mở mở rộng năng lực xử lý cho agent.

@@ -17,7 +17,7 @@ updated: 2026-07-16
 ## Tổng hợp đầy đủ
 
 - **Đột phá từ [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]]**:
-  - *DeepStream 9.1 Skills*: Giải quyết hạn chế của hệ thống giám sát 2D bằng cách cung cấp khả năng theo dõi đối tượng 3D liên tục khi di chuyển giữa các góc nhìn của nhiều camera khác nhau mà không cần cấu hình thủ công phức tạp.
+  - *DeepStream 9.1 [[Radar — Tùy chỉnh và Mở rộng Khả năng AI|Skills]]*: Giải quyết hạn chế của hệ thống giám sát 2D bằng cách cung cấp khả năng theo dõi đối tượng 3D liên tục khi di chuyển giữa các góc nhìn của nhiều camera khác nhau mà không cần cấu hình thủ công phức tạp.
   - *CUDA 13.3*: Bổ sung tập lệnh PTX cho phép thực hiện phép nhân không nhớ (carryless multiplication) trực tiếp trên GPU, một tính năng vốn chỉ có trên CPU x86 suốt 15 năm qua, giúp tăng tốc đáng kể các thuật toán mã hóa xác thực, mã sửa lỗi và chứng minh tri thức không (zero-knowledge proofs).
   - *OpenUSD*: Cung cấp khung làm việc mở rộng giúp các nhà phát triển xây dựng nhanh các runtime USD nhẹ hơn cho AI vật lý, tích hợp dữ liệu CAD và mô phỏng.
 - **Firefox chạy trong WebAssembly**: Một dự án thử nghiệm độc đáo đã biên dịch thành công toàn bộ trình duyệt Firefox (bao gồm công cụ Gecko, các thành phần giao diện và công cụ JS Spidermonkey) sang WebAssembly để chạy trực tiếp trên một thẻ `<canvas>` của trình duyệt khác. Dự án sử dụng giao thức WISP để truyền dữ liệu TCP qua websockets và tiêu tốn hơn 25.000 USD chi phí token (Opus/Fable) cho việc nghiên cứu JIT và gỡ lỗi.

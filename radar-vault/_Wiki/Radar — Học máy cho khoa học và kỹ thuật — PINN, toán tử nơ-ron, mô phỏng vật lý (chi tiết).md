@@ -28,7 +28,7 @@ updated: 2026-12-04
 - Ngoại suy theo thời gian sự truyền sóng địa chấn đàn hồi trong môi trường phân lớp bằng toán tử nơ-ron. [[2026-11-21_radar_Temporal_Extrapolation_of_Elas|nguồn]]
 - Tìm biên Pareto: truy xuất đa mục tiêu cho dữ liệu khoa học dị phương thức trong vũ trụ học (các khảo sát phủ vùng trời và bước sóng khác nhau). [[2026-11-21_radar_Searching_the_Pareto_Front_Mul|nguồn]]
 - Lập trình khoa học bằng LLM — bằng chứng từ phân tích phần tử hữu hạn: mở rộng FEM-Bench lên 17 tác vụ phi tuyến, phụ thuộc lịch sử, nơi tính đúng số học là then chốt. [[2026-11-21_radar_Scientific_Coding_with_Large_L|nguồn]]
-- Điều kiện hoá theo trạng thái PDE cho bộ tối ưu học được của mạng nơ-ron có ràng buộc vật lý (PINN). [[2026-11-21_radar_PDE-State_Conditioning_for_Lea|nguồn]]
+- Điều kiện hoá theo trạng thái PDE cho bộ tối ưu học được của mạng nơ-ron có ràng buộc vật lý ([[Radar — Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý|PINN]]). [[2026-11-21_radar_PDE-State_Conditioning_for_Lea|nguồn]]
 - Học liên kết mô hình thay thế khí động học ô tô bằng bộ tối ưu phổ — CFD mất hàng giờ, dữ liệu thiết kế là tài sản độc quyền của từng hãng. [[2026-11-21_radar_Federated_Learning_of_Car_Aero|nguồn]]
 - DS3M: mô hình không gian trạng thái có cấu trúc sâu cho nhận dạng hệ động lực phi tuyến, chạy hiệu quả trên phần cứng hiện đại. [[2026-11-21_radar_DS3M_Deep_structured_state_spa|nguồn]]
 - Vượt rào rời rạc hoá khi học mô phỏng vật lý liên tục từ quan sát thưa và phân bố ngẫu nhiên. [[2026-11-21_radar_Breaking_the_Discretization_Ba|nguồn]]

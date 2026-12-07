@@ -34,7 +34,7 @@ Dưới đây là bản tổng hợp tin công nghệ đã được tích hợp 
 - **Mở rộng kỹ năng và quản lý bộ nhớ**:
   - **Humanizer-zh** là một kỹ năng (Skill) dành cho Claude Code giúp biên tập, loại bỏ các từ ngữ sáo rỗng hoặc lặp đi lặp lại do AI tạo ra trong văn bản tiếng Trung, đồng thời giữ nguyên tiếng nói và dữ liệu thực tế của tác giả.
   - **[[Radar — Bộ nhớ dài hạn & Đồ thị tri thức cho AI|claude-mem]]** giải quyết vấn đề mất ngữ cảnh giữa các phiên làm việc bằng cách tự động ghi lại các quan sát sử dụng công cụ của tác nhân, nén chúng bằng AI thành các bản tóm tắt ngữ nghĩa và đưa ngược lại vào các phiên làm việc tương lai.
-  - Thư viện **claude-skills** của alirezarezvani cung cấp hơn 380 kỹ năng và plugin sản xuất cho 13 [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)|công cụ lập trình AI]], bao gồm các mảng kỹ thuật, DevOps, bảo mật (PreToolUse hooks), nghiên cứu học thuật và vận hành doanh nghiệp.
+  - Thư viện **claude-[[Radar — Tùy chỉnh và Mở rộng Khả năng AI|skills]]** của alirezarezvani cung cấp hơn 380 kỹ năng và plugin sản xuất cho 13 [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)|công cụ lập trình AI]], bao gồm các mảng kỹ thuật, DevOps, bảo mật (PreToolUse hooks), nghiên cứu học thuật và vận hành doanh nghiệp.
   - Plugin **Spotify Portal AI** (hay **portal-ai-plugins**) mang các quy trình của Portal CLI vào Claude Code, Codex và Cursor, cho phép tác nhân AI tìm kiếm danh mục phần mềm, chạy chẩn đoán hệ thống và kích hoạt các hành động Portal an toàn.
 
 - **Kết nối và Truy vấn mã nguồn**:

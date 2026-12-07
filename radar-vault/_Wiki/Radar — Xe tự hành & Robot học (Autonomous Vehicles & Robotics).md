@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Xe tự hành
 - Robot học (Autonomous Vehicles
@@ -10,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-07-20'
+updated: '2026-12-07'
 ---
 
 # Xe tự hành & Robot học (Autonomous Vehicles & Robotics)
@@ -34,6 +34,7 @@ updated: '2026-07-20'
 - [[2026-06-30_radar_SceneBot_Contact-Prompted_Gene|SceneBot: Contact-Prompted General Humanoid Whole Body Tracking with Scene-Interaction]] · [link](https://arxiv.org/abs/2606.27581) · 📅 Mon, 29 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Sự thoái vốn và tái cấu trúc thương mại trong ngành robot]]
 - [[Radar — Xe tự hành và Công nghệ Giao thông thông minh]]
 - [[Radar — Robot thông minh và Công nghệ xe tự hành]]
 - [[Radar — Xe tự hành và Mô phỏng Giao thông thông minh]]

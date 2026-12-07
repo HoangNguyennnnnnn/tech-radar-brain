@@ -28,13 +28,13 @@ Tin và nghiên cứu về tăng tốc [[Radar — Đo và hiểu năng lực su
 - TrnRT (Show HN, RunAnywhere): engine [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|suy luận LLM]] mã nguồn mở cho AWS [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention|Trainium]], đang phục vụ GLM-5.3 flash FP8 trên trn2.48xlarge sau 3 tuần phát triển. [[2026-11-21_radar_Show_HN_TrnRT_An_open-source_L|nguồn]]
 - NVIDIA tối ưu attention NVFP4 trên RTX Blackwell bằng tái sử dụng thanh ghi — attention là nút cổ chai khi phục vụ world foundation model với chuỗi dài. [[2026-11-26_radar_How_to_Optimize_NVFP4_Attentio|nguồn]]
 - NVIDIA hướng dẫn dùng AI agent viết parser tool-calling bằng Rust cho mô hình mới (xử lý tool call bị cắt, tham số dở dang, markup riêng rò vào câu trả lời). [[2026-11-21_radar_Build_Tool-Calling_Parsers_in_|nguồn]]
-- NVIDIA đồng thiết kế [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention|sparse attention]] cho suy luận ngữ cảnh dài (hàng trăm nghìn token) — ở 128K token, attention dày có thể chiếm phần lớn thời gian prefill. [[2026-11-21_radar_Co-Designing_Sparse_Attention_|nguồn]]
+- NVIDIA [[Radar — Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot|đồng thiết kế]] [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention|sparse attention]] cho suy luận ngữ cảnh dài (hàng trăm nghìn token) — ở 128K token, attention dày có thể chiếm phần lớn thời gian prefill. [[2026-11-21_radar_Co-Designing_Sparse_Attention_|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 5 bài arXiv (3/12) về tăng tốc và giám sát khi [[LLM Serving|phục vụ LLM]].
 
 - Speculative decoding trên ngữ cảnh dài: tỉ lệ chấp nhận của mô hình nháp tụt chủ yếu vì khoảng cách tới thông tin cần dùng, không chỉ vì độ dài [[2026-12-03_radar_Far_Not_Just_Long_What_Limits_|nguồn]]
-- LinearSpec: mô hình nháp dùng luôn bộ nhớ của mô hình đích (VLM lai) cho speculative decoding ngữ cảnh dài, khỏi giữ KV cache riêng [[2026-12-03_radar_LinearSpec_Drafting_from_the_T|nguồn]]
+- [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention|LinearSpec]]: mô hình nháp dùng luôn bộ nhớ của mô hình đích (VLM lai) cho speculative decoding ngữ cảnh dài, khỏi giữ KV cache riêng [[2026-12-03_radar_LinearSpec_Drafting_from_the_T|nguồn]]
 - Lượng tử hoá KV cache 4-bit cục bộ ổn ở mô hình này nhưng hỏng nặng ở mô hình khác; trên 8 mô hình, độ nhạy nằm ở key do các kênh lệch cố định chiếm dải giá trị chung; đề xuất lượng tử affine cục bộ [[2026-12-03_radar_Local_Affine_Quantization_for_|nguồn]]
 - MLP Cache: bộ đệm gắn sau lưu kết quả MLP cục bộ để tái dùng khi đầu vào quay lại vùng cũ, đổi bộ nhớ lấy tính toán khi suy luận [[Radar — Lý thuyết, Tiền huấn luyện & Cơ chế Hoạt động của LLM|transformer]] [[2026-12-03_radar_MLP_Cache_A_Post-Hoc_Memory-Co|nguồn]]
 - Chạy nhiều đầu dò trạng thái nội bộ cùng lúc trong máy [[LLM Serving|phục vụ LLM]] để bắt ảo giác, đầu ra không an toàn, prompt injection ngay khi đang sinh, rẻ hơn dùng giám khảo văn bản [[2026-12-03_radar_Multi-Signal_Internal-State_On|nguồn]]

@@ -20,7 +20,7 @@ Hai tin và một bài arXiv về đưa AI xuống thiết bị biên.
 
 - JOVE ICE: phối hợp đám mây–biên–thiết bị theo ý định người dùng cho [[Radar — Edge AI — kính AI, tinyML, suy luận trên Jetson|kính AI]] (hỏi đáp thị giác góc nhìn thứ nhất, truy hồi bộ nhớ, hỗ trợ chủ động). [[2026-11-28_radar_JOVE_ICE_Intent_Guided_Cloud_E|nguồn]]
 - Arm (Gian Marco Iodice): bài về [[Radar — Edge AI — kính AI, tinyML, suy luận trên Jetson|edge AI]] và [[Radar — Edge AI — kính AI, tinyML, suy luận trên Jetson|tinyML]] — chạy trí tuệ ngay trên thiết bị, không phụ thuộc mạng. [[2026-12-01_radar_Edge_AI_in_wonderland|nguồn]]
-- [[NVIDIA]] [[Radar — Edge AI — kính AI, tinyML, suy luận trên Jetson|cuDLA]]: chạy suy luận DLA native trong Python trên Jetson AGX Orin, chuyển tải khỏi GPU để tiết kiệm điện. [[2026-11-21_radar_Run_Native_DLA_Inference_in_Py|nguồn]]
+- [[NVIDIA]] [[Radar — Edge AI — kính AI, tinyML, suy luận trên Jetson|cuDLA]]: chạy suy luận DLA native trong Python trên [[Radar — Edge AI — kính AI, tinyML, suy luận trên Jetson|Jetson AGX Orin]], chuyển tải khỏi GPU để tiết kiệm điện. [[2026-11-21_radar_Run_Native_DLA_Inference_in_Py|nguồn]]
 
 ## Nguồn (3)
 - [[2026-11-28_radar_JOVE_ICE_Intent_Guided_Cloud_E|JOVE ICE: Intent Guided Cloud Edge Device Collaboration for AI Glasses]] · [link](https://arxiv.org/abs/2611.33735) · 📅 Fri, 27 Nov 2026 00:00:00 -0500

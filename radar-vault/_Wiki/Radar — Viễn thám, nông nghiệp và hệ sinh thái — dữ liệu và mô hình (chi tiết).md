@@ -23,7 +23,7 @@ updated: 2026-12-04
 - Benchmark mô hình phân đoạn lập bản đồ [[Radar — Viễn thám, nông nghiệp và hệ sinh thái — dữ liệu và mô hình|rừng ngập mặn]] quy mô lớn từ ảnh Sentinel-1/2 — hệ sinh thái lưu carbon, chắn bờ biển, đa dạng sinh học, dễ tổn thương vì biến đổi khí hậu; ảnh [[Radar — Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng|siêu phân giải]] thì đắt. [[2026-11-27_radar_Benchmarking_Segmentation_Mode|nguồn]]
 - VLRS-Bench: benchmark suy luận thị giác–ngôn ngữ cho ảnh viễn thám, vượt ra ngoài nhận dạng vật thể và phân loại cảnh. [[2026-11-21_radar_VLRS-Bench_A_Vision-Language_R|nguồn]]
 - Khung thống nhất phát hiện thay đổi bề mặt từ ảnh viễn thám hai thời điểm với nhãn dị loại (mặt nạ pixel, nhãn ảnh, không nhãn…). [[2026-11-21_radar_Bridging_Supervision_Gaps_A_Un|nguồn]]
-- [[Radar — Nghiên cứu tối ưu hóa thuật toán, Đánh giá mô hình và Khoa học máy tính|Đánh giá mô hình]] [[Radar — Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng|siêu phân giải]] cho ảnh viễn thám quy mô lớn qua chính các tác vụ giám sát hạ nguồn, không chỉ độ đẹp hình ảnh. [[2026-11-21_radar_Beyond_Visual_Fidelity_Benchma|nguồn]]
+- [[Radar — Nghiên cứu tối ưu hóa thuật toán, Đánh giá mô hình và Khoa học máy tính|Đánh giá mô hình]] [[Radar — Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng|siêu phân giải]] cho ảnh [[Radar — Viễn thám, nông nghiệp và hệ sinh thái — dữ liệu và mô hình|viễn thám]] quy mô lớn qua chính các tác vụ giám sát hạ nguồn, không chỉ độ đẹp hình ảnh. [[2026-11-21_radar_Beyond_Visual_Fidelity_Benchma|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 5 bài arXiv (3/12) về nông nghiệp và viễn thám.

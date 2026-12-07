@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - exo
 - oMLX
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-08-20'
+updated: '2026-12-07'
 ---
 
 # Hạ tầng phần cứng và Chạy AI cục bộ
@@ -37,6 +37,7 @@ updated: '2026-08-20'
 - [[2026-08-15_radar_exo-exploreexo|exo-explore/exo]] · [link](https://github.com/exo-explore/exo)
 
 ## Liên quan
+- [[Radar — Sự phát triển của các mô hình AI chạy cục bộ]]
 - [[Radar — Tối ưu hóa LLM & Xử lý âm thanh trên Apple Silicon]]
 - [[Radar — Hạ tầng tối ưu hóa hiệu năng và Suy luận mô hình lớn (LLM)]]
 - [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ]]

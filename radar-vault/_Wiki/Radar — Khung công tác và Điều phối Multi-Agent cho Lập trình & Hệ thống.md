@@ -41,7 +41,7 @@ updated: 2026-12-03
 - Các mô hình phân công agent chuyên biệt bùng nổ: cấu trúc 49 agent theo phân cấp studio game, cơ chế ủy quyền subagent trong Pi, điều phối tmux song song qua CAO.
 - Tối ưu hóa hiệu năng khung làm việc agent nhẹ: mini-swe-agent chỉ với 100 dòng Python đạt điểm số trên 74% trên [[Radar — Môi trường phát triển và Huấn luyện Agentic|SWE-bench]] Verified.
 - Các bộ khung điều phối đa Agent (Multi-Agent) đồng loạt phát triển để kết nối các công cụ AI CLI như Claude Code, Codex, Kiro, OpenCode.
-- HarnessRouter ra mắt hạ tầng chuẩn hoá Unified Harness Protocol (UHP) giúp chuyển đổi linh hoạt giữa 30 loại [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]] agent khác nhau qua một API duy nhất.
+- HarnessRouter ra mắt hạ tầng chuẩn hoá Unified [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|Harness]] Protocol (UHP) giúp chuyển đổi linh hoạt giữa 30 loại [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]] agent khác nhau qua một API duy nhất.
 - mini-swe-agent rút gọn mã nguồn agent lập trình xuống chỉ khoảng 100 dòng Python nhưng vẫn đạt hiệu suất vượt 74% trên chuẩn SWE-bench verified.
 - Các giải pháp như Orkas, Kiro Crew và Claude Code Game Studios hiện thực hóa mô hình làm việc theo nhóm AI chuyên biệt (phân vai chỉ huy, lập trình viên, thiết kế, kiểm thử).
 - [[Radar — Mô hình AI tạo sinh & Công nghệ đa phương tiện|Google Research]] ra mắt PaperOrchestra – hệ thống đa agent tự động hóa quá trình tổng hợp tài liệu, vẽ biểu đồ và soạn thảo bài báo khoa học chuẩn LaTeX.

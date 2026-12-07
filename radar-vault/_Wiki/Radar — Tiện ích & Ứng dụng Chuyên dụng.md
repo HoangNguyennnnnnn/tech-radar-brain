@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Plex Client
 - CFW
@@ -14,9 +8,15 @@ aliases:
 - Ad-blocker
 - Game Automation
 - Trading
-updated: '2026-10-17'
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-17'
 ---
 
 # Tiện ích & Ứng dụng Chuyên dụng
@@ -33,7 +33,7 @@ source_count: 15
 - `openGym` là một ứng dụng theo dõi tập luyện tự host, đảm bảo quyền riêng tư dữ liệu người dùng.
 - `Open Ontologies` giúp quản lý thay đổi ontology sản xuất với báo cáo tác động và bằng chứng có thể kiểm tra.
 - `PhotoSuite` là trình chỉnh sửa ảnh desktop trung thành với Photoshop cổ điển, hỗ trợ PSD/PSB.
-- `OpenCore Legacy Patcher` cho phép cài đặt và sử dụng macOS mới trên các máy Mac không được hỗ trợ.
+- `OpenCore Legacy Patcher` cho phép cài đặt và sử dụng [[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính|macOS]] mới trên các máy Mac không được hỗ trợ.
 
 ## Chi tiết
 

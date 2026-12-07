@@ -23,7 +23,7 @@ updated: 2026-08-15
 - **soxoj/maigret**: Công cụ OSINT thu thập hồ sơ cá nhân chỉ bằng username. Kiểm tra tài khoản trên hơn 3.000 trang web và thu thập thông tin từ các trang web đó mà không cần khóa API.
 - **megadose/holehe**: Công cụ OSINT kiểm tra xem một email đã được đăng ký tài khoản trên hơn 120 trang web (Twitter, Instagram, Imgur, v.v.) hay chưa bằng cách sử dụng chức năng quên mật khẩu mà không gửi cảnh báo đến email mục tiêu.
 - **jtroo/kanata**: Công cụ ánh xạ lại bàn phím (keyboard remapper) đa nền tảng (Linux, macOS, Windows) hỗ trợ thiết lập nhiều lớp phím (layers) và các hành vi phím nâng cao như tap-hold, macro, unicode.
-- **golbin/hop**: Ứng dụng desktop mã nguồn mở (dựa trên rhwp) cho phép xem, chỉnh sửa, lưu và xuất [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]]/in ấn các tài liệu định dạng HWP/HWPX của Hàn Quốc trên macOS, Windows và Linux.
+- **golbin/hop**: Ứng dụng desktop mã nguồn mở (dựa trên rhwp) cho phép xem, chỉnh sửa, lưu và xuất [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]]/in ấn các tài liệu định dạng HWP/HWPX của Hàn Quốc trên [[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính|macOS]], Windows và Linux.
 - **upscayl/upscayl**: Công cụ phóng to và nâng cao chất lượng hình ảnh bằng AI miễn phí và mã nguồn mở (v2.15). Yêu cầu thiết bị có card đồ họa tương thích Vulkan để xử lý.
 
 ---

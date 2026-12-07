@@ -16,7 +16,7 @@ updated: 2026-07-02
 
 ## Tổng hợp đầy đủ
 
-- Ban tổ chức TechCrunch Disrupt 2026 đã công bố chương trình nghị sự cho sân khấu **Builders Stage**, một trong sáu sân khấu chuyên biệt của sự kiện diễn ra tại Moscone Center, San Francisco từ ngày 13 đến 15 tháng 10 năm 2026. Sân khấu này được thiết kế dành riêng cho các nhà sáng lập và nhà vận hành startup đang trong giai đoạn mở rộng quy mô (scale-up).
+- Ban tổ chức [[Radar — Sự kiện Công nghệ TechCrunch Disrupt 2026|TechCrunch]] Disrupt 2026 đã công bố chương trình nghị sự cho sân khấu **Builders Stage**, một trong sáu sân khấu chuyên biệt của sự kiện diễn ra tại Moscone Center, San Francisco từ ngày 13 đến 15 tháng 10 năm 2026. Sân khấu này được thiết kế dành riêng cho các nhà sáng lập và nhà vận hành startup đang trong giai đoạn mở rộng quy mô (scale-up).
 - Các phiên thảo luận và nghiên cứu tình huống thực tế (case studies) tại Builders Stage sẽ tập trung chia sẻ các chiến lược thực tế về gọi vốn, tuyển dụng nhân sự chất lượng cao, xây dựng công cụ tiếp cận thị trường (go-to-market), ứng dụng AI và các quyết định vận hành quan trọng để chuyển đổi từ giai đoạn Seed sang Series A. Người tham dự sẽ có cơ hội tương tác trực tiếp với các diễn giả thông qua các phiên hỏi đáp (Q&A) trực tiếp.
 
 ## Nguồn (1)

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - thinking-orbs
 - json-render
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-09-25'
+updated: '2026-12-07'
 ---
 
 # Giao diện người dùng thế hệ mới cho AI
@@ -35,5 +35,6 @@ updated: '2026-09-25'
 - [[2026-09-21_radar_vercel-labsjson-render|vercel-labs/json-render]] · [link](https://github.com/vercel-labs/json-render)
 
 ## Liên quan
+- [[Radar — AI Agent Chuyên biệt cho Thiết kế, Game, Bán hàng & Tự động hóa Dịch vụ]]
 - [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)]]
 - [[Radar — Framework & Công cụ phát triển ứng dụng (Generative UI & Web)]]

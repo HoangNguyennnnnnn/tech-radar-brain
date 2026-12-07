@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-06
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-12-06
 ---
 
 # Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic — Chi tiết
@@ -12,7 +16,7 @@ source_count: 10
 
 ## Tổng hợp đầy đủ
 
-Mười tin từ 29/11 đến 05/12 kể một chuỗi liền mạch: một lab AI công bố kết quả mật mã lưới, NSA hối thúc chuyển sang mật mã hậu lượng tử, tin đồn ECC P-256 bị phá lan ra, rồi Anthropic và OpenAI ra tuyên bố chung.
+Mười tin từ 29/11 đến 05/12 kể một chuỗi liền mạch: một lab AI công bố kết quả mật mã lưới, NSA hối thúc chuyển sang mật mã hậu lượng tử, tin đồn [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic|ECC P-256]] bị phá lan ra, rồi Anthropic và OpenAI ra tuyên bố chung.
 
 ### Kết quả mật mã lưới của Anthropic (17/11 – 01/12)
 

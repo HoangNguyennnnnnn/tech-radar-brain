@@ -20,7 +20,7 @@ updated: '2026-07-28'
 
 - OpenAI chính thức gia nhập thị trường phần cứng với bàn phím Codex Micro giá $230, thiết kế riêng để quản lý các tác nhân lập trình tự trị.
 - Cadence ra mắt AuraStack, hệ thống AI tác nhân giúp các kỹ sư điện tử thiết kế và thử nghiệm bảng mạch in (PCB) bằng cách điều phối các công cụ mô phỏng hiện có.
-- Viện Trí tuệ Nhân tạo Allen (Ai2) phát triển "Shippy", một tác nhân AI giám sát hàng hải thời gian thực, xây dựng trên cấu trúc gồm "linh hồn" (soul), "kỹ năng" (skills) và "cấu hình" (config).
+- Viện Trí tuệ Nhân tạo Allen (Ai2) phát triển "Shippy", một tác nhân AI giám sát hàng hải thời gian thực, xây dựng trên cấu trúc gồm "linh hồn" (soul), "kỹ năng" ([[Radar — Tùy chỉnh và Mở rộng Khả năng AI|skills]]) và "cấu hình" (config).
 - Nghiên cứu của IBM chỉ ra định tuyến mô hình ([[Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt|Model Routing]]) rất phức tạp do cơ chế bộ nhớ đệm (caching); GPT-4.1 thực tế đắt gấp đôi Claude Sonnet 4.6 ($155 so với $79) trên cùng một tác vụ dù đơn giá token rẻ hơn.
 - Các nghiên cứu học thuật mới tập trung vào việc tự tiến hóa kỹ năng của tác nhân (Double Ratchet), ước lượng độ tin cậy từng bước (Critic Experience Bank) và đánh giá lại hiệu quả thực tế của việc tiến hóa khung kiểm thử ([[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]] evolution).
 

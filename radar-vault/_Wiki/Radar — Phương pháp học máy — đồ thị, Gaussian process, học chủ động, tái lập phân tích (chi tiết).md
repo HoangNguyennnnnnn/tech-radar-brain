@@ -36,7 +36,7 @@ updated: 2026-12-04
 
 - NLED: khung hậu kiểm gắn phân phối dự đoán (độ [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]]) cho mô hình hồi quy đã triển khai, không cần huấn luyện lại [[2026-12-03_radar_A_General_Framework_for_Post-H|nguồn]]
 - Dự đoán bảo giới ([[Radar — Phương pháp học máy — đồ thị, Gaussian process, học chủ động, tái lập phân tích|conformal]]) cho bộ phân loại đa phương thức thiếu đầu vào: hiệu chỉnh theo mặt nạ lồng nhau thay vì chia dữ liệu cho từng tổ hợp phương thức [[2026-12-03_radar_Conformal_Prediction_with_Nest|nguồn]]
-- Học từ điển dạng sheaf cho tín hiệu mạng không đồng nhất, mở rộng từ tín hiệu vô hướng sang vector [[2026-12-03_radar_Sheaf_Dictionary_Learning_for_|nguồn]]
+- Học từ điển dạng [[Radar — Phương pháp học máy — đồ thị, Gaussian process, học chủ động, tái lập phân tích|sheaf]] cho tín hiệu mạng không đồng nhất, mở rộng từ tín hiệu vô hướng sang vector [[2026-12-03_radar_Sheaf_Dictionary_Learning_for_|nguồn]]
 
 ## Nguồn (15)
 - [[2026-12-03_radar_A_General_Framework_for_Post-H|A General Framework for Post-Hoc Predictive Distributions on Fixed Regression Models via Local Error Distributions]] · [link](https://arxiv.org/abs/2612.02727) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

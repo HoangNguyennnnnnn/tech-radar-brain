@@ -29,7 +29,7 @@ Hai mô hình thương mại và ba bài arXiv trong cùng tháng về kiến tr
 
 - [[Radar — Mô hình looped và recurrent-depth — lặp lớp để suy luận nhiều hơn mỗi token|DLA]]: nén bộ nhớ KV của mô hình ngôn ngữ lặp lớp (looped) bằng cách lưu trung bình đầy đủ giữa các vòng và nén phần chênh [[2026-12-03_radar_DLA_Decomposed_Latent_Attentio|nguồn]]
 - [[Radar — Mô hình looped và recurrent-depth — lặp lớp để suy luận nhiều hơn mỗi token|Recurloop]] [[Radar — Lý thuyết, Tiền huấn luyện & Cơ chế Hoạt động của LLM|Transformer]]: chồng chập tính toán theo cả chiều sâu lẫn chiều token, tái dùng trọng số để tăng hiệu quả ở số tham số cố định [[2026-12-03_radar_Recurloop_Transformer_Superpos|nguồn]]
-- [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|Fine-tune]] theo phần thưởng cho mô hình lặp lớp ([[Radar — Mô hình looped và recurrent-depth — lặp lớp để suy luận nhiều hơn mỗi token|Looped-DiT]], Ouro...): huấn luyện ở độ sâu nông vẫn cải thiện tính toán sâu khi triển khai [[2026-12-03_radar_Shallow_Training_Deep_Gains_Sc|nguồn]]
+- [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|Fine-tune]] theo phần thưởng cho mô hình lặp lớp ([[Radar — Mô hình looped và recurrent-depth — lặp lớp để suy luận nhiều hơn mỗi token|Looped-DiT]], [[Radar — Mô hình looped và recurrent-depth — lặp lớp để suy luận nhiều hơn mỗi token|Ouro]]...): huấn luyện ở độ sâu nông vẫn cải thiện tính toán sâu khi triển khai [[2026-12-03_radar_Shallow_Training_Deep_Gains_Sc|nguồn]]
 
 ## Nguồn (8)
 - [[2026-12-03_radar_DLA_Decomposed_Latent_Attentio|DLA: Decomposed Latent Attention for Looped Language Models]] · [link](https://arxiv.org/abs/2612.02990) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

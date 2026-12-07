@@ -27,7 +27,7 @@ updated: '2026-10-05'
 - Trình duyệt web chạy trực tiếp trong terminal ([[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới|terminal-browser]]) hỗ trợ các agent lập trình và xem trước trang web qua SSH.
 - Ứng dụng quản lý SSH & SFTP đa nền tảng (Submarine) viết bằng Rust và Tauri thay thế các công cụ truyền thống như PuTTY và WinSCP.
 - Tiện ích phân tích dung lượng đĩa (Dust) viết bằng Rust cung cấp biểu đồ trực quan hơn lệnh `du` truyền thống.
-- Trình quản lý cửa sổ dạng xếp gạch (Rift) mang lại hiệu năng cao và hoạt ảnh mượt mà cho hệ điều hành macOS.
+- Trình quản lý cửa sổ dạng xếp gạch (Rift) mang lại hiệu năng cao và hoạt ảnh mượt mà cho hệ điều hành [[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính|macOS]].
 
 ## Chi tiết
 

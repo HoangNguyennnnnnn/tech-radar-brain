@@ -26,7 +26,7 @@ Hai tin và một bài arXiv về chi phí thời gian của huấn luyện.
 2 bài arXiv (3/12) về vận hành và công cụ huấn luyện.
 
 - Dự đoán [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|thời gian fine-tune]] trọn vòng cho mô hình ngôn ngữ sinh trong 'nhà máy AI', vì thời gian huấn luyện khó đoán là nút cổ chai vận hành [[2026-12-03_radar_Predicting_End-to-End_Fine-Tun|nguồn]]
-- [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|TorchTangents]]: thư viện giúp dùng dễ các bộ tối ưu tiền điều kiện theo kiến trúc (kiểu Muon) trong PyTorch [[2026-12-03_radar_TorchTangents_An_Accessible_Br|nguồn]]
+- [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|TorchTangents]]: thư viện giúp dùng dễ các bộ tối ưu tiền điều kiện theo kiến trúc (kiểu [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|Muon]]) trong PyTorch [[2026-12-03_radar_TorchTangents_An_Accessible_Br|nguồn]]
 
 ## Nguồn (5)
 - [[2026-12-03_radar_Predicting_End-to-End_Fine-Tun|Predicting End-to-End Fine-Tuning Time for Generative Language Models]] · [link](https://arxiv.org/abs/2612.02766) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

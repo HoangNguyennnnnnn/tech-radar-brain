@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - LLM cục bộ
 - Rapid-MLX
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-20'
+updated: '2026-12-07'
 ---
 
 # Tối ưu hóa và Hiệu suất LLM cục bộ
@@ -38,6 +38,7 @@ updated: '2026-08-20'
 - [[2026-07-24_radar_diegosouzapwOmniRoute|diegosouzapw/OmniRoute]] · [link](https://github.com/diegosouzapw/OmniRoute)
 
 ## Liên quan
+- [[Radar — Sự phát triển của các mô hình AI chạy cục bộ]]
 - [[Radar — Tối ưu hóa LLM & Xử lý âm thanh trên Apple Silicon]]
 - [[Radar — Hạ tầng tối ưu hóa hiệu năng và Suy luận mô hình lớn (LLM)]]
 - [[Radar — Hạ tầng phần cứng và Chạy AI cục bộ]]

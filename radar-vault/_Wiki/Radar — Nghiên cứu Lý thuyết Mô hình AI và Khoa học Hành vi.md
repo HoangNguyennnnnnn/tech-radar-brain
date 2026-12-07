@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Scaling Laws
 - Hebbian Attention
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-04'
+updated: '2026-12-07'
 ---
 
 # Nghiên cứu Lý thuyết Mô hình AI và Khoa học Hành vi
@@ -48,6 +48,7 @@ updated: '2026-12-04'
 - [[2026-12-04_radar_Inferring_cognitive_profiles_w|Inferring cognitive profiles with cognition-conditioned deep inverse planning]] · [link](https://arxiv.org/abs/2612.04336) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Nghiên cứu lý thuyết tối ưu hóa và kiến trúc mạng thần kinh]]
 - [[Radar — Bảo mật Edge, Giám sát OOD & Dịch chuyển Cảm biến]]
 - [[Radar — Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý]]
 - [[Radar — Nghiên cứu AI- Học máy Lý thuyết & Thuật toán Tối ưu]]

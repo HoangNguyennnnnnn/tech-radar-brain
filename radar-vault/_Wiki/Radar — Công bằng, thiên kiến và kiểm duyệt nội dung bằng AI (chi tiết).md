@@ -29,7 +29,7 @@ updated: 2026-12-04
 **🔄 Bổ sung 2026-12-04:**
 3 bài arXiv (3/12) về [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|kiểm duyệt nội dung]] và [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|phản ngôn]].
 
-- LIM-Fuse: phát hiện phát ngôn thù ghét theo từ ngữ, tự xác định từ bị nhắm và gộp nhiều nguồn định nghĩa (từ điển, LLM) [[2026-12-03_radar_LIM-Fuse_Automatic_Lexical_Hat|nguồn]]
+- LIM-Fuse: phát hiện [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|phát ngôn thù ghét]] theo từ ngữ, tự xác định từ bị nhắm và gộp nhiều nguồn định nghĩa (từ điển, LLM) [[2026-12-03_radar_LIM-Fuse_Automatic_Lexical_Hat|nguồn]]
 - Bài dự GermEval 2026 về nội dung độc hại tiếng Đức trên mạng xã hội: so sánh ML cổ điển, ModernGBERT và LLM few-shot ở cả 4 nhiệm vụ con [[2026-12-03_radar_OOMGermEval_Shared_Task_2026_C|nguồn]]
 - PeaceCONAN: sinh phản ngôn trước phát ngôn thù ghét theo lối hùng biện của những người vận động hoà bình như Gandhi, Mandela [[2026-12-03_radar_Counter_with_peace_Persona-gui|nguồn]]
 

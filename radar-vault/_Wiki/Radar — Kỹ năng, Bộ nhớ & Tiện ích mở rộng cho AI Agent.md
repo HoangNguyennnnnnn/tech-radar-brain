@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - MCP
 - Agent Skills
@@ -15,6 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-11'
 ---
 
@@ -24,7 +24,7 @@ updated: '2026-10-11'
 
 ## Điểm chính
 
-- Các công cụ bổ sung "kỹ năng" (Skills) và bộ nhớ dài hạn giúp [[AI Agent]] hoạt động chính xác, cá nhân hóa và không cần người dùng giải thích lại.
+- Các công cụ bổ sung "kỹ năng" ([[Radar — Tùy chỉnh và Mở rộng Khả năng AI|Skills]]) và bộ nhớ dài hạn giúp [[AI Agent]] hoạt động chính xác, cá nhân hóa và không cần người dùng giải thích lại.
 - [[Radar — Kỹ năng và Giao thức Kết nối cho AI Agent (MCP)|agentmemory]] cung cấp bộ nhớ vĩnh viễn cho các Agent (Claude Code, Cursor, Copilot) dựa trên công cụ [[Radar — Bộ nhớ dài hạn và Quản lý ngữ cảnh cho AI Agent|iii engine]] và đồ thị tri thức.
 - BrowserSkill (Tencent) và Chrome DevTools MCP cho phép Agent điều khiển và kiểm tra trình duyệt Chrome đang đăng nhập của người dùng một cách an toàn.
 - Graphify chuyển đổi toàn bộ mã nguồn và tài liệu thành đồ thị tri thức (Knowledge Graph) cục bộ thông qua phân tích cú pháp AST (tree-sitter) mà không cần vector store.

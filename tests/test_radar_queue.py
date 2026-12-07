@@ -441,7 +441,22 @@ def test_semantic_order_groups_similar_items(monkeypatch):
 
     recs = [{"title": t, "summary": ""} for t in ("zeta robot", "alpha llm", "beta robot", "gamma llm")]
     monkeypatch.setattr(emb, "embed", _fake_embed({"robot": [1.0, 0.0, 0.0], "llm": [0.0, 1.0, 0.0]}))
-    assert [r["title"] for r in _semantic_order(recs)] == ["zeta robot", "beta robot", "alpha llm",
-                                                            "gamma llm"]
+    seq = [r["title"].split()[1] for r in _semantic_order(recs, group_size=2)]
+    assert seq in (["robot", "robot", "llm", "llm"], ["llm", "llm", "robot", "robot"])
     monkeypatch.setattr(emb, "embed", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("x")))
     assert _semantic_order(recs) == recs                          # offline → giữ nguyên
+
+
+def test_semantic_order_kmeans_keeps_topics_contiguous(monkeypatch):
+    """24 tin xen kẽ A–Z giữa 3 mảng → sau k-means mỗi mảng là MỘT đoạn liền (không cắt lát)."""
+    import secondbrain.embeddings as emb
+    from secondbrain.radar.pipeline import _semantic_order
+
+    topics = {"robot": [1.0, 0.0, 0.0], "llm": [0.0, 1.0, 0.0], "crypto": [0.0, 0.0, 1.0]}
+    names = list(topics)
+    recs = [{"title": f"{i:02d} {names[i % 3]}", "summary": ""} for i in range(24)]
+    monkeypatch.setattr(emb, "embed", _fake_embed(topics))
+    seq = [r["title"].split()[1] for r in _semantic_order(recs)]
+    runs = [t for i, t in enumerate(seq) if i == 0 or seq[i - 1] != t]
+    assert sorted(runs) == sorted(names)              # mỗi mảng xuất hiện đúng 1 đoạn liền
+    assert len(seq) == 24

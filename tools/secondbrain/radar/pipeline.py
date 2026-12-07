@@ -22,12 +22,48 @@ from .topics import _existing_summary_index, _match_existing_topic, judge_cluste
 from .trends import _build_trending_topics
 
 
-def _semantic_order(recs: list[dict]) -> list[dict]:
-    """Xếp tin theo chuỗi láng giềng gần nhất (embedding) trước khi chia lô.
+def _kmeans_groups(vecs, k: int, *, iters: int = 25, seed: int = 0) -> list[list[int]]:
+    """Spherical k-means (cosine) bằng numpy — nhóm chỉ số theo cụm, cụm rỗng bị bỏ.
+
+    Quy mô radar (≤ vài trăm tin/đêm) thì Lloyd thường hội tụ < 25 vòng trong vài ms; e-means
+    (Faiss ≥ 1.16) chỉ có lợi ở hàng triệu vector nên không kéo thêm dependency."""
+    import numpy as np
+
+    x = np.asarray(vecs, dtype=np.float32)
+    x /= np.linalg.norm(x, axis=1, keepdims=True) + 1e-9
+    n = len(x)
+    k = max(1, min(k, n))
+    rng = np.random.default_rng(seed)
+    # k-means++ trên khoảng cách cosine → tâm ban đầu trải đều các mảng.
+    cent = [x[rng.integers(n)]]
+    for _ in range(1, k):
+        d = 1.0 - np.max(x @ np.stack(cent).T, axis=1)
+        d = np.clip(d, 0, None)
+        p = d / d.sum() if d.sum() > 0 else None
+        cent.append(x[rng.choice(n, p=p)])
+    c = np.stack(cent)
+    lab = np.zeros(n, dtype=int)
+    for _ in range(iters):
+        new = np.argmax(x @ c.T, axis=1)
+        if _ and np.array_equal(new, lab):
+            break
+        lab = new
+        for j in range(k):
+            m = x[lab == j]
+            if len(m):
+                v = m.sum(axis=0)
+                c[j] = v / (np.linalg.norm(v) + 1e-9)
+    return [list(np.flatnonzero(lab == j)) for j in range(k) if (lab == j).any()]
+
+
+def _semantic_order(recs: list[dict], *, group_size: int = 8) -> list[dict]:
+    """Xếp tin theo CỤM NGHĨA (k-means trên embedding) trước khi chia lô.
 
     Hàng đợi xếp tin cùng ngày theo TÊN FILE → mỗi lô là một lát A–Z; model dự phòng yếu gom luôn
     các tin KỀ NHAU thành chủ đề kiểu '1. Hệ thống AI…' (đêm 2026-12-04: tin W/T/S chung một trang).
-    Xếp theo nghĩa → tin kề nhau cùng mảng, lô cũng gọn mảng hơn. Không có model → giữ nguyên.
+    k-means (~``group_size`` tin/cụm) đặt tin cùng mảng liền nhau; các cụm nối theo láng giềng gần
+    nhất giữa tâm cụm nên ranh giới lô (60 tin) ít cắt ngang một mảng. Không có model/numpy → giữ
+    nguyên (thứ tự cũ), không chặn pipeline.
     """
     if len(recs) < 3:
         return recs
@@ -35,15 +71,21 @@ def _semantic_order(recs: list[dict]) -> list[dict]:
         from .. import embeddings
 
         vecs = embeddings.embed([f"{r['title']}\n{(r.get('summary') or '')[:300]}" for r in recs])
-    except Exception:  # noqa: BLE001 — offline / không model
+        groups = _kmeans_groups(vecs, -(-len(recs) // max(group_size, 1)))
+    except Exception:  # noqa: BLE001 — offline / không model / không numpy
         return recs
-    order, rest = [0], list(range(1, len(recs)))
-    while rest:
-        last = vecs[order[-1]]
-        nxt = max(rest, key=lambda k: embeddings.cosine(last, vecs[k]))
-        order.append(nxt)
+    import numpy as np
+
+    x = np.asarray(vecs, dtype=np.float32)
+    x /= np.linalg.norm(x, axis=1, keepdims=True) + 1e-9
+    cents = [x[g].mean(axis=0) for g in groups]
+    order_g, rest = [0], list(range(1, len(groups)))
+    while rest:                                   # nối cụm theo tâm gần nhất
+        last = cents[order_g[-1]]
+        nxt = max(rest, key=lambda j: float(last @ cents[j]))
+        order_g.append(nxt)
         rest.remove(nxt)
-    return [recs[i] for i in order]
+    return [recs[i] for j in order_g for i in groups[j]]
 
 
 def synthesize_notes(

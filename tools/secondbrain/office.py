@@ -68,34 +68,39 @@ def _pdf_engine() -> str:
 
 
 def _pdf_mineru(path: Path) -> str:
-    """PDF → markdown qua MinerU CLI (`mineru -p <pdf> -o <dir> -b <backend>`).
+    """PDF → markdown qua MinerU 4.x CLI:
+    `mineru parse <pdf> --pages all -o <file.md> --wait N --no-marker [--tier T]`.
 
-    SB_MINERU_BACKEND: 'pipeline' (mặc định, chạy được trên CPU) hoặc backend VLM của MinerU2.5 /
-    MinerU2.5-Pro (vd 'vlm-transformers', cần GPU). SB_MINERU_TIMEOUT: giây (mặc định 1800).
-    Lỗi / không ra markdown → ValueError để `_pdf` lùi về pypdf."""
+    Chạy LOCAL — KHÔNG bao giờ truyền `--remote` (dịch vụ mineru.net) để PDF không rời máy.
+    SB_MINERU_TIER: flash|basic|standard|advanced (rỗng = MinerU tự chọn).
+    SB_MINERU_TIMEOUT: giây chờ parse (mặc định 1800). Mặc định MinerU chỉ đọc 10 trang đầu →
+    luôn truyền `--pages all`. Lỗi / không ra markdown → ValueError để `_pdf` lùi về pypdf."""
     import os
     import subprocess
     import tempfile
 
     cmd = os.environ.get("SB_MINERU_CMD", "mineru")
-    backend = os.environ.get("SB_MINERU_BACKEND", "pipeline")
+    tier = os.environ.get("SB_MINERU_TIER", "").strip()
     timeout = int(os.environ.get("SB_MINERU_TIMEOUT", "1800"))
     with tempfile.TemporaryDirectory() as out:
+        out_md = Path(out) / "out.md"
+        args = [cmd, "parse", str(path), "--pages", "all", "-o", str(out_md),
+                "--wait", str(timeout), "--no-marker"]
+        if tier:
+            args += ["--tier", tier]
         try:
             proc = subprocess.run(  # noqa: S603 — lệnh do người dùng cấu hình, không qua shell
-                [cmd, "-p", str(path), "-o", out, "-b", backend],
-                capture_output=True, text=True, timeout=timeout,
+                args, capture_output=True, text=True, timeout=timeout + 60,
             )
         except (OSError, subprocess.TimeoutExpired) as e:
             raise ValueError(f"MinerU không chạy được: {e}") from e
         if proc.returncode != 0:
-            raise ValueError(f"MinerU lỗi (exit {proc.returncode}): {proc.stderr[-400:]}")
+            raise ValueError(f"MinerU lỗi (exit {proc.returncode}): {(proc.stderr or proc.stdout)[-400:]}")
         mds = sorted(Path(out).rglob("*.md"), key=lambda p: p.stat().st_size, reverse=True)
-        if not mds:
-            raise ValueError("MinerU không xuất file .md")
-        text = _MINERU_IMG.sub("", mds[0].read_text(encoding="utf-8", errors="replace")).strip()
+        raw = mds[0].read_text(encoding="utf-8", errors="replace") if mds else (proc.stdout or "")
+        text = _MINERU_IMG.sub("", raw).strip()
     if not text:
-        raise ValueError("MinerU xuất markdown rỗng")
+        raise ValueError("MinerU không xuất markdown")
     return text
 
 

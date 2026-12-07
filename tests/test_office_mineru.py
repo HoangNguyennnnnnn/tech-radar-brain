@@ -10,14 +10,29 @@ import pytest
 from secondbrain import office
 
 
-def _fake_run(md_text: str, rc: int = 0):
+def _fake_run(md_text: str, rc: int = 0, seen: list | None = None):
     def run(args, capture_output, text, timeout):  # noqa: ARG001
+        if seen is not None:
+            seen.append(list(args))
         out = Path(args[args.index("-o") + 1])
-        doc = out / "paper" / "auto"
-        doc.mkdir(parents=True)
-        (doc / "paper.md").write_text(md_text, encoding="utf-8")
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_text(md_text, encoding="utf-8")
         return subprocess.CompletedProcess(args, rc, "", "boom" if rc else "")
     return run
+
+
+def test_mineru_cli_args_local_all_pages(monkeypatch, tmp_path):
+    seen: list = []
+    monkeypatch.setattr(subprocess, "run", _fake_run("# ok", seen=seen))
+    monkeypatch.setenv("SB_MINERU_TIER", "basic")
+    pdf = tmp_path / "paper.pdf"
+    pdf.write_bytes(b"%PDF-1.4 fake")
+    assert office._pdf_mineru(pdf) == "# ok"
+    args = seen[0]
+    assert args[1:3] == ["parse", str(pdf)]
+    assert args[args.index("--pages") + 1] == "all"
+    assert args[args.index("--tier") + 1] == "basic"
+    assert "--remote" not in args
 
 
 def test_engine_default_is_pypdf(monkeypatch):

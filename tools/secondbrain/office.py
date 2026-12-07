@@ -95,7 +95,8 @@ def _pdf_mineru(path: Path) -> str:
         except (OSError, subprocess.TimeoutExpired) as e:
             raise ValueError(f"MinerU không chạy được: {e}") from e
         if proc.returncode != 0:
-            raise ValueError(f"MinerU lỗi (exit {proc.returncode}): {(proc.stderr or proc.stdout)[-400:]}")
+            tail = (proc.stderr or proc.stdout)[-400:]
+            raise ValueError(f"MinerU lỗi (exit {proc.returncode}): {tail}")
         mds = sorted(Path(out).rglob("*.md"), key=lambda p: p.stat().st_size, reverse=True)
         raw = mds[0].read_text(encoding="utf-8", errors="replace") if mds else (proc.stdout or "")
         text = _MINERU_IMG.sub("", raw).strip()

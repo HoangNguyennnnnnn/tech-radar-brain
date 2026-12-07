@@ -96,7 +96,8 @@ def _match_existing_topic(
             best_t, best_s = t, s
     if best_s >= threshold:
         return best_t
-    # Vùng xám: chỉ khớp khi LLM xác nhận cụm tin NẰM TRONG phạm vi chủ đề cũ (lỗi/không chắc → mới).
+    # Vùng xám: chỉ khớp khi LLM xác nhận cụm tin NẰM TRONG phạm vi chủ đề cũ
+    # (lỗi/không chắc → mới).
     if judge is not None and best_t is not None and best_s >= judge_low:
         try:
             if judge(title, points or "", best_t):

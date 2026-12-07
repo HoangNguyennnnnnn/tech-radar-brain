@@ -74,7 +74,8 @@ def test_queue_skips_cited_and_logged(tmp_path: Path):
     _summary(tmp_path, "Chủ đề A", [a])
     radar.log_slugs(tmp_path, [b], "unassigned", TODAY.isoformat())
     recs, _ = radar.queue_records(tmp_path, max_age_days=14)
-    assert [r["file"] for r in recs] == [b, c] or [r["file"] for r in recs] == [c, b]  # 1 lần: thử lại
+    # 1 lần: thử lại
+    assert sorted(r["file"] for r in recs) == sorted([b, c])
     radar.log_slugs(tmp_path, [b], "unassigned", TODAY.isoformat())   # bỏ sót lần 2 → chốt
     recs, st = radar.queue_records(tmp_path, max_age_days=14)
     assert [r["file"] for r in recs] == [c]
@@ -128,7 +129,8 @@ def test_unassigned_items_retried_once_then_settled(tmp_path: Path, monkeypatch)
     res2 = radar.synthesize_notes(tmp_path, limit=10, link=False)   # đêm 2: tin sót được hỏi lại
     assert len(calls) == 2 and res2["assigned"] == 1 and missed in radar.cited_slugs(tmp_path)
     radar.log_slugs(tmp_path, [missed], "unassigned", TODAY.isoformat())  # giả sử sót tiếp…
-    res3 = radar.synthesize_notes(tmp_path, limit=10, link=False)   # sót 2 lần → chốt, không hỏi nữa
+    # sót 2 lần → chốt, không hỏi nữa
+    res3 = radar.synthesize_notes(tmp_path, limit=10, link=False)
     assert res3["mode"] == "idle" and len(calls) == 2
 
 
@@ -296,7 +298,9 @@ def test_source_dupes_judge_tier_respects_budget(tmp_path: Path, monkeypatch):
 # ── 6. Sức khoẻ: đo đúng các bất biến ────────────────────────────────────────────────────────
 def test_radar_health_measures_invariants(tmp_path: Path, monkeypatch):
     import secondbrain.embeddings as emb
-    monkeypatch.setattr(emb, "embed", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("offline")))
+    monkeypatch.setattr(
+        emb, "embed", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("offline"))
+    )
     p1, p2, g1 = _slug(0, "p1"), _slug(0, "p2"), _slug(0, "g1")
     _raw(tmp_path, p1, source="https://arxiv.org/abs/1")
     _raw(tmp_path, p2, source="https://arxiv.org/abs/2")
@@ -378,7 +382,8 @@ def test_gray_zone_match_asks_judge(monkeypatch):
     asked: list[tuple] = []
     yes = lambda t, p, cand: (asked.append((t, cand)), True)[1]   # noqa: E731
     no = lambda t, p, cand: False                                 # noqa: E731
-    assert _match_existing_topic("Phục vụ LLM", "", list(index), judge=yes) == "Tăng tốc phục vụ LLM"
+    got = _match_existing_topic("Phục vụ LLM", "", list(index), judge=yes)
+    assert got == "Tăng tốc phục vụ LLM"
     assert asked == [("Phục vụ LLM", "Tăng tốc phục vụ LLM")]
     assert _match_existing_topic("Phục vụ LLM", "", list(index), judge=no) is None
     assert _match_existing_topic("Phục vụ LLM", "", list(index)) is None        # không judge → mới
@@ -439,8 +444,10 @@ def test_semantic_order_groups_similar_items(monkeypatch):
     import secondbrain.embeddings as emb
     from secondbrain.radar.pipeline import _semantic_order
 
-    recs = [{"title": t, "summary": ""} for t in ("zeta robot", "alpha llm", "beta robot", "gamma llm")]
-    monkeypatch.setattr(emb, "embed", _fake_embed({"robot": [1.0, 0.0, 0.0], "llm": [0.0, 1.0, 0.0]}))
+    titles = ("zeta robot", "alpha llm", "beta robot", "gamma llm")
+    recs = [{"title": t, "summary": ""} for t in titles]
+    vecs = {"robot": [1.0, 0.0, 0.0], "llm": [0.0, 1.0, 0.0]}
+    monkeypatch.setattr(emb, "embed", _fake_embed(vecs))
     seq = [r["title"].split()[1] for r in _semantic_order(recs, group_size=2)]
     assert seq in (["robot", "robot", "llm", "llm"], ["llm", "llm", "robot", "robot"])
     monkeypatch.setattr(emb, "embed", lambda *a, **k: (_ for _ in ()).throw(RuntimeError("x")))

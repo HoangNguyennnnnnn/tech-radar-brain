@@ -107,7 +107,8 @@ _UNASSIGNED_MAX_TRIES = 2
 def settled_logged(vault: str | Path) -> set[str]:
     """Slug đã ghi sổ ở trạng thái CHỐT (không đưa lại hàng đợi).
 
-    'unassigned' chỉ chốt khi đã bị bỏ sót ≥ ``_UNASSIGNED_MAX_TRIES`` lần; trạng thái khác chốt ngay.
+    'unassigned' chỉ chốt khi đã bị bỏ sót ≥ ``_UNASSIGNED_MAX_TRIES`` lần;
+    trạng thái khác chốt ngay.
     """
     p = _queue_log_path(vault)
     if not p.exists():

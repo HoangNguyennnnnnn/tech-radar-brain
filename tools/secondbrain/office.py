@@ -47,8 +47,66 @@ def extract_text(path: str | Path) -> str:
 
 # ── PDF (.pdf) ────────────────────────────────────────────────────────────────
 
+_MINERU_IMG = re.compile(r"!\[[^\]]*\]\((?:images|imgs?)/[^)]*\)\n?")
+
+
+def _pdf_engine() -> str:
+    """Chọn bộ đọc PDF theo biến môi trường SB_PDF_ENGINE: 'pypdf' (mặc định) | 'mineru' | 'auto'.
+
+    'auto' = dùng MinerU nếu lệnh có trên PATH, không thì pypdf. pypdf chỉ bóc chữ theo trang →
+    bảng dẹt thành chuỗi số, công thức vỡ; MinerU (VLM phân tích tài liệu) trả markdown có bảng +
+    LaTeX. Chỉ ảnh hưởng nguồn đi đường PDF (arXiv chưa có HTML, PDF publisher/open access,
+    capture_file .pdf) — arXiv có bản HTML vẫn đi đường HTML như cũ."""
+    import os
+    import shutil
+
+    mode = os.environ.get("SB_PDF_ENGINE", "pypdf").strip().lower()
+    cmd = os.environ.get("SB_MINERU_CMD", "mineru")
+    if mode == "mineru" or (mode == "auto" and shutil.which(cmd)):
+        return "mineru"
+    return "pypdf"
+
+
+def _pdf_mineru(path: Path) -> str:
+    """PDF → markdown qua MinerU CLI (`mineru -p <pdf> -o <dir> -b <backend>`).
+
+    SB_MINERU_BACKEND: 'pipeline' (mặc định, chạy được trên CPU) hoặc backend VLM của MinerU2.5 /
+    MinerU2.5-Pro (vd 'vlm-transformers', cần GPU). SB_MINERU_TIMEOUT: giây (mặc định 1800).
+    Lỗi / không ra markdown → ValueError để `_pdf` lùi về pypdf."""
+    import os
+    import subprocess
+    import tempfile
+
+    cmd = os.environ.get("SB_MINERU_CMD", "mineru")
+    backend = os.environ.get("SB_MINERU_BACKEND", "pipeline")
+    timeout = int(os.environ.get("SB_MINERU_TIMEOUT", "1800"))
+    with tempfile.TemporaryDirectory() as out:
+        try:
+            proc = subprocess.run(  # noqa: S603 — lệnh do người dùng cấu hình, không qua shell
+                [cmd, "-p", str(path), "-o", out, "-b", backend],
+                capture_output=True, text=True, timeout=timeout,
+            )
+        except (OSError, subprocess.TimeoutExpired) as e:
+            raise ValueError(f"MinerU không chạy được: {e}") from e
+        if proc.returncode != 0:
+            raise ValueError(f"MinerU lỗi (exit {proc.returncode}): {proc.stderr[-400:]}")
+        mds = sorted(Path(out).rglob("*.md"), key=lambda p: p.stat().st_size, reverse=True)
+        if not mds:
+            raise ValueError("MinerU không xuất file .md")
+        text = _MINERU_IMG.sub("", mds[0].read_text(encoding="utf-8", errors="replace")).strip()
+    if not text:
+        raise ValueError("MinerU xuất markdown rỗng")
+    return text
+
+
 def _pdf(path: Path) -> str:
-    """PDF → text mỗi trang, qua pypdf (lazy import). Thiếu dep → ValueError hướng dẫn cài."""
+    """PDF → text. MinerU (nếu bật qua SB_PDF_ENGINE) → markdown giữ bảng/công thức; lỗi thì lùi
+    về pypdf (lazy import) — mỗi trang 1 mục. Thiếu pypdf → ValueError hướng dẫn cài."""
+    if _pdf_engine() == "mineru":
+        try:
+            return _pdf_mineru(path)
+        except ValueError as e:
+            logger.warning(f"{e} — dùng pypdf thay thế")
     try:
         from pypdf import PdfReader
     except ModuleNotFoundError as e:

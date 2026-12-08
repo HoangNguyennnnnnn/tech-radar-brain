@@ -28,7 +28,7 @@ updated: 2026-12-04
 - HapBO: [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu Bayes]] khai thác prior chuyên gia diễn đạt bằng ngôn ngữ tự nhiên (trực giác, tài liệu) thay vì phân phối toán học. [[2026-11-21_radar_HapBO_Harnessed_alpha-pi_Bayes|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
-6 bài arXiv (3/12) về tối ưu tổ hợp, tối ưu Bayes và cân bằng.
+6 bài arXiv (3/12) về [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu tổ hợp]], tối ưu Bayes và cân bằng.
 
 - EpicCO: agent LLM cải tiến các bộ giải tối ưu tổ hợp hàng đầu, không chỉ sửa hàm lẻ trong bộ giải đơn giản [[2026-12-03_radar_EpicCO_Evolving_Frontier_Solve|nguồn]]
 - Thiết kế thí nghiệm Bayes trên đồ thị tìm kiếm: chứng nhận hành động đầu tiên là tối ưu mà không cần biết hết các bước tiếp theo [[2026-12-03_radar_Certify_the_decision_not_the_o|nguồn]]

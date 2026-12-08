@@ -50,7 +50,7 @@ updated: 2026-12-03
 - Khả năng lưu trữ bộ nhớ dài hạn liên agent thông qua hệ thống tệp tin Markdown local (Obsidian Vault).
 - Công cụ điều phối hàng đợi tác vụ, môi trường ảo và phiên làm việc song song trên máy tính cá nhân.
 - Các giải pháp hạ tầng và desktop workspace mở rộng khả năng điều phối nhiều [[AI Agent]] cùng lúc.
-- HarnessRouter ra mắt chuẩn giao tiếp UHP kết nối hơn 30 môi trường harness agent khác nhau qua một API thống nhất.
+- HarnessRouter ra mắt chuẩn giao tiếp UHP kết nối hơn 30 môi trường [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]] agent khác nhau qua một API thống nhất.
 - CAO (AWS Labs) quản lý đa agent lập trình trong các phiên làm việc tmux độc lập.
 - AgentScope 2.0 cập nhật khả năng nhân bản giọng nói, đàm thoại WebRTC và quy trình thao tác chuẩn SOP.
 - Các ứng dụng desktop như Orkas, OpenBot và OpenMausBot mang đến giao diện làm việc nhóm agent cục bộ (local-first).

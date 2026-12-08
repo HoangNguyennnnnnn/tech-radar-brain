@@ -1,4 +1,4 @@
-# Nightly Dreaming — 2026-12-07
+# Nightly Dreaming — 2026-12-08
 
 ```
 🌙 Nightly Dreaming — báo cáo trầm tư (0 LLM)
@@ -20,7 +20,8 @@ Liên kết yếu (giống nhau nhưng CHƯA nối) — 15:
     - [[LCLM Architecture Search and Training Datasets]] ↔ [[Thông số Thực nghiệm và Môi trường Huấn luyện Latent Context Compilation]]  (sim 0.791)
     - [[ERCF — Reliability-aware eye fusion]] ↔ [[ERCF v3 — Foundation-backed Self-Localized Gaze Refinement]]  (sim 0.79)
 
-Nguồn bị bỏ quên (raw chưa ingest) — 0:
+Nguồn bị bỏ quên (raw chưa ingest) — 1:
+    - Untitled
 
 Trang thiếu nguồn (coverage thấp) — 19:
     - ERCF v2 — Planning Report
@@ -39,7 +40,12 @@ Trang thiếu nguồn (coverage thấp) — 19:
     - Two-Vault Model (LLM Wiki)
     - Wiki Compiler Implementations (Insight)
 ```
-✓ 4 note hợp lệ.
+✗ 00_Inbox/Untitled.md
+    - thiếu field bắt buộc: created
+    - thiếu field bắt buộc: tags
+    - thiếu field bắt buộc: status
+    - thiếu field bắt buộc: confidence
+1/116 note lỗi schema.
 Lint wiki: 616 trang
   ⚠️ Mâu thuẫn chưa giải quyết: 0
   Orphan (không inbound link): 0
@@ -72,9 +78,7 @@ Lint wiki: 616 trang
     - UniNav-Full nhắc 'NVIDIA' → nên [[NVIDIA]]
   Khái niệm nên có trang riêng: 0
   Write-back chưa review (LLM tự viết, status=draft): 0
-  Nguồn không truy được (URL chưa capture → provenance đáng ngờ): 1
-    - OpenHermes (Dataset) → 
-https://huggingface.co/datasets/teknium/OpenHermes-2.5
+  Nguồn không truy được (URL chưa capture → provenance đáng ngờ): 0
   NGUỒN ĐÃ ĐỔI sau khi trang biên dịch (→ `sb wiki ingest <nguồn> --force` hoặc 
 `sb wiki enrich <trang>`): 0
   Nguồn chưa NEO hash nạp (không phát hiện được drift về sau): 0
@@ -82,35 +86,14 @@ https://huggingface.co/datasets/teknium/OpenHermes-2.5
   Entity/concept thiếu aliases/summary (nền auto-link đa ngữ): 0
   review_by quá hạn (đề xuất archive — temporal hygiene): 0
   Provenance yếu (epistemic: 0 nguồn + 0 trích inline): 0
-  Số ĐO không thấy trong nguồn của trang (chép sai? nguồn chưa khai?): 0
+  Số ĐO không thấy trong nguồn của trang (chép sai? nguồn chưa khai?): 1
+    - Kiểm chứng mạng nơ-ron → 1.001
   TRÙNG LẶP: cặp trang chung ≥3 câu nguyên văn (mỗi ý chỉ nên ở 1 trang): 0
   Trang QUÁ LỚN (phải tách thành nhiều trang khái niệm): 0
   Trang BIẾN MẤT ngoài tool (log có tạo, không có merge/rename/archive → link 
 gãy): 0
   Trang nhiều SỐ ĐO mà KHÔNG có nguồn (không kiểm được — gắn nguồn hoặc khai 
-'nội bộ'): 143
-    - 4-Signal Relevance Model (5 số: 3.0 · 4.0 · 1.5 · 1.0 · 0.15…)
-    - A-MEM (Agentic Memory) — Bảng số liệu (nguồn) (805 số: 25.02 · 19.75 · 
-18.41 · 14.77 · 12.04…)
-    - A-MEM (Agentic Memory) (131 số: 1,200 · 2,500 · 93 · 16,900 · 0.0003…)
-    - AI Hermes (Nous Research) (14 số: 2.5 · 1 · 90 · 3.28084 · 40…)
-    - ARC-AGI Stream (67 số: 52.6 · 38.6 · 3.6 · 76.6 · 3.1…)
-    - AWQ (Activation-aware Weight Quantization) — Bảng số liệu (nguồn) (257 số:
-0.1 · 1 · 3 · 1.3 · 14.62…)
-    - AWQ (Activation-aware Weight Quantization) (82 số: 0,1 · 1 · 1.3 · 14,62 ·
-119,00…)
-    - AWQ hay GPTQ — chọn mặc định cho model mới (20 số: 1.3 · 2.7 · 6.7 · 13 · 
-30…)
-    - Appearance-Based Gaze Estimation — Bảng số liệu (nguồn) (6 số: 1,236 · 
-2,220 · 5,880 · 64,000 · 45.7…)
-    - Appearance-Based Gaze Estimation (12 số: 1.500 · 34.2 · 42.4 · 47.1 · 7…)
-    - AutoGPT System Requirements (9 số: 8 · 16 · 10 · 20.04 · 10.15…)
-    - AutoGPT (6 số: 185.000 · 46.100 · 8.719 · 1.500 · 8…)
-    - Bandit Learning and Sub-Query Decomposition for Retrieval (19 số: 35 · 15 
-· 17 · 30 · 0.77…)
-    - Blockchain (5 số: 20 · 13.5 · 1 · 8 · 600…)
-    - Bộ nhớ ưu tiên episode thô (gated consolidation) (9 số: 86 · 66 · 43.2 · 
-50.0 · 64.0…)
+'nội bộ'): 0
   Trang CÙNG KHÁI NIỆM (tên lõi trùng + chung nguồn → sb wiki merge): 0
   Trang MỎNG (< 40 từ văn xuôi — bổ sung từ nguồn hoặc gộp vào trang anh em): 63
     - Bases plugin (24 từ)
@@ -130,18 +113,17 @@ từ)
     - Flow Matching (24 từ)
     - Gemini vs. Genkit JSON Parsing (25 từ)
 ✓ Layer-1: reindex + đóng 0 lỗi.
-Error Book: 1 lỗi mở / 1 tổng (+1 mới) · 1 luật đang inject.
+Error Book: 0 lỗi mở / 0 tổng (+0 mới) · 0 luật đang inject.
 # Error Book — sổ lỗi tự-tiến-hoá (LLM-Wiki SOTA)
 
-> `sb wiki errorbook` · 2026-12-07 · 1 lỗi mở / 1 tổng · 0 LLM.
+> `sb wiki errorbook` · 2026-12-08 · 0 lỗi mở / 0 tổng · 0 LLM.
 
 ## Lỗi mở theo loại (taxonomy 7 loại)
 | Loại | Số | Ví dụ |
 |---|---:|---|
 | dangling_link | 0 | — |
 | incomplete_page | 0 | — |
-| malformed_ref | 1 | OpenHermes (Dataset) → 
-https://huggingface.co/datasets/tekni |
+| malformed_ref | 0 | — |
 | unseen_overwrite | 0 | — |
 | index_inconsistency | 0 | — |
 | unsupported_fact | 0 | — |
@@ -150,7 +132,7 @@ https://huggingface.co/datasets/tekni |
 ## Luật đang INJECT vào compile prompt (constraint injection)
 > Mỗi lần `ingest`, các luật này được nhét vào prompt để LLM tránh lặp lỗi:
 
-- Trích nguồn đúng dạng [] hoặc URL đầy đủ ĐÃ capture; không để ref rỗng/sai.
+- (chưa có luật mở)
 
 ## Luật HỌC được (designer kiểu MemSkill — `--evolve`)
 > Nạp tối đa 4 luật hợp nguồn nhất mỗi lần ingest. Tắt: `sb wiki errorbook 
@@ -166,7 +148,7 @@ tính kèm theo điều kiện đo lường hoặc cơ chế vận hành chi ti�
 File lạ ở _Wiki/: 0 · thiếu source_count: 0 · aliases gộp thêm: 2 · thân cần 
 dọn: 0 · stub radar đồng bộ: 0 · danh mục khái niệm: ổn · thiếu summary: 0 (bỏ 0
 trang nhạy cảm) · chưa rà alias: 0
+  Orca (ADE) ← aliases Orca ADE, stablyai/orca
   Orca (LLM Serving Engine) ← aliases Orca Serving Engine, Orca LLM Serving 
-Engine
-  Orca (ADE) ← aliases Orca ADE, stablyai/orca, Orca
+Engine, Orca
 ✓ Sửa 2 trang · gỡ 0 file lạ · reindex.

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Bảo mật thông tin
 - Quyền riêng tư người dùng
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-07-21'
+updated: '2026-12-08'
 ---
 
 # An ninh mạng, Bảo mật thông tin và Quyền riêng tư người dùng
@@ -35,6 +35,7 @@ updated: '2026-07-21'
 - [[2026-07-09_radar_Another_massive_data_breach_ex|Another massive data breach exposed millions of driver’s license numbers]] · [link](https://techcrunch.com/2026/07/08/another-massive-data-breach-exposed-millions-of-drivers-license-numbers/) · 📅 Wed, 08 Jul 2026 16:14:49 +0000
 
 ## Liên quan
+- [[Radar — Quốc hội Mỹ điều tra rủi ro an toàn dữ liệu tại các công ty xác thực định danh]]
 - [[Radar — Các vụ tấn công mạng gây thiệt hại lớn tại Mỹ, Romania và rò rỉ dữ liệu Paidwork]]
 - [[Radar — Lỗ hổng WordPress nghiêm trọng bị khai thác hàng loạt bằng AI]]
 - [[Radar — An ninh mạng & Sự cố bảo mật doanh nghiệp]]

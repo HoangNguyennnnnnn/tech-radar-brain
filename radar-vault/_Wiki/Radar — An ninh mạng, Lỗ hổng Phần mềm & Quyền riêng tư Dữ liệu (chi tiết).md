@@ -41,7 +41,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
     *   **30papers.com**: Trang web tổng hợp 30 bài báo khoa học cốt lõi về học máy do Ilya Sutskever lựa chọn, được trình bày dưới định dạng thân thiện cho người mới bắt đầu.
     *   **[[NVIDIA]] [[Radar — Hệ sinh thái Phần cứng & Tính toán hiệu năng cao của NVIDIA|Isaac GR00T]]**: Bộ công cụ hỗ trợ các nhà phát triển xây dựng quy trình làm việc lặp đi lặp lại để phát triển các kỹ năng chuyên biệt cho robot nhân hình (humanoid robots).
 *   **An ninh mạng và quản trị dữ liệu**:
-    *   **Mối đe dọa zero-day**: Các [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point|lỗ hổng]] zero-day vẫn là mối đe dọa thường trực đối với các hệ thống lớn, bao gồm cả Microsoft Defender.
+    *   **Mối đe dọa [[Radar — Lỗ hổng zero-day thực thi mã từ xa trên Zoom custom video codec|zero-day]]**: Các [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point|lỗ hổng]] zero-day vẫn là mối đe dọa thường trực đối với các hệ thống lớn, bao gồm cả Microsoft Defender.
     *   **[[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|Sự cố rò rỉ]] dữ liệu**: Ngoài các sự cố đã nêu, Accenture cũng ghi nhận tình trạng rò rỉ dữ liệu.
     *   **Quản trị dữ liệu y tế**: Chính phủ Anh yêu cầu NHS xem xét thay thế Palantir do lo ngại về quyền riêng tư.
 *   **Xu hướng công nghệ và nội dung số**:

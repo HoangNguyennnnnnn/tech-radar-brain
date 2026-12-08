@@ -1,5 +1,13 @@
 ---
-aliases: ["SEC", "kiểm soát xuất khẩu", "Jensen Huang", "Trung Quốc", "Howard Lutnick", "FBI", "BIS", "Megaspeed"]
+aliases:
+- SEC
+- kiểm soát xuất khẩu
+- Jensen Huang
+- Trung Quốc
+- Howard Lutnick
+- FBI
+- BIS
+- Megaspeed
 source_count: 5
 status: draft
 tags:
@@ -27,7 +35,7 @@ updated: 2026-12-07
 - Bộ trưởng Thương mại Howard Lutnick và Thứ trưởng Jeffrey Kessler bị cáo buộc ngăn cản điều tra các đơn vị nước ngoài nghi bán chip NVIDIA cho Trung Quốc.
 - Điều tra viên thuộc Cục An ninh và Công nghiệp (BIS) phải tìm đến FBI sau khi nhiều vụ việc bị tắc nghẽn nội bộ.
 - Công ty Megaspeed đã mua 13 tỷ USD máy chủ NVIDIA trong bối cảnh CEO công ty này có mối quan hệ riêng tư với CEO [[NVIDIA]] Jensen Huang.
-- Hàng tỷ USD chip NVIDIA bị nghi ngờ đã được buôn lậu ra nước ngoài.
+- Hàng tỷ USD chip [[NVIDIA]] bị nghi ngờ đã được buôn lậu ra nước ngoài.
 
 ## Chi tiết
 

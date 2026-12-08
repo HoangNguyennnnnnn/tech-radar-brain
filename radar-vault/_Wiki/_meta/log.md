@@ -6335,3 +6335,26 @@ orphan=0 broken=0 stale=0
 
 ## [2026-12-07] repair | 1 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
 ## [2026-12-07] query | warm up cache
+
+## [2026-12-08] radar | 14 note
+→ mode=llm · 1 cập nhật · 8 archived · hàng đợi: 17 tin (17 vào chủ đề, 0 bỏ sót) · còn chờ 0
+
+## [2026-12-08] evolve | Radar — Lỗ hổng zero-day thực thi mã từ xa trên Zoom custom video codec
+→ nối Radar — Chuỗi lỗ hổng thực thi mã từ xa nguy cơ tối đa (CVSS 10.0) trên TeamViewer
+
+## [2026-12-08] evolve | Radar — Nhận thức về giá trị kỹ năng lập trình và tác động của AI trong phát triển phần
+→ nối Radar — AI và việc làm — lập trình viên, freelancer, tổ chức, Radar — Hiện tượng lạm dụng hiệu ứng giao diện từ mã sinh bởi AI, Radar — Tranh cãi trong cộng đồng lập trình và Mã nguồn mở
+
+## [2026-12-08] evolve | Radar — Quốc hội Mỹ điều tra rủi ro an toàn dữ liệu tại các công ty xác thực định danh
+→ nối Radar — An ninh mạng, Bảo mật thông tin và Quyền riêng tư người dùng
+
+## [2026-12-08] evolve | Radar — NSA cân nhắc hạn chế công trình nghiên cứu mật mã học ứng dụng AI
+→ nối Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic (chi tiết), Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic
+
+## [2026-12-08] evolve | Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point
+→ nối Radar — Bảo mật, An ninh mạng và Quyền riêng tư dữ liệu, Radar — Lỗ hổng WordPress nghiêm trọng bị khai thác hàng loạt bằng AI, Radar — Chuỗi lỗ hổng thực thi mã từ xa nguy cơ tối đa (CVSS 10.0) trên TeamViewer
+
+## [2026-12-08] link | 138 link / 125 trang
+→ cascade T0/T1 · 1601 gray
+
+## [2026-12-08] repair | 0 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

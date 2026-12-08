@@ -22,7 +22,7 @@ updated: '2026-09-07'
 - **anthropic/claude-code (15)**: Claude Code là công cụ code agentic chạy trên terminal, hiểu codebase và hỗ trợ code nhanh hơn thông qua ngôn ngữ tự nhiên.
 - **anomalyco/opencode (18)**: Open source coding agent, cung cấp các tùy chọn cài đặt đa dạng và ứng dụng desktop.
 - **awslabs/aidlc-workflows (25)**: AI-Driven Life Cycle (AI-DLC) adaptive workflow steering rules cho [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] agents, biến AI agents thành các quy trình kỹ thuật có thể xác minh và tự sửa lỗi.
-- **addyosmani/agent-skills (28)**: Production-grade engineering skills cho AI coding agents, đóng gói quy trình làm việc, cổng chất lượng và các thực hành tốt nhất.
+- **addyosmani/agent-[[Radar — Tùy chỉnh và Mở rộng Khả năng AI|skills]] (28)**: Production-grade engineering skills cho AI coding agents, đóng gói quy trình làm việc, cổng chất lượng và các thực hành tốt nhất.
 - **qufei1993/skills-hub (29)**: Ứng dụng desktop đa nền tảng để quản lý Agent Skills, đồng bộ chúng tới nhiều công cụ [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]].
 - **zubair-trabzada/geo-seo-claude (38)**: [[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent|GEO]]-first SEO skill cho Claude Code, tối ưu hóa tìm kiếm AI cho website.
 - **teng-lin/[[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent|notebooklm-py]] (41)**: Python API không chính thức và kỹ năng agentic cho Google [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] Notebook, cung cấp quyền truy cập chương trình đầy đủ.

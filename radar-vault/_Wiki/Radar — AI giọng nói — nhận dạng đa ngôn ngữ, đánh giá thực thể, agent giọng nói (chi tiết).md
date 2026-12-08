@@ -24,7 +24,7 @@ Bốn tin và 3 bài arXiv về nhận dạng giọng nói và [[Radar — AI gi
 - Voice Code Bench gia nhập [[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói|Open ASR Leaderboard]] ([[Hugging Face]]): đo lỗi nhận dạng các thực thể quan trọng (email, mã thành viên, lệnh) mà WER coi như mọi từ khác. [[2026-12-03_radar_Voice_Code_Bench_joins_the_Ope|nguồn]]
 - IBM [[Radar — Công cụ và Nền tảng Nghiên cứu & Phân tích|Research]] dựng [[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói|agent giọng nói]] cho các ngôn ngữ Ấn Độ trên nền CUGA. [[2026-11-26_radar_An_Indic_Voice_Agent_with_CUGA|nguồn]]
 - [[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói|Rumble-2-Flash]]: mô hình nhận dạng giọng nói mở 0,5B tham số cho hơn 40 ngôn ngữ, giấy phép Apache 2.0. [[2026-11-21_radar_Rumble-2-Flash_an_open_05B_spe|nguồn]]
-- Quebec (Yarn, Show HN): API timestamp từng từ từ giọng nói, 75% sai lệch dưới 20 ms — cần cho cắt ghép video người nói. [[2026-11-21_radar_Show_HN_An_API_for_word_timest|nguồn]]
+- Quebec (Yarn, Show HN): API [[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói|timestamp]] từng từ từ giọng nói, 75% sai lệch dưới 20 ms — cần cho cắt ghép video người nói. [[2026-11-21_radar_Show_HN_An_API_for_word_timest|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 2 bài arXiv (3/12) về nhận dạng giọng nói ít dữ liệu và SpeechLLM.

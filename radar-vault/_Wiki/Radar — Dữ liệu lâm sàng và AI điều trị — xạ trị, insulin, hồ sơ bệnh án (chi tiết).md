@@ -31,7 +31,7 @@ updated: 2026-12-04
 - LongBEL: liên kết thực thể y sinh (UMLS, SNOMED CT) theo ngữ cảnh dài và nhất quán trong toàn tài liệu thay vì từng đề cập riêng lẻ. [[2026-11-21_radar_LongBEL_Long-Context_and_Docum|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
-1 bài arXiv (3/12) về dự đoán sớm nhiễm khuẩn huyết ở nơi thiếu thiết bị.
+1 bài arXiv (3/12) về dự đoán sớm [[Radar — Dữ liệu lâm sàng và AI điều trị — xạ trị, insulin, hồ sơ bệnh án|nhiễm khuẩn huyết]] ở nơi thiếu thiết bị.
 
 - SEER đoán nhiễm khuẩn huyết trong 30 phút đầu tới cấp cứu chỉ từ sinh hiệu và lý do vào viện (MIMIC-IV-ED, 412.258 lượt): AUROC 0,909 trên tập kiểm tra mù, thử thêm trên MC-MED và eICU [[2026-12-03_radar_Predicting_Sepsis_in_Low-Resou|nguồn]]
 

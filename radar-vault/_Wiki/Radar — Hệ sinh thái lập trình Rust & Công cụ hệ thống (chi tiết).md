@@ -39,7 +39,7 @@ updated: 2026-09-19
   - `sniffnet`: Ứng dụng giám sát lưu lượng mạng đa nền tảng với giao diện trực quan, hỗ trợ lọc lưu lượng, xem thống kê thời gian thực và xuất báo cáo PCAP.
   - `martin`: Máy chủ bản đồ vector viết bằng Rust, có khả năng tạo tile trực tiếp từ cơ sở dữ liệu PostGIS, tệp GeoJSON, PMTiles và MBTiles với tốc độ cực nhanh, tối ưu hóa cho lưu lượng truy cập lớn.
   - `ratatui`: Thư viện Rust chuyên dùng để xây dựng giao diện người dùng trong terminal (TUI), hỗ trợ tạo các ứng dụng dòng lệnh tương tác và dashboard trực quan.
-  - `rustdesk`: Ứng dụng điều khiển máy tính từ xa mã nguồn mở viết bằng Rust, hỗ trợ tự lưu trữ (self-hosting) để đảm bảo an toàn dữ liệu, thay thế cho TeamViewer.
+  - `rustdesk`: Ứng dụng điều khiển máy tính từ xa mã nguồn mở viết bằng Rust, hỗ trợ tự lưu trữ (self-hosting) để đảm bảo an toàn dữ liệu, thay thế cho [[Radar — Chuỗi lỗ hổng thực thi mã từ xa nguy cơ tối đa (CVSS 10.0) trên TeamViewer|TeamViewer]].
   - `zoxide`: Công cụ thay thế lệnh `cd` thông minh hơn, tự động ghi nhớ các thư mục thường xuyên truy cập để người dùng di chuyển nhanh bằng vài phím gõ.
 
 ## Nguồn (15)

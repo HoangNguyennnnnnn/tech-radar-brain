@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Agent Lightning
 - Strands Agents
@@ -8,12 +7,13 @@ aliases:
 - Ouroboros
 - Agentic RL
 source_count: 5
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-10-08'
 ---
 

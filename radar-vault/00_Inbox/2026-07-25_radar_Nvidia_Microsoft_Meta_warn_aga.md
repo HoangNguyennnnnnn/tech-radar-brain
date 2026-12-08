@@ -61,10 +61,10 @@ Elon Musk , who runs an AI business under his rocket company SpaceX , also appli
 
 Read more CNBC tech news 
 How cryptography guards what matters most: Visualization 
-The cyber industry’s ‘open secret’: AI attacks are overwhelming the firms meant to stop them 
-Tesla Chair Robyn Denholm says company hasn’t reached merger agreement with SpaceX 
-Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies 
-Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness 
+Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show 
+Bezos’ Blue Origin valued at roughly $140 billion after closing first outside funding round 
+OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks 
+Jensen Huang’s drubbing in Washington has open-source AI developers on edge 
 
 OpenAI and Anthropic did not sign the letter. Both companies, which are each valued at nearly $1 trillion, are gearing up for potentially massive initial public offerings that could land as soon as this year. Anthropic confidentially filed its prospectus with the Securities and Exchange Commission in June, and OpenAI followed suit days later. 
 Greg Brockman, OpenAI's president, said Thursday that the company believes in broad access, and that he has not been involved in any conversations with the Trump administration about potentially banning Chinese open-weight models in the U.S. 

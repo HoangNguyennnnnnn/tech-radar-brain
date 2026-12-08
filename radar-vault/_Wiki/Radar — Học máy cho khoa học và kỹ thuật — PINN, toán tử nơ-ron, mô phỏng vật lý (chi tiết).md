@@ -31,7 +31,7 @@ updated: 2026-12-04
 - Điều kiện hoá theo trạng thái PDE cho bộ tối ưu học được của mạng nơ-ron có ràng buộc vật lý ([[Radar — Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý|PINN]]). [[2026-11-21_radar_PDE-State_Conditioning_for_Lea|nguồn]]
 - Học liên kết mô hình thay thế khí động học ô tô bằng bộ tối ưu phổ — CFD mất hàng giờ, dữ liệu thiết kế là tài sản độc quyền của từng hãng. [[2026-11-21_radar_Federated_Learning_of_Car_Aero|nguồn]]
 - DS3M: mô hình không gian trạng thái có cấu trúc sâu cho nhận dạng hệ động lực phi tuyến, chạy hiệu quả trên phần cứng hiện đại. [[2026-11-21_radar_DS3M_Deep_structured_state_spa|nguồn]]
-- Vượt rào rời rạc hoá khi học mô phỏng vật lý liên tục từ quan sát thưa và phân bố ngẫu nhiên. [[2026-11-21_radar_Breaking_the_Discretization_Ba|nguồn]]
+- Vượt rào rời rạc hoá khi học [[Radar — Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý|mô phỏng vật lý]] liên tục từ quan sát thưa và phân bố ngẫu nhiên. [[2026-11-21_radar_Breaking_the_Discretization_Ba|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 5 bài arXiv (3/12) về học máy cho vật lý, hoá học và kỹ thuật.

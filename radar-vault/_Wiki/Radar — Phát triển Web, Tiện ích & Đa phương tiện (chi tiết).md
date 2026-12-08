@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 15
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-10-08'
-status: draft
-source_count: 15
 ---
 
 # Phát triển Web, Tiện ích & Đa phương tiện — Chi tiết

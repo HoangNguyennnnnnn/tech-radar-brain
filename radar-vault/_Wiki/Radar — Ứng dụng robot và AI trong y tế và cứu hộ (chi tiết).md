@@ -16,7 +16,7 @@ updated: 2026-12-07
 
 ## Tổng hợp đầy đủ
 
-Công nghệ AI và robot đang được đưa vào giải quyết các tình huống khẩn cấp trong y tế và cứu hộ. [[NVIDIA]] hợp tác với cơ quan [[Radar — Ứng dụng robot và AI trong y tế và cứu hộ|ARPA-H]] nhằm cung cấp bộ công cụ NVIDIA Isaac for Healthcare, giúp mô phỏng và huấn luyện các robot y tế có khả năng can thiệp điều trị đột quỵ cho bệnh nhân sống xa các trung tâm y tế chuyên khoa. Ở lĩnh vực ứng cứu thảm họa, DARPA đã kết thúc cuộc thi kéo dài 3 năm DARPA Triage Challenge tại Disaster City (Texas). 10 đội thi kết hợp giữa robot mặt đất tự hành, drone và con người đã tranh tài trong không gian mô phỏng sự cố hàng loạt (sập nhà, tai nạn máy bay) để phân loại thương bệnh binh và phân bổ nguồn lực y tế tối ưu.
+Công nghệ AI và robot đang được đưa vào giải quyết các tình huống khẩn cấp trong y tế và cứu hộ. [[NVIDIA]] hợp tác với cơ quan [[Radar — Ứng dụng robot và AI trong y tế và cứu hộ|ARPA-H]] nhằm cung cấp bộ công cụ [[NVIDIA]] [[Radar — Ứng dụng robot và AI trong y tế và cứu hộ|Isaac for Healthcare]], giúp mô phỏng và huấn luyện các robot y tế có khả năng can thiệp điều trị đột quỵ cho bệnh nhân sống xa các trung tâm y tế chuyên khoa. Ở lĩnh vực ứng cứu thảm họa, DARPA đã kết thúc cuộc thi kéo dài 3 năm DARPA Triage Challenge tại Disaster City (Texas). 10 đội thi kết hợp giữa robot mặt đất tự hành, drone và con người đã tranh tài trong không gian mô phỏng sự cố hàng loạt (sập nhà, tai nạn máy bay) để phân loại thương bệnh binh và phân bổ nguồn lực y tế tối ưu.
 
 ---
 

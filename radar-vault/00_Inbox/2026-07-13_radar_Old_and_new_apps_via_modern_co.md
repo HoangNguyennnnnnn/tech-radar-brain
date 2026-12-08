@@ -57,34 +57,34 @@ Like Loading...
 
 Recent Comments 
 
-| | bengreen on More posts, letters, talks, pe… |
+| | twinheterodox on Who owns the embedding of your… |
 |---|---|
-| | Gurmeet Bagga on New SAIR competition: the Unde… |
+| | observant514d6e4806 on A digestion of unit distance… |
+| | Anonymous on A mathematical formalisation o… |
+| | Anonymous on More posts, letters, talks, pe… |
+| | Anonymous on New SAIR competition: the Unde… |
+| | Anonymous on Finite-Time Singularity Format… |
+| | Anonymous on More posts, letters, talks, pe… |
+| | Anonymous on More posts, letters, talks, pe… |
+| | Tom Copeland on More posts, letters, talks, pe… |
+| | Anonymous on More posts, letters, talks, pe… |
+| | Anonymous on More posts, letters, talks, pe… |
+| | Anonymous on More posts, letters, talks, pe… |
 | | twinheterodox on More posts, letters, talks, pe… |
-| | Anonymous on New SAIR competition: the Unde… |
-| | just different on New SAIR competition: the Unde… |
-| | Kęstutis on More posts, letters, talks, pe… |
-| | Andrey Tsvetkov on A digestion of unit distance… |
-| | Anonymous on New SAIR competition: the Unde… |
-| | Grigori Avramidi on New SAIR competition: the Unde… |
-| | Anonymous on New SAIR competition: the Unde… |
-| | Anonymous on Who owns the embedding of your… |
-| | AC Evoy on A sketch of the proof of non-e… |
-| | Daniel Pezzi on New SAIR competition: the Unde… |
-| | jmdpark on New SAIR competition: the Unde… |
-| | old-bielefelder on New SAIR competition: the Unde… | 
+| | bengreen on More posts, letters, talks, pe… |
+| | Gurmeet Bagga on New SAIR competition: the Unde… | 
 
 Top Posts 
 New SAIR competition: the Understanding challenge 
-Who owns the embedding of your mathematics? 
-More posts, letters, talks, petitions, resources 
 A Severe Misalignment of AI in Mathematics 
+More posts, letters, talks, petitions, resources 
+Who owns the embedding of your mathematics? 
 G.R.H. Polymath 
 Unforced Euler singularity, unforced Navier-Stokes singularity, and the Generalized Riemann Hypothesis 
 Career advice 
-Books 
 What mathematicians should know about the Lean Theorem Prover: questions of reliability and AI 
-The Future of Mathematics 
+Books 
+Mathematics has changed. Let's act like it 
 
 Archives 
 December 2026 (4) 

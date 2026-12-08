@@ -16,7 +16,7 @@ updated: 2026-12-07
 
 ## Tổng hợp đầy đủ
 
-Để giải quyết bài toán thời gian và chi phí xây dựng lò phản ứng hạt nhân phục vụ nhu cầu năng lượng của các trung tâm dữ liệu, startup [[Radar — Ứng dụng robot AI trong chế tạo lò phản ứng hạt nhân|Everstar]] (thành lập năm 2024) giới thiệu hai giải pháp cốt lõi. Đầu tiên là Gordian — hệ thống AI giúp tự động hóa quy trình chuẩn bị hồ sơ quản lý pháp lý. Thứ hai là Titan — dự án ứng dụng robot, cảm biến tích hợp và thị giác máy tính vào cơ sở chế tạo linh kiện lò phản ứng. Everstar đặt mục tiêu đưa thời gian và chi phí xây dựng lò phản ứng hạt nhân tại Mỹ về mức 2,5 tỷ USD/lò trong vòng 5-6 năm, tương đương với tốc độ thi công hiện tại của Trung Quốc.
+Để giải quyết bài toán thời gian và chi phí xây dựng lò phản ứng hạt nhân phục vụ nhu cầu [[Radar — Hạ tầng, Phần cứng và Năng lượng|năng lượng]] của các trung tâm dữ liệu, startup [[Radar — Ứng dụng robot AI trong chế tạo lò phản ứng hạt nhân|Everstar]] (thành lập năm 2024) giới thiệu hai giải pháp cốt lõi. Đầu tiên là [[Radar — Ứng dụng robot AI trong chế tạo lò phản ứng hạt nhân|Gordian]] — hệ thống AI giúp tự động hóa quy trình chuẩn bị hồ sơ quản lý pháp lý. Thứ hai là Titan — dự án ứng dụng robot, cảm biến tích hợp và thị giác máy tính vào cơ sở chế tạo linh kiện lò phản ứng. Everstar đặt mục tiêu đưa thời gian và chi phí xây dựng lò phản ứng hạt nhân tại Mỹ về mức 2,5 tỷ USD/lò trong vòng 5-6 năm, tương đương với tốc độ thi công hiện tại của Trung Quốc.
 
 ---
 

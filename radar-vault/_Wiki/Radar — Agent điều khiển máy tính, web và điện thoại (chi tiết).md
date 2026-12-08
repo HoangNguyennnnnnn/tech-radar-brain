@@ -31,7 +31,7 @@ Tin và nghiên cứu về agent dùng máy tính, trình duyệt và điện th
 
 - [[Radar — Agent điều khiển máy tính, web và điện thoại|CUAnything]]: biến bài thi agent dạng API thành môi trường giao diện đồ hoạ để thử agent nhìn màn hình, giữ nguyên tiêu chí chấm [[2026-12-03_radar_CUAnything_Turning_Programmati|nguồn]]
 - [[Radar — Agent điều khiển máy tính, web và điện thoại|SparseGUI]]: attention thưa học được giúp agent GUI dài hạn giữ chi tiết ảnh màn hình từ nhiều bước trước mà không tốn chi phí attention đầy đủ [[2026-12-03_radar_SparseGUI_Accelerating_Long-Ho|nguồn]]
-- Đo agent điều khiển máy tính chạy trên máy cá nhân ([[Radar — Agent điều khiển máy tính, web và điện thoại|UI-TARS]], OSWorld) bằng độ trễ, token, [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ|VRAM]] thay vì chỉ đúng/sai; phát hiện 3 nút cổ chai, trong đó trạng thái phục vụ chiếm [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ|VRAM]] hơn cả trọng số [[2026-12-03_radar_Beyond_Binary_Benchmarks_Telem|nguồn]]
+- Đo agent điều khiển máy tính chạy trên máy cá nhân ([[Radar — Agent điều khiển máy tính, web và điện thoại|UI-TARS]], [[Radar — Agent điều khiển máy tính, web và điện thoại|OSWorld]]) bằng độ trễ, token, [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ|VRAM]] thay vì chỉ đúng/sai; phát hiện 3 nút cổ chai, trong đó trạng thái phục vụ chiếm [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ|VRAM]] hơn cả trọng số [[2026-12-03_radar_Beyond_Binary_Benchmarks_Telem|nguồn]]
 
 ## Nguồn (10)
 - [[2026-12-03_radar_CUAnything_Turning_Programmati|CUAnything: Turning Programmatic Workflows into Computer-Use Environments]] · [link](https://arxiv.org/abs/2612.02927) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

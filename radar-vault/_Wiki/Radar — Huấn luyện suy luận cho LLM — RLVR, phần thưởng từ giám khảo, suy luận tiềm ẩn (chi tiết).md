@@ -29,7 +29,7 @@ updated: 2026-12-04
 - Giám sát quá trình tầm ngắn cho sinh văn bản dài bằng RL — tối ưu cả tài liệu bằng một phần thưởng kết quả thì khó định vị lỗi. [[2026-11-24_radar_Breaking_the_Long_Horizon_Shor|nguồn]]
 - VisAlloc: phân bổ giám sát thị giác cho tự [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|chưng cất on-policy]] ở MLLM — không phải mẫu nào cũng hưởng lợi như nhau từ hướng dẫn thị giác. [[2026-11-21_radar_VisAlloc_Allocating_Visual_Sup|nguồn]]
 - RLCDR: huấn luyện LLM bằng phần thưởng quyết định đã hiệu chỉnh — giám khảo biết mình chắc tới đâu, vì điểm của [[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|reward model]] và [[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|LLM judge]] không phải xác suất. [[2026-11-21_radar_Calibrated_Decision_Rewards_Tr|nguồn]]
-- 'Điểm mù lan truyền, tri thức ở lại': RL thừa hưởng gì từ LLM judge — 814 lần chạy RL dạy mô hình 7–8B trả lời câu hỏi sách đóng hoặc từ chối. [[2026-11-21_radar_Blind_Spots_Travel_Knowledge_S|nguồn]]
+- 'Điểm mù lan truyền, tri thức ở lại': RL thừa hưởng gì từ [[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|LLM judge]] — 814 lần chạy RL dạy mô hình 7–8B trả lời câu hỏi sách đóng hoặc từ chối. [[2026-11-21_radar_Blind_Spots_Travel_Knowledge_S|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 4 bài arXiv (3/12) về hậu huấn luyện và suy luận toán.

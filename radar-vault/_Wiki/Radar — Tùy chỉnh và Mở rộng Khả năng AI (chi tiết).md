@@ -16,8 +16,8 @@ updated: 2026-11-01
 
 ## Tổng hợp đầy đủ
 
-- **Tùy chỉnh Mô hình và Prompt:** Jailbreaks (7) là một bộ sưu tập các prompt hệ thống, khóa persona, chính sách workspace cho các mô hình AI. Jan (1) cho phép tạo các trợ lý tùy chỉnh.
-- **Mở rộng Khả năng với [[Radar — Tùy chỉnh và Mở rộng Khả năng AI|Skills]]:** Agent Skills (35) định nghĩa một định dạng mở để cung cấp cho [[AI Agent]] các khả năng và chuyên môn mới. [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent|Expo Skills]] (8), [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent|Higgsfield AI]] Skills (11), Hallmark (36) là các ví dụ về các bộ kỹ năng cụ thể.
+- **Tùy chỉnh Mô hình và Prompt:** Jailbreaks (7) là một bộ sưu tập các prompt hệ thống, khóa [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|persona]], chính sách workspace cho các mô hình AI. Jan (1) cho phép tạo các trợ lý tùy chỉnh.
+- **Mở rộng Khả năng với [[Radar — Tùy chỉnh và Mở rộng Khả năng AI|Skills]]:** Agent Skills (35) định nghĩa một định dạng mở để cung cấp cho [[AI Agent]] các khả năng và chuyên môn mới. [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent|Expo Skills]] (8), [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent|Higgsfield AI]] [[Radar — Tùy chỉnh và Mở rộng Khả năng AI|Skills]] (11), Hallmark (36) là các ví dụ về các bộ kỹ năng cụ thể.
 - **Framework Agent và Tùy chỉnh:** CrewAI (32) là một framework cho phép tạo ra các AI cộng tác với khả năng tùy chỉnh cao. Open Duet (45) cho phép tạo các [[AI Agent]] được đặt tên với hướng dẫn, bộ nhớ và quy trình làm việc riêng. Codync (58) cho phép nhắn tin với các [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI coding agent]] đã tùy chỉnh.
 
 ## Nguồn (12)

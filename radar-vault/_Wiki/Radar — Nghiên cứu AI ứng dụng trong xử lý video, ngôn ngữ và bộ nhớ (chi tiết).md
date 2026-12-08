@@ -18,10 +18,10 @@ updated: 2026-12-07
 
 Các công trình nghiên cứu ứng dụng đạt nhiều kết quả đột phá:
 - **Bộ nhớ AI ([[Radar — Nghiên cứu AI ứng dụng trong xử lý video, ngôn ngữ và bộ nhớ|MindMem]])**: Mô phỏng hệ thống tự ghi nhớ (SMS) của tâm lý học, kết hợp trạng thái tinh thần của nhân vật và người dùng, vượt trội các phương pháp tìm kiếm độ tương đồng ngữ cảnh thông thường.
-- **Nhận dạng video (VideoSTORM)**: Trích xuất tóm tắt hành động toàn cục để quay lại điều chỉnh các đặc trưng trung gian, lập kỷ lục mới trên các bộ dữ liệu Kinetics-600 và Diving48.
-- **Toán học (HYMath)**: [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|Tencent]] tối ưu mô hình mở hỗ trợ giải toán và chứng minh định lý.
+- **Nhận dạng video ([[Radar — Nghiên cứu AI ứng dụng trong xử lý video, ngôn ngữ và bộ nhớ|VideoSTORM]])**: Trích xuất tóm tắt hành động toàn cục để quay lại điều chỉnh các [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] trung gian, lập kỷ lục mới trên các bộ dữ liệu Kinetics-600 và Diving48.
+- **Toán học (HYMath)**: [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|Tencent]] tối ưu [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người|mô hình mở]] hỗ trợ giải toán và chứng minh định lý.
 - **Hệ thống gợi ý (USD)**: Gom nhóm các vector logit có tính tương đồng ngữ nghĩa để cải thiện quá trình giải mã (decoding) gợi ý sản phẩm tiếp theo.
-- **Dự báo giao thông (TraffiCL)**: Hệ thống học liên tục phân định các trạng thái vận hành cục bộ và kịch bản [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]] toàn cục để tránh [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|quên]] kiến thức cũ.
+- **[[Radar — AI cho cộng đồng — sơ tán cháy rừng và hỗ trợ an ninh lương thực|Dự báo giao thông]] (TraffiCL)**: Hệ thống học liên tục phân định các trạng thái vận hành cục bộ và kịch bản [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]] toàn cục để tránh [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|quên]] kiến thức cũ.
 - **Thị giác không-thời gian (SPARK)**: Tích hợp thuật toán tìm kiếm MCTS với phần thưởng thị giác giúp VLM tự cải thiện đường hướng suy luận dựa trên hình ảnh.
 
 ## Nguồn (9)

@@ -1,8 +1,16 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["LLM UI Smells", "AI UI Generation", "Scroll Parallax", "Glassmorphic"]
-updated: 2026-12-07
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+aliases:
+- LLM UI Smells
+- AI UI Generation
+- Scroll Parallax
+- Glassmorphic
+updated: '2026-12-08'
 status: draft
 source_count: 1
 ---
@@ -28,3 +36,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-07_radar_LLM_UI_smells_and_how_to_avoid|LLM UI smells and how to avoid them]] · [link](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) · 📅 Sun, 06 Dec 2026 13:36:11 +0000
+
+## Liên quan
+- [[Radar — Nhận thức về giá trị kỹ năng lập trình và tác động của AI trong phát triển phần]]

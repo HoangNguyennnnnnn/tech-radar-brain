@@ -30,7 +30,7 @@ updated: 2026-12-04
 **🔄 Bổ sung 2026-12-04:**
 3 bài arXiv (3/12) về AI cho tiêu bản bệnh học, [[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu|điện tâm đồ]] và nha khoa.
 
-- DUET: phát hiện 2 kiểu hỏng ngoài phân phối của mô hình phân đoạn khối u trên tiêu bản số, dựa vào chính [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|embedding]] của bộ mã hoá [[2026-12-03_radar_DUET_A_Dual_Horizon_Pipeline_f|nguồn]]
+- [[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu|DUET]]: phát hiện 2 kiểu hỏng ngoài phân phối của mô hình phân đoạn khối u trên tiêu bản số, dựa vào chính [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|embedding]] của bộ mã hoá [[2026-12-03_radar_DUET_A_Dual_Horizon_Pipeline_f|nguồn]]
 - MCSP: sinh răng bị mất bằng mô hình khuếch tán có ràng buộc nhất quán nhiều góc nhìn và tiên nghiệm hình dạng [[2026-12-03_radar_MCSP_Incorporating_multi-view_|nguồn]]
 - Mô phỏng nhiễu ở từng điện cực và dựng lại điện tâm đồ 12 chuyển đạo bị nhiễu, có thử với nhiễu thật [[2026-12-03_radar_Electrode-level_artifact_simul|nguồn]]
 

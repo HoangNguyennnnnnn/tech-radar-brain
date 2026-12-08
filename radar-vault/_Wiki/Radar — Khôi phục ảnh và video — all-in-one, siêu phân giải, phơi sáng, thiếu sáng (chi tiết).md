@@ -23,7 +23,7 @@ updated: 2026-12-04
 - [[Radar — Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng|Siêu phân giải]] dựa trên ảnh tham chiếu chính xác hơn: chỉ chuyển phần chi tiết tin cậy, tránh chi tiết trông thuyết phục nhưng sai nội dung. [[2026-11-27_radar_Recovering_What_Matters_Transf|nguồn]]
 - Trình mô phỏng 3D sinh dữ liệu có nhãn cho [[Radar — Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng|camera SPAD]] thụ động (photon đơn, [[Radar — Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng|phơi sáng]] ngắn cho thiếu sáng) vốn khan hiếm dữ liệu. [[2026-11-27_radar_A_3D_Simulator_for_Passive_SPA|nguồn]]
 - Khôi phục và tăng cường video zero-shot với sự hỗ trợ của mô hình khuếch tán video, tránh nhấp nháy theo thời gian khi áp phương pháp ảnh lên video. [[2026-11-21_radar_Zero-Shot_Video_Restoration_an|nguồn]]
-- Xét lại hiệu chỉnh [[Radar — Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng|phơi sáng]] cho suy giảm không đồng đều theo không gian — nhiều lỗi phơi sáng cùng tồn tại trong một ảnh thực. [[2026-11-21_radar_Rethinking_Exposure_Correction|nguồn]]
+- Xét lại hiệu chỉnh [[Radar — Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng|phơi sáng]] cho suy giảm không đồng đều theo không gian — nhiều lỗi [[Radar — Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng|phơi sáng]] cùng tồn tại trong một ảnh thực. [[2026-11-21_radar_Rethinking_Exposure_Correction|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 3 bài arXiv (3/12) về khôi phục và tô màu ảnh, video.

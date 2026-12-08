@@ -29,7 +29,7 @@ updated: '2026-12-07'
 
 - `ui-ux-pro-max-skill` ra mắt v2.0 bổ sung bộ tạo hệ thống thiết kế (Design System Generator) tự động cho agent.
 - Nghiên cứu `edu-spec` thiết lập phương pháp luận SDD (Specification-Driven Development) đóng gói thành 15 kỹ năng cho [[AI Agent]] hỗ trợ giảng viên.
-- Dự án `wechat-selkies` đóng gói WeChat/QQ Linux vào Docker, cho phép AI Agent điều khiển qua WebRTC và API.
+- Dự án `wechat-selkies` đóng gói WeChat/QQ Linux vào Docker, cho phép [[AI Agent]] điều khiển qua WebRTC và API.
 - Công cụ `icm-architect` biến cấu trúc thư mục máy tính thành kiến trúc hoạt động cho AI agent theo phương pháp ICM.
 
 ## Chi tiết

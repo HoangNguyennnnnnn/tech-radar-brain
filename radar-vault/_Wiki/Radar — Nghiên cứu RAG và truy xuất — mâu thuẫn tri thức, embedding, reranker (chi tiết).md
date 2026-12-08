@@ -28,7 +28,7 @@ updated: 2026-12-04
 - BRAG: RAG theo khung Bayes — học từ phản hồi về thứ đã truy xuất trong một khung tổng quát giải thích khi nào cách nào phù hợp, thay cho các [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|heuristic]] rời rạc. [[2026-11-27_radar_BRAG_Bayesian_Retrieval_Augmen|nguồn]]
 - Sửa mâu thuẫn và đo khả năng khái quát của 'ngân hàng ngữ cảnh' cho text-to-SQL doanh nghiệp — ví dụ truy vấn, định nghĩa chỉ số do nhiều analyst thêm dần qua nhiều năm. [[2026-11-24_radar_Know_Your_Context_Bank_Repairi|nguồn]]
 - SPARK: điều chỉnh mức tham gia của tri thức tham số để RAG trung thực — mâu thuẫn giữa ngữ cảnh truy xuất và tri thức sẵn có làm LLM dựa sai nguồn. [[2026-11-21_radar_SPARK_Adaptive_Parametric_Know|nguồn]]
-- Khảo sát và lộ trình cho [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|embedding]] đa phương thức hợp nhất (omnimodal) — nghiên cứu embedding hiện phân mảnh theo từng phương thức. [[2026-11-21_radar_From_Fragmentation_to_Fusion_A|nguồn]]
+- Khảo sát và lộ trình cho [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|embedding]] đa phương thức hợp nhất (omnimodal) — nghiên cứu [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|embedding]] hiện phân mảnh theo từng phương thức. [[2026-11-21_radar_From_Fragmentation_to_Fusion_A|nguồn]]
 - DEO: tối ưu embedding trực tiếp không cần huấn luyện để truy xuất đúng với câu hỏi có phủ định và loại trừ. [[2026-11-21_radar_DEO_Training-Free_Direct_Embed|nguồn]]
 - 'Hỏi mà vẫn sót': độ bao phủ quyết định khi hỏi dữ liệu có cấu trúc bằng ngôn ngữ tự nhiên — nhận ra câu hỏi có nhiều cách hiểu tính toán. [[2026-11-21_radar_Asking_but_Missing_Decision_Co|nguồn]]
 

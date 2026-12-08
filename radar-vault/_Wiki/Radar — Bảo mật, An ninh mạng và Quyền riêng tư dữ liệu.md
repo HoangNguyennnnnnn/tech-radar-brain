@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Quyền riêng tư dữ liệu
 source_count: 4
@@ -8,8 +9,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-07-03'
+updated: '2026-12-08'
 ---
 
 # Bảo mật, An ninh mạng và Quyền riêng tư dữ liệu
@@ -34,6 +34,7 @@ updated: '2026-07-03'
 - [[2026-07-03_radar_US_government_says_it_got_hack|US government says it got hacked — again]] · [link](https://techcrunch.com/2026/07/02/us-government-says-it-got-hacked-again/) · 📅 Thu, 02 Jul 2026 14:22:36 +0000
 
 ## Liên quan
+- [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point]]
 - [[Radar — Chính sách Bản quyền và Thu thập Dữ liệu Web]]
 - [[Radar — Chính sách Bản quyền và Thu thập Dữ liệu Web (chi tiết)]]
 - [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu]]

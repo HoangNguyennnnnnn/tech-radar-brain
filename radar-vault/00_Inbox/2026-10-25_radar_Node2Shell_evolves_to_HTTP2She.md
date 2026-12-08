@@ -229,6 +229,14 @@ https://www.aikido.dev/blog/python-packages-vulnerable-node2shell-brotli-cve-202
 
 Recently Added 
 
+December 7, 2026 
+
+Stolen HashiCorp release keys put Terraform and Vault users at risk 
+
+Stolen CI credentials could let an attacker sign and publish HashiCorp releases. No malicious release found yet. Here's what to do until they're rotated. 
+
+Read more 
+
 December 1, 2026 
 
 Aikido Deep Review caught an XSS in WordPress only 10 minutes after it was committed 
@@ -242,13 +250,5 @@ November 27, 2026
 Preparing for the future AI cryptography break 
 
 Rumors say AI could break encryption like RSA. Learn what a real break would mean and how a cryptography inventory helps you prepare. 
-
-Read more 
-
-November 24, 2026 
-
-Attackers use Hugging Face’s AI to make phishing pages 
-
-We found 42 phishing pages on Hugging Face Spaces, many built by prompting HuggingFace's own AI website builder. All of them are offline now. 
 
 Read more

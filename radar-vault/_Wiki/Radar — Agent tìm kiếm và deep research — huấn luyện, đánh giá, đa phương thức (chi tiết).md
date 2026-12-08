@@ -24,7 +24,7 @@ updated: 2026-12-04
 - Gán tín dụng dựa trên bằng chứng cho mô hình ngôn ngữ có tìm kiếm — thưởng theo đáp án cuối chia đều công cho mọi lượt tìm, bất kể lượt nào thật sự giúp. [[2026-11-21_radar_Evidence-Based_Credit_Assignme|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
-1 bài arXiv (3/12) về mở rộng huấn luyện agent deep research bằng môi trường mô phỏng.
+1 bài arXiv (3/12) về mở rộng huấn luyện agent deep research bằng [[Radar — Agent tìm kiếm và deep research — huấn luyện, đánh giá, đa phương thức|môi trường mô phỏng]].
 
 - DR Tulu 2: dựng môi trường mô phỏng để huấn luyện RL dài hạn cho agent deep research thay cho gọi API tìm web thật vừa chậm vừa đắt [[2026-12-03_radar_DR_Tulu_2_Scaling_Simulated_En|nguồn]]
 

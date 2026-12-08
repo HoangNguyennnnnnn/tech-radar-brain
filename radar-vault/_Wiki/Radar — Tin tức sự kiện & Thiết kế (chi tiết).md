@@ -27,7 +27,7 @@ Dưới đây là bản cập nhật tích hợp đầy đủ thông tin cũ và
   - **Lộ trình & Quyền lợi**: 
     - Tám startup được chọn sẽ thuyết trình trực tiếp tại sự kiện Stripe Tour Sydney trước các nhà đầu tư hàng đầu và báo chí/truyền thông quốc tế. 
     - Ba dự án xuất sắc nhất (Top 3) sẽ nhận tới 15.000 USD dưới dạng tín dụng phí giao dịch Stripe. 
-    - Đặc biệt, quán quân của cuộc thi sẽ giành quyền tham gia trực tiếp vào Startup Battlefield 200 – một trong những đấu trường khởi nghiệp danh giá nhất thế giới tại sự kiện TechCrunch Disrupt 2026 diễn ra vào tháng 10 tại San Francisco.
+    - Đặc biệt, quán quân của cuộc thi sẽ giành quyền tham gia trực tiếp vào Startup Battlefield 200 – một trong những đấu trường khởi nghiệp danh giá nhất thế giới tại sự kiện [[Radar — Sự kiện Công nghệ TechCrunch Disrupt 2026|TechCrunch]] Disrupt 2026 diễn ra vào tháng 10 tại San Francisco.
   - **Lịch sử cuộc thi**: Trong lịch sử cuộc thi năm 2017 tại Sydney, quán quân HealthMatch đã gọi vốn thành công hơn 25 triệu USD và á quân FluroSat (nay là Regrow Agriculture) đã huy động được hơn 60 triệu USD.
 
 - **Hình nền nghệ thuật tháng 7/2026**: Smashing Magazine tiếp tục truyền thống hơn 15 năm qua bằng việc phát hành bộ sưu tập hình nền máy tính tháng 7/2026. Các tác phẩm được thiết kế hoàn toàn tự do bởi các nghệ sĩ và nhà thiết kế trên khắp thế giới, ghi lại những khoảnh khắc đặc trưng của mùa hè như tiếng mưa sau ngày nắng nóng, trăng lên hay hoạt động bơi lội hồ mùa hè.

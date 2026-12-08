@@ -27,7 +27,7 @@ Tin và nghiên cứu về cách [[Radar — Nghiên cứu tối ưu hóa thuậ
 - Đánh giá tóm tắt nội dung phân cấp theo khung tốc độ–méo (rate–distortion) cho nội dung do mô hình sinh. [[2026-11-21_radar_Rate-distortion_Assessment_for|nguồn]]
 - Phương pháp Bayes nhanh để định lượng [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]] khi đánh giá AI thưa: prior Beta yếu chọn từ số liệu đánh giá công khai, cập nhật chính xác từ tối đa 31 kết quả. [[2026-11-21_radar_Fast_Bayesian_Methods_for_Unce|nguồn]]
 - [[NVIDIA]] giới thiệu [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|AutoFA]] — hướng tới cải thiện mô hình AI có mục tiêu. [[2026-12-01_radar_AutoFA_Towards_Targeted_AI_Imp|nguồn]]
-- [[Hugging Face]]: hướng dẫn xây và duy trì một bộ đánh giá agentic — giao tác vụ, kiểm tra câu trả lời/hành động, cho điểm. [[2026-11-24_radar_How_to_build_and_maintain_an_a|nguồn]]
+- [[Hugging Face]]: hướng dẫn xây và duy trì một bộ [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|đánh giá agentic]] — giao tác vụ, kiểm tra câu trả lời/hành động, cho điểm. [[2026-11-24_radar_How_to_build_and_maintain_an_a|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 7 bài arXiv (đăng 3/12) xem lại chính thước đo AI: giám khảo LLM, độ hợp lệ của benchmark và cách so sánh phương pháp.

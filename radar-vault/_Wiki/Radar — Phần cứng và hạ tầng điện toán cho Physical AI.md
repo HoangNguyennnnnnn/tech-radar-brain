@@ -28,7 +28,7 @@ updated: '2026-12-07'
 - e-con Systems ra mắt nền tảng máy tính Edge AI "Darsi Ultra" tích hợp vi xử lý [[NVIDIA]] Jetson Thor T5000 hỗ trợ 16 luồng camera GMSL.
 - Intel đẩy mạnh chiến lược Physical AI và Robotics dưới sự dẫn dắt của Nagesh Puppala thuộc Client Computing Group.
 - MassRobotics, AWS và NVIDIA mở đăng ký chương trình Physical AI Fellowship khóa 3 cho các startup robot với hỗ trợ lên tới 200.000 USD credit AWS.
-- NVIDIA giới thiệu dòng card đồ họa GeForce RTX 50 Series kiến trúc Blackwell và hệ thống RTX Spark PC tích hợp [[Radar — Chạy LLM cục bộ — lượng tử ≤3-bit, MoE trên SSD, llama.cpp cho AMD|AI cục bộ]].
+- [[NVIDIA]] giới thiệu dòng card đồ họa GeForce RTX 50 Series kiến trúc Blackwell và hệ thống RTX Spark PC tích hợp [[Radar — Chạy LLM cục bộ — lượng tử ≤3-bit, MoE trên SSD, llama.cpp cho AMD|AI cục bộ]].
 
 ## Chi tiết
 

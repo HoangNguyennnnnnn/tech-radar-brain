@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - InferenceX
 - TensorFold
@@ -12,9 +6,15 @@ aliases:
 - Roundhouse
 - Iced
 - Chandra OCR
-updated: '2026-10-08'
-status: draft
 source_count: 15
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-10-08'
 ---
 
 # Thư viện Lập trình, Phát triển Web & Nghiên cứu Hiệu năng

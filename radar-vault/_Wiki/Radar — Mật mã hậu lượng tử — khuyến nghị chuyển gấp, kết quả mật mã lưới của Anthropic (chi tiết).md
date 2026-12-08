@@ -7,7 +7,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-detail
 type: note
-updated: 2026-12-06
+updated: '2026-12-08'
 ---
 
 # Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic — Chi tiết
@@ -16,7 +16,7 @@ updated: 2026-12-06
 
 ## Tổng hợp đầy đủ
 
-Mười tin từ 29/11 đến 05/12 kể một chuỗi liền mạch: một lab AI công bố kết quả mật mã lưới, NSA hối thúc chuyển sang mật mã hậu lượng tử, tin đồn [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic|ECC P-256]] bị phá lan ra, rồi Anthropic và OpenAI ra tuyên bố chung.
+Mười tin từ 29/11 đến 05/12 kể một chuỗi liền mạch: một lab AI công bố kết quả [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic|mật mã lưới]], NSA hối thúc chuyển sang mật mã hậu lượng tử, tin đồn [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic|ECC P-256]] bị phá lan ra, rồi Anthropic và OpenAI ra tuyên bố chung.
 
 ### Kết quả mật mã lưới của Anthropic (17/11 – 01/12)
 
@@ -55,3 +55,6 @@ Mười tin từ 29/11 đến 05/12 kể một chuỗi liền mạch: một lab 
 - [[2026-12-05_radar_I_just_heard_from_a_reliable_s|I just heard from a reliable source that ECC P-256 was broken]] · [link](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html) · 📅 Fri, 04 Dec 2026 21:25:29 +0000
 - [[2026-12-05_radar_Did_AI_rediscover_a_cryptograp|Did AI rediscover a cryptographic attack NSA had known since 2015?]] · [link](https://an.dywa.ng/ecc.html) · 📅 Fri, 04 Dec 2026 16:00:11 +0000
 - [[2026-12-06_radar_Joint_statement_from_Anthropic|Joint statement from Anthropic and OpenAI on recent advances in cryptography]] · [link](https://www.anthropic.com/news/joint-statement-cryptography) · 📅 Sat, 05 Dec 2026 17:22:31 +0000
+
+## Liên quan
+- [[Radar — NSA cân nhắc hạn chế công trình nghiên cứu mật mã học ứng dụng AI]]

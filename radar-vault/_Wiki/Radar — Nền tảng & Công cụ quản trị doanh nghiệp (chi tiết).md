@@ -16,7 +16,7 @@ updated: '2026-08-06'
 
 ## Tổng hợp đầy đủ
 
-Nhóm này bao gồm các nền tảng hạ tầng cốt lõi. **Macro** nổi bật như một "siêu ứng dụng" kết hợp email, chat, tác vụ và AI vào một giao diện duy nhất. **GeoLibre** mang sức mạnh GIS lên trình duyệt và desktop một cách nhẹ nhàng. **RustDesk** và **Bitchat** cung cấp các giải pháp thay thế an toàn cho các công cụ truyền thống (TeamViewer, chat tập trung) bằng cách tận dụng kiến trúc phi tập trung và mã hóa đầu cuối.
+Nhóm này bao gồm các nền tảng hạ tầng cốt lõi. **Macro** nổi bật như một "siêu ứng dụng" kết hợp email, chat, tác vụ và AI vào một giao diện duy nhất. **GeoLibre** mang sức mạnh GIS lên trình duyệt và desktop một cách nhẹ nhàng. **RustDesk** và **Bitchat** cung cấp các giải pháp thay thế an toàn cho các công cụ truyền thống ([[Radar — Chuỗi lỗ hổng thực thi mã từ xa nguy cơ tối đa (CVSS 10.0) trên TeamViewer|TeamViewer]], chat tập trung) bằng cách tận dụng kiến trúc phi tập trung và mã hóa đầu cuối.
 
 ## Nguồn (14)
 - [[2026-07-29_radar_pascalorgeditor|pascalorg/editor]] · [link](https://github.com/pascalorg/editor)

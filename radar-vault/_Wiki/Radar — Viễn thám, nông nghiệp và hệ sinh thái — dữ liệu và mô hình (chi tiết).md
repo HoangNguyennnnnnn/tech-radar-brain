@@ -26,7 +26,7 @@ updated: 2026-12-04
 - [[Radar — Nghiên cứu tối ưu hóa thuật toán, Đánh giá mô hình và Khoa học máy tính|Đánh giá mô hình]] [[Radar — Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng|siêu phân giải]] cho ảnh [[Radar — Viễn thám, nông nghiệp và hệ sinh thái — dữ liệu và mô hình|viễn thám]] quy mô lớn qua chính các tác vụ giám sát hạ nguồn, không chỉ độ đẹp hình ảnh. [[2026-11-21_radar_Beyond_Visual_Fidelity_Benchma|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
-5 bài arXiv (3/12) về nông nghiệp và viễn thám.
+5 bài arXiv (3/12) về nông nghiệp và [[Radar — Viễn thám, nông nghiệp và hệ sinh thái — dữ liệu và mô hình|viễn thám]].
 
 - So sánh 4 cách dựng 3D (Nerfacto, Instant-NGP, 3DGS, 2DGS) trên đậu tương, đậu xanh ngoài đồng chụp bằng điện thoại, drone và camera 360 gắn robot; ảnh dựng lại đẹp không phản ánh đúng hình học và chỉ số cây đo được [[2026-12-03_radar_3D_reconstruction_and_phenotyp|nguồn]]
 - Tiền huấn luyện [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|mô hình nền]] viễn thám tiết kiệm tính toán, vì giới hạn nay nằm ở tài nguyên tính toán hơn là lượng ảnh vệ tinh [[2026-12-03_radar_Pale_Blue_Dot_on_a_Dime_Comput|nguồn]]

@@ -29,7 +29,7 @@ Nhiều kết quả toán học gắn với AI được công bố cùng lúc, k
 - Bản đồ tiến độ [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới|hình thức hoá]] bằng Lean một bản thảo toán học của Alessandro Masullo, đăng dưới dạng artifact Claude (168 điểm HN). [[2026-11-23_radar_Progress_map_for_the_Lean_form|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
-1 bài arXiv (3/12) về kiểm tra bản hình thức hoá toán.
+1 bài arXiv (3/12) về kiểm tra bản [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới|hình thức hoá]] toán.
 
 - Kiểm tra liên kết giữa văn bản toán ngôn ngữ tự nhiên và bản hình thức hoá (khôi phục cạnh đồ thị hai phía) khi hình thức hoá toán quy mô lớn [[2026-12-03_radar_Bipartite_Edge_Recovery_in_For|nguồn]]
 

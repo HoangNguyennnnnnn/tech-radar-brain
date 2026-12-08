@@ -9,7 +9,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-11-01'
+updated: '2026-12-08'
 ---
 
 # Tranh cãi trong cộng đồng lập trình và Mã nguồn mở
@@ -32,6 +32,7 @@ updated: '2026-11-01'
 - [[2026-07-16_radar_OpenMandrivas_accused_repo_wre|OpenMandriva's accused repo wrecker says it wasn't sabotage – it was a message]] · [link](https://www.theregister.com/os-platforms/2026/07/15/openmandrivas-accused-repo-wrecker-says-it-wasnt-sabotage-it-was-a-message/5270511) · 📅 Wed, 15 Jul 2026 10:30:00 +0200
 
 ## Liên quan
+- [[Radar — Nhận thức về giá trị kỹ năng lập trình và tác động của AI trong phát triển phần]]
 - [[Radar — Ngôn ngữ Lập trình và Biên dịch]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
 - [[Radar — Xu hướng mã nguồn mở và tự chủ AI của doanh nghiệp (chi tiết)]]

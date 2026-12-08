@@ -27,7 +27,7 @@ updated: 2026-12-04
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) về diễn giải dự báo thời tiết bằng LLM.
 
-- Axolotl: nối mô hình thời tiết AI với LLM qua trạng thái ẩn của mô hình thời tiết để viết bản nhận định dự báo theo vùng [[2026-12-03_radar_Axolotl_Generation_of_Area_For|nguồn]]
+- [[Radar — AI cho năng lượng, khí hậu và ô nhiễm — toà nhà, carbon, phát thải, thời tiết|Axolotl]]: nối mô hình thời tiết AI với LLM qua trạng thái ẩn của mô hình thời tiết để viết bản nhận định dự báo theo vùng [[2026-12-03_radar_Axolotl_Generation_of_Area_For|nguồn]]
 
 ## Nguồn (6)
 - [[2026-12-03_radar_Axolotl_Generation_of_Area_For|Axolotl: Generation of Area Forecast Discussions From AI Weather Models]] · [link](https://arxiv.org/abs/2612.03043) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

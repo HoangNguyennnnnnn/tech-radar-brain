@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Robot thông minh
 - Công nghệ xe tự hành
@@ -10,6 +9,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-12-07'
 ---
 
@@ -20,7 +20,7 @@ updated: '2026-12-07'
 ## Điểm chính
 
 - Agility Robotics mở cơ sở rộng 60.000 foot vuông tại Fremont để huấn luyện robot humanoid Digit, cạnh tranh trực tiếp với Optimus của Tesla.
-- Zoox thu hồi phần mềm của 105 xe tự hành sau sự cố robotaxi bị bối rối trước khói dày đặc từ một đám cháy.
+- Zoox thu hồi phần mềm của 105 xe tự hành sau sự cố [[Radar — Motional triển khai dịch vụ Robotaxi tự lái hoàn toàn trên ứng dụng Uber tại|robotaxi]] bị bối rối trước khói dày đặc từ một đám cháy.
 - Nghiên cứu WorkDrive đề xuất khung lập luận nhân quả giúp xe tự hành điều hướng an toàn trong các khu vực đang thi công đường bộ.
 - Đề xuất phương pháp phát hiện làn đường 3D kết hợp dữ liệu đo lường quán tính (odometry) cho xe đua tự hành tốc độ cao.
 

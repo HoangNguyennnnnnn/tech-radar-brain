@@ -28,7 +28,7 @@ updated: 2026-12-04
 - [[Radar — Bộ nhớ dài hạn và quản lý ngữ cảnh cho agent LLM|MGMem]]: bộ nhớ dài hạn cho agent hiệu quả, tất định và giữ nguồn gốc — nhiều hệ hiện dùng LLM viết lại lịch sử thành tóm tắt/fact/đồ thị, vừa tốn vừa có thể sai lệch. [[2026-11-27_radar_MGMem_An_Efficient_Determinist|nguồn]]
 - 'Thất bại mở rộng, thành công mài sắc': thích ứng liên tục cho agent dùng tool với bộ nhớ hai cực rút từ cả thành công và thất bại. [[2026-11-27_radar_Failure_Broadens_Success_Sharp|nguồn]]
 - 'Một số ký ức phải phai': sự bền và suy giảm của ký ức người dùng lưu thẳng trong tham số mô hình — bộ nhớ tham số là lựa chọn thay RAG nhưng khó triển khai. [[2026-11-21_radar_Some_Memories_Must_Fade_Persis|nguồn]]
-- MINTEval: đánh giá bộ nhớ agent dài hạn khi thông tin cập nhật liên tục và nhiễu lẫn nhau giữa nhiều mục tiêu. [[2026-11-21_radar_MINTEval_Evaluating_Memory_und|nguồn]]
+- MINTEval: đánh giá [[Radar — Bộ nhớ dài hạn và quản lý ngữ cảnh cho agent LLM|bộ nhớ agent]] dài hạn khi thông tin cập nhật liên tục và nhiễu lẫn nhau giữa nhiều mục tiêu. [[2026-11-21_radar_MINTEval_Evaluating_Memory_und|nguồn]]
 - 'Forget Freely, Grep Later': bộ nhớ không mất mát, không cần index cho agent dài hạn — thay vì tóm tắt, che hay bộ nhớ cấu trúc vốn buộc quyết định trước giữ gì. [[2026-11-21_radar_Forget_Freely_Grep_Later_Lossl|nguồn]]
 - ARISE: bộ nhớ [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|tự tiến hoá]] thực dụng cho agent doanh nghiệp vừa chính xác vừa tiết kiệm chi phí khi mô hình và workflow thay đổi liên tục. [[2026-11-21_radar_ARISE_Practical_Self-Evolving_|nguồn]]
 

@@ -31,7 +31,7 @@ updated: '2026-12-04'
 2 bài arXiv (3/12) về học chính sách robot và UAV.
 
 - [[Radar — Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot|CHORD]]: tái dùng chuỗi khử nhiễu ngoài chính sách để huấn luyện [[Radar — Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot|diffusion policy]] tiết kiệm mẫu; DPPO sụp còn 0,05 thành công trên robomimic TRANSPORT với 10 môi trường song song [[2026-12-03_radar_CHORD_Rollout-Free_Off-Policy_|nguồn]]
-- [[Radar — Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot|CoLSI]]: benchmark cho UAV hạ cánh phối hợp — nhận mốc và ước lượng độ nghiêng bề mặt, vì mặt nghiêng gây trượt, lật, va cánh quạt [[2026-12-03_radar_CoLSI_A_benchmark_for_cooperat|nguồn]]
+- [[Radar — Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot|CoLSI]]: benchmark cho [[Radar — Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot|UAV hạ cánh]] phối hợp — nhận mốc và ước lượng độ nghiêng bề mặt, vì mặt nghiêng gây trượt, lật, va cánh quạt [[2026-12-03_radar_CoLSI_A_benchmark_for_cooperat|nguồn]]
 
 ## Nguồn (10)
 - [[2026-12-03_radar_CHORD_Rollout-Free_Off-Policy_|CHORD: Rollout-Free Off-Policy Replay of the Denoising Chain for Sample-Efficient Diffusion-Policy Reinforcement Learning]] · [link](https://arxiv.org/abs/2612.02746) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

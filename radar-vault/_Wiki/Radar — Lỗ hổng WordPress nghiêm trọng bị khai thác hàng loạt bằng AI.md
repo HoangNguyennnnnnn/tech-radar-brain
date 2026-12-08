@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - CVE-2026-63030
 - CVE-2026-60137
@@ -10,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-07-21'
+updated: '2026-12-08'
 ---
 
 # Lỗ hổng WordPress nghiêm trọng bị khai thác hàng loạt bằng AI
@@ -35,6 +35,7 @@ updated: '2026-07-21'
 - [[2026-07-21_radar_Exploit_brokers_pay_500k_for_W|Exploit brokers pay $500k for WordPress RCEs. I found one with GPT5.6 and $25]] · [link](https://slcyber.io/research-center/exploit-brokers-pay-500000-for-a-wordpress-rce-i-found-one-with-gpt5-6/) · 📅 Mon, 20 Jul 2026 08:13:36 +0000
 
 ## Liên quan
+- [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point]]
 - [[Radar — An ninh mạng, Bảo mật thông tin và Quyền riêng tư người dùng (chi tiết)]]
 - [[Radar — An ninh mạng, Bảo mật thông tin và Quyền riêng tư người dùng]]
 - [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu]]

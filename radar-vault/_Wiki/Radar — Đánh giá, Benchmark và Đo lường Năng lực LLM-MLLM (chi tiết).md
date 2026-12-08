@@ -27,7 +27,7 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
   - *[[Radar — An toàn AI, Vượt rào và Khả năng Giải thích|MedFailBench]]*: Bộ [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] y tế mã nguồn mở (v0.2.1) do các bác sĩ xây dựng, phân loại lỗi của AI y tế theo 5 mức độ nghiêm trọng và các loại rào chắn an toàn bị vi phạm (như kê đơn sai liều từ xa, xuất viện không an toàn).
   - *Project Kaleidoscope*: Quy trình đánh giá AI thực tế cho các ứng dụng công cộng, liên kết việc tạo ca kiểm thử (test case) dựa trên chân dung người dùng (persona), các tiêu chí đánh giá (rubric) theo ngữ cảnh và cơ chế chấm điểm tự động được kiểm soát bởi con người.
   - *ChronoQG*: Benchmark đầu tiên có tính biểu đạt thời gian và giới hạn bước nhảy (hop-bounded) cho tác vụ tạo câu hỏi từ đồ thị tri thức thời gian (TKGQG).
-  - *Dự đoán kiểu kiến trúc*: So sánh các VLM (GPT-4o, Claude 3.5 Sonnet, Gemini 2.0 Flash) với chuyên gia kỹ sư/kiến trúc sư qua ảnh Google Street View. VLM đạt độ chính xác ~70%, tập trung vào chỉ dấu trực quan trong khi con người chú trọng ngữ cảnh rộng hơn.
+  - *Dự đoán kiểu kiến trúc*: So sánh các VLM ([[Radar — OpenRouter tự động chuyển hướng endpoint GPT-4 và GPT-3.5 sang các mô hình mới|GPT-4o]], Claude 3.5 Sonnet, Gemini 2.0 Flash) với chuyên gia kỹ sư/kiến trúc sư qua ảnh Google Street View. VLM đạt độ chính xác ~70%, tập trung vào chỉ dấu trực quan trong khi con người chú trọng ngữ cảnh rộng hơn.
 
 ## Nguồn (9)
 - [[2026-07-18_radar_Can_We_Trust_Item_Response_The|Can We Trust Item Response Theory for AI Evaluation?]] · [link](https://arxiv.org/abs/2607.15190) · 📅 Sat, 18 Jul 2026 00:00:00 -0400

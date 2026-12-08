@@ -20,7 +20,7 @@ Bốn tin về [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, T
 
 - [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|Truss]]: [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|ngôn ngữ lập trình]] tối ưu cho phần mềm do agent viết — giả định code do AI viết, nhắm độ tin cậy, an toàn, hiệu năng thay vì sự tiện lợi cho người viết. [[2026-12-03_radar_Truss_A_programming_language_o|nguồn]]
 - [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|Type-C]] (Show HN): thêm variant, option, generic, pattern matching cho C mà không phải đổi sang ngôn ngữ khác. [[2026-11-26_radar_Show_HN_Type-C_variants_option|nguồn]]
-- Hávamál (Show HN): [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|ngôn ngữ lập trình]] kiểu đố vui phong cách Viking, làm Advent of Code thú vị lại khi AI giải quá dễ. [[2026-12-03_radar_Show_HN_Code_like_a_Viking_Háv|nguồn]]
+- Hávamál (Show HN): [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|ngôn ngữ lập trình]] kiểu đố vui phong cách Viking, làm [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|Advent of Code]] thú vị lại khi AI giải quá dễ. [[2026-12-03_radar_Show_HN_Code_like_a_Viking_Háv|nguồn]]
 - Advent of Code 2026 bắt đầu. [[2026-12-02_radar_Advent_of_Code_2026|nguồn]]
 
 ## Nguồn (4)

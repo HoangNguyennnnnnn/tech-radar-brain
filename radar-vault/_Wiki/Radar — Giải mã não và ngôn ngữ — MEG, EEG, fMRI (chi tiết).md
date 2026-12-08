@@ -25,7 +25,7 @@ updated: 2026-12-04
 **🔄 Bổ sung 2026-12-04:**
 3 bài arXiv (3/12) về não, ngôn ngữ và tín hiệu thần kinh.
 
-- Giải mã [[Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI|EEG]] mạnh mà không cần tiền huấn luyện riêng cho EEG, nhờ biểu diễn EEG dạng hình ảnh khả nghịch để dùng mô hình thị giác có sẵn [[2026-12-03_radar_Strong_EEG_Decoding_without_EE|nguồn]]
+- Giải mã [[Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI|EEG]] mạnh mà không cần tiền huấn luyện riêng cho [[Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI|EEG]], nhờ biểu diễn EEG dạng hình ảnh khả nghịch để dùng mô hình thị giác có sẵn [[2026-12-03_radar_Strong_EEG_Decoding_without_EE|nguồn]]
 - Kiến trúc sinh dùng graph attention giải thích được để học biểu diễn và tái dựng dữ liệu ảnh thần kinh đa phương thức (cấu trúc và chức năng não) [[2026-12-03_radar_Interpretable_generative_graph|nguồn]]
 - Mô phỏng sa sút trí tuệ ngữ nghĩa và mất ngôn ngữ ngữ nghĩa bằng cách làm tổn thương thành phần của một mô hình ngôn ngữ MoE, để tách mất kiến thức với mất khả năng truy cập [[2026-12-03_radar_Dissociating_word_retrieval_fr|nguồn]]
 

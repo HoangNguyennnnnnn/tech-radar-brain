@@ -29,7 +29,7 @@ updated: '2026-10-10'
 - Ngôn ngữ Rust tiếp tục khẳng định vị thế trong việc xây dựng các công cụ hệ thống, cơ sở dữ liệu và ứng dụng hiệu năng cao, an toàn bộ nhớ.
 - **SQLx** cung cấp bộ công cụ SQL thuần Rust, hỗ trợ truy vấn bất đồng bộ và kiểm tra lỗi cú pháp ngay trong quá trình biên dịch (compile-time checked).
 - **Gitoxide** và **GitButler** tái định nghĩa trải nghiệm tương tác với Git bằng mã nguồn Rust thuần túy và giao diện tối ưu cho quy trình làm việc của AI.
-- **RustDesk** duy trì vị thế là giải pháp điều khiển máy tính từ xa mã nguồn mở, tự lưu trữ ([[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|self-hosted]]) thay thế cho TeamViewer.
+- **RustDesk** duy trì vị thế là giải pháp điều khiển máy tính từ xa mã nguồn mở, tự lưu trữ ([[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|self-hosted]]) thay thế cho [[Radar — Chuỗi lỗ hổng thực thi mã từ xa nguy cơ tối đa (CVSS 10.0) trên TeamViewer|TeamViewer]].
 - [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|Ngôn ngữ lập trình]] Rust tiếp tục khẳng định vị thế trong việc xây dựng các công cụ hệ thống, mạng và cơ sở dữ liệu hiệu năng cao, an toàn bộ nhớ.
 - Các thư viện cốt lõi như `SQLx` (truy vấn [[Radar — Kiến trúc bộ nhớ AI Agent dựa trên truy vấn nhật ký sự kiện|SQL]] [[Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng|bất đồng bộ]] kiểm tra lỗi lúc biên dịch) và `Apache OpenDAL` (lớp truy cập dữ liệu hợp nhất cho mọi loại lưu trữ).
 - Công cụ giám sát mạng trực quan `Sniffnet` và máy chủ bản đồ siêu nhanh `Martin` tối ưu hóa cho lưu lượng truy cập lớn.

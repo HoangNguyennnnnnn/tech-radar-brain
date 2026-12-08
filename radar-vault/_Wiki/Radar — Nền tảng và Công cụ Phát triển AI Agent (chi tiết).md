@@ -85,7 +85,7 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **awesome-claude-[[Radar — Tùy chỉnh và Mở rộng Khả năng AI|skills]]** (38): Danh sách 1000+ kỹ năng/plugin cho Claude qua Composio.
 - **[[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent|text-to-cad]]** (37): Thư viện kỹ năng chuyên biệt cho thiết kế [[Radar — Công cụ Phát triển & Nền tảng Hệ thống|CAD]], robot và phần cứng.
 - **[[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]]** (6) và **Agent Skills** (35, 37): Định dạng mở và bộ kỹ năng chuyên biệt giúp nâng cao và mở rộng khả năng của các framework lập trình và [[AI Agent]].
-- **[[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent|Expo Skills]]** (8) và **[[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent|Higgsfield AI]] Skills** (11): Các bộ kỹ năng theo định dạng mở mở rộng năng lực xử lý cho agent.
+- **[[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent|Expo Skills]]** (8) và **[[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent|Higgsfield AI]] [[Radar — Tùy chỉnh và Mở rộng Khả năng AI|Skills]]** (11): Các bộ kỹ năng theo định dạng mở mở rộng năng lực xử lý cho agent.
 - **Microsoft Skill Recorder** (12): Công cụ ghi lại phiên làm việc trên màn hình và tự động chuyển đổi thành Skill hoặc quy trình tự động hóa (Automation).
 - **[[Radar — Tự động hóa Thiết kế Đồ họa và UI bằng AI Agent|Huashu Design]]** (16): Kỹ năng (skill) thiết kế cho phép agent tạo ra các sản phẩm thiết kế hoàn chỉnh có thể bàn giao.
 - **Nango** (26): Kết nối ứng dụng với hơn 1000 API.

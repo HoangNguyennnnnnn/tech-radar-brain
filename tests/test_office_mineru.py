@@ -88,3 +88,37 @@ def test_mineru_missing_binary_raises_valueerror(monkeypatch, tmp_path):
     pdf.write_bytes(b"%PDF-1.4 fake")
     with pytest.raises(ValueError):
         office._pdf_mineru(pdf)
+
+
+def test_mineru_starts_server_once_then_retries(monkeypatch, tmp_path):
+    calls: list = []
+    state = {"up": False}
+
+    def run(args, capture_output, text, timeout):  # noqa: ARG001
+        calls.append(list(args))
+        if args[1:3] == ["server", "start"]:
+            state["up"] = True
+            return subprocess.CompletedProcess(args, 0, "Server started", "")
+        if not state["up"]:
+            msg = "Error: Local mineru server is not running. Run 'mineru server start'."
+            return subprocess.CompletedProcess(args, 1, "", msg)
+        out = Path(args[args.index("-o") + 1])
+        out.write_text("# parsed", encoding="utf-8")
+        return subprocess.CompletedProcess(args, 0, "", "")
+
+    monkeypatch.setattr(subprocess, "run", run)
+    pdf = tmp_path / "paper.pdf"
+    pdf.write_bytes(b"%PDF-1.4 fake")
+    assert office._pdf_mineru(pdf) == "# parsed"
+    assert [c[1] for c in calls] == ["parse", "server", "parse"]
+
+
+def test_mineru_without_output_file_is_error(monkeypatch, tmp_path):
+    def run(args, capture_output, text, timeout):  # noqa: ARG001
+        return subprocess.CompletedProcess(args, 0, "still parsing, next: ...", "")
+
+    monkeypatch.setattr(subprocess, "run", run)
+    pdf = tmp_path / "paper.pdf"
+    pdf.write_bytes(b"%PDF-1.4 fake")
+    with pytest.raises(ValueError):
+        office._pdf_mineru(pdf)

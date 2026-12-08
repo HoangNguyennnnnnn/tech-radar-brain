@@ -82,26 +82,37 @@ def _pdf_mineru(path: Path) -> str:
     cmd = os.environ.get("SB_MINERU_CMD", "mineru")
     tier = os.environ.get("SB_MINERU_TIER", "").strip()
     timeout = int(os.environ.get("SB_MINERU_TIMEOUT", "1800"))
+
+    def run(args: list[str], limit: int) -> subprocess.CompletedProcess:
+        try:
+            return subprocess.run(  # noqa: S603 — lệnh do người dùng cấu hình, không qua shell
+                args, capture_output=True, text=True, timeout=limit,
+            )
+        except (OSError, subprocess.TimeoutExpired) as e:
+            raise ValueError(f"MinerU không chạy được: {e}") from e
+
     with tempfile.TemporaryDirectory() as out:
         out_md = Path(out) / "out.md"
         args = [cmd, "parse", str(path), "--pages", "all", "-o", str(out_md),
                 "--wait", str(timeout), "--no-marker"]
         if tier:
             args += ["--tier", tier]
-        try:
-            proc = subprocess.run(  # noqa: S603 — lệnh do người dùng cấu hình, không qua shell
-                args, capture_output=True, text=True, timeout=timeout + 60,
-            )
-        except (OSError, subprocess.TimeoutExpired) as e:
-            raise ValueError(f"MinerU không chạy được: {e}") from e
+        proc = run(args, timeout + 60)
+        # Server Doclib tắt sau mỗi lần khởi động lại máy/WSL → bật 1 lần rồi chạy lại.
+        if proc.returncode != 0 and "server is not running" in (proc.stderr + proc.stdout):
+            logger.info("MinerU server chưa chạy — mineru server start")
+            run([cmd, "server", "start"], 120)
+            proc = run(args, timeout + 60)
         if proc.returncode != 0:
             tail = (proc.stderr or proc.stdout)[-400:]
             raise ValueError(f"MinerU lỗi (exit {proc.returncode}): {tail}")
-        mds = sorted(Path(out).rglob("*.md"), key=lambda p: p.stat().st_size, reverse=True)
-        raw = mds[0].read_text(encoding="utf-8", errors="replace") if mds else (proc.stdout or "")
-        text = _MINERU_IMG.sub("", raw).strip()
+        # Chỉ tin file -o: stdout có thể chỉ là thông báo trạng thái, không phải nội dung.
+        if not out_md.is_file():
+            tail = (proc.stderr or proc.stdout)[-300:]
+            raise ValueError(f"MinerU không ghi file output: {tail}")
+        text = _MINERU_IMG.sub("", out_md.read_text(encoding="utf-8", errors="replace")).strip()
     if not text:
-        raise ValueError("MinerU không xuất markdown")
+        raise ValueError("MinerU xuất markdown rỗng")
     return text
 
 

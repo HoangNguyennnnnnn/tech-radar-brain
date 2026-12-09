@@ -66,6 +66,11 @@ DEFAULT_FEEDS: list[str] = [
     "https://spectrum.ieee.org/feeds/topic/robotics.rss",       # IEEE Spectrum Robotics
     "https://www.therobotreport.com/feed/",                     # The Robot Report
     "https://blogs.nvidia.com/blog/category/robotics/feed/",    # NVIDIA robotics (Isaac, Cosmos)
+    # --- Bản tin AI hằng ngày (mỗi item = 1 tin đã tuyển; thêm 2026-12-09) ---
+    "https://www.aiaffairs.com/feed/",                  # AI Affairs — có toàn văn (content:encoded)
+    "https://digestai.news/rss.xml",                    # Digest AI — có thân bài, lẫn tin SEO
+    "https://ai.info/rss/daily.xml",                    # ai.info The Daily — 5 tin/ngày
+    "https://www.theneuron.ai/feed/",                   # The Neuron — teaser → enrich lấy bài
 ]
 
 

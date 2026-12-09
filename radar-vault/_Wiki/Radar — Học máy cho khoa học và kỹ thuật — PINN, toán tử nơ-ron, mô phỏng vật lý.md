@@ -14,7 +14,7 @@ aliases:
 - HELIOS
 - plasma nhiệt hạch
 - toán tử symplectic
-updated: '2026-12-04'
+updated: '2026-12-09'
 status: draft
 source_count: 19
 ---
@@ -59,4 +59,5 @@ source_count: 19
 - [[2026-11-21_radar_Breaking_the_Discretization_Ba|Breaking the Discretization Barrier of Continuous Physics Simulation Learning]] · [link](https://arxiv.org/abs/2509.17955) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Lý thuyết nền tảng và Động lực học trong Mô hình Học sâu]]
 - [[Radar — Nghiên cứu Lý thuyết Mô hình AI và Khoa học Hành vi]]

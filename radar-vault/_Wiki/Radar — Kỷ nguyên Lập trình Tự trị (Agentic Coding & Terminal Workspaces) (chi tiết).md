@@ -18,7 +18,7 @@ updated: 2026-08-10
 
 Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và mới theo đúng các yêu cầu:
 
-*   **Xu hướng chung**: Lĩnh vực lập trình hỗ trợ bởi AI đang chuyển dịch mạnh mẽ từ các hộp thoại chat thông thường sang các [[Radar — Phát triển Tác nhân AI (AI Agents) và Hệ thống tự trị|hệ thống tự trị]] (agentic coding) tích hợp sâu vào môi trường phát triển của lập trình viên.
+*   **Xu hướng chung**: Lĩnh vực lập trình hỗ trợ bởi AI đang chuyển dịch mạnh mẽ từ các hộp thoại chat thông thường sang các [[Radar — Phát triển Tác nhân AI (AI Agents) và Hệ thống tự trị|hệ thống tự trị]] ([[Radar — Nhận thức về giá trị kỹ năng lập trình và tác động của AI trong phát triển phần|agentic coding]]) tích hợp sâu vào môi trường phát triển của lập trình viên.
 *   **Claude Code (Anthropic)**: 
     *   Là công cụ dòng lệnh (CLI) hoạt động ngay trong terminal, có khả năng hiểu sâu sắc toàn bộ cơ sở mã nguồn (codebase).
     *   Tự động thực thi các tác vụ lặp đi lặp lại/thường nhật, giải thích mã phức tạp và xử lý quy trình Git thông qua câu lệnh ngôn ngữ tự nhiên.

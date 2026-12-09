@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Độ tin cậy
 source_count: 6
@@ -8,8 +9,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-07-17'
+updated: '2026-12-09'
 ---
 
 # Thách thức triển khai AI trong doanh nghiệp: Chi phí, Bảo mật & Độ tin cậy
@@ -37,6 +37,7 @@ updated: '2026-07-17'
 - [[2026-07-17_radar_Compaction_as_Epistemic_Failur|Compaction as Epistemic Failure: How Agentic LLM Tools Fabricate Confirmed Results from Killed Processes]] · [link](https://arxiv.org/abs/2607.13071) · 📅 Thu, 16 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Thực trạng và Thách thức Triển khai AI trong Ngành Bán lẻ]]
 - [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token (chi tiết)]]
 - [[Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp]]
 - [[Radar — Bài toán chi phí và hiệu quả thực tế của AI doanh nghiệp (chi tiết)]]

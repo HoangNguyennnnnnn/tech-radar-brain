@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - GR00T
 - Whole-Body Control
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-09-03'
+updated: '2026-12-09'
 ---
 
 # Điều khiển Robot và Mô phỏng chuyển động
@@ -33,6 +33,8 @@ updated: '2026-09-03'
 - [[2026-08-11_radar_NVlabsGR00T-WholeBodyControl|NVlabs/GR00T-WholeBodyControl]] · [link](https://github.com/NVlabs/GR00T-WholeBodyControl)
 
 ## Liên quan
+- [[Radar — Thiết bị và giải pháp điều khiển robot chuyên dụng]]
+- [[Radar — Điều khiển chuyển động và lập kế hoạch cho Robot hình người]]
 - [[Radar — Học máy tăng cường (RL) và mô phỏng robot học]]
 - [[Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning)]]
 - [[Radar — Xe tự hành và Mô phỏng Giao thông thông minh]]

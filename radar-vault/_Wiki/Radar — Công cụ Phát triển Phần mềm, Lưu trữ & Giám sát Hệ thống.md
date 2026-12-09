@@ -34,7 +34,7 @@ updated: '2026-10-14'
 - [[Radar — Công cụ Lập trình, Quản lý Dự án và Phát triển Web Hiệu năng cao|tuicr]] cung cấp giao diện dòng lệnh (TUI) để đánh giá mã nguồn (code review) với các phím tắt kiểu Vim.
 - Linkwarden là trình quản lý dấu trang cộng tác tự lưu trữ ([[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|self-hosted]]) giúp lưu trữ bản sao trang web dưới dạng PDF và ảnh chụp màn hình.
 - Freenet Core hướng tới mạng ngang hàng (P2P) phi tập trung hoàn toàn, cho phép người dùng kiểm soát độc lập dữ liệu số.
-- RustDesk cung cấp giải pháp điều khiển máy tính từ xa mã nguồn mở viết bằng Rust, thay thế cho [[Radar — Chuỗi lỗ hổng thực thi mã từ xa nguy cơ tối đa (CVSS 10.0) trên TeamViewer|TeamViewer]].
+- [[Radar — Hệ sinh thái lập trình Rust & Công cụ hệ thống|RustDesk]] cung cấp giải pháp điều khiển máy tính từ xa mã nguồn mở viết bằng Rust, thay thế cho [[Radar — Chuỗi lỗ hổng thực thi mã từ xa nguy cơ tối đa (CVSS 10.0) trên TeamViewer|TeamViewer]].
 
 ## Chi tiết
 

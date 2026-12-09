@@ -16,7 +16,7 @@ updated: '2026-09-07'
 
 ## Tổng hợp đầy đủ
 
-- **google-deepmind/[[Radar — Nghiên cứu và Phát triển Mô hình AI|weathernext]] (14)**: WeatherNext 2 (WN2) là mô hình dự báo thời tiết và bão toàn cầu, tầm trung, được phát triển bởi Google DeepMind và Google Research. Dự án cũng bao gồm code cho các mô hình trước đó như GraphCast và GenCast.
+- **google-[[Radar — Cập nhật Tổng hợp Điểm tin AI và Dự án Mã hóa của DeepMind|deepmind]]/[[Radar — Nghiên cứu và Phát triển Mô hình AI|weathernext]] (14)**: WeatherNext 2 (WN2) là mô hình dự báo thời tiết và bão toàn cầu, tầm trung, được phát triển bởi Google DeepMind và Google Research. Dự án cũng bao gồm code cho các mô hình trước đó như GraphCast và GenCast.
 - **radixark/miles (19)**: Miles là framework reinforcement learning cấp doanh nghiệp cho post-training mô hình quy mô lớn. Nó kết hợp SGLang cho rollout thông lượng cao và Megatron-LM cho training có thể mở rộng.
 - **bikini/exploitarium (20)**: Kho lưu trữ các PoC exploit công khai và các bài viết nghiên cứu lỗ hổng, với việc sử dụng AI trong quy trình fuzzing.
 - **lightningpixel/modly (43)**: Modly là ứng dụng desktop mã nguồn mở, sử dụng AI để tạo mô hình 3D từ ảnh hoặc prompt, chạy hoàn toàn trên GPU.

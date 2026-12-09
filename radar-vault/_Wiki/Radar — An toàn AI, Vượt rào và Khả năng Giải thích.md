@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Prefill Jailbreak
 - PRISM
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-11-21'
+updated: '2026-12-09'
 ---
 
 # An toàn AI, Vượt rào và Khả năng Giải thích
@@ -43,6 +43,7 @@ updated: '2026-11-21'
 - [[2026-07-18_radar_Transcoders_for_Investigating_|Transcoders for Investigating Deception in Language Models]] · [link](https://arxiv.org/abs/2607.14791) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Bất cập Bảo mật và Sai lệch Ngôn ngữ-Chữ viết trên các Mô hình AI]]
 - [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]]
 - [[Radar — Suy luận LLM Local và Xử lý Dữ liệu Bảo mật]]
 - [[Radar — Đánh giá năng lực, độ tin cậy và các lỗ hổng của LLM-Agent]]

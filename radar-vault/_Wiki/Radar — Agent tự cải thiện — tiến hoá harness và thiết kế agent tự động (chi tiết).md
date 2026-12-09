@@ -21,7 +21,7 @@ updated: 2026-12-04
 - TransHarness: [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|tiến hoá]] [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]] cho coding agent sao cho cải thiện chuyển giao được sang tác vụ mới, thay vì overfit benchmark dùng để [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|tiến hoá]]. [[2026-11-28_radar_TransHarness_From_Benchmark_Ov|nguồn]]
 - GUARD: ổn định [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|tự cải thiện đệ quy]] bằng dẫn hướng regret — agent tự sửa [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]] (prompt, skill, luật tool, bộ nhớ) từ kinh nghiệm mà không có chấm điểm ngoài thường bị thoái lui. [[2026-11-21_radar_GUARD_Stabilizing_Recursive_Se|nguồn]]
 - GRAFT: tái tổ hợp di truyền có dẫn hướng bằng thực thi để tự động thiết kế kiến trúc agent (phân rã nhiệm vụ, phối hợp mô hình, kiểm chứng). [[2026-11-21_radar_GRAFT_Execution-Guided_Genetic|nguồn]]
-- EVA-RSI: tự cải thiện đệ quy cho bộ đánh giá video về chất lượng theo thời gian — evaluator hiện bỏ sót lỗi chuyển động, khác toán/code là nơi có verifier rõ ràng. [[2026-11-21_radar_EVA-RSI_Recursive_Self-Improve|nguồn]]
+- EVA-RSI: [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|tự cải thiện đệ quy]] cho bộ đánh giá video về chất lượng theo thời gian — evaluator hiện bỏ sót lỗi chuyển động, khác toán/code là nơi có verifier rõ ràng. [[2026-11-21_radar_EVA-RSI_Recursive_Self-Improve|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 2 bài arXiv (3/12) về mô hình và agent tự cải thiện.

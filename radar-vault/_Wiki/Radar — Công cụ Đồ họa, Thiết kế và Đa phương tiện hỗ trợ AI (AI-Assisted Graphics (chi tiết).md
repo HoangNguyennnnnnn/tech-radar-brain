@@ -16,7 +16,7 @@ updated: 2026-08-09
 
 ## Tổng hợp đầy đủ
 
-Sự giao thoa giữa AI và các công cụ sáng tạo hình ảnh, thiết kế kỹ thuật đang mang lại những quy trình làm việc trực quan và hiệu quả hơn. Dự án **[[Radar — Công cụ Đồ họa, Thiết kế và Đa phương tiện hỗ trợ AI (AI-Assisted Graphics|Next AI Draw.io]]** (được tài trợ bởi ByteDance Doubao) cho phép người dùng vẽ các sơ đồ kiến trúc phức tạp (như RAG hoặc quy trình xác thực) chỉ bằng cách trò chuyện với AI sử dụng mô hình GLM-4.7.
+Sự giao thoa giữa AI và các [[Radar — Phân Tích Động Cơ Phản Đối AI Trong Lịch Sử Phát Triển Công Cụ|công cụ sáng tạo]] hình ảnh, thiết kế kỹ thuật đang mang lại những quy trình làm việc trực quan và hiệu quả hơn. Dự án **[[Radar — Công cụ Đồ họa, Thiết kế và Đa phương tiện hỗ trợ AI (AI-Assisted Graphics|Next AI Draw.io]]** (được tài trợ bởi ByteDance Doubao) cho phép người dùng vẽ các sơ đồ kiến trúc phức tạp (như RAG hoặc quy trình xác thực) chỉ bằng cách trò chuyện với AI sử dụng mô hình GLM-4.7.
 
 Trong lĩnh vực thiết kế kỹ thuật, **OpenCADStudio** là một ứng dụng CAD viết bằng Rust hỗ trợ cả phiên bản web và máy tính. Công cụ này cho phép đọc/ghi trực tiếp các file DWG/DXF (từ phiên bản R13 đến R2018), xuất file STL/STEP và tận dụng GPU để tăng tốc độ kết xuất đồ họa.
 

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - OpenAI
 - Anthropic
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-12-05'
+updated: '2026-12-09'
 ---
 
 # Thị trường, Tài chính và Địa chính trị Ngành AI
@@ -36,6 +36,7 @@ updated: '2026-12-05'
 - [[2026-12-04_radar_Jensen_Huangs_defiant_approach|Jensen Huang’s defiant approach during appearance before Senate committee]] · [link](https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031) · 📅 Thu, 03 Dec 2026 23:09:47 +0000
 
 ## Liên quan
+- [[Radar — Tranh cãi Tài chính Chính trị liên quan đến Anthropic]]
 - [[Radar — Giới hạn Tăng trưởng Mô hình và Báo cáo Tài chính NVIDIA]]
 - [[Radar — Cập nhật thị trường AI- Nous Research gọi vốn, Anthropic giảm giá tại Ấn Độ và t]]
 - [[Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI]]

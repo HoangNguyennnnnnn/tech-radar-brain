@@ -25,7 +25,7 @@ updated: 2026-12-04
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) về sửa bộ nhãn dựa trên bất đồng.
 
-- Coi bất đồng lặp lại giữa người gán nhãn là dấu hiệu lỗi của bộ nhãn: LLM dò, chuyên gia quyết, sửa [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|taxonomy]] mà không phải gán nhãn lại từ đầu [[2026-12-03_radar_LLMs_Probe_Experts_Decide_Disa|nguồn]]
+- Coi bất đồng lặp lại giữa người [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|gán nhãn]] là dấu hiệu lỗi của bộ nhãn: LLM dò, chuyên gia quyết, sửa [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|taxonomy]] mà không phải gán nhãn lại từ đầu [[2026-12-03_radar_LLMs_Probe_Experts_Decide_Disa|nguồn]]
 
 ## Nguồn (4)
 - [[2026-12-03_radar_LLMs_Probe_Experts_Decide_Disa|LLMs Probe, Experts Decide: Disagreement-Guided Taxonomy Refinement]] · [link](https://arxiv.org/abs/2612.02935) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

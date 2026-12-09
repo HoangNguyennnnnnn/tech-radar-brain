@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-09
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.11743
+published: "Wed, 09 Dec 2026 00:00:00 -0500"
+---
+
+# Does an Agent Reason in Language? Lessons from Adult Lesions for Evaluation
+
+> Nguồn: https://arxiv.org/abs/2612.11743 · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+
+arXiv:2612.11743v1 Announce Type: cross 
+Abstract: An agent's natural-language interface does not establish that natural language is the working medium of computation within its neural-network layers. Building on our lesion-theoretic and multilingual concept papers, we consider what adult aphasia patients demonstrated: specific mature cognitive capacities can survive severe linguistic impairment, particularly of grammar. Paediatric cases are outside our scope, leaving open whether language was necessary for acquiring those capacities. The adult cases do not establish a neural model's internal mechanism. We take no position on whether other research establishes that particular agents do not reason in language. Our argument is scoped to these adult cases and their implications: evaluation methodologies need not assume that reasoning within the model's layers takes place in natural language.

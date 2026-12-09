@@ -27,7 +27,7 @@ Bốn tin và 3 bài arXiv về nhận dạng giọng nói và [[Radar — AI gi
 - Quebec (Yarn, Show HN): API [[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói|timestamp]] từng từ từ giọng nói, 75% sai lệch dưới 20 ms — cần cho cắt ghép video người nói. [[2026-11-21_radar_Show_HN_An_API_for_word_timest|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
-2 bài arXiv (3/12) về nhận dạng giọng nói ít dữ liệu và SpeechLLM.
+2 bài arXiv (3/12) về nhận dạng giọng nói ít dữ liệu và [[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói|SpeechLLM]].
 
 - Thích nghi Whisper cho phương ngữ Hy Lạp ít dữ liệu: mượn ngôn ngữ gần, học đa nhiệm nhận dạng + dịch và học theo giáo trình [[2026-12-03_radar_Beyond_Standard_Greek_Adapting|nguồn]]
 - SHEMA: cải thiện cách SpeechLLM đóng băng 'nghe' luồng giọng nói bằng tiền tố theo thời gian và độ sâu, thay vì chỉ tăng phần suy luận [[2026-12-03_radar_SHEMA_Learning_to_Listen_with_|nguồn]]

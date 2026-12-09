@@ -27,7 +27,7 @@ updated: 2026-12-04
 - Mô phỏng thay đổi khe khớp thái dương hàm bằng biến đổi vật rắn trên mô hình ảo và bán ảo, tích hợp dữ liệu đa phương thức — nghiên cứu chứng minh khái niệm. [[2026-11-21_radar_Simulation_of_temporomandibula|nguồn]]
 - [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|Mô hình nền]] phân đoạn khái quát tới đâu giữa ảnh y khoa cấu trúc (CT, [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI]]) và ảnh chức năng (PET). [[2026-11-21_radar_How_Well_Do_Segmentation_Found|nguồn]]
 - Độ chính xác chẩn đoán và hành vi điều hướng ảnh của agent VLM khi đọc 100 ca CT/[[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI]] cấp cứu (6 VLM, nghiên cứu hồi cứu). [[2026-11-21_radar_Diagnostic_Accuracy_and_Naviga|nguồn]]
-- Giám sát theo thành phần và theo từng tổn thương để phân đoạn cấu trúc nhỏ trong MRI não — mô hình đạt Dice cao vẫn có thể bỏ sót nhiều tổn thương nhỏ. [[2026-11-21_radar_Component-Adaptive_and_Lesion-|nguồn]]
+- Giám sát theo thành phần và theo từng tổn thương để phân đoạn cấu trúc nhỏ trong [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI não]] — mô hình đạt Dice cao vẫn có thể bỏ sót nhiều tổn thương nhỏ. [[2026-11-21_radar_Component-Adaptive_and_Lesion-|nguồn]]
 - CAG-VLM: [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]] mô hình lớn để nhận diện ảnh chụp mạch vành, hướng tới hệ hỗ trợ chẩn đoán bệnh động mạch vành thế hệ mới. [[2026-11-21_radar_CAG-VLM_Fine-Tuning_of_a_Large|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent — Chi tiết
@@ -12,7 +16,7 @@ source_count: 9
 
 ## Tổng hợp đầy đủ
 
-Hệ sinh thái công cụ hỗ trợ [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI Coding Agent]] đang phát triển theo hướng chuyên môn hóa và lưu trữ tri thức dài hạn. Để điều phối nhiều công cụ, CC-Switch CLI (Bài 16) cung cấp giao diện TUI/CLI cho phép chuyển đổi giữa Claude Code, Codex, Gemini CLI và các mô hình khác.
+[[Radar — Hệ sinh thái Công cụ và Hạ tầng Mã nguồn Mở cho DevOps và Kubernetes|Hệ sinh thái công cụ]] hỗ trợ [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI Coding Agent]] đang phát triển theo hướng chuyên môn hóa và lưu trữ tri thức dài hạn. Để điều phối nhiều công cụ, CC-Switch CLI (Bài 16) cung cấp giao diện TUI/CLI cho phép chuyển đổi giữa Claude Code, Codex, Gemini CLI và các mô hình khác.
 Về mặt chuyên môn hóa ngành, bộ kỹ năng Claude-BugHunter (Bài 15) trang bị cho Claude Code 83 skill bảo mật, 15 lệnh slash và 681 mẫu báo cáo lỗ hổng thực tế cho công tác săn lỗi nhận thưởng (bug hunting). Dự án Claude Code Game Studios (Bài 37) mô phỏng cấu trúc một studio game với 49 agent và 74 kỹ năng phân cấp từ đạo diễn đến chuyên viên. Ngoài ra, Expo Skills (Bài 44) cung cấp tri thức chuẩn cho agent phát triển ứng dụng di động trên nền tảng Expo và React Native.
 Ở mảng đánh giá và ghi nhận quy trình: mini-swe-agent (Bài 17) chứng minh thiết kế agent tối giản ~100 dòng Python vẫn có thể đạt điểm >74% trên SWE-bench verified. PR Agent (Bài 36) tiếp tục hỗ trợ tự động hóa việc review pull request trên GitHub/GitLab. Microsoft giới thiệu Skill Recorder (Bài 52), ứng dụng ghi lại thao tác màn hình và quy đổi thành SKILL.md tái sử dụng được cho Copilot. Về lưu trữ bộ nhớ, [[Radar — Công cụ quản lý tri thức & Năng suất cá nhân|obsidian-second-brain]] và Crew (Bài 53) cho phép các agent chia sẻ nhật ký công việc và bộ nhớ dài hạn dưới dạng các tệp Markdown trong Obsidian Vault. Đồng thời, AI Engineering Hub (Bài 31) tổng hợp hơn 93 dự án thực hành giúp kỹ sư nâng cao năng lực làm việc với RAG, LLM và Agent.
 ---

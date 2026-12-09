@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - RAG
 - WebLLM
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-09-04'
+updated: '2026-12-09'
 ---
 
 # Khung phát triển, Suy luận và Công nghệ RAG
@@ -45,6 +45,7 @@ updated: '2026-09-04'
 - [[2026-09-03_radar_VectifyAIPageIndex|VectifyAI/PageIndex]] · [link](https://github.com/VectifyAI/PageIndex)
 
 ## Liên quan
+- [[Radar — Nghiên cứu Tối ưu hóa Kỹ thuật Reasoning và Distillation cho LLM và RAG]]
 - [[Radar — Giải pháp lưu trữ, Quản lý siêu dữ liệu và RAG thế hệ mới]]
 - [[Radar — Huấn luyện, tinh chỉnh và triển khai LLM cục bộ]]
 - [[Radar — Huấn luyện, tinh chỉnh và triển khai LLM cục bộ (chi tiết)]]

@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 2
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-07-17'
+updated: '2026-12-09'
 ---
 
 # Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati — Chi tiết
@@ -26,6 +26,7 @@ updated: '2026-07-17'
 - [[2026-06-30_radar_Pocket_raises_11M_in_bet_on_ri|Pocket raises $11M in bet on rising demand for AI note-taking devices]] · [link](https://techcrunch.com/2026/06/29/pocket-raises-11m-in-bet-on-rising-demand-for-ai-note-taking-devices/) · 📅 Mon, 29 Jun 2026 13:16:00 +0000
 
 ## Liên quan
+- [[Radar — Cập Nhật Trợ Lý Sáng Tạo và Tính Năng AI Doanh Nghiệp]]
 - [[Radar — Cập nhật sản phẩm AI tiêu dùng & Sáng tạo nội dung]]
 - [[Radar — Ứng dụng AI trong dịch vụ tiêu dùng và trải nghiệm người dùng]]
 - [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI]]

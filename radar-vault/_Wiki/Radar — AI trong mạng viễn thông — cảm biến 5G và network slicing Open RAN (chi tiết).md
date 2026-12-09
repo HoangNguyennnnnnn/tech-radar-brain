@@ -25,7 +25,7 @@ Một tin và một bài arXiv về AI trong hạ tầng viễn thông.
 2 bài arXiv (3/12) về AI trong [[Radar — AI trong mạng viễn thông — cảm biến 5G và network slicing Open RAN|mạng quang]] và vô tuyến.
 
 - Biểu diễn bộ lọc khớp giúp chọn đúng mô hình chuyên gia theo môi trường khi ước lượng kênh [[Radar — AI trong mạng viễn thông — cảm biến 5G và network slicing Open RAN|MIMO]] từ tín hiệu pilot nhiễu, nhất là ở SNR thấp [[2026-12-03_radar_A_Matched_Filter_Representatio|nguồn]]
-- PolicyPolish: LLM sửa thẳng trọng số chính sách RL định tuyến–cấp phổ trong mạng quang đàn hồi dựa vào vài lần mô phỏng; giảm xác suất nghẽn tới 43% trên NSFNET và JPN48 mà không huấn luyện lại [[2026-12-03_radar_PolicyPolish_LLM-Guided_Weight|nguồn]]
+- [[Radar — AI trong mạng viễn thông — cảm biến 5G và network slicing Open RAN|PolicyPolish]]: LLM sửa thẳng trọng số chính sách RL định tuyến–cấp phổ trong mạng quang đàn hồi dựa vào vài lần mô phỏng; giảm xác suất nghẽn tới 43% trên NSFNET và JPN48 mà không huấn luyện lại [[2026-12-03_radar_PolicyPolish_LLM-Guided_Weight|nguồn]]
 
 ## Nguồn (4)
 - [[2026-12-03_radar_A_Matched_Filter_Representatio|A Matched Filter Representation for Environment-Aware MIMO Channel Estimation]] · [link](https://arxiv.org/abs/2612.03108) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

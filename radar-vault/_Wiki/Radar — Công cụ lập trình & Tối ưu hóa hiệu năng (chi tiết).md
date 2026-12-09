@@ -18,7 +18,7 @@ updated: 2026-10-16
 
 - **Thay thế & Tối ưu hiệu năng hệ thống (Rust):**
   - Cộng đồng lập trình đang đẩy mạnh việc thay thế các thành phần cũ bằng Rust để đạt hiệu năng tối đa.
-  - **Mold**: Linker thay thế cho LLVM lld với tốc độ vượt trội.
+  - **Mold**: [[Radar — Công cụ lập trình & Tối ưu hóa hiệu năng|Linker]] thay thế cho LLVM lld với tốc độ vượt trội.
   - **Neomacs**: Dự án đầy tham vọng tái cấu trúc [[Radar — Công cụ lập trình & Tối ưu hóa hiệu năng|Emacs]] bằng Rust với engine hiển thị trên GPU.
 
 - **Tối ưu hóa & Phân tích [[Radar — Mistral ra mắt AI Agent -Vibe- tối ưu cho mã nguồn quy mô lớn|Codebase]] cho AI:**

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Tranh cãi về trạm vũ trụ
 - thương vụ thâu tóm của El
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-07-14'
+updated: '2026-12-09'
 ---
 
 # Hạ tầng trung tâm dữ liệu: Tranh cãi về trạm vũ trụ và thương vụ thâu tóm của El
@@ -35,6 +35,7 @@ updated: '2026-07-14'
 - [[2026-06-28_radar_FTC_gives_Musk_the_OK_to_acqui|FTC gives Musk the OK to acquire SpaceX alumni startup Mesh]] · [link](https://techcrunch.com/2026/06/26/ftc-gives-musk-the-ok-to-acquire-spacex-alumni-startup-mesh/) · 📅 Sat, 27 Jun 2026 00:38:34 +0000
 
 ## Liên quan
+- [[Radar — Rủi ro An ninh Vật lý cho Các Trung tâm Dữ liệu tại Nga]]
 - [[Radar — Hạ tầng đám mây, Trung tâm dữ liệu và Thách thức về năng lượng, bảo mật]]
 - [[Radar — Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token (chi tiết)]]
 - [[Radar — Thiết bị Phần cứng AI Thế hệ mới (chi tiết)]]

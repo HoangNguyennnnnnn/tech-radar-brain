@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 2
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-07-02'
+updated: '2026-12-09'
 ---
 
 # Thị trường Việc làm Công nghệ (Hacker News)
@@ -29,6 +29,7 @@ updated: '2026-07-02'
 - [[2026-07-02_radar_Ask_HN_Who_wants_to_be_hired_J|Ask HN: Who wants to be hired? (July 2026)]] · [link](https://news.ycombinator.com/item?id=48747975) · 📅 Wed, 01 Jul 2026 15:01:21 +0000
 
 ## Liên quan
+- [[Radar — Nhận thức về giá trị kỹ năng lập trình và tác động của AI trong phát triển phần]]
 - [[Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật (chi tiết)]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents) (chi tiết)]]

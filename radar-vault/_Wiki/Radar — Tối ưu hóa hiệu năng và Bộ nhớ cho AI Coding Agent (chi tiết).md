@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-09
-status: draft
 source_count: 6
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-10-09
 ---
 
 # Tối ưu hóa hiệu năng và Bộ nhớ cho AI Coding Agent — Chi tiết

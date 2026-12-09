@@ -17,7 +17,7 @@ updated: 2026-09-19
 ## Tổng hợp đầy đủ
 
 Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và mới, được trình bày dưới dạng gạch đầu dòng gọn gàng, giữ nguyên mọi chi tiết, số liệu và nguồn tài liệu:
-*   **Xu hướng tái cấu trúc hệ thống bằng Rust**: Ngôn ngữ Rust tiếp tục củng cố vị thế vững chắc trong việc tái cấu trúc các hạ tầng phần mềm cốt lõi nhờ vào các đặc tính vượt trội về an toàn bộ nhớ, hiệu năng cao và khả năng xử lý song song.
+*   **Xu hướng tái cấu trúc hệ thống bằng Rust**: Ngôn ngữ Rust tiếp tục củng cố vị thế vững chắc trong việc tái cấu trúc các hạ tầng phần mềm cốt lõi nhờ vào các đặc tính vượt trội về an toàn bộ nhớ, hiệu năng cao và khả năng [[Radar — Tối Ưu Hóa Tốc Độ và Hạ Tầng Suy Luận Mô Hình AI (Inference)|xử lý song song]].
 *   **[[Radar — Làn sóng tái cấu trúc hệ thống bằng ngôn ngữ Rust (Rust-based System Rewrites &|pgrust]]**:
     *   Dự án viết lại PostgreSQL bằng Rust nhằm trình diễn kiến trúc cơ sở dữ liệu hiện đại của năm 2026.
     *   Khắc phục triệt để các điểm yếu của [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|Postgres]] về quản lý bộ nhớ (OOM) và lập lịch truy vấn.

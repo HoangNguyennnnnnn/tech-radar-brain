@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - world model
 - world action model
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-09'
 ---
 
 # World model — video dài hạn, 3D thời gian thực, lập kế hoạch, xã hội ảo
@@ -43,3 +43,6 @@ updated: 2026-12-04
 - [[2026-11-27_radar_DreamTour_Layout_Steering_for_|DreamTour: Layout Steering for Training-Free World Exploration]] · [link](https://arxiv.org/abs/2611.33378) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_GEMS_Generation_and_Experience|GEMS: Generation and Experience Memory for Subgoal-Guided Long-Horizon World Model Planning]] · [link](https://arxiv.org/abs/2611.25134) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Embodied_Graph_A_Relational_Wo|Embodied Graph: A Relational World Model for Long-Horizon Tasks]] · [link](https://arxiv.org/abs/2611.24115) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Khung thế giới và mô hình hành động thế giới trong robot]]

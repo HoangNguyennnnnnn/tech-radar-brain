@@ -33,7 +33,7 @@ updated: '2026-10-10'
 - [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|Ngôn ngữ lập trình]] Rust tiếp tục khẳng định vị thế trong việc xây dựng các công cụ hệ thống, mạng và cơ sở dữ liệu hiệu năng cao, an toàn bộ nhớ.
 - Các thư viện cốt lõi như `SQLx` (truy vấn [[Radar — Kiến trúc bộ nhớ AI Agent dựa trên truy vấn nhật ký sự kiện|SQL]] [[Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng|bất đồng bộ]] kiểm tra lỗi lúc biên dịch) và `Apache OpenDAL` (lớp truy cập dữ liệu hợp nhất cho mọi loại lưu trữ).
 - Công cụ giám sát mạng trực quan `Sniffnet` và máy chủ bản đồ siêu nhanh `Martin` tối ưu hóa cho lưu lượng truy cập lớn.
-- Các ứng dụng thiết thực như `Ratatui` (thiết kế giao diện dòng lệnh TUI) và `RustDesk` (giải pháp điều khiển máy tính từ xa mã nguồn mở thay thế TeamViewer).
+- Các ứng dụng thiết thực như `Ratatui` (thiết kế giao diện dòng lệnh TUI) và `RustDesk` (giải pháp điều khiển máy tính từ xa mã nguồn mở thay thế [[Radar — Chuỗi lỗ hổng thực thi mã từ xa nguy cơ tối đa (CVSS 10.0) trên TeamViewer|TeamViewer]]).
 
 ## Chi tiết
 

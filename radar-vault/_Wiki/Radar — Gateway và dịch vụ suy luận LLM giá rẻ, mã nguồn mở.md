@@ -24,7 +24,7 @@ updated: 2026-12-03
 
 - Gateway mã nguồn mở: GoModel thay LiteLLM, đạt 145K+ lượt docker pull và 45+ người đóng góp sau khi ra mắt 4/2026 [[2026-12-02_radar_Show_HN_GoModel_an_open-source|nguồn]]; Coral cho agent tự viết và chia sẻ tool [[2026-11-21_radar_Show_HN_Coral_Open-source_gate|nguồn]].
 - Dịch vụ suy luận: Hetzner Inference API tương thích OpenAI, không lưu dữ liệu [[2026-12-01_radar_Hetzner_Inference_API|nguồn]]; Moat thay [[Radar — OpenRouter tự động chuyển hướng endpoint GPT-4 và GPT-3.5 sang các mô hình mới|OpenRouter]] dạng hội viên 5 USD/tháng giá bán buôn [[2026-11-27_radar_Moat_OpenRouter_replacement|nguồn]].
-- [[Hugging Face]] hợp tác OpenRouter để chạy mô hình [[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT|open-weight]] dễ hơn [[2026-11-21_radar_Hugging_Face_and_OpenRouter_jo|nguồn]].
+- [[Hugging Face]] hợp tác [[Radar — OpenRouter tự động chuyển hướng endpoint GPT-4 và GPT-3.5 sang các mô hình mới|OpenRouter]] để chạy mô hình [[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT|open-weight]] dễ hơn [[2026-11-21_radar_Hugging_Face_and_OpenRouter_jo|nguồn]].
 
 ## Chi tiết
 

@@ -24,7 +24,7 @@ updated: 2026-12-04
 - [[Radar — Tấn công đối kháng lên mô hình thị giác và sinh trắc khuôn mặt|Nén mô hình]] và độ bền đối kháng: nghiên cứu thực nghiệm trên mô hình ngôn ngữ cho code. [[2026-11-21_radar_Model_Compression_vs_Adversari|nguồn]]
 - Benchmark phát hiện tấn công trình diện khuôn mặt (giả mạo) ở tầm xa 1–100 m với hai loại cảm biến — cho kiểm soát biên giới, giám sát sân bay. [[2026-11-21_radar_Long-Range_Video_Presentation_|nguồn]]
 - 'Learning to Verify': huấn luyện bộ kiểm riêng dẫn bằng chữ ký để phát hiện ví dụ đối kháng thích ứng, giữ nguyên bộ phân loại gốc. [[2026-11-21_radar_Learning_to_Verify_Signature-G|nguồn]]
-- Điều khiển phản hồi mật độ để tăng tính chuyển giao của tấn công đối kháng thưa dạng sinh. [[2026-11-21_radar_Density_Feedback_Control_for_T|nguồn]]
+- Điều khiển phản hồi mật độ để tăng tính chuyển giao của [[Radar — Tấn công đối kháng lên mô hình thị giác và sinh trắc khuôn mặt|tấn công đối kháng]] thưa dạng sinh. [[2026-11-21_radar_Density_Feedback_Control_for_T|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) trình diễn tấn công vật lý lên nhận thức của xe tự hành.

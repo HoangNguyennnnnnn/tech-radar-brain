@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 12
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Công cụ sáng tạo nội dung & Đồ họa AI — Chi tiết
@@ -14,7 +18,7 @@ source_count: 12
 
 Các công cụ như **FreeVideo** (tạo video từ MiniMax H3) và **Concat** (trình chỉnh sửa video thay thế CapCut) cho phép người dùng xử lý nội dung đa phương tiện ngay trên máy tính cá nhân với hiệu suất cao. **Huashu Design** và **Doop** cung cấp các giải pháp thiết kế tương tác, nơi [[AI Agent]] có thể trực tiếp chỉnh sửa layout hoặc tạo prototype. **Agent Sprite Forge** và **ScanRuler** phục vụ các nhu cầu chuyên biệt như tạo sprite sheet cho game hoặc đo đạc 3D, tất cả đều nhấn mạnh vào việc chạy cục bộ để đảm bảo quyền riêng tư và kiểm soát dữ liệu.
 Lĩnh vực sáng tạo nội dung đa phương tiện chứng kiến sự tích hợp sâu của các [[AI Agent]] vào quy trình làm việc thực tế, đạt bước tiến mới về tự chủ hóa và tối ưu hóa tài nguyên:
-- **Tạo & Biên tập video, Đồ họa Game:**
+- **Tạo & Biên tập video, [[Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)|Đồ họa]] Game:**
   - **[[Radar — Công cụ sáng tạo nội dung & Đồ họa AI|FreeVideo]]:** Tận dụng kiến trúc Video DeltaNet (VDN) giúp tối ưu hóa phần cứng, cho phép chạy mô hình video MiniMax H3 cục bộ trên phần cứng tiêu dùng chỉ từ 8 GB VRAM để tạo video kéo dài hơn 1 phút. Công cụ hỗ trợ chỉnh sửa trên timeline, xem trước ở độ phân giải thấp và có thể được điều khiển bởi các agent như Claude Code hay Codex.
   - **Agent Sprite Forge:** Đóng vai trò là một kỹ năng dành cho Claude Code/Codex/Grok để tạo ra các bảng nhân vật 2D (sprite sheet), hoạt ảnh GIF và khung hình trong suốt cho game engine. Công cụ có khả năng chuyển đổi một ảnh tĩnh thành bộ sprite sheet đầy đủ chuyển động (chạy/run, tấn công/attack, đứng yên/idle) và xuất dữ liệu (export) cho Godot hoặc Web Game.
   - **Concat:** Phần mềm biên tập video chạy cục bộ trên Rust/GPU không đóng dấu bản quyền (watermark), tích hợp các mô hình AI để tạo phụ đề tự động, tách nền và đọc văn bản (text-to-speech) offline.

@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-type: note
-updated: '2026-07-17'
+updated: '2026-12-09'
 ---
 
 # Chính sách Bản quyền và Thu thập Dữ liệu Web — Chi tiết
@@ -23,6 +23,7 @@ updated: '2026-07-17'
 - [[2026-07-02_radar_Cloudflares_new_policy_pushes_|Cloudflare’s new policy pushes AI companies to pay for publishers’ content]] · [link](https://techcrunch.com/2026/07/01/cloudflares-new-policy-pushes-ai-companies-to-pay-for-publishers-content/) · 📅 Wed, 01 Jul 2026 17:48:37 +0000
 
 ## Liên quan
+- [[Radar — Khung Công cụ và Giao diện CLI Hỗ trợ AI Agent]]
 - [[Radar — Pháp lý, Độc quyền & Chủ quyền số]]
 - [[Radar — Giao thức HTTP chính thức bổ sung phương thức QUERY]]
 - [[Radar — Kiểm soát Pháp lý & Phản ứng của Dư luận đối với Meta]]

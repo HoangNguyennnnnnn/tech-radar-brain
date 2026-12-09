@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Quản lý AI
 source_count: 6
@@ -8,8 +9,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-07-21'
+updated: '2026-12-09'
 ---
 
 # Chính sách và Quản lý AI
@@ -36,6 +36,7 @@ updated: '2026-07-21'
 - [[2026-06-27_radar_Italy_probes_AI-fueled_price_h|Italy probes AI-fueled price hikes in Microsoft 365]] · [link](https://www.theregister.com/saas/2026/06/26/italy-probes-ai-fueled-price-hikes-in-microsoft-365/5262986) · 📅 Fri, 26 Jun 2026 13:25:00 +0200
 
 ## Liên quan
+- [[Radar — Đề xuất Đạo luật và Nỗ lực Ban hành Quy định Kiểm soát AI]]
 - [[Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ]]
 - [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI]]
 - [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI]]

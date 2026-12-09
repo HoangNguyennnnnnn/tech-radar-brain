@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Xu hướng tối ưu chi phí
 source_count: 7
@@ -8,8 +9,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-07-15'
+updated: '2026-12-09'
 ---
 
 # Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ
@@ -37,6 +37,7 @@ updated: '2026-07-15'
 - [[2026-07-08_radar_Hugging_Face_Models_on_Foundry|Hugging Face Models on Foundry Managed Compute]] · [link](https://huggingface.co/blog/microsoft/foundry-managed-compute) · 📅 Tue, 07 Jul 2026 15:20:06 GMT
 
 ## Liên quan
+- [[Radar — Xu hướng Bùng nổ Lưu lượng Token và Sự Trỗi dậy của AI Agent]]
 - [[Radar — Rủi rủi vận hành, bảo mật dữ liệu và gánh nặng chi phí của các mô hình AI lớn]]
 - [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]

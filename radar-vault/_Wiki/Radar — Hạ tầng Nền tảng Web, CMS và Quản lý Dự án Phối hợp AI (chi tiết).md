@@ -18,7 +18,7 @@ updated: 2026-11-02
 
 Hạ tầng quản lý mã nguồn và triển khai ứng dụng tích hợp Agent sâu hơn vào quy trình phát triển:
 - **It's a Plan** (Bài 60): Phần mềm quản lý dự án tự host (thay thế Linear, Jira, Plane). [[AI Agent]] được tích hợp như một đồng nghiệp bình thường: có vai trò, phân quyền, được giao việc trên bảng task và tương tác qua REST API, webhooks, MCP.
-- **PR-Agent** (Bài 2): Dự án mã nguồn mở đánh giá mã nguồn (code review) tự động bằng AI từ Qodo. Tích hợp trực tiếp với GitHub, GitLab, Bitbucket và Azure DevOps (chuyển đổi namespace [[Radar — Công cụ phát triển & Hạ tầng phần mềm|Docker]] Hub sang `pragent/pr-agent` từ bản 0.34.2).
+- **PR-Agent** (Bài 2): Dự án mã nguồn mở đánh giá mã nguồn (code review) tự động bằng AI từ Qodo. Tích hợp trực tiếp với GitHub, GitLab, Bitbucket và Azure [[Radar — Hệ sinh thái Công cụ và Hạ tầng Mã nguồn Mở cho DevOps và Kubernetes|DevOps]] (chuyển đổi namespace [[Radar — Công cụ phát triển & Hạ tầng phần mềm|Docker]] Hub sang `pragent/pr-agent` từ bản 0.34.2).
 - **[[Radar — Hạ tầng Nền tảng Web, CMS và Quản lý Dự án Phối hợp AI|EmDash CMS]]** (Bài 57): Nền tảng CMS TypeScript dựa trên Astro, được thiết kế là thế hệ kế thừa của WordPress. Chạy trên Cloudflare (D1, R2, Workers) hoặc Node.js/SQLite; các plugin chạy trong môi trường lập trình cô lập Worker cách ly bảo mật.
 - **Coolify** (Bài 26): Nền tảng PaaS mã nguồn mở tự host thay thế Vercel/Heroku. Cho phép triển khai ứng dụng, cơ sở dữ liệu và hơn 360 dịch vụ 1-click trên máy chủ cá nhân thông qua kết nối SSH.
 - **Medusa** (Bài 31): Nền tảng thương mại điện tử mã nguồn mở dành cho nhà phát triển và Agent, hỗ trợ xây dựng hệ thống B2B, DTC, marketplace với bộ khung logic quản lý sản phẩm, giỏ hàng, đơn hàng và thanh toán.

@@ -24,7 +24,7 @@ updated: '2026-07-31'
 
 ## Điểm chính
 
-- Microsoft phát hành Azure DevOps [[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents|MCP Server]] giúp [[AI Agent]] truy cập trực tiếp vào ngữ cảnh dự án ADO (danh sách dự án, build, repo, wiki).
+- Microsoft phát hành Azure [[Radar — Hệ sinh thái Công cụ và Hạ tầng Mã nguồn Mở cho DevOps và Kubernetes|DevOps]] [[Radar — Tối ưu hóa ngữ cảnh và kỹ năng cho AI Coding Agents|MCP Server]] giúp [[AI Agent]] truy cập trực tiếp vào ngữ cảnh dự án ADO (danh sách dự án, build, repo, wiki).
 - AG-UI Protocol chuẩn hóa cách [[AI Agent]] kết nối với các ứng dụng frontend thông qua giao thức hướng sự kiện gọn nhẹ.
 - [[Radar — Hệ sinh thái Tiện ích, Kỹ năng và Chợ Plugin cho Claude Code & AI Agents|Composio]] cung cấp hơn 1000 bộ công cụ được xác thực sẵn và môi trường [[Radar — Môi trường Sandbox & Bảo mật cho AI Agent|sandbox]] cho [[AI Agent]] hoạt động.
 - [[Radar — Khung phát triển và Cổng kết nối Agent (Agent Frameworks & Gateways)|Agentgateway]] đóng vai trò là [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống|proxy]] thế hệ mới hỗ trợ bảo mật, giám sát và quản trị cho giao tiếp Agent-to-LLM, Agent-to-Tool và Agent-to-Agent.

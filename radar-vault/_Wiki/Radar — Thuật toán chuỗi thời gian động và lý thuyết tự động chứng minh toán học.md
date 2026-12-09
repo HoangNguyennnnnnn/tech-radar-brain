@@ -11,7 +11,7 @@ aliases:
 - Automated Proof
 - Sobolev Spaces
 - Conditional Utility Dominance
-updated: '2026-12-04'
+updated: '2026-12-09'
 status: draft
 source_count: 3
 ---
@@ -36,4 +36,5 @@ source_count: 3
 - [[2026-12-04_radar_A_Counterexample_to_Conditiona|A Counterexample to Conditional Utility Dominance under Marginal Policy Consistency]] · [link](https://arxiv.org/abs/2612.03174) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Lý thuyết nền tảng và Động lực học trong Mô hình Học sâu]]
 - [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới]]

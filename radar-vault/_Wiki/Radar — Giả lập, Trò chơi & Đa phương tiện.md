@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - touchHLE
 - Benilla
@@ -12,9 +6,15 @@ aliases:
 - Exodium
 - AutoShorts
 - PipePipe
-updated: '2026-10-09'
-status: draft
 source_count: 8
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-09'
 ---
 
 # Giả lập, Trò chơi & Đa phương tiện

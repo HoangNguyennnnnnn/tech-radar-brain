@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - chứng chỉ rào cản
 - RL phân phối
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-09'
 ---
 
 # Phương pháp học tăng cường — an toàn khi triển khai, bất định, lý thuyết hội tụ
@@ -42,3 +42,6 @@ updated: 2026-12-04
 - [[2026-11-21_radar_Variance-Adaptive_Upper_Confid|Variance-Adaptive Upper Confidence Bounds for Multi-Armed Bandits with Kaplan--Meier Survival Estimation]] · [link](https://arxiv.org/abs/2611.24988) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Bayesian_kappa-Explorer_for_Mi|Bayesian $\kappa$-Explorer for Minimax Model Estimation in MDPs]] · [link](https://arxiv.org/abs/2611.25160) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Almost_Sure_Convergence_Rates_|Almost Sure Convergence Rates and Concentration of Stochastic Approximation and Reinforcement Learning with Markovian Noise]] · [link](https://arxiv.org/abs/2411.13711) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — An toàn AI, Khả năng Giám sát & Độ Tin cậy Lý giải]]

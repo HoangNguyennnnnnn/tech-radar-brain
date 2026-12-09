@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-07-17
+updated: '2026-12-09'
 ---
 
 # Thách thức triển khai AI trong doanh nghiệp: Chi phí, Bảo mật & Độ tin cậy — Chi tiết
@@ -32,3 +32,6 @@ updated: 2026-07-17
 - [[2026-07-17_radar_The_agent_evaluation_gap_Enter|The agent evaluation gap: Enterprise AI organizations have a reality-alignment problem, not a coverage problem — and most are shipping to production anyway]] · [link](https://venturebeat.com/ai/the-agent-evaluation-gap-enterprise-ai-organizations-have-a-reality-alignment-problem-not-a-coverage-problem-and-most-are-shipping-to-production-anyway) · 📅 Thu, 16 Jul 2026 16:40:48 GMT
 - [[2026-07-17_radar_AI_vendors_have_found_someone_|AI vendors have found someone to pay their infrastructure bills: You]] · [link](https://www.theregister.com/software/2026/07/16/ai-vendors-have-found-someone-to-pay-their-infrastructure-bills-you/5273712) · 📅 Thu, 16 Jul 2026 18:21:00 +0200
 - [[2026-07-17_radar_Compaction_as_Epistemic_Failur|Compaction as Epistemic Failure: How Agentic LLM Tools Fabricate Confirmed Results from Killed Processes]] · [link](https://arxiv.org/abs/2607.13071) · 📅 Thu, 16 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Thực trạng và Thách thức Triển khai AI trong Ngành Bán lẻ]]

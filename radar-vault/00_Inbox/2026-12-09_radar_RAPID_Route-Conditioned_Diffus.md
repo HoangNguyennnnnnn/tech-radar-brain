@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-09
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.12293
+published: "Wed, 09 Dec 2026 00:00:00 -0500"
+---
+
+# RAPID: Route-Conditioned Diffusion for Controllable Motion Generation
+
+> Nguồn: https://arxiv.org/abs/2612.12293 · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+
+arXiv:2612.12293v1 Announce Type: new 
+Abstract: Simulation-based testing of autonomous driving systems requires realistic, topology-aware, and controllable multi-vehicle motion generation. However, existing diffusion-based generators typically operate in Cartesian or control spaces, leaving road topology implicit and often producing map-infeasible trajectories. Furthermore, existing control mechanisms either require costly inference-time optimization and carefully designed guidance objectives or are restricted to semantic behaviors predefined during training. We propose RAPID, a route-conditioned diffusion framework for topology-consistent multi-vehicle motion generation with flexible route-level control. RAPID aligns the diffusion space with road topology through a compact incremental Fren{\'e}t representation. A complementary route-informed Gaussian prior derived from lightweight motion prototypes initializes finite-step sampling in route- and motion-consistent regions. RAPID then jointly denoises the future motions of all vehicles while conditioning on scene context, motion histories, and vehicle-specific reference routes, enabling scene-adaptive lane-sequence control without inference-time optimization or restriction to predefined semantic modes. On Argoverse~2 and WOMD, RAPID achieves the best kinematic realism and topology compliance, reducing off-road rates by 88\% and 94\%, respectively, relative to the strongest baselines, with over 99\% road compliance. It also achieves competitive interaction realism and top-two performance in both displacement metrics. It attains a 0.998 control success rate at 1.4~s generation latency. Furthermore, its applications to closed-loop simulation and predictor-targeted hard-case generation highlight its potential for autonomous driving system testing.

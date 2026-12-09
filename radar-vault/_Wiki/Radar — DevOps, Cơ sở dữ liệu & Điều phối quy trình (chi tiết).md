@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-08-06'
+updated: '2026-12-09'
 ---
 
 # DevOps, Cơ sở dữ liệu & Điều phối quy trình — Chi tiết
@@ -30,4 +30,5 @@ updated: '2026-08-06'
 - [[2026-08-04_radar_PrefectHQprefect|PrefectHQ/prefect]] · [link](https://github.com/PrefectHQ/prefect)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái Công cụ và Hạ tầng Mã nguồn Mở cho DevOps và Kubernetes]]
 - [[Radar — Hạ tầng dữ liệu thời gian thực và Quản lý đám mây]]

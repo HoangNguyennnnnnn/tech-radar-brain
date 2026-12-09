@@ -7,7 +7,7 @@ aliases:
 - pi-gui
 - CodeGraph
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

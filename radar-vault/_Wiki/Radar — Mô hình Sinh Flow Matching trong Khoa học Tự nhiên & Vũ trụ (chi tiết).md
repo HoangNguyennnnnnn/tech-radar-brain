@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 2
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-04
+updated: '2026-12-09'
 ---
 
 # Mô hình Sinh Flow Matching trong Khoa học Tự nhiên & Vũ trụ — Chi tiết
@@ -21,3 +21,6 @@ Kỹ thuật Flow Matching được áp dụng thành công để giải quyết
 ## Nguồn (2)
 - [[2026-12-04_radar_Generalized_Dirichlet_Flow_Mat|Generalized Dirichlet Flow Matching. A Generative Model for Discrete Data Applied to Biology and Chemistry]] · [link](https://arxiv.org/abs/2612.03943) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_Flow_Matching-Based_Surrogate_|Flow Matching-Based Surrogate Model for Solar-Perturbed Lunar Flyby Tours]] · [link](https://arxiv.org/abs/2612.03631) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Lý thuyết nền tảng và Động lực học trong Mô hình Học sâu]]

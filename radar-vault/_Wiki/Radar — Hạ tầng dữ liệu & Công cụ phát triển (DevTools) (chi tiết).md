@@ -16,7 +16,7 @@ updated: 2026-08-24
 
 ## Tổng hợp đầy đủ
 
-Hệ sinh thái công cụ phát triển đang chứng kiến sự chuyển dịch sang các giải pháp "local-first" và "AI-ready". NocoDB và NocoBase cung cấp các giải pháp thay thế Airtable/No-code với khả năng tự lưu trữ mạnh mẽ. Trong lĩnh vực quản lý phiên bản, Jujutsu (jj) nổi lên như một hệ thống VCS mạnh mẽ, tương thích với Git nhưng có thiết kế hiện đại hơn. Các công cụ như Biome (toolchain web) và Astro (framework web) tập trung vào tốc độ và sự tối giản. Đáng chú ý, OpenMetadata đang định hình lại cách các tổ chức quản lý dữ liệu bằng cách tạo ra một "lớp ngữ cảnh" (context layer) giúp AI hiểu rõ cấu trúc và ý nghĩa của dữ liệu doanh nghiệp.
+[[Radar — Hệ sinh thái Công cụ và Hạ tầng Mã nguồn Mở cho DevOps và Kubernetes|Hệ sinh thái công cụ]] phát triển đang chứng kiến sự chuyển dịch sang các giải pháp "local-first" và "AI-ready". NocoDB và NocoBase cung cấp các giải pháp thay thế Airtable/No-code với khả năng tự lưu trữ mạnh mẽ. Trong lĩnh vực quản lý phiên bản, Jujutsu (jj) nổi lên như một hệ thống VCS mạnh mẽ, tương thích với Git nhưng có thiết kế hiện đại hơn. Các công cụ như Biome (toolchain web) và Astro (framework web) tập trung vào tốc độ và sự tối giản. Đáng chú ý, OpenMetadata đang định hình lại cách các tổ chức quản lý dữ liệu bằng cách tạo ra một "lớp ngữ cảnh" (context layer) giúp AI hiểu rõ cấu trúc và ý nghĩa của dữ liệu doanh nghiệp.
 
 ## Nguồn (15)
 - [[2026-08-24_radar_nocodbnocodb|nocodb/nocodb]] · [link](https://github.com/nocodb/nocodb)

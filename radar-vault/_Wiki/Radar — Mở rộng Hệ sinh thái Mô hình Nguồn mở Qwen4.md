@@ -11,7 +11,7 @@ aliases:
 - vLLM
 - Qwen Cloud
 - Mã nguồn mở
-updated: '2026-12-05'
+updated: '2026-12-09'
 status: draft
 source_count: 1
 ---
@@ -35,4 +35,7 @@ source_count: 1
 - [[2026-12-04_radar_Qwen4-35B-A3B|Qwen4-35B-A3B]] · [link](https://huggingface.co/Qwen/Qwen4-35B-A3B) · 📅 Fri, 04 Dec 2026 02:12:12 +0000
 
 ## Liên quan
+- [[Radar — Phát triển và Triển khai Mô hình Ngôn ngữ Cục bộ (Local LLM)]]
+- [[Radar — Nền tảng phát triển và công cụ lập trình AI thực tế]]
+- [[Radar — Mô hình quyết định phân biệt và tối ưu chi phí token cho AI Agent]]
 - [[Radar — Kỹ thuật Tối ưu Thuật toán, Hợp nhất Mô hình và Giải mã Tri thức (LLM]]

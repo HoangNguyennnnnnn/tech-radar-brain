@@ -38,7 +38,7 @@ updated: 2026-12-04
 
 - HELIOS: mô hình sinh flow-matching tự giám sát điền tín hiệu chẩn đoán bị thiếu trong plasma nhiệt hạch mà vẫn giữ dấu hiệu bất ổn rối [[2026-12-03_radar_HELIOS_Generative_Multi-modal_|nguồn]]
 - Đóng mô men bằng mạng nơ-ron cho phương trình truyền bức xạ, bảo đảm tính hyperbolic và tốc độ [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] không vượt tốc độ ánh sáng [[2026-12-03_radar_Machine_Learning_Moment_Closur|nguồn]]
-- SympNO: toán tử nơ-ron bảo toàn cấu trúc symplectic nội tại để học ánh xạ dòng của PDE Hamilton [[2026-12-03_radar_SympNO_Intrinsic_structure-pre|nguồn]]
+- SympNO: [[Radar — Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý|toán tử nơ-ron]] bảo toàn cấu trúc symplectic nội tại để học ánh xạ dòng của PDE Hamilton [[2026-12-03_radar_SympNO_Intrinsic_structure-pre|nguồn]]
 - Tính điểm hoà vốn: PINN/PINO phải được dùng lại bao nhiêu lần mới đáng thay mô phỏng phần tử hữu hạn khi tối ưu chu trình đóng rắn tấm composite carbon-epoxy hàng không [[2026-12-03_radar_What_Parameter_and_Boundary-Op|nguồn]]
 - Dự đoán tính chất hỗn hợp nhiều thành phần (điện giải pin, chất lỏng ion, dung môi eutectic sâu) bằng học biểu diễn phân cấp, không cố định vai trò dung môi hay muối [[2026-12-03_radar_Predicting_Multicomponent_Mixt|nguồn]]
 

@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 4
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-08-02
+updated: '2026-12-09'
 ---
 
 # Hạ tầng và Công cụ Quản lý Container, Kubernetes — Chi tiết
@@ -31,3 +31,6 @@ updated: 2026-08-02
 - [[2026-08-02_radar_portainerportainer|portainer/portainer]] · [link](https://github.com/portainer/portainer)
 - [[2026-08-02_radar_microsoftmxc|microsoft/mxc]] · [link](https://github.com/microsoft/mxc)
 - [[2026-08-01_radar_ansibleansible|ansible/ansible]] · [link](https://github.com/ansible/ansible)
+
+## Liên quan
+- [[Radar — Hệ sinh thái Công cụ và Hạ tầng Mã nguồn Mở cho DevOps và Kubernetes]]

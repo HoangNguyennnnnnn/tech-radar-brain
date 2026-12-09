@@ -29,7 +29,7 @@ updated: 2026-12-04
 5 bài arXiv (3/12) về nông nghiệp và [[Radar — Viễn thám, nông nghiệp và hệ sinh thái — dữ liệu và mô hình|viễn thám]].
 
 - So sánh 4 cách dựng 3D (Nerfacto, Instant-NGP, 3DGS, 2DGS) trên đậu tương, đậu xanh ngoài đồng chụp bằng điện thoại, drone và camera 360 gắn robot; ảnh dựng lại đẹp không phản ánh đúng hình học và chỉ số cây đo được [[2026-12-03_radar_3D_reconstruction_and_phenotyp|nguồn]]
-- Tiền huấn luyện [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|mô hình nền]] viễn thám tiết kiệm tính toán, vì giới hạn nay nằm ở tài nguyên tính toán hơn là lượng ảnh vệ tinh [[2026-12-03_radar_Pale_Blue_Dot_on_a_Dime_Comput|nguồn]]
+- Tiền huấn luyện [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|mô hình nền]] [[Radar — Viễn thám, nông nghiệp và hệ sinh thái — dữ liệu và mô hình|viễn thám]] tiết kiệm tính toán, vì giới hạn nay nằm ở tài nguyên tính toán hơn là lượng ảnh vệ tinh [[2026-12-03_radar_Pale_Blue_Dot_on_a_Dime_Comput|nguồn]]
 - SOM-Gold: học biểu diễn so sánh cho thăm dò khoáng sản bằng ảnh siêu phổ khi dữ liệu địa chất có nhãn khan hiếm [[2026-12-03_radar_SOM-Gold_Comparative_Represent|nguồn]]
 - Mạng LSTM dự báo 1, 3, 7 ngày lưu lượng thoát nước ngầm và độ sâu mực nước ngầm ở ruộng, phục vụ quản lý nước thích ứng [[2026-12-03_radar_Short-Term_Forecasting_of_Subs|nguồn]]
 - Định vị địa lý xuyên góc nhìn (ảnh đường phố ↔ ảnh vệ tinh) theo hướng xác suất, tính cả thay đổi do thời tiết và ánh sáng ngày [[2026-12-03_radar_Rethinking_Cross-View_Geo-Loca|nguồn]]

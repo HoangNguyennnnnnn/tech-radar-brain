@@ -16,7 +16,7 @@ updated: '2026-12-08'
 
 ## Tổng hợp đầy đủ
 
-Mười tin từ 29/11 đến 05/12 kể một chuỗi liền mạch: một lab AI công bố kết quả [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic|mật mã lưới]], NSA hối thúc chuyển sang mật mã hậu lượng tử, tin đồn [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic|ECC P-256]] bị phá lan ra, rồi Anthropic và OpenAI ra tuyên bố chung.
+Mười tin từ 29/11 đến 05/12 kể một chuỗi liền mạch: một lab AI công bố kết quả [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic|mật mã lưới]], NSA hối thúc chuyển sang [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic|mật mã hậu lượng tử]], tin đồn [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic|ECC P-256]] bị phá lan ra, rồi Anthropic và OpenAI ra tuyên bố chung.
 
 ### Kết quả mật mã lưới của Anthropic (17/11 – 01/12)
 

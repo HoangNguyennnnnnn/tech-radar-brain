@@ -13,7 +13,7 @@ aliases:
 - Depth Camera
 - Force Sensor
 - Torque Sensor
-updated: '2026-12-07'
+updated: '2026-12-09'
 status: draft
 source_count: 3
 ---
@@ -38,4 +38,5 @@ source_count: 3
 - [[2026-12-06_radar_Why_humanoids_need_more_than_p|Why humanoids need more than position feedback]] · [link](https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/) · 📅 Mon, 30 Nov 2026 18:22:07 +0000
 
 ## Liên quan
+- [[Radar — Thiết bị và giải pháp điều khiển robot chuyên dụng]]
 - [[Radar — Robot mô phỏng sinh học và tự động hóa dân dụng]]

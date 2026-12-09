@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Khai thác Dữ liệu trong Kỷ nguyên AI
 source_count: 2
@@ -8,8 +9,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-07-06'
+updated: '2026-12-09'
 ---
 
 # Tranh chấp Bản quyền và Khai thác Dữ liệu trong Kỷ nguyên AI
@@ -31,6 +31,7 @@ updated: '2026-07-06'
 - [[2026-07-05_radar_Google_Books_or_similar_all_bo|Google Books (or similar) all book scans – $200k bounty (2025)]] · [link](https://software.annas-archive.gl/AnnaArchivist/annas-archive/-/work_items/234) · 📅 Sat, 04 Jul 2026 16:51:26 +0000
 
 ## Liên quan
+- [[Radar — Tranh Chấp Pháp Lý Về Bản Quyền, Quyền Sớm Trẻ Em và AI Trong Giáo Dục]]
 - [[Radar — Quyền riêng tư và Tuân thủ Pháp lý trong Kỷ nguyên AI (chi tiết)]]
 - [[Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ]]
 - [[Radar — Chính sách Bản quyền và Thu thập Dữ liệu Web]]

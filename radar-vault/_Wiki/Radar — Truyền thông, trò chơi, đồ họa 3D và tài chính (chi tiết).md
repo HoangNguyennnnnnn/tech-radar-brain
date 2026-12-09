@@ -16,7 +16,7 @@ updated: '2026-09-30'
 
 ## Tổng hợp đầy đủ
 
-- **Đồ họa 3D và giả lập trò chơi**:
+- **[[Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)|Đồ họa]] 3D và giả lập trò chơi**:
   - **Spirula Studio** là trình huấn luyện 3D Gaussian Splatting (3DGS) độc lập, viết dưới dạng một tệp thực thi duy nhất không phụ thuộc vào Python, PyTorch hay COLMAP. Công cụ chạy trên các GPU [[NVIDIA]], AMD, Intel và Apple thông qua Vulkan Compute, cho phép huấn luyện 10 triệu Gaussian đầy đủ SH trong 8 GB VRAM và hỗ trợ xuất ngược ra lưới 3D có vân bề mặt (textured mesh).
   - **Madeira** kết hợp Wine (ARM64EC), FEX-Emu (dịch lệnh từ x86-64 sang ARM64) và DXMT (dịch D3D11 sang Metal) thành một tiến trình Mach duy nhất trên iOS để chạy các game PC Windows. Dự án yêu cầu JIT (sử dụng StikDebug) và hiện đã chơi được các tựa game như Thumper và ULTRAKILL trên iPhone 13 Pro (A15).
   - **Exodium** là trình khởi chạy game retro đa nền tảng (Windows, macOS, Linux) cho bộ sưu tập eXoDOS. Thay vì bắt buộc tải toàn bộ tệp torrent dung lượng 500 GB như LaunchBox, Exodium cho phép người dùng duyệt danh mục và tải trực tuyến từng tựa game riêng lẻ để chạy trên các trình giả lập được cấu hình sẵn.

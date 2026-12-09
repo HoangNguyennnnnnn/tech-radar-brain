@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-07-13
+updated: '2026-12-09'
 ---
 
 # Cập nhật thị trường AI: Nous Research gọi vốn, Anthropic giảm giá tại Ấn Độ và t — Chi tiết
@@ -28,3 +28,6 @@ Google cũng nâng cấp ứng dụng dẫn đường Waze bằng cách tích h�
 - [[2026-07-13_radar_Hermes_agent_maker_Nous_Resear|Hermes agent maker Nous Research in talks for new funding at $1.5B valuation]] · [link](https://techcrunch.com/2026/07/13/hermes-agent-maker-nous-research-in-talks-for-new-funding-at-1-5b-valuation/) · 📅 Mon, 13 Jul 2026 23:31:18 +0000
 - [[2026-07-13_radar_Anthropic_starts_localizing_Cl|Anthropic starts localizing Claude pricing for India, its biggest market after the US]] · [link](https://techcrunch.com/2026/07/13/anthropic-starts-localizing-claude-pricing-for-india-its-biggest-market-after-the-us/) · 📅 Mon, 13 Jul 2026 15:34:59 +0000
 - [[2026-07-13_radar_Waze_adds_new_AI-powered_featu|Waze adds new AI-powered features and customization updates]] · [link](https://techcrunch.com/2026/07/13/waze-adds-new-ai-powered-features-and-customization-updates/) · 📅 Mon, 13 Jul 2026 14:18:16 +0000
+
+## Liên quan
+- [[Radar — Cập nhật Thị trường và Biến động Chi phí Mô hình AI]]

@@ -8,37 +8,40 @@ aliases:
 - nao
 - Cindy
 - Dyad
-source_count: 8
+- SkillMediator
+- agentest
+source_count: 13
 status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/xu-hướng
+- radar-kind/thông-tin
 - radar-summary
 type: note
-updated: 2026-12-03
+updated: '2026-12-09'
 ---
 
 # Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)
 
-> 📈 Xu hướng · 8 nguồn · 🗓 🔄 Cập nhật 2026-12-03
+> 📄 Thông tin · 13 nguồn · 🗓 🔄 Cập nhật 2026-12-09
 
 ## Điểm chính
 
-- Các khung phát triển (framework) [[AI Agent]] ngày càng chú trọng vào tính an toàn, khả năng kiểm thử (auditing) và quản lý bộ nhớ dài hạn.
-- [[Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent|Agno]] cung cấp bộ SDK và runtime AgentOS giúp doanh nghiệp tự xây dựng và vận hành nền tảng [[AI Agent]] riêng trên hạ tầng tự lưu trữ.
-- iFixAi giới thiệu giải pháp kiểm thử độc lập cho [[AI Agent]], đánh giá dựa trên KPI doanh nghiệp và cấu trúc tổ chức trong vòng dưới 120 giây.
-- [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Pydantic AI]] mang đến giải pháp lập trình [[AI Agent]] hướng kiểu (typed) toàn diện cho Python, tích hợp sẵn các công cụ giám sát và đánh giá.
-- VoltAgent (TypeScript) và Cognee (bộ nhớ đồ thị tri thức cục bộ) củng cố hệ sinh thái phát triển agent [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]].
-- Các framework mới ([[Radar — Nền Tảng AI Doanh Nghiệp & Giao Diện Tương Tác Sinh Tạo|nao]], [[Radar — Môi trường Terminal & Trình điều phối Agent Lập trình|Cindy]], Dyad, Agno) tập trung vào việc xây dựng, triển khai và quản lý các [[AI Agent]] cục bộ (local).
-- Hỗ trợ đa dạng mô hình, công cụ và tích hợp sẵn các giao diện (UI) để người dùng tương tác trực tiếp.
-- Ưu tiên tính riêng tư, bảo mật và khả năng tự lưu trữ (self-hosted) thay vì phụ thuộc vào đám mây.
+- SkillMediator thiết lập 3 cổng kiểm soát (vật lý, ủy quyền tác vụ, chứa hành vi) để chặn các kỹ năng (skills) độc hại của agent trước khi thi hành.
+- Bộ công cụ agentest cung cấp 110 thiết kế kiểm thử mã nguồn mở giúp xác minh hành vi thực tế của agent sử dụng công cụ qua dữ liệu vết OpenTelemetry GenAI.
+- RoboCommons là khung đánh giá tiến hoá mở dành cho chính sách robot tổng quát, tích hợp trình xác minh tự động đạt độ chính xác 98.5%.
+- ProxyPilot chứng minh khả năng tấn công đối kháng vật lý (physical adversarial patch) làm sai lệch quyết định của các mô hình VLA và [[World-Action Models|WAM]] trên robot thực.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms) (chi tiết)|Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms) — chi tiết]]
 
-## Nguồn (8)
+## Nguồn (13)
+- [[2026-12-09_radar_Right_Tool_Wrong_Task_Stopping|Right Tool, Wrong Task: Stopping Malicious Agent Skills Before They Act]] · [link](https://arxiv.org/abs/2612.11838) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+- [[2026-12-09_radar_Testing_What_Agents_Do_An_Open|Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents]] · [link](https://arxiv.org/abs/2612.11767) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+- [[2026-12-09_radar_Task-agnostic_Agent_Based_Adve|Task-agnostic Agent Based Adversarial Policy Learning against Deep Reinforcement Learning in General Environments]] · [link](https://arxiv.org/abs/2510.10937) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+- [[2026-12-09_radar_RoboCommons_Open_Evolving_Eval|RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies]] · [link](https://arxiv.org/abs/2612.12064) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+- [[2026-12-09_radar_ProxyPilot_Render-Aware_Physic|ProxyPilot: Render-Aware Physical Adversarial Patches for Robot Policies]] · [link](https://arxiv.org/abs/2612.12375) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-10-05_radar_agno-agiagno|agno-agi/agno]] · [link](https://github.com/agno-agi/agno)
 - [[2026-10-02_radar_ifixai-aiiFixAi|ifixai-ai/iFixAi]] · [link](https://github.com/ifixai-ai/iFixAi)
 - [[2026-10-02_radar_pydanticpydantic-ai|pydantic/pydantic-ai]] · [link](https://github.com/pydantic/pydantic-ai)
@@ -49,10 +52,6 @@ updated: 2026-12-03
 - [[2026-10-10_radar_dyad-shdyad|dyad-sh/dyad]] · [link](https://github.com/dyad-sh/dyad)
 
 ## Liên quan
+- [[Radar — Khung phát triển & Kỹ năng cho AI Agent]]
+- [[Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent (chi tiết)]]
 - [[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent]]
-- [[Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent]]
-- [[Radar — Nghiên cứu & Khung phát triển AI Agent]]
-- [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
-- [[Radar — Nền tảng xây dựng & Chạy AI Agent cục bộ]]
-- [[Radar — Framework & Công cụ phát triển ứng dụng (Generative UI & Web)]]
-- [[Radar — -Ứng dụng AI chuyên biệt & Nền tảng quản lý-]]

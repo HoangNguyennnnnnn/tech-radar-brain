@@ -23,7 +23,7 @@ updated: '2026-07-07'
 - Gã khổng lồ đám mây Oracle mất hơn 40% giá trị cổ phiếu trong vòng một tháng qua do những lo ngại về việc đầu tư quá mức vào hạ tầng AI không mang lại lợi nhuận như kỳ vọng.
 - [[Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI|Xu hướng tối ưu hóa]] chi phí token (token minimization) bùng nổ, ví dụ như kỹ năng "[[Radar — Tối ưu hóa chi phí và hiệu năng LLM|Caveman]]" của Claude Code giúp cắt giảm ngôn từ thừa thãi để tiết kiệm chi phí vận hành đắt đỏ của LLM.
 - [[Radar — Mistral ra mắt AI Agent -Vibe- tối ưu cho mã nguồn quy mô lớn|Mistral AI]] (Pháp) chọn hướng đi thực tế theo mô hình của Palantir, cử kỹ sư trực tiếp hỗ trợ doanh nghiệp và chính phủ áp dụng AI, đạt doanh thu ARR vượt 400 triệu USD.
-- Station F (Paris) chuẩn bị khởi động khóa thứ hai của chương trình tăng tốc F/ai vào tháng 9 nhằm củng cố vị thế bệ phóng cho các startup AI tại châu Âu.
+- Station F (Paris) chuẩn bị khởi động khóa thứ hai của chương trình tăng tốc F/ai vào tháng 9 nhằm củng cố vị thế bệ phóng cho các startup AI tại [[Radar — Quản lý Pháp lý và Giám sát AI Chatbot tại Anh và Châu Âu|châu Âu]].
 
 ## Chi tiết
 

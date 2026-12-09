@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-09
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.11777
+published: "Wed, 09 Dec 2026 00:00:00 -0500"
+---
+
+# Partial backpropagation for efficient neural network training and adaptation
+
+> Nguồn: https://arxiv.org/abs/2612.11777 · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+
+arXiv:2612.11777v1 Announce Type: cross 
+Abstract: Omitting gradients from early network layers can reduce computation, but the resulting time savings depend on how omitted updates affect learning. We examined how update scheduling, optimizer-state treatment, and execution conditions influenced this tradeoff across convolutional neural network (CNN) and Vision Transformer (ViT) training and adaptation. In a prespecified nine-seed CIFAR-10 ResNet-18 confirmation, loss-gated partial backpropagation with Adam moment continuation (LGPB-MC) reduced training time by 10.24% relative to full Adam, with an accuracy difference of -0.548 percentage point within the 1.0-point noninferiority margin. CNN controls favored continuing prefix motion over freezing by 0.577 point; offline rate-matched schedules remained competitive. In a 300-epoch ViT experiment, loss gating incurred a 14.705-point accuracy deficit, compared with 1.227 points for matched periodic selection at comparable time savings. During five-epoch adaptation of trained ViT checkpoints, periodic updates saved 19.69-20.84% of complete time beyond optimized bfloat16 (BF16) execution, although one of two sources exceeded the 0.30-point accuracy screen. A prespecified Oxford-IIIT Pet evaluation used an ImageNet-pretrained ResNet-18, 24 fresh adaptation seeds, and an untouched official test set. Primary periodic-r4 refreshing saved 25.83% but failed the accuracy criterion (-0.558 point). Secondary prefix freezing saved 34.96%, with an accuracy difference of -0.114 point (95% CI -0.262 to +0.035), meeting the joint quality/time criterion. Partial backpropagation therefore provided useful savings under specific conditions; its practical value depended on the update policy and the training or adaptation setting.

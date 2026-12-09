@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-09
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.11787
+published: "Wed, 09 Dec 2026 00:00:00 -0500"
+---
+
+# Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents
+
+> Nguồn: https://arxiv.org/abs/2612.11787 · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+
+arXiv:2612.11787v1 Announce Type: cross 
+Abstract: Self-driving laboratories are transforming chemistry and materials synthesis, yet mechanical testing, which tells whether a candidate material is worth pursuing, still waits for a person at the instrument: many commercial nanoindenters are operated mainly through closed graphical interfaces. Here we show that a team of AI agents can run such an instrument on its own, without any vendor programming interface, by driving its operator software through an allow-listed command layer. From a plain-English objective, a language model compiles machine-checkable goals, a vision-language agent reads the live microstructure, a Gaussian-process surrogate decides where to indent next, and a deterministic rule engine alone decides whether to continue. With a single authorization, the operator handed over the instrument for three hours. Working blind to the specimen's composition, the agents steered the indenter about 200 micrometers into an unexplored region and reached the hardest, stiffest phase they measured (4.3 GPa hardness, 189 GPa modulus), which elemental mapping later identified as an Fe-rich steel particle. On a graded Ta-Ti-Hf-Zr thin-film combinatorial library, the language model went further and chose the sites itself, consulting the surrogate as an advisor, and the campaign met its acceptance criteria. Across 113 logged decisions, the language model advised but never overrode the rule engine. By keeping reasoning flexible and authority deterministic, this architecture brings instruments never designed to be programmed into closed-loop experimentation, opening a path toward autonomous mechanical screening of materials libraries for discovery.

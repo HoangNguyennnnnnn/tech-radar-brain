@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Khung Phát triển Ứng dụng, Giả lập & Công cụ Lập trình — Chi tiết
@@ -12,7 +16,7 @@ source_count: 11
 
 ## Tổng hợp đầy đủ
 
-Hệ sinh thái công cụ hỗ trợ lập trình viên và giả lập phần cứng:
+[[Radar — Hệ sinh thái Công cụ và Hạ tầng Mã nguồn Mở cho DevOps và Kubernetes|Hệ sinh thái công cụ]] hỗ trợ lập trình viên và giả lập phần cứng:
 - **xtool**: Công cụ thay thế Xcode chạy trên đa nền tảng. Sử dụng các tiêu chuẩn mở để build gói SwiftPM thành ứng dụng iOS, hỗ trợ ký số (sign), cài đặt và tương tác với Apple Developer Services qua dòng lệnh.
 - **Playwright & Video.js v10**: Playwright bổ sung Playwright CLI và Playwright MCP giúp các agent điều khiển trình duyệt tự động. Khung phát triển trình chơi video Video.js v10 phát hành skill chính thức (`npx @videojs/cli agents init`) giúp agent đọc tài liệu khớp với phiên bản cài đặt trước khi tạo code.
 - **Velxio**: Trình giả lập bo mạch và mạch điện đa nền tảng chạy hoàn toàn trên trình duyệt. Hỗ trợ 5 họ CPU (AVR8, ARM Cortex-M, Xtensa, RISC-V, ARM Cortex-A) bao gồm các bo mạch Arduino Uno, ESP32, Raspberry Pi Pico đến Raspberry Pi 5.

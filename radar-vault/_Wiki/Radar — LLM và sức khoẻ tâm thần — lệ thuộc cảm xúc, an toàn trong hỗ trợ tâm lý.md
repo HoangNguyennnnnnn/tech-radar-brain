@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - sức khoẻ tâm thần
 - parasocial
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: 2026-12-03
+updated: '2026-12-09'
 ---
 
 # LLM và sức khoẻ tâm thần — lệ thuộc cảm xúc, an toàn trong hỗ trợ tâm lý
@@ -42,3 +42,6 @@ updated: 2026-12-03
 - [[2026-11-24_radar_Modeling_Attributional_Style_a|Modeling Attributional Style at Scale: A Dataset and Analysis for Psychological Attribution Assessment and Reframing]] · [link](https://arxiv.org/abs/2611.26900) · 📅 Mon, 23 Nov 2026 00:00:00 -0500
 - [[2026-11-24_radar_Alliance_Rupture_and_Repair_in|Alliance Rupture and Repair in Simulating Cognitive Behavioral Therapy Dialogues]] · [link](https://arxiv.org/abs/2611.27544) · 📅 Mon, 23 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_CoMPASS_A_Multi-Turn_Benchmark|CoMPASS: A Multi-Turn Benchmark for Measuring LLM Reinforcement of Parasocial Behavior]] · [link](https://arxiv.org/abs/2611.25109) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Nhược điểm và hạn chế trong hành vi, lập luận của mô hình ngôn ngữ lớn]]

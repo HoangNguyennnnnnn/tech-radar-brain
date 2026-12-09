@@ -34,7 +34,7 @@ Một tin và 11 bài arXiv về nhận dạng và hiểu hình ảnh, video.
 **🔄 Bổ sung 2026-12-04:**
 4 bài arXiv (3/12) về phân đoạn và nhận dạng ảnh.
 
-- Đánh giá [[Radar — Nhận dạng thị giác — theo dõi bằng SAM 3, đếm vật, nhận dạng người, video|SAM3]] với prompt văn bản để phân đoạn thân tàu, tấm pin, ăng-ten, động cơ đẩy khi kiểm tra tàu vũ trụ trong giới hạn kích thước, khối lượng, điện năng trên tàu [[2026-12-03_radar_Frozen_Vision-Language_Models_|nguồn]]
+- Đánh giá [[Radar — Nhận dạng thị giác — theo dõi bằng SAM 3, đếm vật, nhận dạng người, video|SAM3]] với prompt văn bản để phân đoạn thân tàu, tấm pin, ăng-ten, động cơ đẩy khi kiểm tra [[Radar — Nhận dạng thị giác — theo dõi bằng SAM 3, đếm vật, nhận dạng người, video|tàu vũ trụ]] trong giới hạn kích thước, khối lượng, điện năng trên tàu [[2026-12-03_radar_Frozen_Vision-Language_Models_|nguồn]]
 - Words to Masks: định vị cấp pixel bằng cách đọc trực tiếp biểu diễn có sẵn của MLLM, không cần bộ phân đoạn chuyên dụng đắt tiền [[2026-12-03_radar_Words_to_Masks_Pixel_Grounding|nguồn]]
 - Biểu diễn sự kiện lấy cấu trúc làm trung tâm cho phân đoạn thực thể trên camera sự kiện mà không cần nhãn mặt nạ [[2026-12-03_radar_Structure-Centric_Event_Repres|nguồn]]
 - TePIC: giải thích bộ phân loại ảnh bằng nguyên mẫu có kèm mô tả văn bản, thay vì ảnh nguyên mẫu không lời [[2026-12-03_radar_TePIC_Text-Driven_Prototypes_f|nguồn]]

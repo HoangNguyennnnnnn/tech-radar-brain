@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Lean 4
 - Giả thuyết Riemann
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-12-04'
+updated: '2026-12-09'
 ---
 
 # AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới
@@ -46,4 +46,5 @@ updated: '2026-12-04'
 - [[2026-11-23_radar_Progress_map_for_the_Lean_form|Progress map for the Lean formalization of Alessandro Masullo's manuscript]] · [link](https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3) · 📅 Sun, 22 Nov 2026 23:12:10 +0000
 
 ## Liên quan
+- [[Radar — Cập nhật Tổng hợp Điểm tin AI và Dự án Mã hóa của DeepMind]]
 - [[Radar — Thuật toán chuỗi thời gian động và lý thuyết tự động chứng minh toán học]]

@@ -10,7 +10,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-11-01'
+updated: '2026-12-09'
 ---
 
 # Tranh luận về triết lý phát triển AI và mô hình cục bộ
@@ -32,6 +32,7 @@ updated: '2026-11-01'
 - [[2026-07-13_radar_Should_AI_help_you_get_away_wi|Should AI help you get away with killing your spouse?]] · [link](https://techcrunch.com/2026/07/13/should-ai-help-you-get-away-with-killing-your-spouse/) · 📅 Mon, 13 Jul 2026 16:31:23 +0000
 
 ## Liên quan
+- [[Radar — Phân Tích Động Cơ Phản Đối AI Trong Lịch Sử Phát Triển Công Cụ]]
 - [[Radar — Tùy chỉnh và Mở rộng Khả năng AI]]
 - [[Radar — Đề xuất thành lập cơ quan quản lý và tiêu chuẩn an toàn cho AI thế hệ mới]]
 - [[Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ (chi tiết)]]

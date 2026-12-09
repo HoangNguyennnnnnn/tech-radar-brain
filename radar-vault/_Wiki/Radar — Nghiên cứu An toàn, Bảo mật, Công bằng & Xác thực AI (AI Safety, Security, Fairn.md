@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Nghiên cứu An toàn
 - Công bằng
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-11-21'
+updated: '2026-12-09'
 ---
 
 # Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn
@@ -40,6 +40,7 @@ updated: '2026-11-21'
 - [[2026-06-30_radar_ToE_A_Hierarchical_and_Explain|ToE: A Hierarchical and Explainable Claim Verification Framework with Dynamic Multi-source Evidence Retrieval and Aggregation]] · [link](https://arxiv.org/abs/2606.27736) · 📅 Mon, 29 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Thử nghiệm Năng lực Tấn công Mạng và Kiểm thử An toàn Mô hình AI]]
 - [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak]]
 - [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)]]
 - [[Radar — Nghiên cứu và Phát triển AI (Kỹ thuật)]]

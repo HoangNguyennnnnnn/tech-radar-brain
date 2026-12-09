@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-12-04
+updated: '2026-12-09'
 ---
 
 # Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker — Chi tiết
@@ -29,7 +29,7 @@ updated: 2026-12-04
 - Sửa mâu thuẫn và đo khả năng khái quát của 'ngân hàng ngữ cảnh' cho text-to-SQL doanh nghiệp — ví dụ truy vấn, định nghĩa chỉ số do nhiều analyst thêm dần qua nhiều năm. [[2026-11-24_radar_Know_Your_Context_Bank_Repairi|nguồn]]
 - SPARK: điều chỉnh mức tham gia của tri thức tham số để RAG trung thực — mâu thuẫn giữa ngữ cảnh truy xuất và tri thức sẵn có làm LLM dựa sai nguồn. [[2026-11-21_radar_SPARK_Adaptive_Parametric_Know|nguồn]]
 - Khảo sát và lộ trình cho [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|embedding]] đa phương thức hợp nhất (omnimodal) — nghiên cứu [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|embedding]] hiện phân mảnh theo từng phương thức. [[2026-11-21_radar_From_Fragmentation_to_Fusion_A|nguồn]]
-- DEO: tối ưu embedding trực tiếp không cần huấn luyện để truy xuất đúng với câu hỏi có phủ định và loại trừ. [[2026-11-21_radar_DEO_Training-Free_Direct_Embed|nguồn]]
+- DEO: tối ưu [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|embedding]] trực tiếp không cần huấn luyện để truy xuất đúng với câu hỏi có phủ định và loại trừ. [[2026-11-21_radar_DEO_Training-Free_Direct_Embed|nguồn]]
 - 'Hỏi mà vẫn sót': độ bao phủ quyết định khi hỏi dữ liệu có cấu trúc bằng ngôn ngữ tự nhiên — nhận ra câu hỏi có nhiều cách hiểu tính toán. [[2026-11-21_radar_Asking_but_Missing_Decision_Co|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
@@ -62,3 +62,6 @@ updated: 2026-12-04
 - [[2026-11-21_radar_From_Fragmentation_to_Fusion_A|From Fragmentation to Fusion: A Survey and Roadmap for Omnimodal Embeddings]] · [link](https://arxiv.org/abs/2611.00172) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_DEO_Training-Free_Direct_Embed|DEO: Training-Free Direct Embedding Optimization for Negation-Aware Retrieval]] · [link](https://arxiv.org/abs/2603.09185) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Asking_but_Missing_Decision_Co|Asking but Missing: Decision Coverage in Natural-Language Data Querying]] · [link](https://arxiv.org/abs/2611.23864) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Nghiên cứu Tối ưu hóa Kỹ thuật Reasoning và Distillation cho LLM và RAG]]

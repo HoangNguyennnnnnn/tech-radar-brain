@@ -1,4 +1,5 @@
 ---
+type: concept
 aliases:
 - LLM Compression
 source_count: 0
@@ -9,8 +10,7 @@ summary: Tập hợp các kỹ thuật giảm kích thước và yêu cầu tín
 tags:
 - type/concept
 - concept-stub
-type: concept
-updated: '2026-12-04'
+updated: '2026-12-09'
 ---
 
 # Nén mô hình ngôn ngữ lớn
@@ -22,4 +22,5 @@ Nén mô hình ngôn ngữ lớn (Large Language [[Radar — Xử lý Đa ngôn 
 *(Stub tự-sinh — khái niệm nổi trong tin radar, nối tới bộ não chính.)*
 
 ## Liên quan
+- [[Radar — Nhược điểm và hạn chế trong hành vi, lập luận của mô hình ngôn ngữ lớn]]
 - [[Radar — Nén bộ nhớ KV-Cache tự động cho mô hình ngôn ngữ lớn]]

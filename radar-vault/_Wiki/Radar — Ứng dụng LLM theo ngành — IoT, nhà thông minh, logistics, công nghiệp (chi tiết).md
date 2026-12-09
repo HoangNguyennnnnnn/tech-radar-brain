@@ -31,7 +31,7 @@ updated: 2026-12-04
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) về LLM nhỏ cho [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|tuyển dụng]].
 
-- Hậu huấn luyện đa nhiệm mô hình ngôn ngữ nhỏ cho [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|ghép việc–người]] trên nền tảng tuyển dụng, từ SFT khởi động tới RL, vì LLM lớn tốn kém và chậm [[2026-12-03_radar_Multi-Task_Post-Training_of_Sm|nguồn]]
+- Hậu huấn luyện đa nhiệm mô hình ngôn ngữ nhỏ cho [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|ghép việc–người]] trên nền tảng [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|tuyển dụng]], từ SFT khởi động tới RL, vì LLM lớn tốn kém và chậm [[2026-12-03_radar_Multi-Task_Post-Training_of_Sm|nguồn]]
 
 ## Nguồn (10)
 - [[2026-12-03_radar_Multi-Task_Post-Training_of_Sm|Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning]] · [link](https://arxiv.org/abs/2612.04106) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

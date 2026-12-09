@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 15
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-09-11
+updated: '2026-12-09'
 ---
 
 # Các dự án mã nguồn mở nổi bật về Hạ tầng & Công cụ lập trình — Chi tiết
@@ -54,3 +54,6 @@ updated: 2026-09-11
 - [[2026-09-09_radar_visioncortexvtracer|visioncortex/vtracer]] · [link](https://github.com/visioncortex/vtracer)
 - [[2026-09-09_radar_vintaawesome-python|vinta/awesome-python]] · [link](https://github.com/vinta/awesome-python)
 - [[2026-09-09_radar_vrtmrzobsidian-livesync|vrtmrz/obsidian-livesync]] · [link](https://github.com/vrtmrz/obsidian-livesync)
+
+## Liên quan
+- [[Radar — Hệ sinh thái Công cụ và Hạ tầng Mã nguồn Mở cho DevOps và Kubernetes]]

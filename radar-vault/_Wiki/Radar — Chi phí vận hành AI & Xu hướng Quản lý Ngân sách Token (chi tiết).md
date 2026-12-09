@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 7
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-type: note
-updated: 2026-07-22
+updated: '2026-12-09'
 ---
 
 # Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token — Chi tiết
@@ -33,3 +33,6 @@ updated: 2026-07-22
 - [[2026-06-25_radar_Database_vendors_pitch_themsel|Database vendors pitch themselves as the cure for runaway AI costs]] · [link](https://www.theregister.com/ai-and-ml/2026/06/24/database-vendors-pitch-themselves-as-the-cure-for-runaway-ai-costs/5260126) · 📅 Wed, 24 Jun 2026 12:15:00 +0200
 - [[2026-07-16_radar_At_last_a_good_reason_to_buy_a|At last, a good reason to buy an AI PC: Reining in runaway token bills]] · [link](https://www.theregister.com/personal-tech/2026/07/15/at-last-a-good-reason-to-buy-an-ai-pc-reining-in-runaway-token-bills/5271589) · 📅 Wed, 15 Jul 2026 08:26:38 +0200
 - [[2026-07-16_radar_Cost-Governed_RAG_Unified_Per-|Cost-Governed RAG: Unified Per-Tenant Cost Attribution Across Retrieval and Generation in Multi-Tenant LLM Systems]] · [link](https://arxiv.org/abs/2607.12188) · 📅 Wed, 15 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Xu hướng Bùng nổ Lưu lượng Token và Sự Trỗi dậy của AI Agent]]

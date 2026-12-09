@@ -1,10 +1,20 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["datacenter quỹ đạo", "SpaceX", "rác vũ trụ", "tiểu hành tinh", "suy luận vệ tinh", "mạng không gian–mặt đất"]
-updated: 2026-12-04
-status: draft
+aliases:
+- datacenter quỹ đạo
+- SpaceX
+- rác vũ trụ
+- tiểu hành tinh
+- suy luận vệ tinh
+- mạng không gian–mặt đất
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: 2026-12-04
 ---
 
 # Tính toán AI ngoài không gian — datacenter quỹ đạo, rác vũ trụ, tiểu hành tinh
@@ -15,7 +25,7 @@ source_count: 5
 
 - Nvidia hợp tác SpaceX đưa trung tâm dữ liệu lên quỹ đạo [[2026-12-03_radar_Nvidia_partners_with_SpaceX_to|nguồn]]; NVIDIA Space Computing Platform tăng tốc agent địa không gian từ dữ liệu vệ tinh; McKinsey dự báo kinh tế vũ trụ đạt 1.800 tỷ USD vào 2035 [[2026-12-02_radar_NVIDIA_Space_Computing_Platfor|nguồn]].
 - Nghiên cứu: đa agent LLM kết hợp bám vết cổ điển để theo dõi rác vũ trụ [[2026-12-01_radar_A_Semantic_Agent_Architecture_|nguồn]]; dựng mô hình hình dạng tiểu hành tinh ngay trên tàu bằng cảm biến Mặt Trời giá rẻ [[2026-11-21_radar_Improving_On-board_Shape_Model|nguồn]].
-- Đề xuất suy luận AI lớn phối hợp vệ tinh, trên không và mặt đất vì nhu cầu suy luận làm căng hạ tầng mặt đất [[2026-12-03_radar_Tokens_in_Orbit_Collaborative_|nguồn]].
+- Đề xuất [[Radar — Tối Ưu Hóa Tốc Độ và Hạ Tầng Suy Luận Mô Hình AI (Inference)|suy luận AI]] lớn phối hợp vệ tinh, trên không và mặt đất vì nhu cầu suy luận làm căng hạ tầng mặt đất [[2026-12-03_radar_Tokens_in_Orbit_Collaborative_|nguồn]].
 
 ## Chi tiết
 

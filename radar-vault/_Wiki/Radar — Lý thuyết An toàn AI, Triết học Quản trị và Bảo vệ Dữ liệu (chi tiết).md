@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-12-04
+updated: '2026-12-09'
 ---
 
 # Lý thuyết An toàn AI, Triết học Quản trị và Bảo vệ Dữ liệu — Chi tiết
@@ -31,3 +31,6 @@ Các nghiên cứu lý thuyết đóng góp góc nhìn mới về quản trị, 
 - [[2026-12-04_radar_Intelligence_as_a_Resource|Intelligence as a Resource]] · [link](https://arxiv.org/abs/2612.04545) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_ExAb-OPT_Reducing_Exact-Payloa|ExAb-OPT: Reducing Exact-Payload Exposure in LLM-Based Optimization through Executable Abstraction]] · [link](https://arxiv.org/abs/2612.05290) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_Continual_Concept_Erasure_and_|Continual Concept Erasure and Restoration of Diffusion Models]] · [link](https://arxiv.org/abs/2612.05275) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — An toàn AI, Khả năng Giám sát & Độ Tin cậy Lý giải]]

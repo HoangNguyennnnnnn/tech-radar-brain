@@ -24,7 +24,7 @@ Hai tin và 2 bài arXiv về đưa tính toán AI ra ngoài không gian.
 - [[NVIDIA]] Space Computing Platform mở rộng tính toán AI trên quỹ đạo, tăng tốc agent địa không gian từ dữ liệu vệ tinh; McKinsey dự báo kinh tế vũ trụ đạt 1.800 tỷ USD vào 2035. [[2026-12-02_radar_NVIDIA_Space_Computing_Platfor|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
-1 bài arXiv (3/12) về suy luận AI trên mạng vệ tinh.
+1 bài arXiv (3/12) về [[Radar — Tối Ưu Hóa Tốc Độ và Hạ Tầng Suy Luận Mô Hình AI (Inference)|suy luận AI]] trên mạng vệ tinh.
 
 - Khung suy luận AI lớn phối hợp mạng vệ tinh, trên không và mặt đất, vì nhu cầu suy luận đang làm căng hạ tầng mạng–đám mây mặt đất [[2026-12-03_radar_Tokens_in_Orbit_Collaborative_|nguồn]]
 

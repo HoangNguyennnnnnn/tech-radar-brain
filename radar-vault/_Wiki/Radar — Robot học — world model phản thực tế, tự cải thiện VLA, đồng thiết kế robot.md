@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - robot học
 - VLA
@@ -16,8 +17,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-04'
+updated: '2026-12-09'
 ---
 
 # Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot
@@ -49,4 +49,5 @@ updated: '2026-12-04'
 - [[2026-11-21_radar_Bridging_vision-language_reaso|Bridging vision-language reasoning and learned control for legged navigation in the wild]] · [link](https://arxiv.org/abs/2611.25215) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khung thế giới và mô hình hành động thế giới trong robot]]
 - [[Radar — Robot, AI Thể hóa & Bộ nhớ Mô hình Thế giới]]

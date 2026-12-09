@@ -25,7 +25,7 @@ updated: '2026-08-30'
 - **FreeMoCap** cung cấp giải pháp thu thập chuyển động miễn phí và mã nguồn mở cho mọi người.
 - **RuView** biến tín hiệu WiFi thông thường thành thông tin không gian thời gian thực, giám sát dấu hiệu sinh tồn và phát hiện sự hiện diện.
 - **OmniGet** là ứng dụng desktop mã nguồn mở để tải xuống, tổ chức và nghiên cứu nội dung đa phương tiện.
-- Các tài nguyên giáo dục như **ai-engineering-from-scratch** và **devops-exercises** cung cấp lộ trình học tập toàn diện cho các kỹ năng công nghệ.
+- Các tài nguyên giáo dục như **ai-engineering-from-scratch** và **[[Radar — Hệ sinh thái Công cụ và Hạ tầng Mã nguồn Mở cho DevOps và Kubernetes|devops]]-exercises** cung cấp lộ trình học tập toàn diện cho các kỹ năng công nghệ.
 - Mã nguồn lịch sử của máy tính dẫn đường Apollo 11 được số hóa và công khai.
 
 ## Chi tiết

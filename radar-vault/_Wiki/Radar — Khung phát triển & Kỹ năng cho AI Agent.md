@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - OpenMAIC
 - AstrBot
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-08-07'
+updated: '2026-12-09'
 ---
 
 # Khung phát triển & Kỹ năng cho AI Agent
@@ -46,6 +46,7 @@ updated: '2026-08-07'
 - [[2026-07-24_radar_citrolabsego-lite|citrolabs/ego-lite]] · [link](https://github.com/citrolabs/ego-lite)
 
 ## Liên quan
+- [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)]]
 - [[Radar — Khung phát triển và Đào tạo AI Agent (Agent Frameworks & Training)]]
 - [[Radar — Kỷ nguyên AI Agent- Sự chuyển dịch từ Chatbot sang Tác tử tự trị]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]

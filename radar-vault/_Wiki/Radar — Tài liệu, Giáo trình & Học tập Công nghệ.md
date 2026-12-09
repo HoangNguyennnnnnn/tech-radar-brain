@@ -24,7 +24,7 @@ updated: '2026-08-25'
 
 - Giáo trình "[[Radar — Giáo trình & Sách học về AI Agent|AI Engineering from Scratch]]" cung cấp lộ trình [[Radar — Học tập, lưu trữ web và cộng đồng trên Show HN|học tập]] toàn diện gồm 503 bài học giúp tự xây dựng các thuật toán AI từ toán học cơ bản.
 - Kho lưu trữ mã nguồn gốc của máy tính dẫn đường tàu [[Radar — Công nghệ Độc đáo và Giáo dục|Apollo 11]] ([[Radar — Giáo dục công nghệ & Mã nguồn lịch sử|AGC]]) được số hóa và chia sẻ công khai trên GitHub.
-- [[Radar — Giáo dục công nghệ & Mã nguồn lịch sử|DevOps Exercises]] tổng hợp hơn 2600 câu hỏi và bài tập thực hành chuẩn bị cho các buổi phỏng vấn DevOps và SRE.
+- [[Radar — Giáo dục công nghệ & Mã nguồn lịch sử|DevOps Exercises]] tổng hợp hơn 2600 câu hỏi và bài tập thực hành chuẩn bị cho các buổi phỏng vấn [[Radar — Hệ sinh thái Công cụ và Hạ tầng Mã nguồn Mở cho DevOps và Kubernetes|DevOps]] và SRE.
 - HN Hall of Fame giúp người dùng duyệt qua hơn 3100 liên kết huyền thoại và các bài viết kinh điển nhất lịch sử Hacker News.
 - [[Radar — Phát triển Web, Giao diện và CMS Mã nguồn mở|Expo]] tiếp tục là framework mã nguồn mở hàng đầu để phát triển ứng dụng native đa nền tảng (Android, [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|iOS]], Web) bằng [[Radar — Framework & Công cụ phát triển phần mềm|React]].
 - [[Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng|LikeC4]] giới thiệu ngôn ngữ mô hình hóa [[Radar — Công cụ Phát triển Phần mềm và Ngôn ngữ|kiến trúc phần mềm]] dưới dạng mã nguồn (Architecture-as-code) để tự động tạo sơ đồ trực quan.

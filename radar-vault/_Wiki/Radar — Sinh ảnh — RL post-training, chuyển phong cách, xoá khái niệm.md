@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - text-to-image
 - Flow-GRPO
@@ -16,8 +17,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-09'
 ---
 
 # Sinh ảnh — RL post-training, chuyển phong cách, xoá khái niệm
@@ -55,3 +55,6 @@ updated: 2026-12-04
 - [[2026-11-21_radar_StyleQoRA_Quality-Aware_Low-Ra|StyleQoRA: Quality-Aware Low-Rank Adaptation for Few-Shot Multi-Style Editing]] · [link](https://arxiv.org/abs/2511.11236) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Show_Dont_Tell_Morphing_Latent|Show, Don't Tell: Morphing Latent Reasoning into Image Generation]] · [link](https://arxiv.org/abs/2602.02227) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_CalibCache_Cache-to-Full_Featu|CalibCache: Cache-to-Full Feature Dynamics Calibration for Diffusion Transformers]] · [link](https://arxiv.org/abs/2611.25296) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Điều chỉnh Độ đa dạng Ảnh trong Tinh chỉnh Mô hình Sinh]]

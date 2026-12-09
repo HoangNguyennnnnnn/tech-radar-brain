@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Thiết bị phần cứng
 - Applicati
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-07-08'
+updated: '2026-12-09'
 ---
 
 # Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati
@@ -32,6 +32,7 @@ updated: '2026-07-08'
 - [[2026-06-30_radar_Pocket_raises_11M_in_bet_on_ri|Pocket raises $11M in bet on rising demand for AI note-taking devices]] · [link](https://techcrunch.com/2026/06/29/pocket-raises-11m-in-bet-on-rising-demand-for-ai-note-taking-devices/) · 📅 Mon, 29 Jun 2026 13:16:00 +0000
 
 ## Liên quan
+- [[Radar — Cập Nhật Trợ Lý Sáng Tạo và Tính Năng AI Doanh Nghiệp]]
 - [[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính]]
 - [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị]]
 - [[Radar — Gián điệp chính trị bằng phần mềm độc hại Pegasus]]

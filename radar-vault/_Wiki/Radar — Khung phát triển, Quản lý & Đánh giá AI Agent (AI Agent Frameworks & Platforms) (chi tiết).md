@@ -1,29 +1,41 @@
 ---
-source_count: 8
+source_count: 13
 status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/xu-hướng
+- radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-12-03
+updated: 2026-12-09
 ---
 
 # Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms) — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)]] · 8 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)]] · 13 nguồn · 🗓 2026-12-09
 
 ## Tổng hợp đầy đủ
+
+BẢN CẬP NHẬT:
 
 - **[[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|Agno]]**: Khung phát triển và runtime cho các nền tảng agent. Cho phép doanh nghiệp sở hữu toàn bộ stack công nghệ agent, kiểm soát dữ liệu, bộ nhớ và bảo mật (RBAC dựa trên JWT), hỗ trợ triển khai nhanh qua Docker, AWS, GCP, v.v.
 - **iFixAi**: Công cụ kiểm thử độc lập dành cho [[AI Agent]]. Khác với các công cụ đánh giá kỹ thuật thông thường (đo lường độ trễ, hiệu quả token), iFixAi tập trung vào việc xác định xem agent có hoàn thành đúng công việc theo KPI kinh doanh hay không thông qua 32 bài kiểm tra thuộc 5 trụ cột cốt lõi, xếp hạng theo thang điểm từ A đến F.
 - **Pydantic AI**: SDK AI dành cho Python với vòng lặp agent được định kiểu nghiêm ngặt (typed). Hỗ trợ thay đổi mô hình linh hoạt, tích hợp nền tảng quan sát Pydantic Logfire (sử dụng OpenTelemetry) và Monty (trình thông dịch Python được đóng gói an toàn để chạy mã do mô hình viết).
 - **VoltAgent**: Nền tảng kỹ thuật [[AI Agent]] mã nguồn mở bằng TypeScript, bao gồm khung phát triển cốt lõi (`@voltagent/core`), công cụ workflow, hệ thống giám sát đa agent (Supervisors & Sub-Agents) và bảng điều khiển VoltOps Console để quan sát, tự động hóa và triển khai.
 - **Cognee**: Nền tảng bộ nhớ AI mã nguồn mở và miễn phí cho các agent. Hoạt động cục bộ bằng cách chuyển đổi tài liệu, mã nguồn và hội thoại thành một đồ thị tri thức (knowledge graph) tự lưu trữ, sử dụng các [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|mô hình nhỏ]] chạy trên CPU mà không cần khóa API.
-Các dự án này cung cấp bộ công cụ toàn diện cho việc xây dựng [[AI Agent]]. **[[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|nao]]** tập trung vào phân tích dữ liệu với khả năng tùy biến ngữ cảnh cao. **[[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|Cindy]]** và **Dyad** hướng tới trải nghiệm "out-of-the-box", cho phép chạy cục bộ trên máy tính cá nhân để thực hiện các tác vụ thực tế. **Agno** cung cấp một nền tảng quản lý toàn diện từ SDK đến runtime và giao diện điều khiển, cho phép người dùng làm chủ hoàn toàn hạ tầng AI của mình.
+- **[[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|SkillMediator]]**: Công cụ bảo mật bảo vệ hệ thống khỏi các kỹ năng độc hại từ bên thứ ba bằng cách xây dựng đồ thị năng lực, chặn các hành vi nguy hiểm (chạy tiến trình, đọc credential, ghi nhớ bộ nhớ) ở cấp độ runtime dựa trên mục đích công việc của người dùng.
+- **agentest**: Dự án mã nguồn mở kiểm tra việc thực thi câu lệnh của agent. Cung cấp 110 mẫu kiểm thử phủ rộng 7 nhóm tiêu chí (trạng thái đích, thứ tự phụ thuộc, prompt injection, quyền hạn công cụ...). Chạy hoàn toàn offline, tính toán xác thực không cần LLM judge.
+- **RoboCommons**: Môi trường đánh giá liên tục mở rộng cho mảng robot, hỗ trợ robot thao tác với hơn 300 tác vụ tự động phát sinh.
+- **ProxyPilot**: Nghiên cứu cảnh báo lỗ hổng bảo mật thị giác trên robot. Bằng cách tối ưu hóa miếng dán đối kháng nhận biết phép chiếu ảnh (render-aware patch), kẻ tấn công có thể làm gián đoạn tác vụ của robot humanoid Unitree G1 trong đời thực.
 
-## Nguồn (8)
+Các dự án này cung cấp bộ công cụ toàn diện cho việc xây dựng, kiểm định và bảo vệ [[AI Agent]]. **[[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|nao]]** tập trung vào phân tích dữ liệu với khả năng tùy biến ngữ cảnh cao. **[[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|Cindy]]** và **Dyad** hướng tới trải nghiệm "out-of-the-box", cho phép chạy cục bộ trên máy tính cá nhân để thực hiện các tác vụ thực tế. **Agno** cung cấp một nền tảng quản lý toàn diện từ SDK đến runtime và giao diện điều khiển, cho phép người dùng làm chủ hoàn toàn hạ tầng AI của mình. Bên cạnh đó, sự phát triển của agent cũng đặt ra yêu cầu cấp thiết về an ninh mạng (như phòng thủ lỗ hổng bảo mật thị giác qua ProxyPilot) và đòi hỏi các giải pháp kiểm định, giám sát chuẩn hóa (như SkillMediator, agentest, RoboCommons, iFixAi).
+
+## Nguồn (13)
+- [[2026-12-09_radar_Right_Tool_Wrong_Task_Stopping|Right Tool, Wrong Task: Stopping Malicious Agent Skills Before They Act]] · [link](https://arxiv.org/abs/2612.11838) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+- [[2026-12-09_radar_Testing_What_Agents_Do_An_Open|Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents]] · [link](https://arxiv.org/abs/2612.11767) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+- [[2026-12-09_radar_Task-agnostic_Agent_Based_Adve|Task-agnostic Agent Based Adversarial Policy Learning against Deep Reinforcement Learning in General Environments]] · [link](https://arxiv.org/abs/2510.10937) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+- [[2026-12-09_radar_RoboCommons_Open_Evolving_Eval|RoboCommons: Open, Evolving Evaluation for Generalist Robot Policies]] · [link](https://arxiv.org/abs/2612.12064) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+- [[2026-12-09_radar_ProxyPilot_Render-Aware_Physic|ProxyPilot: Render-Aware Physical Adversarial Patches for Robot Policies]] · [link](https://arxiv.org/abs/2612.12375) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-10-05_radar_agno-agiagno|agno-agi/agno]] · [link](https://github.com/agno-agi/agno)
 - [[2026-10-02_radar_ifixai-aiiFixAi|ifixai-ai/iFixAi]] · [link](https://github.com/ifixai-ai/iFixAi)
 - [[2026-10-02_radar_pydanticpydantic-ai|pydantic/pydantic-ai]] · [link](https://github.com/pydantic/pydantic-ai)

@@ -16,7 +16,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-11-01'
+updated: '2026-12-09'
 ---
 
 # Khung phát triển (Framework) & Nền tảng Quản lý AI Agent
@@ -49,6 +49,7 @@ updated: '2026-11-01'
 - [[2026-10-02_radar_colbymchenrycodegraph|colbymchenry/codegraph]] · [link](https://github.com/colbymchenry/codegraph)
 
 ## Liên quan
+- [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)]]
 - [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
 - [[Radar — Khung phát triển và Cổng kết nối Agent (Agent Frameworks & Gateways)]]
 - [[Radar — Hệ sinh thái AI Agent & Khung phát triển (Agent Ecosystem & Frameworks)]]

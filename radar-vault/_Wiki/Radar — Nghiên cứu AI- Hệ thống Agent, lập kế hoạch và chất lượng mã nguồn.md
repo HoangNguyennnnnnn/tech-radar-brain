@@ -11,7 +11,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-04'
+updated: '2026-12-09'
 ---
 
 # Nghiên cứu AI: Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn
@@ -36,6 +36,7 @@ updated: '2026-12-04'
 - [[2026-07-13_radar_LongMedBench_Benchmarking_Medi|LongMedBench: Benchmarking Medical Agents for Long-Horizon Clinical Decision-Making]] · [link](https://arxiv.org/abs/2607.09322) · 📅 Mon, 13 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Tối ưu hoá kiến trúc, quy trình và học máy cho hệ thống AI Agent]]
 - [[Radar — Kinh tế học và Kỹ thuật Sinh Mã nguồn với AI Agent]]
 - [[Radar — Bài toán chi phí và hiệu quả thực tế của AI doanh nghiệp (chi tiết)]]
 - [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình (chi tiết)]]

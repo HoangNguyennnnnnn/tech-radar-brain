@@ -26,7 +26,7 @@ updated: 2026-12-04
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) về mở rộng huấn luyện agent deep research bằng [[Radar — Agent tìm kiếm và deep research — huấn luyện, đánh giá, đa phương thức|môi trường mô phỏng]].
 
-- DR Tulu 2: dựng môi trường mô phỏng để huấn luyện RL dài hạn cho agent deep research thay cho gọi API tìm web thật vừa chậm vừa đắt [[2026-12-03_radar_DR_Tulu_2_Scaling_Simulated_En|nguồn]]
+- [[Radar — Agent tìm kiếm và deep research — huấn luyện, đánh giá, đa phương thức|DR Tulu 2]]: dựng môi trường mô phỏng để huấn luyện RL dài hạn cho agent deep research thay cho gọi API tìm web thật vừa chậm vừa đắt [[2026-12-03_radar_DR_Tulu_2_Scaling_Simulated_En|nguồn]]
 
 ## Nguồn (5)
 - [[2026-12-03_radar_DR_Tulu_2_Scaling_Simulated_En|DR Tulu 2: Scaling Simulated Environments for Deep Research Agents]] · [link](https://arxiv.org/abs/2612.02821) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

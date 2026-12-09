@@ -79,6 +79,18 @@ Register Now
 
 Most Popular 
 
+The Commodore Callback is the coolest and most functional flip phone 
+
+Amanda Silberling 
+
+Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’ 
+
+Sarah Perez 
+
+Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up 
+
+Tim Fernholz 
+
 Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation 
 
 Jagmeet Singh 
@@ -92,17 +104,5 @@ Cognition reaches $78B valuation just 3 months after hitting $48B
 Julie Bort 
 
 Someone made a website to help you find your Spotify Wrapped Audio Twin 
-
-Sarah Perez 
-
-Nvidia CEO Jensen Huang’s hearing in a word: Yikes 
-
-Rebecca Bellan 
-
-Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture 
-
-Jagmeet Singh 
-
-Spotify Wrapped 2026 introduces Audio Twins, artist trading cards, and a Time Machine 
 
 Sarah Perez

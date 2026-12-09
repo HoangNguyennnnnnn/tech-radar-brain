@@ -23,7 +23,7 @@ updated: '2026-12-04'
 - ForecastBench-Sim: benchmark dự báo trên thế giới mô phỏng, khắc phục việc benchmark thực tế giải quyết chậm và ít bằng chứng. [[2026-12-01_radar_ForecastBench-Sim_Forecasting_|nguồn]]
 - [[Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp|DeltaScience]]: nền tảng đánh giá mở cho mô hình và agent AI trên vấn đề khoa học thật, kiểm tra sản phẩm có đạt chuẩn nghiệm thu khoa học không. [[2026-12-01_radar_DeltaScience_Benchmarking_AI_A|nguồn]]
 - Asset4D-Bench: đánh giá coding agent tái dựng cảnh 3D/4D chỉnh sửa được trong Blender từ tham chiếu hình ảnh (114 điều kiện). [[2026-11-28_radar_Asset4D-Bench_Benchmarking_Cod|nguồn]]
-- [[Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp|MKA]]: benchmark agent tri thức đa phương thức làm trọn công việc chuyên môn đòi hiểu hình ảnh từ nhiều nguồn. [[2026-11-21_radar_MKA_Evaluating_Multimodal_Know|nguồn]]
+- [[Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp|MKA]]: [[Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp|benchmark agent]] tri thức đa phương thức làm trọn công việc chuyên môn đòi hiểu hình ảnh từ nhiều nguồn. [[2026-11-21_radar_MKA_Evaluating_Multimodal_Know|nguồn]]
 - Khung năng lực đánh giá nền tảng AI agentic trong doanh nghiệp chịu quản lý — các nền tảng đang được mua nhanh hơn khả năng đo lường. [[2026-11-21_radar_A_Capability_Framework_for_Eva|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**

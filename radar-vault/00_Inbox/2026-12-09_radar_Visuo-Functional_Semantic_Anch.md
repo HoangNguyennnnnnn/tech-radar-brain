@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-09
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.12425
+published: "Wed, 09 Dec 2026 00:00:00 -0500"
+---
+
+# Visuo-Functional Semantic Anchors for Cross-Category Grasp Region Transfer between Construction Hand Tools
+
+> Nguồn: https://arxiv.org/abs/2612.12425 · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+
+arXiv:2612.12425v1 Announce Type: new 
+Abstract: Being able to use construction tools is critical for dexterous robotic assistance. Recognising the correct part to grasp is the first step. To avoid manually annotating the grasp region of every tool, this study establishes correspondences between objects that differ in geometry and appearance but share functional roles so that manipulation knowledge can be transferred. Building upon visual-geometric correspondence (parts look alike) in SemAnCorr, we propose visuo-functional semantic anchors (VF-Anchors), which incorporate functional semantics (parts do the same job) by querying a vision-language model (Qwen3-VL-4B) about the functional role of each tool part (segmented by SigLIP2 from 5000 surface points). We evaluated our method on five categories of construction hand tools (hammer, pliers, screwdriver, trowel and wrench) and five categories of household and power tools (392 ordered pairs). We found that adding functional semantics can effectively overcome handle mismatches driven by geometric similarity in existing methods (e.g., from pliers to a trowel, with area-weighted region accuracy improving from 0.00 to 0.81). Learned affordance features from GREAT do not help. Challenges remain in establishing one-to-none and one-to-many functional correspondences (e.g., one handle of a screwdriver corresponding to two handles of pliers). On a robot arm, grasps planned with VF-Anchors succeeded in 12/12 trials, against 3/12 for SemAnCorr. For stable grasping, physical properties such as the center of mass must also be considered when selecting the grasp location within the handle region.

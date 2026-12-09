@@ -10,7 +10,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-12-07'
+updated: '2026-12-09'
 ---
 
 # Robot thông minh và Công nghệ xe tự hành
@@ -19,8 +19,8 @@ updated: '2026-12-07'
 
 ## Điểm chính
 
-- Agility Robotics mở cơ sở rộng 60.000 foot vuông tại Fremont để huấn luyện robot humanoid Digit, cạnh tranh trực tiếp với Optimus của Tesla.
-- Zoox thu hồi phần mềm của 105 xe tự hành sau sự cố [[Radar — Motional triển khai dịch vụ Robotaxi tự lái hoàn toàn trên ứng dụng Uber tại|robotaxi]] bị bối rối trước khói dày đặc từ một đám cháy.
+- Agility Robotics mở cơ sở rộng 60.000 foot vuông tại Fremont để huấn luyện robot humanoid [[Radar — Ứng dụng robot nhân dạng Digit trong quốc phòng và sản xuất|Digit]], cạnh tranh trực tiếp với Optimus của Tesla.
+- [[Radar — Motional triển khai dịch vụ Robotaxi tự lái hoàn toàn trên ứng dụng Uber tại|Zoox]] thu hồi phần mềm của 105 xe tự hành sau sự cố [[Radar — Motional triển khai dịch vụ Robotaxi tự lái hoàn toàn trên ứng dụng Uber tại|robotaxi]] bị bối rối trước khói dày đặc từ một đám cháy.
 - Nghiên cứu WorkDrive đề xuất khung lập luận nhân quả giúp xe tự hành điều hướng an toàn trong các khu vực đang thi công đường bộ.
 - Đề xuất phương pháp phát hiện làn đường 3D kết hợp dữ liệu đo lường quán tính (odometry) cho xe đua tự hành tốc độ cao.
 
@@ -35,6 +35,7 @@ updated: '2026-12-07'
 - [[2026-07-17_radar_WorkDrive_Roadwork_Chain_of_Ca|WorkDrive: Roadwork Chain of Causation for Autonomous Driving]] · [link](https://arxiv.org/abs/2607.14727) · 📅 Fri, 17 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Đột Phá Trong Lĩnh Vực Robot Học và Xe Tự Lái Thương Mại]]
 - [[Radar — Ứng dụng robot nhân dạng Digit trong quốc phòng và sản xuất]]
 - [[Radar — Xe tự hành & Robot học (Autonomous Vehicles & Robotics) (chi tiết)]]
 - [[Radar — Xe tự hành & Robot học (Autonomous Vehicles & Robotics)]]

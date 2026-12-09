@@ -57,28 +57,28 @@ Like Loading...
 
 Recent Comments 
 
-| | twinheterodox on Who owns the embedding of your… |
-|---|---|
-| | observant514d6e4806 on A digestion of unit distance… |
-| | Anonymous on A mathematical formalisation o… |
-| | Anonymous on More posts, letters, talks, pe… |
-| | Anonymous on New SAIR competition: the Unde… |
-| | Anonymous on Finite-Time Singularity Format… |
-| | Anonymous on More posts, letters, talks, pe… |
-| | Anonymous on More posts, letters, talks, pe… |
-| | Tom Copeland on More posts, letters, talks, pe… |
-| | Anonymous on More posts, letters, talks, pe… |
-| | Anonymous on More posts, letters, talks, pe… |
-| | Anonymous on More posts, letters, talks, pe… |
 | | twinheterodox on More posts, letters, talks, pe… |
+|---|---|
 | | bengreen on More posts, letters, talks, pe… |
-| | Gurmeet Bagga on New SAIR competition: the Unde… | 
+| | Gurmeet Bagga on New SAIR competition: the Unde… |
+| | Anonymous on New SAIR competition: the Unde… |
+| | twinheterodox on New SAIR competition: the Unde… |
+| | twinheterodox on More posts, letters, talks, pe… |
+| | Anonymous on New SAIR competition: the Unde… |
+| | Sebastian Welk on Gilbreath’s conjecture:… |
+| | just different on New SAIR competition: the Unde… |
+| | Kęstutis on More posts, letters, talks, pe… |
+| | Andrey Tsvetkov on A digestion of unit distance… |
+| | Anonymous on New SAIR competition: the Unde… |
+| | Grigori Avramidi on New SAIR competition: the Unde… |
+| | Anonymous on New SAIR competition: the Unde… |
+| | Anonymous on Who owns the embedding of your… | 
 
 Top Posts 
 New SAIR competition: the Understanding challenge 
-A Severe Misalignment of AI in Mathematics 
 More posts, letters, talks, petitions, resources 
 Who owns the embedding of your mathematics? 
+A Severe Misalignment of AI in Mathematics 
 G.R.H. Polymath 
 Unforced Euler singularity, unforced Navier-Stokes singularity, and the Generalized Riemann Hypothesis 
 Career advice 

@@ -20,7 +20,7 @@ Các công cụ hạ tầng bổ trợ cho quy trình phát triển phần mềm
 - **oxc-project/[[Radar — Công cụ hỗ trợ Lập trình, Trình biên dịch và Gateway AI|tsrs]]**: Bản chuyển thể (port) bằng Rust của trình kiểm tra kiểu (type checker) cho TypeScript 7. Mục tiêu tương thích 100%, sử dụng ít bộ nhớ hơn và tốc độ kiểm tra nhanh hơn so với trình biên dịch gốc.
 - **OmniRoute**: AI Gateway mã nguồn mở (MIT) hỗ trợ định tuyến đến 375 nhà cung cấp API (bao gồm 150+ kênh miễn phí) và 1.400+ mô hình. Tích hợp nén dữ liệu token (RTK+Caveman) giúp tiết kiệm 15-95% dung lượng token gửi đi.
 - **CC-Switch CLI**: Công cụ giao diện dòng lệnh TUI/CLI hỗ trợ chuyển đổi linh hoạt giữa các nhà cung cấp API cho Claude Code, Codex, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI, OpenCode, Hermes...
-- **PR Agent (The-PR-Agent)**: Agent tự động rà soát mã nguồn (code review) mã nguồn mở trên GitHub, GitLab, Bitbucket và Azure DevOps.
+- **PR Agent (The-PR-Agent)**: Agent tự động rà soát mã nguồn (code review) mã nguồn mở trên GitHub, GitLab, Bitbucket và Azure [[Radar — Hệ sinh thái Công cụ và Hạ tầng Mã nguồn Mở cho DevOps và Kubernetes|DevOps]].
 - **Expo Skills**: Bộ kỹ năng AI chính thức từ Expo giúp các coding agent nắm vững quy trình dựng, triển khai và sửa lỗi ứng dụng React Native/Expo.
 - **Obsidian Second Brain & Crew**: Hệ thống lưu trữ bộ nhớ dài hạn cho AI Agent dưới dạng tệp Markdown trong Obsidian vault, cho phép nhiều agent (Claude Code, Codex, Cursor, Grok Bot) chia sẻ nhật ký công việc (logbook) chung.
 

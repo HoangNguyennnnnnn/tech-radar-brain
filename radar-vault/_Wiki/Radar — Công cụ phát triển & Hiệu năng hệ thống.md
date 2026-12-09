@@ -25,7 +25,7 @@ updated: '2026-09-30'
 ## Điểm chính
 
 - Rust trở thành ngôn ngữ thống trị trong việc xây dựng các công cụ hệ thống hiệu năng cao (Reth, Neomacs, smolvm, Monty).
-- Các dự án tối ưu hóa phần cứng: [[Radar — Trình biên dịch, Khung phát triển & Công cụ lập trình (Compilers, Frameworks &|Fearless SIMD]] (xử lý song song), stable-diffusion.cpp (inference AI thuần C/C++).
+- Các dự án tối ưu hóa phần cứng: [[Radar — Trình biên dịch, Khung phát triển & Công cụ lập trình (Compilers, Frameworks &|Fearless SIMD]] ([[Radar — Tối Ưu Hóa Tốc Độ và Hạ Tầng Suy Luận Mô Hình AI (Inference)|xử lý song song]]), stable-diffusion.cpp (inference AI thuần C/C++).
 - Xu hướng "[[Radar — Môi trường Thực thi An toàn & Cô lập cho AI Agent|Sandboxing]]" an toàn: Monty (Python sandbox cho AI) và smolvm (microVM cho agent) giúp chạy mã AI mà không cần container nặng nề.
 
 ## Chi tiết

@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - FluxDown
 - Submarine
@@ -12,9 +6,15 @@ aliases:
 - WeFlow
 - WA-AKG
 - AutoShorts
-updated: '2026-10-09'
-status: draft
 source_count: 15
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-09'
 ---
 
 # Công cụ dòng lệnh và Tiện ích hệ thống

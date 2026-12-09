@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-09
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2608.17713
+published: "Wed, 09 Dec 2026 00:00:00 -0500"
+---
+
+# Cross-View Correspondence Is a Measurement Intervention: Two-Sided Validation for Agent Evaluation and Credit Assignment
+
+> Nguồn: https://arxiv.org/abs/2608.17713 · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+
+arXiv:2608.17713v2 Announce Type: replace 
+Abstract: Agent evaluations and trace-based learning often compare an agent's outputs on two versions of a task, for example before and after a tool is renamed, and must first decide which parts of the outputs correspond. This correspondence step is usually treated as neutral preprocessing. We show that, for readouts that take order, position, or turn credit from it, correspondence is a measurement intervention; success computed without correspondence on fixed trajectories is unaffected. Comparing raw outputs manufactures sensitivity to the rename, a map fit only to benign pairs can manufacture invariance, and when an agent repeats a call that the reference contains once, equally optimal matchings keep the total reward yet can give the two turns opposite-sign credit. We therefore require two-sided validation, which checks that a transport removes nuisance while preserving response, and identification over all exact-optimal correspondences, which reports a conclusion only when every optimum supports it and otherwise reports its exact range over the optima or abstains. Across public code and SQL pipelines, two deterministic optimal tracebacks disagree on temporal localization for 55.9% of 1,586 nonzero trajectory pairs. In two 800-rollout tool-use audits, exact optima reverse intended turn-level credit in 14 of 20 and 14 of 22 affected task groups, and a peer-aware interval certificate keeps 70.4% of exact strict signs with none false. In online RL (three seeds), the declared tie rules gave different advantages to 45% of training rollouts; no task-success effect is established (released rule +0.4 points, 95% CI [-1.8, +2.7]). A transport gate failed on natural responses; corrected and held-out controls then show that a map calibrated only on benign examples erases every retained harmful response, while two-sided validation selects response-preserving alternatives.

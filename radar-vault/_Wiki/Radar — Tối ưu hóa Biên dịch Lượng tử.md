@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - Quantum Compilation
 - T-count Optimization
 - Clifford+T
 - TODD Nullspace
 - Reed-Muller
-updated: '2026-12-04'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-04'
 ---
 
 # Tối ưu hóa Biên dịch Lượng tử
@@ -23,7 +23,7 @@ source_count: 1
 ## Điểm chính
 
 - Thuật toán post-optimization LNS dựa trên CPU giúp tối ưu hóa số lượng cổng T (T-count) cho mạch Clifford+T, vượt qua các thuật toán RL (AlphaTensor-Quantum) và trình biên dịch xác định (FastTODD, TOHPE).
-- Đạt kết quả tốt hơn AlphaTensor-Quantum trên 7/60 mạch thử nghiệm (giảm tới 16 cổng T) và hòa trên 51/60 mạch trong bộ dữ liệu của DeepMind.
+- Đạt kết quả tốt hơn AlphaTensor-Quantum trên 7/60 mạch thử nghiệm (giảm tới 16 cổng T) và hòa trên 51/60 mạch trong bộ dữ liệu của [[Radar — Cập nhật Tổng hợp Điểm tin AI và Dự án Mã hóa của DeepMind|DeepMind]].
 
 ## Chi tiết
 

@@ -34,7 +34,7 @@ updated: 2026-12-04
 
 - Ancoda: [[Radar — Công cụ lập trình & Tối ưu hóa hiệu năng|tokenizer]] chữ [[Radar — Xử lý ngôn ngữ và dữ liệu văn bản — tác giả, văn bản cổ, tokenization|Devanagari]] giữ nguyên đơn vị chữ cái, dùng ít token nhất ở cả 4 cỡ từ vựng; bài kiểm tra ở cấp mô hình xem ít token có đồng nghĩa chất lượng tốt hơn không [[2026-12-03_radar_Fewer_Tokens_Are_Not_Enough_A_|nguồn]]
 - [[Radar — Xử lý ngôn ngữ và dữ liệu văn bản — tác giả, văn bản cổ, tokenization|Coh-Metrix]] cho tiếng Đức: xây dựng, kiểm định bộ chỉ số phân tích văn bản nhiều tầng và so sánh xuyên ngôn ngữ [[2026-12-03_radar_Coh-Metrix_for_German_Developm|nguồn]]
-- Mô hình hoá tương tác giữa các nghĩa của một từ theo thời gian (đa nghĩa lịch đại) bằng phương trình replicator [[2026-12-03_radar_This_Is_Not_a_Competition_Mode|nguồn]]
+- Mô hình hoá tương tác giữa các nghĩa của một từ theo thời gian ([[Radar — Xử lý ngôn ngữ và dữ liệu văn bản — tác giả, văn bản cổ, tokenization|đa nghĩa lịch đại]]) bằng phương trình replicator [[2026-12-03_radar_This_Is_Not_a_Competition_Mode|nguồn]]
 - MoRe: sinh đường quét mắt khi đọc cho từng nhóm người đọc khác nhau, vì dữ liệu theo dõi mắt hiếm [[2026-12-03_radar_Mixture-of-Readers_MoRe_Enabli|nguồn]]
 
 ## Nguồn (14)

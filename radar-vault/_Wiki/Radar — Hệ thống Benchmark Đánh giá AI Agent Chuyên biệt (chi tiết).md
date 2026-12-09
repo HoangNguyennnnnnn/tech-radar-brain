@@ -16,7 +16,7 @@ updated: 2026-12-04
 
 ## Tổng hợp đầy đủ
 
-Đánh giá AI Agent đang chuyển hướng từ các câu hỏi đơn lượt sang các hệ thống benchmark mô phỏng môi trường thực tế, phức tạp và kháng gian lận:
+[[Radar — Khóa Học Đánh Giá Hệ Thống AI Do Google và Kaggle Tổ Chức|Đánh giá AI]] Agent đang chuyển hướng từ các câu hỏi đơn lượt sang các hệ thống benchmark mô phỏng môi trường thực tế, phức tạp và kháng gian lận:
 
 1. **Môi trường Doanh nghiệp & Quy định**: **[[Radar — Hệ thống Benchmark Đánh giá AI Agent Chuyên biệt|ORGWorld]]** thử thách agent hoàn thành công việc của một ngày 9 tiếng tại công ty. Claude Fable 5.2 đạt tỷ lệ giải quyết cao nhất (69,6%), trong khi 13/18 mô hình frontier đạt dưới 20%. **[[Radar — Hệ thống Benchmark Đánh giá AI Agent Chuyên biệt|BankGateBench]]** đưa 65 quy định ngân hàng thực tế vào để kiểm tra xem agent có biết lúc nào cần leo thang (escalate) tác vụ cho nhân viên ngân hàng xử lý hay không; mô hình tốt nhất chỉ giải được 46,6% các tập kịch bản.
 2. **Game & Tương tác Giọng nói**: **GameStation** gồm 130 tác vụ trên 9 tựa game hiện đại, đòi hỏi lập kế hoạch không gian và điều khiển cảm giác-vận động qua hàng nghìn vòng tương tác. **[[Radar — Hệ thống Benchmark Đánh giá AI Agent Chuyên biệt|AudioAgentBench]]** dùng 221 lượt âm thanh thu sẵn để đánh giá chính xác khả năng gọi công cụ và theo dõi trạng thái của các voice agent, chỉ ra độ chính xác gọi tool giảm tới 40,5 điểm phần trăm khi cuộc gọi kéo dài.

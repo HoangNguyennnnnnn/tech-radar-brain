@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Colossal Biosciences
 - Model Context Protocol
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-07-21'
+updated: '2026-12-09'
 ---
 
 # Các tiến bộ công nghệ, ứng dụng AI mới và hoạt động gọi vốn
@@ -42,6 +42,7 @@ updated: '2026-07-21'
 - [[2026-07-21_radar_Airbus_takes_flight_from_AWS_W|Airbus takes flight from AWS. What happens next is critical]] · [link](https://www.theregister.com/columnists/2026/07/20/airbus-takes-flight-from-aws-what-happens-next-is-critical/5274109) · 📅 Mon, 20 Jul 2026 11:15:00 +0200
 
 ## Liên quan
+- [[Radar — Cập nhật Thị trường và Biến động Chi phí Mô hình AI]]
 - [[Radar — Ứng dụng AI trong Đời sống, Sáng tạo & Doanh nghiệp (chi tiết)]]
 - [[Radar — Sự trỗi dậy của mô hình AI nguồn mở và xu hướng dịch chuyển khỏi mô hình đóng]]
 - [[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính]]

@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-type: note
-updated: '2026-07-22'
+updated: '2026-12-09'
 ---
 
 # Tranh chấp bản quyền và pháp lý trong đào tạo AI — Chi tiết
@@ -25,4 +25,5 @@ updated: '2026-07-22'
 - [[2026-07-14_radar_Google_faces_another_AI_traini|Google faces another AI training lawsuit from major publishers]] · [link](https://techcrunch.com/2026/07/14/google-faces-another-ai-training-lawsuit-from-major-publishers/) · 📅 Tue, 14 Jul 2026 18:33:31 +0000
 
 ## Liên quan
+- [[Radar — Tranh Chấp Pháp Lý Về Bản Quyền, Quyền Sớm Trẻ Em và AI Trong Giáo Dục]]
 - [[Radar — Pháp lý & Bản quyền số]]

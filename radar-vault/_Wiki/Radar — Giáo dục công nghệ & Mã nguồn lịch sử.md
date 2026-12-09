@@ -22,7 +22,7 @@ updated: '2026-07-25'
 ## Điểm chính
 
 - Giáo trình "AI Engineering from Scratch" cung cấp 503 bài học thực hành tự xây dựng các thuật toán AI cốt lõi từ toán học cơ bản.
-- Kho lưu trữ "DevOps Exercises" chứa hơn 2600 câu hỏi và bài tập thực hành chuẩn bị cho phỏng vấn DevOps và SRE.
+- Kho lưu trữ "DevOps Exercises" chứa hơn 2600 câu hỏi và bài tập thực hành chuẩn bị cho phỏng vấn [[Radar — Hệ sinh thái Công cụ và Hạ tầng Mã nguồn Mở cho DevOps và Kubernetes|DevOps]] và SRE.
 - Dự án Apollo-11 số hóa và lưu trữ toàn bộ mã nguồn gốc của Máy tính Dẫn đường Apollo (AGC) dùng cho Module Chỉ huy và Module Mặt trăng.
 
 ## Chi tiết

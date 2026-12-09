@@ -32,7 +32,7 @@ updated: 2026-12-04
 - 'Điểm mù lan truyền, tri thức ở lại': RL thừa hưởng gì từ [[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|LLM judge]] — 814 lần chạy RL dạy mô hình 7–8B trả lời câu hỏi sách đóng hoặc từ chối. [[2026-11-21_radar_Blind_Spots_Travel_Knowledge_S|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
-4 bài arXiv (3/12) về hậu huấn luyện và suy luận toán.
+4 bài arXiv (3/12) về hậu huấn luyện và [[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|suy luận toán]].
 
 - Chẩn đoán chính xác từng bit sự lệch giữa huấn luyện và suy luận gây bất ổn khi RL trên 3 họ mô hình MoE (định tuyến lật, BF16, PPO clipping) [[2026-12-03_radar_Beyond_Routing_Flips_Asymmetri|nguồn]]
 - Siêu tham số chọn trên [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|mô hình nhỏ]] có chuyển sang mô hình rộng, sâu hơn khi hậu huấn luyện RL được không, để bớt chi phí dò [[2026-12-03_radar_Hyperparameter_Transfer_For_Re|nguồn]]

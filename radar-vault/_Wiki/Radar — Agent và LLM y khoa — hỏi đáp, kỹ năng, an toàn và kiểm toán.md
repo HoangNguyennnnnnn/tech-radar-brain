@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - LLM y khoa
 - agent lâm sàng
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-09'
 ---
 
 # Agent và LLM y khoa — hỏi đáp, kỹ năng, an toàn và kiểm toán
@@ -66,3 +66,6 @@ updated: 2026-12-04
 - [[2026-11-21_radar_MedPsy_State-of-the-Art_Small_|MedPsy: State-of-the-Art Small Medical Language Models for Efficient Edge Deployment]] · [link](https://arxiv.org/abs/2611.02011) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Auditable_Clinical_Support_wit|Auditable Clinical Support with Decision Agents]] · [link](https://arxiv.org/abs/2611.23700) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_A_System_1_Decision_Model_for_|A System 1 Decision Model for Medical Multiple-Choice Questions Built on Frozen Language Models]] · [link](https://arxiv.org/abs/2611.23832) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Ứng dụng Mô hình Ngôn ngữ và Đánh giá AI trong Y tế]]

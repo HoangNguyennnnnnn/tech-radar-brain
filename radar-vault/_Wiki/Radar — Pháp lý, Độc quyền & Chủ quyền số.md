@@ -10,7 +10,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-22'
+updated: '2026-12-09'
 ---
 
 # Pháp lý, Độc quyền & Chủ quyền số
@@ -20,7 +20,7 @@ updated: '2026-07-22'
 ## Điểm chính
 
 - Liên minh Châu Âu (EU) buộc Google phải chia sẻ dữ liệu tìm kiếm với các đối thủ cạnh tranh và tăng cường khả năng tương thích của các trợ lý AI bên thứ ba trên hệ điều hành Android.
-- Hãng hàng không vũ trụ Airbus di chuyển 70 ứng dụng quan trọng từ AWS sang nhà cung cấp đám mây [[Radar — Các tiến bộ công nghệ, ứng dụng AI mới và hoạt động gọi vốn|Scaleway]] của Pháp nhằm đảm bảo chủ quyền số châu Âu.
+- Hãng hàng không vũ trụ Airbus di chuyển 70 ứng dụng quan trọng từ AWS sang nhà cung cấp đám mây [[Radar — Các tiến bộ công nghệ, ứng dụng AI mới và hoạt động gọi vốn|Scaleway]] của Pháp nhằm đảm bảo chủ quyền số [[Radar — Quản lý Pháp lý và Giám sát AI Chatbot tại Anh và Châu Âu|châu Âu]].
 - Tên miền viết tắt t.me của Telegram bị tạm ngưng hoạt động trong một ngày do liên quan đến dịch vụ [[Radar — Pháp lý & Bản quyền số|VPN]] bị Mỹ trừng phạt.
 
 ## Chi tiết
@@ -33,6 +33,7 @@ updated: '2026-07-22'
 - [[2026-07-17_radar_Telegram_shortlinks_knocked_of|Telegram shortlinks knocked offline over sanctioned VPN connection]] · [link](https://www.theregister.com/security/2026/07/16/telegram-shortlinks-knocked-offline-over-sanctioned-vpn-connection/5271964) · 📅 Thu, 16 Jul 2026 12:07:00 +0200
 
 ## Liên quan
+- [[Radar — Quản lý Pháp lý và Giám sát AI Chatbot tại Anh và Châu Âu]]
 - [[Radar — Pháp lý & Bản quyền số]]
 - [[Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude)]]
 - [[Radar — Quyền riêng tư và Tuân thủ Pháp lý trong Kỷ nguyên AI (chi tiết)]]

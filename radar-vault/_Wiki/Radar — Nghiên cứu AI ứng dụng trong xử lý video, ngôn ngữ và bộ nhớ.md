@@ -27,7 +27,7 @@ updated: '2026-12-07'
 - Kiến trúc bộ nhớ MindMem cải thiện khả năng truy xuất hội thoại dài hạn, đạt 59,03% trên bộ kiểm thử MemReal-Bench.
 - Mô hình VideoSTORM kết hợp cơ chế phản hồi top-down và feedforward, đạt 91,52% độ chính xác trên Dive48.
 - [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|Tencent]] công bố dự án HYMath giúp mô hình mã nguồn mở trở thành trợ lý tin cậy cho nhà toán học.
-- Khung USD (Uncertainty-Aware Semantic Decoding) tăng 18,5% chỉ số HR@3 cho hệ thống gợi ý chuỗi.
+- Khung USD (Uncertainty-Aware Semantic Decoding) tăng 18,5% chỉ số HR@3 cho [[Radar — Hệ thống Gợi ý và Giảm thiểu Định kiến trong Học máy|hệ thống gợi ý]] chuỗi.
 - Các công trình khác đề xuất giải pháp cho học liên tục [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|dữ liệu giao thông]] (TraffiCL), chuẩn hóa [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|chuỗi thời gian]] (The Hidden Adapter), chọn mô hình phát hiện bất thường công nghiệp (SelectIAD) và lý luận không-thời gian cho VLM (SPARK).
 
 ## Chi tiết

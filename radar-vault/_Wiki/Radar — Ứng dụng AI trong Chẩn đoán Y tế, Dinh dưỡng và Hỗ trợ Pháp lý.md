@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - US Triage Bench
 - PharmkGPT
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-05'
+updated: '2026-12-09'
 ---
 
 # Ứng dụng AI trong Chẩn đoán Y tế, Dinh dưỡng và Hỗ trợ Pháp lý
@@ -41,5 +41,6 @@ updated: '2026-12-05'
 - [[2026-12-05_radar_Mathematical_AI-Feedback_Map_M|Mathematical AI-Feedback Map: Making Expert Diagnostic Reasoning Visible in Engineering Mathematics Assessment]] · [link](https://arxiv.org/abs/2612.05542) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Ứng dụng Mô hình Ngôn ngữ và Đánh giá AI trong Y tế]]
 - [[Radar — Dữ liệu lâm sàng và AI điều trị — xạ trị, insulin, hồ sơ bệnh án]]
 - [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Monetization)
 source_count: 1
@@ -8,8 +9,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-06-30'
+updated: '2026-12-09'
 ---
 
 # Bản quyền âm nhạc thời đại AI (AI Music Copyright & Monetization)
@@ -30,6 +30,7 @@ updated: '2026-06-30'
 - [[2026-06-30_radar_TIDAL_cracks_down_on_AI_music_|TIDAL cracks down on AI music by cutting off monetization]] · [link](https://techcrunch.com/2026/06/29/tidal-cracks-down-on-ai-music-by-cutting-off-monetization/) · 📅 Mon, 29 Jun 2026 16:29:04 +0000
 
 ## Liên quan
+- [[Radar — Minh Bạch Nguồn Gốc Nội Dung AI và Giải Pháp Chống Thu Thập Dữ Liệu]]
 - [[Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI (chi tiết)]]
 - [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông]]
 - [[Radar — AI trong Sáng tạo, Bản quyền và Kinh tế]]

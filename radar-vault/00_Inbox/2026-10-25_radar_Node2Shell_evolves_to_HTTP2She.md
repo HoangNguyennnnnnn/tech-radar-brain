@@ -190,6 +190,9 @@ Is there a workaround?
 Uninstalling Brotli and brotlicffi removes the vulnerable decoder from Python, though a server that sends Brotli anyway may cause errors. Rejecting Brotli-encoded requests at the edge reduces inbound exposure but doesn't protect against Brotli responses your app fetches. For steps covering other tools, see "How to disable Brotli decoding while you patch." 
 
 Last updated: November 24, 2026 
+Subscribe to hear about critical security incidents 
+
+We'll send you updates on incidents as and when they happen. 
 
 4.7/ 5 
 
@@ -229,6 +232,14 @@ https://www.aikido.dev/blog/python-packages-vulnerable-node2shell-brotli-cve-202
 
 Recently Added 
 
+December 9, 2026 
+
+NemesIIS: Critical IIS and ASP.NET RCE, affected versions and how to fix it (CVE-2026-142748) 
+
+NemesIIS (CVE-2026-142748) lets one unauthenticated request run code on IIS with ASP.NET. See affected Windows and .NET Framework versions and how to fix it. 
+
+Read more 
+
 December 7, 2026 
 
 Stolen HashiCorp release keys put Terraform and Vault users at risk 
@@ -242,13 +253,5 @@ December 1, 2026
 Aikido Deep Review caught an XSS in WordPress only 10 minutes after it was committed 
 
 A one-line WordPress change let authors hide JavaScript in images that ran in an admin's browser. Deep Review flagged it 10 minutes after the commit. 
-
-Read more 
-
-November 27, 2026 
-
-Preparing for the future AI cryptography break 
-
-Rumors say AI could break encryption like RSA. Learn what a real break would mean and how a cryptography inventory helps you prepare. 
 
 Read more

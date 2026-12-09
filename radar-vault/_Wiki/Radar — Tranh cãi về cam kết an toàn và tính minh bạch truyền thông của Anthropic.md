@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Anthropic
 - Dario Amodei
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-06'
+updated: '2026-12-09'
 ---
 
 # Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic
@@ -40,5 +40,6 @@ updated: '2026-12-06'
 - [[2026-12-06_radar_Anthropic_is_not_living_up_to_|Anthropic is not living up to its ideals]] · [link](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals) · 📅 Sat, 05 Dec 2026 20:43:01 +0000
 
 ## Liên quan
+- [[Radar — Tranh cãi Tài chính Chính trị liên quan đến Anthropic]]
 - [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic (chi tiết)]]
 - [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người]]

@@ -22,7 +22,7 @@ updated: '2026-08-07'
 ## Điểm chính
 
 - Lộ trình **[[Radar — Khung phát triển và Đào tạo AI Agent (Agent Frameworks & Training)|ai-agents-from-zero]]** là hướng dẫn thực chiến hệ thống nhất năm 2026 về phát triển [[AI Agent]] doanh nghiệp sử dụng Python, LangChain và LangGraph.
-- **AWS DevOps Zero to Hero** cung cấp lộ trình học tập AWS thực tế trong vòng 30 ngày dành cho kỹ sư DevOps.
+- **AWS DevOps Zero to Hero** cung cấp lộ trình học tập AWS thực tế trong vòng 30 ngày dành cho kỹ sư [[Radar — Hệ sinh thái Công cụ và Hạ tầng Mã nguồn Mở cho DevOps và Kubernetes|DevOps]].
 - **System Design Primer** là kho tài liệu nguồn mở kinh điển giúp chuẩn bị cho các cuộc phỏng vấn thiết kế hệ thống quy mô lớn.
 
 ## Chi tiết

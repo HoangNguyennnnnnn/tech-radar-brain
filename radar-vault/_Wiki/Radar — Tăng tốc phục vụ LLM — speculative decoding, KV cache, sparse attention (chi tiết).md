@@ -36,7 +36,7 @@ Tin và nghiên cứu về tăng tốc [[Radar — Đo và hiểu năng lực su
 - Speculative decoding trên ngữ cảnh dài: tỉ lệ chấp nhận của mô hình nháp tụt chủ yếu vì khoảng cách tới thông tin cần dùng, không chỉ vì độ dài [[2026-12-03_radar_Far_Not_Just_Long_What_Limits_|nguồn]]
 - [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention|LinearSpec]]: mô hình nháp dùng luôn bộ nhớ của mô hình đích (VLM lai) cho speculative decoding ngữ cảnh dài, khỏi giữ KV cache riêng [[2026-12-03_radar_LinearSpec_Drafting_from_the_T|nguồn]]
 - Lượng tử hoá [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention|KV cache 4-bit]] cục bộ ổn ở mô hình này nhưng hỏng nặng ở mô hình khác; trên 8 mô hình, độ nhạy nằm ở key do các kênh lệch cố định chiếm dải giá trị chung; đề xuất lượng tử affine cục bộ [[2026-12-03_radar_Local_Affine_Quantization_for_|nguồn]]
-- MLP Cache: bộ đệm gắn sau lưu kết quả MLP cục bộ để tái dùng khi đầu vào quay lại vùng cũ, đổi bộ nhớ lấy tính toán khi suy luận [[Radar — Lý thuyết, Tiền huấn luyện & Cơ chế Hoạt động của LLM|transformer]] [[2026-12-03_radar_MLP_Cache_A_Post-Hoc_Memory-Co|nguồn]]
+- [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention|MLP Cache]]: bộ đệm gắn sau lưu kết quả MLP cục bộ để tái dùng khi đầu vào quay lại vùng cũ, đổi bộ nhớ lấy tính toán khi suy luận [[Radar — Lý thuyết, Tiền huấn luyện & Cơ chế Hoạt động của LLM|transformer]] [[2026-12-03_radar_MLP_Cache_A_Post-Hoc_Memory-Co|nguồn]]
 - Chạy nhiều đầu dò trạng thái nội bộ cùng lúc trong máy [[LLM Serving|phục vụ LLM]] để bắt ảo giác, đầu ra không an toàn, prompt injection ngay khi đang sinh, rẻ hơn dùng giám khảo văn bản [[2026-12-03_radar_Multi-Signal_Internal-State_On|nguồn]]
 
 ## Nguồn (16)

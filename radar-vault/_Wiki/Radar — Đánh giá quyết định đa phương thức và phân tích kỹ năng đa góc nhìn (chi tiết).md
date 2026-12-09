@@ -16,7 +16,7 @@ updated: 2026-12-04
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Đánh giá quyết định đa phương thức và phân tích kỹ năng đa góc nhìn|Visual-JEV]] (Bài 9):** Cung cấp giao diện huấn luyện được để ánh xạ [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] từ bộ mã hóa vào mô hình Open-JEV mà không cần giải mã câu chữ (autoregressive decoding). Phương pháp giúp [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|kiểm toán]] và chẩn đoán chính xác các thất bại chuyển giao tri thức trực quan trong các mô hình quyết định đóng băng.
+- **[[Radar — Đánh giá quyết định đa phương thức và phân tích kỹ năng đa góc nhìn|Visual-JEV]] (Bài 9):** Cung cấp giao diện huấn luyện được để ánh xạ [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] từ bộ mã hóa vào mô hình Open-[[Radar — Mô hình quyết định phân biệt và tối ưu chi phí token cho AI Agent|JEV]] mà không cần giải mã câu chữ (autoregressive decoding). Phương pháp giúp [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|kiểm toán]] và chẩn đoán chính xác các thất bại chuyển giao tri thức trực quan trong các mô hình quyết định đóng băng.
 - **[[Radar — Đánh giá quyết định đa phương thức và phân tích kỹ năng đa góc nhìn|Follow the Pro]] / FtP (Bài 16):** Xử lý khoảng cách góc nhìn người nhìn - người làm (ego-exo gap) trong đánh giá kỹ năng. FtP tự động phát hiện các giai đoạn tiềm ẩn từ video của chuyên gia, sau đó căn chỉnh theo xác suất thời gian với video của người học để thực hiện so sánh và tương phản chính xác ở từng giai đoạn.
 
 ---

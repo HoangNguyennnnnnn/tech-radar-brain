@@ -32,7 +32,7 @@ updated: 2026-12-04
 
 - [[Radar — AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh|AI kèm học]] có cấu trúc có thể rút ngắn thời gian đạt chuẩn năng lực; ở Mỹ thời gian từ cử nhân tới tiến sĩ tăng từ 8,7 năm (1975) lên 10,9 năm (1995) rồi giảm còn 8,6 năm (2025) [[2026-12-03_radar_Beyond_the_Implant_AI_and_the_|nguồn]]
 - Kết hợp CNN với lý thuyết đáp ứng câu hỏi (IRT) trong [[Radar — AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh|thi thích ứng]] trên máy để ước lượng năng lực chính xác hơn khi ít dữ liệu [[2026-12-03_radar_Convolutional_Neural_Network-D|nguồn]]
-- So sánh wiki do LLM biên soạn với RAG cho trợ giảng AI của môn học máy DS3001, khi tài liệu môn học thay đổi trong học kỳ [[2026-12-03_radar_LLM-Compiled_Wiki_versus_RAG_f|nguồn]]
+- So sánh [[Radar — AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh|wiki do LLM biên soạn]] với RAG cho trợ giảng AI của môn học máy DS3001, khi tài liệu môn học thay đổi trong học kỳ [[2026-12-03_radar_LLM-Compiled_Wiki_versus_RAG_f|nguồn]]
 
 ## Nguồn (11)
 - [[2026-12-03_radar_Beyond_the_Implant_AI_and_the_|Beyond the Implant: AI and the Burden of Reaching the Scientific Frontier]] · [link](https://arxiv.org/abs/2612.02860) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

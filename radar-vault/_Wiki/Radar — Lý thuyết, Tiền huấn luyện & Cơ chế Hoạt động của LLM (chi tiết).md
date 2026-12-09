@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-09'
 status: draft
 source_count: 5
 ---
@@ -22,3 +26,6 @@ Một loạt nghiên cứu đi sâu vào cơ chế lý thuyết và kỹ thuật
 - [[2026-12-04_radar_Generative_Curriculum_Learning|Generative Curriculum Learning]] · [link](https://arxiv.org/abs/2612.04319) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_Critical_Sequence_Length_A_Not|Critical Sequence Length: A Note on How Document Structure Bounds Gradient-Noise Reduction]] · [link](https://arxiv.org/abs/2612.03183) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_Comparing_Transformers_and_Hyb|Comparing Transformers and Hybrid Models at the Token Level]] · [link](https://arxiv.org/abs/2606.20936) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tinh chỉnh và Căn chỉnh Mô hình Ngôn ngữ lớn bằng Học tăng cường]]

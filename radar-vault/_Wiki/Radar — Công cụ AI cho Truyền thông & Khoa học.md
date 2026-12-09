@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - InvokeAI
 - Scientific Agent Skills
@@ -12,6 +11,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-26'
 ---
 
@@ -21,7 +21,7 @@ updated: '2026-10-26'
 
 ## Điểm chính
 
-- [[Radar — Công cụ sáng tạo nội dung đa phương tiện và Mô hình tạo sinh|InvokeAI]] cung cấp công cụ sáng tạo chuyên nghiệp cho các mô hình [[Radar — Công cụ sáng tạo nội dung đa phương tiện và Mô hình tạo sinh|Stable Diffusion]] với giao diện WebUI tiên tiến và Unified Canvas.
+- [[Radar — Công cụ sáng tạo nội dung đa phương tiện và Mô hình tạo sinh|InvokeAI]] cung cấp [[Radar — Phân Tích Động Cơ Phản Đối AI Trong Lịch Sử Phát Triển Công Cụ|công cụ sáng tạo]] chuyên nghiệp cho các mô hình [[Radar — Công cụ sáng tạo nội dung đa phương tiện và Mô hình tạo sinh|Stable Diffusion]] với giao diện WebUI tiên tiến và Unified Canvas.
 - [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Dịch thuật và Đa phương tiện|VideoLingo]] là hệ thống dịch thuật, tạo phụ đề và lồng tiếng video tự động đạt tiêu chuẩn chất lượng của [[Radar — AI trong Điện ảnh, Nghệ thuật và Giải trí|Netflix]].
 - [[Radar — Ứng dụng AI Agent trong các lĩnh vực chuyên biệt|Scientific Agent Skills]] cung cấp thư viện 158 kỹ năng nghiên cứu và kết nối với hơn 100 cơ sở dữ liệu khoa học cho các AI agent.
 

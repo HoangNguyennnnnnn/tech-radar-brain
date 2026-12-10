@@ -26,7 +26,7 @@ updated: '2026-10-08'
 - Google Research ra mắt TimesFM 3.0, mô hình nền tảng dự báo chuỗi thời gian hỗ trợ phân tích đa biến bản xứ.
 - Meituan giới thiệu LongCat-Video, mô hình tạo video nền tảng 13.6B tham số hỗ trợ tạo video dài nhiều phút chất lượng cao.
 - [[NVIDIA]] TensorRT-LLM liên tục tối ưu hóa hiệu năng suy luận cho [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|DeepSeek-V4]] trên kiến trúc Blackwell và các tác vụ agentic.
-- mistral.rs v0.8.2 tối ưu hóa hiệu năng [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]] trên các dòng GPU GB10, B200 và H100 SXM, hỗ trợ API tương thích Anthropic và OpenAI.
+- mistral.rs v0.8.2 tối ưu hóa hiệu năng [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]] trên các dòng GPU GB10, [[Radar — Tối ưu hoá hiệu năng phần cứng AI Blackwell|B200]] và H100 SXM, hỗ trợ API tương thích Anthropic và OpenAI.
 - Higgsfield cung cấp framework điều phối GPU mã nguồn mở để huấn luyện các mô hình có quy mô từ hàng tỷ đến hàng nghìn tỷ tham số.
 - Thư viện OpenAI Python cập nhật hỗ trợ cho các mô hình thế hệ mới như [[Radar — LLM trong pháp lý — thẩm phán AI, hợp đồng, tuyển dụng, M&A|gpt-5]].5 thông qua Responses API.
 

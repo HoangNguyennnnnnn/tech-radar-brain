@@ -32,7 +32,7 @@ updated: 2026-12-03
 - Ứng dụng AI trong mô phỏng phần cứng và tái tạo 3D.
 - Hàng loạt công cụ mã nguồn mở giúp tùy biến giao diện desktop, xử lý đa phương tiện và tài chính.
 - Bloom mang giao diện động (Dynamic Island) và Taskbar mới lên Windows bằng Rust.
-- Xtool thay thế [[Radar — Công cụ Phát triển & Nền tảng Hệ thống|Xcode]] để build app [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|iOS]] trên Linux/Windows; ZLUDA hỗ trợ chạy [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]] trên GPU non-[[NVIDIA]].
+- Xtool thay thế [[Radar — Công cụ Phát triển & Nền tảng Hệ thống|Xcode]] để build app [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|iOS]] trên Linux/[[Radar — Hệ điều hành & Tương tác người dùng|Windows]]; ZLUDA hỗ trợ chạy [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]] trên GPU non-[[NVIDIA]].
 
 ## Chi tiết
 

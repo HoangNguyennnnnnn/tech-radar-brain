@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-12-09
+updated: '2026-12-10'
 ---
 
 # Mô phỏng và chuyển giao Sim-to-Real cho robot di chuyển — Chi tiết
@@ -16,7 +16,7 @@ updated: 2026-12-09
 
 ## Tổng hợp đầy đủ
 
-Việc đưa chính sách điều khiển từ môi trường mô phỏng ra thực tế ([[Radar — Mô phỏng và chuyển giao Sim-to-Real cho robot di chuyển|Sim-to-Real]]) đối với robot chân và bánh xe gặp nhiều rào cản do sai lệch động học và môi trường. Khung *SG-SR* giải quyết vấn đề xác minh an toàn pre-deployment bằng cách khuếch đại sự bất đồng giữa các đánh giá viên (critic ensemble) đối với các vùng động học chưa làm chủ, kết hợp kiểm định thống kê trên dữ liệu teleoperation chậm để ngăn ngừa rủi ro hỏng phần cứng.
+Việc đưa chính sách điều khiển từ môi trường mô phỏng ra thực tế ([[Radar — Mô phỏng và chuyển giao Sim-to-Real cho robot di chuyển|Sim-to-Real]]) đối với robot chân và bánh xe gặp nhiều rào cản do sai lệch động học và môi trường. Khung *[[Radar — Mô phỏng và chuyển giao Sim-to-Real cho robot di chuyển|SG-SR]]* giải quyết vấn đề xác minh an toàn pre-deployment bằng cách khuếch đại sự bất đồng giữa các đánh giá viên (critic ensemble) đối với các vùng động học chưa làm chủ, kết hợp kiểm định thống kê trên dữ liệu teleoperation chậm để ngăn ngừa rủi ro hỏng phần cứng.
 
 Trong khi đó, *RoboRAS* cung cấp quy trình hiệu chỉnh khép kín từ cảm biến onboard đến tham số mô phỏng, khắc phục hiện tượng "sụp đổ phân bố" (posterior collapse) và nâng độ bao phủ tin cậy lên 93.3%. Đối với môi trường biến dạng phức tạp như cát, mô hình *NeSC* dự đoán lực cản tối đa của cát dựa trên độ cao địa hình và chuyển động foot, giúp chính sách chuyển giao zero-shot thành công lên bãi cát thực tế nghiêng tới 20 độ. Cuối cùng, khung *HU2NUT* kết hợp học học học bắt chước người và tín hiệu LiDAR giúp robot humanoid [[Radar — Điều khiển chuyển động và lập kế hoạch cho Robot hình người|Unitree G1]] bước đi tự nhiên qua địa hình gồ ghề chứa chướng ngại vật di động.
 
@@ -28,3 +28,6 @@ Trong khi đó, *RoboRAS* cung cấp quy trình hiệu chỉnh khép kín từ c
 - [[2026-12-09_radar_Scalable_Simulation_of_Humanoi|Scalable Simulation of Humanoid Walking on Sand with Learned Contact]] · [link](https://arxiv.org/abs/2612.12146) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_HU2NUT_Human-Aware_Humanoid_Na|HU2NUT: Human-Aware Humanoid Navigation Over Uneven Terrain via Hierarchical Deep Reinforcement Learning]] · [link](https://arxiv.org/abs/2612.12609) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_Unified_SE3_Whole-Body_Traject|Unified SE(3) Whole-Body Trajectory Optimization and Command-Adjustable Agile Motion Imitation for Wheeled-Quadruped Robots]] · [link](https://arxiv.org/abs/2612.11864) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Rô-bốt xã hội và tương tác vật lý]]

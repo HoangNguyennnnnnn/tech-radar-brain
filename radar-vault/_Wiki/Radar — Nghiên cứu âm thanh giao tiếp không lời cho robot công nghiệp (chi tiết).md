@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-12-08
+updated: '2026-12-10'
 ---
 
 # Nghiên cứu âm thanh giao tiếp không lời cho robot công nghiệp — Chi tiết
@@ -22,3 +22,6 @@ Nghiên cứu từ Phòng thí nghiệm [[Radar — Nghiên cứu âm thanh giao
 
 ## Nguồn (1)
 - [[2026-12-08_radar_The_Ups_and_Downs_of_Robot_Sou|The Ups and Downs of Robot Sounds]] · [link](https://spectrum.ieee.org/robot-sounds) · 📅 Sat, 05 Dec 2026 14:00:01 +0000
+
+## Liên quan
+- [[Radar — Rô-bốt xã hội và tương tác vật lý]]

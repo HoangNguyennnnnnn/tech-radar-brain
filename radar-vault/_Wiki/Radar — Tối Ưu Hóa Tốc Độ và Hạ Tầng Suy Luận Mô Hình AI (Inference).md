@@ -1,10 +1,20 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Inco AI", "Speculative Decoding", "Odyssey-2 Max", "AWS EC2 P6-B200", "Suy luận AI", "Xử lý song song"]
-updated: 2026-12-09
-status: draft
+aliases:
+- Inco AI
+- Speculative Decoding
+- Odyssey-2 Max
+- AWS EC2 P6-B200
+- Suy luận AI
+- Xử lý song song
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-09
 ---
 
 # Tối Ưu Hóa Tốc Độ và Hạ Tầng Suy Luận Mô Hình AI (Inference)
@@ -15,7 +25,7 @@ source_count: 2
 
 - Inco AI huy động 45 triệu USD vòng Seed để tối ưu hóa quá trình suy luận AI thông qua kỹ thuật speculative decoding (giải mã đoán nhận).
 - Inco AI giúp tăng 10 lần năng suất xử lý video cho khách hàng và đang xử lý 4.000 tỷ token mỗi ngày.
-- Phòng thí nghiệm AI Odyssey hợp tác với AWS tối ưu hóa mô hình thế giới Odyssey-2 Max trên chip NVIDIA B200, tăng tốc độ xử lý từ 6,3 FPS lên 13,3 FPS.
+- Phòng thí nghiệm AI Odyssey hợp tác với AWS tối ưu hóa mô hình thế giới Odyssey-2 Max trên chip NVIDIA [[Radar — Tối ưu hoá hiệu năng phần cứng AI Blackwell|B200]], tăng tốc độ xử lý từ 6,3 FPS lên 13,3 FPS.
 
 ## Chi tiết
 

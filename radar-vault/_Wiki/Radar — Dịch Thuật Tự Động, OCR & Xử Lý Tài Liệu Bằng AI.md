@@ -34,7 +34,7 @@ updated: 2026-12-03
 - Các công cụ OCR miễn phí, mã nguồn mở và chạy offline.
 - `olmocr` tập trung vào việc chuyển đổi PDF sang định dạng [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] sạch để huấn luyện AI.
 - [[Radar — Tối ưu hóa Phần cứng, Suy luận và Xử lý Tài liệu AI|Chandra OCR 2]] và olmOCR đẩy mạnh khả năng trích xuất văn bản phức tạp (bảng biểu, công thức, chữ viết tay) sang định dạng [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]]/HTML phục vụ huấn luyện LLM.
-- Umi-OCR tiếp tục duy trì giải pháp [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)|OCR]] ngoại tuyến, hoàn toàn miễn phí cho người dùng phổ thông trên Windows và Linux.
+- Umi-OCR tiếp tục duy trì giải pháp [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)|OCR]] ngoại tuyến, hoàn toàn miễn phí cho người dùng phổ thông trên [[Radar — Hệ điều hành & Tương tác người dùng|Windows]] và Linux.
 - Các mô hình [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)|OCR]] thế hệ mới tập trung vào việc chuyển đổi tài liệu phức tạp thành định dạng văn bản tuyến tính (linearized text) chất lượng cao cho LLM.
 - olmocr của Allen Institute là bộ [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất|công cụ mã nguồn mở]] chuyên chuyển đổi PDF và hình ảnh sang [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] với chi phí cực thấp (dưới 200 USD cho 1 triệu trang).
 - [[Radar — Tối ưu hóa Phần cứng, Suy luận và Xử lý Tài liệu AI|Chandra OCR 2]] của Datalab đạt hiệu năng vượt trội trong việc xử lý các bảng biểu phức tạp, chữ viết tay, công thức toán học và biểu mẫu.

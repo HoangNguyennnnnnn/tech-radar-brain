@@ -21,8 +21,8 @@ Các công cụ dành cho [[AI Agent]] tập trung tăng cường khả năng t�
 - **OpenCLI** (bài 18): Chuyển đổi mọi trang web thành giao diện CLI, tích hợp bộ adapter cho 170+ website và skill trình duyệt cho Claude Code hay Cursor.
 - **Cactus** (bài 14): Thư viện Python nhẹ giúp chạy mô hình đại lý (Needle 3), bóc tách giọng nói (Whistle) và phân tích hình ảnh (Mirage) trực tiếp trên thiết bị đầu cuối.
 - **LLM CLI 0.32** (bài 24): Bổ sung khả năng hiển thị luồng suy luận của LLM và truy vấn nhanh mọi API tương thích OpenAI qua `uvx`.
-- **Frostbyte** (bài 25): Công cụ quản lý kế hoạch phát hành kết nối qua MCP, giúp AI Agent đọc và cập nhật nhiệm vụ theo thời gian thực.
-- **Amazon Ergo** (bài 29): Mô hình đại lý lập trình đường dài tối ưu hóa băng thông suy luận trên kiến trúc [[Radar — Basalt – Engine suy luận LLM cục bộ tối ưu cho kiến trúc NVIDIA Blackwell|NVIDIA Blackwell]] và Vera Rubin.
+- **Frostbyte** (bài 25): Công cụ quản lý kế hoạch phát hành kết nối qua MCP, giúp [[AI Agent]] đọc và cập nhật nhiệm vụ theo thời gian thực.
+- **[[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT|Amazon Ergo]]** (bài 29): Mô hình đại lý lập trình đường dài tối ưu hóa băng thông suy luận trên kiến trúc [[Radar — Basalt – Engine suy luận LLM cục bộ tối ưu cho kiến trúc NVIDIA Blackwell|NVIDIA Blackwell]] và Vera Rubin.
 
 ---
 

@@ -32,7 +32,7 @@ updated: 2026-12-04
 **🔄 Bổ sung 2026-12-04:**
 2 bài arXiv (3/12) đánh giá agent lập trình ở hạ tầng LLM và sửa giao diện web.
 
-- AscendInfraBench: 24 bài đánh giá coding agent làm kỹ thuật hạ tầng LLM trọn vòng đời trên [[Radar — LLM cho tác vụ kỹ nghệ phần mềm — PLC công nghiệp, refactor, di chuyển API|NPU Ascend]] [[2026-12-03_radar_AscendInfraBench_Benchmarking_|nguồn]]
+- [[Radar — LLM cho tác vụ kỹ nghệ phần mềm — PLC công nghiệp, refactor, di chuyển API|AscendInfraBench]]: 24 bài đánh giá coding agent làm kỹ thuật hạ tầng LLM trọn vòng đời trên [[Radar — LLM cho tác vụ kỹ nghệ phần mềm — PLC công nghiệp, refactor, di chuyển API|NPU Ascend]] [[2026-12-03_radar_AscendInfraBench_Benchmarking_|nguồn]]
 - UI-Redline-bench: đánh giá VLM sửa code giao diện web theo các dấu 'redline' vẽ tay, tức ký hiệu thị giác phi ngôn ngữ [[2026-12-03_radar_UI-Redline-bench_A_Benchmark_f|nguồn]]
 
 ## Nguồn (12)

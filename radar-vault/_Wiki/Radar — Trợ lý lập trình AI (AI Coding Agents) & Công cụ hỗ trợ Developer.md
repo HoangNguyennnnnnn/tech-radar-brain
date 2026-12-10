@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-11-28'
+updated: '2026-12-10'
 ---
 
 # Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer
@@ -45,6 +45,7 @@ updated: '2026-11-28'
 - [[2026-08-02_radar_cursorplugins|cursor/plugins]] · [link](https://github.com/cursor/plugins)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent]]
 - [[Radar — Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent]]
 - [[Radar — Công cụ Lập trình, Quản lý Mã nguồn và Hạ tầng nguồn mở]]
 - [[Radar — Trợ lý lập trình AI và Môi trường phát triển Agentic]]

@@ -26,7 +26,7 @@ updated: 2026-12-04
 1 bài arXiv và 1 dự án Show HN về AI sinh bản vẽ kỹ thuật.
 
 - [[Radar — AI cho thiết kế kỹ thuật — điện tử công suất, máy thuỷ lực, vật liệu in|VISTA-CAD]]: sinh chương trình [[Radar — AI cho thiết kế kỹ thuật — điện tử công suất, máy thuỷ lực, vật liệu in|CAD tham số]] từ văn bản và ảnh có kiểm chứng tất định, vì vòng tự sửa bằng VLM nhìn ảnh render có thể làm lỗi hình học tệ hơn [[2026-12-03_radar_VISTA-CAD_Vision-Informed_Stru|nguồn]]
-- [[Radar — AI cho thiết kế kỹ thuật — điện tử công suất, máy thuỷ lực, vật liệu in|ArchLang]] (Show HN): viết [[Radar — AI cho thiết kế kỹ thuật — điện tử công suất, máy thuỷ lực, vật liệu in|mặt bằng nhà]] bằng code rồi biên dịch ra SVG/DXF/[[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]]; AI viết ArchLang, trình biên dịch vẽ bản vẽ có kích thước và báo lỗi [[2026-12-03_radar_Show_HN_ArchLang_floor_plans_a|nguồn]]
+- [[Radar — AI cho thiết kế kỹ thuật — điện tử công suất, máy thuỷ lực, vật liệu in|ArchLang]] (Show HN): viết [[Radar — AI cho thiết kế kỹ thuật — điện tử công suất, máy thuỷ lực, vật liệu in|mặt bằng nhà]] bằng code rồi biên dịch ra SVG/DXF/[[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]]; AI viết [[Radar — AI cho thiết kế kỹ thuật — điện tử công suất, máy thuỷ lực, vật liệu in|ArchLang]], trình biên dịch vẽ bản vẽ có kích thước và báo lỗi [[2026-12-03_radar_Show_HN_ArchLang_floor_plans_a|nguồn]]
 
 ## Nguồn (5)
 - [[2026-12-03_radar_VISTA-CAD_Vision-Informed_Stru|VISTA-CAD: Vision-Informed Structured Text-to-Parametric CAD with Deterministic Verification]] · [link](https://arxiv.org/abs/2612.02631) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

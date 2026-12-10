@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - OpenAI
 source_count: 2
@@ -8,8 +9,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-07-13'
+updated: '2026-12-10'
 ---
 
 # OpenAI Thay đổi Chiến lược Sản phẩm Tiêu dùng
@@ -31,6 +31,7 @@ updated: '2026-07-13'
 - [[2026-07-12_radar_OpenAIs_Atlas_browser_doesnt_m|OpenAI's Atlas browser doesn't make it to its first birthday]] · [link](https://www.theregister.com/ai-and-ml/2026/07/10/openais-atlas-browser-doesnt-make-it-to-its-first-birthday/5269818) · 📅 Fri, 10 Jul 2026 16:59:00 +0200
 
 ## Liên quan
+- [[Radar — Cơ chế can thiệp an toàn và ngăn chặn hành vi vi phạm]]
 - [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất]]

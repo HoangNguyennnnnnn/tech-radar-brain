@@ -26,7 +26,7 @@ Hai tin và 2 bài arXiv về đưa tính toán AI ra ngoài không gian.
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) về [[Radar — Tối Ưu Hóa Tốc Độ và Hạ Tầng Suy Luận Mô Hình AI (Inference)|suy luận AI]] trên mạng vệ tinh.
 
-- Khung suy luận AI lớn phối hợp mạng vệ tinh, trên không và mặt đất, vì nhu cầu suy luận đang làm căng hạ tầng mạng–đám mây mặt đất [[2026-12-03_radar_Tokens_in_Orbit_Collaborative_|nguồn]]
+- Khung [[Radar — Tối Ưu Hóa Tốc Độ và Hạ Tầng Suy Luận Mô Hình AI (Inference)|suy luận AI]] lớn phối hợp mạng vệ tinh, trên không và mặt đất, vì nhu cầu suy luận đang làm căng hạ tầng mạng–đám mây mặt đất [[2026-12-03_radar_Tokens_in_Orbit_Collaborative_|nguồn]]
 
 ## Nguồn (5)
 - [[2026-12-03_radar_Tokens_in_Orbit_Collaborative_|Tokens in Orbit: Collaborative Large AI Inference across Space, Aerial, and Ground Networks]] · [link](https://arxiv.org/abs/2612.02465) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

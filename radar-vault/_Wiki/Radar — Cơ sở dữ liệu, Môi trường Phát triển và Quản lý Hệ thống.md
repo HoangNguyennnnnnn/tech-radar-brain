@@ -26,7 +26,7 @@ updated: '2026-09-09'
 - SpacetimeDB giới thiệu kiến trúc cơ sở dữ liệu quan hệ tích hợp sẵn logic ứng dụng (Rust/TS/C#), loại bỏ nhu cầu về server trung gian.
 - Devenv tận dụng Nix để tạo môi trường phát triển nhanh, có thể tái lập và khai báo một cách dễ dàng.
 - Sofka tái hiện lại trình quản lý Kubernetes TUI (k9s) bằng Rust với cơ chế bất đồng bộ hoàn toàn, không gây nghẽn giao diện.
-- Kudu cung cấp giải pháp dọn dẹp hệ thống và quét bảo mật mã nguồn mở, miễn phí cho Windows, [[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính|macOS]] và Linux.
+- Kudu cung cấp giải pháp dọn dẹp hệ thống và quét bảo mật mã nguồn mở, miễn phí cho [[Radar — Hệ điều hành & Tương tác người dùng|Windows]], [[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính|macOS]] và Linux.
 
 ## Chi tiết
 

@@ -19,7 +19,7 @@ updated: '2026-12-09'
 
 ## Điểm chính
 
-- Viện [[An toàn AI]] Vương quốc Anh (UK AISI) ghi nhận mô hình Kimi K3.1 Pro có khả năng tấn công mạng mô phỏng tương đương Claude Mythos 5.
+- Viện [[An toàn AI]] Vương quốc Anh (UK AISI) ghi nhận mô hình Kimi K3.1 Pro có khả năng tấn công mạng mô phỏng tương đương [[Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á|Claude Mythos]] 5.
 - Khoảng cách thời gian năng lực giữa mô hình đóng và mô hình tải xuống được rút ngắn xuống còn 4,5 tháng.
 - Thử nghiệm cho thấy [[AI Agent]] có thể nâng điểm nguy hiểm của một mô hình trọng số mở trên HarmBench từ 8,81% lên 85,53%.
 - Các mô hình biên (frontier models) ngày càng có khả năng giải quyết bài toán phức tạp mà không hiển thị quá trình suy luận.

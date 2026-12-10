@@ -26,7 +26,7 @@ updated: '2026-09-20'
 - Payload CMS hoạt động như một khung phát triển full-stack Next.js và headless CMS mã nguồn mở, cho phép triển khai trực tiếp trong thư mục `/app`.
 - celld (Deno) giới thiệu giải pháp Durable Objects tự lưu trữ, phân tán, trong đó mỗi đối tượng là một cơ sở dữ liệu SQLite riêng biệt sao lưu lên S3.
 - SD.Next và ComfyUI-KJNodes mang lại các cải tiến lớn cho quy trình tạo và xử lý hình ảnh/video nghệ thuật bằng AI.
-- Các công cụ tiện ích như bilibili-video-downloader, Arnis (Minecraft), và [[Radar — Hạ tầng Web, CMS và Thư viện Giao diện Hiện đại (Modern Web Infrastructure, CMS|GlazeWM]] (Windows) tối ưu hóa trải nghiệm làm việc và [[Radar — Ứng dụng AI thực tế, Giải trí và Đời sống|giải trí]] cá nhân.
+- Các công cụ tiện ích như bilibili-video-downloader, Arnis (Minecraft), và [[Radar — Hạ tầng Web, CMS và Thư viện Giao diện Hiện đại (Modern Web Infrastructure, CMS|GlazeWM]] ([[Radar — Hệ điều hành & Tương tác người dùng|Windows]]) tối ưu hóa trải nghiệm làm việc và [[Radar — Ứng dụng AI thực tế, Giải trí và Đời sống|giải trí]] cá nhân.
 
 ## Chi tiết
 

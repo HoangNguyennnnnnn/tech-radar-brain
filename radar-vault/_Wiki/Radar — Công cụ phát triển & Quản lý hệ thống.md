@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Rust
 - Kubernetes
@@ -8,12 +7,13 @@ aliases:
 - DevTools
 - Open Source
 source_count: 15
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-10'
 ---
 

@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-09
+updated: '2026-12-10'
 ---
 
 # Góc nhìn và Lịch sử Phát triển Trí tuệ Nhân tạo — Chi tiết
@@ -22,3 +22,6 @@ updated: 2026-12-09
 
 ## Nguồn (1)
 - [[2026-12-09_radar_On_Donald_Knuths_lecture_Claud|On Donald Knuth’s lecture “Claude and The Art of Computer Programming”]] · [link](https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end) · 📅 Tue, 08 Dec 2026 14:48:53 +0000
+
+## Liên quan
+- [[Radar — Góc nhìn về trí tuệ nhân tạo và nhận thức con người]]

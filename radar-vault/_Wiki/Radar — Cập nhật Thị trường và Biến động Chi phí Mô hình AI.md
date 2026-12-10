@@ -10,7 +10,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-12-09'
+updated: '2026-12-10'
 ---
 
 # Cập nhật Thị trường và Biến động Chi phí Mô hình AI
@@ -22,7 +22,7 @@ updated: '2026-12-09'
 - Meta ra mắt Muse Ember 1.1 với giá đầu vào/đầu ra giảm 30% và hủy bỏ phụ phí đối với prompt dài.
 - Cognition huy động thành công hơn 3 tỷ USD, nâng định giá công ty lên 78 tỷ USD.
 - Baseten gọi vốn 3 tỷ USD ở vòng Series G cho hạ tầng suy luận AI.
-- Ai2 phát hành dòng mô hình thị giác mã nguồn mở [[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT|Molmo 3]] (4B và 8B) cùng MolmoWeb 2.
+- Ai2 phát hành dòng mô hình thị giác mã nguồn mở [[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT|Molmo 3]] (4B và 8B) cùng [[Radar — Agent điều khiển máy tính, web và điện thoại|MolmoWeb 2]].
 
 ## Chi tiết
 
@@ -37,6 +37,7 @@ updated: '2026-12-09'
 - [[2026-12-09_radar_The_Daily_Thursday_3_December_|The Daily · Thursday 3 December 2026 — Anthropic delays its next model’s pretraining for security and alignment work]] · [link](https://ai.info/daily/2026-12-03) · 📅 Thu, 03 Dec 2026 05:04:03 GMT
 
 ## Liên quan
+- [[Radar — Xu hướng Bùng nổ Lưu lượng Token và Sự Trỗi dậy của AI Agent]]
 - [[Radar — Cập nhật thị trường AI- Nous Research gọi vốn, Anthropic giảm giá tại Ấn Độ và t (chi tiết)]]
 - [[Radar — Hạ tầng Điện toán đám mây và Xu hướng Bán sỉ Compute]]
 - [[Radar — Các tiến bộ công nghệ, ứng dụng AI mới và hoạt động gọi vốn]]

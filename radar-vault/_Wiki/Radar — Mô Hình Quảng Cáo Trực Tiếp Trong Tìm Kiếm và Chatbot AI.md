@@ -11,7 +11,7 @@ aliases:
 - Conversational Ads
 - Recipe Carousel
 - Quảng cáo AI
-updated: '2026-12-09'
+updated: '2026-12-10'
 status: draft
 source_count: 3
 ---
@@ -37,5 +37,6 @@ source_count: 3
 - [[2026-12-09_radar_Google_shows_recipe_carousel_c|Google shows recipe carousel cards in AI Mode for unbranded queries]] · [link](https://digestai.news/story/google-shows-recipe-carousel-cards-in-ai-mode-for-unbranded-queries?utm_source=rss) · 📅 Tue, 08 Dec 2026 12:31:00 GMT
 
 ## Liên quan
+- [[Radar — Phân tích SEO và quảng cáo dựa trên AI]]
 - [[Radar — Cập nhật sản phẩm AI tiêu dùng & Sáng tạo nội dung]]
 - [[Radar — Chiến Lược Tối Ưu Hóa Hiển Thị Brand và SEO Trong Kỷ Nguyên Tìm Kiếm AI]]

@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-10
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.14321
+published: "Thu, 10 Dec 2026 00:00:00 -0500"
+---
+
+# Back to Structure: Refining Object State Predictions in World Models with Latent Graph Representations
+
+> Nguồn: https://arxiv.org/abs/2612.14321 · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+arXiv:2612.14321v1 Announce Type: new 
+Abstract: World models predict scene evolution by learning how objects change and interact. Their learned perception and dynamics components provide a reusable foundation, yet the underlying object relations are often left implicit, lacking explicit structural inductive biases. This motivates a relational plug-in that brings explicit structure to predictions while reusing pretrained components. It must fit the host's existing prediction interfaces and refine states without distorting its learned representations. We therefore introduce RelWorld, a graph-structured plug-in that organizes object dependencies through latent graph representations without retraining the host. RelWorld comprises two core components for input-side and output-side adaptation. Temporal discrete interaction modeling maintains history-dependent edge modes to selectively route relational messages to the frozen predictor. Building on the resulting predictions, continuous relation-weighted state refinement learns directed cross-object influences to produce bounded state corrections within the host's learned space, retaining its original prediction as a reference. Extensive experiments across six pretrained hosts show that RelWorld's plug-in adaptation outperforms unmodified hosts and representative plug-ins in video prediction, physical scene understanding, and goal-conditioned planning, while requiring less than 5\% of the host training time for additional adaptation.

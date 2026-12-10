@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Vorssaint
 - Ardia
 - Bloom
 - HEX
 - macOS Menu Bar
-updated: '2026-11-02'
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-11-02'
 ---
 
 # Trình duyệt và Tiện ích Hệ thống Desktop dành cho macOS / Windows
@@ -26,7 +26,7 @@ source_count: 4
 - Vorssaint hợp nhất 12 ứng dụng Mac trả phí lên một biểu tượng Menu Bar duy nhất.
 - Ardia mang trải nghiệm thanh bên của Arc Browser lên nền tảng Chromium thuần túy không quảng cáo.
 - HEX cung cấp khả năng nhập liệu giọng nói (dictation) xử lý hoàn toàn cục bộ trên máy Mac và Windows/Linux.
-- Bloom tái thiết kế giao diện desktop Windows với các hiệu ứng vật lý linh hoạt và thanh dock động.
+- Bloom tái thiết kế giao diện desktop [[Radar — Hệ điều hành & Tương tác người dùng|Windows]] với các hiệu ứng vật lý linh hoạt và thanh dock động.
 
 ## Chi tiết
 

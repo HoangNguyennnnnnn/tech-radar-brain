@@ -53,8 +53,8 @@ What Happens Between Now and 2028
 The compliance deadline is still more than a year out, which leaves room for a few things to happen before it matters. NetChoice has already challenged comparable social media and age-verification laws in Mississippi, Colorado, California, Louisiana, Georgia, and Ohio, with mixed results, some provisions blocked, others upheld. Given that track record, a challenge to HB5511 specifically wouldn’t be a shock, though nothing had been filed as of this writing. There’s also room for an amendment adding the same open source carve-out Colorado and California landed on. Or there’s room for nothing to change, in which case Illinois becomes the version other states copy instead of the exception. 
 Which of those happens probably depends on whether the open source community shows up in Springfield the way Carl Richell showed up in Denver. Nobody did this time. There’s still time to change that before January 1, 2028 turns into a deadline that actually bites. 
 
-Remember when California tried to force every operating system to become Big Brother? Turns out they might have accidentally given Linux a […] 
+For the better part of a year, Linux developers had a deadline hanging over their heads: January 1, 2027, the date California’s […] 
 
 A single line in a technical specification is turning into one of the messiest fights in the EU’s push for digital identity. […] 
 
-For the better part of a year, Linux developers had a deadline hanging over their heads: January 1, 2027, the date California’s […]
+Remember when California tried to force every operating system to become Big Brother? Turns out they might have accidentally given Linux a […]

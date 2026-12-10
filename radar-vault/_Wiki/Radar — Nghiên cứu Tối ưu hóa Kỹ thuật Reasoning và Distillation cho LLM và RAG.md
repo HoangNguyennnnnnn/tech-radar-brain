@@ -20,10 +20,10 @@ updated: '2026-12-09'
 ## Điểm chính
 
 - Các nghiên cứu tập trung giải quyết tình trạng thu hồi nguồn tin trong RAG, trôi dạt chỉ dẫn [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] và chi phí tính toán khi suy luận đa bước.
-- Thuật toán SGOR cải thiện độ tuân thủ chỉ dẫn đa ngôn ngữ thông qua tinh chỉnh đầu ra bằng mô phỏng Sequential Monte Carlo.
+- Thuật toán SGOR cải thiện độ tuân thủ chỉ dẫn [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] thông qua tinh chỉnh đầu ra bằng mô phỏng Sequential Monte Carlo.
 - Phương pháp RADI giúp chắt lọc [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|chuỗi suy luận]] (CoT) ẩn vào các lớp của mô hình học sinh, loại bỏ chi phí sinh văn bản giải thích lúc suy luận.
 - Khung LoopDistill cung cấp mục tiêu giám sát theo từng độ sâu lặp cho các mô hình ngôn ngữ dạng vòng (Looped LMs), cải thiện điểm số toán và lập trình.
-- Nghiên cứu về mô hình hóa người gán nhãn đa cấp độ giúp khắc phục hiện tượng đánh giá lệch và thiếu tính [[Radar — Phương pháp học máy — đồ thị, Gaussian process, học chủ động, tái lập phân tích|tái lập]] trong kiểm thử LLM.
+- Nghiên cứu về mô hình hóa người [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|gán nhãn]] đa cấp độ giúp khắc phục hiện tượng đánh giá lệch và thiếu tính [[Radar — Phương pháp học máy — đồ thị, Gaussian process, học chủ động, tái lập phân tích|tái lập]] trong kiểm thử LLM.
 
 ## Chi tiết
 

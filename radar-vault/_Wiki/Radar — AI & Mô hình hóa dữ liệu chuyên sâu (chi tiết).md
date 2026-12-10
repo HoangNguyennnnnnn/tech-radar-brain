@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-10-10
-status: draft
 source_count: 13
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-10-10
 ---
 
 # AI & Mô hình hóa dữ liệu chuyên sâu — Chi tiết

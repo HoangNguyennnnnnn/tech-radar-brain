@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-10
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.14477
+published: "Thu, 10 Dec 2026 00:00:00 -0500"
+---
+
+# HeteroGS : Heterogeneous GPU-DLA Acceleration for Real-Time 3D Gaussian Splatting on Edge Devices
+
+> Nguồn: https://arxiv.org/abs/2612.14477 · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+arXiv:2612.14477v1 Announce Type: new 
+Abstract: 3D Gaussian Splatting (3DGS) represents 3D scenes using millions of explicit Gaussian primitives, enabling high-quality real-time novel view synthesis with superior efficiency compared to NeRF-based approaches. Despite its effectiveness, deploying 3DGS on resource-constrained embedded platforms remains challenging. A major bottleneck arises during rasterization, where sequential alpha blending operations must be performed across all pixels covered by projected Gaussian primitives, resulting in substantial memory bandwidth consumption and pixel processing overhead that hinder real-time performance. To address this challenge, we propose a heterogeneous GPU-Deep Learning Accelerator (DLA) pipeline for real-time 3DGS on embedded platforms. The proposed framework reduces rasterization workload through low-resolution rendering while preserving image quality using asynchronous DLA-based superresolution. To further improve execution efficiency, we introduce low-level renderer optimizations that reduce framework overhead, improve memory utilization, and enable efficient overlap between rendering and super-resolution inference. Furthermore, zero-copy memory binding and asynchronous pipelining minimize communication overhead and maximize hardware utilization across the GPU and DLA. Experimental results on an NVIDIA Jetson AGX Orin demonstrate that our method outperforms LightGaussian, a representative optimization-based 3DGS acceleration method, by up to 2.76x in rendering throughput while maintaining comparable rendering quality.

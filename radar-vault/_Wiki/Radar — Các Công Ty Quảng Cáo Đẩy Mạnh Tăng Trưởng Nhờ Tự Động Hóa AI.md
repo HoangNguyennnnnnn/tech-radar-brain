@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["VCCP", "Gale", "Code and Theory", "Billion Dollar Boy", "AI Agency Growth", "Tự động hóa sáng tạo"]
-updated: 2026-12-09
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+aliases:
+- VCCP
+- Gale
+- Code and Theory
+- Billion Dollar Boy
+- AI Agency Growth
+- Tự động hóa sáng tạo
+updated: '2026-12-10'
 status: draft
 source_count: 4
 ---
@@ -27,3 +37,6 @@ source_count: 4
 - [[2026-12-09_radar_Gales_AI-powered_media_system_|Gale's AI-powered media system boosts client revenue and cuts staff hours]] · [link](https://digestai.news/story/gale-s-ai-powered-media-system-boosts-client-revenue-and-cuts-staff-ho?utm_source=rss) · 📅 Tue, 08 Dec 2026 06:00:00 GMT
 - [[2026-12-09_radar_Code_and_Theory_adds_31_client|Code and Theory adds 31 clients, including 2028 la olympics, as AI agency revenue grows 19%]] · [link](https://digestai.news/story/code-and-theory-adds-31-clients-including-2028-la-olympics-as-ai-agenc?utm_source=rss) · 📅 Tue, 08 Dec 2026 06:00:00 GMT
 - [[2026-12-09_radar_Billion_Dollar_Boy_expands_AI_|Billion Dollar Boy expands AI Companion platform with new features]] · [link](https://digestai.news/story/billion-dollar-boy-expands-ai-companion-platform-with-new-features?utm_source=rss) · 📅 Tue, 08 Dec 2026 06:00:00 GMT
+
+## Liên quan
+- [[Radar — Phân tích SEO và quảng cáo dựa trên AI]]

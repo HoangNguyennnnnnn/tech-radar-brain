@@ -35,7 +35,7 @@ updated: 2026-12-04
 **🔄 Bổ sung 2026-12-04:**
 2 bài arXiv (3/12) về bộ nhớ và ngữ cảnh của agent.
 
-- Schema-Mem: bộ nhớ có cấu trúc, [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|tự tiến hoá]] cho agent hội thoại dài hạn, thay cho lưu văn bản phẳng hay tóm tắt thô [[2026-12-03_radar_Schema-Mem_Structured_and_Evol|nguồn]]
+- [[Radar — Bộ nhớ dài hạn và quản lý ngữ cảnh cho agent LLM|Schema-Mem]]: bộ nhớ có cấu trúc, [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|tự tiến hoá]] cho agent hội thoại dài hạn, thay cho lưu văn bản phẳng hay tóm tắt thô [[2026-12-03_radar_Schema-Mem_Structured_and_Evol|nguồn]]
 - RACE: agent [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|tự tiến hoá]] bộ luật trong ngữ cảnh từ các lần chạy trước để thích nghi lĩnh vực chuyên biệt khi trọng số cố định [[2026-12-03_radar_RACE_Rule-evolving_Agentic_Con|nguồn]]
 
 ## Nguồn (15)

@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-10
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.13894
+published: "Thu, 10 Dec 2026 00:00:00 -0500"
+---
+
+# git-signoff: Bringing Human Accountability Back to Agent-Powered Research
+
+> Nguồn: https://arxiv.org/abs/2612.13894 · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+arXiv:2612.13894v1 Announce Type: new 
+Abstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human oversight, improved capability does not override two fundamental principles: (1) human practitioners remain accountable for the correctness of the final artifact, and (2) justified confidence in a system requires genuine comprehension of it. Yet the volume and speed of agent-generated code make thorough human review prohibitively slow, and short-term financial and academic incentives do little to reward the effort. To begin addressing this gap, we present git-signoff, a harness-agnostic protocol that inverts the review relationship, requiring the reviewer to demonstrate what changed and why. Prior to merging, the agent interviews the human across four fixed axes: mechanics and intent, trade-offs and edge cases, boundary conditions and failure loudness, and ownership. If all axes are passed, the agent creates a Git Signoff Attestation (GSA): an empty, optionally signed commit mirrored into refs/notes/signoff. Its trailers bind the reviewed commit and tree, a transcript digest (when available), interviewer metadata (harness, model, and profile), the confirmed reviewer identity, and the trade-offs and risks the human accepted. We report deployment observations from a scientific analysis repository and state what attestation commits do and do not prove.

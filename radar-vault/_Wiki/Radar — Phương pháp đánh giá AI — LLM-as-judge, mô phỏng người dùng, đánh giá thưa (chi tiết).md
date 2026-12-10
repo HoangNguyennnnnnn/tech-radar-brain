@@ -37,7 +37,7 @@ Tin và nghiên cứu về cách [[Radar — Nghiên cứu tối ưu hóa thuậ
 - Chấm toán olympic chỉ theo đáp số đo sai năng lực: mô hình có thể ra đúng đáp số mà không có lời giải hợp lệ; bài đề xuất lọc bỏ các bài đoán được đáp số [[2026-12-03_radar_Answer-Only_Accuracy_Measures_|nguồn]]
 - Kiểm tra benchmark hỏi đáp video theo các phương châm hội thoại của Grice: phát hiện câu gán đáp án sai, câu có nhiều đáp án đúng, câu không có đáp án đúng [[2026-12-03_radar_Auditing_VideoQA_Benchmarks|nguồn]]
 - AutoRankCS: xếp hạng hệ thống phân cụm văn bản bằng giám khảo LLM, không cần nhãn chuẩn (tách thành độ chính xác và độ phủ) [[2026-12-03_radar_AutoRankCS_Automatic_Ranking_o|nguồn]]
-- Kiểm tra lại lo ngại 'thiên lệch nhìn trước' khi đánh giá AI trên thông tin trước mốc kiến thức, với các mô hình theo cách mở rộng quy mô hiện nay [[2026-12-03_radar_Scaling_Past_Memorization|nguồn]]
+- Kiểm tra lại lo ngại 'thiên lệch nhìn trước' khi [[Radar — Khóa Học Đánh Giá Hệ Thống AI Do Google và Kaggle Tổ Chức|đánh giá AI]] trên thông tin trước mốc kiến thức, với các mô hình theo cách mở rộng quy mô hiện nay [[2026-12-03_radar_Scaling_Past_Memorization|nguồn]]
 - Nghiên cứu có kiểm soát trên 5 benchmark phát hiện vật thể ảnh hồng ngoại nhiệt (hỗ trợ lái, giám sát ven đường): chênh lệch giữa phương pháp có vượt dao động giữa các lần huấn luyện không, và vật nào còn bị bỏ sót [[2026-12-03_radar_What_Limits_Thermal_Infrared_O|nguồn]]
 
 ## Nguồn (17)

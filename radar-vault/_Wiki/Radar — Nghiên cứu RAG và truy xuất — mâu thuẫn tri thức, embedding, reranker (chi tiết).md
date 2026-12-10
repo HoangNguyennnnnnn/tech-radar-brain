@@ -33,7 +33,7 @@ updated: '2026-12-09'
 - 'Hỏi mà vẫn sót': độ bao phủ quyết định khi hỏi dữ liệu có cấu trúc bằng ngôn ngữ tự nhiên — nhận ra câu hỏi có nhiều cách hiểu tính toán. [[2026-11-21_radar_Asking_but_Missing_Decision_Co|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
-6 bài arXiv (3/12) về mô hình truy xuất, RAG trên web và đồ thị tri thức, nén ngữ cảnh.
+6 bài arXiv (3/12) về mô hình truy xuất, RAG trên web và đồ thị tri thức, [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|nén ngữ cảnh]].
 
 - Nemotron 3.5 Embed và Rerank (NVIDIA): họ mô hình truy xuất mở cỡ 8B và 1B cho văn bản [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] và ảnh tài liệu, tái dùng được chỉ mục văn bản cũ [[2026-12-03_radar_Nemotron_35_Embed_and_Rerank_O|nguồn]]
 - So sánh các pipeline RAG điền bảng từ web, nơi giá trị rải trên nhiều trang khác định dạng, độ mới và độ tin cậy, và gắn nguồn cho từng ô [[2026-12-03_radar_Web-to-Table_A_Comparison_of_R|nguồn]]

@@ -79,6 +79,18 @@ Register Now
 
 Most Popular 
 
+Nvidia has reduced CEO Jensen Huang’s salary to $1 
+
+Russell Brandom 
+
+Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work 
+
+Lucas Ropek 
+
+Microsoft calls for AI laws, warning that agents are slipping out of human control 
+
+Julie Bort 
+
 The Commodore Callback is the coolest and most functional flip phone 
 
 Amanda Silberling 
@@ -87,22 +99,10 @@ Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intenti
 
 Sarah Perez 
 
-Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up 
-
-Tim Fernholz 
-
 Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation 
 
 Jagmeet Singh 
 
 US banks are sharing Social Security numbers with advertising giants Reddit and X 
 
-Zack Whittaker 
-
-Cognition reaches $78B valuation just 3 months after hitting $48B 
-
-Julie Bort 
-
-Someone made a website to help you find your Spotify Wrapped Audio Twin 
-
-Sarah Perez
+Zack Whittaker

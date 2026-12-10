@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["MCP", "Google Workspace", "WebKit", "DMA", "Signal"]
-updated: 2026-12-03
-status: draft
+aliases:
+- MCP
+- Google Workspace
+- WebKit
+- DMA
+- Signal
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Chính sách nền tảng với AI agent và quyền lựa chọn — Google, Apple, Signal
@@ -19,9 +28,9 @@ source_count: 3
 
 ## Điểm chính
 
-- Google đưa 8 MCP server Workspace vào GA kèm điều khoản bắt agent đi qua chúng từ 1/2/2027; server Gmail chỉ tìm, đọc, tạo nháp, sắp xếp [[2026-11-27_radar_Google_Will_Make_AI_Agents_Use|nguồn]].
+- Google đưa 8 MCP server [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp|Workspace]] vào GA kèm điều khoản bắt agent đi qua chúng từ 1/2/2027; server Gmail chỉ tìm, đọc, tạo nháp, sắp xếp [[2026-11-27_radar_Google_Will_Make_AI_Agents_Use|nguồn]].
 - Mozilla giải thích vì sao iOS chưa có trình duyệt ngoài WebKit dù lượng dùng Firefox trên iOS đã gấp đôi [[2026-11-22_radar_Why_there_are_still_no_non-Web|nguồn]].
-- Signal chặn AI agent của hệ điều hành di động thu thập dữ liệu Signal; trước đó từng làm vậy với Windows [[2026-11-21_radar_Restricting_AI_agents_in_mobil|nguồn]].
+- Signal chặn AI agent của hệ điều hành di động thu thập dữ liệu Signal; trước đó từng làm vậy với [[Radar — Hệ điều hành & Tương tác người dùng|Windows]] [[2026-11-21_radar_Restricting_AI_agents_in_mobil|nguồn]].
 
 ## Chi tiết
 

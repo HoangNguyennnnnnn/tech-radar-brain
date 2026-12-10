@@ -21,7 +21,7 @@ Mười tin từ 29/11 đến 05/12 kể một chuỗi liền mạch: một lab 
 ### Kết quả mật mã lưới của Anthropic (17/11 – 01/12)
 
 - Andrew Curran: Anthropic đạt đột phá lớn về phân tích mã lý thuyết, trình bày 17/11 tại Lattice Frontier Workshop kín ở MIT CSAIL, có chuyên gia chuẩn hậu lượng tử của NIST tham dự. [[2026-11-30_radar_Anthropic_has_made_a_major_bre|nguồn]]
-- Đánh giá ban đầu của các nhà mật mã được Anthropic chia sẻ kết quả từ 16/11: hoan nghênh nghiên cứu mật mã của lab AI có công bố trách nhiệm, đánh giá tác động lên mật mã lưới (họ PQC chủ đạo). [[2026-12-01_radar_Initial_Assessment_of_Anthropi|nguồn]]
+- Đánh giá ban đầu của các nhà mật mã được Anthropic chia sẻ kết quả từ 16/11: hoan nghênh nghiên cứu mật mã của lab AI có công bố trách nhiệm, đánh giá tác động lên [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic|mật mã lưới]] (họ PQC chủ đạo). [[2026-12-01_radar_Initial_Assessment_of_Anthropi|nguồn]]
 - Bài 'Post-quantum cryptography is still safe': ngày 30/11 Anthropic công bố 4 bài toán học về mật mã lưới kèm chứng minh Lean; bài chính đưa chiến lược mới cho bài toán lưới nền của ML-DSA/ML-KEM nhưng thuần lý thuyết, không ảnh hưởng hệ đang triển khai. [[2026-12-01_radar_Post-quantum_cryptography_is_s|nguồn]]
 
 ### NSA hối thúc chuyển đổi (02/12 – 03/12)

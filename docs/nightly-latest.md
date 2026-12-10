@@ -1,4 +1,4 @@
-# Nightly Dreaming — 2026-12-09
+# Nightly Dreaming — 2026-12-10
 
 ```
 🌙 Nightly Dreaming — báo cáo trầm tư (0 LLM)
@@ -116,7 +116,7 @@ từ)
 Error Book: 0 lỗi mở / 0 tổng (+0 mới) · 0 luật đang inject.
 # Error Book — sổ lỗi tự-tiến-hoá (LLM-Wiki SOTA)
 
-> `sb wiki errorbook` · 2026-12-09 · 0 lỗi mở / 0 tổng · 0 LLM.
+> `sb wiki errorbook` · 2026-12-10 · 0 lỗi mở / 0 tổng · 0 LLM.
 
 ## Lỗi mở theo loại (taxonomy 7 loại)
 | Loại | Số | Ví dụ |
@@ -148,7 +148,7 @@ tính kèm theo điều kiện đo lường hoặc cơ chế vận hành chi ti�
 File lạ ở _Wiki/: 0 · thiếu source_count: 0 · aliases gộp thêm: 2 · thân cần 
 dọn: 0 · stub radar đồng bộ: 0 · danh mục khái niệm: ổn · thiếu summary: 0 (bỏ 0
 trang nhạy cảm) · chưa rà alias: 0
+  Orca (ADE) ← aliases Orca ADE, stablyai/orca
   Orca (LLM Serving Engine) ← aliases Orca Serving Engine, Orca LLM Serving 
-Engine
-  Orca (ADE) ← aliases Orca ADE, stablyai/orca, Orca
+Engine, Orca
 ✓ Sửa 2 trang · gỡ 0 file lạ · reindex.

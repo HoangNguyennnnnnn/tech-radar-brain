@@ -23,7 +23,7 @@ Lĩnh vực AI tiếp tục chứng kiến những tiến bộ đáng kể trong
 - `Mimi` (15) là công cụ dịch phụ đề trực tiếp từ âm thanh máy tính hoặc micrô, hỗ trợ macOS, Windows, Linux. Nó có thể sử dụng các dịch vụ đám mây như AliCloud, Google Gemini, hoặc các dịch vụ cục bộ của Apple (Apple Speech/Translate) để nhận diện và dịch.
 
 **OCR và Xử lý Tài liệu:**
-- `Umi-OCR` (6) là phần mềm OCR mã nguồn mở, miễn phí, chạy offline cho Windows và Linux. Nó hỗ trợ chụp màn hình, nhập ảnh hàng loạt, nhận diện tài liệu [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]], loại bỏ [[Radar — Backdoor, watermark và truy nguồn nội dung do AI tạo|watermark]]/header/footer và mã QR, với các engine như Rapid-OCR và Paddle-OCR.
+- `Umi-OCR` (6) là phần mềm OCR mã nguồn mở, miễn phí, chạy offline cho [[Radar — Hệ điều hành & Tương tác người dùng|Windows]] và Linux. Nó hỗ trợ chụp màn hình, nhập ảnh hàng loạt, nhận diện tài liệu [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]], loại bỏ [[Radar — Backdoor, watermark và truy nguồn nội dung do AI tạo|watermark]]/header/footer và mã QR, với các engine như Rapid-OCR và Paddle-OCR.
 - `olmocr` (29) của AllenAI là bộ công cụ chuyển đổi [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] và các định dạng tài liệu dựa trên hình ảnh thành văn bản [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] sạch, dễ đọc cho việc huấn luyện LLM. Nó hỗ trợ công thức, bảng, chữ viết tay, loại bỏ header/footer và duy trì thứ tự đọc tự nhiên, với chi phí hiệu quả (<$200/triệu trang).
 
 **AI Sáng tạo và 3D:**

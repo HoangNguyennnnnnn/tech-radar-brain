@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-09
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-12-10'
 status: draft
 source_count: 4
 ---
@@ -28,3 +32,6 @@ Trên các cộng đồng công nghệ như Hacker News, một xu hướng thả
 - [[2026-12-08_radar_Ask_HN_Is_AI_Skill_Irrelevant|Ask HN: Is AI "Skill" Irrelevant?]] · [link](https://news.ycombinator.com/item?id=50796504) · 📅 Mon, 07 Dec 2026 15:39:06 +0000
 - [[2026-12-08_radar_Ask_HN_Is_learning_a_waste_of_|Ask HN: Is learning a waste of time?]] · [link](https://news.ycombinator.com/item?id=50797973) · 📅 Mon, 07 Dec 2026 17:37:36 +0000
 - [[2026-12-08_radar_So_all_software_is_free_as_in_|So all software is free as in money now?]] · [link](https://matduggan.com/so-all-software-is-free-as-in-money-now/) · 📅 Mon, 07 Dec 2026 08:43:46 +0000
+
+## Liên quan
+- [[Radar — Phương pháp Viết Kỹ thuật trong Thời đại AI]]

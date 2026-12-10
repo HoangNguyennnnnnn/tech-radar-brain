@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Các lỗ hổng bảo mật nghiêm trọng
 - các cuộc tấn công mạng sử dụng AI
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-07-16'
+updated: '2026-12-10'
 ---
 
 # Các lỗ hổng bảo mật nghiêm trọng và các cuộc tấn công mạng sử dụng AI
@@ -47,6 +47,7 @@ updated: '2026-07-16'
 - [[2026-07-14_radar_Baddies_caught_exploiting_exte|Baddies caught exploiting extensions bugs with perfect 10 scores on vulnerable Joomla websites]] · [link](https://www.theregister.com/security/2026/07/14/baddies-caught-exploiting-extensions-bugs-with-perfect-10-scores-on-vulnerable-joomla-websites/5271001) · 📅 Tue, 14 Jul 2026 13:06:00 +0200
 
 ## Liên quan
+- [[Radar — Chuỗi Tấn công Mạng do AI Hỗ trợ vào Hạ tầng Công và Doanh nghiệp]]
 - [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu (chi tiết)]]
 - [[Radar — Tin tức sự kiện & Thiết kế]]
 - [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ (chi tiết)]]

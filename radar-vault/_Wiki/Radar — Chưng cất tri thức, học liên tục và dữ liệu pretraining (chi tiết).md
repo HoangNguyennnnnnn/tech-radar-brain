@@ -32,8 +32,8 @@ updated: 2026-12-04
 5 bài arXiv (3/12) về chưng cất, [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|quên]] và học liên tục.
 
 - [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|Chưng cất mạch suy luận]] bên trong của mô hình thầy sang mô hình trò, thay vì chỉ khớp phân phối đầu ra [[2026-12-03_radar_Distilling_Model-Inherent_Reas|nguồn]]
-- ECR-LoRA: [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|học tăng dần]] lớp không cần lưu dữ liệu cũ cho ViT, dùng một LoRA lõi tiến hoá và các LoRA bổ sung [[2026-12-03_radar_ECR-LoRA_Evolving_Core_LoRA_an|nguồn]]
-- Thuộc tính nào của bản cập nhật quyết định mức quên khi [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]] LoRA: kiểm tra lại khẳng định 'KL là chỉ báo nhất quán' bằng cách đổi optimizer, giữ nguyên nhiệm vụ, mô hình, adapter [[2026-12-03_radar_What_Predicts_Forgetting_in_Lo|nguồn]]
+- ECR-LoRA: [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|học tăng dần]] lớp không cần lưu dữ liệu cũ cho ViT, dùng một LoRA lõi [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|tiến hoá]] và các LoRA bổ sung [[2026-12-03_radar_ECR-LoRA_Evolving_Core_LoRA_an|nguồn]]
+- Thuộc tính nào của bản cập nhật quyết định mức [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|quên]] khi [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]] LoRA: kiểm tra lại khẳng định 'KL là chỉ báo nhất quán' bằng cách đổi optimizer, giữ nguyên nhiệm vụ, mô hình, adapter [[2026-12-03_radar_What_Predicts_Forgetting_in_Lo|nguồn]]
 - MoE cho học liên tục đa phương thức: khi số nhiệm vụ tăng, phần tham số chung thành nút cổ chai gây quên; đề xuất trộn chuyên gia theo độ tự tin [[2026-12-03_radar_Mixing_Expertise_with_Confiden|nguồn]]
 - Nên đưa nhãn khan hiếm vào hàm mất mát tương phản hay đợi sau tiền huấn luyện không nhãn: so sánh công bằng khi cùng tính toán và đánh giá sát thực tế [[2026-12-03_radar_Where_Do_Scarce_Labels_Belong_|nguồn]]
 

@@ -22,10 +22,10 @@ updated: '2026-12-09'
 
 ## Điểm chính
 
-- AMD mua lại công ty phần mềm mô phỏng robot [[Radar — AMD thâu tóm nhà phát triển phần mềm mô phỏng Robotec.ai|Robotec.ai]] để cạnh tranh với nền tảng mô phỏng của NVIDIA.
+- AMD mua lại công ty phần mềm mô phỏng robot [[Radar — AMD thâu tóm nhà phát triển phần mềm mô phỏng Robotec.ai|Robotec.ai]] để cạnh tranh với nền tảng mô phỏng của [[NVIDIA]].
 - Startup robot di động Burro gọi vốn 30 triệu USD vòng Series C, mở rộng từ nông nghiệp sang mảng di chuyển công nghiệp.
 - Multiply Labs ứng dụng robot hai tay có bánh xe để sản xuất liệu pháp tế bào cá nhân hóa, hướng tới giảm chi phí điều trị xuống 50.000 USD.
-- [[Radar — Motional triển khai dịch vụ Robotaxi tự lái hoàn toàn trên ứng dụng Uber tại|Motional]] ra mắt dịch vụ xe taxi tự lái hoàn toàn (robotaxi) không người lái trên ứng dụng Uber tại Las Vegas sử dụng xe điện IONIQ 5.
+- [[Radar — Motional triển khai dịch vụ Robotaxi tự lái hoàn toàn trên ứng dụng Uber tại|Motional]] ra mắt dịch vụ xe taxi tự lái hoàn toàn ([[Radar — Motional triển khai dịch vụ Robotaxi tự lái hoàn toàn trên ứng dụng Uber tại|robotaxi]]) không người lái trên ứng dụng Uber tại Las Vegas sử dụng xe điện IONIQ 5.
 - Kawasaki thử nghiệm thực tế chó robot Home LEO tích hợp AI hội thoại và tự động ghi chép hồ sơ tại viện dưỡng lão ở Nhật Bản.
 
 ## Chi tiết

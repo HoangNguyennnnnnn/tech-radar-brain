@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - riêng tư
 - unlearning
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-10'
 ---
 
 # Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá
@@ -47,3 +47,6 @@ updated: 2026-12-04
 - [[2026-11-21_radar_PriTabICL_Differentially_Priva|PriTabICL: Differentially Private Tabular In-Context Learning with Task-Aligned Cluster-Wise Synthesis]] · [link](https://arxiv.org/abs/2611.25073) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_MosaicLeaks_Privacy_Risks_in_Q|MosaicLeaks: Privacy Risks in Querying-in-the-Open for Deep Research Agents]] · [link](https://arxiv.org/abs/2605.30727) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-12-01_radar_Homomorphic_encrypted_Llama_31|Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second]] · [link](https://bel.belfortlabs.com/) · 📅 Mon, 30 Nov 2026 22:27:19 +0000
+
+## Liên quan
+- [[Radar — Rủi ro rò rỉ dữ liệu trong Machine Unlearning]]

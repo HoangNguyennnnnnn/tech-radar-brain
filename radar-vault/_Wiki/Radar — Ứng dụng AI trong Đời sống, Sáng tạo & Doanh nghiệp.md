@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Ứng dụng AI trong Đời sống
 source_count: 8
@@ -8,8 +9,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-07-01'
+updated: '2026-12-10'
 ---
 
 # Ứng dụng AI trong Đời sống, Sáng tạo & Doanh nghiệp
@@ -39,6 +39,7 @@ updated: '2026-07-01'
 - [[2026-07-01_radar_Where_theres_a_will_AI_still_h|Where there's a will, AI still has work to do]] · [link](https://www.theregister.com/ai-and-ml/2026/06/30/where-theres-a-will-ai-still-has-work-to-do/5264033) · 📅 Tue, 30 Jun 2026 13:30:00 +0200
 
 ## Liên quan
+- [[Radar — Tổng hợp diễn biến thị trường AI thế giới]]
 - [[Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati (chi tiết)]]
 - [[Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống (chi tiết)]]
 - [[Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống]]

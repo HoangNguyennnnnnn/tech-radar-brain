@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 4
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-07-12'
+updated: '2026-12-10'
 ---
 
 # Meta: AI Chip, Mô hình và Tranh cãi dữ liệu — Chi tiết
@@ -25,4 +25,5 @@ Meta đang đẩy mạnh tự chủ hạ tầng với dòng chip MTIA (hợp tá
 - [[2026-07-10_radar_Muse_Spark_11|Muse Spark 1.1]] · [link](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/) · 📅 Thu, 09 Jul 2026 14:10:22 +0000
 
 ## Liên quan
+- [[Radar — Thương mại tự chủ và tích hợp agent cá nhân]]
 - [[Radar — Kiểm soát Pháp lý & Phản ứng của Dư luận đối với Meta]]

@@ -37,7 +37,7 @@ updated: 2026-12-03
 - Giao thức MCP (Model Context Protocol) và các [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]] mở rộng năng lực thao tác của [[AI Agent]] lên thiết bị thực và phần mềm đồ họa.
 - Phone Harness cho phép agent theo dõi màn hình, chạm và gõ phím trên iPhone và Android thực.
 - MCP for Blender hỗ trợ điều khiển tạo hình và thao tác cảnh 3D trong Blender thông qua văn bản.
-- Windows-MCP đóng vai trò máy chủ MCP kết nối LLM trực tiếp với các yếu tố UI và ứng dụng trên Windows.
+- Windows-MCP đóng vai trò máy chủ MCP kết nối LLM trực tiếp với các yếu tố UI và ứng dụng trên [[Radar — Hệ điều hành & Tương tác người dùng|Windows]].
 
 ## Chi tiết
 

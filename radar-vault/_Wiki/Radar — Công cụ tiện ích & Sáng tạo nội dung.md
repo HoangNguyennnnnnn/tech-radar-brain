@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - ScanRuler
 - CalibRaw
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-11-24'
 ---
 
@@ -24,7 +24,7 @@ updated: '2026-11-24'
 ## Điểm chính
 
 - Các công cụ thay thế mã nguồn mở cho phần mềm trả phí (CapCut -> Concat, Screen Studio -> OpenScreen) đang phát triển mạnh với tiêu chí "local-first" (dữ liệu nằm trên máy).
-- Các tiện ích hệ thống ([[Radar — Trình duyệt và Tiện ích Hệ thống Desktop dành cho macOS - Windows|Vorssaint]], [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng|BleachBit]]) tập trung vào việc tối ưu hóa trải nghiệm người dùng Mac/Windows mà không cần đăng ký tài khoản hay telemetry.
+- Các tiện ích hệ thống ([[Radar — Trình duyệt và Tiện ích Hệ thống Desktop dành cho macOS - Windows|Vorssaint]], [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng|BleachBit]]) tập trung vào việc tối ưu hóa trải nghiệm người dùng Mac/[[Radar — Hệ điều hành & Tương tác người dùng|Windows]] mà không cần đăng ký tài khoản hay telemetry.
 - Công cụ chuyên biệt cho sáng tạo ([[Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở|ScanRuler]] cho 3D, CalibRaw cho ảnh RAW, [[Radar — Hạ tầng Mã nguồn mở, Công cụ Web, Mạng và Xác thực|Motion]] cho animation) tích hợp sâu khả năng tăng tốc GPU.
 
 ## Chi tiết

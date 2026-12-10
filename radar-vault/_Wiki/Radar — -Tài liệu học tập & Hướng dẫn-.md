@@ -21,7 +21,7 @@ updated: '2026-08-23'
 ## Điểm chính
 
 - Các kho lưu trữ (repository) tổng hợp lộ trình [[Radar — Học tập, lưu trữ web và cộng đồng trên Show HN|học tập]] từ cơ bản đến chuyên sâu.
-- Tập trung vào kỹ năng thực chiến: thiết kế hệ thống ([[Radar — Tài liệu đào tạo và Lộ trình học tập cho Kỹ sư phần mềm|System Design]]), [[Radar — Hệ sinh thái Công cụ và Hạ tầng Mã nguồn Mở cho DevOps và Kubernetes|DevOps]] trên AWS và phát triển AI Agent.
+- Tập trung vào kỹ năng thực chiến: thiết kế hệ thống ([[Radar — Tài liệu đào tạo và Lộ trình học tập cho Kỹ sư phần mềm|System Design]]), [[Radar — Hệ sinh thái Công cụ và Hạ tầng Mã nguồn Mở cho DevOps và Kubernetes|DevOps]] trên [[Radar — Tăng trưởng và Dự báo Thị trường Bán dẫn AI|AWS]] và phát triển AI Agent.
 
 ## Chi tiết
 

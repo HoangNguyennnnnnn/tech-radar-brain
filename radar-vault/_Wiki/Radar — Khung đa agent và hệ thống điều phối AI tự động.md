@@ -29,8 +29,8 @@ updated: 2026-12-03
 
 - Các framework điều phối đa agent phát triển mạnh nhằm xử lý luồng công việc phức tạp theo dạng nhóm phân cấp hoặc nối tiếp.
 - PaperOrchestra do Google Cloud AI Research phát triển giúp tự động viết bài báo khoa học AI hoàn chỉnh từ tài liệu thô thành bản LaTeX.
-- CLI Agent Orchestrator (AWS Labs) và HarnessRouter cung cấp hạ tầng giao diện thống nhất kết nối hàng chục [[Radar — Phát triển Mô hình AI nguồn mở & Công cụ Agent|công cụ agent]] CLI như Claude Code, Codex, Hermes.
-- Giải pháp desktop như [[Radar — Môi trường đa Agent và Đồng nghiệp AI trên Desktop|Orkas]], OpenBot và [[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống|Kiro Crew]] hỗ trợ duy trì môi trường làm việc dai dẳng (persistent workspace), tự phân công nhiệm vụ và tương tác đa agent.
+- CLI Agent Orchestrator ([[Radar — Tăng trưởng và Dự báo Thị trường Bán dẫn AI|AWS]] Labs) và HarnessRouter cung cấp hạ tầng giao diện thống nhất kết nối hàng chục [[Radar — Phát triển Mô hình AI nguồn mở & Công cụ Agent|công cụ agent]] CLI như Claude Code, Codex, Hermes.
+- Giải pháp desktop như [[Radar — Môi trường đa Agent và Đồng nghiệp AI trên Desktop|Orkas]], OpenBot và [[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống|Kiro Crew]] hỗ trợ duy trì môi trường làm việc dai dẳng (persistent [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp|workspace]]), tự phân công nhiệm vụ và tương tác đa agent.
 - Các tiện ích mở rộng như [[Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent|pi-subagents]] cho phép agent chính phân chia nhiệm vụ cho các agent con thực hiện [[Radar — Công cụ Cơ sở dữ liệu & Quản lý Hạ tầng|bất đồng bộ]].
 - Framework tự động viết bài báo khoa học AI hoàn chỉnh từ tài liệu thô (PaperOrchestra từ [[Radar — Nền tảng Huấn luyện AI & Tự động hoá Viết Báo cáo Khoa học|Google Cloud AI Research]]).
 - Agent đơn giản hóa cực hạn (100 dòng mã Python) nhưng đạt hiệu suất >74% trên SWE-bench Verified (mini-swe-agent).

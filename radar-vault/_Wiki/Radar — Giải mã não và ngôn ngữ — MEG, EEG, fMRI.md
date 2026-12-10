@@ -1,8 +1,19 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["giải mã não", "MEG", "EEG", "fMRI", "brain-to-text", "ảnh thần kinh", "mất ngôn ngữ"]
-updated: 2026-12-04
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- giải mã não
+- MEG
+- EEG
+- fMRI
+- brain-to-text
+- ảnh thần kinh
+- mất ngôn ngữ
+updated: '2026-12-10'
 status: draft
 source_count: 6
 ---
@@ -30,3 +41,6 @@ source_count: 6
 - [[2026-11-28_radar_Technical_Report_MEG2text_Beyo|Technical Report MEG2text: Beyond Alignment in Non-Invasive Brain-to-Text]] · [link](https://arxiv.org/abs/2611.34686) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Contextual_language_representa|Contextual language representations link narrative processing to language and literacy in children]] · [link](https://arxiv.org/abs/2611.33871) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_GALA_Gallery-Level_Alignment_f|GALA: Gallery-Level Alignment for Real-Life Vision Decoding from EEG]] · [link](https://arxiv.org/abs/2611.24206) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Giao diện não - máy tính và mô hình sinh học]]

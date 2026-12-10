@@ -27,7 +27,7 @@ updated: '2026-07-20'
 - Một kỹ sư SRE tự chế hệ thống tính điểm bowling bằng các vi điều khiển ESP32 với chi phí chỉ 1.600 USD, thay thế hệ thống thương mại trị giá 120.000 USD.
 - Dự án Jamcorder bán thành công 2.500 thiết bị ghi âm MIDI tự động cầm tay, chứng minh quy trình sản xuất phần cứng không quá phức tạp đối với kỹ sư phần mềm.
 - Phim tài liệu "The Java Story" tiết lộ ngôn ngữ Java từng suýt bị Sun Microsystems khai tử vào năm 1994 trước khi được cứu sống nhờ một bản sửa lỗi khẩn cấp trong 3 ngày.
-- Màn hình LG bị phát hiện tự động cài đặt phần mềm quảng cáo [[Radar — Phát triển Phần mềm, Toán học và Công nghệ Truyền thống|McAfee]] thông qua Windows Update mà không cần sự đồng ý của người dùng.
+- Màn hình LG bị phát hiện tự động cài đặt phần mềm quảng cáo [[Radar — Phát triển Phần mềm, Toán học và Công nghệ Truyền thống|McAfee]] thông qua [[Radar — Hệ điều hành & Tương tác người dùng|Windows]] Update mà không cần sự đồng ý của người dùng.
 - Dự án NextBSD được hồi sinh nhằm mục đích đưa các thành phần mã nguồn mở Darwin của Apple lên hệ điều hành FreeBSD.
 - Các giải pháp bảo mật mới như [[Radar — An toàn AI, Vượt rào và Khả năng Giải thích|T5-CSBoost]] (chống giả mạo văn bản AI) và [[Radar — Phát triển Phần mềm, Toán học và Công nghệ Truyền thống|Random Logit Scaling]] (chống tấn công hộp đen vào mạng nơ-ron) được đề xuất.
 

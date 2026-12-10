@@ -32,7 +32,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ đã được
     *   **System Prompts Leaks (55)**: Cung cấp các prompt hệ thống bị rò rỉ từ các mô hình AI lớn.
 *   **Công cụ hỗ trợ lập trình & Đánh giá mã nguồn**:
     *   **Atlas (10)**: Cung cấp hệ thống kiểm soát phiên bản cho các agent lập trình, theo dõi thay đổi và truy vấn chúng.
-    *   **OpenCodeReview (40)**: Công cụ đánh giá mã nguồn AI, có khả năng tạo bình luận chi tiết ở cấp độ dòng mã, được phát triển dựa trên kinh nghiệm của Alibaba.
+    *   **OpenCodeReview (40)**: Công cụ đánh giá mã nguồn AI, có khả năng tạo bình luận chi tiết ở cấp độ dòng mã, được phát triển dựa trên kinh nghiệm của [[Radar — Công nghệ tạo video ngắn bằng trí tuệ nhân tạo|Alibaba]].
 *   **Bảo mật & Kiểm thử**:
     *   **[[Radar — Bảo mật AI & Kiểm thử Xâm nhập Tự động (AI Security, Red-Teaming & Pentesting)|PentAGI]] (48)**: Hệ thống [[AI Agent]] tự động cho các tác vụ kiểm thử thâm nhập (penetration testing).
 *   **Phân tích & Tối ưu hóa AI**:

@@ -26,7 +26,7 @@ updated: '2026-09-27'
 - Neomacs là dự án tái cấu trúc hoàn toàn Emacs bằng Rust, tận dụng sức mạnh GPU để tăng hiệu năng hiển thị lên gấp 10 lần.
 - Rift giới thiệu trình quản lý cửa sổ dạng xếp gạch (tiling window manager) hiệu năng cao cho macOS mà không yêu cầu tắt SIP.
 - DM Note ra mắt phiên bản key viewer tùy biến cao cho game thủ DJMAX RESPECT V hỗ trợ hiển thị thời gian thực trên OBS.
-- cs2-dumper sử dụng memflow để kết xuất (dump) offset bộ nhớ của [[Radar — Plugin Nâng cấp Trí tuệ Nhân tạo cho Bot Game|Counter-Strike 2]] trên cả Windows và Linux.
+- cs2-dumper sử dụng memflow để kết xuất (dump) offset bộ nhớ của [[Radar — Plugin Nâng cấp Trí tuệ Nhân tạo cho Bot Game|Counter-Strike 2]] trên cả [[Radar — Hệ điều hành & Tương tác người dùng|Windows]] và Linux.
 
 ## Chi tiết
 

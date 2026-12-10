@@ -33,7 +33,7 @@ updated: 2026-12-04
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) về dự đoán sớm [[Radar — Dữ liệu lâm sàng và AI điều trị — xạ trị, insulin, hồ sơ bệnh án|nhiễm khuẩn huyết]] ở nơi thiếu thiết bị.
 
-- [[Radar — Dữ liệu lâm sàng và AI điều trị — xạ trị, insulin, hồ sơ bệnh án|SEER]] đoán nhiễm khuẩn huyết trong 30 phút đầu tới cấp cứu chỉ từ sinh hiệu và lý do vào viện (MIMIC-IV-ED, 412.258 lượt): AUROC 0,909 trên tập kiểm tra mù, thử thêm trên MC-MED và eICU [[2026-12-03_radar_Predicting_Sepsis_in_Low-Resou|nguồn]]
+- [[Radar — Dữ liệu lâm sàng và AI điều trị — xạ trị, insulin, hồ sơ bệnh án|SEER]] đoán [[Radar — Dữ liệu lâm sàng và AI điều trị — xạ trị, insulin, hồ sơ bệnh án|nhiễm khuẩn huyết]] trong 30 phút đầu tới cấp cứu chỉ từ sinh hiệu và lý do vào viện (MIMIC-IV-ED, 412.258 lượt): AUROC 0,909 trên tập kiểm tra mù, thử thêm trên MC-MED và eICU [[2026-12-03_radar_Predicting_Sepsis_in_Low-Resou|nguồn]]
 
 ## Nguồn (12)
 - [[2026-12-03_radar_Predicting_Sepsis_in_Low-Resou|Predicting Sepsis in Low-Resource Environments: A Deployable, Light Mixture of Experts Model]] · [link](https://arxiv.org/abs/2612.02472) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

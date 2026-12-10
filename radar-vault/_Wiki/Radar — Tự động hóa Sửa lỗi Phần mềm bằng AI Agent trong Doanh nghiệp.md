@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-updated: 2026-12-09
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+updated: '2026-12-10'
 status: draft
 source_count: 2
 ---
@@ -23,3 +27,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-12-09_radar_CentralSquare_uses_AWS_AI_tool|CentralSquare uses AWS AI tools to cut defect ramp-up from hours to minutes]] · [link](https://digestai.news/story/centralsquare-uses-aws-ai-tools-to-cut-defect-ramp-up-from-hours-to-mi?utm_source=rss) · 📅 Tue, 08 Dec 2026 19:52:51 GMT
 - [[2026-12-09_radar_Google_builds_BugFixAgent_to_a|Google builds BugFixAgent to auto-patch code with bi-directional tests]] · [link](https://digestai.news/story/google-builds-bugfixagent-to-auto-patch-code-with-bi-directional-tests?utm_source=rss) · 📅 Tue, 08 Dec 2026 17:00:00 GMT
+
+## Liên quan
+- [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]

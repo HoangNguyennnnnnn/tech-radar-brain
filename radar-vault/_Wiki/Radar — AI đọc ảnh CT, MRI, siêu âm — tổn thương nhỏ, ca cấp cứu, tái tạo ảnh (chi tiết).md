@@ -31,7 +31,7 @@ updated: 2026-12-04
 - CAG-VLM: [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]] mô hình lớn để nhận diện ảnh chụp mạch vành, hướng tới hệ hỗ trợ chẩn đoán bệnh động mạch vành thế hệ mới. [[2026-11-21_radar_CAG-VLM_Fine-Tuning_of_a_Large|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
-4 bài arXiv (3/12) về AI cho ảnh MRI và X-quang.
+4 bài arXiv (3/12) về AI cho ảnh [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI]] và X-quang.
 
 - Mô hình thế giới dựa trên vật lý cho mô não: dựng ảnh, suy ngược và can thiệp vào vi cấu trúc trong ảnh MRI [[2026-12-03_radar_A_Physics-Grounded_World_Model|nguồn]]
 - Tăng tốc ước lượng độ bất định cho mạng nơ-ron số phức trong chụp MR fingerprinting (dùng cho ung thư, xạ trị) bằng cách khai thác tính thưa [[2026-12-03_radar_Accelerating_Complex-valued_Un|nguồn]]

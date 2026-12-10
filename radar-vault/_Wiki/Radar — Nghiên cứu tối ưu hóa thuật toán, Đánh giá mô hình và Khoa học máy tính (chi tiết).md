@@ -30,7 +30,7 @@ updated: 2026-07-17
   - *Closed-Loop Knowledge Dynamics*: Khung vận hành nghiên cứu lý do tại sao các hệ thống tri thức vòng lặp kín bị bão hòa và cách thức can thiệp cấu trúc để thoát khỏi các điểm thu hút (attractors).
   - *Đánh giá độ giải thích được (XAI)*: Đề xuất khung đánh giá toàn diện các phương pháp XAI (như LIME, SHAP) dựa trên ba khía cạnh: độ trung thực (fidelity), độ đơn giản (simplicity) và độ ổn định (stability).
   - *CausalGraphX*: Khung mạng thần kinh đồ thị phản thực tế giúp các cơ quan quản lý đánh giá và giải thích rủi ro hệ thống trong mạng lưới tài chính toàn cầu.
-  - *Tranh cãi tại [[Radar — Khóa Học Đánh Giá Hệ Thống AI Do Google và Kaggle Tổ Chức|Kaggle]]*: Cộng đồng xôn xao thảo luận về các bằng chứng không nhất quán trong quy trình đánh giá và lựa chọn người chiến thắng tại cuộc thi "Kaggle Measuring AGI".
+  - *Tranh cãi tại [[Radar — Khóa Học Đánh Giá Hệ Thống AI Do Google và Kaggle Tổ Chức|Kaggle]]*: Cộng đồng xôn xao thảo luận về các bằng chứng không nhất quán trong quy trình đánh giá và lựa chọn người chiến thắng tại cuộc thi "[[Radar — Khóa Học Đánh Giá Hệ Thống AI Do Google và Kaggle Tổ Chức|Kaggle]] Measuring AGI".
 
 ## Nguồn (14)
 - [[2026-07-17_radar_Evidence_of_inconsistencies_in|Evidence of inconsistencies in evaluation process and selection of winners]] · [link](https://www.kaggle.com/competitions/kaggle-measuring-agi/discussion/724918#3498423) · 📅 Fri, 17 Jul 2026 11:30:00 +0000

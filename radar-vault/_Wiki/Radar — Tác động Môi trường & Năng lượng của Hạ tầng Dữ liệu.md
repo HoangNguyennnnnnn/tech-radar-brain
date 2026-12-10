@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Tác động Môi trường
 - Năng lượng của Hạ tầng Dữ liệu
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-07-13'
+updated: '2026-12-10'
 ---
 
 # Tác động Môi trường & Năng lượng của Hạ tầng Dữ liệu
@@ -33,6 +33,7 @@ updated: '2026-07-13'
 - [[2026-07-12_radar_AI-driven_datacenter_builds_dr|AI-driven datacenter builds drive Microsoft's emissions up a quarter in one year]] · [link](https://www.theregister.com/on-prem/2026/07/10/ai-driven-datacenter-builds-drive-microsofts-emissions-up-a-quarter-in-one-year/5269924) · 📅 Fri, 10 Jul 2026 16:01:00 +0200
 
 ## Liên quan
+- [[Radar — Hạ tầng và Áp lực Năng lượng của Trung tâm Dữ liệu AI]]
 - [[Radar — Chính sách công nghệ, Pháp lý & Dự án hạ tầng (chi tiết)]]
 - [[Radar — AI trong quản lý đô thị, môi trường, năng lượng và doanh nghiệp (chi tiết)]]
 - [[Radar — AI trong quản lý đô thị, môi trường, năng lượng và doanh nghiệp]]

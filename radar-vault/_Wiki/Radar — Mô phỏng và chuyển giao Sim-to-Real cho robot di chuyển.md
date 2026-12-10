@@ -12,7 +12,7 @@ aliases:
 - NeSC
 - HU2NUT
 - SE(3) Trajectory Optimization
-updated: '2026-12-09'
+updated: '2026-12-10'
 status: draft
 source_count: 5
 ---
@@ -40,5 +40,6 @@ source_count: 5
 - [[2026-12-09_radar_Unified_SE3_Whole-Body_Traject|Unified SE(3) Whole-Body Trajectory Optimization and Command-Adjustable Agile Motion Imitation for Wheeled-Quadruped Robots]] · [link](https://arxiv.org/abs/2612.11864) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Rô-bốt xã hội và tương tác vật lý]]
 - [[Radar — Xe tự hành và Mô phỏng Giao thông thông minh]]
 - [[Radar — Điều khiển chuyển động và lập kế hoạch cho Robot hình người]]

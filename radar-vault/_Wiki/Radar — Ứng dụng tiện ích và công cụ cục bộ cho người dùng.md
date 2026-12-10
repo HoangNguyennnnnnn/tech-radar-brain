@@ -28,7 +28,7 @@ updated: '2026-10-12'
 - Handy cung cấp giải pháp chuyển giọng nói thành văn bản (STT) ngoại tuyến hoàn toàn bằng Whisper.
 - Harper là công cụ kiểm tra ngữ pháp tiếng Anh ngoại tuyến, bảo mật, viết bằng Rust với tốc độ xử lý tính bằng mili-giây.
 - Windhawk hỗ trợ tùy biến sâu các chương trình Windows thông qua kỹ thuật global injection và hooking.
-- Clash-verge-rev cung cấp trình khách GUI hiện đại dựa trên Tauri cho Clash Meta (mihomo) trên Windows, [[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính|macOS]] và Linux.
+- Clash-verge-rev cung cấp trình khách GUI hiện đại dựa trên Tauri cho Clash Meta (mihomo) trên [[Radar — Hệ điều hành & Tương tác người dùng|Windows]], [[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính|macOS]] và Linux.
 
 ## Chi tiết
 

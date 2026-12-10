@@ -6,34 +6,44 @@ aliases:
 - Context Mode
 - Agent Reach
 - Awesome Claude Skills
-source_count: 15
+- GitHub Copilot CLI
+- CodexHost
+- Monid-ai
+- Don't Be Michael
+source_count: 22
 status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/xu-hướng
+- radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-10-21'
+updated: '2026-12-10'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code / Coding Agent
 
-> 📈 Xu hướng · 15 nguồn · 🗓 🆕 Mới 2026-08-23
+> 📄 Thông tin · 22 nguồn · 🗓 🔄 Cập nhật 2026-12-10
 
 ## Điểm chính
 
-- Sự bùng nổ của các công cụ hỗ trợ và tối ưu hóa cho Claude Code và các coding agent khác như Codex, Cursor.
-- Model Context Protocol (MCP) trở thành tiêu chuẩn kết nối LLM với các công cụ và nguồn dữ liệu bên ngoài.
-- Các giải pháp nén và tối ưu hóa ngữ cảnh (như Context Mode, RTK) giúp giảm tới 90-98% lượng token tiêu thụ từ các lệnh terminal.
-- Xuất hiện các khung tích hợp kỹ năng ([[Radar — Tùy chỉnh và Mở rộng Khả năng AI|skills]]) và tự động hóa trình duyệt (như [[Radar — Công cụ Thu thập Dữ liệu Web và Tìm kiếm tối ưu cho LLM-AI Agent|Browser Harness]], [[Radar — Trình duyệt và Công cụ Thu thập Dữ liệu tối ưu cho AI (Web Scraping & Browser|Agent Reach]]) giúp [[AI Agent]] tự vận hành trực tiếp trên web.
-- Các dự án mã nguồn mở cung cấp giải pháp chạy [[AI Agent]] hoàn toàn cục bộ (offline) như [[Radar — Nền tảng và Framework Phát triển AI Agent|Magnitude]].
+- GitHub ra mắt Copilot CLI đưa trợ lý lập trình agentic trực tiếp vào terminal, hỗ trợ giao thức MCP.
+- Codex (GPT-6.2 Sol) vượt qua Claude Code, Antigravity và Copilot trong thử nghiệm tái cấu trúc mã nguồn phức tạp trên dự án Sampler.
+- Xuất hiện các giao diện điều phối đa Agent (Multi-agent harnesses) như CodexHost, Don't Be Michael và hệ điều hành Olo Linux.
+- Monid-ai đóng vai trò cổng kết nối (OpenRouter) cho hơn 2.000 công cụ dành cho [[AI Agent]].
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent (chi tiết)|Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code / Coding Agent — chi tiết]]
 
-## Nguồn (15)
+## Nguồn (22)
+- [[2026-12-10_radar_monid-aimonid|monid-ai/monid]] · [link](https://github.com/monid-ai/monid)
+- [[2026-12-10_radar_githubcopilot-cli|github/copilot-cli]] · [link](https://github.com/github/copilot-cli)
+- [[2026-12-10_radar_agentvivekkumardontbemichael|agentvivekkumar/dontbemichael]] · [link](https://github.com/agentvivekkumar/dontbemichael)
+- [[2026-12-10_radar_BytePioneer-AIcodex-host|BytePioneer-AI/codex-host]] · [link](https://github.com/BytePioneer-AI/codex-host)
+- [[2026-12-10_radar_Show_HN_Minimail_A_Gmail_clien|Show HN: Minimail – A Gmail client for multiple accounts and AI agents]] · [link](https://github.com/riseandignite/minimail) · 📅 Tue, 08 Dec 2026 12:47:36 +0000
+- [[2026-12-10_radar_Olo_A_whole_desktop_for_Linux_|Olo – A whole desktop for Linux, in the spirit of BeOS]] · [link](https://olo-desktop.com/) · 📅 Wed, 09 Dec 2026 21:29:44 +0000
+- [[2026-12-10_radar_Codex_outperforms_Claude_Code_|Codex outperforms Claude Code on Sampler refactor]] · [link](https://digestai.news/story/codex-outperforms-claude-code-on-sampler-refactor?utm_source=rss) · 📅 Mon, 07 Dec 2026 00:30:00 GMT
 - [[2026-08-23_radar_nocobasenocobase|nocobase/nocobase]] · [link](https://github.com/nocobase/nocobase)
 - [[2026-08-23_radar_modelcontextprotocolservers|modelcontextprotocol/servers]] · [link](https://github.com/modelcontextprotocol/servers)
 - [[2026-08-23_radar_browser-usebrowser-harness|browser-use/browser-harness]] · [link](https://github.com/browser-use/browser-harness)
@@ -51,13 +61,6 @@ updated: '2026-10-21'
 - [[2026-08-21_radar_rtk-airtk|rtk-ai/rtk]] · [link](https://github.com/rtk-ai/rtk)
 
 ## Liên quan
-- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]
-- [[Radar — Công cụ hỗ trợ AI Coding & Agent Skills]]
-- [[Radar — Công cụ hỗ trợ AI Coding & Agent Skills]]
-- [[Radar — Không gian làm việc & Công cụ chạy Agent tại chỗ]]
-- [[Radar — AI Coding Agents & Công cụ hỗ trợ lập trình]]
-- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
-- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
-- [[Radar — Hệ sinh thái Agent lập trình & Công cụ CLI]]
-- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình (chi tiết)]]
-- [[Radar — Hệ sinh thái AI Coding Agent và Công cụ hỗ trợ lập trình]]
+- [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]
+- [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer]]
+- [[Radar — Công cụ Lập trình AI và Coding Agents]]

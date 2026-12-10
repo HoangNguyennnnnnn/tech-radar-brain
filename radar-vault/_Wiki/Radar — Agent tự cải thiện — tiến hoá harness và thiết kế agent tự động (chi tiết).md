@@ -26,7 +26,7 @@ updated: 2026-12-04
 **🔄 Bổ sung 2026-12-04:**
 2 bài arXiv (3/12) về mô hình và agent tự cải thiện.
 
-- CogArch: nhóm [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|mô hình nhỏ]] mô phỏng cách người giải bài; [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]] lặp trên đáp án đúng có thể giỏi bài này nhưng mất khả năng giải bài khác [[2026-12-03_radar_CogArch_An_Empirical_Study_of_|nguồn]]
+- [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|CogArch]]: nhóm [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|mô hình nhỏ]] mô phỏng cách người giải bài; [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]] lặp trên đáp án đúng có thể giỏi bài này nhưng mất khả năng giải bài khác [[2026-12-03_radar_CogArch_An_Empirical_Study_of_|nguồn]]
 - SC2SE: tích kinh nghiệm tự sửa lỗi thành kỹ năng dùng lại để agent tự tiến hoá lúc giải toán [[2026-12-03_radar_From_Self-Correction_to_Self-E|nguồn]]
 
 ## Nguồn (6)

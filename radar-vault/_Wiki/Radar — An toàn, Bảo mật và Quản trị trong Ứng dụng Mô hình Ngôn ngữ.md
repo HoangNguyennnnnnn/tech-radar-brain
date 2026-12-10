@@ -11,7 +11,7 @@ aliases:
 - SORU Unlearning
 - textGrain Watermarking
 - AI Governance
-updated: '2026-12-09'
+updated: '2026-12-10'
 status: draft
 source_count: 4
 ---
@@ -44,6 +44,7 @@ source_count: 4
 - [[2026-12-09_radar_Reflex-Guard_A_Low-Latency_Gua|Reflex-Guard: A Low-Latency Guardrail for LLM Prompt Safety Using Dense Semantic Embeddings]] · [link](https://arxiv.org/abs/2612.11742) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Rủi ro rò rỉ dữ liệu trong Machine Unlearning]]
 - [[Radar — Rủi ro An ninh Vật lý cho Các Trung tâm Dữ liệu tại Nga]]
 - [[Radar — Bảo mật, An ninh mạng và Quyền riêng tư dữ liệu]]
 - [[Radar — Bất cập Bảo mật và Sai lệch Ngôn ngữ-Chữ viết trên các Mô hình AI]]

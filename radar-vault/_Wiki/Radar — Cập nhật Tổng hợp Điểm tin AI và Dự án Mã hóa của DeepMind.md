@@ -21,7 +21,7 @@ updated: '2026-12-09'
 ## Điểm chính
 
 - Google DeepMind thực hiện dự án chuyển đổi 28.000 bài báo nghiên cứu thành mã nguồn tự động.
-- Nhà toán học tại Anthropic tuyên bố dùng Claude hỗ trợ tìm ra lời giải cho Giả thuyết Riemann, nhưng CTI khẳng định cần nhiều thời gian để xác minh.
+- Nhà toán học tại Anthropic tuyên bố dùng Claude hỗ trợ tìm ra lời giải cho [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới|Giả thuyết Riemann]], nhưng CTI khẳng định cần nhiều thời gian để xác minh.
 - Phát hiện [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point|lỗ hổng]] mật mã internet trong quá trình thử nghiệm các mô hình AI chưa ra mắt.
 
 ## Chi tiết

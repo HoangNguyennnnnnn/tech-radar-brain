@@ -13,7 +13,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-12-09'
+updated: '2026-12-10'
 ---
 
 # Tranh Chấp Chuỗi Cung Ứng Chip AI, Kiểm Soát Xuất Khẩu và Thiếu Hụt Lao Động
@@ -28,7 +28,7 @@ updated: '2026-12-09'
 
 ## Điểm chính
 
-- Bộ Tư pháp Mỹ khởi tố bổ sung giám đốc người Trung Quốc Shuwei Shao trong vụ án chuyển trái phép 2,5 tỷ USD máy chủ chip NVIDIA sang Trung Quốc.
+- Bộ Tư pháp Mỹ khởi tố bổ sung giám đốc người [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]] Shuwei Shao trong vụ án chuyển trái phép 2,5 tỷ USD máy chủ chip NVIDIA sang Trung Quốc.
 - Các nhà bán chip NVIDIA ưu tiên đơn hàng trung tâm dữ liệu tại Mỹ (như các hợp đồng máy chủ B300 trị giá 75 triệu USD) do lo ngại kiểm tra xuất khẩu từ Bộ Thương mại Mỹ (BIS).
 - Samsung và SK hynix chuẩn bị trình diễn bộ nhớ HBM4 và HBM4E cho siêu chip NVIDIA Vera Rubin tại CES 2027.
 - Micron cam kết đầu tư 250 tỷ USD xây dựng 6 nhà máy chip tại Mỹ, nhưng Hiệp hội Bán dẫn (SIA) cảnh báo nguy cơ thiếu 67.000 công nhân kỹ thuật vào năm 2030.
@@ -44,6 +44,7 @@ updated: '2026-12-09'
 - [[2026-12-09_radar_Nvidia_suppliers_say_US_manufa|Nvidia suppliers say US manufacturing needs skilled workers]] · [link](https://digestai.news/story/nvidia-suppliers-say-us-manufacturing-needs-skilled-workers?utm_source=rss) · 📅 Mon, 07 Dec 2026 23:05:46 GMT
 
 ## Liên quan
+- [[Radar — Giới hạn Kiểm soát Xuất khẩu Chip Mỹ đối với Trung tâm Dữ liệu Đông Nam Á]]
 - [[Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu]]
 - [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo (chi tiết)]]
 - [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo]]

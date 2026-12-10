@@ -40,7 +40,7 @@ updated: 2026-12-03
 - Supabase, SwiftUI Pro và video-shotcraft cung cấp bộ hướng dẫn chuẩn hóa giúp [[AI Agent]] thực thi tác vụ chuyên sâu chính xác hơn.
 - Sự bùng nổ của các "Agent Skills" (định dạng chuẩn hóa qua `SKILL.md`) giúp mở rộng khả năng cho AI trong các tác vụ chuyên biệt.
 - Xu hướng chuyển dịch từ chatbot đơn lẻ sang mô hình "đội ngũ" (multi-agent) với phân cấp quản lý (như Claude Code Game Studios).
-- Các công cụ quản lý workspace ([[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống|Kiro Crew]], OpenBot, herdr) tập trung vào tính bền bỉ, khả năng cộng tác giữa các agent và lưu trữ bộ nhớ dùng chung.
+- Các công cụ quản lý [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp|workspace]] ([[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống|Kiro Crew]], OpenBot, herdr) tập trung vào tính bền bỉ, khả năng cộng tác giữa các agent và lưu trữ bộ nhớ dùng chung.
 - Các dự án tập trung vào việc "chống AI slop" (thiết kế/nội dung trông giống máy làm) thông qua các bộ lọc kiểm soát chất lượng (Hallmark, Huashu Design).
 - Xu hướng chuyển dịch từ prompt đơn lẻ sang "[[Radar — Harness và công cụ quanh coding agent (Show HN, Hugging Face)|Agent Harness]]" (khung vận hành) để tối ưu hóa khả năng tự chủ của LLM.
 - Ra mắt các công cụ quản lý kỹ năng tiêu chuẩn hóa như `skills` CLI của Vercel và kho lưu trữ `skill` tự động cập nhật.

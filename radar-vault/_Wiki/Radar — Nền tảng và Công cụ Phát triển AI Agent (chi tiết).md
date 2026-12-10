@@ -41,7 +41,7 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **OpenBot** (18, 48): Không gian làm việc desktop cho [[AI Agent]], cấp môi trường riêng biệt cho mỗi agent (trình duyệt, tệp tin, công cụ).
 - **KiroCrew** (6): Không gian làm việc phát triển bền vững và tự cải thiện cho các đội ngũ agent.
 - **Jan** (1): Giải pháp thay thế ChatGPT mã nguồn mở, hoạt động hoàn toàn offline.
-- **[[Radar — IDE, Terminal và Ngôn ngữ Lập trình Agentic|NyaTerm]]** (3): Terminal workspace hiện đại có tích hợp trợ lý AI trực tiếp.
+- **[[Radar — IDE, Terminal và Ngôn ngữ Lập trình Agentic|NyaTerm]]** (3): Terminal [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp|workspace]] hiện đại có tích hợp trợ lý AI trực tiếp.
 - **Kimi Code CLI** (22): [[AI Agent]] hỗ trợ lập trình chạy trực tiếp trong terminal.
 - **GenOffice** (47): Bộ ứng dụng văn phòng AI mã nguồn mở, hỗ trợ làm việc với các định dạng tệp thực tế.
 - **ThinkRail** (23): Môi trường phát triển tích hợp (IDE) agentic, có khả năng tùy chỉnh linh hoạt theo quy trình làm việc của người dùng.

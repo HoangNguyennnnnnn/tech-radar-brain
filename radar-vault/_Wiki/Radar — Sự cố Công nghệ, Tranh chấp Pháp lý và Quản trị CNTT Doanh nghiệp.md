@@ -28,7 +28,7 @@ updated: '2026-07-10'
 - Cơ quan quản lý Ofcom phạt Virgin Media £28 triệu vì cố tình cản trở, kéo dài thời gian và ngắt cuộc gọi của khách hàng muốn hủy dịch vụ.
 - Tranh cãi quanh khoản đầu tư £330 triệu của NHS Anh vào nền tảng dữ liệu của Palantir khi dữ liệu thực tế cho thấy số ca phẫu thuật giảm ở nhiều bệnh viện sau khi triển khai.
 - Bang Mecklenburg-Vorpommern (Đức) di chuyển 5.000 nhân viên công vụ từ Microsoft SharePoint sang giải pháp mã nguồn mở Nextcloud và OpenProject.
-- Microsoft ra mắt tính năng thử nghiệm "Cloud Rebuild" cho phép cài đặt lại Windows 11 trực tiếp từ đám mây mà không cần USB hay phân vùng khôi phục cục bộ.
+- Microsoft ra mắt tính năng thử nghiệm "Cloud Rebuild" cho phép cài đặt lại [[Radar — Hệ điều hành & Tương tác người dùng|Windows]] 11 trực tiếp từ đám mây mà không cần USB hay phân vùng khôi phục cục bộ.
 
 ## Chi tiết
 

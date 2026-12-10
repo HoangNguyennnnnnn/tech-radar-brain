@@ -35,7 +35,7 @@ Hai tin và 7 bài arXiv về agent tự làm nghiên cứu khoa học.
 - [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị|AutoModelX]]: khung tự nghiên cứu dài hạn cho ML công nghiệp, tách khám phá nhanh khỏi kiểm chứng theo giai đoạn vì thí nghiệm đắt và phản hồi chậm [[2026-12-03_radar_AutoModelX_Long-Horizon_AutoRe|nguồn]]
 - [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị|EvidenceTree]]: khung kiểm định giữ bảo đảm thống kê khi agent khoa học vừa chọn thí nghiệm vừa sửa giả thuyết [[2026-12-03_radar_EvidenceTree_An_Auditable_Conf|nguồn]]
 - [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị|MATSIM-AGENTS]]: khung agent mã nguồn mở trên siêu máy tính, kết hợp LLM, thế năng học máy (MLIP) và mô phỏng nguyên lý đầu để tự sinh giả thuyết và khảo sát vật liệu cấp nguyên tử [[2026-12-03_radar_MATSIM-AGENTS_A_Scalable_Agent|nguồn]]
-- EGAL: nhiều agent tranh luận đối kháng có dẫn chứng lúc suy luận để sinh ý tưởng nghiên cứu, vượt giới hạn kiến thức cố định của mô hình [[2026-12-03_radar_EGAL_Evidence-Grounded_Multi-A|nguồn]]
+- [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị|EGAL]]: nhiều agent tranh luận đối kháng có dẫn chứng lúc suy luận để sinh ý tưởng nghiên cứu, vượt giới hạn kiến thức cố định của mô hình [[2026-12-03_radar_EGAL_Evidence-Grounded_Multi-A|nguồn]]
 
 ## Nguồn (14)
 - [[2026-12-03_radar_ReproBoundary_How_Reliably_Can|ReproBoundary: How Reliably Can Coding Agents Reproduce AI Research Papers?]] · [link](https://arxiv.org/abs/2612.03381) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

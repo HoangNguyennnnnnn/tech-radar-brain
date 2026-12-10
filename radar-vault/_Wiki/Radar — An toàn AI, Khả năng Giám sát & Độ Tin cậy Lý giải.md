@@ -16,7 +16,7 @@ aliases:
 - Anthropic
 - MiniMax M4
 - Trí tuệ biên
-updated: '2026-12-09'
+updated: '2026-12-10'
 status: draft
 source_count: 6
 ---
@@ -53,6 +53,7 @@ source_count: 6
 - [[2026-12-04_radar_Evidence_and_Trends_in_AI_Moni|Evidence and Trends in AI Monitorability]] · [link](https://arxiv.org/abs/2612.03862) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Rủi ro mất kiểm soát và quản trị AI tự chủ]]
 - [[Radar — Lý thuyết An toàn AI, Triết học Quản trị và Bảo vệ Dữ liệu (chi tiết)]]
 - [[Radar — Lỗi Nhận thức và Sự Cố Đáng Tin Cậy của AI Agent]]
 - [[Radar — Phương pháp học tăng cường — an toàn khi triển khai, bất định, lý thuyết hội tụ]]

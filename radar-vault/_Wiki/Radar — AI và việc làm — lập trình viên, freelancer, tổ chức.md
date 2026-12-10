@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-08'
+updated: '2026-12-10'
 ---
 
 # AI và việc làm — lập trình viên, freelancer, tổ chức
@@ -44,4 +44,5 @@ updated: '2026-12-08'
 - [[2026-11-21_radar_We_promoted_developers_into_ar|We promoted developers into architects without informing them]] · [link](https://manidoraisamy.com/developer-to-architect.html) · 📅 Fri, 20 Nov 2026 18:17:51 +0000
 
 ## Liên quan
+- [[Radar — Phương pháp Viết Kỹ thuật trong Thời đại AI]]
 - [[Radar — Nhận thức về giá trị kỹ năng lập trình và tác động của AI trong phát triển phần]]

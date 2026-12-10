@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Giả lập, Đồ họa và Đa phương tiện — Chi tiết
@@ -22,7 +26,7 @@ source_count: 11
   - **UniMate**: Mô hình thống nhất được chấp nhận tại hội thảo SIGGRAPH Asia 2026, cho phép tạo hoạt ảnh cho nhiều loại khung xương khác nhau (hai chân, bốn chân, chim, côn trùng, bò sát). Dự án đi kèm bộ dữ liệu UniML3D chứa 13.006 chuỗi chuyển động ghép cặp với văn bản mô tả.
   - **Vela**: Thư viện biểu đồ tài chính hiệu năng cao cho web phát triển bởi LuxAlgo. Vela sử dụng nhân kết xuất WebGL2 gốc (hỗ trợ fallback về Canvas2D) và giữ phần lõi không đầu (headless) để lập trình viên dễ dàng tùy biến giao diện và tích hợp các chỉ báo kỹ thuật.
   - **AutoShorts**: Ứng dụng desktop chạy cục bộ (Tauri 2, React, Rust, SQLite) giúp chuyển đổi video dài thành các đoạn clip ngắn định dạng dọc (9:16). Hệ thống tự động trích xuất âm thanh, chuyển ngữ bằng Deepgram, phân tích và xếp hạng độ lan truyền (viral) bằng DeepSeek hoặc Claude, sau đó tự động cắt khung hình bằng ffmpeg.
-  - **ok-wuthering-waves**: Công cụ tự động hóa trò chơi Wuthering Waves (鸣潮) chạy ẩn dưới nền dựa trên công nghệ nhận diện hình ảnh, mô phỏng thao tác người dùng qua API Windows mà không can thiệp vào bộ nhớ hay tệp tin game.
+  - **ok-wuthering-waves**: Công cụ tự động hóa trò chơi Wuthering Waves (鸣潮) chạy ẩn dưới nền dựa trên công nghệ nhận diện hình ảnh, mô phỏng thao tác người dùng qua API [[Radar — Hệ điều hành & Tương tác người dùng|Windows]] mà không can thiệp vào bộ nhớ hay tệp tin game.
 Sự giao thoa giữa [[Radar — Công nghệ Tái tạo 3D-4D, Đồ họa Máy tính và Thị giác Máy tính|đồ họa máy tính]], giả lập game và AI đang mang lại những công cụ sáng tạo mạnh mẽ. `ArtCraft` hoạt động như một môi trường phát triển tích hợp (IDE) dành cho các nhà làm phim và thiết kế, cho phép họ sắp xếp bối cảnh trong không gian 3D, ghép lớp hình ảnh 2D, chuyển đổi ảnh thành lưới 3D (3D Mesh) và tạo dáng nhân vật trước khi đưa vào các mô hình AI để tạo ra kết quả hình ảnh/video có tính nhất quán cao.
 Trong lĩnh vực nghiên cứu hoạt ảnh, mô hình `UniMate` (được chấp nhận tại SIGGRAPH Asia 2026) đã giải quyết thách thức tạo chuyển động cho các cấu trúc xương khác nhau. Đi kèm với tập dữ liệu UniML3D gồm hơn 13.000 chuỗi chuyển động ghép cặp với văn bản, UniMate có thể tạo hoạt ảnh mượt mà cho cả động vật hai chân, bốn chân, chim, côn trùng và các vật thể khớp cứng.
 Về mảng giả lập và bảo tồn trò chơi:

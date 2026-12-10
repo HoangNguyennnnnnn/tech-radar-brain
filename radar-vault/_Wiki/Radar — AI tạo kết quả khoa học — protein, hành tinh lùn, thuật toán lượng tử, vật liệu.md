@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["AI cho khoa học", "GPT-6", "Claude", "thiết kế protein", "Đài Rubin"]
-updated: 2026-12-03
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+aliases:
+- AI cho khoa học
+- GPT-6
+- Claude
+- thiết kế protein
+- Đài Rubin
+updated: '2026-12-10'
 status: draft
 source_count: 7
 ---
@@ -30,3 +39,6 @@ source_count: 7
 - [[2026-11-30_radar_Claude_and_I_found_a_dwarf_pla|Claude and I found a dwarf planet candidate]] · [link](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) · 📅 Sun, 29 Nov 2026 23:39:37 +0000
 - [[2026-11-28_radar_GPT_62_Astra_Solves_a_Historic|GPT 6.2 Astra Solves a Historical Mystery]] · [link](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical) · 📅 Wed, 25 Nov 2026 15:16:53 +0000
 - [[2026-11-25_radar_GPT-6_models_demonstrate_intri|GPT-6 models demonstrate intrinsic protein-design capabilities]] · [link](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/) · 📅 Tue, 24 Nov 2026 21:02:22 +0000
+
+## Liên quan
+- [[Radar — Đánh giá Tác động của AI đối với Năng suất Nghiên cứu Khoa học]]

@@ -1,4 +1,5 @@
 ---
+type: concept
 aliases:
 - Decoupled Search Grounding
 - DSG
@@ -12,8 +13,7 @@ summary: Kiến trúc tách search grounding khỏi LLM thành gateway MCP dùng
   cắm-rút, cache 2 lớp, telemetry) — giảm >98% chi phí ở DoorDash
 tags:
 - type/concept
-type: concept
-updated: '2026-12-03'
+updated: '2026-12-10'
 ---
 
 # DSG (Decoupled Search Grounding) của DoorDash
@@ -49,5 +49,6 @@ Hệ thống hiểu ý định truy vấn (QIU) của [[Radar — Giảm chi ph�
 - Hạn chế: phụ thuộc vendor bên thứ ba; multi-hop lợi ít từ search (cần truy xuất lặp); lan man mới giảm chứ chưa hết.
 
 ## Liên quan
+- [[Radar — Dự báo thời gian và mô phỏng đám đông]]
 - [[Radar — AI và Tối ưu hóa Tìm kiếm-Truy xuất Thông tin]]
 - [[LLM Serving]]

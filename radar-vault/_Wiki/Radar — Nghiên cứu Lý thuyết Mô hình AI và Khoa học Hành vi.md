@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Scaling Laws
 - Hebbian Attention
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-12-07'
 ---
 
@@ -25,7 +25,7 @@ updated: '2026-12-07'
 
 - Khai triển lý thuyết chứng minh cơ chế chú ý tuyến tính Hebbian (Hebbian Linear Attention) có dung lượng lưu trữ siêu tuyến tính (superlinear capacity).
 - Kỹ thuật PGME-AWL giảm 96.40% lỗi $L_2$ khi giải hệ phương trình vi phân biến đổi trong môi trường vật liệu không đồng nhất bằng PINN.
-- Mô hình Quadratic Neural Networks mở rộng quy luật Neural Scaling Laws cho các mạng thần kinh có khả năng tự học [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]].
+- Mô hình Quadratic [[Radar — Kỹ thuật huấn luyện học máy với nhãn nhiễu|Neural Networks]] mở rộng quy luật Neural Scaling Laws cho các mạng thần kinh có khả năng tự học [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]].
 - Phương pháp CCDIP ứng dụng inverse planning giúp khôi phục hồ sơ nhận thức và chiến lược tư duy chia nhỏ tác vụ của con người.
 - Kiến trúc Onchain Labs kết hợp tài khoản thông minh Web3 (ERC-6551/4337/7579) làm cơ sở pháp lý và ngân sách hoạt động cho nhóm nghiên cứu kết hợp Người và AI Agent.
 

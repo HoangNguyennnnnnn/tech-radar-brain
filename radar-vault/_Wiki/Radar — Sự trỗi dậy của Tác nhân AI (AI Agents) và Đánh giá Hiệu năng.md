@@ -10,7 +10,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-05'
+updated: '2026-12-10'
 ---
 
 # Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng
@@ -43,6 +43,8 @@ updated: '2026-12-05'
 - [[2026-07-02_radar_Embodied_CAD_Solver-Grounded_L|Embodied CAD: Solver-Grounded LLM Agents for Parametric B-Rep Assembly Modeling]] · [link](https://arxiv.org/abs/2606.31252) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]
+- [[Radar — Xu hướng Bùng nổ Lưu lượng Token và Sự Trỗi dậy của AI Agent]]
 - [[Radar — Đánh giá Năng lực và Kiểm thử AI Agent trong Doanh nghiệp và Y tế]]
 - [[Radar — Meta- AI Chip, Mô hình và Tranh cãi dữ liệu]]
 - [[Radar — Trí tuệ Bầy đàn và Đời sống Nhân tạo trong Không gian Mở]]

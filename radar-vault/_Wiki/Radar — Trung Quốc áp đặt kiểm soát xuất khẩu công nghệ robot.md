@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Bộ Thương mại Trung Quốc
 - AGIBOT
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-07'
+updated: '2026-12-10'
 ---
 
 # Trung Quốc áp đặt kiểm soát xuất khẩu công nghệ robot
@@ -41,5 +41,6 @@ updated: '2026-12-07'
 - [[2026-12-06_radar_China_imposes_export_controls_|China imposes export controls on robotics]] · [link](https://www.therobotreport.com/china-imposes-export-controls-on-robotics/) · 📅 Mon, 30 Nov 2026 21:04:29 +0000
 
 ## Liên quan
+- [[Radar — Giới hạn Kiểm soát Xuất khẩu Chip Mỹ đối với Trung tâm Dữ liệu Đông Nam Á]]
 - [[Radar — Robot nhân hình và làn sóng đổ vốn từ thị trường tài chính]]
 - [[Radar — Sự thoái vốn và tái cấu trúc thương mại trong ngành robot]]

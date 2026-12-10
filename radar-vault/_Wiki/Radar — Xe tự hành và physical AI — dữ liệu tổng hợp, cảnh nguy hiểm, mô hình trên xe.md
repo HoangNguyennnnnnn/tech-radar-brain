@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - xe tự hành
 - physical AI
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-10'
 ---
 
 # Xe tự hành và physical AI — dữ liệu tổng hợp, cảnh nguy hiểm, mô hình trên xe
@@ -57,3 +57,6 @@ updated: 2026-12-04
 - [[2026-11-25_radar_How_to_Run_NVIDIA_Cosmos_3_on_|How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers]] · [link](https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/) · 📅 2026-11-24T18:44:13Z
 - [[2026-11-21_radar_Build_Training-Ready_Physical_|Build Training-Ready Physical AI Datasets with Two Prompts in NVIDIA Cosmos]] · [link](https://developer.nvidia.com/blog/build-training-ready-physical-ai-datasets-with-two-prompts-in-nvidia-cosmos/) · 📅 2026-11-18T20:02:38Z
 - [[2026-11-21_radar_Running_AV_Reasoning_Models_Wi|Running AV Reasoning Models Within Onboard Compute and Latency Limits]] · [link](https://developer.nvidia.com/blog/running-av-reasoning-models-within-onboard-compute-and-latency-limits/) · 📅 2026-11-16T16:47:18Z
+
+## Liên quan
+- [[Radar — Mô phỏng vật lý và thiết kế công nghiệp bằng AI]]

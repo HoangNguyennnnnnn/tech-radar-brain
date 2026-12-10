@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Hạ tầng công nghệ AI
 - tác động đến môi trường
@@ -10,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-07-15'
+updated: '2026-12-10'
 ---
 
 # Hạ tầng công nghệ AI và tác động đến môi trường, kinh tế
@@ -35,6 +35,7 @@ updated: '2026-07-15'
 - [[2026-07-14_radar_IBMs_mainframe_sales_get_mugge|IBM's mainframe sales get mugged by AI hardware panic, stock sheds more than a quarter of its value]] · [link](https://www.theregister.com/on-prem/2026/07/14/ibms-mainframe-sales-get-mugged-by-ai-hardware-panic-stock-sheds-more-than-a-quarter-of-its-value/5271230) · 📅 Tue, 14 Jul 2026 16:16:36 +0200
 
 ## Liên quan
+- [[Radar — Hạ tầng và Áp lực Năng lượng của Trung tâm Dữ liệu AI]]
 - [[Radar — AI trong quản lý đô thị, môi trường, năng lượng và doanh nghiệp]]
 - [[Radar — Tác động môi trường của AI]]
 - [[Radar — Tác động môi trường của AI (chi tiết)]]

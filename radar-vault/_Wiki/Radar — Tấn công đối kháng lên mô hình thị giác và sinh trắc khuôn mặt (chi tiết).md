@@ -29,7 +29,7 @@ updated: 2026-12-04
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) trình diễn tấn công vật lý lên nhận thức của xe tự hành.
 
-- Một miếng dán in đặt trên đường, tối ưu trong không gian latent của mô hình khuếch tán, phá cùng lúc ước lượng chuyển động, độ sâu và phân đoạn (RAFT, Depth-Anything-v2, PSPNet); demo bằng xe robot [[2026-12-03_radar_Investigating_the_Robustness_o|nguồn]]
+- Một miếng dán in đặt trên đường, tối ưu trong không gian latent của mô hình khuếch tán, phá cùng lúc ước lượng chuyển động, độ sâu và phân đoạn ([[Radar — Tấn công đối kháng lên mô hình thị giác và sinh trắc khuôn mặt|RAFT]], Depth-Anything-v2, PSPNet); demo bằng xe robot [[2026-12-03_radar_Investigating_the_Robustness_o|nguồn]]
 
 ## Nguồn (8)
 - [[2026-12-03_radar_Investigating_the_Robustness_o|Investigating the Robustness of Multi-Model Driving Perception to a Joint Physical Patch]] · [link](https://arxiv.org/abs/2612.02676) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

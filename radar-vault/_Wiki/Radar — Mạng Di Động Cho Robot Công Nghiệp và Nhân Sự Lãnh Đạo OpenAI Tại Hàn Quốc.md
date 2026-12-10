@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Samsung", "Mạng di động Robot", "OpenAI South Korea", "Jung Ki-hyun", "HD Hyundai"]
-updated: 2026-12-09
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Samsung
+- Mạng di động Robot
+- OpenAI South Korea
+- Jung Ki-hyun
+- HD Hyundai
+updated: '2026-12-10'
 status: draft
 source_count: 2
 ---
@@ -24,3 +33,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-12-09_radar_Samsung_links_robots_at_two_So|Samsung links robots at two South Korean industrial sites]] · [link](https://www.aiaffairs.com/corporate/samsung-robots-korean-sites-kt-sk-telecom/) · 📅 Wed, 09 Dec 2026 06:15:58 +0000
 - [[2026-12-09_radar_OpenAI_names_former_LG_vice_pr|OpenAI names former LG vice president Jung Ki-hyun as South Korea chief]] · [link](https://www.aiaffairs.com/news/openai-jung-ki-hyun-south-korea-office/) · 📅 Wed, 09 Dec 2026 02:45:55 +0000
+
+## Liên quan
+- [[Radar — Thương mại tự chủ và tích hợp agent cá nhân]]

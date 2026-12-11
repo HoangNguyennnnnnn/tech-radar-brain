@@ -9,15 +9,23 @@ name: nightly
 
 on:
   schedule:
-    - cron: "0 23 * * *"     # 23:00 UTC = 06:00 Asia/Ho_Chi_Minh (đọc sáng)
+    - cron: "0 21 * * *"     # 21:00 UTC = 06:00 Asia/Tokyo — tin thô lên GitHub ~06:15, đọc sáng
   workflow_dispatch: {}        # cho phép chạy tay
 
 permissions:
   contents: write
 
+# Không cho 2 lần chạy chồng nhau (lần trước chưa xong thì lần sau xếp hàng, không huỷ).
+concurrency:
+  group: nightly
+  cancel-in-progress: false
+
 jobs:
   nightly:
     runs-on: ubuntu-latest
+    timeout-minutes: 350       # trần job của GitHub là 6h — tự dừng trước đó, các bước sau vẫn chạy
+    env:
+      TZ: Asia/Tokyo           # tên file tin + ngày commit theo giờ Nhật (trước đây theo UTC → lệch 1 ngày)
     steps:
       - uses: actions/checkout@v4
 
@@ -32,7 +40,7 @@ jobs:
 
       - run: uv sync --extra ai
 
-      - name: Radar-vault — crawl tin + AI gom note (tóm tắt + chi tiết)
+      - name: Radar-vault — crawl tin (RSS, lọc 7 ngày)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           # Model xịn nhất trước, hết quota/lỗi thì tụt dần (3.5-flash → 3.1-flash-lite 500/ngày →…)
@@ -41,18 +49,39 @@ jobs:
           SB_VAULT_PATH: radar-vault         # vault RIÊNG — không lẫn vault kiến thức cá nhân
         run: |
           uv run sb radar crawl --max 50 --enrich --days 7
-          uv run sb radar enrich --min 400
+
+      # Đẩy TIN THÔ lên ngay (vài phút sau khi bắt đầu) — trước đây phải chờ cả bước AI gom note
+      # (nhiều giờ) xong mới push một lần ở cuối, nên sáng ra chưa có tin của ngày.
+      - name: Push tin thô ngay sau crawl
+        run: |
+          git config user.name  "radar-bot"
+          git config user.email "radar@local"
+          git add radar-vault/00_Inbox
+          git commit -m "chore(radar): tin thô $(date +%F)" || echo "không có tin mới"
+          git pull --rebase --autostash || true
+          git push || echo "không push được (bỏ qua)"
+
+      - name: Radar-vault — AI gom note (tóm tắt + chi tiết), có giới hạn thời gian
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SB_LLM_MODEL: gemini/gemini-3.5-flash
+          SB_LLM_FALLBACK: gemini/gemini-3.1-flash-lite,gemini/gemini-2.5-flash,gemini/gemini-2.5-flash-lite
+          SB_VAULT_PATH: radar-vault
+        run: |
+          # `timeout`: hết giờ thì dừng bước đó, tin chưa gom vẫn CHỜ trong hàng đợi (đêm sau làm
+          # tiếp) — để job luôn kịp tới bước commit thay vì bị GitHub cắt ở mốc 6h.
+          timeout 30m uv run sb radar enrich --min 400 || true
           # HÀNG ĐỢI (không còn "60 tin mới nhất"): gom MỌI tin CHƯA tổng hợp nạp trong 14 ngày, mới
           # trước, xen kẽ tin/GitHub/arXiv, tối đa 240 tin (4 lô × 60) mỗi đêm. Tin đã có trang trích
           # không bao giờ gom lại → hết chủ đề trùng sinh mỗi đêm; arXiv không còn bị bỏ đói.
           # `|| true`: LLM quá tải/hết quota thì tin vẫn CHỜ trong hàng đợi (đêm sau làm tiếp) — đừng
           # để nó chặn commit tin vừa crawl + báo cáo sức khoẻ (sẽ hiện số tin còn chờ).
-          uv run sb radar notes --limit 240 --max-age 14 || true
+          timeout 3h uv run sb radar notes --limit 240 --max-age 14 || true
           # Nhãn ⚠️ cũ (trước bất biến 'phải có mục Vấn đề'): LLM phán lại ≤30 trang/đêm → hội tụ.
-          uv run sb radar rekind --apply --limit 30 || true
+          timeout 30m uv run sb radar rekind --apply --limit 30 || true
           # Chủ đề trùng do gom lặp cũ: chung nguồn Jaccard ≥0.8 → gộp thẳng (0 LLM), 0.5–0.8 → LLM
           # phán ≤20 cặp/đêm → tồn đọng giảm dần về 0, cặp mới phát sinh bị dọn ngay đêm sau.
-          uv run sb radar dedupe --sources --apply --limit 20 || true
+          timeout 30m uv run sb radar dedupe --sources --apply --limit 20 || true
           # tự dọn 0-LLM: stub khái niệm (summary/alias/deep-link) + danh mục khái niệm
           uv run sb wiki repair --apply || true
           uv run sb wiki index
@@ -88,6 +117,7 @@ jobs:
           if [ "$(date +%u)" = "7" ]; then uv run sb wiki persona --if-draft || true; fi
 
       - name: Commit thay đổi cả 2 vault
+        if: always()             # kể cả khi bước trước lỗi/hết giờ — không mất phần đã làm
         run: |
           git config user.name  "radar-bot"
           git config user.email "radar@local"

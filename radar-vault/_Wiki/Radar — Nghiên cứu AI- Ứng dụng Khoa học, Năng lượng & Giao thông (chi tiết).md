@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-07-12
+updated: '2026-12-12'
 ---
 
 # Nghiên cứu AI: Ứng dụng Khoa học, Năng lượng & Giao thông — Chi tiết
@@ -30,3 +30,6 @@ updated: 2026-07-12
 - [[2026-07-11_radar_Predicting_Pseudo-nitzschia_ha|Predicting Pseudo-nitzschia harmful algal blooms along the Portuguese Coast using satellite-derived predictors]] · [link](https://arxiv.org/abs/2607.07834) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 - [[2026-07-11_radar_INTENT_An_LSTM_Framework_for_V|INTENT: An LSTM Framework for Vehicle Intention Prediction in Intersection Scenarios with Comprehensive Ablation Analysis]] · [link](https://arxiv.org/abs/2607.08316) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
 - [[2026-07-11_radar_PARA-PV_Physics-Aware_Retrieva|PARA-PV: Physics-Aware Retrieval-Augmented PV Prediction Based on Frozen Foundation Model and Distribution Shift Correction]] · [link](https://arxiv.org/abs/2607.08079) · 📅 Fri, 10 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Phân tích cơ chế Transformer, bài toán động lực học và chỉnh sửa chuyển động]]

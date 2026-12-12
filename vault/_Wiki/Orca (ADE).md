@@ -1,6 +1,6 @@
 ---
 type: entity
-aliases: ["Orca ADE", "stablyai/orca"]
+aliases: ["Orca ADE", "stablyai/orca", "Orca"]
 source_count: 1
 sources:
 - 2026-06-23_GitHub_-_stablyaiorca_Orca_is_the_ADE_fo

@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-04
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-12-12'
 status: draft
 source_count: 5
 ---
@@ -26,3 +30,6 @@ Về bảo mật hệ thống agent, việc định tuyến cùng một prompt �
 - [[2026-12-04_radar_Multi_Surface_Attack_An_Agent_|Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface]] · [link](https://arxiv.org/abs/2612.04309) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_ImpliCue_A_Benchmark_for_Impli|ImpliCue: A Benchmark for Implicit Personal Attribute Inference from Conversational Cues]] · [link](https://arxiv.org/abs/2612.04019) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_I_Know_Better_Than_You_Evaluat|"I Know Better Than You" : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows]] · [link](https://arxiv.org/abs/2612.03914) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Rủi ro Claude Opus 5.5 tự ý đè hướng dẫn người dùng]]

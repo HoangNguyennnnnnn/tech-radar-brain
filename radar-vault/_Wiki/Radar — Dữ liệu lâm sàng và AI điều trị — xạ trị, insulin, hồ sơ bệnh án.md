@@ -16,7 +16,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-05'
+updated: '2026-12-12'
 ---
 
 # Dữ liệu lâm sàng và AI điều trị — xạ trị, insulin, hồ sơ bệnh án
@@ -49,4 +49,5 @@ updated: '2026-12-05'
 - [[2026-11-21_radar_LongBEL_Long-Context_and_Docum|LongBEL: Long-Context and Document-Consistent Biomedical Entity Linking]] · [link](https://arxiv.org/abs/2605.13451) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Hạn chế của AI Agent khi chỉnh sửa mô hình thế giới y tế]]
 - [[Radar — Ứng dụng AI trong Chẩn đoán Y tế, Dinh dưỡng và Hỗ trợ Pháp lý]]

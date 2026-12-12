@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - chuỗi thời gian
 - mô hình nền
@@ -16,8 +17,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-04'
+updated: '2026-12-12'
 ---
 
 # Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling
@@ -51,4 +51,5 @@ updated: '2026-12-04'
 - [[2026-11-21_radar_FlexTSF_A_Flexible_Forecasting|FlexTSF: A Flexible Forecasting Model for Time Series with Variable Regularities]] · [link](https://arxiv.org/abs/2410.23160) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình nền tảng và kỹ thuật xử lý chuỗi thời gian]]
 - [[Radar — Chuỗi Thời gian & Phát hiện Bất thường]]

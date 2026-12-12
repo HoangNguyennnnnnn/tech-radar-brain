@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - 3DGS
 - VLA-ED
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-04'
+updated: '2026-12-12'
 ---
 
 # 4. Đồ họa 3D & Gaussian Splatting
@@ -32,6 +32,7 @@ updated: '2026-12-04'
 - [[2026-12-04_radar_STLoD-GS_Spatio-Temporal_Level|STLoD-GS: Spatio-Temporal Level-of-Detail 4D Gaussian Splatting via On-Demand Test-Time Densification]] · [link](https://arxiv.org/abs/2612.03230) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Đường ống tăng tốc HeteroGS cho 3D Gaussian Splatting trên thiết bị biên]]
 - [[Gaussian Splatting]]
 - [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera (chi tiết)]]
 - [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera]]

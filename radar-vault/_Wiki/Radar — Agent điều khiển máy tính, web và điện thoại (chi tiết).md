@@ -24,7 +24,7 @@ Tin và nghiên cứu về agent dùng máy tính, trình duyệt và điện th
 - [[Radar — Agent điều khiển máy tính, web và điện thoại|PhoneWorld]]: từ quỹ đạo app thật dựng môi trường động, kiểm chứng được cho agent điều khiển điện thoại — app thật khó reset, khó mở rộng an toàn. [[2026-11-21_radar_PhoneWorld_From_Real-App_Traje|nguồn]]
 - CANDID: can thiệp dựa trên ứng viên để agent dùng máy tính chạy cục bộ thực thi có kỷ luật, tin cậy hơn khi tài nguyên hạn chế. [[2026-11-21_radar_CANDID_Candidate-Driven_Interv|nguồn]]
 - Ai2 ra MolmoWeb 2: họ agent web thị giác mở huấn luyện bằng RL, làm được tác vụ duyệt web dài; công bố báo cáo kỹ thuật, mô hình, dữ liệu, mã, demo. [[2026-12-02_radar_Introducing_MolmoWeb_2_Advanci|nguồn]]
-- NVIDIA hướng dẫn post-train Nemotron 3.5 Super VL thành computer-use agent chuyên biệt bằng NeMo Gym + NeMo RL trên một workflow trình duyệt, rồi đo hành vi thay đổi ở đâu. [[2026-12-01_radar_Post-Train_NVIDIA_Nemotron_35_|nguồn]]
+- NVIDIA hướng dẫn post-train [[Radar — Khung tối ưu chi phí trợ lý bán lẻ NVIDIA Nemotron|Nemotron 3.5 Super VL]] thành computer-use agent chuyên biệt bằng NeMo Gym + NeMo RL trên một workflow trình duyệt, rồi đo hành vi thay đổi ở đâu. [[2026-12-01_radar_Post-Train_NVIDIA_Nemotron_35_|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 3 bài arXiv (3/12) về agent điều khiển giao diện: môi trường thử, chi phí attention và chạy trên máy cá nhân.

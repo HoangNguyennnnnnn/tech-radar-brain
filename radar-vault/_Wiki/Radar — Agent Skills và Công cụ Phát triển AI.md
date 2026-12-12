@@ -26,7 +26,7 @@ updated: '2026-09-20'
 
 - Các dự án tập trung vào việc phát triển và quản lý "Agent Skills" - các bộ công cụ giúp AI coding agents thực hiện các tác vụ kỹ thuật phức tạp.
 - Nhiều công cụ hỗ trợ tích hợp với các môi trường phát triển AI phổ biến như Claude Code, Codex, GitHub Copilot, và các nền tảng đám mây.
-- Mục tiêu là nâng cao khả năng tự động hóa, tuân thủ quy trình kỹ thuật và cải thiện hiệu suất làm việc của AI trong phát triển phần mềm.
+- Mục tiêu là nâng cao khả năng tự động hóa, tuân thủ quy trình kỹ thuật và cải thiện hiệu suất làm việc của AI trong [[Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình|phát triển phần mềm]].
 
 ## Chi tiết
 

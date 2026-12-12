@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["Knowledge Tracing", "Continual Learning", "STTD", "Dynamic Item Benchmark", "Out-Of-Vocabulary"]
-updated: 2026-12-10
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- Knowledge Tracing
+- Continual Learning
+- STTD
+- Dynamic Item Benchmark
+- Out-Of-Vocabulary
+updated: '2026-12-12'
 status: draft
 source_count: 1
 ---
@@ -24,3 +33,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-10_radar_Beyond_Closed_VocabulariesA_Be|Beyond Closed Vocabularies:A Benchmark for Continual Knowledge Tracing]] · [link](https://arxiv.org/abs/2612.14457) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Hiện tượng phát kiến kỹ năng mới vượt dữ liệu huấn luyện ở AI]]

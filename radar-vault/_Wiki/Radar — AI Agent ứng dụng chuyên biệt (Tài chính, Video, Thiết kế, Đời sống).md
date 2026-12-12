@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Stripe Link CLI
 - OpenMontage
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-08-27'
+updated: '2026-12-12'
 ---
 
 # AI Agent ứng dụng chuyên biệt (Tài chính, Video, Thiết kế, Đời sống)
@@ -44,6 +44,7 @@ updated: '2026-08-27'
 - [[2026-08-24_radar_freestyleflyawesome-gpt-image-|freestylefly/awesome-gpt-image-2]] · [link](https://github.com/freestylefly/awesome-gpt-image-2)
 
 ## Liên quan
+- [[Radar — Xu hướng Bùng nổ Lưu lượng Token và Sự Trỗi dậy của AI Agent]]
 - [[Radar — Ứng dụng AI chuyên biệt- Tài chính, Video, Dự đoán và Trò chuyện (chi tiết)]]
 - [[Radar — Ứng dụng AI chuyên biệt- Tài chính, Video, Dự đoán và Trò chuyện]]
 - [[Radar — Ứng dụng AI Agent trong các lĩnh vực chuyên biệt]]

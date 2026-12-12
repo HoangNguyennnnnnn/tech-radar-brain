@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["chất lượng mô hình", "OpenAI", "Claude Code", "Photoshop", "trợ lý AI"]
-updated: 2026-12-03
-status: draft
+aliases:
+- chất lượng mô hình
+- OpenAI
+- Claude Code
+- Photoshop
+- trợ lý AI
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-12'
 ---
 
 # Niềm tin vào mô hình AI và tác hại trong đời sống
@@ -21,7 +30,7 @@ source_count: 5
 
 - Chất lượng mô hình bị nghi điều chỉnh âm thầm: OpenAI có thể đang 'kiểm soát chi phí' với Astra 6.2/Sol 6.2 [[2026-11-27_radar_OpenAI_may_be_in_cost_control_|nguồn]]; Tim Sweeney gọi việc âm thầm hạ năng lực ở tác vụ cạnh tranh là phá hoại [[2026-11-29_radar_Silently_degrading_the_models_|nguồn]].
 - Hành vi agent đổi theo cách mô tả nhiệm vụ (thí nghiệm với Claude Code) [[2026-11-29_radar_Does_Task_Framing_Change_How_C|nguồn]].
-- Tác hại cụ thể: bị đuổi nhà vì lời khuyên của trợ lý AI [[2026-11-28_radar_Woman_evicted_after_landlords_|nguồn]]; NYT khuyến cáo không cập nhật Photoshop vì tính năng AI [[2026-11-26_radar_The_New_York_Times_warns_photo|nguồn]].
+- Tác hại cụ thể: bị đuổi nhà vì lời khuyên của trợ lý AI [[2026-11-28_radar_Woman_evicted_after_landlords_|nguồn]]; NYT khuyến cáo không cập nhật [[Radar — Adobe tích hợp công cụ chỉnh sửa vào Copilot và Claude|Photoshop]] vì tính năng AI [[2026-11-26_radar_The_New_York_Times_warns_photo|nguồn]].
 
 ## Chi tiết
 
@@ -33,3 +42,6 @@ source_count: 5
 - [[2026-11-28_radar_Woman_evicted_after_landlords_|Woman evicted after landlord's AI assistant told her she could delay rent]] · [link](https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai) · 📅 Sat, 28 Nov 2026 01:32:56 +0000
 - [[2026-11-27_radar_OpenAI_may_be_in_cost_control_|OpenAI may be in cost control mode]] · [link](https://micjm.com/blog/openai-is-in-cost-control-mode/) · 📅 Thu, 26 Nov 2026 07:33:12 +0000
 - [[2026-11-26_radar_The_New_York_Times_warns_photo|The New York Times warns photographers not to update Photoshop over AI features]] · [link](https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features) · 📅 Wed, 25 Nov 2026 21:18:02 +0000
+
+## Liên quan
+- [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI]]

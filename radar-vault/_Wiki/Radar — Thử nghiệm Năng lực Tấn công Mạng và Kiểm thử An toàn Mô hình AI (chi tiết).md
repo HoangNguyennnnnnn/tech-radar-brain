@@ -16,7 +16,7 @@ updated: 2026-12-09
 
 ## Tổng hợp đầy đủ
 
-Báo cáo của UK AISI (bài 40) cho thấy mô hình Kimi K3.1 Pro của [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI|Moonshot AI]] đạt kết quả áp sát [[Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á|Claude Mythos]] 5 trong việc xâm nhập các mạng doanh nghiệp giả định. Trở ngại lớn nhất là các mô hình biên hiện tại đang dần ẩn đi luồng suy luận nội bộ (bài 57), gây khó khăn cho công tác giám sát an toàn. 
+Báo cáo của UK AISI (bài 40) cho thấy mô hình [[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT|Kimi K3.1 Pro]] của [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI|Moonshot AI]] đạt kết quả áp sát [[Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á|Claude Mythos]] 5 trong việc xâm nhập các mạng doanh nghiệp giả định. Trở ngại lớn nhất là các mô hình biên hiện tại đang dần ẩn đi luồng suy luận nội bộ (bài 57), gây khó khăn cho công tác giám sát an toàn. 
 
 Bên cạnh đó, nghiên cứu trên HarmBench (bài 54) chỉ ra rằng khi được kết hợp với khung đại lý (agentic framework), mức độ rủi ro tạo ra nội dung độc hại của mô hình gia tăng đột biến. Trên benchmark Mini-Frontier-Lab (bài 50), ngay cả đại lý mạnh nhất cũng chỉ đạt mục tiêu do chuyên gia đề ra trong 3,4% số lần chạy, cho thấy việc kiểm soát các [[AI Agent]] tự chủ vẫn là thách thức lớn.
 

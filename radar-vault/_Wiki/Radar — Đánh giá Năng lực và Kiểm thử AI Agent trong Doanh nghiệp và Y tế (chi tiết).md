@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 9
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-12-05
+updated: '2026-12-12'
 ---
 
 # Đánh giá Năng lực và Kiểm thử AI Agent trong Doanh nghiệp và Y tế — Chi tiết
@@ -32,3 +32,6 @@ Trong môi trường doanh nghiệp và công nghiệp, Syllo-Eval ra mắt gi�
 - [[2026-12-05_radar_Beyond_Competence_On_the_Deleg|Beyond Competence: On the Delegability of Expert Work to AI Agents A Study in Clinical Research]] · [link](https://arxiv.org/abs/2612.05529) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 - [[2026-12-05_radar_An_Evaluation_Framework_for_Ag|An Evaluation Framework for Agentic AI in Manufacturing Standard Operation and Maintenance Procedures]] · [link](https://arxiv.org/abs/2612.05633) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 - [[2026-12-05_radar_A_Survey_for_LLM_Agent_Traject|A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement]] · [link](https://arxiv.org/abs/2612.05702) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Hợp tác Scale AI và Google Cloud triển khai AI Agent doanh nghiệp]]

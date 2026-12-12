@@ -13,27 +13,32 @@ aliases:
 - Meta Muse Ember 1.1
 - Google Gemini 4
 - API Pricing
-updated: '2026-12-10'
+- Stripe
+- Doanh thu AI
+- Tiêu thụ Token
+updated: '2026-12-12'
 status: draft
-source_count: 5
+source_count: 6
 ---
 
 # Xu hướng Bùng nổ Lưu lượng Token và Sự Trỗi dậy của AI Agent
 
-> 📈 Xu hướng · 5 nguồn · 🗓 🔄 Cập nhật 2026-12-10
+> 📈 Xu hướng · 6 nguồn · 🗓 🔄 Cập nhật 2026-12-12
 
 ## Điểm chính
 
-- Báo cáo OpenRouter chỉ ra 79% lưu lượng token trong tháng 11/2026 đến từ các API key của AI Agent (tăng từ 19% năm 2025).
-- Giá trung bình cho mỗi triệu token trả phí giảm 84% (từ 0,88 USD xuống 0,14 USD) trong năm 2026.
-- Meta ra mắt Muse Ember 1.1 giảm 30% chi phí token và xóa bỏ phụ phí ngữ cảnh dài (long-context premium).
-- Google cho phép người dùng gói AI Ultra sử dụng miễn phí các mô hình Gemini 4 trong 7 công cụ lập trình bên thứ ba.
+- Gần như toàn bộ top 100 công ty AI phát triển nhanh nhất trên Stripe đã nhân đôi doanh số thanh toán từ 2025 đến 2026.
+- Hơn 80% trong số top 100 công ty này tăng trưởng doanh thu thanh toán hơn gấp 3 lần.
+- OpenRouter xử lý khoảng 250 nghìn tỷ token trong tuần cuối tháng 11/2026, tăng 46 lần so với tháng 12/2025.
+- Mức chi tiêu của người dùng hiện hữu (existing-customer spending) ở các công ty AI hàng đầu tăng trung bình 65% so với cùng kỳ.
+- Một công ty AI tăng trưởng nhanh trung bình cung cấp dịch vụ tới khách hàng tại 142 quốc gia.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Xu hướng Bùng nổ Lưu lượng Token và Sự Trỗi dậy của AI Agent (chi tiết)|Xu hướng Bùng nổ Lưu lượng Token và Sự Trỗi dậy của AI Agent — chi tiết]]
 
-## Nguồn (5)
+## Nguồn (6)
+- [[2026-12-12_radar_Stripe_reports_fastest-growing|Stripe reports fastest-growing AI companies doubled payment volume in 2026]] · [link](https://digestai.news/story/stripe-reports-fastest-growing-ai-companies-doubled-payment-volume-in?utm_source=rss) · 📅 Thu, 10 Dec 2026 00:00:00 GMT
 - [[2026-12-10_radar_Meta_releases_Muse_Ember_11_wi|Meta releases Muse Ember 1.1 with 30% lower token costs]] · [link](https://digestai.news/story/meta-releases-muse-ember-1-1-with-30-lower-token-costs?utm_source=rss) · 📅 Tue, 08 Dec 2026 15:56:08 GMT
 - [[2026-12-10_radar_Google_lets_AI_Ultra_subscribe|Google lets AI Ultra subscribers use Gemini 4 in third-party coding agents]] · [link](https://digestai.news/story/google-lets-ai-ultra-subscribers-use-gemini-4-in-third-party-coding-ag?utm_source=rss) · 📅 Wed, 09 Dec 2026 22:30:00 GMT
 - [[2026-12-10_radar_OpenRouter_releases_report_sho|OpenRouter releases report showing agentic traffic drove 79% of tokens in November]] · [link](https://digestai.news/story/openrouter-releases-report-showing-agentic-traffic-drove-79-of-tokens?utm_source=rss) · 📅 Tue, 08 Dec 2026 00:00:00 GMT
@@ -41,6 +46,6 @@ source_count: 5
 - [[2026-12-09_radar_Nvidia_OpenAI_Microsoft_report|Nvidia, OpenAI, Microsoft reportedly form AI agent data consortium]] · [link](https://digestai.news/story/nvidia-openai-microsoft-and-notion-form-a-new-consortium-to-expand-sup?utm_source=rss) · 📅 Mon, 07 Dec 2026 17:00:50 GMT
 
 ## Liên quan
-- [[Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng]]
-- [[Radar — Cập nhật Thị trường và Biến động Chi phí Mô hình AI (chi tiết)]]
-- [[Radar — Cập nhật Thị trường và Biến động Chi phí Mô hình AI]]
+- [[Radar — Phân tích SEO và quảng cáo dựa trên AI (chi tiết)]]
+- [[Radar — Phân tích SEO và quảng cáo dựa trên AI]]
+- [[Radar — AI Agent ứng dụng chuyên biệt (Tài chính, Video, Thiết kế, Đời sống)]]

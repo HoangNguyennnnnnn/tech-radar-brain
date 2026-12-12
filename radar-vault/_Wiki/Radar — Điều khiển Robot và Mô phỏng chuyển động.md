@@ -12,7 +12,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-09'
+updated: '2026-12-12'
 ---
 
 # Điều khiển Robot và Mô phỏng chuyển động
@@ -33,6 +33,7 @@ updated: '2026-12-09'
 - [[2026-08-11_radar_NVlabsGR00T-WholeBodyControl|NVlabs/GR00T-WholeBodyControl]] · [link](https://github.com/NVlabs/GR00T-WholeBodyControl)
 
 ## Liên quan
+- [[Radar — Điều khiển chuyển động và tự điều chỉnh cho Robot hình người]]
 - [[Radar — Thiết bị và giải pháp điều khiển robot chuyên dụng]]
 - [[Radar — Điều khiển chuyển động và lập kế hoạch cho Robot hình người]]
 - [[Radar — Học máy tăng cường (RL) và mô phỏng robot học]]

@@ -22,7 +22,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ đã được
 * **Xu hướng tự chủ phần cứng**: Ngành công nghiệp đang chuyển dịch mạnh mẽ sang việc tự chủ phần cứng. OpenAI đã công bố kế hoạch phát triển chip suy luận "Jalapeño" hợp tác với Broadcom.
 * **Hạ tầng năng lượng**: 
   * Nhu cầu năng lượng khổng lồ cho AI thúc đẩy các dự án lớn, tiêu biểu là việc Microsoft mua điện từ nhà máy hạt nhân Three Mile Island, dẫn đến các vụ bê bối tài chính liên quan đến giao dịch nội gián.
-  * ZTE đang tích hợp hạ tầng năng lượng với hạ tầng số để hỗ trợ các trung tâm dữ liệu AI.
+  * ZTE đang tích hợp hạ tầng năng lượng với hạ tầng số để hỗ trợ các [[Radar — Tình hình tài chính và nguy cơ gián đoạn hạ tầng trung tâm dữ liệu AI|trung tâm dữ liệu AI]].
 * **[[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính|Vận tải]] thông minh**: Startup Aseon Labs đang giải quyết vấn đề "dặm chết" (deadhead miles) của [[Radar — Xe tự hành và Công nghệ Giao thông thông minh|robotaxi]] bằng các trạm sạc/vệ sinh tự động.
 
 ### 2. Kiến trúc Mô hình và Tối ưu hóa Hiệu năng

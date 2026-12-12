@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - NSA
 - Cryptography
 - AI Restrictions
 - National Security
 - Cryptographic Research
-updated: '2026-12-08'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-08'
 ---
 
 # NSA cân nhắc hạn chế công trình nghiên cứu mật mã học ứng dụng AI
@@ -22,7 +22,7 @@ source_count: 1
 
 ## Điểm chính
 
-- Cơ quan An ninh Quốc gia Mỹ (NSA) đang xem xét đưa ra các quy định hạn chế đối với những công trình nghiên cứu mật mã học có sự hỗ trợ của trí tuệ nhân tạo (AI).
+- Cơ quan An ninh Quốc gia Mỹ (NSA) đang xem xét đưa ra các quy định hạn chế đối với những công trình nghiên cứu [[Radar — Các nhà nghiên cứu mật mã phản đối chính sách hạn chế mô hình của OpenAI và|mật mã học]] có sự hỗ trợ của trí tuệ nhân tạo (AI).
 - Động thái phản ánh sự quan ngại của cơ quan an ninh trước nguy cơ AI làm thay đổi hoặc phá vỡ các tiêu chuẩn mã hóa hiện hành.
 
 ## Chi tiết

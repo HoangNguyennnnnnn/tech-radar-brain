@@ -1,6 +1,6 @@
 ---
-type: note
-aliases: []
+aliases:
+- Phát triển Phần mềm
 source_count: 7
 status: archived
 tags:
@@ -8,6 +8,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-12-10'
 ---
 

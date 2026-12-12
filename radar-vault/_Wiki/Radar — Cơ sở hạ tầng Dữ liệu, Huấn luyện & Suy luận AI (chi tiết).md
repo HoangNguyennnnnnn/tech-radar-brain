@@ -20,7 +20,7 @@ updated: 2026-09-22
 - **Tối ưu hóa suy luận & Huấn luyện**:
   - *TensorRT-LLM*: [[NVIDIA]] liên tục cập nhật các kỹ thuật tối ưu hóa như lượng tử hóa GEMM/Attention cho tạo video, tối ưu hóa giao tiếp MoE qua NVLink, và tối ưu hóa đặc thù cho DeepSeek-V4 trên phần cứng Blackwell.
   - *Higgsfield*: Giải quyết bài toán phân bổ tài nguyên tính toán, quản lý hàng đợi thử nghiệm và tích hợp CI/CD qua GitHub Actions để huấn luyện LLaMA phân tán.
-  - *mistral.rs*: Bộ công cụ suy luận bằng Rust hỗ trợ nạp [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|GGUF]], paged attention, prefix caching, thực thi code Python/Shell cục bộ và cung cấp các endpoint tương thích với Anthropic Messages API.
+  - *mistral.rs*: Bộ công cụ suy luận bằng Rust hỗ trợ nạp [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|GGUF]], paged attention, [[Radar — Khung tối ưu chi phí trợ lý bán lẻ NVIDIA Nemotron|prefix caching]], thực thi code Python/Shell cục bộ và cung cấp các endpoint tương thích với Anthropic Messages API.
   - *Tự học*: Dự án `train-llm-from-scratch` hướng dẫn tự viết toàn bộ [[Kiến trúc Transformer]] bằng PyTorch thuần (không dùng thư viện ngoài) từ tiền huấn luyện đến căn chỉnh (SFT, DPO, GRPO).
 - **Cơ sở dữ liệu & Trích xuất dữ liệu**:
   - *HelixDB*: Loại bỏ sự cần thiết của các DB riêng biệt bằng cách hợp nhất KV, tài liệu, quan hệ, đồ thị và vector vào một nền tảng duy nhất chạy cục bộ hoặc trên Helix Cloud.

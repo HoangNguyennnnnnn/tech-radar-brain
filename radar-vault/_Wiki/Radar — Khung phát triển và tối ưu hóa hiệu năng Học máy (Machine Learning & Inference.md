@@ -23,7 +23,7 @@ updated: '2026-11-21'
 
 ## Điểm chính
 
-- Các thư viện và khung phát triển tập trung vào việc tăng tốc độ huấn luyện, suy luận mô hình trên nhiều loại phần cứng (GPU, TPU, Apple Silicon).
+- Các thư viện và khung phát triển tập trung vào việc tăng tốc độ huấn luyện, suy luận mô hình trên nhiều loại phần cứng (GPU, [[Radar — Huấn luyện mô hình Olmo thế hệ mới trên hạ tầng Google Cloud TPU|TPU]], Apple Silicon).
 - JAX của Google hỗ trợ các phép biến đổi chương trình Python+NumPy, biên dịch JIT qua XLA và tự động tính đạo hàm.
 - ONNX Runtime tối ưu hóa suy luận và huấn luyện đa nền tảng cho các mô hình từ [[Radar — Hạ tầng và Công nghệ AI-ML (AI-ML Infrastructure & Core Tech)|PyTorch]], [[Radar — Thư viện lập trình, Trình biên dịch và Cơ sở hạ tầng hiệu năng cao|TensorFlow]] sang các phần cứng khác nhau.
 - [[Radar — Công nghệ Tạo Video và Đa phương tiện bằng AI|FastVideo]] cung cấp khung suy luận và hậu huấn luyện ([[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|post-training]]) tăng tốc tạo video, hỗ trợ [[Radar — Công nghệ Tạo Video và Đa phương tiện bằng AI|MLX]] trên Apple Silicon.

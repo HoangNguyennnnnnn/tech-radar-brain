@@ -23,7 +23,7 @@ updated: 2026-07-22
 - Gartner cảnh báo chi phí lập trình AI đang tăng vọt từ $20-$100 lên tới $2.000-$5.000 (thậm chí $20.000) mỗi lập trình viên/tháng do chuyển sang tính phí theo lượng tiêu thụ.
 - Khảo sát của Spacelift cho thấy 93% tổ chức gặp sự cố hạ tầng do AI gây ra, nhưng chỉ 19% có khung quản trị phù hợp.
 - Accenture nỗ lực ngăn chặn nhân viên lạm dụng AI cho các tác vụ nhỏ (như chuyển PDF sang slide) để tránh cạn kiệt tài nguyên token.
-- Khái niệm "Loop engineering" (thiết kế vòng lặp tự động gọi agent) bị chỉ trích là chiêu trò thúc đẩy tiêu thụ token vô tội vạ của các nhà cung cấp AI.
+- Khái niệm "Loop engineering" (thiết kế vòng lặp tự động gọi agent) bị chỉ trích là chiêu trò thúc đẩy [[Radar — Xu hướng Bùng nổ Lưu lượng Token và Sự Trỗi dậy của AI Agent|tiêu thụ token]] vô tội vạ của các nhà cung cấp AI.
 - Các nhà cung cấp cơ sở dữ liệu (như Pinecone với Nexus) đang chào mời giải pháp giảm số lượng cuộc gọi API đến LLM để tối ưu chi phí.
 - Gartner nhận định mối lo ngại về chi phí đám mây tăng vọt (Tokenomics) đang thúc đẩy doanh nghiệp chuyển hướng sang mua AI PC để xử lý các tác vụ AI trực tiếp trên thiết bị (on-device).
 - Việc chạy AI cục bộ trên máy tính cá nhân được kỳ vọng là giải pháp phòng ngừa hiệu quả trước các hóa đơn token đắt đỏ và khó lường từ các nhà cung cấp đám mây.

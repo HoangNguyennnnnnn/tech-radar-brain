@@ -25,7 +25,7 @@ updated: '2026-08-30'
 
 ## Điểm chính
 
-- Các cập nhật quan trọng từ các thư viện nền tảng, trình biên dịch và framework phát triển phần mềm phổ biến.
+- Các cập nhật quan trọng từ các thư viện nền tảng, trình biên dịch và framework [[Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình|phát triển phần mềm]] phổ biến.
 - TypePHP (từ Swoole) là trình biên dịch AOT (Ahead-Of-Time) cho phép biên dịch mã nguồn [[Radar — Công cụ Phát triển Phần mềm, CMS và Hệ thống|PHP]] trực tiếp thành [[Radar — Năng lực mới của LLM — mã máy, code golf, FPGA, minh hoạ bằng code|mã máy]] native (thông qua C++).
 - [[Radar — Công nghệ Tài chính & Giao dịch tự động bằng AI|GS Quant]] là bộ công cụ Python dành cho tài chính định lượng được phát triển và duy trì bởi các chuyên gia (quants) tại Goldman Sachs.
 - [[Radar — Tài nguyên học tập, Bảo mật & Công cụ hệ thống|Ghidra]] (NSA) tiếp tục là framework mã nguồn mở hàng đầu phục vụ phân tích [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]] và đảo ngược kỹ nghệ phần mềm (SRE).

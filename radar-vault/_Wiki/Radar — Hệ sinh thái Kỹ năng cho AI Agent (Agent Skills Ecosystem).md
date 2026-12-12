@@ -23,7 +23,7 @@ updated: '2026-09-14'
 
 ## Điểm chính
 
-- Xu hướng đóng gói kỹ năng (Skills) dưới dạng tệp cấu hình (như SKILL.md) để tích hợp trực tiếp vào các AI Agent (Claude Code, ChatGPT, Codex).
+- Xu hướng đóng gói kỹ năng (Skills) dưới dạng tệp cấu hình (như [[Radar — Tính năng tạo Skill và tham chiếu tài liệu trên Gemini Chrome|SKILL.md]]) để tích hợp trực tiếp vào các AI Agent (Claude Code, ChatGPT, Codex).
 - Google ra mắt thư viện `gemini-skills` giúp tăng độ chính xác khi tạo mã API lên 87% (Gemini 3 Flash) và 96% (Gemini 3.1 Pro).
 - Vercel phát triển CLI `skills` (`npx skills`) cho phép cài đặt và chạy nhanh các kỹ năng từ kho lưu trữ công khai hoặc riêng tư.
 - Các bộ kỹ năng chuyên dụng xuất hiện: `claude-red` cho bảo mật tấn công, `no-ai-slop` xóa văn phong AI sáo rỗng, và `diagram-design` tạo 38 loại biểu đồ HTML/SVG không dùng Mermaid.

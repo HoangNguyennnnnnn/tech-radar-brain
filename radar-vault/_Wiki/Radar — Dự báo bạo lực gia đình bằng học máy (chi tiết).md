@@ -16,7 +16,7 @@ updated: 2026-12-10
 
 ## Tổng hợp đầy đủ
 
-Nghiên cứu ứng dụng 8 thuật toán phân loại học máy trên dữ liệu nhân khẩu học, kinh tế xã hội và hành vi để dự báo nguy cơ bạo lực đối với phụ nữ. Việc kết hợp các thuật toán học máy giải thích được (XAI) như [[Radar — Dự báo bạo lực gia đình bằng học máy|SHAP]] và LIME giúp các nhà chính sách hiểu rõ các yếu tố ảnh hưởng hàng đầu. Kết quả cho thấy lịch sử bị bạo lực trước đó, mức độ tiêu thụ đồ uống có cồn của người phối ngẫu và mức độ tự chủ trong ra quyết định của người phụ nữ đóng vai trò quyết định trong việc định hình rủi ro.
+Nghiên cứu ứng dụng 8 thuật toán phân loại học máy trên dữ liệu nhân khẩu học, kinh tế xã hội và hành vi để dự báo nguy cơ bạo lực đối với phụ nữ. Việc kết hợp các thuật toán học máy giải thích được (XAI) như [[Radar — Dự báo bạo lực gia đình bằng học máy|SHAP]] và [[Radar — Dự báo bạo lực gia đình bằng học máy|LIME]] giúp các nhà chính sách hiểu rõ các yếu tố ảnh hưởng hàng đầu. Kết quả cho thấy lịch sử bị bạo lực trước đó, mức độ tiêu thụ đồ uống có cồn của người phối ngẫu và mức độ tự chủ trong ra quyết định của người phụ nữ đóng vai trò quyết định trong việc định hình rủi ro.
 
 ---
 

@@ -32,7 +32,7 @@ updated: 2026-12-04
 
 - [[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu|DUET]]: phát hiện 2 kiểu hỏng ngoài phân phối của mô hình [[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu|phân đoạn khối u]] trên tiêu bản số, dựa vào chính [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|embedding]] của bộ mã hoá [[2026-12-03_radar_DUET_A_Dual_Horizon_Pipeline_f|nguồn]]
 - MCSP: [[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu|sinh răng]] bị mất bằng mô hình khuếch tán có ràng buộc nhất quán nhiều góc nhìn và tiên nghiệm hình dạng [[2026-12-03_radar_MCSP_Incorporating_multi-view_|nguồn]]
-- Mô phỏng nhiễu ở từng điện cực và dựng lại điện tâm đồ 12 chuyển đạo bị nhiễu, có thử với nhiễu thật [[2026-12-03_radar_Electrode-level_artifact_simul|nguồn]]
+- Mô phỏng nhiễu ở từng điện cực và dựng lại [[Radar — AI chẩn đoán qua ảnh bệnh học, mắt, răng, tim và tiêu bản máu|điện tâm đồ]] 12 chuyển đạo bị nhiễu, có thử với nhiễu thật [[2026-12-03_radar_Electrode-level_artifact_simul|nguồn]]
 
 ## Nguồn (11)
 - [[2026-12-03_radar_DUET_A_Dual_Horizon_Pipeline_f|DUET: A Dual Horizon Pipeline for Uncertainty-Aware Tumor Segmentation]] · [link](https://arxiv.org/abs/2612.02849) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-12-09
+updated: '2026-12-12'
 ---
 
 # Khung thế giới và mô hình hành động thế giới trong robot — Chi tiết
@@ -29,3 +29,6 @@ Về mặt kiến trúc, *StateWAM* giải quyết thách thức quan sát một
 - [[2026-12-09_radar_RoT-WAM_Refinement_of_Transiti|RoT-WAM: Refinement of Transitions for World-Action Models]] · [link](https://arxiv.org/abs/2612.11791) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_Scaling_Quadruped_World_Models|Scaling Quadruped World Models: A 120-Million-Parameter Predictive Model of the Unitree Go2]] · [link](https://arxiv.org/abs/2612.11790) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_Sensorimotor_World_Models_Perc|Sensorimotor World Models: Perception for Action via Inverse Dynamics]] · [link](https://arxiv.org/abs/2606.20104) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Mô hình thế giới trong dự đoán động lực học robot]]

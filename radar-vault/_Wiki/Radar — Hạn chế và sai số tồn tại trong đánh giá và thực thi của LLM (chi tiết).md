@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-04
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-12-12'
 status: draft
 source_count: 6
 ---
@@ -27,3 +31,6 @@ Trong lĩnh vực lập trình chuyên biệt, RBioBench (296 tác vụ Biocondu
 - [[2026-12-04_radar_MergeReady-Bench_Evaluating_an|MergeReady-Bench: Evaluating and Improving Coding Agents Beyond Test Passing]] · [link](https://arxiv.org/abs/2612.02506) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_Looking_Is_Not_Grounding_Bette|Looking Is Not Grounding: Better-Localized Attention Does Not Ensure Grounded VLM Behavior]] · [link](https://arxiv.org/abs/2612.03353) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_LatentCommBench_Benchmarking_a|LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems]] · [link](https://arxiv.org/abs/2612.03355) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tối ưu hóa LLM gia sư dựa trên mô hình phản hồi học sinh thực tế]]

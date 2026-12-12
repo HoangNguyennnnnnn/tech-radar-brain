@@ -1,8 +1,20 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["Red Teaming", "LingBot-Map", "V3R1T4S", "Decepticon", "G0DM0D3", "Red Team", "Jailbreak", "Shodan"]
-updated: 2026-12-03
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- Red Teaming
+- LingBot-Map
+- V3R1T4S
+- Decepticon
+- G0DM0D3
+- Red Team
+- Jailbreak
+- Shodan
+updated: '2026-12-12'
 status: draft
 source_count: 6
 ---
@@ -33,6 +45,7 @@ source_count: 6
 - [[2026-10-07_radar_achilleanshodan-python|achillean/shodan-python]] · [link](https://github.com/achillean/shodan-python)
 
 ## Liên quan
+- [[Radar — Nền tảng red-teaming DecodingTrust-Lab đánh giá rủi ro AI Agent]]
 - [[Radar — AI An ninh Mạng, Tấn công Tự động & Điều tra Kỹ thuật số]]
 - [[Radar — AI trong Robot, Nghiên cứu Khoa học và Giáo dục]]
 - [[Radar — AI Chuyên sâu- RAG Đồ thị, An ninh Mạng, Tái tạo 3D & Khoa học]]

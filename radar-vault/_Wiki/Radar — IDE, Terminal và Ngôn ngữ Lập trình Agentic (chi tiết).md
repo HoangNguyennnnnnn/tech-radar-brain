@@ -16,7 +16,7 @@ updated: 2026-11-02
 
 ## Tổng hợp đầy đủ
 
-Các môi trường phát triển phần mềm đang tái cấu trúc giao diện và ngôn ngữ để tương thích tối đa với Agent:
+Các môi trường [[Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình|phát triển phần mềm]] đang tái cấu trúc giao diện và ngôn ngữ để tương thích tối đa với Agent:
 - **[[Radar — IDE, Terminal và Ngôn ngữ Lập trình Agentic|ThinkRail]]** (Bài 28): Agentic IDE từ JetBrains xây dựng quanh Agent lập trình `pi`. Mọi phiên xử lý code được cô lập trong các nhánh git-worktree riêng biệt, giúp Agent làm việc song song mà không ảnh hưởng tới mã nguồn chính. Tích hợp tri thức dự án qua các bản đặc tả động (living specs).
 - **Bend 2** (Bài 38): Ngôn ngữ lập trình tốc độ cao biên dịch ra C (CPU) và CUDA (GPU). Ngôn ngữ sử dụng tính chất thuần túy, kiểu dữ liệu mạnh và tính tuyến tính để kiểm tra tính đúng đắn của chương trình bằng các phép chứng minh toán học (proofs) trong chưa đầy 1 giây, ngăn chặn các lỗi lập trình do AI tạo ra.
 - **Kimi Code CLI** (Bài 29): Agent lập trình dòng lệnh từ Moonshot AI phân phối dạng single-binary. Có khả năng đọc/sửa code, thực thi lệnh shell, tìm kiếm tệp và duyệt web, tích hợp sẵn mô hình Kimi.

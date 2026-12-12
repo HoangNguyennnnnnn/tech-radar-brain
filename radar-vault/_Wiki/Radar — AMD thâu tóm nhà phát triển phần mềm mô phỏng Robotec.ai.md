@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["AMD", "Robotec.ai", "Kria AI", "Ryzen AI", "Virtual Simulation", "Liquid AI"]
-updated: 2026-12-08
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- AMD
+- Robotec.ai
+- Kria AI
+- Ryzen AI
+- Virtual Simulation
+- Liquid AI
+updated: '2026-12-12'
 status: draft
 source_count: 1
 ---
@@ -24,3 +34,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-08_radar_AMD_acquires_robotics_simulati|AMD acquires robotics simulation developer Robotec.ai]] · [link](https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/) · 📅 Mon, 07 Dec 2026 22:08:42 +0000
+
+## Liên quan
+- [[Radar — Ứng dụng AI trong Công nghiệp và Robot]]

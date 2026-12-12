@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Cuộc chiến thiết bị phần cứng AI
 - tranh chấp nhân sự giữa Apple
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: 2026-07-22
+updated: '2026-12-12'
 ---
 
 # Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI
@@ -45,6 +45,7 @@ updated: 2026-07-22
 - [[2026-07-14_radar_OpenAI_pushes_back_on_Apple_tr|OpenAI pushes back on Apple trade secret lawsuit]] · [link](https://techcrunch.com/2026/07/14/openai-pushes-back-on-apple-trade-secret-lawsuit/) · 📅 Tue, 14 Jul 2026 22:07:42 +0000
 
 ## Liên quan
+- [[Radar — OpenAI hoãn lịch ra mắt thiết bị phần cứng tiêu dùng sang năm 2027]]
 - [[Radar — Tranh chấp pháp lý, Bản quyền và Giám sát AI tại nơi làm việc]]
 - [[Radar — Xu hướng mã nguồn mở và tự chủ AI của doanh nghiệp (chi tiết)]]
 - [[Radar — Tranh chấp Pháp lý, Cáo buộc & Đạo đức Kinh doanh Công nghệ (chi tiết)]]

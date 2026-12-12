@@ -11,7 +11,7 @@ aliases:
 - CUGA Agent
 - GitHub Watcher
 - Workspace
-updated: '2026-12-10'
+updated: '2026-12-12'
 status: draft
 source_count: 3
 ---
@@ -36,6 +36,7 @@ source_count: 3
 - [[2026-12-10_radar_Agents_That_Wake_Up_How_CUGA_L|Agents That Wake Up: How CUGA Listens, Acts and Reports Back]] · [link](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up) · 📅 Wed, 09 Dec 2026 17:04:49 GMT
 
 ## Liên quan
+- [[Radar — Hợp tác Scale AI và Google Cloud triển khai AI Agent doanh nghiệp]]
 - [[Radar — Tự động hóa Sửa lỗi Phần mềm bằng AI Agent trong Doanh nghiệp]]
 - [[Radar — Mô Hình AI Doanh Nghiệp và Nghiên Cứu Robot Học Từ Google Và NVIDIA]]
 - [[Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng]]

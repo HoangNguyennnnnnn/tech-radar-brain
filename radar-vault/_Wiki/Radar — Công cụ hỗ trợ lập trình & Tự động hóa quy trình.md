@@ -28,7 +28,7 @@ updated: '2026-12-01'
 ## Điểm chính
 
 - Mở rộng khả năng của các [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI coding agent]] thông qua các "Skill" (kỹ năng) chuyên biệt.
-- Tự động hóa các tác vụ phức tạp: review code, săn lỗi bảo mật (red-teaming), phát triển game và quản lý hạ tầng.
+- Tự động hóa các tác vụ phức tạp: review code, săn lỗi bảo mật ([[Radar — Nền tảng red-teaming DecodingTrust-Lab đánh giá rủi ro AI Agent|red-teaming]]), phát triển game và quản lý hạ tầng.
 - Xu hướng "ghi lại thao tác" (record-and-replay) để tạo ra các quy trình tự động hóa có thể tái sử dụng.
 
 ## Chi tiết

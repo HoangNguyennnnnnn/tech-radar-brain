@@ -36,7 +36,7 @@ updated: '2026-09-20'
 - Agent Substrate (dự án không chính thức của Google) cung cấp môi trường runtime mật độ cao, tối ưu hóa tài nguyên chạy agent quy mô lớn.
 - Letta Code tạo ra các agent có trạng thái (stateful), sở hữu bộ nhớ dài hạn, danh tính và khả năng tự học hỏi theo thời gian.
 - Maka (thuộc Apache) và Magnitude tập trung vào giải pháp [[AI Agent]] chạy [[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|local-first]], [[Radar — Rủi rủi vận hành, bảo mật dữ liệu và gánh nặng chi phí của các mô hình AI lớn|bảo mật dữ liệu]] tuyệt đối trên thiết bị người dùng.
-- Superpowers định hình một phương pháp luận phát triển phần mềm hoàn chỉnh cho các coding agent dựa trên các kỹ năng có thể tái sử dụng.
+- Superpowers định hình một phương pháp luận [[Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình|phát triển phần mềm]] hoàn chỉnh cho các coding agent dựa trên các kỹ năng có thể tái sử dụng.
 
 ## Chi tiết
 

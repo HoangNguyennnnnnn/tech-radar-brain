@@ -16,7 +16,7 @@ updated: 2026-12-02
 
 ## Tổng hợp đầy đủ
 
-Các công cụ hạ tầng bổ trợ cho quy trình phát triển phần mềm và tối ưu hóa chi phí AI:
+Các công cụ hạ tầng bổ trợ cho quy trình [[Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình|phát triển phần mềm]] và tối ưu hóa chi phí AI:
 - **oxc-project/[[Radar — Công cụ hỗ trợ Lập trình, Trình biên dịch và Gateway AI|tsrs]]**: Bản chuyển thể (port) bằng Rust của trình kiểm tra kiểu (type checker) cho TypeScript 7. Mục tiêu tương thích 100%, sử dụng ít bộ nhớ hơn và tốc độ kiểm tra nhanh hơn so với trình biên dịch gốc.
 - **OmniRoute**: AI Gateway mã nguồn mở (MIT) hỗ trợ định tuyến đến 375 nhà cung cấp API (bao gồm 150+ kênh miễn phí) và 1.400+ mô hình. Tích hợp nén dữ liệu token (RTK+Caveman) giúp tiết kiệm 15-95% dung lượng token gửi đi.
 - **CC-Switch CLI**: Công cụ giao diện dòng lệnh TUI/CLI hỗ trợ chuyển đổi linh hoạt giữa các nhà cung cấp API cho Claude Code, Codex, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] CLI, OpenCode, Hermes...

@@ -31,7 +31,7 @@ updated: '2026-12-10'
 - Nghiên cứu chứng minh mô hình đạt điểm quên trung bình tốt vẫn có thể tiết lộ dữ liệu gốc dưới cơ chế giải mã ngẫu nhiên.
 - Đề xuất khung RSU (Risk-Sensitive Unlearning) tối ưu hóa việc duy trì tri thức đồng thời giới hạn ngân sách rủi ro rò rỉ dữ liệu.
 - RSU sử dụng các đại diện rủi ro SmoothMax hoặc Conditional Value-at-Risk (CVaR) để kiểm soát các trường hợp rò rỉ nghiêm trọng nhất.
-- Kiểm thử trên Llama-3.2-1B-Instruct và OLMo-1B-0724 cho thấy RSU-CVaR đạt 0 mục rò rỉ dư thừa trên tập TOFU forget10.
+- Kiểm thử trên Llama-3.2-1B-Instruct và [[Radar — Huấn luyện mô hình Olmo thế hệ mới trên hạ tầng Google Cloud TPU|OLMo]]-1B-0724 cho thấy RSU-CVaR đạt 0 mục rò rỉ dư thừa trên tập TOFU forget10.
 
 ## Chi tiết
 

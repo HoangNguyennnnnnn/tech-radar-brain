@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-12-10
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+updated: '2026-12-12'
 status: draft
 source_count: 7
 ---
@@ -26,3 +30,6 @@ Trước sự bùng nổ này, Thượng nghị sĩ Josh Hawley đã giới thi�
 - [[2026-12-10_radar_Nscale_pauses_construction_at_|Nscale pauses construction at West Virginia data centre over financing]] · [link](https://www.aiaffairs.com/markets/nscale-pauses-west-virginia-monarch-campus-financing/) · 📅 Thu, 10 Dec 2026 03:35:56 +0000
 - [[2026-12-10_radar_Hawley_proposes_a_one-year_fed|Hawley proposes a one-year federal pause on AI data centre construction]] · [link](https://www.aiaffairs.com/government/hawley-one-year-ai-data-centre-moratorium-bill/) · 📅 Wed, 09 Dec 2026 23:10:57 +0000
 - [[2026-12-10_radar_Fitch_says_AI_infrastructure_d|Fitch says AI infrastructure debt could spread losses across markets]] · [link](https://www.aiaffairs.com/markets/fitch-ai-infrastructure-debt-contagion-risk/) · 📅 Thu, 10 Dec 2026 05:20:57 +0000
+
+## Liên quan
+- [[Radar — Tình hình tài chính và nguy cơ gián đoạn hạ tầng trung tâm dữ liệu AI]]

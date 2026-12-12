@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - CellGemma
 - CodonFM
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-03
+updated: '2026-12-12'
 ---
 
 # Mô hình nền sinh học và AI cho khám phá thuốc
@@ -38,3 +38,6 @@ updated: 2026-12-03
 - [[2026-12-02_radar_CellGemma_Model_built_to_help_|CellGemma – Model built to help accelerate discovery of new cancer therapies]] · [link](https://deepmind.google/models/gemma/cellgemma/) · 📅 Wed, 02 Dec 2026 08:41:23 +0000
 - [[2026-12-02_radar_Boost_Protein_Expression_and_P|Boost Protein Expression and Predict Variant Effects with CodonFM 5B]] · [link](https://developer.nvidia.com/blog/boost-protein-expression-and-predict-variant-effects-with-codonfm-5b/) · 📅 2026-12-01T22:33:11Z
 - [[2026-12-02_radar_CellGemma_Predicting_cell_resp|CellGemma: Predicting cell responses to help accelerate cancer research]] · [link](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) · 📅 Tue, 01 Dec 2026 17:06:27 +0000
+
+## Liên quan
+- [[Radar — Ứng dụng trí tuệ nhân tạo trong y sinh, hóa học và chẩn đoán công nghiệp]]

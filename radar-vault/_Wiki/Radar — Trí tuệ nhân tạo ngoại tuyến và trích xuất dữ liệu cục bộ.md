@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Local LLM
 - llama.cpp
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-12-04'
 ---
 
@@ -26,7 +26,7 @@ updated: '2026-12-04'
 - Xu hướng chạy mô hình ngôn ngữ lớn (LLM) hoàn toàn ngoại tuyến và bảo mật tăng mạnh với các công cụ như **NobodyWho** và **Atomic Chat**, hỗ trợ gọi hàm (tool calling) tự động và tương thích với API OpenAI.
 - Trình suy luận mô hình khuếch tán **stable-diffusion.cpp** (viết bằng C/C++ dựa trên ggml) liên tục cập nhật, hỗ trợ các mô hình mới nhất như Qwen-Image-2.1 và LTX-2.5.
 - **AgenticSeek** mang đến giải pháp thay thế hoàn toàn cục bộ cho Manus AI, cho phép duyệt web, lập trình và lên kế hoạch tự động mà không cần API đám mây hay chi phí thuê bao.
-- Các ứng dụng quản lý thông tin cá nhân tích hợp AI cục bộ xuất hiện: **Laya** (trung tâm thông báo AI tổng hợp Slack, Gmail, GitHub) và **Lap** (trình quản lý ảnh bảo mật tích hợp AI tìm kiếm nội bộ).
+- Các ứng dụng quản lý thông tin cá nhân tích hợp AI cục bộ xuất hiện: **Laya** (trung tâm thông báo AI tổng hợp Slack, [[Radar — Bảo mật dữ liệu trên ứng dụng email Sunflower AI|Gmail]], GitHub) và **Lap** (trình quản lý ảnh bảo mật tích hợp AI tìm kiếm nội bộ).
 - Google phát triển **langextract**, thư viện Python giúp trích xuất thông tin có cấu trúc từ văn bản không cấu trúc với khả năng đối chiếu nguồn gốc chính xác.
 
 ## Chi tiết

@@ -29,7 +29,7 @@ updated: 2026-12-04
 3 bài arXiv (3/12) về khôi phục và tô màu ảnh, video.
 
 - Benchmark đầu tiên cho [[Radar — Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng|tô màu video]] và lan truyền màu, so sánh 13 phương pháp trong nhiều điều kiện [[2026-12-03_radar_A_Comprehensive_Benchmark_for_|nguồn]]
-- [[Radar — Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng|VAE]] trong mô hình khuếch tán ẩn làm mất chi tiết tần số cao ở latent độ phân giải thấp; đề xuất VAE điều hướng theo tần số để khôi phục chi tiết [[2026-12-03_radar_Frequency-Steered_VAEs_Restori|nguồn]]
+- [[Radar — Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng|VAE]] trong mô hình khuếch tán ẩn làm mất chi tiết tần số cao ở latent độ phân giải thấp; đề xuất [[Radar — Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng|VAE]] điều hướng theo tần số để khôi phục chi tiết [[2026-12-03_radar_Frequency-Steered_VAEs_Restori|nguồn]]
 - Khôi phục ảnh với suy luận động: dùng độ trôi quỹ đạo để chỉnh lịch lấy mẫu riêng cho từng vùng ảnh có mức hỏng khác nhau [[2026-12-03_radar_Trajectory_Drift_Guides_Dynami|nguồn]]
 
 ## Nguồn (9)

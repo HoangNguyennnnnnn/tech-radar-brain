@@ -12,7 +12,7 @@ aliases:
 - DUNE
 - CALICO
 - Task-State World Model
-updated: '2026-12-09'
+updated: '2026-12-12'
 status: draft
 source_count: 5
 ---
@@ -41,6 +41,7 @@ source_count: 5
 - [[2026-12-04_radar_CALICO_Why_Planning_Agents_Bec|CALICO: Why Planning Agents Become Overconfident When Composing Heterogeneous World Models]] · [link](https://arxiv.org/abs/2612.03945) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình thế giới trong dự đoán động lực học robot]]
 - [[Radar — Robot thao tác và lập kế hoạch vật lý dựa trên mô hình VLA]]
 - [[Radar — Khung thế giới và mô hình hành động thế giới trong robot]]
 - [[Radar — Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot]]

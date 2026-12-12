@@ -16,7 +16,7 @@ updated: 2026-12-03
 
 ## Tổng hợp đầy đủ
 
-Lĩnh vực phát triển phần mềm tiếp tục chứng kiến sự ra đời và cải tiến của nhiều công cụ và nền tảng, giúp đơn giản hóa quy trình, nâng cao chất lượng code và mở rộng khả năng sáng tạo.
+Lĩnh vực [[Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình|phát triển phần mềm]] tiếp tục chứng kiến sự ra đời và cải tiến của nhiều công cụ và nền tảng, giúp đơn giản hóa quy trình, nâng cao chất lượng code và mở rộng khả năng sáng tạo.
 **Phát triển Đa nền tảng:**
 - `Flutter` (5) của Google là SDK giúp xây dựng trải nghiệm người dùng đẹp, nhanh cho mobile, web và desktop từ một codebase duy nhất. Flutter hoạt động với code hiện có, được sử dụng rộng rãi và là mã nguồn mở.
 **Mô phỏng và Phần cứng Nhúng:**

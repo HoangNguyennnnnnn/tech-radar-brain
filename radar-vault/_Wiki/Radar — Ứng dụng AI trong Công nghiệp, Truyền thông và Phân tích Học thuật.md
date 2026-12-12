@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Ứng dụng AI trong Công nghiệp
 - Phân tích Học thuật
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-07-22'
+updated: '2026-12-12'
 ---
 
 # Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật
@@ -35,6 +35,7 @@ updated: '2026-07-22'
 - [[2026-06-24_radar_Exploring_Academic_Influence_o|Exploring Academic Influence of Algorithms by Co-occurrence Network Based on Full-text of Academic Papers]] · [link](https://arxiv.org/abs/2606.24099) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Phân tích cơ chế Transformer, bài toán động lực học và chỉnh sửa chuyển động]]
 - [[Radar — AI trong Công nghiệp, Y tế & Khoa học]]
 - [[Radar — Nghiên cứu AI- Thị giác máy tính, Gaussian Splatting và định vị không gian]]
 - [[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính]]

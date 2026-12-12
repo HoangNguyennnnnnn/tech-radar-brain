@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 10
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-10-19'
-status: draft
-source_count: 10
 ---
 
 # Nền tảng xây dựng & Chạy AI Agent cục bộ — Chi tiết
@@ -18,7 +18,7 @@ source_count: 10
 
 - **Xây dựng ứng dụng:** `Dyad`, `Locally Uncensored` và `Open Intelligent UI` cung cấp giao diện để người dùng tạo, chạy và tương tác với các agent ngay trên desktop.
 - **Nền tảng doanh nghiệp:** `MaxKB` tập trung vào RAG pipeline và quy trình làm việc (workflow) cho doanh nghiệp, hỗ trợ nhiều mô hình từ private đến public.
-- **Công cụ chuyên biệt:** `G0DM0D3` tập trung vào nghiên cứu nhận thức và red-teaming; `REA` (Reverse Engineer Anything) cho phép agent phân tích ngược các ứng dụng và mã nhị phân; `nao` hỗ trợ phân tích dữ liệu thông qua ngôn ngữ tự nhiên.
+- **Công cụ chuyên biệt:** `G0DM0D3` tập trung vào nghiên cứu nhận thức và [[Radar — Nền tảng red-teaming DecodingTrust-Lab đánh giá rủi ro AI Agent|red-teaming]]; `REA` (Reverse Engineer Anything) cho phép agent phân tích ngược các ứng dụng và mã nhị phân; `nao` hỗ trợ phân tích dữ liệu thông qua ngôn ngữ tự nhiên.
 
 ## Nguồn (10)
 - [[2026-10-16_radar_isairjarvis|isair/jarvis]] · [link](https://github.com/isair/jarvis)

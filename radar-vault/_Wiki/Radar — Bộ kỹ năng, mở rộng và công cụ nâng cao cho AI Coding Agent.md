@@ -28,7 +28,7 @@ updated: 2026-12-03
 ## Điểm chính
 
 - CC-Switch CLI hỗ trợ chuyển đổi linh hoạt các CLI agent như Claude Code, Codex, Gemini CLI.
-- Claude-BugHunter nạp 83 kỹ năng bảo mật và 681 mẫu lỗ hổng cho Claude Code phục vụ red-teaming.
+- Claude-BugHunter nạp 83 kỹ năng bảo mật và 681 mẫu lỗ hổng cho Claude Code phục vụ [[Radar — Nền tảng red-teaming DecodingTrust-Lab đánh giá rủi ro AI Agent|red-teaming]].
 - Claude Code Game Studios biến một phiên AI thành studio [[Radar — Coding agent làm game và AI chơi thử game|phát triển game]] với 49 agent chuyên biệt.
 - mini-swe-agent đạt trên 74% điểm số SWE-bench verified chỉ với khoảng 100 dòng mã Python.
 - Microsoft ra mắt Skill Recorder tự động ghi lại thao tác màn hình để tạo thành AI Skill cho Copilot.

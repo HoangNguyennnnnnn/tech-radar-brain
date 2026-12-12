@@ -12,7 +12,7 @@ aliases:
 - HumanoidDojo
 - HanToken
 - Robot Manipulation
-updated: '2026-12-09'
+updated: '2026-12-12'
 status: draft
 source_count: 5
 ---
@@ -41,6 +41,7 @@ source_count: 5
 - [[2026-12-09_radar_HanToken_Compact_Visuomotor_Po|HanToken: Compact Visuomotor Policies for Bimanual Dexterous Imitation]] · [link](https://arxiv.org/abs/2612.12561) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Bộ thích ứng RayWrist khôi phục góc nhìn cổ tay cho mô hình VLA]]
 - [[Radar — Điều khiển chuyển động và lập kế hoạch cho Robot hình người]]
 - [[Radar — AI trong Robot Tự chủ (Physical AI) và Giao diện Người dùng (GUI Agents)]]
 - [[Radar — Kỹ thuật điều khiển, thao tác an toàn và quản lý bộ nhớ cho robot (chi tiết)]]

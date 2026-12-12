@@ -16,7 +16,7 @@ updated: '2026-09-14'
 
 ## Tổng hợp đầy đủ
 
-Các tài liệu này đóng vai trò là "bộ não" cho người học. **System Design Primer** là nguồn tài liệu chuẩn cho phỏng vấn thiết kế hệ thống. **[[Radar — Khung phát triển và Đào tạo AI Agent (Agent Frameworks & Training)|ai-agents-from-zero]]** cung cấp lộ trình toàn diện cho kỹ sư [[AI Agent]], từ lý thuyết đến triển khai thực tế. **aws-[[Radar — Hệ sinh thái Công cụ và Hạ tầng Mã nguồn Mở cho DevOps và Kubernetes|devops]]-zero-to-hero** hỗ trợ kỹ sư [[Radar — Hệ sinh thái Công cụ và Hạ tầng Mã nguồn Mở cho DevOps và Kubernetes|DevOps]] nắm vững hạ tầng đám mây trong 30 ngày.
+Các tài liệu này đóng vai trò là "bộ não" cho người học. **System Design Primer** là nguồn tài liệu chuẩn cho phỏng vấn thiết kế hệ thống. **[[Radar — Khung phát triển và Đào tạo AI Agent (Agent Frameworks & Training)|ai-agents-from-zero]]** cung cấp lộ trình toàn diện cho kỹ sư [[AI Agent]], từ lý thuyết đến triển khai thực tế. **aws-[[Radar — Hệ sinh thái Công cụ và Hạ tầng Mã nguồn Mở cho DevOps và Kubernetes|devops]]-zero-to-hero** hỗ trợ kỹ sư [[Radar — Hệ sinh thái Công cụ và Hạ tầng Mã nguồn Mở cho DevOps và Kubernetes|DevOps]] nắm vững [[Radar — Hạ tầng đám mây, Trung tâm dữ liệu và Thách thức về năng lượng, bảo mật|hạ tầng đám mây]] trong 30 ngày.
 
 ## Nguồn (3)
 - [[2026-08-06_radar_iam-veeramallaaws-devops-zero-|iam-veeramalla/aws-devops-zero-to-hero]] · [link](https://github.com/iam-veeramalla/aws-devops-zero-to-hero)

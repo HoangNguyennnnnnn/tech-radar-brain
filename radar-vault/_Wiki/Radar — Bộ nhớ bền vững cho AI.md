@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Supermemory
 - Funes
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-09-11'
+updated: '2026-12-12'
 ---
 
 # Bộ nhớ bền vững cho AI
@@ -37,6 +37,7 @@ updated: '2026-09-11'
 - [[2026-09-09_radar_huggingfacefunes|huggingface/funes]] · [link](https://github.com/huggingface/funes)
 
 ## Liên quan
+- [[Radar — Bộ kiểm thử recall-eval cho công cụ bộ nhớ của Agent lập trình]]
 - [[Radar — Hệ thống bộ nhớ & Cơ sở dữ liệu vector cho AI Agent]]
 - [[Radar — Bộ nhớ, Tìm kiếm & Trích xuất tri thức cho AI]]
 - [[Radar — Bộ nhớ dài hạn và Quản lý ngữ cảnh cho AI Agent]]

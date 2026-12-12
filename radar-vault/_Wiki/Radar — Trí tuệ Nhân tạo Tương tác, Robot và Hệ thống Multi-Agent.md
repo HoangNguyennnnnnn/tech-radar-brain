@@ -13,7 +13,7 @@ aliases:
 - APRO
 - LightMem-Ego
 - LION
-updated: '2026-12-04'
+updated: '2026-12-12'
 status: draft
 source_count: 9
 ---
@@ -46,6 +46,8 @@ source_count: 9
 - [[2026-12-04_radar_Learning_over_Imagined_Observa|Learning over Imagined Observations for N-Agent Ad Hoc Teamwork]] · [link](https://arxiv.org/abs/2612.03884) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Giám sát, lọc an toàn và tự cải thiện chính sách robot]]
+- [[Radar — Agent robot di động và định hướng trong môi trường không gian]]
 - [[Radar — 1. Hệ thống AI cho Robot & Điều khiển thực tế]]
 - [[Radar — Robot, AI Thể hóa & Bộ nhớ Mô hình Thế giới]]
 - [[Radar — Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot (chi tiết)]]

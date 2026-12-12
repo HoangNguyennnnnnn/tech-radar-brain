@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 7
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-06-30
+updated: '2026-12-12'
 ---
 
 # Nghiên cứu Tối ưu hóa Kiến trúc Transformer & Học máy (Transformer Optimization  — Chi tiết
@@ -34,3 +34,6 @@ updated: 2026-06-30
 - [[2026-06-30_radar_The_Context-Ready_Transformer|The Context-Ready Transformer]] · [link](https://arxiv.org/abs/2606.27538) · 📅 Mon, 29 Jun 2026 00:00:00 -0400
 - [[2026-06-30_radar_Flexformer_Flexible_Linear_Tra|Flexformer: Flexible Linear Transformer with Learnable Attention Kernel]] · [link](https://arxiv.org/abs/2606.27748) · 📅 Mon, 29 Jun 2026 00:00:00 -0400
 - [[2026-06-30_radar_Layerwise_Progressive_Freezing|Layerwise Progressive Freezing: A Training Scaffold for Depth-Scalable Binary Networks]] · [link](https://arxiv.org/abs/2606.27759) · 📅 Mon, 29 Jun 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Phân tích cơ chế Transformer, bài toán động lực học và chỉnh sửa chuyển động]]

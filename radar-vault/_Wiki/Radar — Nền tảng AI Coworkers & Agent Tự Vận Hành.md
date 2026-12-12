@@ -23,7 +23,7 @@ updated: '2026-11-02'
 
 ## Điểm chính
 
-- Các giải pháp thay thế mã nguồn mở cho Claude Duet, Grok Bot, OpenAI Dots và Meta Muse bùng nổ.
+- Các giải pháp thay thế mã nguồn mở cho [[Radar — Hệ sinh thái trợ lý cá nhân và Agent công việc Claude Duet|Claude Duet]], Grok Bot, OpenAI Dots và Meta Muse bùng nổ.
 - [[AI Agent]] được cấp "máy tính riêng", bộ nhớ tự điều hành, quy trình làm việc độc lập và cơ chế phê duyệt từ con người.
 - Ứng dụng đa dạng từ quản trị dự án ([[Radar — Hạ tầng Nền tảng Web, CMS và Quản lý Dự án Phối hợp AI|It's a Plan]]), CRM chuyên dụng cho Agent ([[Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent|Comp AI CRM]]) đến hệ điều hành Agent đa nhiệm (PilotDeck).
 

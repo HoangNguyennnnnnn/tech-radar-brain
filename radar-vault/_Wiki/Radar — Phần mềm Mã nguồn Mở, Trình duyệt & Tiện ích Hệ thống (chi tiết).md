@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 15
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-11-30'
-status: draft
-source_count: 15
 ---
 
 # Phần mềm Mã nguồn Mở, Trình duyệt & Tiện ích Hệ thống — Chi tiết
@@ -20,7 +20,7 @@ Sự phát triển của các phần mềm mã nguồn mở đang mang lại nh�
 
 Về trình duyệt và môi trường làm việc trên máy tính, Ardia phát hành trình duyệt Chromium cho macOS tích hợp sẵn tính năng chia 3 màn hình, Picture-in-Picture linh hoạt và trình chặn quảng cáo uBlock Origin. NyaTerm xây dựng không gian làm việc terminal từ khung GPUI, tích hợp sẵn trợ lý AI hỗ trợ chế độ Hỏi (Ask) và chế độ Agent (tự động chạy chuỗi lệnh terminal có kiểm soát rủi ro). Trong mảng chạy LLM offline, ứng dụng Jan củng cố giao diện thay thế ChatGPT, tích hợp máy chủ API tương thích OpenAI ở cổng localhost:1337 và hỗ trợ kết nối MCP.
 
-Ở nhóm công cụ hệ thống và lập trình, NGINX công bố tài liệu và cấu hình chuẩn cho các tính năng TLS, Load Balancing và Content Caching. Apache Airflow duy trì vị thế nền tảng điều phối luồng công việc (DAGs) bằng mã nguồn Python. Dự án app-store-compliance tổng hợp 117 dạng từ chối ứng dụng phổ biến trên App Store/Google Play cùng 95 mốc thời hạn pháp lý (như EU AI Act, COPPA) thành bộ quy tắc tự động quét cho các AI coding agent. Cuối cùng, pr-agent duy trì công cụ đánh giá PR tự động bằng AI trên GitHub/GitLab, còn BleachBit cập nhật tính năng dọn dẹp hệ thống freeing dung lượng đĩa cứng trên Windows và Linux.
+Ở nhóm công cụ hệ thống và lập trình, NGINX công bố tài liệu và cấu hình chuẩn cho các tính năng TLS, Load Balancing và Content Caching. Apache Airflow duy trì vị thế nền tảng điều phối luồng công việc (DAGs) bằng mã nguồn Python. Dự án app-store-compliance tổng hợp 117 dạng từ chối ứng dụng phổ biến trên App Store/Google Play cùng 95 mốc thời hạn pháp lý (như EU AI Act, COPPA) thành bộ quy tắc tự động quét cho các AI coding agent. Cuối cùng, pr-agent duy trì công cụ đánh giá PR tự động bằng AI trên GitHub/[[Radar — GitLab chèn hướng dẫn HTML ẩn nhắm vào AI Agent|GitLab]], còn BleachBit cập nhật tính năng dọn dẹp hệ thống freeing dung lượng đĩa cứng trên Windows và Linux.
 
 ## Nguồn (15)
 - [[2026-11-29_radar_NYLLON-SOFTWARESignuDoc|NYLLON-SOFTWARE/SignuDoc]] · [link](https://github.com/NYLLON-SOFTWARE/SignuDoc)

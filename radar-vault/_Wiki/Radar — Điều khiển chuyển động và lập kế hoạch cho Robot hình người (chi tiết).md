@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 2
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-09
+updated: '2026-12-12'
 ---
 
 # Điều khiển chuyển động và lập kế hoạch cho Robot hình người — Chi tiết
@@ -23,3 +23,6 @@ Việc bắt chước chuyển động con người và lập kế hoạch độ
 ## Nguồn (2)
 - [[2026-12-09_radar_MimicPhys_Execution-Aware_Vide|MimicPhys: Execution-Aware Video Motion Capture for Humanoids with a Differentiable World Model]] · [link](https://arxiv.org/abs/2612.12622) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_Kinodynamic_Motion_Diffusion_v|Kinodynamic Motion Diffusion via Temporal-Difference Learning]] · [link](https://arxiv.org/abs/2612.12040) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Điều khiển chuyển động và tự điều chỉnh cho Robot hình người]]

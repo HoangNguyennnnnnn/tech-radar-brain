@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Sepsis-3
 - Clinical AI
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: 2026-12-05
+updated: '2026-12-12'
 ---
 
 # Sai số trong Chuẩn đoán Y tế, Mã hóa và Kiểm toán An toàn AI
@@ -41,3 +41,6 @@ updated: 2026-12-05
 - [[2026-12-05_radar_Implementation_Variability_Mak|Implementation Variability Makes Sepsis-3 an Inconsistent Measuring Model for Early AI Prediction on Clinical Data]] · [link](https://arxiv.org/abs/2612.05538) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 - [[2026-12-05_radar_Diagnosing_State_Validity_in_A|Diagnosing State Validity in Agent-Generated Code]] · [link](https://arxiv.org/abs/2612.05893) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 - [[2026-12-05_radar_Beyond_Refusal_Auditing_Intern|Beyond Refusal: Auditing Internal Representations After Safety Fine-Tuning in Romanized Hindi]] · [link](https://arxiv.org/abs/2612.05012) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Hạn chế của AI Agent khi chỉnh sửa mô hình thế giới y tế]]

@@ -16,7 +16,7 @@ updated: 2026-10-19
 
 ## Tổng hợp đầy đủ
 
-Sự kết hợp giữa [[AI Agent]] và phát triển phần mềm đang mở rộng sang các công cụ dựng giao diện và hệ thống doanh nghiệp:
+Sự kết hợp giữa [[AI Agent]] và [[Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình|phát triển phần mềm]] đang mở rộng sang các công cụ dựng giao diện và hệ thống doanh nghiệp:
 
 - **Dyad (Bài 48) & [[Radar — Công cụ AI Xây dựng Ứng dụng & Nền tảng Doanh nghiệp|SuperDesign]] (Bài 5):** Dyad là công cụ AI app builder chạy cục bộ mã nguồn mở (thay thế cho Lovable, v0, Bolt) giúp người dùng tự mang API key để dựng ứng dụng mà không lo bị khóa nền tảng. Trong khi đó, SuperDesign cung cấp tiện ích mở rộng IDE và web app cho phép tạo UI mockup, wireframe và thành phần UI linh hoạt từ câu lệnh tự nhiên.
 - **MaxKB (Bài 25):** Nền tảng xây dựng AI Agent cấp doanh nghiệp mã nguồn mở. MaxKB tích hợp quy trình RAG (tự động chia nhỏ văn bản, tạo vector từ tài liệu/website), động cơ workflow mạnh mẽ, thư viện hàm và khả năng gọi công cụ MCP. Hệ thống hỗ trợ tích hợp không cần code vào ứng dụng bên thứ ba và tương thích với cả mô hình riêng tư (DeepSeek, Qwen) lẫn công cộng (OpenAI, Claude).

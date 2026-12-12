@@ -1,5 +1,11 @@
 ---
-aliases: ["Pretraining Loss", "Anthropic", "OpenAI", "Pacing Frontier", "Financial Controls"]
+type: note
+aliases:
+- Pretraining Loss
+- Anthropic
+- OpenAI
+- Pacing Frontier
+- Financial Controls
 source_count: 2
 status: draft
 tags:
@@ -7,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-05'
+updated: '2026-12-12'
 ---
 
 # Giới hạn Tăng trưởng Mô hình và Báo cáo Tài chính NVIDIA
@@ -30,4 +35,5 @@ updated: '2026-12-05'
 - [[2026-12-05_radar_Measuring_model_capabilities_f|Measuring model capabilities for pacing the frontier]] · [link](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) · 📅 Fri, 04 Dec 2026 19:32:35 +0000
 
 ## Liên quan
+- [[Radar — Tình hình tài chính và nguy cơ gián đoạn hạ tầng trung tâm dữ liệu AI]]
 - [[Radar — Thị trường, Tài chính và Địa chính trị Ngành AI]]

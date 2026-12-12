@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Claude Code
 - OpenCode
@@ -13,6 +12,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-11-24'
 ---
 
@@ -26,7 +26,7 @@ updated: '2026-11-24'
 - Các khung điều phối (harness/control plane) như LazyCodex (tích hợp OmO), LoopX, và Loop Engineering giúp quản lý trạng thái và quy trình làm việc dài hạn (long-horizon) cho agent.
 - Các ứng dụng như [[Radar — Hệ thống cộng tác đa Agent và Không gian làm việc tích hợp AI|Agent Teams]] AI và AI Toolbox cung cấp giao diện trực quan để quản lý cấu hình, kết nối hàng trăm mô hình và điều phối các nhóm agent làm việc cùng nhau.
 - Nono cung cấp môi trường sandbox bảo mật zero-trust, zero-latency để chạy các agent như Claude Code, Codex mà không cần container hay VM.
-- AWS Labs giới thiệu AI-DLC Workflows 2.0, thiết lập quy trình vòng đời phát triển phần mềm thích ứng với 14 agent chuyên biệt.
+- AWS Labs giới thiệu AI-DLC Workflows 2.0, thiết lập quy trình vòng đời [[Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình|phát triển phần mềm]] thích ứng với 14 agent chuyên biệt.
 
 ## Chi tiết
 

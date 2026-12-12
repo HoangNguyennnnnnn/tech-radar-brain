@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - chấm bài tự động
 - sinh đề toán
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-12'
 ---
 
 # AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh
@@ -48,3 +48,6 @@ updated: 2026-12-04
 - [[2026-11-27_radar_Designing_an_Integrated_Learni|Designing an Integrated Learning Ecosystem for Introductory Python Programming: Scaffolded Problem Solving, Tablet-Inspired Navigation, and AI-Enhanced Instruction]] · [link](https://arxiv.org/abs/2611.33471) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_VeriMath_Human-in-the-Loop_Gen|VeriMath: Human-in-the-Loop Generation and Verification of Curriculum-Aligned Mathematics Assessment Items]] · [link](https://arxiv.org/abs/2611.23456) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Natural_Language_Processing_An|Natural Language Processing: An Applied Research Practicum From Classical Text Processing to Multimodal and Agentic Systems]] · [link](https://arxiv.org/abs/2605.03799) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tối ưu hóa LLM gia sư dựa trên mô hình phản hồi học sinh thực tế]]

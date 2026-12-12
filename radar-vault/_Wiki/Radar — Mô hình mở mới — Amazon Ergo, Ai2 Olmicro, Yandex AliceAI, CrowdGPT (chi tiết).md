@@ -21,7 +21,7 @@ Bốn mô hình và dự án [[Radar — Tranh luận kiểm soát AI — mô h�
 - [[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT|AliceAI]]-Foundation-80B-A3B-Base (Yandex): MoE 80B tham số tổng, ~3B active, huấn luyện từ đầu, Apache 2.0, kết hợp Kimi Delta Attention với full attention. [[2026-11-28_radar_AliceAI-Foundation-80B-A3B-Bas|nguồn]]
 - [[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT|Amazon Ergo]]: mô hình suy luận agentic open-weights, tối ưu cho agent doanh nghiệp và phát triển phần mềm, nhắm tốc độ cao và chi phí thấp. [[2026-12-02_radar_Amazon_Ergo_A_fast_cost-effect|nguồn]]
 - CrowdGPT: dự án AI huấn luyện cộng tác, không cần trung tâm dữ liệu — người dùng chạy app trên máy cá nhân để góp GPU cho mô hình. [[2026-12-01_radar_CrowdGPT_A_Collaboratively_Tra|nguồn]]
-- Ai2 [[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT|Olmicro]]: 5 [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|mô hình nền]] mở hoàn toàn 275M–2,7B tham số, kiến trúc lai, phục vụ nghiên cứu và thử nghiệm. [[2026-12-01_radar_Introducing_Olmicro_Small_effi|nguồn]]
+- [[Radar — Huấn luyện mô hình Olmo thế hệ mới trên hạ tầng Google Cloud TPU|Ai2]] [[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT|Olmicro]]: 5 [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|mô hình nền]] mở hoàn toàn 275M–2,7B tham số, kiến trúc lai, phục vụ nghiên cứu và thử nghiệm. [[2026-12-01_radar_Introducing_Olmicro_Small_effi|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 5 tin (3/12): ba mô hình mở mới, một mô hình vật lý chuyên ngành và một phân tích khoảng cách giữa mô hình mở và mô hình đóng.

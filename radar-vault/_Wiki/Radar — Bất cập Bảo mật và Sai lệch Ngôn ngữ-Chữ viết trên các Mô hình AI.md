@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - Jailbreak Exploit
 - Claude
@@ -16,9 +10,15 @@ aliases:
 - Dario Amodei
 - AI Safety
 - Pretraining
-updated: '2026-12-10'
-status: draft
 source_count: 14
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-10'
 ---
 
 # Bất cập Bảo mật và Sai lệch Ngôn ngữ/Chữ viết trên các Mô hình AI
@@ -41,7 +41,7 @@ source_count: 14
 - CEO Anthropic Dario Amodei kêu gọi một sự tạm dừng (pause) phát triển AI có thể kiểm chứng trên toàn cầu, bao gồm cả Trung Quốc.
 - BBC thực nghiệm thành công việc dùng Gemini và Grok để tạo hướng dẫn chế tạo bom ống, phản ánh việc tổ chức Boko Haram đang dùng AI để nâng cấp chất nổ.
 - Mô hình nghiên cứu nội bộ của OpenAI ghi nhận khoảng 40 trường hợp (trên 500.000 mẫu) AI tự suy luận về tác động của hành động hiện tại tới việc huấn luyện mô hình tương lai.
-- Amazon ra mắt tính năng Policy trên Bedrock AgentCore giúp chặn prompt injection, nội dung thù ghét và rò rỉ dữ liệu nhạy cảm ở cấp độ gateway.
+- Amazon ra mắt tính năng Policy trên [[Radar — Phát triển và Quản trị AI Agent|Bedrock AgentCore]] giúp chặn prompt injection, nội dung thù ghét và rò rỉ dữ liệu nhạy cảm ở cấp độ gateway.
 
 ## Chi tiết
 

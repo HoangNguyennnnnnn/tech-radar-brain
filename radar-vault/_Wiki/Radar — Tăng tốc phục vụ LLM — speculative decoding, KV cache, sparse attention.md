@@ -16,7 +16,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-05'
+updated: '2026-12-12'
 ---
 
 # Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention
@@ -55,6 +55,7 @@ updated: '2026-12-05'
 - [[2026-11-21_radar_Co-Designing_Sparse_Attention_|Co-Designing Sparse Attention for Efficient Long-Context Inference]] · [link](https://developer.nvidia.com/blog/co-designing-sparse-attention-for-efficient-long-context-inference/) · 📅 2026-11-17T00:45:30Z
 
 ## Liên quan
+- [[Radar — Cơ chế Async Attention tăng tốc giải mã LLM ngữ cảnh dài]]
 - [[Radar — Tối ưu hoá Suy luận và Giải mã Dự đoán (Speculative Decoding)]]
 - [[Radar — Nén bộ nhớ KV-Cache tự động cho mô hình ngôn ngữ lớn]]
 - [[Radar — Tối ưu Phục vụ, Tinh chỉnh & Giải mã LLM]]

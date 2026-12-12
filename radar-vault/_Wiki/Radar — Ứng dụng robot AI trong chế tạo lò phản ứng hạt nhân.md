@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Everstar", "Titan", "Gordian", "Nuclear Robotics", "Construction Automation"]
-updated: 2026-12-07
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Everstar
+- Titan
+- Gordian
+- Nuclear Robotics
+- Construction Automation
+updated: '2026-12-12'
 status: draft
 source_count: 1
 ---
@@ -23,3 +32,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-06_radar_Can_robots_help_America_build_|Can robots help America build nuclear reactors faster?]] · [link](https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/) · 📅 Mon, 30 Nov 2026 17:35:20 +0000
+
+## Liên quan
+- [[Radar — Ứng dụng AI trong Công nghiệp và Robot]]

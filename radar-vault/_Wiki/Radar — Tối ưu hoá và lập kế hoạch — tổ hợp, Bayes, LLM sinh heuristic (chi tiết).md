@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-12-04
+updated: '2026-12-12'
 ---
 
 # Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic — Chi tiết
@@ -30,7 +30,7 @@ updated: 2026-12-04
 **🔄 Bổ sung 2026-12-04:**
 6 bài arXiv (3/12) về [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu tổ hợp]], [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu Bayes]] và cân bằng.
 
-- [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|EpicCO]]: agent LLM cải tiến các bộ giải tối ưu tổ hợp hàng đầu, không chỉ sửa hàm lẻ trong bộ giải đơn giản [[2026-12-03_radar_EpicCO_Evolving_Frontier_Solve|nguồn]]
+- [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|EpicCO]]: agent LLM cải tiến các bộ giải [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu tổ hợp]] hàng đầu, không chỉ sửa hàm lẻ trong bộ giải đơn giản [[2026-12-03_radar_EpicCO_Evolving_Frontier_Solve|nguồn]]
 - Thiết kế thí nghiệm Bayes trên đồ thị tìm kiếm: chứng nhận hành động đầu tiên là tối ưu mà không cần biết hết các bước tiếp theo [[2026-12-03_radar_Certify_the_decision_not_the_o|nguồn]]
 - Logic vị từ lạc quan (OPL) cho tối ưu Bayes đa mục tiêu khi các mục tiêu được đánh giá đồng thời ở những điểm khác nhau [[2026-12-03_radar_Optimistic_Predicate_Logic_Ret|nguồn]]
 - Phân tích nền tảng của bộ giải SAT dựa trên gradient: tương tác giữa quá trình tối ưu, cấu trúc bài toán, phép biến đổi công thức và mạng nơ-ron [[2026-12-03_radar_On_the_fundamentals_of_gradien|nguồn]]
@@ -52,3 +52,6 @@ updated: 2026-12-04
 - [[2026-11-21_radar_Scone_Symmetry-aware_Neural_Co|Scone: Symmetry-aware Neural Combinatorial Optimization for Graph Coloring]] · [link](https://arxiv.org/abs/2611.25273) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Learning_with_Local_Search_MCM|Learning with Local Search MCMC Layers]] · [link](https://arxiv.org/abs/2505.14240) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_HapBO_Harnessed_alpha-pi_Bayes|HapBO: Harnessed $\alpha$-$\pi$ Bayesian Optimization via Expert Natural Language Priors]] · [link](https://arxiv.org/abs/2611.25100) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tinh chỉnh LLM quy mô lớn bằng Chiến lược Tiến hóa (ES)]]

@@ -30,7 +30,7 @@ Bốn tin và 3 bài arXiv về nhận dạng giọng nói và [[Radar — AI gi
 2 bài arXiv (3/12) về nhận dạng giọng nói ít dữ liệu và [[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói|SpeechLLM]].
 
 - Thích nghi Whisper cho [[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói|phương ngữ Hy Lạp]] ít dữ liệu: mượn ngôn ngữ gần, học đa nhiệm nhận dạng + dịch và học theo giáo trình [[2026-12-03_radar_Beyond_Standard_Greek_Adapting|nguồn]]
-- SHEMA: cải thiện cách SpeechLLM đóng băng 'nghe' luồng giọng nói bằng tiền tố theo thời gian và độ sâu, thay vì chỉ tăng phần suy luận [[2026-12-03_radar_SHEMA_Learning_to_Listen_with_|nguồn]]
+- SHEMA: cải thiện cách [[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói|SpeechLLM]] đóng băng 'nghe' luồng giọng nói bằng tiền tố theo thời gian và độ sâu, thay vì chỉ tăng phần suy luận [[2026-12-03_radar_SHEMA_Learning_to_Listen_with_|nguồn]]
 
 ## Nguồn (9)
 - [[2026-12-03_radar_Beyond_Standard_Greek_Adapting|Beyond Standard Greek: Adapting Whisper for Greek Dialects through Curriculum Multitask Learning]] · [link](https://arxiv.org/abs/2612.03953) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

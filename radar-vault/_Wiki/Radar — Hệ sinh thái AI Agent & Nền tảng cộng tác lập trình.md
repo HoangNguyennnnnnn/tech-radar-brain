@@ -31,8 +31,8 @@ updated: 2026-12-03
 - [[Radar — Khung phát triển & Hệ điều hành cho AI Agent|Tutti]] và Luvus cung cấp không gian làm việc chung ([[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp|workspace]]) thời gian thực để con người và các Agent (Claude Code, Codex) cùng phối hợp.
 - [[Radar — Khung phát triển & Hệ điều hành cho AI Agent|Agenta]] và Deep Agents cung cấp các bộ khung ([[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]]/framework) mã nguồn mở, hỗ trợ tiêu chuẩn AGENTS.md và giao thức MCP để tự xây dựng Agent.
 - Agentgateway giải quyết bài toán bảo mật, quản trị và định tuyến cuộc gọi giữa Agent-to-LLM, Agent-to-Tool và Agent-to-Agent.
-- gstack của Garry Tan (CEO Y Combinator) đóng gói 23 công cụ tối ưu hóa cho Claude Code, giúp tăng tốc độ phát triển phần mềm vượt trội.
-- [[Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)|Xu hướng phát triển]] các nền tảng điều phối ([[Radar — Hệ sinh thái Agent & Công cụ hỗ trợ (Frameworks & Orchestration)|orchestration]]) và không gian làm việc (workspace) cho phép chạy song song nhiều [[AI Agent]] như Claude Code, Codex, Pi.
+- gstack của Garry Tan (CEO Y Combinator) đóng gói 23 công cụ tối ưu hóa cho Claude Code, giúp tăng tốc độ [[Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình|phát triển phần mềm]] vượt trội.
+- [[Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)|Xu hướng phát triển]] các nền tảng điều phối ([[Radar — Hệ sinh thái Agent & Công cụ hỗ trợ (Frameworks & Orchestration)|orchestration]]) và không gian làm việc ([[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp|workspace]]) cho phép chạy song song nhiều [[AI Agent]] như Claude Code, Codex, Pi.
 - Giải quyết vấn đề "mất trí nhớ" của Agent thông qua cơ chế bộ nhớ chia sẻ (shared memory) và ngữ cảnh đồng nhất trên một thiết bị hoặc hệ thống local-first.
 - Tích hợp sâu với các công cụ quản lý công việc như GitHub, Slack, Linear để tự động hóa quy trình phát triển phần mềm của doanh nghiệp.
 - GBrain của Garry Tan (CEO Y Combinator) cung cấp lớp xử lý tri thức, tổng hợp thông tin tự động cho các Agent như OpenClaw và Hermes.

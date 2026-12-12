@@ -27,7 +27,7 @@ updated: 2026-12-04
 
 - Giải mã [[Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI|EEG]] mạnh mà không cần tiền huấn luyện riêng cho [[Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI|EEG]], nhờ biểu diễn [[Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI|EEG]] dạng hình ảnh khả nghịch để dùng mô hình thị giác có sẵn [[2026-12-03_radar_Strong_EEG_Decoding_without_EE|nguồn]]
 - Kiến trúc sinh dùng graph attention giải thích được để học biểu diễn và tái dựng dữ liệu [[Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI|ảnh thần kinh]] đa phương thức (cấu trúc và chức năng não) [[2026-12-03_radar_Interpretable_generative_graph|nguồn]]
-- Mô phỏng sa sút trí tuệ ngữ nghĩa và mất ngôn ngữ ngữ nghĩa bằng cách làm tổn thương thành phần của một mô hình ngôn ngữ MoE, để tách mất kiến thức với mất khả năng truy cập [[2026-12-03_radar_Dissociating_word_retrieval_fr|nguồn]]
+- Mô phỏng sa sút trí tuệ ngữ nghĩa và [[Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI|mất ngôn ngữ]] ngữ nghĩa bằng cách làm tổn thương thành phần của một mô hình ngôn ngữ MoE, để tách mất kiến thức với mất khả năng truy cập [[2026-12-03_radar_Dissociating_word_retrieval_fr|nguồn]]
 
 ## Nguồn (6)
 - [[2026-12-03_radar_Strong_EEG_Decoding_without_EE|Strong EEG Decoding without EEG-Specific Pretraining: A Simple Reversible Interface for Vision Backbones]] · [link](https://arxiv.org/abs/2612.03068) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - AI Cyberattack
 - Unemployment Claims
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-10'
+updated: '2026-12-12'
 ---
 
 # Chuỗi Tấn công Mạng do AI Hỗ trợ vào Hạ tầng Công và Doanh nghiệp
@@ -42,6 +42,7 @@ updated: '2026-12-10'
 - [[2026-12-10_radar_Nvidia_says_most_data_posted_b|Nvidia says most data posted by hackers came from a supplier’s network]] · [link](https://www.aiaffairs.com/news/nvidia-hackers-data-third-party-supplier/) · 📅 Thu, 10 Dec 2026 00:16:00 +0000
 
 ## Liên quan
+- [[Radar — Gia tăng nguy cơ tấn công mạng hỗ trợ bởi AI và phản ứng của Chính phủ Mỹ]]
 - [[Radar — Các vụ bê bối tài chính, lừa đảo và lỗ hổng bảo mật ngân hàng]]
 - [[Radar — Tội phạm mạng và các mối đe dọa an ninh liên quan đến AI]]
 - [[Radar — Các lỗ hổng bảo mật nghiêm trọng và các cuộc tấn công mạng sử dụng AI]]

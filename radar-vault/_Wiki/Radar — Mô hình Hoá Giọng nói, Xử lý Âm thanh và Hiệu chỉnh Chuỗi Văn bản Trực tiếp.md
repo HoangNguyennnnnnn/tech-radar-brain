@@ -11,7 +11,7 @@ aliases:
 - Text-to-Speech
 - S3Ms
 - Stream Refinement
-updated: '2026-12-05'
+updated: '2026-12-12'
 status: draft
 source_count: 4
 ---
@@ -38,6 +38,7 @@ source_count: 4
 - [[2026-12-05_radar_Adaptive_Synchronous_Text_Stre|Adaptive Synchronous Text Stream Refinement via Monotonic Latency-Aware Training]] · [link](https://arxiv.org/abs/2612.05245) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Công nghệ xử lý tiếng nói và công cụ hỗ trợ thiết kế vi mạch]]
 - [[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói]]
 - [[Radar — Xử lý Ngôn ngữ Tự nhiên, Xử lý Giọng nói và Retrieval cho Ngôn ngữ Ít tài nguyên (chi tiết)]]
 - [[Radar — Nhận dạng tiếng nói rối âm trên CPU và dự báo ô nhiễm không khí PM2.5 (chi tiết)]]

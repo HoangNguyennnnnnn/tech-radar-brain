@@ -28,7 +28,7 @@ updated: '2026-09-18'
 - BitFun kết hợp runtime hiệu năng cao viết bằng Rust với ứng dụng desktop để thực hiện các tác vụ lập trình và văn phòng thông qua Mini Apps.
 - Open SWE là khung phát triển mã nguồn mở xây dựng trên LangGraph giúp các tổ chức tự tạo trợ lý lập trình nội bộ tương tự Stripe hay Coinbase.
 - [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Code Puppy]] ra đời như một giải pháp thay thế giá rẻ cho Windsurf và Cursor, hỗ trợ thực thi bền bỉ qua DBOS.
-- [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Agent Skills]] cung cấp bộ kỹ năng chuẩn hóa cho [[AI Agent]] dưới dạng các lệnh slash (/spec, /plan, /build) giúp tự động hóa quy trình phát triển phần mềm.
+- [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Agent Skills]] cung cấp bộ kỹ năng chuẩn hóa cho [[AI Agent]] dưới dạng các lệnh slash (/spec, /plan, /build) giúp tự động hóa quy trình [[Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình|phát triển phần mềm]].
 
 ## Chi tiết
 

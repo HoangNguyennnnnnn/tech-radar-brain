@@ -17,7 +17,7 @@ updated: 2026-12-10
 ## Tổng hợp đầy đủ
 
 Khi các agent AI tự chủ đi sâu vào quy trình vận hành, các công cụ quản trị bảo mật và danh tính trở thành yêu cầu bắt buộc:
-1. **Quản lý danh tính Agent**: [[Radar — Quản lý danh tính và bảo mật AI Agent doanh nghiệp|Saviynt]] giới thiệu cơ chế Agent Identity Authority giúp giới hạn quyền của các agent phụ, ngăn chặn hành vi sửa đổi hướng dẫn thanh toán trái phép. Token gắn với khóa riêng tư ngăn chặn việc phát lại chứng thư (credential replay).
+1. **Quản lý danh tính Agent**: [[Radar — Quản lý danh tính và bảo mật AI Agent doanh nghiệp|Saviynt]] giới thiệu cơ chế [[Radar — Quản lý danh tính và bảo mật AI Agent doanh nghiệp|Agent Identity Authority]] giúp giới hạn quyền của các agent phụ, ngăn chặn hành vi sửa đổi hướng dẫn thanh toán trái phép. Token gắn với khóa riêng tư ngăn chặn việc phát lại chứng thư (credential replay).
 2. **Giám sát sử dụng trong doanh nghiệp**: Google cho phép quản trị viên Workspace theo dõi tần suất tóm tắt, tạo văn bản của người dùng thông qua Admin SDK Reports API và BigQuery.
 3. **Ứng dụng hạ tầng thực tế**: Perplexity phối hợp sử dụng các mô hình GPT-6 Astra, GPT-6 Sol và nền tảng cybersecurity Daybreak để tự động hóa quy trình viết mã, lập pull request và rà soát lỗ hổng hạ tầng nội bộ.
 

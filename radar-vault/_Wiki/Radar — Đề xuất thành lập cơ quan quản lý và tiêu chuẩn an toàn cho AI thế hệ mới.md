@@ -10,7 +10,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-12-09'
+updated: '2026-12-12'
 ---
 
 # Đề xuất thành lập cơ quan quản lý và tiêu chuẩn an toàn cho AI thế hệ mới
@@ -33,6 +33,7 @@ updated: '2026-12-09'
 - [[2026-07-14_radar_DeepMind_bigbrain_calls_for_Am|DeepMind bigbrain calls for America to set AI standards before it's too late]] · [link](https://www.theregister.com/ai-and-ml/2026/07/14/deepmind-bigbrain-calls-for-america-to-set-ai-standards-before-its-too-late/5271343) · 📅 Tue, 14 Jul 2026 18:44:00 +0200
 
 ## Liên quan
+- [[Radar — Đề xuất thành lập Viện An toàn AI độc lập do doanh nghiệp tài trợ tại Mỹ]]
 - [[Radar — Đề xuất Đạo luật và Nỗ lực Ban hành Quy định Kiểm soát AI]]
 - [[Radar — Thay đổi nhân sự và chính sách quản lý công nghệ của các chính phủ]]
 - [[Radar — Tranh luận về triết lý phát triển AI và mô hình cục bộ]]

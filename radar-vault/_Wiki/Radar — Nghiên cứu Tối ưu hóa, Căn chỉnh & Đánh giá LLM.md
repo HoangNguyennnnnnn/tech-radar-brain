@@ -27,7 +27,7 @@ updated: '2026-07-22'
 - Phương pháp "Normalized Rewards" giúp ngăn chặn tình trạng quá tối ưu hóa (over-optimization) trong các thuật toán căn chỉnh trực tiếp (DPO, SimPO).
 - BACON đề xuất quy trình hiệu chuẩn AI Judge bằng nhãn của con người để giảm thiểu sai lệch trong đánh giá mô hình.
 - JUMP giới thiệu phương pháp tấn công suy luận thành viên (MIA) hiệu quả chỉ với một lượt quét trên các mô hình ngôn ngữ khuếch tán (dLLM).
-- Các nghiên cứu khác giải quyết vấn đề đo lường độ mới của chứng minh toán học (PriorProof), phẫu thuật mạng chính xác (Exact Network Surgery), giảm thiểu tổn hại trên từng mẫu trong tối ưu hóa stochastic, dịch trọng số mô hình thành ngôn ngữ tự nhiên (Weights to Words), phát hiện ảo giác dựa trên entropy ngữ nghĩa, và định lượng độ [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]] trong bảng xếp hạng LLM (MMLU).
+- Các nghiên cứu khác giải quyết vấn đề đo lường độ mới của chứng minh toán học (PriorProof), phẫu thuật mạng chính xác (Exact Network Surgery), giảm thiểu tổn hại trên từng mẫu trong tối ưu hóa stochastic, dịch [[Radar — Anthropic hoãn huấn luyện mô hình mới và nâng mức rủi ro tự động hóa R&D AI|trọng số mô hình]] thành ngôn ngữ tự nhiên (Weights to Words), phát hiện ảo giác dựa trên entropy ngữ nghĩa, và định lượng độ [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]] trong bảng xếp hạng LLM (MMLU).
 
 ## Chi tiết
 

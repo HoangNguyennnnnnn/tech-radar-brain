@@ -29,7 +29,7 @@ updated: '2026-12-04'
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv và 1 bài blog Hugging Face về đo agent: [[Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp|tính chủ động]] và hạ tầng chạy benchmark.
 
-- ρ-bench: 150 họ nhiệm vụ ở 3 lĩnh vực [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] đo tính chủ động hướng mục tiêu của agent theo vai; [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent|Claude Opus 5.5]] dẫn đầu (45,1%), [[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI|DeepSeek]] 4.1 Flash 37,8%; thứ hạng đổi khi mục tiêu được nói rõ [[2026-12-03_radar_rho-bench_Evaluating_Goal-Dire|nguồn]]
+- [[Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp|ρ-bench]]: 150 họ nhiệm vụ ở 3 lĩnh vực [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] đo tính chủ động hướng mục tiêu của agent theo vai; [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent|Claude Opus 5.5]] dẫn đầu (45,1%), [[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI|DeepSeek]] 4.1 Flash 37,8%; thứ hạng đổi khi mục tiêu được nói rõ [[2026-12-03_radar_rho-bench_Evaluating_Goal-Dire|nguồn]]
 - [[Hugging Face]] chạy đánh giá agent trọn trên Hub: 6 [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người|mô hình mở]] (từ Hy4 tới Inkling-2-Mini) trên Physical-Engineering's Last Exam của Google, từ sandbox tới log [[2026-12-03_radar_Evaluating_agents_entirely_on_|nguồn]]
 
 ## Nguồn (9)

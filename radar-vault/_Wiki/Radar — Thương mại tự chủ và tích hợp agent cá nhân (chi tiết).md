@@ -17,7 +17,7 @@ updated: 2026-12-10
 ## Tổng hợp đầy đủ
 
 Lĩnh vực thương mại dựa trên agent ([[Radar — Thương mại tự chủ và tích hợp agent cá nhân|Agentic Commerce]]) đang mở rộng nhanh chóng:
-1. **Agent thương mại người dùng**: Meta Muse hoạt động trên trình duyệt riêng để thực hiện các công việc như đặt vé tàu Korail hoặc thêm nguyên liệu từ bài đăng Instagram vào giỏ hàng Coupang. Lượng người dùng ứng dụng agent đối thủ (Pickle) tại Hàn Quốc đạt 1,2 triệu người/tuần.
+1. **Agent thương mại người dùng**: [[Radar — Thương mại tự chủ và tích hợp agent cá nhân|Meta Muse]] hoạt động trên trình duyệt riêng để thực hiện các công việc như đặt vé tàu Korail hoặc thêm nguyên liệu từ bài đăng Instagram vào giỏ hàng Coupang. Lượng người dùng ứng dụng agent đối thủ (Pickle) tại Hàn Quốc đạt 1,2 triệu người/tuần.
 2. **Tích hợp quy trình công việc cá nhân**: Sự kết hợp giữa Muse và Obsidian giúp phân tách rõ giữa bối cảnh dữ liệu (context) và bộ điều khiển (harness), ứng dụng hiệu quả cho tạo nhạc và viết blog.
 3. **Chuẩn hóa dữ liệu bán lẻ**: Các thương hiệu lớn chuyển sang tối ưu hóa nguồn cấp dữ liệu sản phẩm (product feed) để cung cấp thông tin chính xác cho các agent tìm kiếm. OpenAI ra mắt Business Hub giúp SMB xác minh thông tin, dù việc đăng ký không đảm bảo ưu tiên đề xuất trên ChatGPT.
 

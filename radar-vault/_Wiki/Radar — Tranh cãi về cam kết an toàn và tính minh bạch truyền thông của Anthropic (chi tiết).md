@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-updated: '2026-12-09'
+updated: '2026-12-12'
 ---
 
 # Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic — Chi tiết
@@ -28,4 +28,5 @@ Bài viết dẫn chứng cuộc phỏng vấn với Anderson Cooper vào tháng
 - [[2026-12-06_radar_Anthropic_is_not_living_up_to_|Anthropic is not living up to its ideals]] · [link](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals) · 📅 Sat, 05 Dec 2026 20:43:01 +0000
 
 ## Liên quan
+- [[Radar — Anthropic hoãn huấn luyện mô hình mới và nâng mức rủi ro tự động hóa R&D AI]]
 - [[Radar — Tranh cãi Tài chính Chính trị liên quan đến Anthropic]]

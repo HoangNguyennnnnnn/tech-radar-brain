@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-12-10
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+updated: '2026-12-12'
 status: draft
 source_count: 4
 ---
@@ -24,3 +28,6 @@ Sự giao thoa giữa tìm kiếm AI, tiếp thị và quảng cáo đang tạo 
 - [[2026-12-10_radar_SmarterX_cuts_AI_research_repo|SmarterX cuts AI research report time to one day]] · [link](https://digestai.news/story/smarterx-cuts-ai-research-report-time-to-one-day?utm_source=rss) · 📅 Tue, 08 Dec 2026 14:00:03 GMT
 - [[2026-12-10_radar_WPP_raises_2026_global_ad_grow|WPP raises 2026 global ad growth forecast to 11% on AI search ad surge]] · [link](https://digestai.news/story/wpp-raises-2026-global-ad-growth-forecast-to-11-on-ai-search-ad-surge?utm_source=rss) · 📅 Mon, 07 Dec 2026 12:15:00 GMT
 - [[2026-12-10_radar_OpenAI_lets_ChatGPT_Ads_users_|OpenAI lets ChatGPT Ads users import GA4 data in new beta]] · [link](https://digestai.news/story/openai-lets-chatgpt-ads-users-import-ga4-data-in-new-beta?utm_source=rss) · 📅 Mon, 07 Dec 2026 11:00:27 GMT
+
+## Liên quan
+- [[Radar — Xu hướng Bùng nổ Lưu lượng Token và Sự Trỗi dậy của AI Agent]]

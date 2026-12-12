@@ -28,7 +28,7 @@ updated: 2026-12-03
 
 ## Điểm chính
 
-- Kênh tấn công mới nhắm agent: lịch sử hội thoại [[2026-11-27_radar_ContextLure_Exploiting_Benign_|nguồn]], ảnh đối kháng lên VLM [[2026-11-27_radar_AVERT_Anomalous_Value_Erasure_|nguồn]], tiền lệ quyết định của agent trên thiết bị [[2026-11-24_radar_Correct_Precedents_Induce_Poli|nguồn]], hội thoại thích ứng nhiều lượt (TACT-Bench) [[2026-11-27_radar_TACT-Bench_Testing_Adaptive_Co|nguồn]].
+- Kênh tấn công mới nhắm agent: lịch sử hội thoại [[2026-11-27_radar_ContextLure_Exploiting_Benign_|nguồn]], ảnh đối kháng lên VLM [[2026-11-27_radar_AVERT_Anomalous_Value_Erasure_|nguồn]], tiền lệ quyết định của agent trên thiết bị [[2026-11-24_radar_Correct_Precedents_Induce_Poli|nguồn]], hội thoại thích ứng nhiều lượt ([[Radar — Điều khiển bàn tay robot khéo léo và tương tác vật thể|TACT]]-Bench) [[2026-11-27_radar_TACT-Bench_Testing_Adaptive_Co|nguồn]].
 - Phòng thủ đề xuất: kiến trúc 3 LLM cách ly dữ liệu không tin cậy (Trident) [[2026-12-01_radar_Trident_A_Tri-LLM_Architecture|nguồn]], phát hiện không cần huấn luyện bằng thông tin tương hỗ trong RAG (MINE) [[2026-11-28_radar_MINE_A_Training-Free_Defense_a|nguồn]], xoá giá trị bất thường kèm kiểm phản hồi (AVERT) [[2026-11-27_radar_AVERT_Anomalous_Value_Erasure_|nguồn]].
 - Bộ lọc dựa trên mẫu đã thấy không khái quát được (Antares-Smaug) [[2026-11-27_radar_Antares-Smaug_Adversarial_Name|nguồn]].
 - Chính lời từ chối cũng là bề mặt tấn công — FORK đồng tiến hoá cách giải thích an toàn [[2026-11-28_radar_FORK_Co-Evolving_Safe_Disclosu|nguồn]].

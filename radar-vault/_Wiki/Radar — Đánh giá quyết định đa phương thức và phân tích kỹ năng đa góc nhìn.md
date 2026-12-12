@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Visual-JEV", "Follow the Pro", "Ego-Exo", "Multimodal Audit", "Skill Assessment"]
-updated: 2026-12-04
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Visual-JEV
+- Follow the Pro
+- Ego-Exo
+- Multimodal Audit
+- Skill Assessment
+updated: '2026-12-12'
 status: draft
 source_count: 2
 ---
@@ -25,3 +34,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-12-04_radar_Beyond_Decodability_Visual-JEV|Beyond Decodability: Visual-JEV for Auditing Frozen Multimodal Decisions]] · [link](https://arxiv.org/abs/2612.03252) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_Alignment-Gated_Cross-View_Lea|Alignment-Gated Cross-View Learning for Reference-Guided Skill Assessment]] · [link](https://arxiv.org/abs/2612.03213) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Xác minh dựa trên vết thực thi (Provenance-Guided) cho AI Agent]]

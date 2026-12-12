@@ -23,7 +23,7 @@ updated: '2026-09-29'
 
 ## Điểm chính
 
-- [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới|Step Code]] và [[Radar — Hệ sinh thái và công cụ hỗ trợ AI Coding Agent|MiMo Code]] ra mắt dưới dạng các [[AI Agent]] chạy trực tiếp trên [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)|terminal]], hỗ trợ tự động hóa toàn bộ chu kỳ phát triển phần mềm.
+- [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới|Step Code]] và [[Radar — Hệ sinh thái và công cụ hỗ trợ AI Coding Agent|MiMo Code]] ra mắt dưới dạng các [[AI Agent]] chạy trực tiếp trên [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)|terminal]], hỗ trợ tự động hóa toàn bộ chu kỳ [[Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình|phát triển phần mềm]].
 - Zeron cung cấp bảng điều khiển cục bộ (control plane) giúp quản lý và đồng bộ hóa các phiên làm việc của Claude Code, Cursor, Devin trên nhiều thiết bị.
 - Thư viện kỹ năng mở rộng mạnh mẽ với claude-skills (380+ kỹ năng), Humanizer-zh (tối ưu hóa văn bản tiếng Trung xóa dấu vết AI), và yichen-skills cho nhà sáng tạo.
 - Spotify ra mắt bộ plugin Portal AI tích hợp vào Claude Code và Cursor để chẩn đoán hệ thống và tra cứu tài liệu nội bộ.

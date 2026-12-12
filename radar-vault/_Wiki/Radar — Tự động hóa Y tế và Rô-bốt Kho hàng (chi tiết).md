@@ -16,7 +16,7 @@ updated: 2026-12-10
 
 ## Tổng hợp đầy đủ
 
-Công nghệ tự động hóa và robot tích hợp AI ghi nhận những bước tiến triển khai thực tế trong lĩnh vực logistics và y tế. Công ty [[Radar — Tự động hóa Y tế và Rô-bốt Kho hàng|ARLOG]] (Đan Mạch) giới thiệu nền tảng robot bốc xếp hàng hóa tự động hóa cho các trạm kho AutoStore. Nền tảng kết hợp camera AI vision, hệ thống tự đổi đầu gắp và cánh tay robot để phân loại, gắp các mặt hàng mềm/cứng với đủ kích thước mà không nghỉ. Hệ thống được giám sát từ xa; khi xảy ra sự cố, kỹ thuật viên chỉ cần nhấp chuột vào hình ảnh camera để điều hướng robot xử lý tức thì.
+Công nghệ tự động hóa và robot tích hợp AI ghi nhận những bước tiến triển khai thực tế trong lĩnh vực [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|logistics]] và y tế. Công ty [[Radar — Tự động hóa Y tế và Rô-bốt Kho hàng|ARLOG]] (Đan Mạch) giới thiệu nền tảng robot bốc xếp hàng hóa tự động hóa cho các trạm kho AutoStore. Nền tảng kết hợp camera AI vision, hệ thống tự đổi đầu gắp và cánh tay robot để phân loại, gắp các mặt hàng mềm/cứng với đủ kích thước mà không nghỉ. Hệ thống được giám sát từ xa; khi xảy ra sự cố, kỹ thuật viên chỉ cần nhấp chuột vào hình ảnh camera để điều hướng robot xử lý tức thì.
 
 Trong mảng y khoa, hệ thống robot phẫu thuật Monarch Platform của Johnson & Johnson đã hoàn thành các ca phẫu thuật nội soi sỏi thận thương mại đầu tiên tại hệ thống y tế UCI Health (Đại học California, Irvine). Bệnh nhân được ra viện sớm và sạch hoàn toàn sỏi. Nền tảng Monarch kết hợp điều khiển robot, định vị điện từ và quản lý dòng lưu chất, đánh dấu bước mở rộng ứng dụng từ nội soi phế quản sang lĩnh vực niệu quản.
 

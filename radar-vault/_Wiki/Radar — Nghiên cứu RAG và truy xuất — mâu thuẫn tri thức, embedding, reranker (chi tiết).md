@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: '2026-12-09'
+updated: '2026-12-12'
 ---
 
 # Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker — Chi tiết
@@ -35,7 +35,7 @@ updated: '2026-12-09'
 **🔄 Bổ sung 2026-12-04:**
 6 bài arXiv (3/12) về mô hình truy xuất, RAG trên web và đồ thị tri thức, [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|nén ngữ cảnh]].
 
-- Nemotron 3.5 Embed và Rerank (NVIDIA): họ mô hình truy xuất mở cỡ 8B và 1B cho văn bản [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] và ảnh tài liệu, tái dùng được chỉ mục văn bản cũ [[2026-12-03_radar_Nemotron_35_Embed_and_Rerank_O|nguồn]]
+- [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|Nemotron 3.5 Embed]] và Rerank (NVIDIA): họ mô hình truy xuất mở cỡ 8B và 1B cho văn bản [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] và ảnh tài liệu, tái dùng được chỉ mục văn bản cũ [[2026-12-03_radar_Nemotron_35_Embed_and_Rerank_O|nguồn]]
 - So sánh các pipeline RAG điền bảng từ web, nơi giá trị rải trên nhiều trang khác định dạng, độ mới và độ tin cậy, và gắn nguồn cho từng ô [[2026-12-03_radar_Web-to-Table_A_Comparison_of_R|nguồn]]
 - Hỏi đáp trên đồ thị tri thức với mô hình 8B–27B tự host (vì yêu cầu riêng tư): chọn đường đi để vừa ngữ cảnh giới hạn [[2026-12-03_radar_Coupled_Activation_Flow_and_Su|nguồn]]
 - RLEF: huấn luyện bộ sinh nội dung LLM trong hệ gợi ý công nghiệp bằng phản hồi từ kết quả truy xuất và chuyển đổi, thay vì chỉ mục tiêu ngôn ngữ [[2026-12-03_radar_RLEF_Reinforcement_Learning_fr|nguồn]]
@@ -64,4 +64,5 @@ updated: '2026-12-09'
 - [[2026-11-21_radar_Asking_but_Missing_Decision_Co|Asking but Missing: Decision Coverage in Natural-Language Data Querying]] · [link](https://arxiv.org/abs/2611.23864) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khung GMM-RAG truy xuất đa phương thức kết hợp Đồ thị tri thức]]
 - [[Radar — Nghiên cứu Tối ưu hóa Kỹ thuật Reasoning và Distillation cho LLM và RAG]]

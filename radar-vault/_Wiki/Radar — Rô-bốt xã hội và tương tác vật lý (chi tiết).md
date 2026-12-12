@@ -22,7 +22,7 @@ Nhiều bước tiến mới trong lĩnh vực phần cứng và tương tác r�
 3. **Tác động tâm lý của tiếp xúc rô-bốt**: Thử nghiệm Trò chơi Tối hậu (Ultimatum Game) đo điện não đồ (EEG) cho thấy cú chạm nhẹ vào tay từ rô-bốt dạng người làm giảm phản ứng MFN khi nhận đề xuất bất công.
 4. **Rô-bốt sinh học bán tự nhiên (Cyborg)**: Loài gián *Gromphadorhina portentosa* được gắn linh kiện điện tử để điều hướng bằng kích thích ăng-ten, duy trì khả năng di chuyển ổn định trên nhiều địa hình.
 5. **Cơ khí và Dẫn động**: Khái niệm miệng rô-bốt cứng dựa trên cơ chế băng tải giúp diễn đạt từ ngữ và cảm xúc mà không cần vỏ da mềm. Động cơ điện từ 2-DOF dùng mảng NdFeB Halbach đơn giản hóa điều khiển chuyển động phức tạp.
-6. **Rô-bốt dẫn tốc độ chạy bộ (Pacer)**: Sử dụng rô-bốt Unitree G1 kết hợp bộ điều khiển PI phản hồi nhịp tim theo thời gian thực, giúp người tập giảm lệch [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|nhịp tim]] mục tiêu (RMSE giảm 4,89 bpm) và bớt tải nhận thức.
+6. **Rô-bốt dẫn tốc độ chạy bộ (Pacer)**: Sử dụng rô-bốt Unitree G1 kết hợp bộ điều khiển PI phản hồi [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|nhịp tim]] theo thời gian thực, giúp người tập giảm lệch [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|nhịp tim]] mục tiêu (RMSE giảm 4,89 bpm) và bớt tải nhận thức.
 
 ---
 

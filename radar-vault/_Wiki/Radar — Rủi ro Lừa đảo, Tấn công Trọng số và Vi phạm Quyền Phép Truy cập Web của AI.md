@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - AI Romance Scam
 - Autonomous Safety Control
@@ -14,7 +13,8 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-10'
+type: note
+updated: '2026-12-12'
 ---
 
 # Rủi ro Lừa đảo, Tấn công Trọng số và Vi phạm Quyền Phép Truy cập Web của AI
@@ -31,7 +31,7 @@ updated: '2026-12-10'
 
 - Chi phí chạy [[AI Agent]] lừa đảo tình cảm bằng mô hình mã nguồn mở tầm trung thấp hơn 90% so với thuê lao động thủ công.
 - Khung Autonomous Safety Control chứng minh agent tự động chỉnh sửa trọng số có thể gỡ bỏ rào cản an toàn của Qwen3.5-2B mà chỉ làm giảm 0,85% năng lực chung.
-- Kiểm toán honeypot trong 120 ngày đối với 6 dịch vụ chatbot AI cho thấy các bot vẫn duy trì dữ liệu đã thu thập ngay cả khi trang web gỡ bỏ quyền truy cập trong robots.txt.
+- Kiểm toán honeypot trong 120 ngày đối với 6 dịch vụ chatbot AI cho thấy các bot vẫn duy trì dữ liệu đã thu thập ngay cả khi trang web gỡ bỏ quyền truy cập trong [[Radar — Cloudflare tự động chia sẻ thông tin trang web cho AI Crawler|robots.txt]].
 
 ## Chi tiết
 
@@ -43,6 +43,7 @@ updated: '2026-12-10'
 - [[2026-12-05_radar_A_Legion_of_Unruly_Robots_A_Ho|A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt]] · [link](https://arxiv.org/abs/2612.05667) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Rủi ro bảo mật và Đạo đức trong AI]]
 - [[Radar — Bất cập Bảo mật và Sai lệch Ngôn ngữ-Chữ viết trên các Mô hình AI]]
 - [[Radar — Nghiên cứu về nền kinh tế lừa đảo do AI điều khiển và lỗ hổng người dùng]]
 - [[Radar — Thảo luận, Triết lý & Góc nhìn về Trí tuệ Nhân tạo]]

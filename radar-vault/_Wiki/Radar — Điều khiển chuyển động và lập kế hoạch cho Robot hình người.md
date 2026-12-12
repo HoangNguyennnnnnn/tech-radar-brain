@@ -12,7 +12,7 @@ aliases:
 - Motion Capture
 - Kinodynamic Planning
 - Unitree G1
-updated: '2026-12-09'
+updated: '2026-12-12'
 status: draft
 source_count: 2
 ---
@@ -37,6 +37,7 @@ source_count: 2
 - [[2026-12-09_radar_Kinodynamic_Motion_Diffusion_v|Kinodynamic Motion Diffusion via Temporal-Difference Learning]] · [link](https://arxiv.org/abs/2612.12040) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Điều khiển chuyển động và tự điều chỉnh cho Robot hình người]]
 - [[Radar — Robot thao tác và lập kế hoạch vật lý dựa trên mô hình VLA]]
 - [[Radar — Thiết bị và giải pháp điều khiển robot chuyên dụng]]
 - [[Radar — Điều khiển Robot và Mô phỏng chuyển động]]

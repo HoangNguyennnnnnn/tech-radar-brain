@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Generative AI for Beginners
 - Summer 2027 Internships
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-03'
+updated: '2026-12-12'
 ---
 
 # Tài nguyên học tập, Tuyển dụng & API cộng đồng
@@ -35,6 +35,7 @@ updated: '2026-08-03'
 - [[2026-08-02_radar_public-apispublic-apis|public-apis/public-apis]] · [link](https://github.com/public-apis/public-apis)
 
 ## Liên quan
+- [[Radar — Tài nguyên học tập tri thức máy học]]
 - [[Radar — Tài liệu, Giáo trình & Học tập Công nghệ (chi tiết)]]
 - [[Radar — Tài nguyên API và An toàn Bảo mật (chi tiết)]]
 - [[Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education &]]

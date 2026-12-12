@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Pipecat
 - VoiceStudio
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-23'
+updated: '2026-12-12'
 ---
 
 # Công cụ đa phương tiện, Trợ lý giọng nói và Tìm kiếm AI
@@ -37,6 +37,7 @@ updated: '2026-08-23'
 - [[2026-08-21_radar_mahlernimgoogle-timeline-visua|mahlernim/google-timeline-visualizer]] · [link](https://github.com/mahlernim/google-timeline-visualizer)
 
 ## Liên quan
+- [[Radar — Công nghệ xử lý tiếng nói và công cụ hỗ trợ thiết kế vi mạch]]
 - [[Radar — Ứng dụng AI trong Xử lý Đa phương tiện, Giọng nói và Dịch thuật]]
 - [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân]]
 - [[Radar — Ứng dụng AI trong Sáng tạo nội dung đa phương tiện và Giao tiếp]]

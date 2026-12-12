@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - kiểm chứng hình thức
 - Verus
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-03
+updated: '2026-12-12'
 ---
 
 # Kiểm chứng hình thức và bảo đảm có chứng minh cho hệ AI
@@ -42,3 +42,6 @@ updated: 2026-12-03
 - [[2026-11-21_radar_RefinementGuard_Counterexample|RefinementGuard: Counterexample-Directed Semantic Qualification for Hidden Agent-Tool Execution]] · [link](https://arxiv.org/abs/2611.23611) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Formally_Verified_Semidefinite|Formally Verified Semidefinite Programming]] · [link](https://arxiv.org/abs/2611.25174) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Formalizing_Formal_Semantics_T|Formalizing Formal Semantics: The Formal Atlas]] · [link](https://arxiv.org/abs/2611.19509) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Phương pháp Verification of Thoughts kiểm chứng đầu ra LLM]]

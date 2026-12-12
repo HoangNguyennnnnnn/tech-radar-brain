@@ -18,7 +18,7 @@ updated: 2026-12-09
 
 Hàn Quốc đang tăng cường hạ tầng cho robot công nghiệp và thu hút sự mở rộng của các tập đoàn AI hàng đầu. [[Radar — Mạng Di Động Cho Robot Công Nghiệp và Nhân Sự Lãnh Đạo OpenAI Tại Hàn Quốc|Samsung]] thông báo đã hoàn tất lắp đặt hệ thống mạng di động chuyên biệt thuộc dự án Hyper AI Network hợp tác cùng KT và SK Telecom. Mạng di động này giúp kết nối robot hàn bốn chân làm việc trong không gian hẹp tại xưởng đóng tàu [[Radar — Mạng Di Động Cho Robot Công Nghiệp và Nhân Sự Lãnh Đạo OpenAI Tại Hàn Quốc|HD Hyundai]] Samho và điều khiển robot tuần tra truyền video trực tiếp để phát hiện vi phạm an toàn tại nhà máy hóa dầu SK Incheon Petrochem.
 
-Cùng thời điểm, OpenAI chính thức bổ nhiệm ông Jung Ki-hyun làm người đứng đầu văn phòng Hàn Quốc, thay thế ông Kim Kyoung-hoon. Ông Jung từng đảm nhận vị trí lãnh đạo mảng AI gia dụng tại LG Electronics và từng làm Giám đốc Meta Korea. Trong vai trò mới, ông Jung sẽ tập trung phát triển mảng kinh doanh người tiêu dùng (Consumer), trong khi OpenAI có kế hoạch bổ nhiệm một lãnh đạo riêng cho mảng doanh nghiệp (Enterprise) tại thị trường này.
+Cùng thời điểm, OpenAI chính thức bổ nhiệm ông [[Radar — Mạng Di Động Cho Robot Công Nghiệp và Nhân Sự Lãnh Đạo OpenAI Tại Hàn Quốc|Jung Ki-hyun]] làm người đứng đầu văn phòng Hàn Quốc, thay thế ông Kim Kyoung-hoon. Ông Jung từng đảm nhận vị trí lãnh đạo mảng AI gia dụng tại LG Electronics và từng làm Giám đốc Meta Korea. Trong vai trò mới, ông Jung sẽ tập trung phát triển mảng kinh doanh người tiêu dùng (Consumer), trong khi OpenAI có kế hoạch bổ nhiệm một lãnh đạo riêng cho mảng doanh nghiệp (Enterprise) tại thị trường này.
 
 ---
 

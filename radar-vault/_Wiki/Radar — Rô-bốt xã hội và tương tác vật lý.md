@@ -29,7 +29,7 @@ updated: '2026-12-10'
 - Dòng rô-bốt gián "GromBorg" đạt tỷ lệ chuyển hướng thành công trên 83% ở bề mặt nhẵn và 76% ở bề mặt gồ ghề.
 - Thiết kế miệng animatronic bằng khung cứng (rigid-panel) giúp biểu cảm khuôn mặt rô-bốt không cần đến lớp da co giãn.
 - Động cơ điện từ 2-DOF mới sử dụng mảng Halbach hình ống cho phép điều khiển chuyển động tịnh tiến và xoay tuyến tính đồng thời.
-- Rô-bốt chạy bộ Unitree G1 điều chỉnh tốc độ theo nhịp tim người tập, giúp tăng thời gian trong vùng [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|nhịp tim]] mục tiêu thêm 23,1 điểm phần trăm.
+- Rô-bốt chạy bộ Unitree G1 điều chỉnh tốc độ theo [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|nhịp tim]] người tập, giúp tăng thời gian trong vùng [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|nhịp tim]] mục tiêu thêm 23,1 điểm phần trăm.
 
 ## Chi tiết
 

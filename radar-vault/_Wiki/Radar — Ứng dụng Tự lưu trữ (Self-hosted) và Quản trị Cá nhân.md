@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - Mailflare
 - openGym
 - FounderOS
 - WA-AKG
 - Homarr
-updated: '2026-10-11'
-status: draft
 source_count: 5
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-10-11'
 ---
 
 # Ứng dụng Tự lưu trữ (Self-hosted) và Quản trị Cá nhân

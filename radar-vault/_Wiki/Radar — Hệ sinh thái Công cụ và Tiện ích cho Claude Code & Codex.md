@@ -27,7 +27,7 @@ updated: '2026-09-24'
 - [[Radar — Tiện ích mở rộng & Giao diện quản lý cho Claude Code và Codex|cc-haha]] (Claude Code Haha) là không gian làm việc desktop local-first hỗ trợ đa phiên làm việc, duyệt web trực tiếp và duyệt diff cho Claude Code.
 - Trail of Bits và wshobson ra mắt các chợ ứng dụng (marketplace) cung cấp hàng chục plugin và kỹ năng bảo mật, phát triển cho Claude Code và Codex.
 - Các kỹ năng chuyên biệt như viết tiểu thuyết (chinese-novelist-skill) và xem tử vi (bazi-skill) được tích hợp trực tiếp vào các dòng lệnh của agent.
-- Phương pháp BMad ([[Radar — Plugin, Kỹ năng & Bộ nhớ cho AI Agent|BMAD-METHOD]]) cung cấp quy trình phát triển phần mềm linh hoạt (Agile) tối ưu cho AI.
+- Phương pháp BMad ([[Radar — Plugin, Kỹ năng & Bộ nhớ cho AI Agent|BMAD-METHOD]]) cung cấp quy trình [[Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình|phát triển phần mềm]] linh hoạt (Agile) tối ưu cho AI.
 
 ## Chi tiết
 

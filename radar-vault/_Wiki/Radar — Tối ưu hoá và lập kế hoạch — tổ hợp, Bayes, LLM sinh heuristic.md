@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - tối ưu tổ hợp
 - tối ưu Bayes
@@ -16,8 +17,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-12'
 ---
 
 # Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic
@@ -51,3 +51,6 @@ updated: 2026-12-04
 - [[2026-11-21_radar_Scone_Symmetry-aware_Neural_Co|Scone: Symmetry-aware Neural Combinatorial Optimization for Graph Coloring]] · [link](https://arxiv.org/abs/2611.25273) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Learning_with_Local_Search_MCM|Learning with Local Search MCMC Layers]] · [link](https://arxiv.org/abs/2505.14240) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_HapBO_Harnessed_alpha-pi_Bayes|HapBO: Harnessed $\alpha$-$\pi$ Bayesian Optimization via Expert Natural Language Priors]] · [link](https://arxiv.org/abs/2611.25100) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tinh chỉnh LLM quy mô lớn bằng Chiến lược Tiến hóa (ES)]]

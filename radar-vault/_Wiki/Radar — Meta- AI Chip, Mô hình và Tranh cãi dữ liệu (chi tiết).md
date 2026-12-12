@@ -1,5 +1,4 @@
 ---
-type: note
 source_count: 4
 status: archived
 tags:
@@ -7,7 +6,8 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-12-10'
+type: note
+updated: '2026-12-12'
 ---
 
 # Meta: AI Chip, Mô hình và Tranh cãi dữ liệu — Chi tiết
@@ -16,7 +16,7 @@ updated: '2026-12-10'
 
 ## Tổng hợp đầy đủ
 
-Meta đang đẩy mạnh tự chủ hạ tầng với dòng chip MTIA (hợp tác với Broadcom và TSMC) nhằm tối ưu chi phí vận hành. Trong mảng phần mềm, Muse Spark 1.1 được tung ra với mức giá cạnh tranh ($1.25/triệu token đầu vào) để thu hút doanh nghiệp. Tuy nhiên, Meta đang đối mặt với làn sóng phản đối về quyền riêng tư khi tính năng Muse Image mặc định sử dụng ảnh từ các tài khoản công khai trên Instagram để huấn luyện/tạo ảnh, buộc người dùng phải chủ động vào cài đặt để từ chối (opt-out).
+Meta đang đẩy mạnh tự chủ hạ tầng với dòng chip MTIA (hợp tác với Broadcom và TSMC) nhằm tối ưu chi phí vận hành. Trong mảng phần mềm, Muse Spark 1.1 được tung ra với mức giá cạnh tranh ($1.25/triệu token đầu vào) để thu hút doanh nghiệp. Tuy nhiên, Meta đang đối mặt với làn sóng phản đối về quyền riêng tư khi tính năng [[Radar — Meta Muse tích hợp các công cụ quản lý doanh nghiệp|Muse]] Image mặc định sử dụng ảnh từ các tài khoản công khai trên Instagram để huấn luyện/tạo ảnh, buộc người dùng phải chủ động vào cài đặt để từ chối (opt-out).
 
 ## Nguồn (4)
 - [[2026-07-10_radar_Meta_enters_the_crowded_AI_cod|Meta enters the crowded AI coding battle with Muse Spark 1.1]] · [link](https://techcrunch.com/2026/07/09/meta-enters-the-crowded-ai-coding-battle-with-muse-spark-1-1/) · 📅 Thu, 09 Jul 2026 19:40:45 +0000
@@ -25,5 +25,6 @@ Meta đang đẩy mạnh tự chủ hạ tầng với dòng chip MTIA (hợp tá
 - [[2026-07-10_radar_Muse_Spark_11|Muse Spark 1.1]] · [link](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/) · 📅 Thu, 09 Jul 2026 14:10:22 +0000
 
 ## Liên quan
+- [[Radar — Meta Muse tích hợp các công cụ quản lý doanh nghiệp]]
 - [[Radar — Thương mại tự chủ và tích hợp agent cá nhân]]
 - [[Radar — Kiểm soát Pháp lý & Phản ứng của Dư luận đối với Meta]]

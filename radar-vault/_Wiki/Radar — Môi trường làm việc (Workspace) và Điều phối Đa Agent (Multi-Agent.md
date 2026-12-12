@@ -32,7 +32,7 @@ updated: 2026-12-03
 - Các công cụ điều phối đa Agent (như oh-my-claudecode, Ghostex, [[Radar — Môi trường Workspace & CLI Đa tác vụ cho AI Agent|PilotDeck]]) hỗ trợ quản lý quy trình làm việc phức tạp, bộ nhớ dài hạn và tương tác giữa nhiều mô hình mã nguồn (Claude Code, Codex, Cursor, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]]).
 - Sự phát triển của giao diện thế hệ mới (Generative UI) cho phép Agent phản hồi bằng các thành phần tương tác trực tiếp thay vì chỉ có văn bản thô.
 - Các môi trường làm việc ([[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp|Workspace]]) tích hợp dành cho [[AI Agent]] bùng nổ nhằm tối ưu hóa hiệu suất làm việc của lập trình viên.
-- [[Radar — Môi trường Workspace & CLI Đa tác vụ cho AI Agent|PilotDeck]] 2.0 ra mắt hệ điều hành Agent mã nguồn mở dựa trên khái niệm WorkSpace, duy trì được các tác vụ dài hạn vượt quá 2.000 tin nhắn tương tác.
+- [[Radar — Môi trường Workspace & CLI Đa tác vụ cho AI Agent|PilotDeck]] 2.0 ra mắt hệ điều hành Agent mã nguồn mở dựa trên khái niệm [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp|WorkSpace]], duy trì được các tác vụ dài hạn vượt quá 2.000 tin nhắn tương tác.
 - [[Radar — Môi trường Workspace & CLI Đa tác vụ cho AI Agent|Ghostex]] mang đến không gian làm việc Agent native bằng Rust và GPUI, hỗ trợ di động và khả năng chuyển đổi linh hoạt hơn 20 mô hình/agent.
 - cmux giới thiệu ứng dụng Terminal trên macOS phát triển từ Ghostty, tích hợp thông báo và tab dọc tối ưu cho đa nhiệm agent.
 - Cindy và oh-my-claudecode cung cấp giải pháp điều phối nhiều agent (Claude Code, Codex) làm việc song song từ giao diện CLI đến ứng dụng máy tính.

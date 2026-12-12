@@ -25,7 +25,7 @@ updated: 2026-12-09
 
 - Inco AI huy động 45 triệu USD vòng Seed để tối ưu hóa quá trình suy luận AI thông qua kỹ thuật speculative decoding (giải mã đoán nhận).
 - Inco AI giúp tăng 10 lần năng suất xử lý video cho khách hàng và đang xử lý 4.000 tỷ token mỗi ngày.
-- Phòng thí nghiệm AI Odyssey hợp tác với AWS tối ưu hóa mô hình thế giới Odyssey-2 Max trên chip NVIDIA [[Radar — Tối ưu hoá hiệu năng phần cứng AI Blackwell|B200]], tăng tốc độ xử lý từ 6,3 FPS lên 13,3 FPS.
+- Phòng thí nghiệm AI Odyssey hợp tác với AWS tối ưu hóa mô hình thế giới Odyssey-2 Max trên chip [[NVIDIA]] [[Radar — Tối ưu hoá hiệu năng phần cứng AI Blackwell|B200]], tăng tốc độ xử lý từ 6,3 FPS lên 13,3 FPS.
 
 ## Chi tiết
 

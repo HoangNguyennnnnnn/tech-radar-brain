@@ -25,7 +25,7 @@ updated: '2026-11-02'
 - Xu hướng tích hợp nhiều tiện ích hệ thống đơn lẻ vào một ứng dụng duy nhất nhằm tối ưu tài nguyên và trải nghiệm người dùng.
 - Vorssaint hợp nhất 12 ứng dụng Mac trả phí lên một biểu tượng Menu Bar duy nhất.
 - Ardia mang trải nghiệm thanh bên của Arc Browser lên nền tảng Chromium thuần túy không quảng cáo.
-- HEX cung cấp khả năng nhập liệu giọng nói (dictation) xử lý hoàn toàn cục bộ trên máy Mac và Windows/Linux.
+- HEX cung cấp khả năng nhập liệu giọng nói (dictation) xử lý hoàn toàn cục bộ trên máy Mac và [[Radar — Hệ điều hành & Tương tác người dùng|Windows]]/Linux.
 - Bloom tái thiết kế giao diện desktop [[Radar — Hệ điều hành & Tương tác người dùng|Windows]] với các hiệu ứng vật lý linh hoạt và thanh dock động.
 
 ## Chi tiết

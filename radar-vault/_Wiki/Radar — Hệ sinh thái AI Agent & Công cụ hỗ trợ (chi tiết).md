@@ -22,7 +22,7 @@ Các dự án trong danh sách này tập trung vào việc biến AI từ một
 
 *   **Quản lý bộ nhớ, kỹ năng và môi trường làm việc ([[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp|Workspace]] & Terminal):**
     *   **[[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|OpenViking]]**, **[[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|OpenSpace]]**, **[[Radar — Tối ưu Context & Quản lý Mã nguồn Cho LLM|dsh-context]]** và **[[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent|obsidian]]-second-brain**: Cung cấp lớp quản lý ngữ cảnh, bộ nhớ dài hạn và kỹ năng, cho phép Agent tự học, tiến hóa qua từng tác vụ và cùng truy cập vào một kho tri thức chung.
-    *   *Itsaplan*, **[[Radar — Môi trường Workspace & CLI Đa tác vụ cho AI Agent|PilotDeck]]**, **Ghostex** và *OpenBot*: Cung cấp môi trường workspace native và quản lý dự án, nơi AI có quyền hạn, vai trò cụ thể trong nhóm làm việc; hỗ trợ ghi nhớ, quản lý tệp tin, thực thi lệnh Bash và đảm nhận các tác vụ dài hạn.
+    *   *Itsaplan*, **[[Radar — Môi trường Workspace & CLI Đa tác vụ cho AI Agent|PilotDeck]]**, **Ghostex** và *OpenBot*: Cung cấp môi trường [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp|workspace]] native và quản lý dự án, nơi AI có quyền hạn, vai trò cụ thể trong nhóm làm việc; hỗ trợ ghi nhớ, quản lý tệp tin, thực thi lệnh Bash và đảm nhận các tác vụ dài hạn.
     *   **[[Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent|herdr]]**: Công cụ quản lý terminal chuyên biệt cho agent.
     *   **Cindy** và **LibreChat**: Các nền tảng cung cấp môi trường vận hành (Agent OS) cho phép AI tương tác sâu với hệ thống.
 

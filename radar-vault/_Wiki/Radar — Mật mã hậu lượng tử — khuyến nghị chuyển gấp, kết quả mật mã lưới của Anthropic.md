@@ -16,7 +16,7 @@ aliases:
 - Curve25519
 - Post-Quantum Cryptography
 - AI Cryptanalysis
-updated: '2026-12-08'
+updated: '2026-12-12'
 status: draft
 source_count: 10
 ---
@@ -55,6 +55,7 @@ source_count: 10
 - [[2026-12-06_radar_Joint_statement_from_Anthropic|Joint statement from Anthropic and OpenAI on recent advances in cryptography]] · [link](https://www.anthropic.com/news/joint-statement-cryptography) · 📅 Sat, 05 Dec 2026 17:22:31 +0000
 
 ## Liên quan
+- [[Radar — Các nhà nghiên cứu mật mã phản đối chính sách hạn chế mô hình của OpenAI và]]
 - [[Radar — NSA cân nhắc hạn chế công trình nghiên cứu mật mã học ứng dụng AI]]
 - [[Radar — Bảo mật Hạ tầng Web và Chống Hacking Agent bằng Honeypot]]
 - [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người]]

@@ -26,7 +26,7 @@ updated: 2026-12-04
 - Hình học thần kinh làm tín hiệu học: [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]] Llama-3.1-8B chỉ dựa trên cấu trúc hình học của biểu diễn, không cần giám sát đầu ra. [[2026-11-24_radar_Neural_Geometry_as_a_Learning_|nguồn]]
 - Tách vai trò diễn giải và tái tạo trong [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|sparse autoencoder]], vì một biểu diễn thưa duy nhất phải gánh cả hai. [[2026-11-21_radar_Separating_Interpretability_an|nguồn]]
 - Gradient cho can thiệp, giá trị kích hoạt cho phát hiện: học [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] có mục tiêu trong mô hình ngôn ngữ thay cho [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|sparse autoencoder]] chung. [[2026-11-21_radar_Gradients_for_Interventions_an|nguồn]]
-- Activation steering bằng phép chiếu trực giao với key để không 'mất tập trung' — steering thường làm giảm suy luận và truy xuất vì định tuyến lại attention. [[2026-11-21_radar_Dont_Lose_Focus_Activation_Ste|nguồn]]
+- [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|Activation steering]] bằng phép chiếu trực giao với key để không 'mất tập trung' — steering thường làm giảm suy luận và truy xuất vì định tuyến lại attention. [[2026-11-21_radar_Dont_Lose_Focus_Activation_Ste|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) về điều khiển chế độ suy luận qua kích hoạt nội bộ.

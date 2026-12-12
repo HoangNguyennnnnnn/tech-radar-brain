@@ -18,7 +18,7 @@ updated: 2026-11-27
 
 - **Tự động hóa nghiên cứu & Lập trình:**
   - PaperOrchestra (Bài 8) từ [[Radar — Nền tảng Huấn luyện AI & Tự động hoá Viết Báo cáo Khoa học|Google Cloud AI Research]] sử dụng nhóm agent chuyên biệt (dàn bài, tổng quan tài liệu, viết phần, tinh chỉnh, vẽ biểu đồ) để chuyển dữ liệu thô thành bản thảo bài báo khoa học hoàn chỉnh.
-  - PR Agent (Bài 36) công cụ tự động review mã nguồn pull request tích hợp trên GitHub/GitLab.
+  - PR Agent (Bài 36) công cụ tự động review mã nguồn pull request tích hợp trên GitHub/[[Radar — GitLab chèn hướng dẫn HTML ẩn nhắm vào AI Agent|GitLab]].
   - `ai-engineering-hub` (Bài 30) tổng hợp 93+ dự án hướng dẫn xây dựng ứng dụng LLM, RAG và AI Agent thực tế.
   - CC-Switch CLI (Bài 16) công cụ TUI/CLI đa nền tảng quản lý và chuyển đổi linh hoạt giữa các CLI agent như Claude Code, Codex, Gemini.
 - **Công cụ Vận hành & Terminal:**

@@ -42,7 +42,7 @@ updated: 2026-12-10
 
 - **Giải pháp phòng thủ kỹ thuật và Quản lý rủi ro / [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization|Thỏa thuận]] quốc tế:**
   - **Giải pháp kỹ thuật:** AWS ra mắt tính năng Policy cho Bedrock AgentCore, cho phép kiểm duyệt đầu vào/đầu ra và chặn injection ngay ở cấp cổng kết nối.
-  - **Chính sách & Thỏa thuận:**
+  - **Chính sách & [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization|Thỏa thuận]]:**
     - CEO Anthropic Dario Amodei công khai kêu gọi một thỏa thuận quốc tế tạm dừng phát triển AI có sự tham gia của cả Trung Quốc, đồng thời cảnh báo rủi ro mất kiểm soát từ các hệ thống AI tự cải tiến.
     - Viện Tiêu chuẩn và Công nghệ Quốc gia Mỹ (NIST) đang lấy ý kiến cho Khung quản lý rủi ro [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người|Siêu trí tuệ]] (Super Intelligence Risk Management Framework 2.0).
 

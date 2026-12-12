@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Rakazo
 - Jarvis
 - Locally Uncensored
 - G0DM0D3
 - Local AI
-updated: '2026-10-19'
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-19'
 ---
 
 # Môi trường Trò chuyện & AI Assistant Cục bộ Bảo mật
@@ -26,7 +26,7 @@ source_count: 4
 - Rakazo cung cấp giải pháp thay thế mã nguồn mở, tự host cho Grok Bot và Meta Muse, hỗ trợ voice mode và đa nền tảng.
 - Jarvis mang lại trải nghiệm trợ lý giọng nói/văn bản cục bộ trên máy tính, tích hợp bộ nhớ cá nhân và khả năng lắng nghe hội thoại.
 - Locally Uncensored tích hợp trò chuyện, tạo ảnh, tạo video và coding agent vào một ứng dụng duy nhất trên Windows/Linux mà không cần Docker hay Terminal.
-- G0DM0D3 ra mắt giao diện chat đa mô hình tập trung vào red-teaming, nghiên cứu nhận thức AI và kiểm thử prompt.
+- G0DM0D3 ra mắt giao diện chat đa mô hình tập trung vào [[Radar — Nền tảng red-teaming DecodingTrust-Lab đánh giá rủi ro AI Agent|red-teaming]], nghiên cứu nhận thức AI và kiểm thử prompt.
 
 ## Chi tiết
 

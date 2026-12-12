@@ -29,7 +29,7 @@ updated: '2026-09-16'
 - Meta giới thiệu `Pyrefly`, công cụ kiểm tra kiểu (type checker) và language server cho Python, có tốc độ xử lý hơn 1.85 triệu dòng code/giây, nhanh gấp 15 lần so với Mypy và Pyright.
 - `cuda-oxide` (NVIDIA Labs) là trình biên dịch Rust-to-CUDA, cho phép viết các nhân GPU (SIMT kernels) trực tiếp bằng ngôn ngữ Rust an toàn và biên dịch thẳng ra PTX.
 - `ast-grep` là công cụ CLI viết bằng Rust giúp tìm kiếm cấu trúc, kiểm lỗi (lint) và viết lại mã nguồn dựa trên cây cú pháp trừu tượng (AST).
-- Google phát triển `Magika`, công cụ AI phát hiện định dạng tệp tin với độ chính xác trung bình 99%, được sử dụng ở quy mô lớn để bảo vệ người dùng Gmail và Google Drive.
+- Google phát triển `Magika`, công cụ AI phát hiện định dạng tệp tin với độ chính xác trung bình 99%, được sử dụng ở quy mô lớn để bảo vệ người dùng [[Radar — Bảo mật dữ liệu trên ứng dụng email Sunflower AI|Gmail]] và Google Drive.
 - `Dioxus`, `SolidJS`, `Angular` và `Expo` tiếp tục là các thư viện và framework mạnh mẽ để phát triển ứng dụng đa nền tảng từ một cơ sở mã nguồn duy nhất.
 
 ## Chi tiết

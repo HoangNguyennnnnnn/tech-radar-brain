@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Lý thuyết học máy
 - thuật toán Bandit
@@ -10,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-07-14'
+updated: '2026-12-12'
 ---
 
 # Nghiên cứu AI: Lý thuyết học máy, thuật toán Bandit, MDP và Causal Discovery
@@ -40,6 +40,7 @@ updated: '2026-07-14'
 - [[2026-07-13_radar_Adaptive_Bayes_exactly_tracks_|Adaptive Bayes exactly tracks information over intrinsic time]] · [link](https://arxiv.org/abs/2607.08789) · 📅 Mon, 13 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Hiện tượng phát kiến kỹ năng mới vượt dữ liệu huấn luyện ở AI]]
 - [[Radar — Nghiên cứu AI- Học máy Lý thuyết & Thuật toán Tối ưu (chi tiết)]]
 - [[Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)]]
 - [[Radar — Hệ thống Gợi ý và Giảm thiểu Định kiến trong Học máy (chi tiết)]]

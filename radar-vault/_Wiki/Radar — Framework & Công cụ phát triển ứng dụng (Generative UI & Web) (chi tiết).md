@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-09-25'
+updated: '2026-12-12'
 ---
 
 # Framework & Công cụ phát triển ứng dụng (Generative UI & Web) — Chi tiết
@@ -27,4 +27,5 @@ Lĩnh vực phát triển ứng dụng đang tích hợp sâu AI vào quy trình
 - [[2026-09-12_radar_microsoftOntology-Playground|microsoft/Ontology-Playground]] · [link](https://github.com/microsoft/Ontology-Playground)
 
 ## Liên quan
+- [[Radar — Công cụ và Framework phát triển AI]]
 - [[Radar — Giao diện người dùng & Trải nghiệm (UI-UX cho AI)]]

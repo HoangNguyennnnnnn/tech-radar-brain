@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: '2026-12-09'
+updated: '2026-12-12'
 ---
 
 # Robot thao tác và lập kế hoạch vật lý dựa trên mô hình VLA — Chi tiết
@@ -28,4 +28,5 @@ Lĩnh vực điều khiển robot đang chuyển dịch mạnh mẽ sang tích h
 - [[2026-12-09_radar_HanToken_Compact_Visuomotor_Po|HanToken: Compact Visuomotor Policies for Bimanual Dexterous Imitation]] · [link](https://arxiv.org/abs/2612.12561) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình Vision-Language-Action và cơ chế bộ nhớ]]
 - [[Radar — Kỹ thuật điều khiển, thao tác an toàn và quản lý bộ nhớ cho robot]]

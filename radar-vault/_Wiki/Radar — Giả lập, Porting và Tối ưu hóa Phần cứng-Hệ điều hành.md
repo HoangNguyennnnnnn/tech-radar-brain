@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - OpenCore Legacy Patcher
 - AnyPS5
@@ -12,9 +6,15 @@ aliases:
 - ALVR
 - benilla
 - esp32-c3-adblock
-updated: '2026-10-11'
-status: draft
 source_count: 6
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-11'
 ---
 
 # Giả lập, Porting và Tối ưu hóa Phần cứng/Hệ điều hành

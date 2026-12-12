@@ -23,7 +23,7 @@ updated: '2026-08-13'
 ## Điểm chính
 
 - `Kronos` là mô hình nền tảng mã nguồn mở đầu tiên dành cho biểu đồ nến tài chính (K-lines), được chấp nhận tại hội nghị AAAI 2026.
-- `QuantMind` là khung khai thác và truy xuất kiến trúc tri thức định lượng tài chính, được chấp nhận tại NeurIPS 2025 Workshop.
+- `QuantMind` là khung khai thác và truy xuất kiến trúc tri thức định lượng tài chính, được chấp nhận tại [[Radar — Rủi ro bảo mật và Đạo đức trong AI|NeurIPS]] 2025 Workshop.
 - [[NVIDIA]] giới thiệu giải pháp tạo [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|dữ liệu tổng hợp]] ([[Radar — Phương pháp Tạo Dữ liệu Tổng hợp và Tinh chỉnh Mô hình Ngôn ngữ|Synthetic Data]] Generation) cho nghiên cứu tài chính bằng `NVIDIA NeMo`.
 
 ## Chi tiết

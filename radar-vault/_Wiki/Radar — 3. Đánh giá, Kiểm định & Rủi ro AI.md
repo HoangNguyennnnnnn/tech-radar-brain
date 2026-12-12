@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - SeRC
 - Value Entanglement
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-04'
+updated: '2026-12-12'
 ---
 
 # 3. Đánh giá, Kiểm định & Rủi ro AI
@@ -48,6 +48,7 @@ updated: '2026-12-04'
 - [[2026-12-04_radar_SLMJury_Can_Small_Language_Mod|SLMJury: Can Small Language Models Judge as Well as Large Ones?]] · [link](https://arxiv.org/abs/2606.07810) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Rủi ro bảo mật và Đạo đức trong AI]]
 - [[Radar — Thảo luận, Triết lý & Góc nhìn về Trí tuệ Nhân tạo]]
 - [[Radar — Hạn chế và sai số tồn tại trong đánh giá và thực thi của LLM]]
 - [[Radar — An toàn AI, Khả năng Giám sát & Độ Tin cậy Lý giải]]

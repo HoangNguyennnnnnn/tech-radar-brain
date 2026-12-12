@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Next.js
 - Vite
@@ -16,9 +10,15 @@ aliases:
 - Vinext
 - SQLFluff
 - OpenCore Legacy Patcher
-updated: '2026-10-12'
-status: draft
 source_count: 16
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-12'
 ---
 
 # Phát triển Web & Trình biên dịch Thế hệ mới

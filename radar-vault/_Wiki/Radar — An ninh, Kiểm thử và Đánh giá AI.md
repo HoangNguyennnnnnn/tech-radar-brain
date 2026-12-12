@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - G0DM0D3
 - gpt-instruct
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-11-23'
 ---
 
@@ -24,7 +24,7 @@ updated: '2026-11-23'
 ## Điểm chính
 
 - Các công cụ đánh giá an ninh và kiểm thử tự động bằng AI đang phát triển mạnh mẽ để đảm bảo tính an toàn và hiệu quả vận hành.
-- [[Radar — An toàn AI, Red-Teaming và Đánh giá Prompt|G0DM0D3]] là giao diện chat đa mô hình nguồn mở hỗ trợ nghiên cứu nhận thức và thử nghiệm xâm nhập (red teaming) với 33 kỹ thuật nhiễu loạn đầu vào.
+- [[Radar — An toàn AI, Red-Teaming và Đánh giá Prompt|G0DM0D3]] là giao diện chat đa [[Radar — Tranh cãi chính sách kiểm soát mô hình AI nguồn mở tại Mỹ|mô hình nguồn mở]] hỗ trợ nghiên cứu nhận thức và thử nghiệm xâm nhập (red teaming) với 33 kỹ thuật nhiễu loạn đầu vào.
 - [[Radar — An toàn AI, Red-Teaming và Đánh giá Prompt|gpt-instruct]] cung cấp chuỗi công cụ đánh giá và các prompt bẻ khóa (jailbreak) Codex phục vụ mục đích nghiên cứu và củng cố ranh giới [[An toàn AI]].
 - iFixAi cho phép kiểm toán độc lập các [[AI Agent]] dựa trên KPI doanh nghiệp và cấu trúc tổ chức chỉ trong vòng chưa đầy 120 giây.
 - ARES và e2e ứng dụng AI vào việc tự động hóa các chiến dịch mô phỏng tấn công (red-team) và kiểm thử giao diện người dùng ([[Radar — Bảo mật thông tin, Kiểm thử xâm nhập & An toàn dữ liệu|E2E testing]]).

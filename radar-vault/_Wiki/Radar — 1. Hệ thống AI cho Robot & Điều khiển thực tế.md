@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - WorldEdge
 - World-as-Prompt
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-04'
+updated: '2026-12-12'
 ---
 
 # 1. Hệ thống AI cho Robot & Điều khiển thực tế
@@ -38,6 +38,7 @@ updated: '2026-12-04'
 - [[2026-12-04_radar_SafeRoute-MoE_Safety-Criticali|SafeRoute-MoE: Safety-Criticality-Aware Deterministic Routing for Real-Time Driving Vision-Language-Action Models]] · [link](https://arxiv.org/abs/2612.03080) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình thế giới trong dự đoán động lực học robot]]
 - [[Radar — Trí tuệ Nhân tạo Tương tác, Robot và Hệ thống Multi-Agent]]
 - [[Radar — Robot, AI Thể hóa & Bộ nhớ Mô hình Thế giới]]
 - [[Radar — Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot (chi tiết)]]

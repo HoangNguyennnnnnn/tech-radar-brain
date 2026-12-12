@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Google Search Console API
 - SmarterX
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-12-10'
+updated: '2026-12-12'
 ---
 
 # Phân tích SEO và quảng cáo dựa trên AI
@@ -39,6 +39,7 @@ updated: '2026-12-10'
 - [[2026-12-10_radar_OpenAI_lets_ChatGPT_Ads_users_|OpenAI lets ChatGPT Ads users import GA4 data in new beta]] · [link](https://digestai.news/story/openai-lets-chatgpt-ads-users-import-ga4-data-in-new-beta?utm_source=rss) · 📅 Mon, 07 Dec 2026 11:00:27 GMT
 
 ## Liên quan
+- [[Radar — Xu hướng Bùng nổ Lưu lượng Token và Sự Trỗi dậy của AI Agent]]
 - [[Radar — Các Công Ty Quảng Cáo Đẩy Mạnh Tăng Trưởng Nhờ Tự Động Hóa AI]]
 - [[Radar — Các Công Ty Quảng Cáo Đẩy Mạnh Tăng Trưởng Nhờ Tự Động Hóa AI (chi tiết)]]
 - [[Radar — Mô Hình Quảng Cáo Trực Tiếp Trong Tìm Kiếm và Chatbot AI]]

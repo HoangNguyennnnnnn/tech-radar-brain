@@ -11,7 +11,7 @@ aliases:
 - Magnetic Microrobots
 - Assistive Robotics
 - Multi-Robot Conflict Resolution
-updated: '2026-12-09'
+updated: '2026-12-12'
 status: draft
 source_count: 4
 ---
@@ -38,6 +38,8 @@ source_count: 4
 - [[2026-12-09_radar_Toward_Snake-Like_Magnetic_Mic|Toward Snake-Like Magnetic Microrobots: Fabrication and Assembly of Rigid-Jointed and Compliant Modular Chains]] · [link](https://arxiv.org/abs/2612.12058) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Agent robot di động và định hướng trong môi trường không gian]]
+- [[Radar — Điều khiển bàn tay robot khéo léo và tương tác vật thể]]
 - [[Radar — Cảm biến và phương pháp nhận thức cho robot di động và humanoid]]
 - [[Radar — Điều khiển Robot và Mô phỏng chuyển động]]
 - [[Radar — Điều khiển chuyển động và lập kế hoạch cho Robot hình người]]

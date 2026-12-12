@@ -25,7 +25,7 @@ updated: '2026-08-20'
 - Bento giới thiệu giải pháp tạo slide PowerPoint chỉ trong một file HTML duy nhất, hỗ trợ chỉnh sửa ngoại tuyến và cộng tác thời gian thực thông qua relay mã hóa.
 - [[Radar — Ứng dụng AI thực tế & Công cụ sáng tạo|RuView]] biến tín hiệu sóng WiFi thông thường thành hệ thống giám sát không gian, theo dõi nhịp tim, nhịp thở và phát hiện té ngã mà không cần camera.
 - [[Radar — Công cụ tiện ích nguồn mở & An ninh mạng|OmniGet]] là ứng dụng desktop đa nền tảng giúp tải xuống, sắp xếp và [[Radar — Học tập, lưu trữ web và cộng đồng trên Show HN|học tập]] từ các phương tiện truyền thông (hỗ trợ hơn 1800 trang web).
-- Kudu cung cấp trình dọn dẹp hệ thống và quét bảo mật mã nguồn mở, hoàn toàn miễn phí và không chứa quảng cáo hay telemetry cho [[Radar — Hệ điều hành & Tương tác người dùng|Windows]], macOS, Linux.
+- Kudu cung cấp trình dọn dẹp hệ thống và quét bảo mật mã nguồn mở, hoàn toàn miễn phí và không chứa quảng cáo hay telemetry cho [[Radar — Hệ điều hành & Tương tác người dùng|Windows]], [[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính|macOS]], Linux.
 - Openship là nền tảng triển khai tự lưu trữ ([[Radar — Ứng dụng Tự lưu trữ và Hệ thống Cộng tác Thế hệ mới (Self-hosted Applications &|self-hosted]] [[Radar — Công cụ Phát triển và Triển khai Ứng dụng|deployment]]) tích hợp sẵn CI/CD giúp tự động phát hiện và đóng gói ứng dụng thành container.
 - [[Radar — Nền tảng và Công cụ Tự host (Self-hosted)|Buzz]] tạo ra không gian làm việc chung giữa con người và [[AI Agent]] dựa trên giao thức Nostr relay.
 

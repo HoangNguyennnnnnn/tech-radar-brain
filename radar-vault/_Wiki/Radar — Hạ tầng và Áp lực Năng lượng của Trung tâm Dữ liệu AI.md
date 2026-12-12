@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - Data Center
 - Behind-the-meter
@@ -13,9 +7,15 @@ aliases:
 - Fitch Ratings
 - Josh Hawley
 - Colossus 3
-updated: '2026-12-10'
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-12-12'
 ---
 
 # Hạ tầng và Áp lực Năng lượng của Trung tâm Dữ liệu AI
@@ -24,7 +24,7 @@ source_count: 7
 
 ## Điểm chính
 
-- Nhu cầu trung tâm dữ liệu AI dự báo sẽ làm tăng giá trung bình xe hơi mới thêm 300 USD vào năm 2027 do tranh chấp nguồn cung bán dẫn.
+- Nhu cầu [[Radar — Tình hình tài chính và nguy cơ gián đoạn hạ tầng trung tâm dữ liệu AI|trung tâm dữ liệu AI]] dự báo sẽ làm tăng giá trung bình xe hơi mới thêm 300 USD vào năm 2027 do tranh chấp nguồn cung bán dẫn.
 - Các nhà phát triển trung tâm dữ liệu Mỹ chuyển sang mô hình mua điện trực tiếp (behind-the-meter) để né tắc nghẽn lưới điện truyền thống.
 - Thượng nghị sĩ Josh Hawley đề xuất luật tạm dừng xây dựng trung tâm dữ liệu AI trên toàn liên bang Mỹ trong 1 năm.
 - Fitch Ratings cảnh báo nợ hạ tầng AI gia tăng có thể lan truyền rủi ro và tổn thất sang toàn bộ thị trường tài chính.
@@ -44,6 +44,7 @@ source_count: 7
 - [[2026-12-10_radar_Fitch_says_AI_infrastructure_d|Fitch says AI infrastructure debt could spread losses across markets]] · [link](https://www.aiaffairs.com/markets/fitch-ai-infrastructure-debt-contagion-risk/) · 📅 Thu, 10 Dec 2026 05:20:57 +0000
 
 ## Liên quan
+- [[Radar — Tình hình tài chính và nguy cơ gián đoạn hạ tầng trung tâm dữ liệu AI]]
 - [[Radar — Tác động Môi trường & Năng lượng của Hạ tầng Dữ liệu]]
 - [[Radar — Hạ tầng công nghệ AI và tác động đến môi trường, kinh tế (chi tiết)]]
 - [[Radar — Hạ tầng công nghệ AI và tác động đến môi trường, kinh tế]]

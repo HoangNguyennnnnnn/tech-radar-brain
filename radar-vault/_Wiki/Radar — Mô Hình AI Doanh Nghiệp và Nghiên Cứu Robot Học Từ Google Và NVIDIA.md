@@ -25,7 +25,7 @@ updated: '2026-12-10'
 - Google Cloud phát hành Gemini 4 Hydrogen (tốc độ nhanh gấp 2,5 lần Gemini 3.8 Flash) và Gemini 4 Neon cho các tác vụ đại lý doanh nghiệp.
 - [[NVIDIA]] triển khai nội bộ hệ thống Perplexity Computer chạy trên GPU và DGX Spark, thực hiện hơn 2 triệu phiên làm việc với các đại lý AI.
 - Perplexity Computer giúp giảm thời gian làm báo cáo chiến lược tuần tại [[NVIDIA]] từ hơn 1 giờ xuống còn vài phút.
-- Tại hội nghị NeurIPS, NVIDIA giới thiệu mô hình Nemotron-Labs-Sigma tạo bản văn theo khối (tốc độ >16 token/lượt) cùng các mô hình robot Alpamayo 2 Edge và GR00T 2.
+- Tại hội nghị NeurIPS, [[NVIDIA]] giới thiệu mô hình Nemotron-Labs-Sigma tạo bản văn theo khối (tốc độ >16 token/lượt) cùng các mô hình robot Alpamayo 2 Edge và GR00T 2.
 
 ## Chi tiết
 

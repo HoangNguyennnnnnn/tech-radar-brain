@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 7
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: '2026-09-22'
+updated: '2026-12-12'
 ---
 
 # Mô hình nền tảng và Tối ưu hóa suy luận LLM — Chi tiết
@@ -28,4 +28,5 @@ Lĩnh vực [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hìn
 - [[2026-09-18_radar_meituan-longcatLongCat-Video|meituan-longcat/LongCat-Video]] · [link](https://github.com/meituan-longcat/LongCat-Video)
 
 ## Liên quan
+- [[Radar — Mô hình nền tảng và kỹ thuật xử lý chuỗi thời gian]]
 - [[Radar — Cơ sở hạ tầng Dữ liệu, Huấn luyện & Suy luận AI]]

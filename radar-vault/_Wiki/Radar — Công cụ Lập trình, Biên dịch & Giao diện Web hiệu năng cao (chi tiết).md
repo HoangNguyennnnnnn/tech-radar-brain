@@ -21,7 +21,7 @@ updated: '2026-09-25'
   - *Rspack*: Nằm trong bộ công cụ Rstack (gồm Rsbuild, Rslib, Rspress...), hỗ trợ Module Federation và tối ưu hóa production (tree shaking, minification) mặc định.
   - *Neomacs*: Dự án đang phát triển (WIP) nhằm thay thế lõi C 40 năm tuổi của GNU Emacs bằng Rust, giữ nguyên khả năng tương thích 100% với cấu hình và gói Elisp hiện có, sử dụng bộ dọn rác (GC) đồng thời không gây trễ.
   - *tty7*: Terminal này duy trì các session shell độc lập với cửa sổ hiển thị nhờ một server chạy ngầm. Nó hỗ trợ Agent tự động mở pane, thực thi lệnh và đọc kết quả, đồng thời tích hợp sẵn Git và các tính năng nhập liệu thông minh.
-  - *[[Radar — Công cụ Lập trình & Hạ tầng hiệu năng cao bằng Rust|Makepad]]*: Nền tảng phát triển phần mềm bằng Rust biên dịch ra WASM/WebGL, Metal, DirectX 11, OpenGL, tích hợp sẵn các backend AI cục bộ và hỗ trợ tăng tốc CUDA cho các tác vụ như tách nguồn âm thanh.
+  - *[[Radar — Công cụ Lập trình & Hạ tầng hiệu năng cao bằng Rust|Makepad]]*: Nền tảng [[Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình|phát triển phần mềm]] bằng Rust biên dịch ra WASM/WebGL, Metal, DirectX 11, OpenGL, tích hợp sẵn các backend AI cục bộ và hỗ trợ tăng tốc CUDA cho các tác vụ như tách nguồn âm thanh.
 - **Soạn thảo & Giao diện**:
   - *Typst*: Sử dụng các quy tắc cấu hình (set/show rules) linh hoạt, hỗ trợ soạn thảo công thức toán học, quản lý tài liệu tham khảo và biên dịch gia tăng (incremental compilation) siêu nhanh.
   - *json-render*: Khung Generative UI của Vercel cho phép AI tạo giao diện từ prompt tự nhiên nhưng bị giới hạn trong danh mục component (như 36 component shadcn/ui tích hợp sẵn) để đảm bảo tính nhất quán và an toàn trên nhiều nền tảng (React, Vue, Svelte, React Native).

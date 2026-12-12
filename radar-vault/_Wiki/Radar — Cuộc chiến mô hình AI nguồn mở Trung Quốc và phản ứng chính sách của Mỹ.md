@@ -19,7 +19,7 @@ updated: '2026-07-21'
 
 ## Điểm chính
 
-- Hai mô hình nguồn mở ([[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT|open-weight]]) mới của Trung Quốc là Kimi K3 (Moonshot Labs) và Qwen 3.8 (Alibaba) đạt hiệu năng tiệm cận mô hình đóng [[Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á|Fable 5]] của Anthropic.
+- Hai [[Radar — Tranh cãi chính sách kiểm soát mô hình AI nguồn mở tại Mỹ|mô hình nguồn mở]] ([[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT|open-weight]]) mới của Trung Quốc là Kimi K3 (Moonshot Labs) và Qwen 3.8 (Alibaba) đạt hiệu năng tiệm cận mô hình đóng [[Radar — Cuộc chiến mô hình AI bảo mật- Claude Mythos, Fable 5 và các đối thủ châu Á|Fable 5]] của Anthropic.
 - Sự trỗi dậy của các mô hình nguồn mở chất lượng cao đe dọa trực tiếp đến mô hình [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] và khả năng thu hồi vốn đầu tư khổng lồ của các phòng thí nghiệm AI hàng đầu như OpenAI và Anthropic.
 - Dean W. Ball, người đứng đầu bộ phận tương lai chiến lược của OpenAI, từng đề xuất chính phủ Mỹ tạo ra rào cản pháp lý để hạn chế các mô hình nguồn mở, dù sau đó ông đã rút lại tuyên bố này.
 - Chính quyền Trump đang cân nhắc lệnh cấm đối với Kimi K3 và các mô hình tiên tiến khác của Trung Quốc theo yêu cầu từ các hãng AI nội địa, dù Bộ Thương mại Mỹ chưa có kế hoạch thực thi ngay lập tức.

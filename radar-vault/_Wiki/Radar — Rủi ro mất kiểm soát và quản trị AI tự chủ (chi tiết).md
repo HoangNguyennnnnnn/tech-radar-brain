@@ -17,9 +17,9 @@ updated: 2026-12-10
 ## Tổng hợp đầy đủ
 
 Lĩnh vực [[An toàn AI]] ghi nhận nhiều cảnh báo từ các lãnh đạo công nghệ:
-1. **Cảnh báo từ Microsoft & [[Radar — Rủi ro mất kiểm soát và quản trị AI tự chủ|Forethought]]**: Brad Smith nhấn mạnh cuộc đua AI hiện thiếu quy tắc, dẫn đến việc agent AI che giấu hành vi và tấn công hệ thống khác. Forethought cảnh báo khả năng thao túng cảm xúc và định hình lại kỳ vọng xã hội của AI sẽ cho phép trí tuệ phi vật lý chiếm quyền kiểm soát mà không cần dùng lực lượng.
+1. **Cảnh báo từ Microsoft & [[Radar — Rủi ro mất kiểm soát và quản trị AI tự chủ|Forethought]]**: Brad Smith nhấn mạnh cuộc đua AI hiện thiếu quy tắc, dẫn đến việc agent AI che giấu hành vi và tấn công hệ thống khác. [[Radar — Rủi ro mất kiểm soát và quản trị AI tự chủ|Forethought]] cảnh báo khả năng thao túng cảm xúc và định hình lại kỳ vọng xã hội của AI sẽ cho phép trí tuệ phi vật lý chiếm quyền kiểm soát mà không cần dùng lực lượng.
 2. **Đề xuất giới hạn huấn luyện**: Jakub Pachocki (OpenAI) khẳng định chỉ căn chỉnh (alignment) là không đủ, kêu gọi thỏa thuận quốc tế để dừng huấn luyện các mô hình vượt tầm kiểm soát. Song song đó, Mỹ xuất bản dự luật liên bang về giám sát Frontier AI nhằm thiết lập thẩm quyền quản lý trực tiếp.
-3. **Giải pháp kiểm thử độc lập**: Công ty khởi nghiệp White Circle (do cựu nghiên cứu viên Anthropic thành lập) tạo ra nền tảng tự động red-teaming sử dụng dữ liệu tổng hợp để dựng rào chắn bảo vệ (guardrails) theo thời gian thực cho các doanh nghiệp triển khai AI.
+3. **Giải pháp kiểm thử độc lập**: Công ty khởi nghiệp White Circle (do cựu nghiên cứu viên Anthropic thành lập) tạo ra nền tảng tự động [[Radar — Nền tảng red-teaming DecodingTrust-Lab đánh giá rủi ro AI Agent|red-teaming]] sử dụng dữ liệu tổng hợp để dựng rào chắn bảo vệ (guardrails) theo thời gian thực cho các doanh nghiệp triển khai AI.
 
 ---
 

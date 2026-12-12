@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-04
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-04
 ---
 
 # Chuẩn hóa Bộ Đánh giá (Benchmark) cho AI Agent và Mô hình Chuyên biệt — Chi tiết
@@ -18,7 +22,7 @@ ProgramGen giải quyết tình trạng thiếu môi trường huấn luyện ch
 
 Trong các lĩnh vực chuyên môn, PhiLiveBench đưa ra 261 tác vụ Quan sát Trái Đất sống động thông qua giao thức Model Context Protocol (MCP). Kết quả thử nghiệm trên 12 cấu hình mô hình (cao nhất là DeepSeek-V4-Flash-Vision-Exp đạt 0.856/2 điểm) chỉ ra rằng các LLM chuyên biệt EO không thực sự vượt trội và việc tuân thủ chuỗi gọi công cụ không đảm bảo đáp án chính xác. VerioBench đóng góp 290 trường hợp kiểm thử trong bioinformatics để đánh giá khả năng khôi phục quy trình xử lý Snakemake của agent. MedInstructBench cung cấp 1,974 cặp câu hỏi-video y khoa (và tập huấn luyện MedInstruct10K) để chuẩn hóa bài toán mô tả chi tiết các bước thủ tục y tế đa phương thức.
 
-Cuối cùng, nghiên cứu nén benchmark LLM sử dụng thuật toán Tập độc lập cực đại (MIS) trên đồ thị tiệm cận prompt. Phương pháp này cho phép loại bỏ 64--82% lượng prompt thử nghiệm trên các bộ dữ liệu lớn (GPQA, MMLU-Pro...) mà vẫn duy trì hệ số tương quan xếp hạng Spearman $\rho = 0.97$--$0.98$.
+Cuối cùng, nghiên cứu nén benchmark LLM sử dụng thuật toán Tập độc lập cực đại (MIS) trên đồ thị tiệm cận prompt. Phương pháp này cho phép loại bỏ 64--82% lượng prompt thử nghiệm trên các bộ dữ liệu lớn ([[Radar — Tối ưu hóa phối hợp dữ liệu suy luận ReaDMi cho hậu huấn luyện LLM|GPQA]], MMLU-Pro...) mà vẫn duy trì hệ số tương quan xếp hạng Spearman $\rho = 0.97$--$0.98$.
 
 ---
 

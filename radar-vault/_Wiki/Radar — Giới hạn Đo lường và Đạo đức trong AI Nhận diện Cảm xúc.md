@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Giới hạn Đo lường
 - Đạo đức trong AI Nhận diện Cảm xúc
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-07-02'
+updated: '2026-12-12'
 ---
 
 # Giới hạn Đo lường và Đạo đức trong AI Nhận diện Cảm xúc
@@ -31,6 +31,7 @@ updated: '2026-07-02'
 - [[2026-07-02_radar_Who_Determines_the_Meaning_of_|Who Determines the Meaning of an Emotion? Affective Sovereignty as an Epistemic Consequence of Measurement Limits]] · [link](https://arxiv.org/abs/2606.31442) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Hiện tượng phát kiến kỹ năng mới vượt dữ liệu huấn luyện ở AI]]
 - [[Radar — Chính sách và Quản lý AI]]
 - [[Radar — Xử lý Ngôn ngữ Tự nhiên và Biểu diễn Tri thức]]
 - [[Radar — Xử lý Ngôn ngữ Tự nhiên và Biểu diễn Tri thức (chi tiết)]]

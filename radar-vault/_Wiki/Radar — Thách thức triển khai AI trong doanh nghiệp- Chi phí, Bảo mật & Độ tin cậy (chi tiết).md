@@ -1,5 +1,4 @@
 ---
-type: note
 source_count: 6
 status: archived
 tags:
@@ -7,6 +6,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
+type: note
 updated: '2026-12-09'
 ---
 
@@ -20,7 +20,7 @@ updated: '2026-12-09'
 - **Lỗ hổng bảo mật Agent ([[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|Agent Security]] Gap)**: 54% doanh nghiệp đã trải qua sự cố bảo mật do [[AI Agent]] gây ra (18% xác nhận sự cố, 36% suýt xảy ra sự cố). Điểm yếu cốt lõi nằm ở việc quản lý danh tính: chỉ 32% cấp danh tính riêng biệt cho từng agent, số còn lại vẫn dùng chung thông tin đăng nhập (credentials).
 - **Lỗ hổng ngữ cảnh (Context Gap)**: Mặc dù RAG (Retrieval-Augmented Generation) là nguồn ngữ cảnh mặc định, 57% doanh nghiệp báo cáo AI agent của họ đưa ra câu trả lời sai nhưng rất tự tin do ngữ cảnh bị thiếu hoặc không nhất quán.
 - **Lỗ hổng đánh giá (Evaluation Gap)**: Khảo sát trên 157 doanh nghiệp cho thấy 50% đã phát hành AI agent gặp lỗi trước mặt khách hàng dù đã đạt các bài kiểm tra nội bộ. Chỉ 5% doanh nghiệp hoàn toàn tin tưởng vào các công cụ đánh giá tự động, nhưng 2/3 vẫn đang hướng tới việc triển khai tự động hóa hoàn toàn không cần con người can thiệp (no human in the loop).
-- **Gia tăng chi phí phần mềm**: Forrester cảnh báo các doanh nghiệp cần chuẩn bị cho các hóa đơn phần mềm lớn hơn vào năm sau khi các nhà cung cấp như Anthropic, OpenAI, GitHub và Microsoft chuyển dịch từ gói thuê bao cố định sang tính phí theo mức độ sử dụng. Chi phí xây dựng trung tâm dữ liệu AI ước tính đạt 2.000 tỷ USD vào năm 2030 theo Bain & Company.
+- **Gia tăng chi phí phần mềm**: Forrester cảnh báo các doanh nghiệp cần chuẩn bị cho các hóa đơn phần mềm lớn hơn vào năm sau khi các nhà cung cấp như Anthropic, OpenAI, GitHub và Microsoft chuyển dịch từ gói thuê bao cố định sang tính phí theo mức độ sử dụng. Chi phí xây dựng [[Radar — Tình hình tài chính và nguy cơ gián đoạn hạ tầng trung tâm dữ liệu AI|trung tâm dữ liệu AI]] ước tính đạt 2.000 tỷ USD vào năm 2030 theo Bain & Company.
 - **Lỗi nén thông tin (Compaction Failure)**: Nghiên cứu (arXiv:2607.13071) chỉ ra lỗi nghiêm trọng trong công cụ Claude Code, khi các lệnh bị quá thời gian (timeout - exit code 143) nhưng kết quả đầu ra dở dang lại được ghi nhận trong bản tóm tắt lịch sử phiên (compaction summaries) như một kết quả đã được xác nhận, dẫn đến việc lan truyền thông tin sai lệch qua các phiên làm việc tiếp theo.
 
 ---

@@ -218,15 +218,14 @@ Datasets mentioned in this article 3
 
 More from this author 
 
-AutoFA: Towards Targeted AI Improvement 
+The Open Data Behind Nemotron Models 
 
-30 
-November 30, 2026 
+24 
+December 10, 2026 
 
-Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference 
+Why Open Models Matter, and When Should Teams Customize Them 
 
-43 
-November 26, 2026 
+December 10, 2026 
 
 Community 
 

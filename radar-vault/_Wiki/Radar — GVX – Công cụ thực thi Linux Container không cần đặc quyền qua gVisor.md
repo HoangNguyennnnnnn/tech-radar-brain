@@ -26,7 +26,7 @@ updated: 2026-12-08
 - GVX là công cụ mã nguồn mở cho phép chạy các container Linux bên trong một tiến trình không có đặc quyền (unprivileged process) trên macOS, Windows, Linux và Android.
 - Tận dụng kernel ứng dụng gVisor (Sentry) hoạt động hoàn toàn ở không gian người dùng (userspace).
 - Hỗ trợ các chuẩn OCI container, Docker-in-Docker (dind), và cụm k3s cục bộ.
-- Cung cấp giao diện dòng lệnh standalone (`rungvx`), thư viện nhúng bằng Go và giao diện đồ họa GUI cho Mac/[[Radar — Hệ điều hành & Tương tác người dùng|Windows]].
+- Cung cấp giao diện dòng lệnh standalone (`rungvx`), thư viện nhúng bằng Go và giao diện [[Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)|đồ họa]] GUI cho Mac/[[Radar — Hệ điều hành & Tương tác người dùng|Windows]].
 
 ## Chi tiết
 

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - AlphaGenome
 - Google DeepMind
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-09-14'
+updated: '2026-12-12'
 ---
 
 # AI trong Y sinh & Di truyền học (AI in Biomedicine & Genomics)
@@ -34,6 +34,7 @@ updated: '2026-09-14'
 - [[2026-09-12_radar_google-deepmindalphagenome|google-deepmind/alphagenome]] · [link](https://github.com/google-deepmind/alphagenome)
 
 ## Liên quan
+- [[Radar — DeepMind công bốAlphaFold Kinome dự đoán mạng lưới tín hiệu Kinase]]
 - [[Radar — Công cụ AI chuyên dụng & Nghiên cứu khoa học (chi tiết)]]
 - [[Radar — Khoa học, Di truyền học & Công cụ Tìm kiếm Observability]]
 - [[Radar — Khoa học, Di truyền học & Công cụ Tìm kiếm Observability (chi tiết)]]

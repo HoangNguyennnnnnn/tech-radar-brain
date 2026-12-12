@@ -26,7 +26,7 @@ updated: '2026-09-20'
 ## Điểm chính
 
 - Làn sóng viết lại các công cụ hệ thống và hạ tầng bằng Rust tiếp tục bùng nổ nhờ lợi thế về tốc độ và an toàn bộ nhớ.
-- [[Radar — Sự trỗi dậy của các công cụ hệ thống viết bằng Rust|dbt v2.0]] được viết lại hoàn toàn bằng Rust, mang lại tốc độ biên dịch và phân tích vượt trội cùng định dạng artifact Parquet mới.
+- [[Radar — Sự trỗi dậy của các công cụ hệ thống viết bằng Rust|dbt v2.0]] được viết lại hoàn toàn bằng Rust, mang lại tốc độ biên dịch và phân tích vượt trội cùng định dạng artifact [[Radar — Bộ kiểm thử recall-eval cho công cụ bộ nhớ của Agent lập trình|Parquet]] mới.
 - [[Radar — Công cụ Lập trình & Hạ tầng hiệu năng cao bằng Rust|Dora-rs]] 1.0 ra mắt framework 100% Rust cho robot và AI, đạt tốc độ nhanh hơn 10-17 lần so với ROS2 Python nhờ tận dụng Zenoh SHM.
 - Rspack (trình đóng gói web tương thích webpack) và uutils/coreutils (thay thế GNU coreutils) tiếp tục hoàn thiện hệ sinh thái Rust.
 - Các công cụ dòng lệnh kinh điển như [[Radar — Công cụ lập trình và Hệ thống hiệu năng cao bằng Rust|ripgrep]] (rg), fd, và trình quản lý SSH [[Radar — Sự trỗi dậy của các công cụ hệ thống viết bằng Rust|OmnySSH]] khẳng định vị thế nhờ hiệu năng vượt trội.

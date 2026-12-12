@@ -16,7 +16,7 @@ updated: 2026-12-03
 
 ## Tổng hợp đầy đủ
 
-- **[[An toàn AI]] & Red-Teaming:**
+- **[[An toàn AI]] & [[Radar — Nền tảng red-teaming DecodingTrust-Lab đánh giá rủi ro AI Agent|Red-Teaming]]:**
   - AiSOC (Bài 29) trung tâm vận hành an ninh mạng (SOC) AI mã nguồn mở tự host, tự động thu thập và chuẩn hóa dữ liệu viễn thông (telemetry), chạy 2.538 quy tắc phát hiện sự cố, nhóm sự cố và sử dụng LLM / AI agent tự điều tra sự cố bảo mật với nhật ký quyết định có thể phát lại (toàn bộ lịch sử suy luận được lưu giữ công khai trước khi trình con người phê duyệt).
   - Claude-BugHunter (Bài 15) bộ kỹ năng tích hợp cho Claude Code (gồm 82 kỹ năng) phục vụ kiểm thử xâm nhập (red-team) và tìm lỗi bảo mật, chuyển đổi trợ lý thành công cụ đánh giá an ninh mạng: chứa 15 lệnh slash command, 681 mẫu báo cáo lỗ hổng thực tế thuộc 24 nhóm/lớp lỗ hổng web và hạ tầng, tích hợp công cụ Burp MCP.
   - Bộ sưu tập Jailbreaks (Bài 41) tập hợp 32 prompt hoàn chỉnh (bao gồm prompt hệ thống, [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|persona]] lock và chính sách không gian làm việc) nhắm vào 26+ dòng mô hình AI lớn ([[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak|OpenCode Zen]], GLM, [[Radar — Công cụ hỗ trợ lập trình, Kiểm thử & Bảo mật bằng AI|DeepSeek]], Claude, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]], Grok...), phục vụ [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn|nghiên cứu an toàn]] AI, hiểu rõ xung đột chỉ thị và phòng chống [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak|Prompt Injection]].

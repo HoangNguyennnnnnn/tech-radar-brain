@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Quantum Compilation
 - T-count Optimization
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-04'
+updated: '2026-12-12'
 ---
 
 # Tối ưu hóa Biên dịch Lượng tử
@@ -33,5 +33,6 @@ updated: '2026-12-04'
 - [[2026-12-04_radar_Escaping_Local_Minima_in_T-Cou|Escaping Local Minima in T-Count Post-Optimization: Full-Signature TODD Nullspace Walks and Anchored Reed-Muller 4-Cube Search]] · [link](https://arxiv.org/abs/2612.03497) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Các nghiên cứu cải tiến kiến trúc và tối ưu hóa chi phí vận hành Transformer]]
 - [[Radar — Điện toán lượng tử — giải mã sửa lỗi, tích hợp QPU vào siêu máy tính]]
 - [[Radar — Điện toán lượng tử — giải mã sửa lỗi, tích hợp QPU vào siêu máy tính (chi tiết)]]

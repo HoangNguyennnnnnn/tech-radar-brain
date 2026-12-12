@@ -20,7 +20,7 @@ updated: '2026-07-18'
 ## Điểm chính
 
 - Lỗi hệ thống tính toán hóa đơn của Amazon Web Services (AWS) khiến nhiều khách hàng nhận hóa đơn ảo lên tới hàng tỷ USD.
-- Thị trường điện thoại thông minh Ấn Độ sụt giảm 10% doanh số do chi phí chip nhớ tăng cao, hệ quả từ việc các nhà sản xuất ưu tiên chip HBM cho trung tâm dữ liệu AI.
+- Thị trường điện thoại thông minh Ấn Độ sụt giảm 10% doanh số do chi phí chip nhớ tăng cao, hệ quả từ việc các nhà sản xuất ưu tiên chip HBM cho [[Radar — Tình hình tài chính và nguy cơ gián đoạn hạ tầng trung tâm dữ liệu AI|trung tâm dữ liệu AI]].
 
 ## Chi tiết
 

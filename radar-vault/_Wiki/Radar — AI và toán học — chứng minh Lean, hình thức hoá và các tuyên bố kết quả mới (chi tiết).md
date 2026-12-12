@@ -31,7 +31,7 @@ Nhiều kết quả toán học gắn với AI được công bố cùng lúc, k
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) về kiểm tra bản [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới|hình thức hoá]] toán.
 
-- Kiểm tra liên kết giữa [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới|văn bản toán]] ngôn ngữ tự nhiên và bản [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới|hình thức hoá]] (khôi phục cạnh đồ thị hai phía) khi hình thức hoá toán quy mô lớn [[2026-12-03_radar_Bipartite_Edge_Recovery_in_For|nguồn]]
+- Kiểm tra liên kết giữa [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới|văn bản toán]] ngôn ngữ tự nhiên và bản [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới|hình thức hoá]] (khôi phục cạnh đồ thị hai phía) khi [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới|hình thức hoá]] toán quy mô lớn [[2026-12-03_radar_Bipartite_Edge_Recovery_in_For|nguồn]]
 
 ## Nguồn (10)
 - [[2026-12-03_radar_Bipartite_Edge_Recovery_in_For|Bipartite Edge Recovery in Formalized Mathematics]] · [link](https://arxiv.org/abs/2612.02458) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

@@ -19,7 +19,7 @@ From dusty desk drawer to daily driver: a hands-on guide to reviving old hardwar
 by Liam S. June 24, 2026 
 By Liam S. Published: June 24, 2026 Updated: July 29, 2026 
 
-4.7K Liam’s Desktop UX Brief: I have been reviving old hardware with Linux for the better part of a decade. The machines Windows 11 left behind are not trash. They are waiting for the right operating system. In this guide, I walk you through distro selection, RAM tuning, SSD upgrades, and browser optimization based on real testing, not guesswork. 
+4.8K Liam’s Desktop UX Brief: I have been reviving old hardware with Linux for the better part of a decade. The machines Windows 11 left behind are not trash. They are waiting for the right operating system. In this guide, I walk you through distro selection, RAM tuning, SSD upgrades, and browser optimization based on real testing, not guesswork. 
 Why Your Old PC Is Not Dead Yet (2026) 
 Every year, roughly 62 million metric tons of electronic waste get dumped worldwide. That number keeps climbing, and a surprising chunk of it is perfectly functional hardware that Microsoft simply decided not to support anymore. Windows 11 requires TPM 2.0, Secure Boot, and relatively modern CPUs. Machines from 2014 to 2019 that still run perfectly fine got left out in the cold. 
 Here is the thing: those machines are not slow because they are old. They are slow because Windows got heavier while the hardware stayed the same. Linux does not have that problem. A fresh Ubuntu install with Xfce uses roughly 650MB of RAM at idle. Windows 11 uses 3 to 4GB before you even open a browser. The math is not complicated. 
@@ -72,9 +72,9 @@ Insight: zram compresses memory contents in RAM instead of writing them to disk.
 RAM Optimization: zram, Swappiness, and Service Trimming (2026) 
 Once you pick a distro, the next step is squeezing every drop of performance out of your hardware. These three techniques work on any Linux distribution and make a measurable difference on old machines. 
 Also Read 
-Ubuntu Live USB: The Complete 2026 Recovery and Repair Guide 
-How to Use chmod Command: Linux Permissions Guide 
-Story Behind Tux Penguin as the Official Linux Mascot 
+How to dual-boot Deepin Linux and Windows on your PC 
+After First Boot: Set Up WiFi, Sound, and Drivers on Linux 
+Install and Setup ADB Tools on Linux (2026) 
 
 Setting Up zram 
 zram creates a compressed swap device in your RAM. Instead of writing memory contents to a slow hard drive, Linux compresses them and keeps them in memory. The trade-off is a small CPU cost for compression, but on any machine made in the last 15 years, that cost is negligible compared to the disk I/O savings. 
@@ -131,9 +131,9 @@ Worth Knowing: BunsenLabs Carbon dropped i386 support in its February 2026 relea
 Repurposing as a Home Server (2026) 
 Sometimes the best use for old hardware is not as a desktop at all. If the machine is too slow for daily desktop use but still functional, turning it into a home server gives it a second life with minimal resource demands. 
 Also Read 
-The 5 Best Linux Certifications in 2020 
-10 Linux commands for file and directory operations 
-Ubuntu vs. Red Hat Linux: An in-depth comparison 
+After First Boot: Set Up WiFi, Sound, and Drivers on Linux 
+50 Bash Commands Every Linux User Should Know 
+Back Up and Move Your Firefox Profile to a New Linux PC 
 
 A file server running Ubuntu Server or Debian Minimal can serve your home network with less than 512MB of RAM. A Pi-hole DNS server needs even less. A media server running Jellyfin can stream to your other devices without breaking a sweat on modest hardware. The key insight is that server workloads are typically bursty: the machine sits idle most of the time and only works hard when someone requests something. 
 If you want to go this route, I recommend Ubuntu Server 26.04 LTS or Debian 12 Minimal. Both are lightweight, stable, and supported for years. For a breakdown of the best server distros for home use, check out John’s Top 5 Linux Server Distros guide . 

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - mjlab
 - Microduck RL
@@ -16,8 +17,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-09-04'
+updated: '2026-12-12'
 ---
 
 # Học máy tăng cường (RL) và mô phỏng robot học
@@ -38,6 +38,7 @@ updated: '2026-09-04'
 - [[2026-09-01_radar_pollen-roboticsmicroduck_rl|pollen-robotics/microduck_rl]] · [link](https://github.com/pollen-robotics/microduck_rl)
 
 ## Liên quan
+- [[Radar — Mô phỏng vật lý và chuyển giao Sim-to-Real cho robot]]
 - [[Radar — Điều khiển Robot và Mô phỏng chuyển động (chi tiết)]]
 - [[Radar — Công cụ Mô phỏng Vật lý và Phân tích Kỹ thuật Tài chính (chi tiết)]]
 - [[Radar — Tối ưu hóa Hệ thống và Học tăng cường (Reinforcement Learning) (chi tiết)]]

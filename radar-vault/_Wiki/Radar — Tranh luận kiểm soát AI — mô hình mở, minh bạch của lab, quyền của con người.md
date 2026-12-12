@@ -12,7 +12,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-12-06'
+updated: '2026-12-12'
 ---
 
 # Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người
@@ -27,7 +27,7 @@ updated: '2026-12-06'
 
 ## Điểm chính
 
-- OpenAI (Altman, Brockman): AI phải tối đa hoá quyền năng con người và cần giới hạn năng lực siêu trí tuệ so với người [[2026-12-01_radar_People_must_remain_in_control_|nguồn]]; [[Radar — Rủi ro mất kiểm soát và quản trị AI tự chủ|Jakub Pachocki]] viết 'Perplexity and Intelligence' trong mục Research/Safety [[2026-11-23_radar_Perplexity_and_Intelligence|nguồn]].
+- OpenAI (Altman, Brockman): AI phải tối đa hoá quyền năng con người và cần giới hạn năng lực siêu trí tuệ so với người [[2026-12-01_radar_People_must_remain_in_control_|nguồn]]; [[Radar — Rủi ro mất kiểm soát và quản trị AI tự chủ|Jakub Pachocki]] viết '[[Radar — Quản lý danh tính và bảo mật AI Agent doanh nghiệp|Perplexity]] and Intelligence' trong mục Research/Safety [[2026-11-23_radar_Perplexity_and_Intelligence|nguồn]].
 - Dwarkesh Patel kêu gọi Anthropic và OpenAI công bố mô hình nội bộ đang giữ kín [[2026-12-03_radar_Anthropic_and_OpenAI_should_re|nguồn]]; Yann LeCun cáo buộc [[Radar — Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic|Dario Amodei]] thổi phồng nguy cơ để cấm mô hình mở [[2026-11-24_radar_Dario_is_hyping_the_dangers_so|nguồn]].
 - Michael Nielsen gỡ cuốn sách học sâu viết 2011–2015 vì quan điểm về rủi ro AI đã thay đổi [[2026-11-28_radar_Michael_Nielsen_took_down_his_|nguồn]].
 - Nghiên cứu: quan hệ cộng sinh người–AI không bền khi năng lực bất cân xứng, vì thương lượng chỉ bảo đảm mỗi bên phần tương ứng sức mặc cả [[2026-11-21_radar_Human-AI_Mutualism_Is_Unstable|nguồn]].
@@ -45,4 +45,6 @@ updated: '2026-12-06'
 - [[2026-11-23_radar_Perplexity_and_Intelligence|Perplexity and Intelligence]] · [link](https://openai.com/index/perplexity-and-intelligence/) · 📅 Sun, 22 Nov 2026 17:06:27 +0000
 
 ## Liên quan
+- [[Radar — Các nhà nghiên cứu mật mã phản đối chính sách hạn chế mô hình của OpenAI và]]
+- [[Radar — Tranh cãi chính sách kiểm soát mô hình AI nguồn mở tại Mỹ]]
 - [[Radar — Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic]]

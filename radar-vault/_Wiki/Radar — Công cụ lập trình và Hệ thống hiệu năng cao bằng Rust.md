@@ -25,7 +25,7 @@ updated: '2026-09-24'
 - mold là trình liên kết (linker) hiện đại viết bằng Rust, có tốc độ liên kết nhanh gấp 4.9 lần so với LLVM lld trong các thử nghiệm năm 2026.
 - Typst cung cấp hệ thống soạn thảo văn bản dựa trên markup mạnh mẽ như LaTeX nhưng dễ học và biên dịch nhanh hơn nhờ cơ chế tăng dần.
 - tty7 là một workbench terminal viết hoàn toàn bằng Rust, kết hợp render GPU của Zed gpui và nhân VT từ Alacritty, hỗ trợ nhận diện agent.
-- [[Radar — Công cụ Lập trình & Hạ tầng hiệu năng cao bằng Rust|Makepad]] là nền tảng phát triển phần mềm và game tăng tốc bằng AI cho Rust, hỗ trợ biên dịch sang [[Radar — Ứng dụng mã nguồn mở thú vị trên Show HN — desktop, bản đồ, giả lập|WASM]], Metal, DX11 và OpenGL.
+- [[Radar — Công cụ Lập trình & Hạ tầng hiệu năng cao bằng Rust|Makepad]] là nền tảng [[Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình|phát triển phần mềm]] và game tăng tốc bằng AI cho Rust, hỗ trợ biên dịch sang [[Radar — Ứng dụng mã nguồn mở thú vị trên Show HN — desktop, bản đồ, giả lập|WASM]], Metal, DX11 và OpenGL.
 - Các công cụ dòng lệnh kinh điển như [[Radar — Công cụ & Hạ tầng mã nguồn mở hiệu năng cao bằng Rust|ripgrep]] (rg) và fd tiếp tục duy trì vị thế là các giải pháp tìm kiếm tệp và nội dung siêu nhanh.
 
 ## Chi tiết

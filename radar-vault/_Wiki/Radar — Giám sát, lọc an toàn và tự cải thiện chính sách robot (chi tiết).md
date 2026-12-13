@@ -21,7 +21,7 @@ updated: 2026-12-12
 - HARP và FLUTE: HARP dùng VLM đánh giá lại quỹ đạo hoạt động đã qua để tìm ra điểm gây ra rủi ro hoặc thất bại, từ đó chuyển thành dữ liệu giám sát cho chính sách thực thi tiếp theo. Kết hợp với FLUTE (bộ đánh giá nhìn trước Foresight Critic), hệ thống chọn ra phương án tối ưu nhất thông qua Best-of-N.
 - APE chia nhỏ việc giám sát tiến độ thao tác robot cho 3 agent: theo dõi tay gắp, trạng thái vật thể và tiếp xúc vật lý. Sự kết hợp này giải quyết điểm yếu của các bộ đánh giá truyền thống vốn chỉ nhìn vào giao diện tổng thể của cảnh quan.
 - ESIMoF sử dụng tối ưu hóa lồi per-sample để chỉnh sửa nhẹ quỹ đạo chuyển động của robot redundant, loại bỏ nguy cơ tự va chạm hoặc va chạm môi trường trước khi gửi lệnh xuống phần cứng.
-- DRIVE hỗ trợ quyết định triển khai chính sách robot bằng cách tính toán khoảng cách hiệu năng tối đa có thể xảy ra giữa chính sách được chọn và chính sách tốt nhất, giúp tối ưu thời gian thử nghiệm trên robot thực.
+- [[Radar — Giám sát, lọc an toàn và tự cải thiện chính sách robot|DRIVE]] hỗ trợ quyết định triển khai chính sách robot bằng cách tính toán khoảng cách hiệu năng tối đa có thể xảy ra giữa chính sách được chọn và chính sách tốt nhất, giúp tối ưu thời gian thử nghiệm trên robot thực.
 - PPR trích xuất hàm toán học độ nhạy giữa chính sách và giá trị (policy-to-value) để tạo ra trường hiệu chỉnh hành động residual, cho phép kỹ sư tăng giảm mức độ can thiệp trực tiếp bằng tham số scaling.
 - FCI-F ứng dụng lý thuyết học motor để phân bổ lỗi về đúng module gây ra (nhận thức, động lực học hay điều khiển), bảo vệ các module đúng không bị suy giảm hiệu năng.
 

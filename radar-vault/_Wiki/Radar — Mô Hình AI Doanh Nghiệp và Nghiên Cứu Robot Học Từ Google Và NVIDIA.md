@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Gemini 4 Hydrogen
 - Perplexity Computer
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-10'
+updated: '2026-12-13'
 ---
 
 # Mô Hình AI Doanh Nghiệp và Nghiên Cứu Robot Học Từ Google Và NVIDIA
@@ -37,6 +37,7 @@ updated: '2026-12-10'
 - [[2026-12-09_radar_NVIDIA_showcases_open_models_a|NVIDIA showcases open models and physical AI tools at NeurIPS]] · [link](https://digestai.news/story/nvidia-showcases-open-models-and-physical-ai-tools-at-neurips?utm_source=rss) · 📅 Mon, 07 Dec 2026 22:09:17 GMT
 
 ## Liên quan
+- [[Radar — AI trong Marketing và Tìm kiếm]]
 - [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]
 - [[Radar — Quản lý danh tính và bảo mật AI Agent doanh nghiệp]]
 - [[Radar — Hạ tầng phần cứng, chip AI và các vấn đề năng lượng, môi trường]]

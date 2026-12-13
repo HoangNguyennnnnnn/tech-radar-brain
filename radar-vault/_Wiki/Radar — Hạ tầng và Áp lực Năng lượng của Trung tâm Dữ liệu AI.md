@@ -26,7 +26,7 @@ updated: '2026-12-12'
 
 - Nhu cầu [[Radar — Tình hình tài chính và nguy cơ gián đoạn hạ tầng trung tâm dữ liệu AI|trung tâm dữ liệu AI]] dự báo sẽ làm tăng giá trung bình xe hơi mới thêm 300 USD vào năm 2027 do tranh chấp nguồn cung bán dẫn.
 - Các nhà phát triển trung tâm dữ liệu Mỹ chuyển sang mô hình mua điện trực tiếp (behind-the-meter) để né tắc nghẽn lưới điện truyền thống.
-- Thượng nghị sĩ Josh Hawley đề xuất luật tạm dừng xây dựng trung tâm dữ liệu AI trên toàn liên bang Mỹ trong 1 năm.
+- Thượng nghị sĩ Josh Hawley đề xuất luật tạm dừng xây dựng [[Radar — Tình hình tài chính và nguy cơ gián đoạn hạ tầng trung tâm dữ liệu AI|trung tâm dữ liệu AI]] trên toàn liên bang Mỹ trong 1 năm.
 - Fitch Ratings cảnh báo nợ hạ tầng AI gia tăng có thể lan truyền rủi ro và tổn thất sang toàn bộ thị trường tài chính.
 - SpaceX được cấp phép dự án trung tâm dữ liệu AI "Colossus 3" trị giá 50 tỷ USD (cần 6 GW điện) tại Arizona; Nscale hoãn dự án 45 tỷ USD tại West Virginia do chưa chốt được tài chính.
 

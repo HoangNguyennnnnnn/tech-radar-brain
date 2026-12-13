@@ -16,7 +16,7 @@ updated: 2026-12-12
 
 ## Tổng hợp đầy đủ
 
-Các hệ thống RAG hiện tại chủ yếu tập trung vào dữ liệu văn bản thuần túy và bỏ qua các mối quan hệ phức tạp trong dữ liệu đa phương thức. Khung [[Radar — Khung GMM-RAG truy xuất đa phương thức kết hợp Đồ thị tri thức|GMM-RAG]] giải quyết triệt để vấn đề này bằng hai thành phần: Mô hình nhúng hợp nhất (Unified Multimodal Embedding) ánh xạ cả ảnh, video và text vào cùng một không gian không gian đa chiều, và cơ chế tăng cường đồ thị tri thức giúp liên kết các đối tượng đa phương thức lại với nhau. Thử nghiệm chứng minh GMM-RAG cải thiện đáng kể độ chính xác thực tế và khả năng suy luận cho LLM trên các tập dữ liệu phức hợp.
+Các hệ thống RAG hiện tại chủ yếu tập trung vào dữ liệu văn bản thuần túy và bỏ qua các mối quan hệ phức tạp trong dữ liệu đa phương thức. Khung [[Radar — Khung GMM-RAG truy xuất đa phương thức kết hợp Đồ thị tri thức|GMM-RAG]] giải quyết triệt để vấn đề này bằng hai thành phần: Mô hình nhúng hợp nhất ([[Radar — Khung GMM-RAG truy xuất đa phương thức kết hợp Đồ thị tri thức|Unified Multimodal Embedding]]) ánh xạ cả ảnh, video và text vào cùng một không gian không gian đa chiều, và cơ chế tăng cường đồ thị tri thức giúp liên kết các đối tượng đa phương thức lại với nhau. Thử nghiệm chứng minh GMM-RAG cải thiện đáng kể độ chính xác thực tế và khả năng suy luận cho LLM trên các tập dữ liệu phức hợp.
 
 ---
 

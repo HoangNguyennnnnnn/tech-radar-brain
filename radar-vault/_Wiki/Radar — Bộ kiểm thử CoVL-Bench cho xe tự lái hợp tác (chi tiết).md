@@ -16,7 +16,7 @@ updated: 2026-12-12
 
 ## Tổng hợp đầy đủ
 
-Các mô hình MLLM hiện tại chủ yếu phục vụ cho xe tự lái đơn lẻ mà thiếu khả năng xử lý thông tin hợp tác giữa xe và hạ tầng giao thông. Nghiên cứu giới thiệu bộ dữ liệu chuẩn [[Radar — Bộ kiểm thử CoVL-Bench cho xe tự lái hợp tác|CoVL-Bench]] gồm 164,000 câu hỏi đáp giải quyết bài toán hợp nhất góc nhìn từ hạ tầng và xe. Đi cùng với đó là kiến trúc CoVL-Drive giúp liên kết thông tin không gian - thời gian giữa các luồng dữ liệu camera khác nhau, mang lại mức giảm va chạm ấn tượng lên tới 95.0% trong các thử nghiệm mô phỏng.
+Các mô hình MLLM hiện tại chủ yếu phục vụ cho xe tự lái đơn lẻ mà thiếu khả năng xử lý thông tin hợp tác giữa xe và hạ tầng [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]]. Nghiên cứu giới thiệu bộ dữ liệu chuẩn [[Radar — Bộ kiểm thử CoVL-Bench cho xe tự lái hợp tác|CoVL-Bench]] gồm 164,000 câu hỏi đáp giải quyết bài toán hợp nhất góc nhìn từ hạ tầng và xe. Đi cùng với đó là kiến trúc [[Radar — Bộ kiểm thử CoVL-Bench cho xe tự lái hợp tác|CoVL-Drive]] giúp liên kết thông tin không gian - thời gian giữa các luồng dữ liệu camera khác nhau, mang lại mức giảm va chạm ấn tượng lên tới 95.0% trong các thử nghiệm mô phỏng.
 
 ---
 

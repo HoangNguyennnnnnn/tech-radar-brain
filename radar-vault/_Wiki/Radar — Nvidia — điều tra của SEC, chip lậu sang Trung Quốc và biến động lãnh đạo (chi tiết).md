@@ -28,7 +28,7 @@ updated: 2026-12-12
 
 ### 2. Kiểm soát xuất khẩu, Buôn lậu chip & An ninh quốc gia
 - **Điều tra diện rộng & Các vụ án buôn lậu chip sang [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]]**:
-  - Các cơ quan chức năng Mỹ đã khởi động cuộc điều tra diện rộng đối với Nvidia liên quan đến các vi phạm kiểm soát xuất khẩu chip sang [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]] và mối quan hệ của CEO Jensen Huang.
+  - Các cơ quan chức năng Mỹ đã khởi động cuộc điều tra diện rộng đối với Nvidia liên quan đến các vi phạm kiểm soát xuất khẩu chip sang [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]] và mối quan hệ của CEO [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Jensen Huang]].
   - Bốn vụ án liên bang lần ra 974 triệu USD chip và máy chủ [[NVIDIA]] bị cấm chuyển sang [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]]: công ty vỏ bọc mua, giấy tờ giả che người mua, trung chuyển qua cảng Đông Nam Á; vi phạm có thể tới 20 năm tù. [[2026-11-30_radar_Four_federal_cases_trace_974M_|nguồn]]
   - Các cuộc điều tra của Bộ Tư pháp Mỹ (DOJ) và Bộ Thương mại Mỹ đang tập trung vào các công ty trung gian (như Megaspeed hay đối tượng Shuwei "Sam" Shao bị truy tố) dùng giấy tờ giả để tuồn máy chủ trị giá hàng tỷ USD chứa chip Nvidia sang Trung Quốc. Buôn lậu Trung Quốc còn thu mua chip tại Châu Âu (Anh, Pháp, Đức, Đan Mạch).
 - **Cản trở điều tra & Can thiệp bộ ngành**:

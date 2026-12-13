@@ -22,7 +22,7 @@ updated: '2026-07-11'
 - Chưng cất tri thức (Distillation) mô hình lý luận 8B (DeepSeek-R1:8B) sang mô hình on-device nhỏ dưới 1B (Qwen3-0.6B) giúp cải thiện đáng kể chất lượng tóm tắt văn bản cấu trúc.
 - Nghiên cứu entropy chuỗi suy nghĩ (thinking chain entropy) trong các mô hình thị giác - ngôn ngữ (VLM) như Qwen3-VL-8B-Thinking và GLM-4.1V-9B-Thinking.
 - Đề xuất **Concretized Proposition Prompting (CPP)** giải quyết mâu thuẫn giữa khả năng lập luận cấu trúc và kiến thức thực tế (Composition-Knowledge Dichotomy) của LLM.
-- Giới thiệu **DeepPySR**, khung hồi quy biểu thức (Symbolic Regression) đa tầng giúp tìm ra các công thức toán học tường minh từ dữ liệu thực tế.
+- Giới thiệu **DeepPySR**, khung hồi quy biểu thức (Symbolic Regression) đa tầng giúp tìm ra các công thức [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI|toán học]] tường minh từ dữ liệu thực tế.
 
 ## Chi tiết
 

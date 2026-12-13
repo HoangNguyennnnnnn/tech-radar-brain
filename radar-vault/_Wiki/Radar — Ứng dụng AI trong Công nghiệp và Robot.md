@@ -11,7 +11,7 @@ aliases:
 - Black Forest Labs
 - Precision Agriculture
 - Mazda
-updated: '2026-12-12'
+updated: '2026-12-13'
 status: draft
 source_count: 12
 ---
@@ -46,5 +46,6 @@ source_count: 12
 - [[2026-12-12_radar_Innok_Robotics_confirms_public|Innok Robotics confirms public listing after SPAC deal]] · [link](https://digestai.news/story/innok-robotics-confirms-public-listing-after-spac-deal?utm_source=rss) · 📅 Tue, 08 Dec 2026 07:54:03 GMT
 
 ## Liên quan
+- [[Radar — Công nghiệp Robot và Tự động hóa]]
 - [[Radar — AMD thâu tóm nhà phát triển phần mềm mô phỏng Robotec.ai]]
 - [[Radar — Ứng dụng robot AI trong chế tạo lò phản ứng hạt nhân]]

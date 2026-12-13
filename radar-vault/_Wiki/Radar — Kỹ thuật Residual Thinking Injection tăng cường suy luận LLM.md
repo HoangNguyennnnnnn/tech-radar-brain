@@ -22,7 +22,7 @@ updated: 2026-12-12
 
 ## Điểm chính
 
-- Đề xuất Residual Thinking Injection (RTI) khắc phục việc mất thông tin độ [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]] (uncertainty) do suy luận autoregressive tạo token cứng.
+- Đề xuất Residual Thinking Injection (RTI) khắc phục việc mất thông tin độ [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]] ([[Radar — Độ tin cậy của AI agent — lỗi lan truyền, chẩn đoán, tự tin sai|uncertainty]]) do suy luận autoregressive tạo token cứng.
 - Tính toán vi phân độ bất định ($\mathbf{D}$) giữa hỗn hợp token mềm và token cứng.
 - Cộng trực tiếp tín hiệu vi phân vào luồng dư (residual stream) sau khối Attention đầu tiên ở bước giải mã tiếp theo.
 - Tăng tỷ lệ đạt AIME2025 pass@8 thêm 6.67 - 10.00 điểm phần trăm trên các dòng mô hình Qwen3 mà không cần ngưỡng entropy.

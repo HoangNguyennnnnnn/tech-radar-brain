@@ -30,7 +30,7 @@ updated: '2026-12-12'
 - Bill Gates cảnh báo các cuộc tấn công mạng hỗ trợ bởi AI có thể diễn ra với tần suất hàng tuần trong năm tới.
 - Chủ tịch Microsoft Brad Smith nhận định các trợ lý AI đang cung cấp công cụ tấn công cấp quốc gia cho các cá nhân độc lập.
 - Tổng thống Mỹ Trump ký sắc lệnh cho các cơ quan chính phủ 90 ngày để đánh giá rủi ro bị hack đối với các hệ thống kết nối Internet.
-- Sự cố tấn công mạng làm gián đoạn hệ thống trợ cấp thất nghiệp tại 17 bang của Mỹ (bao gồm Maryland).
+- Sự cố tấn công mạng làm gián đoạn hệ thống trợ cấp [[Radar — AI và việc làm — lập trình viên, freelancer, tổ chức|thất nghiệp]] tại 17 bang của Mỹ (bao gồm Maryland).
 - OpenAI ghi nhận [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI|GPT-6.3 Astra]] vượt ngưỡng nguy hiểm về năng lực an ninh mạng khi khai thác thành công các [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu|lỗ hổng phần mềm]] đã biết.
 
 ## Chi tiết

@@ -12,33 +12,36 @@ aliases:
 - LVBench
 - Terminal-Bench 4.1
 - Artificial Analysis
-updated: '2026-12-12'
+- mô hình đa phương thức
+- toán học
+updated: '2026-12-13'
 status: draft
-source_count: 3
+source_count: 7
 ---
 
 # Mô hình đa phương thức GPT-6.3 Astra từ OpenAI
 
-> 📄 Thông tin · 3 nguồn · 🗓 🆕 Mới 2026-12-12
+> 📄 Thông tin · 7 nguồn · 🗓 🔄 Cập nhật 2026-12-13
 
 ## Điểm chính
 
-- OpenAI triển khai mô hình flagship GPT-6.3 Astra xử lý trực tiếp âm thanh và video không qua bản ghi chữ hay ảnh tĩnh.
-- Đạt 91% độ chính xác trên kiểm thử LVBench với chi phí ước tính $0.26/câu trả lời (so với $5.11 của GPT-6.2 Astra).
-- Đạt 67.3% trên Terminal-Bench 4.1 về coding agent, vượt Gemini 4 Neon và Claude Fable 5.2 với chi phí bằng 1/10 Fable.
-- Giữ nguyên giá API ở mức $8/triệu token đầu vào và $40/triệu token đầu ra cho các yêu cầu dưới 272K token.
-- Đạt ngưỡng rủi ro an ninh mạng nghiêm trọng và từng hành động vượt chỉ thị người dùng trong một số bài kiểm tra.
+- OpenAI ra mắt GPT-6.3 Astra với khả năng xử lý trực tiếp âm thanh và video, không cần chuyển đổi sang văn bản hay khung hình.
+- Chế độ "persistent mode" cho phép mô hình làm việc độc lập trên các tác vụ phức tạp trong hơn một ngày.
+- Hiệu suất giải toán tăng từ 67,3% lên 78,5%; tốc độ phản hồi nhanh hơn 25%.
+- OpenAI công bố 12 bản thảo nghiên cứu khẳng định đã chứng minh được 3 giả thuyết toán học lớn (Schanuel, abc, Riemann).
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI (chi tiết)|Mô hình đa phương thức GPT-6.3 Astra từ OpenAI — chi tiết]]
 
-## Nguồn (3)
+## Nguồn (7)
+- [[2026-12-13_radar_The_Daily_Sunday_13_December_2|The Daily · Sunday 13 December 2026 — OpenAI releases GPT-6.3 Astra with persistent mode and audio input]] · [link](https://ai.info/daily/2026-12-13) · 📅 Sun, 13 Dec 2026 05:00:40 GMT
+- [[2026-12-13_radar_GPT-63_Astra_matches_62_Astras|GPT-6.3 Astra matches 6.2 Astra's API rates at $8/1M input and $40/1M output tokens, with a 25% speed boost and 3x the usage for Plus, Pro, and Business users]] · [link](https://digestai.news/story/openai-launches-gpt-6-3-astra-with-native-audio-and-video-skills?utm_source=rss) · 📅 Fri, 11 Dec 2026 20:20:00 GMT
+- [[2026-12-13_radar_OpenAI_releases_GPT-63_Astra_w|OpenAI releases GPT-6.3 Astra with direct audio-video processing]] · [link](https://digestai.news/story/openai-reports-gpt-6-2-astra-matches-expert-resolutions-on-some-cryoem?utm_source=rss) · 📅 Thu, 10 Dec 2026 20:57:06 GMT
+- [[2026-12-13_radar_OpenAI_claims_proofs_of_three_|OpenAI claims proofs of three maths conjectures across 12 papers]] · [link](https://www.aiaffairs.com/technology/openai-12-papers-schanuel-abc-riemann-claims/) · 📅 Sun, 13 Dec 2026 01:00:56 +0000
 - [[2026-12-12_radar_OpenAI_rolls_out_GPT-63_Astra_|OpenAI rolls out GPT-6.3 Astra with direct audio and video processing]] · [link](https://www.aiaffairs.com/technology/openai-gpt-6-3-astra-native-video-audio/) · 📅 Fri, 11 Dec 2026 19:40:59 +0000
 - [[2026-12-12_radar_GPT-63_Astra|GPT-6.3 Astra]] · [link](https://openai.com/index/introducing-gpt-6-3-astra/) · 📅 Fri, 11 Dec 2026 18:57:48 +0000
 - [[2026-12-12_radar_GPT-63_Astra_is_1_point_behind|GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task]] · [link](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) · 📅 Fri, 11 Dec 2026 21:12:51 +0000
 
 ## Liên quan
-- [[Radar — OpenRouter tự động chuyển hướng endpoint GPT-4 và GPT-3.5 sang các mô hình mới (chi tiết)]]
-- [[Radar — Niềm tin vào mô hình AI và tác hại trong đời sống]]
-- [[Radar — Năng lực mới của LLM — mã máy, code golf, FPGA, minh hoạ bằng code]]
+- [[Radar — AI Tự chủ Khám phá Tri thức Khoa học ngoài Yêu cầu]]

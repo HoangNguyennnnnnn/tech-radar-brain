@@ -24,7 +24,7 @@ updated: '2026-12-12'
 
 - Đề xuất dịch chuyển từ khái niệm "AI-ready data" sang "Agent-ready scientific data" trong kỷ nguyên AI Agent tự chủ.
 - Xây dựng bộ nguyên tắc PACT làm tiêu chuẩn cơ bản cho dữ liệu khoa học để [[AI Agent]] tự định vị, hiểu, đánh giá và truy xuất.
-- Đề xuất thiết kế dịch vụ chia sẻ dữ liệu dựa trên các kỹ năng dữ liệu khoa học (scientific data skills).
+- Đề xuất thiết kế dịch vụ chia sẻ dữ liệu dựa trên các kỹ năng dữ liệu khoa học (scientific data [[Radar — Tùy chỉnh và Mở rộng Khả năng AI|skills]]).
 - Khuyến nghị xây dựng các tiêu chuẩn quốc tế và nền tảng chia sẻ hạ tầng dữ liệu mở cho [[Radar — Khung khái niệm Trí tuệ Khoa học Tự chủ (ASI)|AI4S]].
 
 ## Chi tiết

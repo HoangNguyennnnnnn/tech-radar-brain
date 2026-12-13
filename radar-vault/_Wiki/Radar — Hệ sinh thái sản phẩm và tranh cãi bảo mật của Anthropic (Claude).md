@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Hệ sinh thái sản phẩm
 - tranh cãi bảo mật của Anthropic (Claude)
@@ -10,6 +9,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
+type: note
 updated: '2026-12-07'
 ---
 
@@ -21,7 +21,7 @@ updated: '2026-12-07'
 
 - Google âm thầm cập nhật cài đặt quyền riêng tư, tự động dùng hình ảnh, tệp tin, âm thanh và video của người dùng trên các dịch vụ Tìm kiếm, Maps, Lens để huấn luyện AI trừ khi họ chủ động tắt (opt-out).
 - Alibaba cấm nhân viên sử dụng công cụ lập trình Claude Code của Anthropic từ ngày 10/7 do lo ngại rủi ro bảo mật và rò rỉ dữ liệu, yêu cầu chuyển sang công cụ Qoder tự phát triển.
-- Midjourney yêu cầu các hãng phim Hollywood (Disney, Universal, Warner Bros) tiết lộ cách họ sử dụng AI nội bộ để tự bào chữa trong vụ kiện vi phạm bản quyền.
+- Midjourney yêu cầu các hãng phim Hollywood (Disney, Universal, Warner Bros) tiết lộ cách họ sử dụng AI nội bộ để tự bào chữa trong vụ kiện vi phạm [[Radar — Tranh chấp bản quyền và đạo đức AI|bản quyền]].
 
 ## Chi tiết
 

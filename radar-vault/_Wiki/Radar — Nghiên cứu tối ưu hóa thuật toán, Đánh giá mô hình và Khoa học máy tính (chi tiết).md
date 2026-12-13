@@ -29,7 +29,7 @@ updated: 2026-07-17
   - *Dynamic Manipulation Hypergraphs*: Khung siêu đồ thị động giúp nhận diện hành động phức tạp của con người (HAR) bằng cách mô hình hóa các mối quan hệ đa thực thể (tay, vật thể, công cụ, bề mặt).
   - *Closed-Loop Knowledge Dynamics*: Khung vận hành nghiên cứu lý do tại sao các hệ thống tri thức vòng lặp kín bị bão hòa và cách thức can thiệp cấu trúc để thoát khỏi các điểm thu hút (attractors).
   - *Đánh giá độ giải thích được (XAI)*: Đề xuất khung đánh giá toàn diện các phương pháp XAI (như LIME, SHAP) dựa trên ba khía cạnh: độ trung thực (fidelity), độ đơn giản (simplicity) và độ ổn định (stability).
-  - *CausalGraphX*: Khung mạng thần kinh đồ thị phản thực tế giúp các cơ quan quản lý đánh giá và giải thích rủi ro hệ thống trong mạng lưới tài chính toàn cầu.
+  - *CausalGraphX*: Khung mạng thần kinh đồ thị phản thực tế giúp các cơ quan quản lý đánh giá và giải thích [[Radar — Quản trị và an toàn AI|rủi ro]] hệ thống trong mạng lưới tài chính toàn cầu.
   - *Tranh cãi tại [[Radar — Khóa Học Đánh Giá Hệ Thống AI Do Google và Kaggle Tổ Chức|Kaggle]]*: Cộng đồng xôn xao thảo luận về các bằng chứng không nhất quán trong quy trình đánh giá và lựa chọn người chiến thắng tại cuộc thi "[[Radar — Khóa Học Đánh Giá Hệ Thống AI Do Google và Kaggle Tổ Chức|Kaggle]] Measuring AGI".
 
 ## Nguồn (14)

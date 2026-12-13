@@ -79,6 +79,10 @@ Register Now
 
 Most Popular 
 
+AI agent Instinct rolls out its own app ahead of WhatsApp removal 
+
+Ivan Mehta 
+
 Nvidia has reduced CEO Jensen Huang’s salary to $1 
 
 Russell Brandom 
@@ -98,10 +102,6 @@ Amanda Silberling
 Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’ 
 
 Sarah Perez 
-
-Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up 
-
-Tim Fernholz 
 
 Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation 
 

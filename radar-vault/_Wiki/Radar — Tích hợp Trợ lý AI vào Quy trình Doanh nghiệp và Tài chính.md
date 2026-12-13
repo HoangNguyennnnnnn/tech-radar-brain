@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 2
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: 2026-12-09
+updated: '2026-12-13'
 ---
 
 # Tích hợp Trợ lý AI vào Quy trình Doanh nghiệp và Tài chính
@@ -27,3 +27,6 @@ updated: 2026-12-09
 ## Nguồn (2)
 - [[2026-12-09_radar_BILL_adds_ChatGPT_accounting_c|BILL adds ChatGPT accounting connection for small businesses]] · [link](https://digestai.news/story/bill-adds-chatgpt-accounting-connection-for-small-businesses?utm_source=rss) · 📅 Mon, 07 Dec 2026 19:59:04 GMT
 - [[2026-12-09_radar_Millennium_signs_multiyear_dea|Millennium signs multiyear deal to give staff ChatGPT and Codex access]] · [link](https://www.aiaffairs.com/corporate/millennium-openai-multiyear-agreement/) · 📅 Tue, 08 Dec 2026 15:50:58 +0000
+
+## Liên quan
+- [[Radar — Hệ sinh thái công cụ và ứng dụng AI]]

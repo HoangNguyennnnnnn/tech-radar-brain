@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Hạ tầng Điện toán đám mây
 - Xu hướng Bán sỉ Compute
@@ -10,6 +9,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-12-09'
 ---
 
@@ -23,7 +23,7 @@ updated: '2026-12-09'
 - Vòng gọi vốn của Together AI do Aramco Ventures dẫn đầu, có sự tham gia của [[NVIDIA]], Vista Equity Partners, General Catalyst, v.v.
 - Together AI đạt doanh thu đặt trước (annual bookings) hơn 1,15 tỷ USD trong quý gần nhất nhờ xu hướng chuyển sang mô hình mã nguồn mở.
 - Meta đang lên kế hoạch xây dựng mảng kinh doanh hạ tầng đám mây để bán quyền truy cập vào năng lực tính toán AI (compute) và các mô hình của mình.
-- Xu hướng bán sỉ compute dư thừa từ các trung tâm dữ liệu lớn đang gia tăng, tương tự như [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization|thỏa thuận]] trước đó của [[Radar — Tính toán AI ngoài không gian — datacenter quỹ đạo, rác vũ trụ, tiểu hành tinh|SpaceX]] (qua xAI) với Anthropic.
+- Xu hướng bán sỉ compute dư thừa từ các [[Radar — Hạ tầng dữ liệu và phần cứng AI|trung tâm dữ liệu]] lớn đang gia tăng, tương tự như [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization|thỏa thuận]] trước đó của [[Radar — Tính toán AI ngoài không gian — datacenter quỹ đạo, rác vũ trụ, tiểu hành tinh|SpaceX]] (qua xAI) với Anthropic.
 
 ## Chi tiết
 

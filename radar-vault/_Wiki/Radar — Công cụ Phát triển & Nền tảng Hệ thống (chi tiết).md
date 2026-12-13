@@ -32,7 +32,7 @@ Lĩnh vực [[Radar — Phát triển Phần mềm, Hệ điều hành và Công
 **Phát triển Game Client:**
 - `benilla` (59) là một client World of Warcraft 1.12.1 được viết lại hoàn toàn từ đầu bằng Rust và Bevy. Nó có khả năng chơi toàn bộ game, kết nối với server 1.12.1 gốc và đọc dữ liệu game từ cài đặt của người dùng mà không sử dụng code client gốc hay tài sản game đi kèm.
 ---
-Lĩnh vực phát triển phần mềm đang chứng kiến sự gia tăng của các công cụ và nền tảng đa nền tảng, giúp các nhà phát triển tạo ra ứng dụng hiệu quả hơn trên nhiều hệ điều hành và thiết bị.
+Lĩnh vực [[Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình|phát triển phần mềm]] đang chứng kiến sự gia tăng của các công cụ và nền tảng đa nền tảng, giúp các nhà phát triển tạo ra ứng dụng hiệu quả hơn trên nhiều hệ điều hành và thiết bị.
 **xtool (5)** là một công cụ thay thế Xcode đa nền tảng, cho phép xây dựng và triển khai ứng dụng iOS với SwiftPM trên Linux, Windows và macOS. Nó cung cấp khả năng tương tác lập trình với Apple Developer Services.
 **Flutter (12)** là SDK của Google để xây dựng trải nghiệm người dùng đẹp, nhanh cho di động, web và desktop từ một codebase duy nhất. Flutter hoạt động với mã hiện có, được sử dụng bởi các nhà phát triển và tổ chức trên toàn thế giới, và là miễn phí, mã nguồn mở.
 **Velxio (25)** là một trình giả lập Arduino và bo mạch nhúng mã nguồn mở, chạy trực tiếp trong trình duyệt. Nó cho phép người dùng viết, biên dịch và chạy mã trên 19 bo mạch thực (như Arduino Uno, ESP32, Raspberry Pi Pico, Raspberry Pi 3) với hơn 150 thành phần điện tử tương tác. Velxio hỗ trợ 40 bo mạch và 5 dòng CPU khác nhau.

@@ -24,7 +24,7 @@ updated: '2026-07-07'
 
 - Các tập đoàn công nghệ Hàn Quốc (dẫn đầu là Samsung và SK Hynix) cam kết đầu tư hơn 550 tỷ USD để xây dựng 4 nhà máy sản xuất bộ nhớ mới nhằm giải quyết tình trạng khan hiếm chip nhớ ("RAMageddon").
 - Omen AI huy động thành công 31 triệu USD vòng Series A để phát triển thiết bị quang phổ siêu nhỏ giúp giám sát thời gian thực chất lượng chất lỏng làm mát trong trung tâm dữ liệu.
-- Tổng số tiền cam kết đầu tư của Hàn Quốc cho AI, chip nhớ và trung tâm dữ liệu dự kiến vượt quá 900 tỷ USD tính đến năm 2035.
+- Tổng số tiền cam kết đầu tư của Hàn Quốc cho AI, chip nhớ và [[Radar — Hạ tầng dữ liệu và phần cứng AI|trung tâm dữ liệu]] dự kiến vượt quá 900 tỷ USD tính đến năm 2035.
 
 ## Chi tiết
 

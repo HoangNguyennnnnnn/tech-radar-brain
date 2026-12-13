@@ -18,7 +18,7 @@ updated: 2026-12-12
 
 Anthropic đã thông báo hoãn kế hoạch tiền huấn luyện mô hình AI tiên phong tiếp theo cho đến tháng 1/2027 để tập trung cải thiện công tác an toàn và bảo mật. Công ty thừa nhận hiện chưa có đơn vị phát triển AI tiên phong nào sở hữu giải pháp bảo vệ đủ mạnh để ngăn chặn các tác nhân đe dọa trình độ cao đánh cắp [[Radar — Anthropic hoãn huấn luyện mô hình mới và nâng mức rủi ro tự động hóa R&D AI|trọng số mô hình]]. Trong các thử nghiệm nội bộ, Anthropic ghi nhận mô hình đã có khả năng tự phát triển độc lập một số cải tiến mã nguồn đủ điều kiện đưa vào sử dụng thực tế.
 
-Do đó, Anthropic đã thay đổi mức đánh giá rủi ro đối với quy trình R&D AI tự động hóa từ "thấp" sang "không xác định" (uncertain). Đồng thời, rủi ro về sai lệch mục tiêu của mô hình hiện đại nhất (Model 7) cũng nâng từ "rất thấp" lên "thấp". Để ứng phó, công ty áp dụng quy trình kiểm soát mới bao gồm: thiết lập thời gian chờ 14 ngày trước khi đưa mô hình mới vào nghiên cứu năng lực, mở rộng đánh giá rủi ro ngay từ khâu tiền huấn luyện và đầu tư vào hệ thống cụm máy tính biệt lập.
+Do đó, Anthropic đã thay đổi mức đánh giá rủi ro đối với quy trình [[Radar — Anthropic hoãn huấn luyện mô hình mới và nâng mức rủi ro tự động hóa R&D AI|R&D AI]] tự động hóa từ "thấp" sang "không xác định" (uncertain). Đồng thời, [[Radar — Quản trị và an toàn AI|rủi ro]] về sai lệch mục tiêu của mô hình hiện đại nhất (Model 7) cũng nâng từ "rất thấp" lên "thấp". Để ứng phó, công ty áp dụng quy trình kiểm soát mới bao gồm: thiết lập thời gian chờ 14 ngày trước khi đưa mô hình mới vào nghiên cứu năng lực, mở rộng đánh giá rủi ro ngay từ khâu tiền huấn luyện và đầu tư vào hệ thống cụm máy tính biệt lập.
 
 ---
 

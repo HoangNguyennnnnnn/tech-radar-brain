@@ -22,7 +22,7 @@ updated: '2026-12-08'
 
 ## Điểm chính
 
-- Cơ quan An ninh Quốc gia Mỹ (NSA) đang xem xét đưa ra các quy định hạn chế đối với những công trình nghiên cứu [[Radar — Các nhà nghiên cứu mật mã phản đối chính sách hạn chế mô hình của OpenAI và|mật mã học]] có sự hỗ trợ của trí tuệ nhân tạo (AI).
+- Cơ quan An ninh Quốc gia Mỹ (NSA) đang xem xét đưa ra các [[Radar — Quản trị và an toàn AI|quy định]] hạn chế đối với những công trình nghiên cứu [[Radar — Các nhà nghiên cứu mật mã phản đối chính sách hạn chế mô hình của OpenAI và|mật mã học]] có sự hỗ trợ của trí tuệ nhân tạo (AI).
 - Động thái phản ánh sự quan ngại của cơ quan an ninh trước nguy cơ AI làm thay đổi hoặc phá vỡ các tiêu chuẩn mã hóa hiện hành.
 
 ## Chi tiết

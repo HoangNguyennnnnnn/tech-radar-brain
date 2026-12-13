@@ -18,7 +18,7 @@ updated: '2026-08-27'
 
 - **Các framework xây dựng Agent**:
   - **[[Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks)|Flowise]]** (bài 3) đơn giản hóa việc xây dựng agent bằng giao diện trực quan, hỗ trợ chạy qua Docker và tích hợp nhiều thành phần bên thứ ba.
-  - **Deep Agents** (bài 23) xây dựng trên nền tảng [[Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks)|LangGraph]], tối ưu hóa cho các tác vụ dài hạn (long-horizon) với khả năng persistence, checkpointing và hỗ trợ can thiệp của con người (human-in-the-loop).
+  - **Deep Agents** (bài 23) xây dựng trên nền tảng [[Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks)|LangGraph]], tối ưu hóa cho các tác vụ dài hạn (long-[[Radar — Dự án tái cấu trúc game Minecraft bằng ngôn ngữ Rust|horizon]]) với khả năng persistence, checkpointing và hỗ trợ can thiệp của con người (human-in-the-loop).
   - **Hermes Agent** (bài 27) của Nous Research nổi bật với khả năng tự cải tiến: tự tạo kỹ năng mới sau các tác vụ phức tạp, tìm kiếm lịch sử hội thoại cũ và hoạt động đa nền tảng (Telegram, Discord, Slack, CLI).
 - **Quản lý dữ liệu và ngữ cảnh**:
   - **CocoIndex** (bài 14) giải quyết bài toán dữ liệu bị lỗi thời bằng cách theo dõi và chỉ xử lý phần thay đổi (delta) từ các nguồn như Slack, [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]], video, mã nguồn để làm mới ngữ cảnh cho agent trong vòng 10 phút.

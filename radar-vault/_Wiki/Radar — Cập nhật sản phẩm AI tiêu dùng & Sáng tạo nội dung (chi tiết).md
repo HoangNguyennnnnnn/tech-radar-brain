@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-07-17
+updated: '2026-12-13'
 ---
 
 # Cập nhật sản phẩm AI tiêu dùng & Sáng tạo nội dung — Chi tiết
@@ -30,3 +30,6 @@ updated: 2026-07-17
 - [[2026-07-17_radar_NotebookLM_is_now_Gemini_Noteb|NotebookLM is now Gemini Notebook]] · [link](https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/) · 📅 Thu, 16 Jul 2026 16:08:13 +0000
 - [[2026-07-17_radar_Googles_AI_Mode_now_lets_you_l|Google’s AI Mode now lets you link and interact with select apps]] · [link](https://techcrunch.com/2026/07/16/googles-ai-mode-now-lets-you-link-and-interact-with-select-apps/) · 📅 Thu, 16 Jul 2026 16:00:00 +0000
 - [[2026-07-17_radar_Google_continues_its_renaming_|Google continues its renaming streak by turning NotebookLM to Gemini Notebook]] · [link](https://techcrunch.com/2026/07/16/google-continues-its-renaming-streak-by-turning-notebooklm-to-gemini-notebook/) · 📅 Thu, 16 Jul 2026 16:00:00 +0000
+
+## Liên quan
+- [[Radar — AI trong Marketing và Tìm kiếm]]

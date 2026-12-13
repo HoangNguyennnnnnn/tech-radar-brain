@@ -30,7 +30,7 @@ updated: 2026-12-04
 - Amazon Ergo: mô hình suy luận agentic open-weights cho agent doanh nghiệp và phát triển phần mềm, nhắm nhanh và rẻ [[2026-12-02_radar_Amazon_Ergo_A_fast_cost-effect|nguồn]].
 - Ai2 Olmicro: 5 mô hình nền mở hoàn toàn 275M–2,7B tham số, kiến trúc lai [[2026-12-01_radar_Introducing_Olmicro_Small_effi|nguồn]].
 - Yandex AliceAI-Foundation-80B-A3B-Base: MoE 80B (~3B active), Apache 2.0, kết hợp Kimi Delta Attention với full attention [[2026-11-28_radar_AliceAI-Foundation-80B-A3B-Bas|nguồn]].
-- CrowdGPT: huấn luyện cộng tác không cần trung tâm dữ liệu, người dùng góp GPU từ máy cá nhân [[2026-12-01_radar_CrowdGPT_A_Collaboratively_Tra|nguồn]].
+- CrowdGPT: huấn luyện cộng tác không cần [[Radar — Hạ tầng dữ liệu và phần cứng AI|trung tâm dữ liệu]], người dùng góp GPU từ máy cá nhân [[2026-12-01_radar_CrowdGPT_A_Collaboratively_Tra|nguồn]].
 - MiniMax-M4: [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người|mô hình mở]] đa phương thức MoE 2,74 nghìn tỉ tham số, ngữ cảnh 1 triệu token; trọng số 'sẽ phát hành sớm' [[2026-12-03_radar_MiniMax-M4_an_open-weight_nati|nguồn]].
 - Prelude 9B: mô hình đầu tiên của OpenEuroLLM, công khai cả dữ liệu, code, log theo Apache 2.0 [[2026-12-03_radar_Prelude_9B_open_European_model|nguồn]]; Molmo 3 của [[Radar — Huấn luyện mô hình Olmo thế hệ mới trên hạ tầng Google Cloud TPU|Ai2]]: VLM mở hiểu hình học 3D [[2026-12-03_radar_Molmo_3_Bringing_3D_understand|nguồn]].
 - Mistral Crashtral: mô hình nền vật lý dự đoán biến dạng xe khi đâm trực diện trong vài giây; trọng số mở dự kiến tháng 1/2027 [[2026-12-03_radar_Mistral_Crash_Dynamics_aka_Cra|nguồn]].

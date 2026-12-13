@@ -25,7 +25,7 @@ updated: '2026-10-19'
 - Sự bùng nổ của các trợ lý AI chạy cục bộ (local-first) nhấn mạnh vào quyền riêng tư, không cần đăng ký và không phụ thuộc đám mây.
 - Rakazo cung cấp giải pháp thay thế mã nguồn mở, tự host cho Grok Bot và Meta Muse, hỗ trợ voice mode và đa nền tảng.
 - Jarvis mang lại trải nghiệm trợ lý giọng nói/văn bản cục bộ trên máy tính, tích hợp bộ nhớ cá nhân và khả năng lắng nghe hội thoại.
-- Locally Uncensored tích hợp trò chuyện, tạo ảnh, tạo video và coding agent vào một ứng dụng duy nhất trên Windows/Linux mà không cần Docker hay Terminal.
+- Locally Uncensored tích hợp trò chuyện, tạo ảnh, tạo video và coding agent vào một ứng dụng duy nhất trên [[Radar — Hệ điều hành & Tương tác người dùng|Windows]]/Linux mà không cần [[Radar — Công cụ phát triển & Hạ tầng phần mềm|Docker]] hay Terminal.
 - G0DM0D3 ra mắt giao diện chat đa mô hình tập trung vào [[Radar — Nền tảng red-teaming DecodingTrust-Lab đánh giá rủi ro AI Agent|red-teaming]], nghiên cứu nhận thức AI và kiểm thử prompt.
 
 ## Chi tiết

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - tự động hóa trong công nghiệp
 - vận tải
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-07-22'
+updated: '2026-12-13'
 ---
 
 # Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính
@@ -45,6 +45,7 @@ updated: '2026-07-22'
 - [[2026-07-08_radar_Anticipatory_Reinforcement_Lea|Anticipatory Reinforcement Learning for Trajectory Tracking]] · [link](https://arxiv.org/abs/2607.03132) · 📅 Tue, 07 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Hạ tầng dữ liệu và phần cứng AI]]
 - [[Radar — AI trong Công nghiệp, Y tế & Khoa học]]
 - [[Radar — Các tiến bộ công nghệ, ứng dụng AI mới và hoạt động gọi vốn]]
 - [[Radar — AI trong Điện ảnh, Nghệ thuật và Giải trí]]

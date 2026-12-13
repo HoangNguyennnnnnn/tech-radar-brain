@@ -25,7 +25,7 @@ updated: '2026-09-30'
 
 - Các bộ sưu tập tài liệu học tập lập trình thực tế từ cơ bản đến nâng cao.
 - Thư viện cào dữ liệu chuyến bay Google Flights mạnh mẽ bằng Python.
-- Động cơ lập trình hoạt họa toán học (Manim) và công cụ tái tạo bản đồ thế giới thực vào Minecraft ([[Radar — Các dự án mã nguồn mở độc đáo và Tài liệu Giáo dục (Unique OSS Projects &|Arnis]]).
+- Động cơ lập trình hoạt họa toán học (Manim) và công cụ tái tạo bản đồ thế giới thực vào [[Radar — Dự án tái cấu trúc game Minecraft bằng ngôn ngữ Rust|Minecraft]] ([[Radar — Các dự án mã nguồn mở độc đáo và Tài liệu Giáo dục (Unique OSS Projects &|Arnis]]).
 - Công cụ phân tích bảo mật và kiến trúc website (OSINT) toàn diện.
 
 ## Chi tiết

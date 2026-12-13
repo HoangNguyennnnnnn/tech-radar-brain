@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Stripe Link CLI
 - OpenMontage
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-12-12'
 ---
 
@@ -27,7 +27,7 @@ updated: '2026-12-12'
 - **Stripe Link CLI** cho phép [[AI Agent]] thực hiện thanh toán thay mặt người dùng bằng thẻ ảo một lần (PAN) hoặc mã thông báo thanh toán chung (SPT) mà không lộ thông tin thẻ thật.
 - **OpenMontage** là hệ thống sản xuất video tự động bằng [[AI Agent]] đầu tiên, tích hợp 12 pipeline sản xuất và hơn 100 công cụ.
 - **[[Radar — Ứng dụng AI chuyên biệt- Tài chính, Video, Dự đoán và Trò chuyện|Vibe-Trading]]** cung cấp tác nhân giao dịch cá nhân, tích hợp giao thức MCP chính thức của Interactive Brokers (IBKR) để đọc danh mục đầu tư trực tiếp.
-- **AIRI** là dự án tái tạo trợ lý ảo dạng "cyber waifu" (lấy cảm hứng từ Neuro-sama), hỗ trợ trò chuyện giọng nói thời gian thực và chơi game (Minecraft, Factorio).
+- **AIRI** là dự án tái tạo trợ lý ảo dạng "cyber waifu" (lấy cảm hứng từ Neuro-sama), hỗ trợ trò chuyện giọng nói thời gian thực và chơi game ([[Radar — Dự án tái cấu trúc game Minecraft bằng ngôn ngữ Rust|Minecraft]], Factorio).
 
 ## Chi tiết
 

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-12
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-12
 ---
 
 # Các nghiên cứu cải tiến kiến trúc và tối ưu hóa chi phí vận hành Transformer — Chi tiết
@@ -12,7 +16,7 @@ source_count: 5
 
 ## Tổng hợp đầy đủ
 
-Một chuỗi các nghiên cứu mới đang tập trung thay đổi các thành phần cốt lõi của kiến trúc Transformer nhằm nâng cao hiệu suất và khả năng nén mô hình:
+Một chuỗi các nghiên cứu mới đang tập trung thay đổi các thành phần cốt lõi của [[Kiến trúc Transformer]] nhằm nâng cao hiệu suất và khả năng nén mô hình:
 1. **Khắc phục lỗi định lượng (Bài 13)**: Nghiên cứu chỉ ra việc chuẩn hóa token độc lập loại bỏ thông tin biên độ (amplitude), tạo ra các điểm kích hoạt ngoại lai (activation outliers) làm sụp đổ các thuật toán định lượng INT8. Giải pháp "Amplitude Budget" giúp khống chế ngoại lai, cho phép mô hình chịu được định lượng INT8 trực tiếp mà không sụt giảm chất lượng.
 2. **Thay thế QKV Attention (Bài 28)**: Mô hình "Comparison Machine" loại bỏ toàn bộ cơ chế Query-Key-Value truyền thống, thay bằng toán tử so sánh phản đối xứng duy nhất. Thiết kế này giúp bảo toàn tính bất biến dịch chuyển/quay, giảm độ lệch năng lượng trên hệ thống N-body/QM9 xuống hàng triệu lần so với Transformer chuẩn.
 3. **Tăng tốc suy luận ngữ cảnh dài (Bài 20)**: Giải pháp HiDraft kết hợp bộ nhớ KV phân cấp cho phép các mô hình drafter cửa sổ trượt (sliding-window) truy xuất ngữ cảnh xa ở độ dài 256K token, giúp tăng tốc suy luận từ 45% đến 2.6 lần mà không cần huấn luyện lại.

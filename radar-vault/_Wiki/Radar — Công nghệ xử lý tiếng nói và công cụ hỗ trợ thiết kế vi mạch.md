@@ -22,9 +22,9 @@ updated: '2026-12-12'
 
 ## Điểm chính
 
-- Hugging Face phát hành Phonon TTS hỗ trợ 15 ngôn ngữ, kích thước ~40M tham số, chạy trực tiếp trên thiết bị bằng CPU.
+- [[Hugging Face]] phát hành Phonon TTS hỗ trợ 15 ngôn ngữ, kích thước ~40M tham số, chạy trực tiếp trên thiết bị bằng CPU.
 - Tether AI ra mắt TranscribePsy2 (phiên bản 0.6B và 250M) đạt độ chính xác nhận dạng giọng nói vượt Parakeet của NVIDIA.
-- Khung LePallas ứng dụng thuật toán Lean 4 để kiểm định hình thức ([[Radar — LLM và agent trong thiết kế, kiểm chứng phần cứng|formal verification]]) các nhân TPU Pallas.
+- Khung LePallas ứng dụng thuật toán Lean 4 để kiểm định hình thức ([[Radar — LLM và agent trong thiết kế, kiểm chứng phần cứng|formal verification]]) các nhân [[Radar — Huấn luyện mô hình Olmo thế hệ mới trên hạ tầng Google Cloud TPU|TPU]] Pallas.
 - CEPlace đề xuất phương pháp tối ưu bố trí vi mạch (placement) không trơn giải quyết bài toán HPWL và mật độ ô.
 - Trợ lý Graph-grounded LLM Agent tự động khởi tạo môi trường kiểm thử (testbench) cho mạch tương tự (analog circuits).
 

@@ -16,7 +16,7 @@ updated: '2026-12-12'
 
 ## Tổng hợp đầy đủ
 
-[[Radar — Nền tảng Amazon Bedrock Claude Managed Agents|AWS]] giới thiệu dịch vụ thử nghiệm Claude Managed Agents trên Amazon Bedrock, cho phép doanh nghiệp xây dựng các agent tự chủ chạy đường dài. Dịch vụ tự động xử lý vòng lặp quyết định - gọi công cụ - trả kết quả, lưu lịch sử phiên làm việc và tính phí mô hình trực tiếp qua tài khoản AWS của khách hàng. Hạ tầng bảo mật tuân thủ hoàn toàn các tiêu chuẩn AWS như IAM, CloudTrail, CloudWatch và mã hóa KMS tùy chọn.
+[[Radar — Nền tảng Amazon Bedrock Claude Managed Agents|AWS]] giới thiệu dịch vụ thử nghiệm [[Radar — Nền tảng Amazon Bedrock Claude Managed Agents|Claude Managed Agents]] trên Amazon Bedrock, cho phép doanh nghiệp xây dựng các agent tự chủ chạy đường dài. Dịch vụ tự động xử lý vòng lặp quyết định - gọi công cụ - trả kết quả, lưu lịch sử phiên làm việc và tính phí mô hình trực tiếp qua tài khoản AWS của khách hàng. Hạ tầng bảo mật tuân thủ hoàn toàn các tiêu chuẩn AWS như IAM, CloudTrail, CloudWatch và mã hóa KMS tùy chọn.
 
 Thực tế triển khai được chứng minh qua Jamf – công ty quản lý thiết bị Apple. Trợ lý AI của Jamf vận hành trên Amazon Bedrock AgentCore và hạ tầng serverless của AWS, cho phép quản trị viên IT truy vấn trạng thái tuân thủ thiết bị bằng ngôn ngữ tự nhiên. Hệ thống kết nối 16 công cụ, sử dụng sub-agent để dịch/tóm tắt truy vấn và đường ống RAG xây dựng trên pgvector (Amazon RDS for PostgreSQL), giúp cắt giảm hàng giờ điều tra thủ công xuống một lần tương tác duy nhất.
 

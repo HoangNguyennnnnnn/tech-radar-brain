@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-updated: '2026-12-12'
+updated: '2026-12-13'
 ---
 
 # Khung thế giới và mô hình hành động thế giới trong robot — Chi tiết
@@ -31,4 +31,5 @@ Về mặt kiến trúc, *StateWAM* giải quyết thách thức quan sát một
 - [[2026-12-09_radar_Sensorimotor_World_Models_Perc|Sensorimotor World Models: Perception for Action via Inverse Dynamics]] · [link](https://arxiv.org/abs/2606.20104) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Robot, AI Thể hóa & Bộ nhớ Mô hình Thế giới]]
 - [[Radar — Mô hình thế giới trong dự đoán động lực học robot]]

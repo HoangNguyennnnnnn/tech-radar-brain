@@ -16,7 +16,7 @@ updated: 2026-12-03
 
 ## Tổng hợp đầy đủ
 
-6 bài arXiv về rủi ro và an toàn khi LLM tham gia hỗ trợ cảm xúc, tâm lý.
+6 bài arXiv về [[Radar — Quản trị và an toàn AI|rủi ro]] và an toàn khi LLM tham gia hỗ trợ cảm xúc, tâm lý.
 
 - [[Radar — Agent và LLM y khoa — hỏi đáp, kỹ năng, an toàn và kiểm toán|Đánh giá tác hại]] có cấu trúc (Cái gì, Ai, Khi nào) cho an toàn [[Radar — LLM và sức khoẻ tâm thần — lệ thuộc cảm xúc, an toàn trong hỗ trợ tâm lý|sức khoẻ tâm thần]] bằng suy luận ngắn — guard model hiện chỉ phân loại nội dung, thiếu ngữ cảnh để phản hồi đúng. [[2026-11-28_radar_What_Who_and_When_Structured_H|nguồn]]
 - VulnSafe: đo 'an toàn quan hệ' của LLM trong hội thoại hỗ trợ cảm xúc — nhận ra rủi ro với người dễ tổn thương, giữ quyền tự quyết của người dùng. [[2026-11-28_radar_VulnSafe_Measuring_Vulnerabili|nguồn]]

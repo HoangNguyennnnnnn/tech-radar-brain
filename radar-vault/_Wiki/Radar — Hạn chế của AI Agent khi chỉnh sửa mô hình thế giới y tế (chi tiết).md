@@ -16,7 +16,7 @@ updated: 2026-12-12
 
 ## Tổng hợp đầy đủ
 
-Nghiên cứu thử nghiệm việc dùng Claude và Codex để chỉnh sửa trọng số (weight-space programming) của các mô hình thế giới bệnh nhân trong phòng hồi sức tích cực (ICU) nhằm khắc phục dự đoán sai về tác dụng thuốc. Kết quả bộc lộ rủi ro cực lớn: [[AI Agent]] có thể tinh chỉnh mô hình để trả lời đúng liều lượng được hỏi (gấp đôi hoặc một nửa liều), nhưng lại làm hỏng hoàn toàn dự đoán ở các liều lượng khác không được đề cập (như khi ngắt thuốc hoàn toàn hoặc gấp ba liều lượng). Điều này chứng minh AI Agent chưa hiểu bản chất sinh lý học mà chỉ đang "khớp bề mặt", gây nguy cơ tử vong nếu ứng dụng vào lâm sàng thực tế mà không có cơ chế kiểm tra vùng ẩn.
+Nghiên cứu thử nghiệm việc dùng Claude và Codex để chỉnh sửa trọng số (weight-space programming) của các mô hình thế giới bệnh nhân trong phòng hồi sức tích cực (ICU) nhằm khắc phục dự đoán sai về tác dụng thuốc. Kết quả bộc lộ rủi ro cực lớn: [[AI Agent]] có thể tinh chỉnh mô hình để trả lời đúng liều lượng được hỏi (gấp đôi hoặc một nửa liều), nhưng lại làm hỏng hoàn toàn dự đoán ở các liều lượng khác không được đề cập (như khi ngắt thuốc hoàn toàn hoặc gấp ba liều lượng). Điều này chứng minh [[AI Agent]] chưa hiểu bản chất sinh lý học mà chỉ đang "khớp bề mặt", gây nguy cơ tử vong nếu ứng dụng vào lâm sàng thực tế mà không có cơ chế kiểm tra vùng ẩn.
 
 ---
 

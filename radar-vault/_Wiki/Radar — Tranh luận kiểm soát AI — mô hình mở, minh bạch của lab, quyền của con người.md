@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - mô hình mở
 - Anthropic
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-12'
+updated: '2026-12-13'
 ---
 
 # Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người
@@ -45,6 +45,7 @@ updated: '2026-12-12'
 - [[2026-11-23_radar_Perplexity_and_Intelligence|Perplexity and Intelligence]] · [link](https://openai.com/index/perplexity-and-intelligence/) · 📅 Sun, 22 Nov 2026 17:06:27 +0000
 
 ## Liên quan
+- [[Radar — Quản trị và an toàn AI]]
 - [[Radar — Các nhà nghiên cứu mật mã phản đối chính sách hạn chế mô hình của OpenAI và]]
 - [[Radar — Tranh cãi chính sách kiểm soát mô hình AI nguồn mở tại Mỹ]]
 - [[Radar — Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic]]

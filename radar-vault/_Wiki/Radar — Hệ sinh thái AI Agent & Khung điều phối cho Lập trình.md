@@ -26,7 +26,7 @@ updated: 2026-09-19
 - Sự xuất hiện của các kỹ năng (skills) chuyên biệt như book-to-skill (chuyển PDF sách kỹ thuật thành kỹ năng cho Claude Code) và i-have-adhd (tối ưu hóa đầu ra ngắn gọn).
 - Các tài liệu hướng dẫn thực tế như claude-howto giúp lập trình viên làm chủ [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Claude Code]] nhanh chóng.
 - Sự bùng nổ của các khung phát triển ([[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]]) và proxy giúp tối ưu hóa hiệu năng và chi phí cho [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] agent.
-- Công cụ `rtk` và `jcode` giúp giảm lượng tiêu thụ token LLM từ 60% đến 90% bằng cách nén đầu ra của các lệnh CLI.
+- Công cụ `rtk` và `jcode` giúp giảm lượng [[Radar — Xu hướng Bùng nổ Lưu lượng Token và Sự Trỗi dậy của AI Agent|tiêu thụ token]] LLM từ 60% đến 90% bằng cách nén đầu ra của các lệnh CLI.
 - `SkillOpt` của Microsoft giới thiệu cơ chế tự động tối ưu hóa kỹ năng ngôn ngữ tự nhiên cho các agent mà không cần tinh chỉnh trọng số mô hình.
 - `book-to-skill` chuyển đổi sách kỹ thuật PDF thành kỹ năng cho Claude Code, giảm lượng token tiêu thụ từ 24 đến 51 lần so với việc đưa toàn bộ sách vào ngữ cảnh.
 - Các công cụ hỗ trợ giao diện như `Orca` và `Pi Web` cung cấp không gian làm việc đa nhiệm, quản lý song song nhiều agent lập trình.

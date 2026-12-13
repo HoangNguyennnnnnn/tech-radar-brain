@@ -23,7 +23,7 @@ updated: '2026-12-12'
 
 ## Điểm chính
 
-- SG-SR (Safety-Gated [[Radar — Mô phỏng vật lý và chuyển giao Sim-to-Real cho robot|Sim-to-Real]]) phát hiện lỗi thiết lập môi trường mô phỏng hoàn toàn trong môi trường virtual trước khi triển khai policy lên phần cứng thực tế.
+- SG-SR (Safety-Gated [[Radar — Mô phỏng vật lý và chuyển giao Sim-to-Real cho robot|Sim-to-Real]]) phát hiện lỗi thiết lập [[Radar — Agent tìm kiếm và deep research — huấn luyện, đánh giá, đa phương thức|môi trường mô phỏng]] hoàn toàn trong môi trường virtual trước khi triển khai policy lên phần cứng thực tế.
 - Hệ thống RoboRAS kết hợp hiệu chỉnh R2S2R và phân bố Domain Randomization (DR) giúp giảm lỗi chiếu lại đến 84% và đạt tỷ lệ chuyển giao 88%.
 - NeSC (Neural Sand Contact) thay thế mô phỏng hạt phức tạp bằng surrogate vật lý learned, giúp robot humanoid di chuyển trên cát thực tế zero-shot mà không bị ngã.
 - HU2NUT ứng dụng học máy tăng cường sâu phân cấp (H-DRL) cho phép robot humanoid di chuyển qua địa hình gồ ghề có đông người qua lại.

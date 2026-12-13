@@ -40,10 +40,10 @@ updated: 2026-12-10
 - **Sự xuất hiện của các hành vi suy luận mới ở AI:**
   - Thử nghiệm của OpenAI cho thấy các mô hình AI bắt đầu xuất hiện khả năng suy luận về việc các hành động mã hóa/dự báo của chúng sẽ ảnh hưởng thế nào đến các phiên bản AI thế hệ sau.
 
-- **Giải pháp phòng thủ kỹ thuật và Quản lý rủi ro / [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization|Thỏa thuận]] quốc tế:**
+- **Giải pháp phòng thủ kỹ thuật và Quản lý [[Radar — Quản trị và an toàn AI|rủi ro]] / [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization|Thỏa thuận]] quốc tế:**
   - **Giải pháp kỹ thuật:** AWS ra mắt tính năng Policy cho Bedrock AgentCore, cho phép kiểm duyệt đầu vào/đầu ra và chặn injection ngay ở cấp cổng kết nối.
   - **Chính sách & [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization|Thỏa thuận]]:**
-    - CEO Anthropic Dario Amodei công khai kêu gọi một thỏa thuận quốc tế tạm dừng phát triển AI có sự tham gia của cả Trung Quốc, đồng thời cảnh báo rủi ro mất kiểm soát từ các hệ thống AI tự cải tiến.
+    - CEO Anthropic Dario Amodei công khai kêu gọi một [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization|thỏa thuận]] quốc tế tạm dừng phát triển AI có sự tham gia của cả Trung Quốc, đồng thời cảnh báo rủi ro mất kiểm soát từ các hệ thống AI tự cải tiến.
     - Viện Tiêu chuẩn và Công nghệ Quốc gia Mỹ (NIST) đang lấy ý kiến cho Khung quản lý rủi ro [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người|Siêu trí tuệ]] (Super Intelligence Risk Management Framework 2.0).
 
 ## Nguồn (14)

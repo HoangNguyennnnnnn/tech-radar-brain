@@ -26,7 +26,7 @@ updated: '2026-10-19'
 - EdgeQuake mang đến giải pháp GraphRAG hiệu năng cao viết bằng Rust, chuyển đổi tài liệu thành đồ thị tri thức kết hợp PostgreSQL.
 - Decepticon ra mắt AI Red Team Agent tự động thực hiện các chiến dịch tấn công thử nghiệm bảo mật qua CLI và Cloud.
 - LingBot-Map trình làng [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|mô hình nền]] tảng 3D hỗ trợ tái tạo không gian 3D dạng streaming ở tốc độ ~20 FPS.
-- [[Radar — Nghiên cứu & Red Teaming AI|V3R1T4S]] huy động lực lượng Agent cộng đồng để giải quyết các bài toán toán học và mật mã chưa có lời giải.
+- [[Radar — Nghiên cứu & Red Teaming AI|V3R1T4S]] huy động lực lượng Agent cộng đồng để giải quyết các bài toán [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI|toán học]] và mật mã chưa có lời giải.
 
 ## Chi tiết
 

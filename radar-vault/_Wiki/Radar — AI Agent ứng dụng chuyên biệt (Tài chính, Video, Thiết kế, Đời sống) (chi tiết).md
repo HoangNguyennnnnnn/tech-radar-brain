@@ -26,7 +26,7 @@ updated: 2026-08-27
   - **Awesome GPT-Image-2**: Thư viện mẫu và công cụ tạo prompt công nghiệp (Prompt as Code) cho GPT-Image-2 với hơn 500 trường hợp đảo ngược mã nguồn (reverse-engineered) và 20 mẫu công nghiệp.
 - **Trợ lý cá nhân và Đời sống**:
   - **Midday**: Trợ lý doanh nghiệp AI tất cả trong một dành cho người làm việc tự do (freelancer) và doanh nhân độc lập. Ứng dụng tích hợp các tính năng theo dõi thời gian, xuất hóa đơn, Magic Inbox (tự động khớp hóa đơn với giao dịch tài chính), lưu trữ tài liệu bảo mật (Vault) và trợ lý phân tích chi tiêu.
-  - **AIRI**: Trợ lý ảo đồng hành tự lưu trữ, hỗ trợ Live2D, trò chuyện giọng nói thời gian thực và có khả năng tương tác trong các trò chơi như Minecraft hay Factorio.
+  - **AIRI**: Trợ lý ảo đồng hành tự lưu trữ, hỗ trợ Live2D, trò chuyện giọng nói thời gian thực và có khả năng tương tác trong các trò chơi như [[Radar — Dự án tái cấu trúc game Minecraft bằng ngôn ngữ Rust|Minecraft]] hay Factorio.
 
 ---
 

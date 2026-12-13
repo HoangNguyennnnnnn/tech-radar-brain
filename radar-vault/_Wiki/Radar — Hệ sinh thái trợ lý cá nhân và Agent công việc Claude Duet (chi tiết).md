@@ -18,7 +18,7 @@ updated: 2026-12-12
 
 Anthropic chính thức ra mắt rộng rãi [[Radar — Hệ sinh thái trợ lý cá nhân và Agent công việc Claude Duet|Claude Duet]] - agent AI tự chủ hỗ trợ công việc hàng ngày cho người dùng đăng ký gói Pro, Max, Ultra hoặc Team. Mô hình chạy trên nền Claude Opus 5.5 và vận hành thông qua trình duyệt đám mây hoặc ứng dụng điều khiển máy Mac. 
 
-Một điểm đột phá của Claude Duet là sự hợp tác với Stripe thông qua Model Context Protocol (MCP). Agent này có thể tự đăng ký dịch vụ hạ tầng (Vercel, Supabase, Neon, Squarespace), thành lập công ty C-Corp/LLC tại Mỹ qua Stripe Atlas, và quản lý dòng tiền/thanh toán hóa đơn qua Stripe Treasury (tất cả hành động mua sắm/chi tiền đều cần người dùng duyệt). Khi so sánh với ChatGPT Dots của OpenAI ($100/tháng), Claude Duet cập nhật tài khoản liên kết theo chu kỳ vài giờ một lần để tối ưu hóa giới hạn hạn mức (rate-limit), trong khi Dots quét mỗi 10 phút giúp xử lý các thông báo có tính nhạy cảm về thời gian nhanh hơn.
+Một điểm đột phá của [[Radar — Hệ sinh thái trợ lý cá nhân và Agent công việc Claude Duet|Claude Duet]] là sự hợp tác với Stripe thông qua Model Context Protocol (MCP). Agent này có thể tự đăng ký dịch vụ hạ tầng (Vercel, Supabase, Neon, Squarespace), thành lập công ty C-Corp/LLC tại Mỹ qua Stripe Atlas, và quản lý dòng tiền/thanh toán hóa đơn qua Stripe Treasury (tất cả hành động mua sắm/chi tiền đều cần người dùng duyệt). Khi so sánh với ChatGPT Dots của OpenAI ($100/tháng), Claude Duet cập nhật tài khoản liên kết theo chu kỳ vài giờ một lần để tối ưu hóa giới hạn hạn mức (rate-limit), trong khi Dots quét mỗi 10 phút giúp xử lý các thông báo có tính nhạy cảm về thời gian nhanh hơn.
 
 ---
 

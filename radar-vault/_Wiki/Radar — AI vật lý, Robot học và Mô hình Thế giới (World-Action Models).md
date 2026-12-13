@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - AI vật lý
 - Robot học
@@ -10,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-07-19'
+updated: '2026-12-13'
 ---
 
 # AI vật lý, Robot học và Mô hình Thế giới (World-Action Models)
@@ -38,6 +38,7 @@ updated: '2026-07-19'
 - [[2026-06-26_radar_General_Intuitions_23B_bet_tha|General Intuition’s $2.3B bet that video games can train AI agents for the real world]] · [link](https://techcrunch.com/2026/06/25/general-intuitions-2-3b-bet-that-video-games-can-train-ai-agents-for-the-real-world/) · 📅 Thu, 25 Jun 2026 16:55:00 +0000
 
 ## Liên quan
+- [[Radar — Robot, AI Thể hóa & Bộ nhớ Mô hình Thế giới]]
 - [[Radar — AI trong Công nghiệp, Giao thông và Đô thị]]
 - [[Radar — Robot nhân hình và làn sóng đổ vốn từ thị trường tài chính (chi tiết)]]
 - [[Radar — Xe tự hành và Mô phỏng Giao thông thông minh]]

@@ -22,7 +22,7 @@ updated: '2026-07-24'
 
 - DeepSeek giới thiệu DSpark sử dụng giải mã suy đoán ([[Radar — Tối ưu hóa chi phí và hiệu năng LLM|speculative decoding]]) để tăng tốc độ suy luận của LLM.
 - Einstein World Models (EWM) đề xuất tích hợp các đoạn mô phỏng hình ảnh-thời gian ngắn vào [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|chuỗi suy luận]] của LLM để thực hiện các "thí nghiệm tư duy trực quan".
-- Thuyết đảo ngược quản trị (GIH) cảnh báo việc tăng cường quy định pháp lý có thể làm giảm quyền kiểm soát vận hành thực tế của tổ chức đối với hệ thống AI.
+- Thuyết đảo ngược quản trị (GIH) cảnh báo việc tăng cường [[Radar — Quản trị và an toàn AI|quy định]] pháp lý có thể làm giảm quyền kiểm soát vận hành thực tế của tổ chức đối với hệ thống AI.
 - Đề xuất các giải pháp AI biên ([[Radar — Edge AI — kính AI, tinyML, suy luận trên Jetson|Edge AI]]) hiệu quả: Dot-Flik giám sát côn trùng phân tán, VMTAD phát hiện vật cản cho robot nông nghiệp, NEST-V1 dịch [[Radar — AI cho ngôn ngữ ký hiệu — sinh chuyển động và avatar ký hiệu|ngôn ngữ ký hiệu]] Nepal.
 
 ## Chi tiết

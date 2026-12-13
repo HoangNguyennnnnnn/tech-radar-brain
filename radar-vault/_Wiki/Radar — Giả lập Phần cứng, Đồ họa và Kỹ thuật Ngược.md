@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Emulator
 - RAD Debugger
@@ -13,9 +7,15 @@ aliases:
 - ALVR
 - touchHLE
 - Bevy
-updated: '2026-10-13'
-status: draft
 source_count: 7
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-13'
 ---
 
 # Giả lập Phần cứng, Đồ họa và Kỹ thuật Ngược

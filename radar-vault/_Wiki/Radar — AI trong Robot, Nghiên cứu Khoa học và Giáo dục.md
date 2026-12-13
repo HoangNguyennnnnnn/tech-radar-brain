@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - ASPIRE
 - Microduck
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-03
+updated: '2026-12-13'
 ---
 
 # AI trong Robot, Nghiên cứu Khoa học và Giáo dục
@@ -47,6 +47,7 @@ updated: 2026-12-03
 - [[2026-10-11_radar_Robbyantlingbot-map|Robbyant/lingbot-map]] · [link](https://github.com/Robbyant/lingbot-map)
 
 ## Liên quan
+- [[Radar — Robot, AI Thể hóa & Bộ nhớ Mô hình Thế giới]]
 - [[Radar — Nghiên cứu & Dữ liệu đặc thù]]
 - [[Radar — Giáo dục, Nghiên cứu & Công cụ chuyên biệt]]
 - [[Radar — AI Trợ Lý Cục Bộ & Robot Học Tăng Cường (Robotics)]]

@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["OpenAI", "OpenAI Dot", "Matrix Multiplication", "AI Discovery", "Theoretical Computer Science"]
-updated: 2026-12-05
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- OpenAI
+- OpenAI Dot
+- Matrix Multiplication
+- AI Discovery
+- Theoretical Computer Science
+updated: '2026-12-13'
 status: draft
 source_count: 2
 ---
@@ -24,3 +33,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-12-05_radar_My_OpenAI_Dot_made_a_discovery|My OpenAI Dot made a discovery without me asking]] · [link](https://echo.ls/dots-cwc/) · 📅 Sat, 05 Dec 2026 00:32:42 +0000
 - [[2026-12-05_radar_OpenAIs_matrix_multiplication_|OpenAI's matrix multiplication paper solved a harder problem in computer science]] · [link](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/) · 📅 Fri, 04 Dec 2026 22:01:24 +0000
+
+## Liên quan
+- [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI]]

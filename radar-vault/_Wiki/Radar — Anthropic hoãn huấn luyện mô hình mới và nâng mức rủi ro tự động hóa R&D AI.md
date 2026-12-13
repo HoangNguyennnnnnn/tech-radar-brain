@@ -1,14 +1,18 @@
 ---
-type: note
+aliases:
+- Anthropic
+- Model 7
+- R&D AI
+- Trọng số mô hình
+source_count: 2
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-aliases: ["Anthropic", "Model 7", "R&D AI", "Trọng số mô hình"]
+type: note
 updated: '2026-12-12'
-status: draft
-source_count: 2
 ---
 
 # Anthropic hoãn huấn luyện mô hình mới và nâng mức rủi ro tự động hóa R&D AI
@@ -18,7 +22,7 @@ source_count: 2
 ## Vấn đề
 
 - Các biện pháp bảo mật hiện tại của toàn ngành chưa đủ mạnh để ngăn chặn các bên có năng lực cao đánh cắp trọng số mô hình AI tiên tiến. · 🗓 2026-12-12
-- Đánh giá rủi ro từ việc AI tự động hóa nghiên cứu và phát triển (R&D) chuyển sang trạng thái "không xác định" (uncertain), làm tăng nguy cơ sai lệch mục tiêu (misalignment). · 🗓 2026-12-12
+- Đánh giá [[Radar — Quản trị và an toàn AI|rủi ro]] từ việc AI tự động hóa nghiên cứu và phát triển (R&D) chuyển sang trạng thái "không xác định" (uncertain), làm tăng nguy cơ sai lệch mục tiêu (misalignment). · 🗓 2026-12-12
 
 ## Điểm chính
 

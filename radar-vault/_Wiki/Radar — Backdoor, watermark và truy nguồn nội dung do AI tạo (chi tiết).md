@@ -26,7 +26,7 @@ updated: 2026-12-04
 - [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|Unlearning]] tương phản bất biến với trigger để gỡ [[Radar — Backdoor, watermark và truy nguồn nội dung do AI tạo|backdoor]] khỏi mô hình NLP, tránh nhược điểm của gradient ascent. [[2026-11-27_radar_Trigger-Invariant_Contrastive_|nguồn]]
 - Phơi nhiễm Byzantine theo thời gian khi client tham gia gián đoạn trong học liên kết: tỉ lệ Byzantine toàn cục dưới ngưỡng chịu lỗi nhưng từng vòng vẫn có thể vượt. [[2026-11-27_radar_Temporal_Exposure_to_Byzantine|nguồn]]
 - MOZAIC: benchmark deepfake audio-video gán nhãn 4 lớp để biết phần nào bị giả (mặt, giọng hay cả hai) thay vì chỉ thật/giả. [[2026-11-27_radar_MOZAIC_An_Audio-Video_Deepfake|nguồn]]
-- 'Reject and Report': watermark cho mô hình sinh ảnh không bị phát hiện nhưng để lộ dấu vết khi bị giả mạo — truy nguồn ảnh chính xác ở tỉ lệ dương tính giả thấp. [[2026-11-21_radar_Reject_and_Report_Forgery-Evid|nguồn]]
+- 'Reject and Report': watermark cho mô hình sinh ảnh không bị phát hiện nhưng để lộ dấu vết khi bị giả mạo — [[Radar — Backdoor, watermark và truy nguồn nội dung do AI tạo|truy nguồn]] ảnh chính xác ở tỉ lệ dương tính giả thấp. [[2026-11-21_radar_Reject_and_Report_Forgery-Evid|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) về phát hiện nội dung do AI tạo đa phương thức.

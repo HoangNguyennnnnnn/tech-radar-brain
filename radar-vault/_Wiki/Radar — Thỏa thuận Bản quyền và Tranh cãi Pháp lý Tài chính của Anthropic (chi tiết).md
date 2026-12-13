@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-10
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-12-13'
 status: draft
 source_count: 4
 ---
@@ -33,3 +37,6 @@ Dưới đây là bản ghi chú công nghệ đã được tích hợp đầy �
 - [[2026-12-10_radar_Anthropic_pays_Bloomsbury_72m_|Anthropic pays Bloomsbury £7.2m after training Claude with pirated books]] · [link](https://digestai.news/story/anthropic-pays-bloomsbury-7-2m-after-training-claude-with-pirated-book?utm_source=rss) · 📅 Mon, 07 Dec 2026 03:17:00 GMT
 - [[2026-12-09_radar_Bloomsbury_receives_first_72_m|Bloomsbury receives first £7.2 million payment from Anthropic book settlement]] · [link](https://www.aiaffairs.com/government/bloomsbury-first-payment-anthropic-book-copyright-settlement/) · 📅 Tue, 08 Dec 2026 17:30:55 +0000
 - [[2026-12-09_radar_Five_US_officials_ask_Nasdaq_a|Five US officials ask Nasdaq and FTSE Russell to delay Anthropic’s index entry]] · [link](https://www.aiaffairs.com/government/state-officials-ask-index-providers-delay-anthropic-entry/) · 📅 Tue, 08 Dec 2026 13:20:55 +0000
+
+## Liên quan
+- [[Radar — Tranh chấp bản quyền và đạo đức AI]]

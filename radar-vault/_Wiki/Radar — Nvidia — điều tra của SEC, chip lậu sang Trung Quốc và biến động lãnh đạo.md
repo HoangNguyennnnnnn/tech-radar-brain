@@ -1,5 +1,14 @@
 ---
-aliases: ["SEC", "kiểm soát xuất khẩu", "Jensen Huang", "Trung Quốc", "Howard Lutnick", "FBI", "BIS", "Megaspeed", "Mellanox"]
+aliases:
+- SEC
+- kiểm soát xuất khẩu
+- Jensen Huang
+- Trung Quốc
+- Howard Lutnick
+- FBI
+- BIS
+- Megaspeed
+- Mellanox
 source_count: 16
 status: draft
 tags:
@@ -33,7 +42,7 @@ updated: 2026-12-12
 - Bill Gates chỉ trích việc Tổng thống Trump can thiệp yêu cầu HĐQT Nvidia phục chức cho Jensen Huang là "hành vi rất bất thường".
 - Thượng nghị sĩ Chuck Schumer cam kết điều tra kỹ lưỡng các vấn đề liên quan đến Nvidia và Jensen Huang.
 - Cơ quan quản lý cạnh tranh Vương quốc Anh (CMA) điều tra Meta vì chặn các agent AI đối thủ trên WhatsApp.
-- Tòa phúc thẩm bác đơn kiện bản quyền của [[Radar — Các điều tra cạnh tranh và tranh chấp pháp lý trong ngành AI|Getty Images]] đối với Stability AI liên quan đến trọng số mô hình Stable Diffusion.
+- Tòa phúc thẩm bác đơn kiện [[Radar — Tranh chấp bản quyền và đạo đức AI|bản quyền]] của [[Radar — Các điều tra cạnh tranh và tranh chấp pháp lý trong ngành AI|Getty Images]] đối với [[Radar — Các điều tra cạnh tranh và tranh chấp pháp lý trong ngành AI|Stability AI]] liên quan đến [[Radar — Anthropic hoãn huấn luyện mô hình mới và nâng mức rủi ro tự động hóa R&D AI|trọng số mô hình]] Stable Diffusion.
 
 ## Chi tiết
 

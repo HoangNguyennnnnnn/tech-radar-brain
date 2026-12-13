@@ -3,7 +3,7 @@ type: note
 tags:
 - type/radar
 - domain/tech
-- radar-kind/thông-tin
+- radar-kind/nghiên-cứu
 - radar-summary
 aliases:
 - Embodied AI
@@ -12,28 +12,46 @@ aliases:
 - DUNE
 - CALICO
 - Task-State World Model
-updated: '2026-12-12'
+- World-Action Model
+- VLA
+- Robot Manipulation
+- Reinforcement Learning
+updated: '2026-12-13'
 status: draft
-source_count: 5
+source_count: 20
 ---
 
 # Robot, AI Thể hóa & Bộ nhớ Mô hình Thế giới
 
-> 📄 Thông tin · 5 nguồn · 🗓 🆕 Mới 2026-12-04
+> 🔬 Nghiên cứu · 20 nguồn · 🗓 🔄 Cập nhật 2026-12-13
 
 ## Điểm chính
 
-- Trí tuệ robot được tiếp cận đa chiều từ nhận thức, trí tuệ nhân tạo, lý thuyết điều khiển đến trí tuệ thể hóa (physical embodiment).
-- Khung W2P xây dựng Task-State World Model giúp theo dõi tiến trình tác vụ để đưa ra quyết định dừng và chọn hành động chính xác cho robot.
-- Phương pháp DuAG bổ sung hướng dẫn chú ý Hopfield đường kép không cần huấn luyện cho chính sách Vision-Language-Action (VLA) dựa trên Flow Matching.
-- Kiến trúc DUNE giải quyết bài toán cập nhật "bộ nhớ dẫn xuất" (derived memories) bị ảnh hưởng khi thực tế ban đầu thay đổi, đạt độ chính xác cập nhật 73,6%.
-- Phương pháp CALICO khắc phục tình trạng quá tự tin của agent khi kết hợp nhiều mô hình thế giới hỗn hợp thông qua phân phối lỗi theo cặp.
+- Các nghiên cứu mới tập trung vào việc tích hợp mô hình thế giới (world models) để cải thiện khả năng điều khiển robot, thay thế cho học tăng cường (RL) truyền thống tốn kém.
+- Giới thiệu các kiến trúc mới như DuoWAM, ContactWM, và Awomo-0.5 giúp robot hiểu ngữ cảnh, dự đoán tương tác vật lý và xử lý các tình huống phức tạp.
+- Phát triển các benchmark mới (RoboEscape, FireNav) để đánh giá khả năng giải quyết vấn đề và điều hướng trong môi trường động.
+- Ứng dụng các kỹ thuật như "Agentic Weight Editing" (AgentMimic) để chuyển đổi kỹ năng giữa các loại robot khác nhau mà không cần huấn luyện lại từ đầu.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Robot, AI Thể hóa & Bộ nhớ Mô hình Thế giới (chi tiết)|Robot, AI Thể hóa & Bộ nhớ Mô hình Thế giới — chi tiết]]
 
-## Nguồn (5)
+## Nguồn (20)
+- [[2026-12-09_radar_Exploring_Visual_Representatio|Exploring Visual Representations for World-Action Models]] · [link](https://arxiv.org/abs/2612.12528) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+- [[2026-12-09_radar_DuoWAM_Dual-Level_Predictive_R|DuoWAM: Dual-Level Predictive Representation Learning for Robot Manipulation]] · [link](https://arxiv.org/abs/2612.12636) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+- [[2026-12-09_radar_Contact_as_a_Unified_World-Mod|Contact as a Unified World-Model Interface for Humanoid Whole-Body Interaction]] · [link](https://arxiv.org/abs/2612.12429) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+- [[2026-12-09_radar_Bridging_the_Near-Field_Blind_|Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs]] · [link](https://arxiv.org/abs/2612.12606) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+- [[2026-12-09_radar_Awomo-05_Technical_Report|Awomo-0.5 Technical Report]] · [link](https://arxiv.org/abs/2612.11741) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+- [[2026-12-09_radar_AgentMimic_Cross-Embodiment_Tr|AgentMimic: Cross-Embodiment Transfer for Humanoid Whole-Body Control with Agentic Weight Editing]] · [link](https://arxiv.org/abs/2612.12289) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+- [[2026-12-10_radar_RoboEscape_A_Physical_Escape-R|RoboEscape: A Physical Escape-Room Benchmark for Diagnosing Dual-System VLAs]] · [link](https://arxiv.org/abs/2612.14646) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+- [[2026-12-09_radar_FireNav_A_Physics-Grounded_Ben|FireNav: A Physics-Grounded Benchmark for Cooperative Multi-Agent Navigation in Dynamic Indoor Fire Environments]] · [link](https://arxiv.org/abs/2612.12106) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+- [[2026-12-09_radar_Efficient_Online_Anomaly_Recov|Efficient Online Anomaly Recovery from Memory for Robotic Systems]] · [link](https://arxiv.org/abs/2612.12156) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+- [[2026-12-10_radar_Adaptive_Sensing_for_Cooperati|Adaptive Sensing for Cooperative Multi-Agent Reinforcement Learning]] · [link](https://arxiv.org/abs/2612.14359) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+- [[2026-12-10_radar_Adaptive_Policy_Orchestration_|Adaptive Policy Orchestration Across Temporal Boundaries in BVR Air-Combat Simulation]] · [link](https://arxiv.org/abs/2612.14393) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+- [[2026-12-09_radar_Distributional_value_gradients|Distributional value gradients for stochastic environments]] · [link](https://arxiv.org/abs/2601.20071) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+- [[2026-12-09_radar_Bridging_Optimism_and_Pessimis|Bridging Optimism and Pessimism via Optimization: A Unified Framework for Online and Offline RL]] · [link](https://arxiv.org/abs/2305.18258) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+- [[2026-12-09_radar_Augmented_Lagrangian_Method_fo|Augmented Lagrangian Method for Last-Iterate Convergence for Constrained MDPs]] · [link](https://arxiv.org/abs/2605.11694) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+- [[2026-12-09_radar_A_Survey_of_Expectation-Maximi|A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning]] · [link](https://arxiv.org/abs/2612.11873) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_How_would_you_like_intelligenc|How would you like intelligence in your robots? Interdisciplinary perspectives on intelligent machines - Proceedings]] · [link](https://arxiv.org/abs/2612.02469) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_From_World_Dynamics_to_Task_Pr|From World Dynamics to Task Progress: Task-State World Models for Embodied Decision-Making]] · [link](https://arxiv.org/abs/2612.03548) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_DuAG_Dual-Path_Hopfield_Attent|DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies]] · [link](https://arxiv.org/abs/2612.03855) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
@@ -41,11 +59,6 @@ source_count: 5
 - [[2026-12-04_radar_CALICO_Why_Planning_Agents_Bec|CALICO: Why Planning Agents Become Overconfident When Composing Heterogeneous World Models]] · [link](https://arxiv.org/abs/2612.03945) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
-- [[Radar — Mô hình thế giới trong dự đoán động lực học robot]]
-- [[Radar — Robot thao tác và lập kế hoạch vật lý dựa trên mô hình VLA]]
-- [[Radar — Khung thế giới và mô hình hành động thế giới trong robot]]
-- [[Radar — Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot]]
-- [[Radar — AI vật lý, Robot học và Mô hình Thế giới (World-Action Models) (chi tiết)]]
-- [[Radar — Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot (chi tiết)]]
-- [[Radar — Trí tuệ Nhân tạo Tương tác, Robot và Hệ thống Multi-Agent]]
-- [[Radar — 1. Hệ thống AI cho Robot & Điều khiển thực tế]]
+- [[Radar — AI vật lý, Robot học và Mô hình Thế giới (World-Action Models)]]
+- [[Radar — Khung thế giới và mô hình hành động thế giới trong robot (chi tiết)]]
+- [[Radar — AI trong Robot, Nghiên cứu Khoa học và Giáo dục]]

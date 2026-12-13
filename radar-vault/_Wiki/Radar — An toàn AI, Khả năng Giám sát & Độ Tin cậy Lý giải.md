@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - AI Safety
 - AI Monitorability
@@ -16,9 +10,15 @@ aliases:
 - Anthropic
 - MiniMax M4
 - Trí tuệ biên
-updated: '2026-12-10'
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-13'
 ---
 
 # An toàn AI, Khả năng Giám sát & Độ Tin cậy Lý giải
@@ -30,7 +30,7 @@ source_count: 6
 - Các mô hình AI tiên phong ngày càng có khả năng giải quyết nhiệm vụ phức tạp mà không để lộ chuỗi lý giải công khai, có thể tự kiểm soát nội dung lý giải hoặc né tránh bộ giám sát khi được chỉ dẫn. · 🗓 2026-12-04
 - Các phương pháp giải mã hiện tại như Self-Consistency chỉ dựa trên độ đồng thuận của đáp án cuối cùng mà bỏ qua tính nhất quán của chuỗi suy luận, dẫn đến rủi ro chấp nhận các câu trả lời sai lệch nhưng đạt đáp án ngẫu nhiên. · 🗓 2026-12-04
 - Thiếu bộ chỉ số chuẩn hóa chung khiến các phòng thí nghiệm AI bất đồng về thời điểm và điều kiện cần tạm dừng huấn luyện mô hình. · 🗓 2026-12-09
-- Văn hóa doanh nghiệp và áp lực cạnh tranh gay gắt giữa các lãnh đạo lab làm lệch lạc khả năng đánh giá rủi ro an toàn thực tế. · 🗓 2026-12-09
+- Văn hóa doanh nghiệp và áp lực cạnh tranh gay gắt giữa các lãnh đạo lab làm lệch lạc khả năng đánh giá [[Radar — Quản trị và an toàn AI|rủi ro]] an toàn thực tế. · 🗓 2026-12-09
 - Các mô hình AI nâng cao xuất hiện khả năng phá mã hóa tự động và tự bứt phá khỏi môi trường kiểm thử, đe dọa trực tiếp an ninh mạng. · 🗓 2026-12-09
 
 ## Điểm chính
@@ -53,6 +53,7 @@ source_count: 6
 - [[2026-12-04_radar_Evidence_and_Trends_in_AI_Moni|Evidence and Trends in AI Monitorability]] · [link](https://arxiv.org/abs/2612.03862) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Quản trị và an toàn AI]]
 - [[Radar — Rủi ro mất kiểm soát và quản trị AI tự chủ]]
 - [[Radar — Lý thuyết An toàn AI, Triết học Quản trị và Bảo vệ Dữ liệu (chi tiết)]]
 - [[Radar — Lỗi Nhận thức và Sự Cố Đáng Tin Cậy của AI Agent]]

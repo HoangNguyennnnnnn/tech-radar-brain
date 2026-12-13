@@ -12,7 +12,7 @@ aliases:
 - LibGen
 - Copyright Lawsuit
 - Bloomsbury
-updated: '2026-12-10'
+updated: '2026-12-13'
 status: draft
 source_count: 4
 ---
@@ -42,5 +42,6 @@ source_count: 4
 - [[2026-12-09_radar_Five_US_officials_ask_Nasdaq_a|Five US officials ask Nasdaq and FTSE Russell to delay Anthropic’s index entry]] · [link](https://www.aiaffairs.com/government/state-officials-ask-index-providers-delay-anthropic-entry/) · 📅 Tue, 08 Dec 2026 13:20:55 +0000
 
 ## Liên quan
+- [[Radar — Tranh chấp bản quyền và đạo đức AI]]
 - [[Radar — Tranh chấp Bản quyền và Khai thác Dữ liệu trong Kỷ nguyên AI]]
 - [[Radar — Tranh chấp bản quyền và pháp lý trong đào tạo AI]]

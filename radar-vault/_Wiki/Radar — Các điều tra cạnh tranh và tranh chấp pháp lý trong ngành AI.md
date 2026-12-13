@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - WhatsApp
 - Getty Images
 - Stability AI
 - Sakana AI
 - Cạnh tranh AI
-updated: '2026-12-12'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-12'
 ---
 
 # Các điều tra cạnh tranh và tranh chấp pháp lý trong ngành AI
@@ -29,7 +29,7 @@ source_count: 1
 
 - Cơ quan Quản lý Cạnh tranh và Thị trường Vương quốc Anh (CMA) điều tra Meta vì hạn chế các đại lý AI đối thủ trên WhatsApp.
 - CMA xem xét áp đặt các biện pháp tạm thời để bảo vệ quyền truy cập của các đối thủ cạnh tranh.
-- Tòa Phúc thẩm bác đơn kiện của Getty Images cáo buộc Stability AI vi phạm bản quyền liên quan đến mô hình Stable Diffusion.
+- Tòa Phúc thẩm bác đơn kiện của Getty Images cáo buộc Stability AI vi phạm [[Radar — Tranh chấp bản quyền và đạo đức AI|bản quyền]] liên quan đến mô hình Stable Diffusion.
 - Sakana AI phát hành mã nguồn mở cho AutoSim — hệ thống dùng agent lập trình để viết chương trình mô phỏng từ quan sát.
 
 ## Chi tiết

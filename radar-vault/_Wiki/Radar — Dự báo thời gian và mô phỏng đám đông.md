@@ -26,7 +26,7 @@ updated: '2026-12-10'
 - DoorDash triển khai hệ thống dự báo ETA thế hệ mới dựa trên mô hình FiLM và kiến trúc đa nhiệm.
 - Giảm 34,6% sai số tuyệt đối trung bình (MAE) và tăng 19,9% độ chính xác đúng giờ so với mô hình cây quyết định cũ.
 - Khung ForCrowd áp dụng dự báo quỹ đạo để tính toán lực tương tác dự đoán trong mô phỏng đám đông đông đúc.
-- ForCrowd sử dụng chỉ số thời gian va chạm đầu tiên (TTC) để chuyển đổi thành [[Radar — Hạ tầng, Phần cứng và Năng lượng|năng lượng]] rủi ro và lực né tránh.
+- ForCrowd sử dụng chỉ số thời gian va chạm đầu tiên (TTC) để chuyển đổi thành [[Radar — Hạ tầng, Phần cứng và Năng lượng|năng lượng]] [[Radar — Quản trị và an toàn AI|rủi ro]] và lực né tránh.
 
 ## Chi tiết
 

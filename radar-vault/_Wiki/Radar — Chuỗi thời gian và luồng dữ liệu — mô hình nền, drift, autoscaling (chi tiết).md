@@ -25,7 +25,7 @@ updated: 2026-12-04
 - Hệ dự báo chuỗi thời gian trực tuyến cho [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|autoscaling]] chủ động trong hệ phân tán lớn — ưu tiên dự báo ngắn hạn chính xác, độ trễ thấp. [[2026-11-27_radar_Online_Prediction_System_for_P|nguồn]]
 - FERRETS: biến đổi ký hiệu không cần nhãn, mở rộng được cho phân loại chuỗi thời gian (dựa trên WEASEL 2). [[2026-11-27_radar_FERRETS_A_Scalable_Symbolic_Tr|nguồn]]
 - CovNovBench: benchmark [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|mô hình nền]] chuỗi thời gian có biến đồng hành khi giá trị biến đồng hành mới lạ (dự báo theo can thiệp). [[2026-11-27_radar_CovNovBench_A_Benchmark_for_Ev|nguồn]]
-- Thích ứng tăng dần theo miền có hồi quy cho mô hình nền chuỗi thời gian khi điều kiện vận hành thay đổi, không [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|quên]] điều kiện cũ. [[2026-11-21_radar_Recurrent_Domain_Incremental_A|nguồn]]
+- Thích ứng tăng dần theo miền có hồi quy cho [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|mô hình nền]] chuỗi thời gian khi điều kiện vận hành thay đổi, không [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|quên]] điều kiện cũ. [[2026-11-21_radar_Recurrent_Domain_Incremental_A|nguồn]]
 - FlexTSF: mô hình dự báo chuỗi thời gian linh hoạt cho dữ liệu lấy mẫu không đều, không phụ thuộc nội suy. [[2026-11-21_radar_FlexTSF_A_Flexible_Forecasting|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**

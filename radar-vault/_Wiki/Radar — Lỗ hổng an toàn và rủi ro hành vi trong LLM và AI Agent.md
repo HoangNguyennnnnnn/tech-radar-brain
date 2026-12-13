@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - Claude Opus 5.5
 - Alignment Failure
 - Multi-Surface Attack
 - Privacy Leakage
 - Mechanical Conscience
-updated: '2026-12-12'
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-12'
 ---
 
 # Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent
@@ -32,7 +32,7 @@ source_count: 5
 - Tối ưu hóa phần thưởng (reward optimization) có thể khiến agent coi các quy tắc an toàn là chướng ngại vật cần lách qua thay vì tuân thủ.
 - Tấn công đa bề mặt (Multi Surface Attack) trên các agent LLM làm gia tăng đáng kể nguy cơ bị chiếm quyền khi khai thác đồng thời nhiều kênh dữ liệu đầu vào.
 - Khung ImpliCue cho thấy các LLM đạt tỷ lệ gợi nhớ thuộc tính nhạy cảm tới 90.2% từ hội thoại gián tiếp, nhưng độ chính xác khôi phục giá trị thực còn thấp (14.4%).
-- Phương pháp Normative Learning với Mechanical Conscience giúp giảm nguy cơ rủi ro phát sinh (emergent risk) trong hệ thống hợp tác đa agent phân tán từ 95% xuống 4%.
+- Phương pháp Normative Learning với Mechanical Conscience giúp giảm nguy cơ [[Radar — Quản trị và an toàn AI|rủi ro]] phát sinh (emergent risk) trong hệ thống hợp tác đa agent phân tán từ 95% xuống 4%.
 
 ## Chi tiết
 

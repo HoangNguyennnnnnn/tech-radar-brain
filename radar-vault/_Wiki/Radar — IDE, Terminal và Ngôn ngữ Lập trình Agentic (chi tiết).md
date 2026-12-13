@@ -21,7 +21,7 @@ Các môi trường [[Radar — Phát triển Phần mềm, Hệ điều hành v
 - **Bend 2** (Bài 38): Ngôn ngữ lập trình tốc độ cao biên dịch ra C (CPU) và CUDA (GPU). Ngôn ngữ sử dụng tính chất thuần túy, kiểu dữ liệu mạnh và tính tuyến tính để kiểm tra tính đúng đắn của chương trình bằng các phép chứng minh toán học (proofs) trong chưa đầy 1 giây, ngăn chặn các lỗi lập trình do AI tạo ra.
 - **Kimi Code CLI** (Bài 29): Agent lập trình dòng lệnh từ Moonshot AI phân phối dạng single-binary. Có khả năng đọc/sửa code, thực thi lệnh shell, tìm kiếm tệp và duyệt web, tích hợp sẵn mô hình Kimi.
 - **[[Radar — IDE, Terminal và Ngôn ngữ Lập trình Agentic|Claude Code Game Studios]]** (Bài 6): Khung cấu trúc biến 1 phiên Claude Code thành studio game với 49 Agent phân cấp (Giám đốc, Trưởng bộ phận, Chuyên gia) và 74 kỹ năng quy trình.
-- **NyaTerm** (Bài 9): Trình duyệt terminal từ xa viết bằng GPUI, tích hợp AI Assistant với chế độ Ask (giải thích lỗi, gợi ý lệnh) và Agent mode (vòng lặp quan sát-ra quyết định-thực thi với phân cấp kiểm soát rủi ro).
+- **NyaTerm** (Bài 9): Trình duyệt terminal từ xa viết bằng GPUI, tích hợp AI Assistant với chế độ Ask (giải thích lỗi, gợi ý lệnh) và Agent mode (vòng lặp quan sát-ra quyết định-thực thi với phân cấp kiểm soát [[Radar — Quản trị và an toàn AI|rủi ro]]).
 
 ---
 

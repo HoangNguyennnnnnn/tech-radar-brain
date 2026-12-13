@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Hạ tầng Triển khai
 - Giám sát Sức khỏe GPU trên Đám mây
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: 2026-12-09
+updated: '2026-12-13'
 ---
 
 # Hạ tầng Triển khai và Giám sát Sức khỏe GPU trên Đám mây
@@ -31,3 +31,6 @@ updated: 2026-12-09
 ## Nguồn (2)
 - [[2026-12-09_radar_AWS_adds_training_and_deployme|AWS adds training and deployment forms to SageMaker HyperPod Studio]] · [link](https://digestai.news/story/aws-adds-training-and-deployment-forms-to-sagemaker-hyperpod-studio?utm_source=rss) · 📅 Mon, 07 Dec 2026 21:20:42 GMT
 - [[2026-12-09_radar_Evaluating_GPU_Node_Health_in_|Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation]] · [link](https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/) · 📅 2026-12-08T18:23:10Z
+
+## Liên quan
+- [[Radar — Quản trị dữ liệu và Tối ưu hóa hạ tầng AI]]

@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - OpenAI Environmental Impact
 - ChatGPT Power Consumption
 - Water Usage
 - Carbon Emissions
-updated: '2026-12-10'
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-10'
 ---
 
 # Mức độ tiêu thụ năng lượng và tài nguyên của mô hình AI
@@ -24,7 +24,7 @@ source_count: 2
 - Truy vấn ChatGPT/Codex trung vị (median) tiêu thụ 0,33 Watt-giờ điện và 0,002 ml nước làm mát tại chỗ.
 - Mức tiêu thụ trung bình (average) tăng lên 2,9 Watt-giờ điện và 0,97 ml nước do một số ít nhiệm vụ phức tạp kéo dài.
 - Mức tiêu thụ điện trung bình trên mỗi truy vấn giảm hơn 25% từ tháng 3 đến tháng 7/2026 nhờ cải tiến phần mềm.
-- Khảo sát dựa trên 0,1% mẫu truy vấn ngẫu nhiên trong tháng 7/2026 tại các trung tâm dữ liệu cung cấp 1/4 năng lực của OpenAI.
+- Khảo sát dựa trên 0,1% mẫu truy vấn ngẫu nhiên trong tháng 7/2026 tại các [[Radar — Hạ tầng dữ liệu và phần cứng AI|trung tâm dữ liệu]] cung cấp 1/4 năng lực của OpenAI.
 
 ## Chi tiết
 

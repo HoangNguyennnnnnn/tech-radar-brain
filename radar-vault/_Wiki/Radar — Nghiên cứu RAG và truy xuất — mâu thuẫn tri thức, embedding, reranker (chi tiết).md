@@ -39,7 +39,7 @@ updated: '2026-12-12'
 - So sánh các pipeline RAG điền bảng từ web, nơi giá trị rải trên nhiều trang khác định dạng, độ mới và độ tin cậy, và gắn nguồn cho từng ô [[2026-12-03_radar_Web-to-Table_A_Comparison_of_R|nguồn]]
 - Hỏi đáp trên đồ thị tri thức với mô hình 8B–27B tự host (vì yêu cầu riêng tư): chọn đường đi để vừa ngữ cảnh giới hạn [[2026-12-03_radar_Coupled_Activation_Flow_and_Su|nguồn]]
 - RLEF: huấn luyện bộ sinh nội dung LLM trong hệ gợi ý công nghiệp bằng phản hồi từ kết quả truy xuất và chuyển đổi, thay vì chỉ mục tiêu ngôn ngữ [[2026-12-03_radar_RLEF_Reinforcement_Learning_fr|nguồn]]
-- LEAN: nén ngữ cảnh RAG bằng trích bằng chứng gọn, cân bằng giữ bằng chứng, mức nén và độ trễ [[2026-12-03_radar_LEAN_Lightweight_Evidence_Extr|nguồn]]
+- LEAN: [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|nén ngữ cảnh]] RAG bằng trích bằng chứng gọn, cân bằng giữ bằng chứng, mức nén và độ trễ [[2026-12-03_radar_LEAN_Lightweight_Evidence_Extr|nguồn]]
 - APE: nhúng mệnh đề nguyên tử với số vector thay đổi theo độ phức tạp câu, thay vì nén cả câu vào một vector cố định [[2026-12-03_radar_Variable-size_Discovery_and_Re|nguồn]]
 
 ## Nguồn (19)

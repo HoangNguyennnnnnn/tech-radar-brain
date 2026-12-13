@@ -16,7 +16,7 @@ updated: '2026-07-07'
 
 ## Tổng hợp đầy đủ
 
-Các [[Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI|kỹ thuật tối ưu hóa]] toán học, kiến trúc huấn luyện mới và các phương pháp tối ưu hệ thống đang giúp các mô hình lớn hoạt động hiệu quả, chính xác và tiết kiệm tài nguyên hơn:
+Các [[Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI|kỹ thuật tối ưu hóa]] [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI|toán học]], kiến trúc huấn luyện mới và các phương pháp tối ưu hệ thống đang giúp các mô hình lớn hoạt động hiệu quả, chính xác và tiết kiệm tài nguyên hơn:
 
 - **Nghiên cứu staleness trong AsyncOPD (arXiv:2606.24143v1):** Chưng cất chính sách trực tuyến không đồng bộ giúp giảm nghẽn hệ thống nhưng tạo ra dữ liệu cũ (stale-policy data). Nghiên cứu chỉ ra rằng hướng mất mát KL ảnh hưởng lớn đến vấn đề này: forward KL có trọng số giáo viên chống chịu tốt với dữ liệu cũ, trong khi reverse KL có trọng số học sinh rất dễ bị tổn thương. Việc tính toán lại tín hiệu reverse-KL theo học sinh hiện tại tại thời điểm học là giải pháp hiệu quả nhất.
 

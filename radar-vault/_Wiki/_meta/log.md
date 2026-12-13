@@ -6766,3 +6766,41 @@ orphan=0 broken=0 stale=0
 → nối Radar — Framework & Công cụ phát triển ứng dụng (Generative UI & Web) (chi tiết), Radar — Framework & Công cụ phát triển ứng dụng (Generative UI & Web), Radar — Tiến bộ Kỹ thuật, Tối ưu hóa và Mã nguồn mở trong AI
 
 ## [2026-12-12] repair | 9 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-12-13] radar | 18 note
+→ mode=llm · 3 cập nhật · 5 archived · hàng đợi: 184 tin (127 vào chủ đề, 57 bỏ sót) · còn chờ 0
+
+## [2026-12-13] evolve | Radar — Quản trị dữ liệu và Tối ưu hóa hạ tầng AI
+→ nối Radar — Hạ tầng Triển khai và Giám sát Sức khỏe GPU trên Đám mây (chi tiết), Radar — Hạ tầng Triển khai và Giám sát Sức khỏe GPU trên Đám mây
+
+## [2026-12-13] evolve | Radar — Robot, AI Thể hóa & Bộ nhớ Mô hình Thế giới
+→ nối Radar — AI trong Robot, Nghiên cứu Khoa học và Giáo dục, Radar — Khung thế giới và mô hình hành động thế giới trong robot (chi tiết), Radar — AI vật lý, Robot học và Mô hình Thế giới (World-Action Models)
+
+## [2026-12-13] evolve | Radar — Công nghiệp Robot và Tự động hóa
+→ nối Radar — Ứng dụng AI trong Công nghiệp và Robot
+
+## [2026-12-13] evolve | Radar — AI trong Marketing và Tìm kiếm
+→ nối Radar — Cập nhật sản phẩm AI tiêu dùng & Sáng tạo nội dung (chi tiết), Radar — Mô Hình AI Doanh Nghiệp và Nghiên Cứu Robot Học Từ Google Và NVIDIA, Radar — Phân tích SEO và quảng cáo dựa trên AI
+
+## [2026-12-13] evolve | Radar — Nghiên cứu và Phát triển Mô hình AI
+→ nối Radar — Nghiên cứu Lý thuyết Mô hình AI và Khoa học Hành vi
+
+## [2026-12-13] evolve | Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI
+→ nối Radar — AI Tự chủ Khám phá Tri thức Khoa học ngoài Yêu cầu
+
+## [2026-12-13] evolve | Radar — Quản trị và an toàn AI
+→ nối Radar — Rủi ro mất kiểm soát và quản trị AI tự chủ, Radar — An toàn AI, Khả năng Giám sát & Độ Tin cậy Lý giải, Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người
+
+## [2026-12-13] evolve | Radar — Hạ tầng dữ liệu và phần cứng AI
+→ nối Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính, Radar — Hạ tầng AI quy mô lớn — hiệu năng, chi phí, nhiệt và sự cố phần cứng, Radar — Tình hình tài chính và nguy cơ gián đoạn hạ tầng trung tâm dữ liệu AI
+
+## [2026-12-13] evolve | Radar — Hệ sinh thái công cụ và ứng dụng AI
+→ nối Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất, Radar — Ứng dụng AI trong dịch vụ tiêu dùng và trải nghiệm người dùng (chi tiết), Radar — Tích hợp Trợ lý AI vào Quy trình Doanh nghiệp và Tài chính
+
+## [2026-12-13] evolve | Radar — Tranh chấp bản quyền và đạo đức AI
+→ nối Radar — Thỏa thuận Bản quyền và Tranh cãi Pháp lý Tài chính của Anthropic (chi tiết), Radar — Thỏa thuận Bản quyền và Tranh cãi Pháp lý Tài chính của Anthropic, Radar — Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic
+
+## [2026-12-13] evolve | Radar — Gói dịch vụ cao cấp Claude Ultra của Anthropic
+→ nối Radar — Claude Code tự động tiêu tốn token của người dùng
+
+## [2026-12-13] repair | 3 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

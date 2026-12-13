@@ -16,7 +16,7 @@ updated: 2026-12-12
 
 ## Tổng hợp đầy đủ
 
-Adobe tiếp tục mở rộng sự có mặt của các công cụ sáng tạo trên các nền tảng AI phổ biến. Với [[Radar — Adobe tích hợp công cụ chỉnh sửa vào Copilot và Claude|Microsoft Copilot]] (thông qua Copilot Cowork), trình kết nối của Adobe có thể truy cập tóm tắt yêu cầu lưu trữ tại OneDrive để chuẩn bị hình ảnh cho chiến dịch tiếp thị, hoặc phân tích luồng thảo luận trên Outlook để hỗ trợ xem xét tài liệu PDF. Đối với nền tảng Claude của Anthropic, Adobe cho phép mở rộng giao diện chỉnh sửa ảnh trực tiếp, giúp người dùng vừa trò chuyện với AI vừa tinh chỉnh chi tiết bức ảnh trên cùng một màn hình.
+Adobe tiếp tục mở rộng sự có mặt của các [[Radar — Phân Tích Động Cơ Phản Đối AI Trong Lịch Sử Phát Triển Công Cụ|công cụ sáng tạo]] trên các nền tảng AI phổ biến. Với [[Radar — Adobe tích hợp công cụ chỉnh sửa vào Copilot và Claude|Microsoft Copilot]] (thông qua [[Radar — Adobe tích hợp công cụ chỉnh sửa vào Copilot và Claude|Copilot Cowork]]), trình kết nối của Adobe có thể truy cập tóm tắt yêu cầu lưu trữ tại OneDrive để chuẩn bị hình ảnh cho chiến dịch tiếp thị, hoặc phân tích luồng thảo luận trên Outlook để hỗ trợ xem xét tài liệu PDF. Đối với nền tảng Claude của Anthropic, Adobe cho phép mở rộng giao diện chỉnh sửa ảnh trực tiếp, giúp người dùng vừa trò chuyện với AI vừa tinh chỉnh chi tiết bức ảnh trên cùng một màn hình.
 
 ---
 

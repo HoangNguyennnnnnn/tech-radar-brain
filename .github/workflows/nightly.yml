@@ -9,7 +9,12 @@ name: nightly
 
 on:
   schedule:
-    - cron: "0 21 * * *"     # 21:00 UTC = 06:00 Asia/Tokyo — tin thô lên GitHub ~06:15, đọc sáng
+    # GitHub hay khởi động lịch TRỄ (đã thấy trễ ~12h: lịch 21:00 UTC nhưng 09:02 UTC mới chạy) và
+    # đôi khi BỎ hẳn một ngày (không có lần chạy 11/12). Nên đặt 3 mốc lệch phút (tránh phút :00 đông
+    # nhất); lần nào tới trước thì chạy, các lần sau thấy hôm nay đã có "tin thô" thì tự bỏ qua.
+    - cron: "17 18 * * *"    # 03:17 giờ Nhật
+    - cron: "43 20 * * *"    # 05:43 giờ Nhật
+    - cron: "11 23 * * *"    # 08:11 giờ Nhật (dự phòng)
   workflow_dispatch: {}        # cho phép chạy tay
 
 permissions:
@@ -28,19 +33,40 @@ jobs:
       TZ: Asia/Tokyo           # tên file tin + ngày commit theo giờ Nhật (trước đây theo UTC → lệch 1 ngày)
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50      # đủ lịch sử để cổng bên dưới thấy commit "tin thô" của hôm nay
+
+      # Cổng: lần chạy theo lịch mà hôm nay (giờ Nhật) đã có commit "tin thô" → bỏ qua mọi bước,
+      # không tốn quota Gemini 2 lần. Chạy tay (workflow_dispatch) thì luôn chạy.
+      - name: Hôm nay đã chạy chưa?
+        id: gate
+        run: |
+          today=$(date +%F)
+          if [ "${{ github.event_name }}" != "schedule" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"; echo "chạy tay → chạy"
+          elif git log --since="$today 00:00" --format=%s | grep -q "tin thô $today"; then
+            echo "run=false" >> "$GITHUB_OUTPUT"; echo "đã có tin thô $today → bỏ qua"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"; echo "chưa có tin thô $today → chạy"
+          fi
 
       - name: Setup uv
+        if: steps.gate.outputs.run == 'true'
         uses: astral-sh/setup-uv@v5
 
       - name: Cache embedding model (.fastembed_cache — nơi embeddings.py GHIM, gồm EmbeddingGemma ~200MB)
+        if: steps.gate.outputs.run == 'true'
         uses: actions/cache@v4
         with:
           path: .fastembed_cache
           key: embed-gemma-v1
 
-      - run: uv sync --extra ai
+      - name: Cài phụ thuộc
+        if: steps.gate.outputs.run == 'true'
+        run: uv sync --extra ai
 
       - name: Radar-vault — crawl tin (RSS, lọc 7 ngày)
+        if: steps.gate.outputs.run == 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           # Model xịn nhất trước, hết quota/lỗi thì tụt dần (3.5-flash → 3.1-flash-lite 500/ngày →…)
@@ -53,6 +79,7 @@ jobs:
       # Đẩy TIN THÔ lên ngay (vài phút sau khi bắt đầu) — trước đây phải chờ cả bước AI gom note
       # (nhiều giờ) xong mới push một lần ở cuối, nên sáng ra chưa có tin của ngày.
       - name: Push tin thô ngay sau crawl
+        if: steps.gate.outputs.run == 'true'
         run: |
           git config user.name  "radar-bot"
           git config user.email "radar@local"
@@ -62,6 +89,7 @@ jobs:
           git push || echo "không push được (bỏ qua)"
 
       - name: Radar-vault — AI gom note (tóm tắt + chi tiết), có giới hạn thời gian
+        if: steps.gate.outputs.run == 'true'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SB_LLM_MODEL: gemini/gemini-3.5-flash
@@ -90,6 +118,7 @@ jobs:
           uv run sb radar health --out docs/radar-health.md || true
 
       - name: Vault cá nhân — bảo trì 0-LLM (validate + dreaming + lint + Error Book + index)
+        if: steps.gate.outputs.run == 'true'
         env:
           SB_VAULT_PATH: vault
         run: |
@@ -106,6 +135,7 @@ jobs:
           uv run sb wiki index
 
       - name: Persona TỰ CẬP NHẬT (Chủ nhật hằng tuần, chỉ khi còn draft)
+        if: steps.gate.outputs.run == 'true'
         env:
           SB_VAULT_PATH: vault
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -117,7 +147,7 @@ jobs:
           if [ "$(date +%u)" = "7" ]; then uv run sb wiki persona --if-draft || true; fi
 
       - name: Commit thay đổi cả 2 vault
-        if: always()             # kể cả khi bước trước lỗi/hết giờ — không mất phần đã làm
+        if: always() && steps.gate.outputs.run == 'true'   # kể cả khi bước trước lỗi/hết giờ
         run: |
           git config user.name  "radar-bot"
           git config user.email "radar@local"

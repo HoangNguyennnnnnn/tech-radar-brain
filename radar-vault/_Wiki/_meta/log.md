@@ -6804,3 +6804,118 @@ orphan=0 broken=0 stale=0
 → nối Radar — Claude Code tự động tiêu tốn token của người dùng
 
 ## [2026-12-13] repair | 3 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+## [2026-12-04] query | warm up cache
+
+## [2026-12-07] query | warm up cache
+
+## [2026-12-07] query | warm up cache
+
+## [2026-12-07] query | warm up cache
+
+## [2026-12-07] query | chuyển mạng nơ-ron thành công thức toán học / symbolic regression / KAN / distil
+
+## [2026-12-07] query | MoE expert specialization, tắt/bật expert, pruning expert theo tác vụ, steering 
+
+## [2026-12-07] query | LLM chạy trên CPU không cần GPU: mô hình nhỏ, 1-bit / 1.58-bit ternary, BitNet, 
+
+## [2026-12-07] query | tin tức IT, AI mới nhất tuần này (tháng 12/2026)
+
+## [2026-12-07] save | TiRex-2 (mô hình nền chuỗi thời gian xLSTM)
+→ [[TiRex-2 (mô hình nền chuỗi thời gian xLSTM)]] (created)
+
+## [2026-12-07] save | MinerU2.5-Pro (phân tích tài liệu hướng dữ liệu)
+→ [[MinerU2.5-Pro (phân tích tài liệu hướng dữ liệu)]] (created)
+
+## [2026-12-07] save | Aurora 1.5 (mô hình nền hệ Trái Đất của Microsoft)
+→ [[Aurora 1.5 (mô hình nền hệ Trái Đất của Microsoft)]] (created)
+
+## [2026-12-08] query | warm up cache
+
+## [2026-12-08] query | warm up cache
+
+## [2026-12-08] query | warm up cache
+
+## [2026-12-08] query | warm up cache
+
+## [2026-12-08] query | warm up cache
+
+## [2026-12-09] query | warm up cache
+
+## [2026-12-09] query | warm up cache
+
+## [2026-12-09] query | warm up cache
+
+## [2026-12-09] query | AI agent harness engineering: agent loop, tools, context management, long-runnin
+
+## [2026-12-09] query | browser agent, web agent, computer use, DOM accessibility tree, screenshot GUI a
+
+## [2026-12-09] query | context engineering, KV cache, prefix caching, agent memory, compaction, context
+
+## [2026-12-09] query | prompt injection defense for AI agents, agent security, sandbox, permissions, hu
+
+## [2026-12-10] query | warm up cache
+
+## [2026-12-10] query | warm up cache
+
+## [2026-12-11] query | warm up cache
+
+## [2026-12-11] query | warm up cache
+
+## [2026-12-11] query | warm up cache
+
+## [2026-12-11] query | warm up cache
+
+## [2026-12-11] query | warm up cache
+
+## [2026-12-11] query | warm up cache
+
+## [2026-12-11] query | warm up cache
+
+## [2026-12-14] query | warm up cache
+
+## [2026-12-14] query | warm up cache
+
+## [2026-12-14] query | warm up cache
+
+## [2026-12-14] query | occupancy model, active learning, BALD, Bayesian experimental design, prediction
+
+## [2026-12-14] save | ACORN (Active Continuous-Score Occupancy Modeling)
+→ [[ACORN (Active Continuous-Score Occupancy Modeling)]] (created)
+
+## [2026-12-14] save | Mô hình chiếm cứ loài (Occupancy modeling)
+→ [[Mô hình chiếm cứ loài (Occupancy modeling)]] (created)
+
+## [2026-12-14] save | Target EIG (Expected Information Gain hướng mục tiêu)
+→ [[Target EIG (Expected Information Gain hướng mục tiêu)]] (created)
+
+## [2026-12-14] save | Suy luận khoa học có ML trợ giúp (ML-assisted inference)
+→ [[Suy luận khoa học có ML trợ giúp (ML-assisted inference)]] (created)
+
+## [2026-12-14] save | MoveBench (benchmark dự báo di chuyển động vật hoang dã)
+→ [[MoveBench (benchmark dự báo di chuyển động vật hoang dã)]] (created)
+
+## [2026-12-14] save | Step-selection function (SSF, iSSF)
+→ [[Step-selection function (SSF, iSSF)]] (created)
+
+## [2026-12-14] save | Energy score (thước đo dự báo xác suất)
+→ [[Energy score (thước đo dự báo xác suất)]] (created)
+
+## [2026-12-14] save | REUNION (phát hiện vật thể thời tiết xấu không cần dữ liệu nguồn)
+→ [[REUNION (phát hiện vật thể thời tiết xấu không cần dữ liệu nguồn)]] (created)
+
+## [2026-12-14] save | REUNION (phát hiện vật thể thời tiết xấu không cần dữ liệu nguồn)
+→ REPLACE [[REUNION (phát hiện vật thể thời tiết xấu không cần dữ liệu nguồn)]]
+
+## [2026-12-14] query | NeurIPS 2026 agent web browser prompt injection
+
+## [2026-12-14] save | PVRF (khôi phục ảnh mọi loại thời tiết xấu bằng rectified flow)
+→ [[PVRF (khôi phục ảnh mọi loại thời tiết xấu bằng rectified flow)]] (created)
+
+## [2026-12-14] save | Mechanism-Aware Ensemble Conditioning (mô phỏng sự kiện cực đoan khi ít dữ liệu)
+→ [[Mechanism-Aware Ensemble Conditioning (mô phỏng sự kiện cực đoan khi ít dữ liệu)]] (created)
+
+## [2026-12-14] save | Mechanism-Aware Ensemble Conditioning (mô phỏng sự kiện cực đoan khi ít dữ liệu)
+→ REPLACE [[Mechanism-Aware Ensemble Conditioning (mô phỏng sự kiện cực đoan khi ít dữ liệu)]]
+
+## [2026-12-14] save | REUNION (phát hiện vật thể thời tiết xấu không cần dữ liệu nguồn)
+→ REPLACE [[REUNION (phát hiện vật thể thời tiết xấu không cần dữ liệu nguồn)]]

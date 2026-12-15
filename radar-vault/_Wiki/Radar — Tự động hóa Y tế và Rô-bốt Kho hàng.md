@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["ARLOG", "AutoStore", "J&J Monarch", "UCI Health", "Endourology"]
-updated: 2026-12-10
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- ARLOG
+- AutoStore
+- J&J Monarch
+- UCI Health
+- Endourology
+updated: '2026-12-15'
 status: draft
 source_count: 2
 ---
@@ -23,3 +32,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-12-10_radar_ARLOG_turns_AutoStore_ports_in|ARLOG turns AutoStore ports into 24/7 automated picking stations]] · [link](https://www.therobotreport.com/arlog-turns-autostore-ports-into-24-7-automated-picking-stations/) · 📅 Wed, 09 Dec 2026 23:29:14 +0000
 - [[2026-12-10_radar_A_surgeons_take_on_JJs_Monarch|A surgeon’s take on J&J’s Monarch robot for kidney stones]] · [link](https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/) · 📅 Wed, 09 Dec 2026 15:40:38 +0000
+
+## Liên quan
+- [[Radar — Các ứng dụng và thiết bị robot trong thương mại và y tế]]

@@ -11,7 +11,7 @@ aliases:
 - Informational Bias
 - Political Framing
 - Bias Amplification
-updated: '2026-12-04'
+updated: '2026-12-15'
 status: draft
 source_count: 1
 ---
@@ -38,4 +38,5 @@ source_count: 1
 - [[2026-12-04_radar_Can_RAG-Based_QA_Stay_Neutral_|Can RAG-Based QA Stay Neutral? Selective Amplification of Informational Bias over Politically Framed Sources]] · [link](https://arxiv.org/abs/2611.38590) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khung xác thực tin tức web PA-FC dựa trên thông tin nguồn và dòng dữ liệu]]
 - [[Radar — Phát hiện chiến dịch thông tin và truy vết tin sai]]

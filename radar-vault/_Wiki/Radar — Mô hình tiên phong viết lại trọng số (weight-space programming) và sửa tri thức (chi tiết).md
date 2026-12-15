@@ -7,7 +7,7 @@ tags:
 - radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: 2026-12-03
+updated: '2026-12-15'
 ---
 
 # Mô hình tiên phong viết lại trọng số (weight-space programming) và sửa tri thức — Chi tiết
@@ -20,7 +20,7 @@ updated: 2026-12-03
 
 - Thích ứng VLM few-shot sang miền mới bằng 'chỉnh sửa mô hình kiểu agent' thay cho quy trình thích ứng định sẵn. [[2026-11-28_radar_Few-Shot_Adaptation_of_Vision-|nguồn]]
 - Temporal Weight Surgery: LLM đa dụng đọc trọng số và kích hoạt để sửa lỗi gán thời điểm của mô hình video–ngôn ngữ (tìm đúng khoảnh khắc nhưng ghi sai thời gian). [[2026-11-27_radar_Temporal_Weight_Surgery_Repair|nguồn]]
-- 'Scalpel and Brush': một agent LLM tự cắt tỉa và chỉnh trọng số có mục tiêu cho mô hình ngôn ngữ nhỏ — tách phần đóng góp của agent so với chỉnh ngẫu nhiên cùng dạng. [[2026-11-27_radar_Scalpel_and_Brush_Pruning_and_|nguồn]]
+- '[[Radar — Chỉnh sửa trọng số trực tiếp (WSP) bằng AI Agent để khắc phục lỗi biểu diễn|Scalpel]] and Brush': một agent LLM tự cắt tỉa và chỉnh trọng số có mục tiêu cho mô hình ngôn ngữ nhỏ — tách phần đóng góp của agent so với chỉnh ngẫu nhiên cùng dạng. [[2026-11-27_radar_Scalpel_and_Brush_Pruning_and_|nguồn]]
 - Xét lại 'locate-then-edit' tuần tự: tính tối ưu và độ ổn định khi cập nhật tri thức liên tục cho LLM. [[2026-11-27_radar_Rethinking_Sequential_Locate-T|nguồn]]
 - [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|Fine-tune]] không cần gradient? LLM viết bộ phân loại dạng đóng đọc encoder đóng băng qua prompt kiểu cloze (weight-space programming). [[2026-11-27_radar_Fine-Tuning_Without_Gradients_|nguồn]]
 - Weight-space programming viết ra được in-context learning và sánh ngang [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]]: mô hình tiên phong đọc, viết lại trọng số mạng khác không cần gradient descent. [[2026-11-24_radar_Weight-Space_Programming_Write|nguồn]]
@@ -36,3 +36,6 @@ updated: 2026-12-03
 - [[2026-11-24_radar_Weight-Space_Programming_Write|Weight-Space Programming Writes In-Context Learning and Matches Fine-Tuning in Language Models]] · [link](https://arxiv.org/abs/2611.26841) · 📅 Mon, 23 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Language_Models_Can_Rewrite_Th|Language Models Can Rewrite Their Own Weights]] · [link](https://arxiv.org/abs/2611.21885) · 📅 Fri, 20 Nov 2026 16:29:06 +0000
 - [[2026-11-21_radar_Keel_A_Frontier_Model_Teaches_|Keel: A Frontier Model Teaches a Vision-Language Model by Rewriting Its Weights]] · [link](https://arxiv.org/abs/2611.25257) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Chỉnh sửa trọng số trực tiếp (WSP) bằng AI Agent để khắc phục lỗi biểu diễn]]

@@ -1,5 +1,4 @@
 ---
-type: note
 source_count: 11
 status: archived
 tags:
@@ -7,6 +6,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
+type: note
 updated: '2026-12-07'
 ---
 
@@ -26,7 +26,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
 *   **X tích hợp giao thức [[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &|MCP]]**: Mạng xã hội X của Elon Musk đã ra mắt máy chủ [[Radar — Các tiến bộ công nghệ, ứng dụng AI mới và hoạt động gọi vốn|Model Context Protocol]] ([[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &|MCP]]) được lưu trữ sẵn (hosted). Giao thức mở này giúp các trợ lý AI như Claude, Cursor hay Grok kết nối trực tiếp với API của X bằng quyền tài khoản của chính người dùng, giúp các nhà phát triển bỏ qua bước tự xây dựng và vận hành máy chủ MCP riêng để truy xuất dữ liệu thời gian thực từ X.
 *   **Lỗi phân cụm token lập luận trên GPT-5.5 Codex**: Phân tích dữ liệu lịch sử từ tháng 2 đến tháng 6/2026 (issue #30364) phát hiện các phản hồi của GPT-5.5 Codex rơi vào các mốc chính xác `reasoning_output_tokens = 516`, 1034 và 1552 một cách bất thường. Hiện tượng phân cụm này đi kèm với việc giảm mật độ token lập luận tổng thể, giải thích cho việc mô hình đưa ra câu trả lời sai hoặc suy giảm hiệu năng trong các tác vụ lập trình phức tạp.
 *   **Hạn chế của vòng lặp Prompt-Response**: Trên diễn đàn Hacker News, nhiều lập trình viên chia sẻ cảm giác bị ngắt quãng khi sử dụng các công cụ như Claude Code hay Codex. Việc phải dừng lại, chờ đợi, đánh giá và viết prompt liên tục khiến họ không thể duy trì trạng thái tập trung (flow state) như khi tự viết mã tay, đồng thời kỳ vọng vào các giải pháp thay thế như mô hình tab (tab model).
-*   **Chính sách thu thập dữ liệu mới của Google**: Vào tháng 6, Google đã âm thầm cập nhật cài đặt quyền riêng tư thông qua việc giới thiệu hai tính năng mới là "Lịch sử dịch vụ tìm kiếm" (Search Services History) và "Đề xuất cá nhân hóa" (Personalized Recommendations). Thay đổi này cho phép Google lưu trữ và sử dụng các phương tiện truyền thông của người dùng (bao gồm hình ảnh từ Google Lens, bản ghi âm từ Search Live hoặc tìm kiếm giọng nói, dữ liệu từ Maps, Translate, Shopping, Flights) để huấn luyện các mô hình AI của hãng, trừ khi người dùng chủ động thực hiện các bước từ chối (opt-out).
+*   **Chính sách thu thập dữ liệu mới của Google**: Vào tháng 6, Google đã âm thầm cập nhật cài đặt [[Radar — Cập nhật Siri và Rủi ro Trì hoãn Tính năng Ghi âm trên Apple|quyền riêng tư]] thông qua việc giới thiệu hai tính năng mới là "Lịch sử dịch vụ tìm kiếm" (Search Services History) và "Đề xuất cá nhân hóa" (Personalized Recommendations). Thay đổi này cho phép Google lưu trữ và sử dụng các phương tiện truyền thông của người dùng (bao gồm hình ảnh từ Google Lens, bản ghi âm từ Search Live hoặc tìm kiếm giọng nói, dữ liệu từ Maps, Translate, Shopping, Flights) để huấn luyện các mô hình AI của hãng, trừ khi người dùng chủ động thực hiện các bước từ chối (opt-out).
 *   **Tranh chấp pháp lý giữa Midjourney và Hollywood**: Trong vụ kiện vi phạm bản quyền do Disney, Universal và Warner Bros khởi xướng chống lại Midjourney, startup AI này đang nỗ lực yêu cầu tòa án buộc các hãng phim phải công bố tài liệu về cách họ sử dụng AI tạo sinh trong nội bộ (như vẽ storyboard hoặc lên ý tưởng). Midjourney lập luận rằng các hãng phim đang cố tình che giấu việc họ cũng đang thực hiện các hành vi tương tự như những gì họ đang kiện Midjourney.
 
 ## Nguồn (11)

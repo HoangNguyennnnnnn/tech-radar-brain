@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - weight-space programming
 - chỉnh sửa trọng số
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-12-04'
+updated: '2026-12-15'
 ---
 
 # Mô hình tiên phong viết lại trọng số (weight-space programming) và sửa tri thức
@@ -43,4 +43,5 @@ updated: '2026-12-04'
 - [[2026-11-21_radar_Keel_A_Frontier_Model_Teaches_|Keel: A Frontier Model Teaches a Vision-Language Model by Rewriting Its Weights]] · [link](https://arxiv.org/abs/2611.25257) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Chỉnh sửa trọng số trực tiếp (WSP) bằng AI Agent để khắc phục lỗi biểu diễn]]
 - [[Radar — Đột phá trong kỹ thuật Fine-Tuning, Merging và Chỉnh sửa Trọng số Mô hình]]

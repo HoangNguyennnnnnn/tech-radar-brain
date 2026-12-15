@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Decepticon
 - LiteBox
@@ -13,6 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-24'
 ---
 
@@ -24,7 +24,7 @@ updated: '2026-10-24'
 
 - Decepticon phát hành [[AI Agent]] tự động hóa các chiến dịch Red Team, tích hợp các công cụ chuyên dụng như BloodHound CE, Sliver C2 và Ghidra MCP.
 - LiteBox (Microsoft) giới thiệu Library OS chú trọng an toàn bảo mật, giúp giảm thiểu bề mặt tấn công của hệ điều hành host.
-- ALEAPP cập nhật công cụ trích xuất và phân tích nhật ký (logs), sự kiện và dữ liệu Protobuf phục vụ điều tra kỹ thuật số trên Android.
+- ALEAPP cập nhật công cụ trích xuất và phân tích nhật ký (logs), sự kiện và dữ liệu Protobuf phục vụ điều tra kỹ thuật số trên [[Radar — Trợ lý AI Instinct mở rộng trên Ứng dụng Nhắn tin|Android]].
 
 ## Chi tiết
 

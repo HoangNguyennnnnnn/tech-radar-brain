@@ -10,7 +10,7 @@ aliases:
 - bản quyền
 - Dario Amodei
 - PostHog
-updated: '2026-12-13'
+updated: '2026-12-15'
 status: draft
 source_count: 5
 ---
@@ -43,6 +43,7 @@ source_count: 5
 - [[2026-12-13_radar_PostHog_says_attacker_stole_32|PostHog says attacker stole 329 AI keys and 321 customer emails]] · [link](https://digestai.news/story/posthog-says-attacker-stole-329-ai-keys-and-321-customer-emails?utm_source=rss) · 📅 Fri, 11 Dec 2026 22:46:00 GMT
 
 ## Liên quan
+- [[Radar — Anthropic hoãn huấn luyện mô hình mới và nâng mức rủi ro tự động hóa R&D AI]]
 - [[Radar — Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic]]
 - [[Radar — Thỏa thuận Bản quyền và Tranh cãi Pháp lý Tài chính của Anthropic]]
 - [[Radar — Thỏa thuận Bản quyền và Tranh cãi Pháp lý Tài chính của Anthropic (chi tiết)]]

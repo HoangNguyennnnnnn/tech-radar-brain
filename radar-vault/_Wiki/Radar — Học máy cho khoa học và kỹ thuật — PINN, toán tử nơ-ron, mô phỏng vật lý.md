@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - PINN
 - toán tử nơ-ron
@@ -14,9 +8,15 @@ aliases:
 - HELIOS
 - plasma nhiệt hạch
 - toán tử symplectic
-updated: '2026-12-09'
-status: draft
 source_count: 19
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-15'
 ---
 
 # Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý
@@ -25,7 +25,7 @@ source_count: 19
 
 ## Điểm chính
 
-- Mô phỏng vật lý: trình mô phỏng lai qua 'công tắc cứng' như đường dây ngắt, ô lưới bốc cháy [[2026-11-27_radar_Flipping_the_Coins_Training_Ph|nguồn]]; học mô phỏng liên tục từ quan sát thưa [[2026-11-21_radar_Breaking_the_Discretization_Ba|nguồn]]; sóng địa chấn trong môi trường phân lớp [[2026-11-21_radar_Temporal_Extrapolation_of_Elas|nguồn]]; nghịch đảo địa vật lý Bayes thay MCMC [[2026-11-27_radar_Geophysics-informed_invertible|nguồn]].
+- Mô phỏng vật lý: trình mô phỏng lai qua 'công tắc cứng' như đường dây ngắt, ô lưới bốc cháy [[2026-11-27_radar_Flipping_the_Coins_Training_Ph|nguồn]]; học mô phỏng liên tục từ quan sát thưa [[2026-11-21_radar_Breaking_the_Discretization_Ba|nguồn]]; sóng địa chấn trong môi trường phân lớp [[2026-11-21_radar_Temporal_Extrapolation_of_Elas|nguồn]]; nghịch đảo địa vật lý Bayes thay [[Radar — Phương pháp lấy mẫu SPIFFY-MCMC cho mô hình xác suất phức tạp|MCMC]] [[2026-11-27_radar_Geophysics-informed_invertible|nguồn]].
 - PINN và giải PDE: quỹ đạo photon quanh hố đen (PINN-Slicer) [[2026-11-27_radar_PINN-Slicer_Exploiting_Rotatio|nguồn]]; bộ tối ưu học được theo trạng thái PDE [[2026-11-21_radar_PDE-State_Conditioning_for_Lea|nguồn]]; hệ đa agent tìm meta-solver tối ưu Pareto cho PDE [[2026-11-27_radar_Multi-agent_System_for_Automat|nguồn]]; học toán tử ngẫu nhiên liên kết [[2026-11-27_radar_Federated_Learning_with_Uncert|nguồn]].
 - Kỹ thuật và dữ liệu độc quyền: học liên kết mô hình khí động học ô tô khi dữ liệu CFD là tài sản riêng của từng hãng [[2026-11-21_radar_Federated_Learning_of_Car_Aero|nguồn]]; phương trình tổn hao lõi từ tường minh [[2026-11-27_radar_Discovering_Explicit_Magnetic_|nguồn]]; nhận dạng hệ phi tuyến (DS3M) [[2026-11-21_radar_DS3M_Deep_structured_state_spa|nguồn]].
 - LLM viết code khoa học: FEM-Bench mở rộng lên 17 tác vụ phần tử hữu hạn [[2026-11-21_radar_Scientific_Coding_with_Large_L|nguồn]]; kính hiển vi huỳnh quang [[2026-11-21_radar_lambdaSplit_Self-Supervised_Co|nguồn]]; truy xuất dữ liệu vũ trụ học [[2026-11-21_radar_Searching_the_Pareto_Front_Mul|nguồn]].
@@ -59,5 +59,7 @@ source_count: 19
 - [[2026-11-21_radar_Breaking_the_Discretization_Ba|Breaking the Discretization Barrier of Continuous Physics Simulation Learning]] · [link](https://arxiv.org/abs/2509.17955) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Đánh giá khả năng biểu diễn hệ thống vật lý của các kiến trúc mạng Nơ-ron]]
+- [[Radar — Giáo trình Machine Learning dựa trên Động lực học và Vật lý]]
 - [[Radar — Lý thuyết nền tảng và Động lực học trong Mô hình Học sâu]]
 - [[Radar — Nghiên cứu Lý thuyết Mô hình AI và Khoa học Hành vi]]

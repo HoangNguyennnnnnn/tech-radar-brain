@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-06-26
+updated: '2026-12-15'
 ---
 
 # Hạ tầng đám mây: Đầu tư tỷ đô tại Ấn Độ, Neoclouds và Siết chặt quản lý tại Châu — Chi tiết
@@ -28,3 +28,7 @@ updated: 2026-06-26
 - [[2026-06-26_radar_Amazon_pours_another_13B_into_|Amazon pours another $13B into India's AI and cloud infrastructure]] · [link](https://www.theregister.com/paas-and-iaas/2026/06/25/amazon-pours-another-13b-into-indias-ai-and-cloud-infrastructure/5262067) · 📅 Thu, 25 Jun 2026 15:31:00 +0200
 - [[2026-06-26_radar_European_Commission_lines_up_A|European Commission lines up Amazon and Microsoft for cloud gatekeeper status]] · [link](https://www.theregister.com/legal/2026/06/25/european-commission-lines-up-amazon-and-microsoft-for-cloud-gatekeeper-status/5262127) · 📅 Thu, 25 Jun 2026 14:25:00 +0200
 - [[2026-06-26_radar_Amazon_ups_India_bet_with_fres|Amazon ups India bet with fresh $13B AI infrastructure investment]] · [link](https://techcrunch.com/2026/06/25/amazon-ups-india-bet-with-fresh-13b-ai-infrastructure-investment/) · 📅 Thu, 25 Jun 2026 12:00:38 +0000
+
+## Liên quan
+- [[Radar — Mở rộng Hạ tầng GPU AI tại Ấn Độ của Nvidia và L&T]]
+- [[Radar — Tăng trưởng Doanh thu Cloud AI và Các Hợp đồng Hạ tầng Đỉnh cao]]

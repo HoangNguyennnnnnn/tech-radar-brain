@@ -83,9 +83,17 @@ AI agent Instinct rolls out its own app ahead of WhatsApp removal
 
 Ivan Mehta 
 
+Government immigration systems around the world exposed millions of people’s passports and travel data 
+
+Zack Whittaker 
+
 Nvidia has reduced CEO Jensen Huang’s salary to $1 
 
 Russell Brandom 
+
+Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses 
+
+Jagmeet Singh 
 
 Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work 
 
@@ -97,12 +105,4 @@ Julie Bort
 
 The Commodore Callback is the coolest and most functional flip phone 
 
-Amanda Silberling 
-
-Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’ 
-
-Sarah Perez 
-
-Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation 
-
-Jagmeet Singh
+Amanda Silberling

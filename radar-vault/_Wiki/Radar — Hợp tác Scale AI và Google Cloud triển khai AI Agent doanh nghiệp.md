@@ -5,8 +5,12 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-aliases: ["Scale AI", "Google Cloud", "Gemini Agents", "Scale Generative AI Portfolio"]
-updated: '2026-12-12'
+aliases:
+- Scale AI
+- Google Cloud
+- Gemini Agents
+- Scale Generative AI Portfolio
+updated: '2026-12-15'
 status: draft
 source_count: 1
 ---
@@ -30,6 +34,8 @@ source_count: 1
 - [[2026-12-12_radar_Scale_AI_partners_with_Google_|Scale AI partners with Google Cloud to build and evaluate enterprise Gemini agents]] · [link](https://digestai.news/story/scale-ai-partners-with-google-cloud-to-build-and-evaluate-enterprise-g?utm_source=rss) · 📅 Thu, 10 Dec 2026 13:28:03 GMT
 
 ## Liên quan
+- [[Radar — Khóa Học Đánh Giá Hệ Thống AI Do Google và Kaggle Tổ Chức]]
+- [[Radar — Hệ sinh thái Gemini Agent và Tích hợp Doanh nghiệp của Google]]
 - [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]
 - [[Radar — Mô Hình AI Doanh Nghiệp và Nghiên Cứu Robot Học Từ Google Và NVIDIA (chi tiết)]]
 - [[Radar — Đánh giá Năng lực và Kiểm thử AI Agent trong Doanh nghiệp và Y tế (chi tiết)]]

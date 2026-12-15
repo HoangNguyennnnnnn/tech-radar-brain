@@ -1,18 +1,14 @@
 ---
-source_count: 6
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-detail
 type: note
-updated: 2026-12-03
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
+updated: 2026-12-15
+status: draft
+source_count: 8
 ---
 
 # Hạ tầng AI quy mô lớn — hiệu năng, chi phí, nhiệt và sự cố phần cứng — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Hạ tầng AI quy mô lớn — hiệu năng, chi phí, nhiệt và sự cố phần cứng]] · 6 nguồn · 🗓 2026-12-03
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Hạ tầng AI quy mô lớn — hiệu năng, chi phí, nhiệt và sự cố phần cứng]] · 8 nguồn · 🗓 2026-12-15
 
 ## Tổng hợp đầy đủ
 
@@ -25,7 +21,14 @@ Tin và nghiên cứu về datacenter AI: điểm chuẩn hiệu năng, vận h�
 - [[Radar — Hạ tầng AI quy mô lớn — hiệu năng, chi phí, nhiệt và sự cố phần cứng|MLPerf]] Training v6.1: kiến trúc [[Radar — Hệ sinh thái Phần cứng & Tính toán hiệu năng cao của NVIDIA|NVIDIA Vera]] Rubin ra mắt và thắng cả 7 bài; [[Radar — Hạ tầng AI quy mô lớn — hiệu năng, chi phí, nhiệt và sự cố phần cứng|Vera Rubin NVL72]] nhanh tới 2 lần Blackwell Ultra. [[2026-11-21_radar_NVIDIA_Vera_Rubin_NVL72_Achiev|nguồn]]
 - MLPerf Endpoints v1.0 (đo suy luận agentic: coding, workflow doanh nghiệp): NVIDIA Vera Rubin NVL72 dẫn đầu. [[2026-11-21_radar_NVIDIA_Vera_Rubin_NVL72_Leads_|nguồn]]
 
-## Nguồn (6)
+**🔄 Bổ sung 2026-12-15:**
+Nvidia công bố hệ thống Vera Rubin kết hợp với phần mềm TensorRT LLM đã lập kỷ lục tốc độ trong kỳ kiểm thử MLPerf Training v6.1 ở benchmark GRPO (Học tăng cường). Bài thi mới do MLCommons thiết kế nhằm đánh giá năng lực của hệ thống trong việc tạo ra các giải pháp cho bài toán kỹ thuật phần mềm, chấm điểm và sử dụng điểm số đó để tự cải thiện. Trong cấu hình 64 GPU, hệ thống của Nebius hoàn thành bài kiểm thử trong 24,82 phút, trong khi cấu hình 56 GPU của Nvidia mất 28,47 phút. TensorRT LLM đóng vai trò then chốt khi xử lý công đoạn sinh câu trả lời (chiếm hơn nửa thời gian mỗi lượt), cung cấp các giao diện lập trình cho phép tạm dừng/tái hoạt động quá trình sinh nội dung và cập nhật trọng số mô hình ngay trong lúc vận hành.
+
+---
+
+## Nguồn (8)
+- [[2026-12-15_radar_Nvidia_software_helps_Vera_Rub|Nvidia software helps Vera Rubin set fastest MLPerf times at three GPU sizes]] · [link](https://www.aiaffairs.com/technology/nvidia-tensorrt-llm-mlperf-vera-rubin-training/) · 📅 Mon, 14 Dec 2026 19:35:57 +0000
+- [[2026-12-15_radar_NVIDIA_TensorRT_LLM_Delivers_F|NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin]] · [link](https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/) · 📅 2026-12-09T19:27:30Z
 - [[2026-11-27_radar_Stranded_Compute_in_AI_Inferen|Stranded Compute in AI Inference Workloads: Recovering Value Through Demand Aggregation]] · [link](https://arxiv.org/abs/2611.31654) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_GreenDynaMix_Thermal-Aware_Dyn|GreenDynaMix: Thermal-Aware Dynamic Mixed-Precision MoE LLM Inference Systems]] · [link](https://arxiv.org/abs/2611.31737) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_HardwareDx_A_Foundational_Grap|HardwareDx: A Foundational Graph Model System for Datacenter Machine Repairs]] · [link](https://arxiv.org/abs/2611.23398) · 📅 Fri, 20 Nov 2026 00:00:00 -0500

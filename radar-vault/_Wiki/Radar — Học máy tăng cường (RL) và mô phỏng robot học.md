@@ -17,7 +17,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-12'
+updated: '2026-12-15'
 ---
 
 # Học máy tăng cường (RL) và mô phỏng robot học
@@ -38,6 +38,7 @@ updated: '2026-12-12'
 - [[2026-09-01_radar_pollen-roboticsmicroduck_rl|pollen-robotics/microduck_rl]] · [link](https://github.com/pollen-robotics/microduck_rl)
 
 ## Liên quan
+- [[Radar — Huấn luyện robot trong môi trường mô phỏng và chuyển giao Sim-to-Real]]
 - [[Radar — Mô phỏng vật lý và chuyển giao Sim-to-Real cho robot]]
 - [[Radar — Điều khiển Robot và Mô phỏng chuyển động (chi tiết)]]
 - [[Radar — Công cụ Mô phỏng Vật lý và Phân tích Kỹ thuật Tài chính (chi tiết)]]

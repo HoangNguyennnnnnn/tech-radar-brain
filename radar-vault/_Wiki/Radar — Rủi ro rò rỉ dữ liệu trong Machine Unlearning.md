@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Machine Unlearning
 - Risk-Sensitive Unlearning
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-10'
+updated: '2026-12-15'
 ---
 
 # Rủi ro rò rỉ dữ liệu trong Machine Unlearning
@@ -41,5 +41,6 @@ updated: '2026-12-10'
 - [[2026-12-10_radar_Average_Forgetting_Hides_Indiv|Average Forgetting Hides Individual Leaks: Risk-Sensitive Constrained Unlearning for Language Models]] · [link](https://arxiv.org/abs/2612.14254) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Rủi ro rò rỉ thông tin định danh cá nhân trên các mô hình AI đa thức]]
 - [[Radar — An toàn, Bảo mật và Quản trị trong Ứng dụng Mô hình Ngôn ngữ]]
 - [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá]]

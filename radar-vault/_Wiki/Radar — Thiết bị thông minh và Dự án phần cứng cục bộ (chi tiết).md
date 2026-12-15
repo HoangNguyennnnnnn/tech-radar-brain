@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 2
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-09-24
+updated: '2026-12-15'
 ---
 
 # Thiết bị thông minh và Dự án phần cứng cục bộ — Chi tiết
@@ -24,3 +24,6 @@ updated: 2026-09-24
 ## Nguồn (2)
 - [[2026-09-19_radar_wilbowesEchoMuse|wilbowes/EchoMuse]] · [link](https://github.com/wilbowes/EchoMuse)
 - [[2026-09-19_radar_arnegiacomofugleramme|arnegiacomo/fugleramme]] · [link](https://github.com/arnegiacomo/fugleramme)
+
+## Liên quan
+- [[Radar — Dự án Phần cứng DIY và Tái sử dụng Thiết bị Cũ]]

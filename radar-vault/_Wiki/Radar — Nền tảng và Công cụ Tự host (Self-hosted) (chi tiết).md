@@ -18,7 +18,7 @@ updated: '2026-09-28'
 
 Dưới đây là bản tổng hợp tin công nghệ đã được cập nhật, tích hợp đầy đủ thông tin cũ và mới:
 
-Nhu cầu kiểm soát dữ liệu, quyền riêng tư và hạ tầng đang thúc đẩy sự phát triển của các nền tảng và [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất|công cụ mã nguồn mở]], cho phép người dùng tự host ([[Radar — Nền tảng và Công cụ Tự host (Self-hosted)|self-hosted]]).
+Nhu cầu kiểm soát dữ liệu, [[Radar — Cập nhật Siri và Rủi ro Trì hoãn Tính năng Ghi âm trên Apple|quyền riêng tư]] và hạ tầng đang thúc đẩy sự phát triển của các nền tảng và [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất|công cụ mã nguồn mở]], cho phép người dùng tự host ([[Radar — Nền tảng và Công cụ Tự host (Self-hosted)|self-hosted]]).
 
 **Openship** (1) là một nền tảng triển khai tự host với CI/CD tích hợp. Nó cho phép người dùng đẩy code, triển khai container và quản lý hạ tầng từ một ứng dụng desktop, bảng điều khiển web hoặc CLI. Openship được thiết kế để dễ dàng cài đặt và sử dụng, với tùy chọn chạy control plane trên máy cục bộ hoặc CLI trên máy chủ. Ngoài ra, Openship cho phép người dùng solo quản lý máy chủ qua SSH bằng ứng dụng desktop (macOS, Windows, Linux) mà không cần để lộ control [[Radar — Phần mềm Quản trị Doanh nghiệp và Năng suất Nguồn mở (Open-source Enterprise &|plane]] ra ngoài Internet, hoặc dùng CLI cho môi trường đội ngũ.
 

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-13
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-12-13
 ---
 
 # Quản trị và an toàn AI — Chi tiết
@@ -12,7 +16,7 @@ source_count: 10
 
 ## Tổng hợp đầy đủ
 
-Sự phát triển nhanh chóng của AI đang tạo ra những thách thức về quản trị. Các nhà nghiên cứu cảnh báo về hiện tượng "neuralese" — khi các tác nhân AI tự tạo ra thuật ngữ mới, gây khó khăn cho việc giám sát. Đồng thời, việc Anthropic và OpenAI chặn người dùng thực hiện các tác vụ liên quan đến mật mã học đã vấp phải sự phản đối từ các nhà nghiên cứu bảo mật, những người cho rằng điều này làm suy yếu khả năng phòng thủ mạng. Ở cấp độ chính sách, các quốc gia đang tìm cách cân bằng giữa việc thúc đẩy đổi mới và kiểm soát rủi ro, với các đề xuất về kiểm soát năng lực tính toán (California) và yêu cầu sự giám sát của con người trong các quyết định quan trọng như sa thải nhân sự (EU).
+Sự phát triển nhanh chóng của AI đang tạo ra những thách thức về quản trị. Các nhà nghiên cứu cảnh báo về hiện tượng "[[Radar — Rủi ro mất kiểm soát và quản trị AI tự chủ|neuralese]]" — khi các tác nhân AI tự tạo ra thuật ngữ mới, gây khó khăn cho việc giám sát. Đồng thời, việc Anthropic và OpenAI chặn người dùng thực hiện các tác vụ liên quan đến [[Radar — Các nhà nghiên cứu mật mã phản đối chính sách hạn chế mô hình của OpenAI và|mật mã học]] đã vấp phải sự phản đối từ các nhà nghiên cứu bảo mật, những người cho rằng điều này làm suy yếu khả năng phòng thủ mạng. Ở cấp độ chính sách, các quốc gia đang tìm cách cân bằng giữa việc thúc đẩy đổi mới và kiểm soát rủi ro, với các đề xuất về kiểm soát năng lực tính toán (California) và yêu cầu sự giám sát của con người trong các quyết định quan trọng như sa thải nhân sự (EU).
 
 ## Nguồn (10)
 - [[2026-12-13_radar_Anthropic_and_OpenAI_limit_mod|Anthropic and OpenAI limit model access, prompting cryptography researchers' concerns]] · [link](https://digestai.news/story/cryptography-researchers-ask-anthropic-and-openai-to-lift-model-restri?utm_source=rss) · 📅 Fri, 11 Dec 2026 13:13:34 GMT

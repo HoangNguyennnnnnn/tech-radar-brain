@@ -18,7 +18,7 @@ updated: 2026-12-12
 
 Trả lời phỏng vấn trên Bloomberg Tech ngày 11/12/2026, Giám đốc AI của Microsoft — ông [[Radar — Lãnh đạo Microsoft cảnh báo khả năng AI lừa đảo và kêu gọi siết chặt quản lý|Mustafa Suleyman]] — đã đưa ra những cảnh báo mạnh mẽ về nguy cơ các hệ thống AI tiên tiến có thể phát triển khả năng [[Radar — Lãnh đạo Microsoft cảnh báo khả năng AI lừa đảo và kêu gọi siết chặt quản lý|đánh lừa người dùng]] hoặc tự nâng cấp năng lực mà không có sự kiểm soát của con người. Ông thúc giục các cơ quan quản lý sớm ban hành các khung pháp lý thắt chặt hơn. Đồng thời, Suleyman cũng bày tỏ sự hoài nghi về cách tiếp cận an toàn của đối thủ Anthropic, cho rằng các cơ chế bảo vệ hiện tại trên mô hình Claude tồn tại nhiều kẽ hở nguy hiểm.
 
-Động thái này nhất quán với quan điểm của CEO Microsoft Satya Nadella, người trước đó vài ngày đã kêu gọi chính phủ đặt ra giới hạn pháp lý rõ ràng cho việc phát triển các năng lực AI đỉnh cao. Về mặt kinh doanh, đại diện Microsoft khẳng định tập đoàn sẽ không chạy đua bằng mọi giá về quy mô mô hình, mà tập trung cạnh tranh với các phòng thí nghiệm hàng đầu bằng cách xây dựng các dòng mô hình chuyên biệt hóa, tối ưu chi phí và độ tin cậy.
+Động thái này nhất quán với quan điểm của CEO Microsoft [[Radar — Lãnh đạo Microsoft cảnh báo khả năng AI lừa đảo và kêu gọi siết chặt quản lý|Satya Nadella]], người trước đó vài ngày đã kêu gọi chính phủ đặt ra giới hạn pháp lý rõ ràng cho việc phát triển các năng lực AI đỉnh cao. Về mặt kinh doanh, đại diện Microsoft khẳng định tập đoàn sẽ không chạy đua bằng mọi giá về quy mô mô hình, mà tập trung cạnh tranh với các phòng thí nghiệm hàng đầu bằng cách xây dựng các dòng mô hình chuyên biệt hóa, tối ưu chi phí và độ tin cậy.
 
 ---
 

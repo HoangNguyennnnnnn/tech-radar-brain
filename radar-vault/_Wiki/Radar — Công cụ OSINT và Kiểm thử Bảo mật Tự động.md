@@ -26,7 +26,7 @@ updated: 2026-09-19
 
 ## Điểm chính
 
-- Các công cụ OSINT (tình báo nguồn mở) và kiểm thử bảo mật tự động hóa bằng AI giúp phát hiện nhanh các [[Radar — Quản trị và an toàn AI|rủi ro]] thông tin và lỗ hổng hệ thống.
+- Các công cụ OSINT (tình báo nguồn mở) và kiểm thử bảo mật tự động hóa bằng AI giúp phát hiện nhanh các [[Radar — Quản trị và an toàn AI|rủi ro]] thông tin và [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point|lỗ hổng]] hệ thống.
 - `maigret` thu thập hồ sơ cá nhân chỉ bằng tên người dùng (username) từ hơn 3.000 trang web mà không cần khóa API.
 - `holehe` kiểm tra xem một email có được đăng ký tài khoản trên hơn 120 trang web hay không thông qua tính năng quên mật khẩu mà không cảnh báo mục tiêu.
 - `Shannon 2.0` là Agent kiểm thử xâm nhập (pentester) tự động cho ứng dụng web và API, kết hợp phân tích mã nguồn và thực thi khai thác thực tế.

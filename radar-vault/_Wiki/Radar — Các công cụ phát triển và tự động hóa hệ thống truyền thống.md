@@ -26,7 +26,7 @@ updated: '2026-09-16'
 - Meta phát triển `Pyrefly`, bộ kiểm tra kiểu dữ liệu (type checker) và máy chủ ngôn ngữ siêu nhanh cho Python, có khả năng kiểm tra 1.85 triệu dòng code mỗi giây.
 - `inshellisense` của Microsoft cung cấp tính năng tự động hoàn thành lệnh (autocomplete) kiểu IDE cho các shell phổ biến như bash, zsh, fish, nu.
 - Các khung phát triển web phổ biến như `NestJS` (Node.js) và `Django` (Python) tiếp tục cập nhật các tài liệu và tính năng mới.
-- `Home Assistant` duy trì vị thế nền tảng tự động hóa nhà ở nguồn mở ưu tiên kiểm soát cục bộ và quyền riêng tư.
+- `Home Assistant` duy trì vị thế nền tảng tự động hóa nhà ở nguồn mở ưu tiên kiểm soát cục bộ và [[Radar — Cập nhật Siri và Rủi ro Trì hoãn Tính năng Ghi âm trên Apple|quyền riêng tư]].
 - `UniFi MCP` cung cấp các máy chủ [[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &|MCP]] để quản lý hạ tầng mạng UniFi thông qua [[AI Agent]].
 
 ## Chi tiết

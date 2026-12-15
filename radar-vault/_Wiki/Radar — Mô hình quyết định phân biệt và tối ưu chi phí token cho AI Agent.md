@@ -12,7 +12,7 @@ aliases:
 - MedDecisionBench
 - Qwen3.5
 - Mô hình quyết định phân biệt
-updated: '2026-12-09'
+updated: '2026-12-15'
 status: draft
 source_count: 3
 ---
@@ -38,6 +38,7 @@ source_count: 3
 - [[2026-12-09_radar_Where_Decisions_End_and_Genera|Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents]] · [link](https://arxiv.org/abs/2612.11744) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khắc phục định kiến vị trí trong mô hình ra quyết định với Rev]]
 - [[Radar — Phát triển và Triển khai Mô hình Ngôn ngữ Cục bộ (Local LLM)]]
 - [[Radar — Ứng dụng Mô hình Ngôn ngữ và Đánh giá AI trong Y tế (chi tiết)]]
 - [[Radar — Xây dựng ngữ liệu tiền huấn luyện đa phương thức y sinh từ PubMed Central]]

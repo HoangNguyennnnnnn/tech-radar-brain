@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-updated: '2026-12-12'
+updated: '2026-12-15'
 status: draft
 source_count: 7
 ---
@@ -32,4 +32,5 @@ Trước sự bùng nổ này, Thượng nghị sĩ Josh Hawley đã giới thi�
 - [[2026-12-10_radar_Fitch_says_AI_infrastructure_d|Fitch says AI infrastructure debt could spread losses across markets]] · [link](https://www.aiaffairs.com/markets/fitch-ai-infrastructure-debt-contagion-risk/) · 📅 Thu, 10 Dec 2026 05:20:57 +0000
 
 ## Liên quan
+- [[Radar — Rủi ro Tập trung trong Chuỗi Cung ứng Dữ liệu AI]]
 - [[Radar — Tình hình tài chính và nguy cơ gián đoạn hạ tầng trung tâm dữ liệu AI]]

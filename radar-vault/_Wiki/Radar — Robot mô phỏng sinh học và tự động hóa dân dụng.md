@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Verne Robotics
 - Ardan
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-07'
+updated: '2026-12-15'
 ---
 
 # Robot mô phỏng sinh học và tự động hóa dân dụng
@@ -34,6 +34,7 @@ updated: '2026-12-07'
 - [[2026-12-06_radar_Video_Friday_The_Robot_Youll_W|Video Friday: The Robot You’ll Want to Hug]] · [link](https://spectrum.ieee.org/video-friday-general-purpose-robot) · 📅 Fri, 04 Dec 2026 17:00:01 +0000
 
 ## Liên quan
+- [[Radar — Các ứng dụng và thiết bị robot trong thương mại và y tế]]
 - [[Radar — Cảm biến và phương pháp nhận thức cho robot di động và humanoid]]
 - [[Radar — Ứng dụng robot nhân dạng Digit trong quốc phòng và sản xuất]]
 - [[Radar — Ứng dụng robot và AI trong y tế và cứu hộ]]

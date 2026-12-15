@@ -12,7 +12,7 @@ aliases:
 - ReadAI
 - GoDaddy
 - Apple Health
-updated: '2026-12-12'
+updated: '2026-12-15'
 status: draft
 source_count: 1
 ---
@@ -36,6 +36,7 @@ source_count: 1
 - [[2026-12-12_radar_Google_adds_over_70_connected_|Google adds over 70 connected apps to Gemini for task hand‑off]] · [link](https://digestai.news/story/google-adds-over-70-connected-apps-to-gemini-for-task-handoff?utm_source=rss) · 📅 Thu, 10 Dec 2026 17:00:00 GMT
 
 ## Liên quan
+- [[Radar — Hệ sinh thái Gemini Agent và Tích hợp Doanh nghiệp của Google]]
 - [[Radar — Cập nhật sản phẩm AI tiêu dùng & Sáng tạo nội dung]]
 - [[Radar — Tính năng tạo Skill và tham chiếu tài liệu trên Gemini Chrome (chi tiết)]]
 - [[Radar — Thiết bị phần cứng & Ứng dụng AI cho người dùng (Consumer AI Devices & Applicati (chi tiết)]]

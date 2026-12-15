@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Autonomous Vehicles", "CA-DBRMs", "ADS Safety", "UNECE Regulation", "Collision Avoidance"]
-updated: 2026-12-10
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Autonomous Vehicles
+- CA-DBRMs
+- ADS Safety
+- UNECE Regulation
+- Collision Avoidance
+updated: '2026-12-15'
 status: draft
 source_count: 1
 ---
@@ -23,3 +32,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-10_radar_Collision_Avoidance_Driving_Be|Collision Avoidance Driving Behavior Reference Models (CA-DBRMs): An emerging safety tool for ADS researchers, developers and regulators]] · [link](https://arxiv.org/abs/2612.14304) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Đề xuất Thẩm định An toàn AI Tiền Trái nghiệm tại Vương quốc Anh]]

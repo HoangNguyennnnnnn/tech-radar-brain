@@ -23,7 +23,7 @@ updated: '2026-09-03'
 
 ## Điểm chính
 
-- PromptArmor cảnh báo việc tích hợp [[AI Agent]] với các dịch vụ bên thứ ba (Gmail, Slack) qua các cổng kết nối (connectors) làm tăng mạnh [[Radar — Quản trị và an toàn AI|rủi ro]] rò rỉ dữ liệu riêng tư.
+- PromptArmor cảnh báo việc tích hợp [[AI Agent]] với các dịch vụ bên thứ ba ([[Radar — Bảo mật dữ liệu trên ứng dụng email Sunflower AI|Gmail]], Slack) qua các cổng kết nối (connectors) làm tăng mạnh [[Radar — Quản trị và an toàn AI|rủi ro]] rò rỉ dữ liệu [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|riêng tư]].
 - [[NVIDIA]] ra mắt "NVIDIA-Verified [[Radar — Tối ưu hóa và Công cụ bổ trợ cho AI Coding Agent|Agent Skills]]" nhằm cung cấp cơ chế quản trị năng lực và tăng tính minh bạch cho các [[Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)|tác nhân AI tự trị]].
 - Hệ thống Antahkarana áp dụng cơ chế "[[Radar — An toàn AI, Vượt rào và Khả năng Giải thích|Falsifiable Release Gates]]" để kiểm soát an toàn cho các vòng lặp tự cải tiến của [[Radar — Tác nhân AI và Khả năng Giải thích Mô hình|tác nhân AI]].
 - Phương pháp [[Radar — An toàn AI, Vượt rào và Khả năng Giải thích|PRISM]] sử dụng đầu dò trạng thái ẩn (hidden-state probe) để phát hiện các mối nguy hiểm vật lý (Physical Danger) vượt ra ngoài kiểm duyệt văn bản thông thường.

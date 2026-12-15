@@ -27,7 +27,7 @@ Dưới đây là bản cập nhật note tổng hợp tin công nghệ đã đ�
     * Hệ thống **Janus** giải quyết bài toán phân quyền bằng cách đưa người dùng vào vòng lặp quyết định một cách thông minh, giảm thiểu tình trạng "mệt mỏi vì cấp quyền" (permission fatigue).
     * Nghiên cứu **ATMA** giải quyết lỗi "ghost memory" (bộ nhớ ma) — nơi các sự thật cũ, mới và đang chuyển giao cùng tồn tại hỗn loạn trong bộ nhớ của tác nhân. ATMA phân tách bộ nhớ thành các nhãn trạng thái rõ ràng, giúp cải thiện độ chính xác xử lý xung đột thông tin trên benchmark LTP.
     * Nghiên cứu **BOUNDARY_SYNC** phát hiện ra rằng khi các tác nhân LLM giao tiếp với nhau, đầu ra của chúng có xu hướng bị đồng nhất hóa (homogenization) do ngữ cảnh prompt thay vì cập nhật trạng thái tích lũy.
-    * Để giải quyết vấn đề đồng nhất hóa, **InfoDelphi** đề xuất cơ chế "bất đối xứng thông tin có chủ đích" (partitioning evidence), chia thông tin thành phần công khai và phần riêng tư cho từng tác nhân, giúp giảm tương quan lỗi và tăng hiệu quả thảo luận nhóm.
+    * Để giải quyết vấn đề đồng nhất hóa, **InfoDelphi** đề xuất cơ chế "bất đối xứng thông tin có chủ đích" (partitioning evidence), chia thông tin thành phần công khai và phần [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|riêng tư]] cho từng tác nhân, giúp giảm tương quan lỗi và tăng hiệu quả thảo luận nhóm.
 
 - **Các ứng dụng chuyên biệt của [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|AI Agent]]**:
     * **Agent4cs** sử dụng cấu trúc đa tác nhân (Summarization, Keyword-extraction, QA) để tóm tắt các kho mã nguồn phân cấp lớn theo hướng từ dưới lên.

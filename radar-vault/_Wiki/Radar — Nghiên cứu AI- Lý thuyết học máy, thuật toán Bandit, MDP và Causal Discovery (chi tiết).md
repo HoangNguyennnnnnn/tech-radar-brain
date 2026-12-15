@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 7
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: '2026-07-19'
+updated: '2026-12-15'
 ---
 
 # Nghiên cứu AI: Lý thuyết học máy, thuật toán Bandit, MDP và Causal Discovery — Chi tiết
@@ -40,4 +40,5 @@ Cuối cùng, nghiên cứu về khám phá nhân quả Bayes chỉ ra một ng�
 - [[2026-07-13_radar_Adaptive_Bayes_exactly_tracks_|Adaptive Bayes exactly tracks information over intrinsic time]] · [link](https://arxiv.org/abs/2607.08789) · 📅 Mon, 13 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Mô hình hóa sự kết hợp giữa ngôn ngữ và trải nghiệm trong học tăng cường]]
 - [[Radar — An toàn AI, Vượt rào và Khả năng Giải thích]]

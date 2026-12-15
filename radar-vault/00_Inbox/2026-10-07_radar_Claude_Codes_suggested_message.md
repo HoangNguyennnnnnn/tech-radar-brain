@@ -1,18 +1,46 @@
 ---
-type: rss-capture
-created: 2026-10-07
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-10-07
+published: Tue, 06 Oct 2026 18:00:34 +0000
 source: https://www.zohaib.cc/blog/smartest-claude-code-feature
-published: "Tue, 06 Oct 2026 18:00:34 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
+type: rss-capture
 ---
 
 # Claude Code’s suggested message feature: I think the real customer is the model
 
 > Nguồn: https://www.zohaib.cc/blog/smartest-claude-code-feature · 📅 Tue, 06 Oct 2026 18:00:34 +0000
 
-Article URL: https://www.zohaib.cc/blog/smartest-claude-code-feature 
- Comments URL: https://news.ycombinator.com/item?id=49981905 
- Points: 101 
- # Comments: 51
+Software engineer in Waterloo, ON. I started with Android apps and now work mostly on
+full-stack systems and AI agents. I care about making products that make life easier,
+feel fast, and stay fun to use. 
+
+2026 – Now Senior Software Engineer, mymark 
+2025 – 2026 Senior Full Stack Engineer, Regimen 
+2021 – 2023 Senior Software Engineer (SDE-2), Pluang 
+2021 Android Developer, Google Summer of Code 
+2020 Android Developer Intern, RedCarpetUp (YC’15) 
+Project OpenMode macOS PDF reader with AI chat 
+Project SWE Resume resume builder for engineers 
+Project Wallportal Android wallpaper app 
+
+2023 – 2024 University of Waterloo Electrical and Computer Engineering 
+Earlier Guru Gobind Singh Indraprastha University Electronics and Communication Engineering 
+
+The smartest Claude code feature is not for its users 
+Claude Code recently started filling in the prompt box for me. After it finishes a task, a suggested next message is already sitting in the text field, something like "run the tests" or "commit this". I can send it as is or edit it first. 
+its off, can u verify ↵ 
++  Bypass permissions Opus 5.5  Medium 
+
+A suggested next message, pre-filled in the Claude Code prompt box. As a user feature it is minor. It saves a few seconds of typing, and I often write my own message anyway. 
+I think the real customer is the model. 
+Getting useful feedback out of users is hard. Every AI product has thumbs up and thumbs down buttons and few people click them. The ones who do tend to be annoyed, so the labels are sparse and carry a selection bias. Paying annotators works, but it is expensive, and an annotator reading someone else's codebase is guessing at what the developer wanted. 
+The suggestion box gets around both problems. Each suggestion is a prediction of my next turn, conditioned on the whole session up to that point. I then grade it without thinking of it as grading. Sending it untouched is a positive label. Editing it is worth more, because the original and my edited version form a preference pair, and the diff between them shows where the prediction went wrong. If the suggestion says "run the tests" and I change it to "run only the auth tests, the full suite takes ten minutes", that is a correction from someone who knows the project, written at the moment they care about getting it right. 
+This is the raw material for reinforcement learning from human feedback. The standard recipe is to collect human preferences between model outputs and train a reward model on them, which the policy is then optimised against. Collecting the preferences has always been the expensive part. Here they fall out of people doing their jobs, and they come from real repositories instead of a synthetic benchmark, so they are in distribution for the work the model will be asked to do. 
+There is a second benefit. Predicting the next user turn is a useful training objective on its own. A model that can guess what a competent developer asks for next has learned something about how work is sequenced. After a refactor you run the tests. Once they pass you commit. That is a short step from an agent that takes the next action without being asked. 
+I should say that I am guessing. I have no inside knowledge of what Anthropic does with this signal, and whether your sessions are used for training at all depends on your plan and privacy settings. But if I had to design a way to collect preference data from thousands of working engineers, I would struggle to come up with something cheaper. It costs one line of text in an input box, and it ships as a convenience. 
+Update: edwinarbus, who works on Claude Code at Anthropic, replied to this post on Hacker News: 
+I work on Claude Code. Prompt suggestions aren't being used to collect preference signals. We built this feature purely to help you stay in the flow, or for people who are returning to the session after a while and may need a little reminder on what a next step could be. We do see how many suggestions are accepted, but that's only so we know how helpful this feature is overall! (We tried to strike a balance by not making it "autocorrect", so it's more of a grayed out suggestion that can be typed over. It can always be togged on/off in settings if you don't like it.)

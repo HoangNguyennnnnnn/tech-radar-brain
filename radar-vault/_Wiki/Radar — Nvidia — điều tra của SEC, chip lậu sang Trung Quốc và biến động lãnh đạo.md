@@ -1,28 +1,19 @@
 ---
-aliases:
-- SEC
-- kiểm soát xuất khẩu
-- Jensen Huang
-- Trung Quốc
-- Howard Lutnick
-- FBI
-- BIS
-- Megaspeed
-- Mellanox
-source_count: 16
-status: draft
+type: note
 tags:
 - type/radar
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: 2026-12-12
+aliases: ["SEC", "kiểm soát xuất khẩu", "Jensen Huang", "Trung Quốc", "Howard Lutnick", "FBI", "BIS", "Megaspeed", "Mellanox"]
+updated: '2026-12-15'
+status: draft
+source_count: 21
 ---
 
 # Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo
 
-> ⚠️ Vấn đề · 16 nguồn · 🗓 🔄 Cập nhật 2026-12-12
+> ⚠️ Vấn đề · 21 nguồn · 🗓 🔄 Cập nhật 2026-12-15
 
 ## Vấn đề
 
@@ -35,20 +26,27 @@ updated: 2026-12-12
 - Bê bối cá nhân và xung đột lợi ích của CEO Jensen Huang liên quan đến nghi vấn tài sản tình báo Trung Quốc, gây căng thẳng chính trị tại Nghị viện Mỹ và can thiệp từ chính quyền. · 🗓 2026-12-10
 - Nvidia đối mặt với hàng loạt cuộc điều tra từ cơ quan chức năng Mỹ liên quan đến việc tuân thủ kiểm soát xuất khẩu chip và các quan hệ cá nhân của CEO Jensen Huang. · 🗓 2026-12-12
 - Meta bị điều tra chống cạnh tranh tại Anh do hành vi hạn chế các đại lý AI đối thủ tiếp cận nền tảng WhatsApp. · 🗓 2026-12-12
+- Nghi vấn khoảng 800,000 chip AI cao cấp của Nvidia bị tuồn trái phép sang Trung Quốc thông qua các công ty trung gian tại Đông Nam Á (như Megaspeed). · 🗓 2026-12-15
+- CEO Jensen Huang bị điều tra điều trần kín về các thiết bị cá nhân không bảo mật và nghi vấn mối quan hệ gián điệp ảnh hưởng đến việc xuất khẩu chip. · 🗓 2026-12-15
+- Đạo luật MATCH Act của Mỹ đe dọa ép buộc ASML ngừng bán và bảo dưỡng các máy quang khắc thế hệ cũ cho thị trường Trung Quốc. · 🗓 2026-12-15
+- Cổ phiếu Nvidia bốc hơi hơn 40% giá trị so với đỉnh tháng 10 do các cuộc điều tra từ SEC, Bộ Tư pháp và Bộ Thương mại Mỹ. · 🗓 2026-12-15
 
 ## Điểm chính
 
-- CNBC đưa tin các cơ quan liên bang và bang của Mỹ đang điều tra Nvidia về khách hàng, kiểm soát xuất khẩu và CEO Jensen Huang.
-- Bill Gates chỉ trích việc Tổng thống Trump can thiệp yêu cầu HĐQT Nvidia phục chức cho Jensen Huang là "hành vi rất bất thường".
-- Thượng nghị sĩ Chuck Schumer cam kết điều tra kỹ lưỡng các vấn đề liên quan đến Nvidia và Jensen Huang.
-- Cơ quan quản lý cạnh tranh Vương quốc Anh (CMA) điều tra Meta vì chặn các agent AI đối thủ trên WhatsApp.
-- Tòa phúc thẩm bác đơn kiện [[Radar — Tranh chấp bản quyền và đạo đức AI|bản quyền]] của [[Radar — Các điều tra cạnh tranh và tranh chấp pháp lý trong ngành AI|Getty Images]] đối với [[Radar — Các điều tra cạnh tranh và tranh chấp pháp lý trong ngành AI|Stability AI]] liên quan đến [[Radar — Anthropic hoãn huấn luyện mô hình mới và nâng mức rủi ro tự động hóa R&D AI|trọng số mô hình]] Stable Diffusion.
+- Bốn thượng nghị sĩ Mỹ yêu cầu Bộ Thương mại đình chỉ giấy phép xuất khẩu chip Nvidia sang Trung Quốc và Đông Nam Á.
+- CEO Jensen Huang điều trần trước Ủy ban Tình báo Hạ viện Mỹ; SEC mở điều tra các nghi vấn thao túng thị trường và công bố thông tin sai lệch.
+- Thủ tướng Hà Lan sẽ thảo luận với Tổng thống Mỹ về rủi ro từ đạo luật MATCH Act đối với doanh số của ASML.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo (chi tiết)|Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo — chi tiết]]
 
-## Nguồn (16)
+## Nguồn (21)
+- [[2026-12-15_radar_Four_senators_ask_Lutnick_to_h|Four senators ask Lutnick to halt Nvidia chip export licences]] · [link](https://www.aiaffairs.com/government/senators-lutnick-nvidia-chip-export-licences/) · 📅 Mon, 14 Dec 2026 22:20:55 +0000
+- [[2026-12-15_radar_Dutch_PM_Jetten_to_raise_propo|Dutch PM Jetten to raise proposed US curbs on ASML in China with Trump at G20]] · [link](https://www.aiaffairs.com/government/jetten-trump-g20-match-act-asml-china-sales/) · 📅 Mon, 14 Dec 2026 17:15:58 +0000
+- [[2026-12-15_radar_Nvidia_CEO_Jensen_Huang_faces_|Nvidia CEO Jensen Huang faces new congressional hearings over alleged spy affair]] · [link](https://digestai.news/story/nvidia-ceo-jensen-huang-faces-new-congressional-hearings-over-alleged?utm_source=rss) · 📅 Sat, 12 Dec 2026 12:00:35 GMT
+- [[2026-12-15_radar_Rep_Waters_asks_SEC_to_investi|Rep. Waters asks SEC to investigate Trump's role in Huang's return]] · [link](https://digestai.news/story/rep-waters-asks-sec-to-investigate-trump-s-role-in-huang-s-return?utm_source=rss) · 📅 Fri, 11 Dec 2026 22:29:18 GMT
+- [[2026-12-13_radar_Nvidia_files_delayed_10Q_remov|Nvidia files delayed 10‑Q, removes worst‑case outcomes amid CEO turmoil]] · [link](https://digestai.news/story/nvidia-files-delayed-10q-removes-worstcase-outcomes-amid-ceo-turmoil?utm_source=rss) · 📅 Thu, 10 Dec 2026 15:41:20 GMT
 - [[2026-12-12_radar_Bill_Gates_calls_Trumps_push_t|Bill Gates calls Trump’s push to reinstate Jensen Huang at Nvidia ‘very unusual’]] · [link](https://www.aiaffairs.com/news/bill-gates-trump-jensen-huang-nvidia-reinstatement/) · 📅 Fri, 11 Dec 2026 17:35:53 +0000
 - [[2026-12-12_radar_The_Daily_Friday_11_December_2|The Daily · Friday 11 December 2026 — UK investigates Meta over WhatsApp restrictions on rival AI agents]] · [link](https://ai.info/daily/2026-12-11) · 📅 Fri, 11 Dec 2026 05:02:14 GMT
 - [[2026-12-10_radar_Nvidias_late_filing_shows_Chin|Nvidia’s late filing shows China chip charge and pledge to buy unsold cloud capacity]] · [link](https://www.aiaffairs.com/markets/nvidia-delayed-10-q-china-chips-neocloud-risks/) · 📅 Thu, 10 Dec 2026 02:55:56 +0000
@@ -65,3 +63,6 @@ updated: 2026-12-12
 - [[2026-11-24_radar_Nvidia_Reinstates_Jensen_Huang|Nvidia Reinstates Jensen Huang as CEO]] · [link](https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html) · 📅 Mon, 23 Nov 2026 14:00:18 +0000
 - [[2026-11-23_radar_What_Happened_to_Silicon_Valle|What Happened to Silicon Valley?]] · [link](https://www.oreilly.com/radar/what-happened-to-silicon-valley/) · 📅 Sun, 22 Nov 2026 19:20:15 +0000
 - [[2026-11-21_radar_US_SECs_Nvidia_probe_is_examin|US SEC's Nvidia probe is examining potential accounting issues – sources]] · [link](https://www.marketscreener.com/news/us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say-ce785ed3dd8ff627) · 📅 Fri, 20 Nov 2026 20:22:41 +0000
+
+## Liên quan
+- [[Radar — Xác định Phần cứng GPU Qua Dấu vết Trọng số Mô hình PyTorch]]

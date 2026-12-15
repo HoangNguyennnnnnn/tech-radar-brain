@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-12-04'
+updated: '2026-12-15'
 ---
 
 # Điện toán lượng tử — giải mã sửa lỗi, tích hợp QPU vào siêu máy tính — Chi tiết
@@ -28,4 +28,5 @@ Hai tin và một bài arXiv về [[Radar — Điện toán lượng tử — gi
 - [[2026-11-21_radar_Integrating_QPUs_into_Supercom|Integrating QPUs into Supercomputing Centers Using Slurm HRES Plugins]] · [link](https://developer.nvidia.com/blog/integrating-qpus-into-supercomputing-centers-using-slurm-hres-plugins/) · 📅 2026-11-16T21:00:42Z
 
 ## Liên quan
+- [[Radar — Giáo trình Machine Learning dựa trên Động lực học và Vật lý]]
 - [[Radar — Tối ưu hóa Biên dịch Lượng tử]]

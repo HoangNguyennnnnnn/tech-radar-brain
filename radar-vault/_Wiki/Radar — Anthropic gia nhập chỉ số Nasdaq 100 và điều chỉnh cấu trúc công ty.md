@@ -11,7 +11,7 @@ aliases:
 - Long-Term Benefit Trust
 - Tom Brown
 - Quỹ nhà ở SF
-updated: '2026-12-12'
+updated: '2026-12-15'
 status: draft
 source_count: 4
 ---
@@ -39,5 +39,6 @@ source_count: 4
 - [[2026-12-12_radar_OpenAI_and_Anthropic_commit_10|OpenAI and Anthropic commit $100M each to $240M SF housing fund]] · [link](https://digestai.news/story/openai-and-anthropic-commit-100m-each-to-240m-sf-housing-fund?utm_source=rss) · 📅 Thu, 10 Dec 2026 12:10:00 GMT
 
 ## Liên quan
+- [[Radar — Xu hướng Mua Bất động sản Tránh Thảm họa của Nhân sự Ngành AI]]
 - [[Radar — Tranh cãi Tài chính Chính trị liên quan đến Anthropic (chi tiết)]]
 - [[Radar — Tranh cãi Tài chính Chính trị liên quan đến Anthropic]]

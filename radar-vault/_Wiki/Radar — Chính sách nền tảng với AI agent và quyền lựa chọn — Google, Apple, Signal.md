@@ -23,7 +23,7 @@ updated: 2026-12-03
 ## Vấn đề
 
 - Từ 1/2/2027 Google buộc mọi công cụ do AI agent điều khiển phải vào Gmail, Drive, Calendar qua 8 MCP server Workspace, trong khi server Gmail không gửi được email [[2026-11-27_radar_Google_Will_Make_AI_Agents_Use|nguồn]]. · 🗓 2026-12-03
-- Trình duyệt trên iOS vẫn phải dùng WebKit dù DMA của EU từ 2024 đã buộc Apple cho chọn trình duyệt mặc định [[2026-11-22_radar_Why_there_are_still_no_non-Web|nguồn]]. · 🗓 2026-12-03
+- Trình duyệt trên iOS vẫn phải dùng WebKit dù DMA của EU từ 2024 đã buộc [[Radar — Cập nhật Siri và Rủi ro Trì hoãn Tính năng Ghi âm trên Apple|Apple]] cho chọn trình duyệt mặc định [[2026-11-22_radar_Why_there_are_still_no_non-Web|nguồn]]. · 🗓 2026-12-03
 - AI agent tích hợp sẵn trong hệ điều hành di động có thể thu thập dữ liệu của ứng dụng khác, buộc Signal phải chặn [[2026-11-21_radar_Restricting_AI_agents_in_mobil|nguồn]]. · 🗓 2026-12-03
 
 ## Điểm chính

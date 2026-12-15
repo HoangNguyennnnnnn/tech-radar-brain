@@ -12,7 +12,7 @@ aliases:
 - AWS
 - Make in India
 - Custom XPUs
-updated: '2026-12-10'
+updated: '2026-12-15'
 status: draft
 source_count: 5
 ---
@@ -40,6 +40,7 @@ source_count: 5
 - [[2026-12-10_radar_Broadcom_revenue_rises_97_to_3|Broadcom revenue rises 97% to $35 billion, dividend increases to $0.72]] · [link](https://www.aiaffairs.com/markets/broadcom-fourth-quarter-2026-revenue-ai-chips-dividend/) · 📅 Wed, 09 Dec 2026 23:35:57 +0000
 
 ## Liên quan
+- [[Radar — Tăng trưởng Sản lượng Chip AI Ascend và Doanh thu của Huawei]]
 - [[Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu]]
 - [[Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI (chi tiết)]]
 - [[Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI]]

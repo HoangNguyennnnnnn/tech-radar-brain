@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-12-04
+updated: '2026-12-15'
 ---
 
 # Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý — Chi tiết
@@ -20,7 +20,7 @@ updated: 2026-12-04
 
 - [[Radar — Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý|PINN]]-Slicer: tận dụng đối xứng quay để giải phương trình quỹ đạo photon quanh hố đen bằng mạng nơ-ron có ràng buộc vật lý trên miền dài mà không phải huấn luyện lại. [[2026-11-27_radar_PINN-Slicer_Exploiting_Rotatio|nguồn]]
 - Hệ đa agent tự khám phá meta-solver tối ưu Pareto cho phương trình đạo hàm riêng — đề xuất, phản biện, cài đặt, đánh giá tổ hợp Krylov, tiền điều kiện… [[2026-11-27_radar_Multi-agent_System_for_Automat|nguồn]]
-- Mạng toán tử khả nghịch có ràng buộc [[Radar — Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý|địa vật lý]] cho nghịch đảo [[Radar — Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý|địa vật lý]] kiểu Bayes, thay MCMC vốn tốn quá nhiều mô phỏng thuận. [[2026-11-27_radar_Geophysics-informed_invertible|nguồn]]
+- Mạng toán tử khả nghịch có ràng buộc [[Radar — Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý|địa vật lý]] cho nghịch đảo [[Radar — Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý|địa vật lý]] kiểu Bayes, thay [[Radar — Phương pháp lấy mẫu SPIFFY-MCMC cho mô hình xác suất phức tạp|MCMC]] vốn tốn quá nhiều mô phỏng thuận. [[2026-11-27_radar_Geophysics-informed_invertible|nguồn]]
 - Huấn luyện trình [[Radar — Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý|mô phỏng vật lý]] lai qua các 'công tắc cứng' (đường dây điện ngắt, ô lưới bốc cháy, mô não khử cực) — nơi hàm mất mát gián đoạn. [[2026-11-27_radar_Flipping_the_Coins_Training_Ph|nguồn]]
 - Học liên kết có định lượng bất định qua trao đổi nhãn giả cho học toán tử ngẫu nhiên (phương trình đạo hàm riêng ngẫu nhiên). [[2026-11-27_radar_Federated_Learning_with_Uncert|nguồn]]
 - Khám phá phương trình tổn hao lõi từ dạng tường minh bằng nhận dạng thưa ký hiệu — chính xác hơn phương trình Steinmetz mà vẫn diễn giải được. [[2026-11-27_radar_Discovering_Explicit_Magnetic_|nguồn]]
@@ -62,3 +62,6 @@ updated: 2026-12-04
 - [[2026-11-21_radar_Federated_Learning_of_Car_Aero|Federated Learning of Car Aerodynamics Surrogates with Spectral Optimizers]] · [link](https://arxiv.org/abs/2611.25300) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_DS3M_Deep_structured_state_spa|DS3M: Deep structured state space models for nonlinear system identification on modern hardware]] · [link](https://arxiv.org/abs/2611.25274) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Breaking_the_Discretization_Ba|Breaking the Discretization Barrier of Continuous Physics Simulation Learning]] · [link](https://arxiv.org/abs/2509.17955) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Giáo trình Machine Learning dựa trên Động lực học và Vật lý]]

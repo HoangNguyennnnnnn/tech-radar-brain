@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-04
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-15'
 status: draft
 source_count: 2
 ---
@@ -19,3 +23,6 @@ Học máy liên kết (FL) đối mặt với thách thức lớn về bảo m�
 ## Nguồn (2)
 - [[2026-12-04_radar_Fed-LgDb_Loss-guided_and_Dista|Fed-LgDb: Loss-guided and Distance-based Client Selection for Robust IoV Federated Learning]] · [link](https://arxiv.org/abs/2612.02523) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_DP-CondFL_Differentially_Priva|DP-CondFL: Differentially Private Client-Conditional Federated Learning for Heterogeneous Data]] · [link](https://arxiv.org/abs/2612.03728) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Học liên kết một vòng (One-Shot Federated Learning) với FedLatMix]]

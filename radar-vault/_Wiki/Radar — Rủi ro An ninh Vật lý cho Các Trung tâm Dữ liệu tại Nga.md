@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 1
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
+type: note
 updated: '2026-12-09'
-status: draft
-source_count: 1
 ---
 
 # Rủi ro An ninh Vật lý cho Các Trung tâm Dữ liệu tại Nga
@@ -23,7 +23,7 @@ source_count: 1
 
 - Nga ban hành quy định bắt buộc tất cả các nhà vận hành trung tâm dữ liệu phải ngầm hóa hoặc gia cố công trình chống drone.
 - Các thiết bị thiết yếu như hệ thống làm mát và trạm điện đặt trên mái nhà là vị trí dễ bị tổn thương nhất.
-- Quy định phân loại trung tâm dữ liệu thành 3 nhóm: chức năng nhà nước, hạ tầng trọng yếu và doanh nghiệp.
+- Quy định phân loại [[Radar — Hạ tầng dữ liệu và phần cứng AI|trung tâm dữ liệu]] thành 3 nhóm: chức năng nhà nước, hạ tầng trọng yếu và doanh nghiệp.
 
 ## Chi tiết
 

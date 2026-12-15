@@ -31,7 +31,7 @@ updated: '2026-09-22'
 - Cilium cung cấp giải pháp mạng, bảo mật và giám sát dựa trên eBPF cho các cụm Kubernetes, thay thế hoàn toàn kube-proxy.
 - Lore là hệ thống quản lý phiên bản (VCS) thế hệ mới của Epic Games, tối ưu hóa cho các dự án game chứa file nhị phân lớn.
 - TiKV là cơ sở dữ liệu key-value phân tán, hỗ trợ giao dịch ACID, thuộc quỹ CNCF và được viết bằng Rust.
-- OhMyKeymint cung cấp giải pháp giả lập Android Keystore tùy biến nhằm tăng tính ẩn mật trước các bộ phát hiện root/unlock.
+- OhMyKeymint cung cấp giải pháp giả lập [[Radar — Trợ lý AI Instinct mở rộng trên Ứng dụng Nhắn tin|Android]] Keystore tùy biến nhằm tăng tính ẩn mật trước các bộ phát hiện root/unlock.
 
 ## Chi tiết
 

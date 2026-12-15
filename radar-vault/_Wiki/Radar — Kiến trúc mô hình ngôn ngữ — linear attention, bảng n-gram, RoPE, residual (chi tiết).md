@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 13
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-12-04
+updated: '2026-12-15'
 ---
 
 # Kiến trúc mô hình ngôn ngữ — linear attention, bảng n-gram, RoPE, residual — Chi tiết
@@ -50,3 +50,6 @@ Một tin và 9 bài arXiv về kiến trúc mô hình ngôn ngữ.
 - [[2026-11-21_radar_Periodic_and_Harmonic_Periodic|Periodic and Harmonic Periodic RoPE for Length Extrapolation in LLMs]] · [link](https://arxiv.org/abs/2605.27980) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Chorus_Shared_N-gram_Embedding|Chorus: Shared N-gram Embeddings with Layer-wise Adaptation]] · [link](https://arxiv.org/abs/2611.23386) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_Googles_DeepCrossAttention_ach|Google's DeepCrossAttention achieves comparable model quality up to 3x faster]] · [link](https://research.google/blog/supercharging-transformer-residual-connections/) · 📅 Fri, 27 Nov 2026 23:06:29 +0000
+
+## Liên quan
+- [[Radar — Khả năng học cấu trúc điền ô trống của mô hình ngôn ngữ]]

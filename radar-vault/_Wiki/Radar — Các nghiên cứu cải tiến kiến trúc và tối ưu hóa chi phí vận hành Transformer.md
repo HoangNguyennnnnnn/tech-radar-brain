@@ -1,14 +1,18 @@
 ---
-type: note
+aliases:
+- Amplitude Budget
+- QKV Attention
+- HiDraft
+- Network of Theseus
+source_count: 5
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-aliases: ["Amplitude Budget", "QKV Attention", "HiDraft", "Network of Theseus"]
+type: note
 updated: '2026-12-12'
-status: draft
-source_count: 5
 ---
 
 # Các nghiên cứu cải tiến kiến trúc và tối ưu hóa chi phí vận hành Transformer
@@ -21,7 +25,7 @@ source_count: 5
 - Phương pháp Comparison Machine thay thế toàn bộ cơ chế QKV Attention bằng một toán tử so sánh phản đối xứng (antisymmetric comparison operator).
 - Thuật toán HiDraft giúp giải mã speculative decoding cho ngữ cảnh dài (256K token) nhanh hơn tới 2.6 lần.
 - Kỹ thuật Network of Theseus (NoT) của MIT giúp thu nhỏ kích thước mô hình Transformer bằng cách thay thế từng lớp mạng đại diện.
-- Phân tích về kiến trúc không chứa bias (bias-free) chỉ ra tác động hình học của việc loại bỏ bias tới khả năng tìm kiếm và định tuyến MoE.
+- Phân tích về kiến trúc không chứa bias (bias-free) chỉ ra tác động hình học của việc loại bỏ [[Radar — Bất bình đẳng nguy cơ báo nhầm của công cụ phát hiện văn bản AI|bias]] tới khả năng tìm kiếm và định tuyến MoE.
 
 ## Chi tiết
 

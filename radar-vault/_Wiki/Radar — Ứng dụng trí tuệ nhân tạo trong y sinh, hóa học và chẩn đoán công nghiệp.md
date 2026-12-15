@@ -11,7 +11,7 @@ aliases:
 - PKET
 - DrugLens
 - AI Y sinh
-updated: '2026-12-12'
+updated: '2026-12-15'
 status: draft
 source_count: 4
 ---
@@ -38,6 +38,7 @@ source_count: 4
 - [[2026-12-10_radar_Beyond_Shared_Metrics_Learning|Beyond Shared Metrics: Learning Target-Aware Metrics for Protein-Ligand Affinity Ranking]] · [link](https://arxiv.org/abs/2612.14272) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Nén cấu trúc phân tử 3D bằng Transformer Autoencoder siêu nhẹ]]
 - [[Radar — Mô hình nền sinh học và AI cho khám phá thuốc]]
 - [[Radar — Ứng dụng AI trong Y tế, Sinh học & Khoa học tự nhiên (AI in Healthcare, Biology (chi tiết)]]
 - [[Radar — Ứng dụng AI trong Y tế, Sinh học & Khoa học tự nhiên (AI in Healthcare, Biology]]

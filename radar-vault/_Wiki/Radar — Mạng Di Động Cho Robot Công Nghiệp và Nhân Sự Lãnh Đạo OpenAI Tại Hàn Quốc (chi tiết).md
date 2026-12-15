@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 2
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-09
+updated: '2026-12-15'
 ---
 
 # Mạng Di Động Cho Robot Công Nghiệp và Nhân Sự Lãnh Đạo OpenAI Tại Hàn Quốc — Chi tiết
@@ -25,3 +25,6 @@ Cùng thời điểm, OpenAI chính thức bổ nhiệm ông [[Radar — Mạng 
 ## Nguồn (2)
 - [[2026-12-09_radar_Samsung_links_robots_at_two_So|Samsung links robots at two South Korean industrial sites]] · [link](https://www.aiaffairs.com/corporate/samsung-robots-korean-sites-kt-sk-telecom/) · 📅 Wed, 09 Dec 2026 06:15:58 +0000
 - [[2026-12-09_radar_OpenAI_names_former_LG_vice_pr|OpenAI names former LG vice president Jung Ki-hyun as South Korea chief]] · [link](https://www.aiaffairs.com/news/openai-jung-ki-hyun-south-korea-office/) · 📅 Wed, 09 Dec 2026 02:45:55 +0000
+
+## Liên quan
+- [[Radar — Phong trào Phổ cập và Thi đấu AI Toàn dân tại Hàn Quốc]]

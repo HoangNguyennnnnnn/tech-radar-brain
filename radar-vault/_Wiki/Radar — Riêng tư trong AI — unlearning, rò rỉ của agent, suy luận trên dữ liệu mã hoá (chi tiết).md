@@ -16,7 +16,7 @@ updated: 2026-12-04
 
 ## Tổng hợp đầy đủ
 
-Một tin và 7 bài arXiv về rủi ro và kỹ thuật bảo vệ riêng tư khi dùng AI.
+Một tin và 7 bài arXiv về [[Radar — Quản trị và an toàn AI|rủi ro]] và kỹ thuật bảo vệ [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|riêng tư]] khi dùng AI.
 
 - [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|Kiểm toán]] riêng tư theo tần suất cho mô hình [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]] trên dữ liệu nhạy cảm — thông tin một người xuất hiện nhiều lần dễ bị ghi nhớ, nhưng ghi nhớ chưa chắc trích xuất được. [[2026-11-27_radar_Frequency-Conditioned_Privacy_|nguồn]]
 - Tối ưu chính sách có [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|riêng tư vi phân]] trong MDP tuyến tính với phần thưởng đối kháng, cho dịch vụ cá nhân hoá dùng dữ liệu nhạy cảm. [[2026-11-27_radar_Differentially_Private_Policy_|nguồn]]

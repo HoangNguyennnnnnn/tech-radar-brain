@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["RLVR", "ParetoPush", "SpireNet", "Fictitious Cross-Play", "Slay the Spire 2", "Multi-Agent RL"]
-updated: 2026-12-12
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- RLVR
+- ParetoPush
+- SpireNet
+- Fictitious Cross-Play
+- Slay the Spire 2
+- Multi-Agent RL
+updated: '2026-12-15'
 status: draft
 source_count: 4
 ---
@@ -27,3 +37,6 @@ source_count: 4
 - [[2026-12-10_radar_ParetoPush_Expanding_the_Accur|ParetoPush: Expanding the Accuracy-Efficiency Frontier of Search Agents Beyond Their Natural Rollouts]] · [link](https://arxiv.org/abs/2612.14034) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 - [[2026-12-10_radar_Balanced_Population_Evolution_|Balanced Population Evolution for Coordinated Teamplay in Multi-Agent Robot Soccer]] · [link](https://arxiv.org/abs/2612.14348) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 - [[2026-12-10_radar_SpireNet_Search-Free_Reinforce|SpireNet: Search-Free Reinforcement Learning across Six Characters in Slay the Spire 2]] · [link](https://arxiv.org/abs/2612.14299) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tối ưu hóa nhiều mục tiêu bằng học tăng cường PowerRL]]

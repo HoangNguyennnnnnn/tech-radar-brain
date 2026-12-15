@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["Intimate Partner Violence", "Machine Learning", "XGBoost", "Explainable AI", "SHAP", "LIME"]
-updated: 2026-12-10
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- Intimate Partner Violence
+- Machine Learning
+- XGBoost
+- Explainable AI
+- SHAP
+- LIME
+updated: '2026-12-15'
 status: draft
 source_count: 1
 ---
@@ -24,3 +34,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-10_radar_Supervised_Machine_Learning_fo|Supervised Machine Learning for Predicting Intimate Partner Violence from Population-Based Survey Data]] · [link](https://arxiv.org/abs/2612.13757) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Dự đoán kết quả xét xử phúc thẩm từ lời nói và giọng điệu thẩm phán]]

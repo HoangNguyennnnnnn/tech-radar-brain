@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Đánh giá Tiêu chuẩn
 - Quản trị Công nghệ
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-07-14'
+updated: '2026-12-15'
 ---
 
 # Pháp lý, Đánh giá Tiêu chuẩn & Quản trị Công nghệ
@@ -40,6 +40,7 @@ updated: '2026-07-14'
 - [[2026-06-25_radar_Abstractions_of_Queries_in_Ont|Abstractions of Queries in Ontology-Based Data Access]] · [link](https://arxiv.org/abs/2606.24618) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Đề xuất Thẩm định An toàn AI Tiền Trái nghiệm tại Vương quốc Anh]]
 - [[Radar — Tin tức hệ sinh thái Microsoft và Apple (Windows 10, Bản quyền, Excel, Lập trình]]
 - [[Radar — Sự cố Công nghệ, Tranh chấp Pháp lý và Quản trị CNTT Doanh nghiệp]]
 - [[Radar — Chính sách công nghệ, Pháp lý & Dự án hạ tầng]]

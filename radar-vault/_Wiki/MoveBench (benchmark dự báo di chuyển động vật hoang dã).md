@@ -1,18 +1,19 @@
 ---
-type: concept
-tags:
-- type/concept
-sources:
-- 2026-12-14_arxiv_260915780_MoveBench_A_Benchmark_for_Glob
-updated: '2026-12-14'
-status: draft
-source_count: 1
 aliases:
 - MoveBench
 - MOVEBENCH
 - MoveBench-Mini
 - wildlife movement forecasting
-summary: "Benchmark đầu tiên quy mô toàn cầu cho dự báo xác suất quỹ đạo động vật: 2,6M điểm GPS, 110 loài, 160 lớp môi trường (Best Paper E&D NeurIPS 2026)"
+source_count: 1
+sources:
+- 2026-12-14_arxiv_260915780_MoveBench_A_Benchmark_for_Glob
+status: draft
+summary: 'Benchmark đầu tiên quy mô toàn cầu cho dự báo xác suất quỹ đạo động vật:
+  2,6M điểm GPS, 110 loài, 160 lớp môi trường (Best Paper E&D NeurIPS 2026)'
+tags:
+- type/concept
+type: concept
+updated: '2026-12-14'
 ---
 
 # MoveBench (benchmark dự báo di chuyển động vật hoang dã)
@@ -63,7 +64,7 @@ Kiểu cũ (điểm):    "6h con nai ở X"            → chấm khoảng cách
 Kiểu MoveBench:    "phân phối nơi nó có thể ở" → chấm bằng ENERGY SCORE
 ```
 
-- Thước đo chính: **energy score** — một *proper scoring rule* chỉ cần **mẫu** rút từ phân phối dự báo (không cần mật độ tường minh như log-likelihood). Thấp hơn = tốt hơn.
+- Thước đo chính: **[[Energy score (thước đo dự báo xác suất)|energy score]]** — một *proper scoring rule* chỉ cần **mẫu** rút từ phân phối dự báo (không cần mật độ tường minh như log-likelihood). Thấp hơn = tốt hơn.
 - Chuẩn hoá theo quãng đường di chuyển trung bình của từng nghiên cứu, sao cho dự báo "đứng yên" luôn được 1 → dễ so giữa loài chim bay xa và loài bò sát đi chậm.
 
 ## Các họ phương pháp được so sánh
@@ -71,7 +72,7 @@ Kiểu MoveBench:    "phân phối nơi nó có thể ở" → chấm bằng ENE
 | Họ | Phương pháp |
 |---|---|
 | Baseline | "đứng yên"; correlated random walk (CRW — đi ngẫu nhiên có quán tính hướng) |
-| Thống kê | iSSF (integrated step-selection function) đầu tuyến tính |
+| Thống kê | [[Step-selection function (SSF, iSSF)|iSSF]] (integrated step-selection function) đầu tuyến tính |
 | Học máy | iSSF đầu MLP |
 | Deep learning | deepSSF (CNN đọc raster); MoveFormer (transformer, train chung nhiều nghiên cứu) |
 
@@ -92,7 +93,7 @@ Kiểu MoveBench:    "phân phối nơi nó có thể ở" → chấm bằng ENE
 
 ## Ứng dụng
 
-Thiết kế khu bảo tồn và hành lang di cư, dự báo xung đột người–động vật (đường giao thông, nông trại), đánh giá tác động biến đổi khí hậu lên tuyến di chuyển.
+Thiết kế khu bảo tồn và hành lang di cư, dự báo xung đột người–động vật (đường [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]], nông trại), đánh giá tác động biến đổi khí hậu lên tuyến di chuyển.
 
 ## Liên quan
 - Step-selection function (SSF, iSSF) · Energy score (thước đo dự báo xác suất)

@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - Knowledge Base
 - Data Management
 - Personal Knowledge Management
 - Graph Database
 - Analytics
-updated: '2026-11-01'
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-11-01'
 ---
 
 # Quản lý Kiến thức và Dữ liệu Cá nhân
@@ -23,7 +23,7 @@ source_count: 5
 ## Điểm chính
 
 - Các dự án tập trung vào việc tổ chức, quản lý và truy xuất kiến thức cá nhân và dữ liệu một cách hiệu quả.
-- Các giải pháp bao gồm hệ thống ghi chú phân cấp, cơ sở dữ liệu đồ thị, và nền tảng phân tích dữ liệu bảo mật quyền riêng tư.
+- Các giải pháp bao gồm hệ thống ghi chú phân cấp, cơ sở dữ liệu đồ thị, và nền tảng phân tích dữ liệu bảo mật [[Radar — Cập nhật Siri và Rủi ro Trì hoãn Tính năng Ghi âm trên Apple|quyền riêng tư]].
 - Xu hướng tích hợp AI vào việc quản lý kiến thức và dữ liệu ngày càng rõ nét.
 
 ## Chi tiết

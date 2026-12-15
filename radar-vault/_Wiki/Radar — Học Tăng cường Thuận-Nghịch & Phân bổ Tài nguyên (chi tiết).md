@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-15'
 status: draft
 source_count: 3
 ---
@@ -20,3 +24,6 @@ Tối ưu hóa chính sách và gán nguyên nhân trong Reinforcement Learning 
 - [[2026-12-04_radar_From_Solving_Ability_to_Solvab|From Solving Ability to Solvability: A Two-Stage Verifiable Reward-based Policy Optimization Framework for Math Word Problem Generation]] · [link](https://arxiv.org/abs/2612.03981) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_Dynamic_Subsidy_Allocation_wit|Dynamic Subsidy Allocation with Budget-Feasible Stochastic Policies and Reliable Reinforcement Learning]] · [link](https://arxiv.org/abs/2612.03654) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_Certified_Inverse_Feature_Attr|Certified Inverse Feature Attribution]] · [link](https://arxiv.org/abs/2612.03657) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tối ưu hóa nhiều mục tiêu bằng học tăng cường PowerRL]]

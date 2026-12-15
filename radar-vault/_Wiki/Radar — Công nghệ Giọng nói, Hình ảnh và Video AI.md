@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Whisper
 - Fish Speech
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-03'
+updated: '2026-12-15'
 ---
 
 # Công nghệ Giọng nói, Hình ảnh và Video AI
@@ -41,6 +41,7 @@ updated: '2026-08-03'
 - [[2026-08-01_radar_harry0703MoneyPrinterTurbo|harry0703/MoneyPrinterTurbo]] · [link](https://github.com/harry0703/MoneyPrinterTurbo)
 
 ## Liên quan
+- [[Radar — Tinh chỉnh Whisper trên thiết bị di động cho giọng tiếng Anh Đông Phi]]
 - [[Radar — Công nghệ xử lý Giọng nói, Âm thanh & Dịch thuật (Speech, Audio & Translation)]]
 - [[Radar — Ứng dụng AI thực tế & Công cụ sáng tạo]]
 - [[Radar — Trợ lý giọng nói và Biên dịch cuộc họp cục bộ]]

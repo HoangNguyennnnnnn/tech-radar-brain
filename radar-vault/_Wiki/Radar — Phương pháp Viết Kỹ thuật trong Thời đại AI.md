@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - Technical Writing
 - Ask HN
 - Human Content
 - Claude Writing Style
-updated: '2026-12-10'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-12-10'
 ---
 
 # Phương pháp Viết Kỹ thuật trong Thời đại AI
@@ -21,7 +21,7 @@ source_count: 1
 
 ## Điểm chính
 
-- Cộng đồng lập trình viên trên Ask HN thảo luận về sự suy giảm chất lượng tài liệu kỹ thuật do làn sóng nội dung tạo bằng AI.
+- Cộng đồng lập trình viên trên [[Radar — AI và việc làm — lập trình viên, freelancer, tổ chức|Ask HN]] thảo luận về sự suy giảm chất lượng tài liệu kỹ thuật do làn sóng nội dung tạo bằng AI.
 - Người đọc gặp khó khăn trong việc tìm kiếm các tài nguyên hướng dẫn viết lách tự nhiên, không bị ảnh hưởng bởi văn phong máy móc của Claude hay ChatGPT.
 
 ## Chi tiết

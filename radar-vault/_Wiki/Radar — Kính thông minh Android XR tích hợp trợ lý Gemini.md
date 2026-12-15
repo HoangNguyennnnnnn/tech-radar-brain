@@ -1,10 +1,21 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Google", "Android XR", "Smart Glasses", "Gemini", "Warby Parker", "Gentle Monster", "Samsung"]
-updated: 2026-12-12
-status: draft
+aliases:
+- Google
+- Android XR
+- Smart Glasses
+- Gemini
+- Warby Parker
+- Gentle Monster
+- Samsung
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-15'
 ---
 
 # Kính thông minh Android XR tích hợp trợ lý Gemini
@@ -13,7 +24,7 @@ source_count: 1
 
 ## Điểm chính
 
-- Google ra mắt kính thông minh Android XR đầu tiên hợp tác sản xuất cùng Samsung, Warby Parker và Gentle Monster.
+- Google ra mắt [[Radar — Kính Thông minh Tích hợp Google Gemini|kính thông minh]] Android XR đầu tiên hợp tác sản xuất cùng Samsung, Warby Parker và Gentle Monster.
 - Trang bị camera 12 MP và tích hợp trợ lý Gemini hỗ trợ dịch thuật, tóm tắt văn bản và gợi ý địa điểm.
 - Hạn chế phần cứng: Đèn LED bảo mật khó quan sát ngoài trời, LED bên trong mờ, chỉ kết nối được với 1 điện thoại tại một thời điểm.
 - Hạn chế phần mềm: Cuộc gọi video chỉ hỗ trợ Google Meet; tính năng đọc thông báo beta chỉ chạy khi điện thoại khóa; chưa hỗ trợ báo thức/đếm giờ trên iPhone.
@@ -24,3 +35,7 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-12_radar_Google_launches_android_xr_gla|Google launches android xr glasses with Gemini assistant]] · [link](https://digestai.news/story/google-launches-android-xr-glasses-with-gemini-assistant?utm_source=rss) · 📅 Thu, 10 Dec 2026 14:00:00 GMT
+
+## Liên quan
+- [[Radar — Bộ mô hình nhận dạng giọng nói Gemini Transcribe 1 và Live 1]]
+- [[Radar — Kính Thông minh Tích hợp Google Gemini]]

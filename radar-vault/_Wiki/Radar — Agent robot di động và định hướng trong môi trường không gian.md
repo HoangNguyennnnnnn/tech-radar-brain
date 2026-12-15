@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Mobile Manipulation
 - MobileRUA
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-12'
+updated: '2026-12-15'
 ---
 
 # Agent robot di động và định hướng trong môi trường không gian
@@ -41,6 +41,7 @@ updated: '2026-12-12'
 - [[2026-12-10_radar_C-WARP_Confidence-Aware_World-|C-WARP: Confidence-Aware World-Action-Reward Prediction for Long-Range Visual Servoing on Nonholonomic Robots]] · [link](https://arxiv.org/abs/2612.13812) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Điều hướng và lập bản đồ cho robot dựa trên thị giác - ngôn ngữ]]
 - [[Radar — Thiết bị và giải pháp điều khiển robot chuyên dụng]]
 - [[Radar — Giám sát, lọc an toàn và tự cải thiện chính sách robot]]
 - [[Radar — Trí tuệ Nhân tạo Tương tác, Robot và Hệ thống Multi-Agent]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Sim-to-Real
 - RoboRAS
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-12'
+updated: '2026-12-15'
 ---
 
 # Mô phỏng và chuyển giao Sim-to-Real cho robot di chuyển
@@ -40,6 +40,7 @@ updated: '2026-12-12'
 - [[2026-12-09_radar_Unified_SE3_Whole-Body_Traject|Unified SE(3) Whole-Body Trajectory Optimization and Command-Adjustable Agile Motion Imitation for Wheeled-Quadruped Robots]] · [link](https://arxiv.org/abs/2612.11864) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Huấn luyện robot trong môi trường mô phỏng và chuyển giao Sim-to-Real]]
 - [[Radar — Mô phỏng vật lý và chuyển giao Sim-to-Real cho robot]]
 - [[Radar — Rô-bốt xã hội và tương tác vật lý]]
 - [[Radar — Xe tự hành và Mô phỏng Giao thông thông minh]]

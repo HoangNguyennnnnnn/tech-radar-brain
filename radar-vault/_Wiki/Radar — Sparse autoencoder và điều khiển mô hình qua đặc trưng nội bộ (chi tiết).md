@@ -31,7 +31,7 @@ updated: 2026-12-04
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) về điều khiển chế độ suy luận qua kích hoạt nội bộ.
 
-- Can thiệp kích hoạt ngắn ở một lớp transformer (Jacobian steering, 25 hướng) khiến Qwen3 ở chế độ không suy nghĩ chuyển sang suy luận kéo dài [[2026-12-03_radar_A_Brief_Write_Induces_Sustaine|nguồn]]
+- Can thiệp kích hoạt ngắn ở một lớp transformer ([[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|Jacobian steering]], 25 hướng) khiến Qwen3 ở chế độ không suy nghĩ chuyển sang suy luận kéo dài [[2026-12-03_radar_A_Brief_Write_Induces_Sustaine|nguồn]]
 
 ## Nguồn (10)
 - [[2026-12-03_radar_A_Brief_Write_Induces_Sustaine|A Brief Write Induces Sustained Reasoning: Jacobian Steering of Reasoning Modes]] · [link](https://arxiv.org/abs/2612.02867) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

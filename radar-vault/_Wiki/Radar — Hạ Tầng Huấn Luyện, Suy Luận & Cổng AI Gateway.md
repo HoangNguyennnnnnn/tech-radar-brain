@@ -63,7 +63,7 @@ updated: 2026-12-04
 - torchtitan cung cấp bộ công cụ PyTorch-native cho phép huấn luyện mô hình [[Công nghệ Tạo sinh|Generative AI]] quy mô lớn với các kỹ thuật phân mảnh song song N-D (FSDP2, TP, PP, CP, EP).
 - FreeToken đưa khả năng thực thi các mô hình Mixture-of-Experts (MoE) quy mô 290B+ tham số xuống các dòng máy tính cá nhân nhờ quản lý bộ nhớ động và phân phối CPU-GPU.
 - nanochat của Andrej Karpathy tái hiện quy trình huấn luyện LLM đạt năng lực tương đương GPT-2 trên một nút GPU đơn lẻ với chi phí dưới $50.
-- Intel OpenVINO và vLLM Ascend Plugin tiếp tục mở rộng khả năng tối ưu hóa suy luận (inference) trên các nền tảng phần cứng Intel (CPU/GPU/NPU) và Huawei [[Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education &|Ascend]].
+- Intel OpenVINO và vLLM Ascend Plugin tiếp tục mở rộng khả năng tối ưu hóa suy luận (inference) trên các nền tảng phần cứng Intel (CPU/GPU/NPU) và [[Radar — Tăng trưởng Sản lượng Chip AI Ascend và Doanh thu của Huawei|Huawei]] [[Radar — Tài nguyên Đào tạo và Phát triển Kỹ năng Kỹ nghệ AI (AI Engineering Education &|Ascend]].
 - Tập trung vào tối ưu hóa suy luận (inference) và huấn luyện mô hình trên phần cứng cá nhân hoặc edge device.
 - Hỗ trợ đa dạng phần cứng từ CPU, GPU đến các bộ tăng tốc AI chuyên dụng (Intel NPU, Huawei Ascend).
 - Các dự án như **torchtitan** và **nanochat** cung cấp mã nguồn tối giản, dễ tiếp cận cho việc huấn luyện mô hình quy mô lớn.

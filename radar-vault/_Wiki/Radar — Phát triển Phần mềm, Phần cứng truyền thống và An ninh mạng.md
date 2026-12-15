@@ -15,7 +15,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-07-20'
+updated: '2026-12-15'
 ---
 
 # Phát triển Phần mềm, Phần cứng truyền thống và An ninh mạng
@@ -28,7 +28,7 @@ updated: '2026-07-20'
 - Dự án Jamcorder bán thành công 2.500 thiết bị ghi âm MIDI tự động cầm tay, chứng minh quy trình sản xuất phần cứng không quá phức tạp đối với kỹ sư phần mềm.
 - Phim tài liệu "The Java Story" tiết lộ ngôn ngữ Java từng suýt bị Sun Microsystems khai tử vào năm 1994 trước khi được cứu sống nhờ một bản sửa lỗi khẩn cấp trong 3 ngày.
 - Màn hình LG bị phát hiện tự động cài đặt phần mềm quảng cáo [[Radar — Phát triển Phần mềm, Toán học và Công nghệ Truyền thống|McAfee]] thông qua [[Radar — Hệ điều hành & Tương tác người dùng|Windows]] Update mà không cần sự đồng ý của người dùng.
-- Dự án NextBSD được hồi sinh nhằm mục đích đưa các thành phần mã nguồn mở Darwin của Apple lên hệ điều hành FreeBSD.
+- Dự án NextBSD được hồi sinh nhằm mục đích đưa các thành phần mã nguồn mở Darwin của [[Radar — Cập nhật Siri và Rủi ro Trì hoãn Tính năng Ghi âm trên Apple|Apple]] lên hệ điều hành FreeBSD.
 - Các giải pháp bảo mật mới như [[Radar — An toàn AI, Vượt rào và Khả năng Giải thích|T5-CSBoost]] (chống giả mạo văn bản AI) và [[Radar — Phát triển Phần mềm, Toán học và Công nghệ Truyền thống|Random Logit Scaling]] (chống tấn công hộp đen vào mạng nơ-ron) được đề xuất.
 
 ## Chi tiết
@@ -52,6 +52,7 @@ updated: '2026-07-20'
 - [[2026-07-18_radar_Analytical_study_of_the_optima|Analytical study of the optimal combination of binary classifiers based on classifiers-induced partitioning of the training set]] · [link](https://arxiv.org/abs/2607.14889) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Dự án Phần cứng DIY và Tái sử dụng Thiết bị Cũ]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
 - [[Radar — Kỷ nguyên Tác nhân AI (Agentic AI)- Từ phần cứng chuyên dụng đến tối ưu hóa hệ t (chi tiết)]]
 - [[Radar — Phát triển Phần mềm, Toán học và Công nghệ Truyền thống (chi tiết)]]

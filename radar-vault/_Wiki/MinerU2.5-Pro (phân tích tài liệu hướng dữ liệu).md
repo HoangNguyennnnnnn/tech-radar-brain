@@ -1,17 +1,18 @@
 ---
-type: entity
-tags:
-- type/entity
-sources:
-- 2026-12-07_arxiv_260404771_MinerU25-Pro_Pushing_the_Limit
-updated: '2026-12-07'
-status: draft
-source_count: 1
 aliases:
 - MinerU2.5-Pro
 - MinerU
 - MinerU 2.5 Pro
-summary: "Mô hình VLM 1,2B chuyển PDF/ảnh tài liệu thành cấu trúc (bảng, công thức, bố cục); SOTA OmniDocBench v1.6 chỉ nhờ cải tiến dữ liệu, không đổi kiến trúc"
+source_count: 1
+sources:
+- 2026-12-07_arxiv_260404771_MinerU25-Pro_Pushing_the_Limit
+status: draft
+summary: Mô hình VLM 1,2B chuyển PDF/ảnh tài liệu thành cấu trúc (bảng, công thức,
+  bố cục); SOTA OmniDocBench v1.6 chỉ nhờ cải tiến dữ liệu, không đổi kiến trúc
+tags:
+- type/entity
+type: entity
+updated: '2026-12-07'
 ---
 
 # MinerU2.5-Pro (phân tích tài liệu hướng dữ liệu)
@@ -28,7 +29,7 @@ Giữ nguyên kiến trúc 1,2B tham số của MinerU2.5 (VLM tách rời: phâ
 
 ## Huấn luyện 3 giai đoạn
 1. Pre-training quy mô lớn.
-2. Fine-tune trên mẫu khó.
+2. [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|Fine-tune]] trên mẫu khó.
 3. Căn chỉnh bằng GRPO.
 
 ## Kết quả

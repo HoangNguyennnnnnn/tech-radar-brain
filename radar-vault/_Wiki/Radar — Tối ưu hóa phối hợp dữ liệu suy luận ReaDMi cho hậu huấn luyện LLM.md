@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - ReaDMi
 - Data Mixture Optimization
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-12
+updated: '2026-12-15'
 ---
 
 # Tối ưu hóa phối hợp dữ liệu suy luận ReaDMi cho hậu huấn luyện LLM
@@ -33,3 +33,6 @@ updated: 2026-12-12
 
 ## Nguồn (1)
 - [[2026-12-10_radar_ReaDMi_Task-Aware_Optimization|ReaDMi: Task-Aware Optimization of Reasoning Data Mixtures for Large Language Model Post-Training]] · [link](https://arxiv.org/abs/2612.14277) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Đại số Post-Training- Trộn mô hình và chắt lọc kiến thức trên LLM]]

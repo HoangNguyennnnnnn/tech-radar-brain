@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Residual Thinking Injection
 - Soft Thinking
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-12
+updated: '2026-12-15'
 ---
 
 # Kỹ thuật Residual Thinking Injection tăng cường suy luận LLM
@@ -33,3 +33,6 @@ updated: 2026-12-12
 
 ## Nguồn (1)
 - [[2026-12-10_radar_Residual_Thinking_Injection_Re|Residual Thinking Injection: Rethinking Soft Token Signals for LLM Reasoning Enhancement]] · [link](https://arxiv.org/abs/2612.14564) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Khả năng nhận biết và điều kiện hóa vector can thiệp (Injected Concepts)]]

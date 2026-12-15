@@ -1,37 +1,44 @@
 ---
 type: note
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
 aliases:
 - Vera Rubin NVL72
 - MLPerf
 - AI factory
 - chi phí suy luận
 - độ tin cậy GPU
-source_count: 6
+- MLPerf v6.1
+- Nvidia Vera Rubin
+- TensorRT LLM
+- Reinforcement Learning
+- GRPO Benchmark
+updated: '2026-12-15'
 status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
-updated: '2026-12-13'
+source_count: 8
 ---
 
 # Hạ tầng AI quy mô lớn — hiệu năng, chi phí, nhiệt và sự cố phần cứng
 
-> 📄 Thông tin · 6 nguồn · 🗓 🆕 Mới 2026-12-03
+> 📄 Thông tin · 8 nguồn · 🗓 🔄 Cập nhật 2026-12-15
 
 ## Điểm chính
 
-- MLPerf: kiến trúc Vera Rubin ra mắt ở Training v6.1, thắng cả 7 bài, NVL72 nhanh tới 2 lần Blackwell Ultra [[2026-11-21_radar_NVIDIA_Vera_Rubin_NVL72_Achiev|nguồn]]; dẫn đầu MLPerf Endpoints v1.0 đo suy luận agentic [[2026-11-21_radar_NVIDIA_Vera_Rubin_NVL72_Leads_|nguồn]].
-- Vận hành AI factory: [[NVIDIA]] Mission Control phối hợp tính toán, điện, [[Radar — Hạ tầng bán dẫn, Làm mát & Trung tâm dữ liệu (Semiconductor, Cooling & Data Cent|làm mát]] chất lỏng và xử lý rò rỉ [[2026-11-26_radar_Manage_Liquid-Cooled_AI_Factor|nguồn]]; HardwareDx dùng mô hình đồ thị để sửa máy — một máy hỏng có thể làm đình trệ job huấn luyện hàng triệu USD [[2026-11-21_radar_HardwareDx_A_Foundational_Grap|nguồn]].
-- Kinh tế suy luận: khấu hao vốn chiếm 87,3% chi phí mỗi token, điện chỉ 3,7% — gom nhu cầu để không bỏ phí năng lực [[2026-11-27_radar_Stranded_Compute_in_AI_Inferen|nguồn]].
-- Nhiệt và tuổi thọ: GreenDynaMix điều chỉnh độ chính xác theo nhiệt độ GPU khi suy luận MoE liên tục [[2026-11-27_radar_GreenDynaMix_Thermal-Aware_Dyn|nguồn]].
+- Hệ thống Nvidia Vera Rubin đạt thời gian huấn luyện nhanh nhất trong bài kiểm thử học tăng cường MLPerf v6.1 ở quy mô 56, 64 và 1.024 GPU.
+- Bài kiểm thử mới của MLCommons đo lường khả năng giải quyết tác vụ kỹ thuật phần mềm qua khoảng 10 bước huấn luyện.
+- Sử dụng TensorRT LLM làm động cơ sinh phương án (rollout engine) tích hợp các tính năng như cập nhật trọng số trực tiếp (in-flight weight updates).
+- Ở quy mô 64 GPU, Nebius hoàn thành bài thi trong 24.82 phút và Nvidia hoàn thành quy mô 56 GPU trong 28.47 phút.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Hạ tầng AI quy mô lớn — hiệu năng, chi phí, nhiệt và sự cố phần cứng (chi tiết)|Hạ tầng AI quy mô lớn — hiệu năng, chi phí, nhiệt và sự cố phần cứng — chi tiết]]
 
-## Nguồn (6)
+## Nguồn (8)
+- [[2026-12-15_radar_Nvidia_software_helps_Vera_Rub|Nvidia software helps Vera Rubin set fastest MLPerf times at three GPU sizes]] · [link](https://www.aiaffairs.com/technology/nvidia-tensorrt-llm-mlperf-vera-rubin-training/) · 📅 Mon, 14 Dec 2026 19:35:57 +0000
+- [[2026-12-15_radar_NVIDIA_TensorRT_LLM_Delivers_F|NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin]] · [link](https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/) · 📅 2026-12-09T19:27:30Z
 - [[2026-11-27_radar_Stranded_Compute_in_AI_Inferen|Stranded Compute in AI Inference Workloads: Recovering Value Through Demand Aggregation]] · [link](https://arxiv.org/abs/2611.31654) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_GreenDynaMix_Thermal-Aware_Dyn|GreenDynaMix: Thermal-Aware Dynamic Mixed-Precision MoE LLM Inference Systems]] · [link](https://arxiv.org/abs/2611.31737) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_HardwareDx_A_Foundational_Grap|HardwareDx: A Foundational Graph Model System for Datacenter Machine Repairs]] · [link](https://arxiv.org/abs/2611.23398) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
@@ -40,4 +47,6 @@ updated: '2026-12-13'
 - [[2026-11-21_radar_NVIDIA_Vera_Rubin_NVL72_Leads_|NVIDIA Vera Rubin NVL72 Leads Agentic Inference Performance on MLPerf Endpoints v1.0]] · [link](https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0/) · 📅 2026-11-16T15:23:36Z
 
 ## Liên quan
-- [[Radar — Hạ tầng dữ liệu và phần cứng AI]]
+- [[Radar — Hệ sinh thái Phần cứng & Tính toán hiệu năng cao của NVIDIA]]
+- [[Radar — Phần cứng và hạ tầng điện toán cho Physical AI (chi tiết)]]
+- [[Radar — Phần cứng & Kiến trúc hạ tầng tối ưu cho AI Agent]]

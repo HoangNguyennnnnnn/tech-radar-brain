@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-12-04'
+updated: '2026-12-15'
 status: draft
 source_count: 4
 ---
@@ -31,4 +31,5 @@ Với các mô hình lặp (Looped Transformers), LoopD đề xuất cơ chế g
 - [[2026-12-04_radar_InfiX-V1_New_Progressive_Train|InfiX-V1: New Progressive Training Paradigm towards Cost-Efficient Frontier Intelligence]] · [link](https://arxiv.org/abs/2611.41324) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Hệ thống luồng dữ liệu Millrace huấn luyện mô hình dự đoán (Draft Model)]]
 - [[Radar — 2. Tối ưu hóa & Hiệu suất mô hình AI]]

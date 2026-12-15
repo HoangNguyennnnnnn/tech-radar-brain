@@ -40,7 +40,7 @@ Mười tin từ 29/11 đến 05/12 kể một chuỗi liền mạch: một lab 
 ### Tuyên bố chung của Anthropic và OpenAI (05/12)
 
 - Trong mấy tháng qua, khi thử các mô hình chưa phát hành, nhà nghiên cứu của hai lab độc lập tìm ra điểm yếu trong một phần mật mã bảo vệ internet. Điểm yếu nằm ở toán học nền và "luôn tồn tại", không phải lỗi của mô hình. [[2026-12-06_radar_Joint_statement_from_Anthropic|nguồn]]
-- Không ảnh hưởng chuẩn hậu lượng tử của NIST (dựa trên nguyên lý toán học khác) và không phải mối đe doạ tức thời cho công chúng. Các điểm yếu này cũng không liên quan tới các bài mật mã lưới gần đây của Anthropic.
+- Không ảnh hưởng chuẩn hậu lượng tử của NIST (dựa trên nguyên lý toán học khác) và không phải mối đe doạ tức thời cho công chúng. Các điểm yếu này cũng không liên quan tới các bài [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic|mật mã lưới]] gần đây của Anthropic.
 - Hai lab đã báo chính phủ Mỹ và phối hợp quyết định công bố gì, khi nào; thông cáo của chính phủ ngày 02/12 nhắc tới chính các phát hiện này. Tuyên bố không nêu tên thuật toán nào, nên chưa xác nhận tin đồn về ECC P-256.
 - Hai lab rút việc chuyển hệ thống nội bộ sang hậu lượng tử từ "vài năm nữa" xuống nửa đầu 2027, hệ thống quan trọng xong sớm hơn. Họ hạn chế truy cập phát hiện, siết bảo mật quanh các mô hình mạnh nhất, không công bố phương pháp hay mốc thời gian phát hiện, và thêm biện pháp ngăn mô hình giúp tạo tấn công mới vào mật mã phổ biến.
 

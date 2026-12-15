@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-07
+updated: '2026-12-15'
 ---
 
 # Phần cứng và hạ tầng điện toán cho Physical AI — Chi tiết
@@ -26,3 +26,6 @@ updated: 2026-12-07
 - [[2026-12-06_radar_NVIDIA_and_AWS_Bring_Vera_Rubi|NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI]] · [link](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/) · 📅 Tue, 01 Dec 2026 18:00:22 +0000
 - [[2026-12-06_radar_MassRobotics_AWS_NVIDIA_seekin|MassRobotics, AWS, NVIDIA seeking physical AI startups]] · [link](https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/) · 📅 Mon, 30 Nov 2026 21:27:48 +0000
 - [[2026-12-06_radar_Merry_Making_Play_Build_and_Cr|Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season]] · [link](https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/) · 📅 Mon, 23 Nov 2026 17:00:08 +0000
+
+## Liên quan
+- [[Radar — Hạ tầng AI quy mô lớn — hiệu năng, chi phí, nhiệt và sự cố phần cứng]]

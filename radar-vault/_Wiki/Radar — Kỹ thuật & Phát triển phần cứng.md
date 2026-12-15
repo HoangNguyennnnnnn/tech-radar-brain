@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - DeepGEMM
 - Velxio
 - ALVR
 - RAD Debugger
 - ESP32
-updated: '2026-10-14'
-status: draft
 source_count: 8
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-10-14'
 ---
 
 # Kỹ thuật & Phát triển phần cứng

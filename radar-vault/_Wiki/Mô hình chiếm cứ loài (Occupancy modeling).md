@@ -1,18 +1,19 @@
 ---
-type: concept
-tags:
-- type/concept
-sources:
-- 2026-09-24_radar_Targeted_Review_for_AI-Assiste
-updated: '2026-12-14'
-status: draft
-source_count: 1
 aliases:
 - Occupancy model
 - Occupancy modeling
 - mô hình chiếm cứ
 - continuous-score occupancy model
-summary: "Mô hình thống kê sinh thái tách \"loài có mặt ở điểm\" khỏi \"có bị phát hiện không\"; nền của ACORN và giám sát đa dạng sinh học bằng AI"
+source_count: 1
+sources:
+- 2026-09-24_radar_Targeted_Review_for_AI-Assiste
+status: draft
+summary: Mô hình thống kê sinh thái tách "loài có mặt ở điểm" khỏi "có bị phát hiện
+  không"; nền của ACORN và giám sát đa dạng sinh học bằng AI
+tags:
+- type/concept
+type: concept
+updated: '2026-12-14'
 ---
 
 # Mô hình chiếm cứ loài (Occupancy modeling)
@@ -46,7 +47,7 @@ Mô hình chiếm cứ cổ điển chỉ xử lý **âm tính giả** (có mà 
 | Mô hình điểm liên tục "joint" (Rhinehart et al.) | mô hình phân phối điểm ML theo trạng thái phát hiện ẩn, ước lượng chung với tham số sinh thái | khi mô hình điểm sai đặc tả có thể tạo vòng phản hồi |
 | Mô hình "decoupled" của [[ACORN (Active Continuous-Score Occupancy Modeling)]] | hiệu chuẩn điểm chỉ từ điểm + nhãn đã duyệt; thông tin chảy một chiều sang mô hình chiếm cứ | vẫn giả định phân phối điểm dạng Normal theo lớp |
 
-Trong ACORN, điểm phân loại được đổi sang log Bayes factor rồi cộng vào log-odds phát hiện của replicate chưa duyệt. Riêng việc đưa điểm ML vào (chưa duyệt mẫu nào) đã nâng độ đồng thuận với kết luận "đủ nhãn" từ 0,434 lên 0,693 trên dữ liệu âm thanh.
+Trong [[ACORN (Active Continuous-Score Occupancy Modeling)|ACORN]], điểm phân loại được đổi sang log Bayes factor rồi cộng vào log-odds phát hiện của replicate chưa duyệt. Riêng việc đưa điểm ML vào (chưa duyệt mẫu nào) đã nâng độ đồng thuận với kết luận "đủ nhãn" từ 0,434 lên 0,693 trên dữ liệu âm thanh.
 
 ## Giới hạn thường gặp
 
@@ -55,4 +56,4 @@ Trong ACORN, điểm phân loại được đổi sang log Bayes factor rồi c�
 - Cần nhiều lần khảo sát lặp ở mỗi điểm.
 
 ## Liên quan
-- [[ACORN (Active Continuous-Score Occupancy Modeling)]] · Target EIG (Expected Information Gain hướng mục tiêu) · Suy luận khoa học có ML trợ giúp (ML-assisted inference)
+- [[ACORN (Active Continuous-Score Occupancy Modeling)]] · [[Target EIG (Expected Information Gain hướng mục tiêu)]] · [[Suy luận khoa học có ML trợ giúp (ML-assisted inference)]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Tấn công mạng AI
 - Bill Gates
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-12'
+updated: '2026-12-15'
 ---
 
 # Gia tăng nguy cơ tấn công mạng hỗ trợ bởi AI và phản ứng của Chính phủ Mỹ
@@ -43,6 +43,7 @@ updated: '2026-12-12'
 - [[2026-12-12_radar_The_Daily_Saturday_12_December|The Daily · Saturday 12 December 2026 — Anthropic calls catastrophic risk from automated AI R&D uncertain]] · [link](https://ai.info/daily/2026-12-12) · 📅 Sat, 12 Dec 2026 05:00:39 GMT
 
 ## Liên quan
+- [[Radar — Tấn công Mạng AI và Giải pháp Phòng thủ Mạng tại Mỹ]]
 - [[Radar — Các lỗ hổng bảo mật nghiêm trọng và các cuộc tấn công mạng sử dụng AI]]
 - [[Radar — Chuỗi Tấn công Mạng do AI Hỗ trợ vào Hạ tầng Công và Doanh nghiệp]]
 - [[Radar — Chuỗi Tấn công Mạng do AI Hỗ trợ vào Hạ tầng Công và Doanh nghiệp (chi tiết)]]

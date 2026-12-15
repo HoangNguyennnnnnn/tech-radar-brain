@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-09
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-12-15'
 status: draft
 source_count: 2
 ---
@@ -19,3 +23,6 @@ Trong tháng 12/2026, hạ tầng GitHub gặp nhiều trục trặc kỹ thuậ
 ## Nguồn (2)
 - [[2026-12-09_radar_Security_Update_Regarding_Hash|Security Update Regarding HashiCorp CI Systems]] · [link](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844) · 📅 Tue, 08 Dec 2026 12:57:15 +0000
 - [[2026-12-09_radar_GitHub_reports_actions_disrupt|GitHub reports actions disruption and recovery in December 2026]] · [link](https://digestai.news/story/github-reports-actions-disruption-and-recovery-in-december-2026?utm_source=rss) · 📅 Mon, 07 Dec 2026 19:30:37 GMT
+
+## Liên quan
+- [[Radar — Sự cố Gián đoạn Dịch vụ Microsoft 365]]

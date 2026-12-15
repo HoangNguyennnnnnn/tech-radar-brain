@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Sự cố Gián đoạn Hạ tầng CI-CD
 - Dịch vụ Công nghệ
@@ -10,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-09'
+updated: '2026-12-15'
 ---
 
 # Sự cố Gián đoạn Hạ tầng CI/CD và Dịch vụ Công nghệ
@@ -39,4 +39,5 @@ updated: '2026-12-09'
 - [[2026-12-09_radar_GitHub_reports_actions_disrupt|GitHub reports actions disruption and recovery in December 2026]] · [link](https://digestai.news/story/github-reports-actions-disruption-and-recovery-in-december-2026?utm_source=rss) · 📅 Mon, 07 Dec 2026 19:30:37 GMT
 
 ## Liên quan
+- [[Radar — Sự cố Gián đoạn Dịch vụ Microsoft 365]]
 - [[Radar — Nhận thức về giá trị kỹ năng lập trình và tác động của AI trong phát triển phần]]

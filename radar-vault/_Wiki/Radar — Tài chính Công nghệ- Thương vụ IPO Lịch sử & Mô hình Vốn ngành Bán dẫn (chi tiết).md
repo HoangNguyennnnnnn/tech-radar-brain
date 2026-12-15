@@ -1,4 +1,5 @@
 ---
+type: note
 aliases: []
 source_count: 7
 status: archived
@@ -7,8 +8,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-07-13
+updated: '2026-12-15'
 ---
 
 # Tài chính Công nghệ: Thương vụ IPO Lịch sử & Mô hình Vốn ngành Bán dẫn — Chi tiết
@@ -70,4 +70,5 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ, tích hợp 
 - [[2026-07-02_radar_Ashton_Kutcher_leaving_Sound_V|Ashton Kutcher leaving Sound Ventures to launch new VC firm with Morgan Beller]] · [link](https://techcrunch.com/2026/07/01/ashton-kutcher-leaving-sound-ventures-to-launch-new-vc-firm-with-morgan-beller/) · 📅 Wed, 01 Jul 2026 18:47:22 +0000
 
 ## Liên quan
+- [[Radar — Kế hoạch Mở Nhà máy Đóng gói Chip SK Hynix tại Nhật Bản]]
 - [[Radar — Tài chính Công nghệ- Thương vụ IPO Lịch sử & Mô hình Vốn ngành Bán dẫn]]

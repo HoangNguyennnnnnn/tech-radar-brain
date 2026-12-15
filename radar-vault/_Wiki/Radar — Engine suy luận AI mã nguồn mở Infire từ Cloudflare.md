@@ -26,7 +26,7 @@ updated: 2026-12-13
 - Cloudflare mở mã nguồn engine suy luận Infire viết bằng Rust theo giấy phép Apache 2.0.
 - Tốc độ prefill nhanh hơn 44% và decode nhanh hơn 14% so với SGLang 0.5.18 trên mô hình Kimi K2.7 Code.
 - Hỗ trợ kiến trúc phân tách prefill/decode kết hợp giao thức RDMA để truyền bộ nhớ GPU giữa các máy chủ.
-- Tích hợp Rust bindings cho API Python, hỗ trợ tạo văn bản đồng bộ và phát luồng (streaming).
+- Tích hợp Rust bindings cho API Python, hỗ trợ tạo văn bản đồng bộ và phát luồng ([[Radar — VLM cho video và suy luận không gian|streaming]]).
 - Được phát hành làm tài liệu tham khảo kỹ thuật để tối ưu hóa hiệu suất hệ thống [[Radar — Tối Ưu Hóa Tốc Độ và Hạ Tầng Suy Luận Mô Hình AI (Inference)|suy luận AI]].
 
 ## Chi tiết

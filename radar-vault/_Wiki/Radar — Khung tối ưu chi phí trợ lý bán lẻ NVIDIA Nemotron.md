@@ -1,5 +1,11 @@
 ---
-aliases: ["Nemotron 3.5 Super VL", "LangChain", "OpenTelemetry", "Prefix Caching", "Dynamo KV"]
+type: note
+aliases:
+- Nemotron 3.5 Super VL
+- LangChain
+- OpenTelemetry
+- Prefix Caching
+- Dynamo KV
 source_count: 1
 status: draft
 tags:
@@ -7,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: 2026-12-12
+updated: '2026-12-15'
 ---
 
 # Khung tối ưu chi phí trợ lý bán lẻ NVIDIA Nemotron
@@ -29,3 +34,6 @@ updated: 2026-12-12
 
 ## Nguồn (1)
 - [[2026-12-12_radar_Serve_More_Shoppers_at_Once_Sc|Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron]] · [link](https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/) · 📅 2026-12-11T22:36:00Z
+
+## Liên quan
+- [[Radar — Công bố 72 Bộ Dữ liệu Huấn luyện Mở Nemotron của Nvidia]]

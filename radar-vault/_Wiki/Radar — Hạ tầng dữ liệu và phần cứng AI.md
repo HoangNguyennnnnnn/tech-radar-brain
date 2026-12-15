@@ -1,5 +1,8 @@
 ---
-aliases: ["HBM", "trung tâm dữ liệu", "chip Vera Rubin"]
+aliases:
+- HBM
+- trung tâm dữ liệu
+- chip Vera Rubin
 source_count: 6
 status: draft
 tags:
@@ -18,7 +21,7 @@ updated: '2026-12-13'
 ## Điểm chính
 
 - Nvidia thắt chặt kiểm soát sở hữu hệ thống AI cloud để ngăn chặn việc chuyển hướng chip sang [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]].
-- Samsung thu hẹp khoảng cách thị phần HBM với SK hynix xuống còn 9 điểm phần trăm trong Q3/2026.
+- Samsung thu hẹp khoảng cách thị phần HBM với [[Radar — Kế hoạch Mở Nhà máy Đóng gói Chip SK Hynix tại Nhật Bản|SK hynix]] xuống còn 9 điểm phần trăm trong Q3/2026.
 - Các dự án trung tâm dữ liệu tại Ấn Độ (trị giá 200 tỷ USD) đang đối mặt với rủi ro từ các cuộc biểu tình của cộng đồng địa phương.
 - Rowan Digital Infrastructure tạm dừng xây dựng trung tâm dữ liệu 400MW tại Texas do vướng mắc kiểm toán lưới điện.
 

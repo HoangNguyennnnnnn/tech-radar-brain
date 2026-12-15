@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - WhatsApp
 - Getty Images
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-12'
+updated: '2026-12-15'
 ---
 
 # Các điều tra cạnh tranh và tranh chấp pháp lý trong ngành AI
@@ -40,6 +40,7 @@ updated: '2026-12-12'
 - [[2026-12-12_radar_The_Daily_Friday_11_December_2|The Daily · Friday 11 December 2026 — UK investigates Meta over WhatsApp restrictions on rival AI agents]] · [link](https://ai.info/daily/2026-12-11) · 📅 Fri, 11 Dec 2026 05:02:14 GMT
 
 ## Liên quan
+- [[Radar — Điều tra Pháp lý đối với Trợ lý AI Meta Muse]]
 - [[Radar — Kiểm soát Pháp lý & Phản ứng của Dư luận đối với Meta (chi tiết)]]
 - [[Radar — Kiểm soát Pháp lý & Phản ứng của Dư luận đối với Meta]]
 - [[Radar — Công nghệ Tạo sinh và Chỉnh sửa Hình ảnh-Video]]

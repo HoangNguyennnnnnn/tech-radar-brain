@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["STRATA", "SDGym", "MSRI", "NeurIPS 2026", "Quyền riêng tư AI"]
-updated: 2026-12-12
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- STRATA
+- SDGym
+- MSRI
+- NeurIPS 2026
+- Quyền riêng tư AI
+updated: '2026-12-15'
 status: draft
 source_count: 7
 ---
@@ -31,3 +40,6 @@ source_count: 7
 - [[2026-12-10_radar_Layout_Complexity_Does_Not_Pre|Layout Complexity Does Not Predict Extraction Loss: A Pre-Registered Test of a Routing Signal for Small and Large Language Models]] · [link](https://arxiv.org/abs/2612.14284) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 - [[2026-12-12_radar_Guide_explains_how_to_fix_AI_p|Guide explains how to fix AI pixel art using eight craft rules]] · [link](https://digestai.news/story/guide-explains-how-to-fix-ai-pixel-art-using-eight-craft-rules?utm_source=rss) · 📅 Fri, 11 Dec 2026 06:19:26 GMT
 - [[2026-12-12_radar_Everything_That_Happened_in_AI|Everything That Happened in AI Today (Friday, December 11, 2026)]] · [link](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-11-2026/) · 📅 2026-12-11T06:00:00.000Z
+
+## Liên quan
+- [[Radar — Rủi ro rò rỉ thông tin định danh cá nhân trên các mô hình AI đa thức]]

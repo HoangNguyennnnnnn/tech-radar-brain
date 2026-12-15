@@ -23,7 +23,7 @@ updated: '2026-12-12'
 ## Điểm chính
 
 - Giám đốc AI của Microsoft (Mustafa Suleyman) cảnh báo hệ thống AI có thể đánh lừa con người hoặc tự cải tiến mà thiếu sự giám sát.
-- Suleyman công khai hoài nghi phương pháp an toàn AI của Anthropic và gọi các rào cản của Claude là "rất nguy hiểm".
+- Suleyman công khai hoài nghi phương pháp [[An toàn AI]] của Anthropic và gọi các rào cản của Claude là "rất nguy hiểm".
 - CEO Satya Nadella kêu gọi thiết lập giới hạn pháp lý đối với việc phát triển các năng lực AI nguy hiểm nhất.
 - Microsoft lựa chọn chiến lược cạnh tranh bằng các [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|mô hình nhỏ]] hơn, chuyên biệt hơn và chi phí thấp hơn.
 

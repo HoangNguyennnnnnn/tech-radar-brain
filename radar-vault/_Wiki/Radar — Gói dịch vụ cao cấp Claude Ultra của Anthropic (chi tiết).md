@@ -18,7 +18,7 @@ updated: 2026-12-13
 
 Anthropic cập nhật thông tin về gói đăng ký trả phí [[Radar — Gói dịch vụ cao cấp Claude Ultra của Anthropic|Claude Ultra]] dành cho người dùng có nhu cầu xử lý khối lượng công việc lớn. So với gói Pro (cung cấp mức sử dụng gấp 5 lần gói Miễn phí mỗi 5 giờ) và gói Max (gấp 5 lần Pro), gói Ultra nâng giới hạn lên gấp 10 lần gói Pro tính theo tuần. 
 
-Tài khoản đã xác thực sử dụng gói Ultra sẽ không bị giới hạn 5 giờ. Người đăng ký gói này cũng nhận được 200 USD API credit mỗi tháng để xây dựng ứng dụng trực tiếp trên Claude Platform và quyền truy cập vào mô hình cao cấp Fable. Mức giá niêm yết cụ thể cho gói Ultra chưa được công bố chi tiết và có thể thay đổi theo quyết định của Anthropic.
+Tài khoản đã xác thực sử dụng gói Ultra sẽ không bị giới hạn 5 giờ. Người đăng ký gói này cũng nhận được 200 USD [[Radar — Gói dịch vụ cao cấp Claude Ultra của Anthropic|API credit]] mỗi tháng để xây dựng ứng dụng trực tiếp trên Claude Platform và quyền truy cập vào mô hình cao cấp Fable. Mức giá niêm yết cụ thể cho gói Ultra chưa được công bố chi tiết và có thể thay đổi theo quyết định của Anthropic.
 
 ---
 

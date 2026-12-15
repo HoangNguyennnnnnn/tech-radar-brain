@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Decepticon
 - LiteBox
@@ -12,9 +6,15 @@ aliases:
 - LinkSwift
 - PriceAI
 - UniFi Toolkit
-updated: '2026-10-24'
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-24'
 ---
 
 # An ninh mạng, Bảo mật và Mạng riêng tư
@@ -25,7 +25,7 @@ source_count: 6
 
 - Sự xuất hiện của các Agent tự khởi chạy tấn công mô phỏng (Red Team) hoạt động độc lập hoặc tích hợp vào quy trình phát triển qua MCP.
 - Giải pháp Sandbox cấp hệ điều hành (Library OS) nhằm giảm thiểu diện tấn công của nhân (kernel).
-- Công cụ theo dõi mạng nội bộ, so sánh giá dịch vụ AI và các giao diện riêng tư bảo vệ người dùng khỏi theo dõi trực tuyến.
+- Công cụ theo dõi mạng nội bộ, so sánh giá dịch vụ AI và các giao diện [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|riêng tư]] bảo vệ người dùng khỏi theo dõi trực tuyến.
 
 ## Chi tiết
 

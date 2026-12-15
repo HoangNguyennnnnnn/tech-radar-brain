@@ -11,7 +11,7 @@ aliases:
 - Prompt Engineering
 - Agent Frameworks
 - Skills
-updated: '2026-11-01'
+updated: '2026-12-15'
 status: draft
 source_count: 12
 ---
@@ -45,4 +45,5 @@ source_count: 12
 - [[2026-10-21_radar_leepokaiCodync|leepokai/Codync]] · [link](https://github.com/leepokai/Codync)
 
 ## Liên quan
+- [[Radar — Thị phần và Sự Phát triển của Mô hình Mã nguồn Mở]]
 - [[Radar — Tranh luận về triết lý phát triển AI và mô hình cục bộ]]

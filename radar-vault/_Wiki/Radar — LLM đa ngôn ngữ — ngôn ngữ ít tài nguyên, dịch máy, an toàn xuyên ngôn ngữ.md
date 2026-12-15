@@ -1,8 +1,21 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["đa ngôn ngữ", "ngôn ngữ ít tài nguyên", "dịch máy", "Hy-MT3", "code-switching", "hướng từ chối", "trộn ngôn ngữ", "Bielik", "VALIGN"]
-updated: 2026-12-04
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- đa ngôn ngữ
+- ngôn ngữ ít tài nguyên
+- dịch máy
+- Hy-MT3
+- code-switching
+- hướng từ chối
+- trộn ngôn ngữ
+- Bielik
+- VALIGN
+updated: '2026-12-15'
 status: draft
 source_count: 15
 ---
@@ -39,3 +52,6 @@ source_count: 15
 - [[2026-11-24_radar_Hy-MT3_More_Accurate_Robust_an|Hy-MT3: More Accurate, Robust and Practical Multilingual Translation Models in the Wild]] · [link](https://arxiv.org/abs/2611.27673) · 📅 Mon, 23 Nov 2026 00:00:00 -0500
 - [[2026-11-24_radar_Alignment_without_Transfer_Tok|Alignment without Transfer: Tokenization Impacts Cross-lingual Representations during Multilingual Language Model Pretraining]] · [link](https://arxiv.org/abs/2611.27491) · 📅 Mon, 23 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Think_Multilingual_Not_Harder_|Think Multilingual, Not Harder: A Framework for Analyzing and Teaching Code-Switched Reasoning]] · [link](https://arxiv.org/abs/2604.15490) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Sự suy giảm không đồng đều các năng lực ngôn ngữ khi lượng hóa LLM]]

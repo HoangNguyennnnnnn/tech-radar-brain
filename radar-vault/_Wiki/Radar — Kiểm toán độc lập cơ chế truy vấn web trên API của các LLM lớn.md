@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Query Fan-Out
 - LLM API
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-04'
+updated: '2026-12-15'
 ---
 
 # Kiểm toán độc lập cơ chế truy vấn web trên API của các LLM lớn
@@ -36,4 +36,5 @@ updated: '2026-12-04'
 - [[2026-12-04_radar_An_Approach_to_the_External_Au|An Approach to the External Auditing of Query Fan-Out: Derived Queries, Sources, and Observability in Web-Search-Enabled LLM APIs]] · [link](https://arxiv.org/abs/2612.03698) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Chỉ số Tự nhận thức (Self-Awareness Index) ở các LLM hàng đầu]]
 - [[Radar — Trí tuệ Bầy đàn và Đời sống Nhân tạo trong Không gian Mở]]

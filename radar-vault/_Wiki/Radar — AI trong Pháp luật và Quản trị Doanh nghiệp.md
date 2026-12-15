@@ -20,8 +20,8 @@ updated: '2026-08-09'
 ## Điểm chính
 
 - Đề xuất kiến trúc sử dụng luật đã được xác thực hình thức (formally verified law) làm tín hiệu phần thưởng để huấn luyện AI pháp lý tự cải thiện.
-- Nghiên cứu mối quan hệ giữa AI lấy con người làm trung tâm (HCAI) và [[Radar — Quản trị và an toàn AI|rủi ro]] đặc trưng của doanh nghiệp (idiosyncratic risks - IR).
-- HCAI giúp giảm rủi ro đặc trưng của doanh nghiệp bằng cách giảm thiểu rủi ro đạo đức và thúc đẩy sự hiệp đồng giữa người và máy.
+- Nghiên cứu mối quan hệ giữa AI lấy con người làm trung tâm (HCAI) và [[Radar — Quản trị và an toàn AI|rủi ro]] [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] của doanh nghiệp (idiosyncratic risks - IR).
+- HCAI giúp giảm [[Radar — Quản trị và an toàn AI|rủi ro]] đặc trưng của doanh nghiệp bằng cách giảm thiểu rủi ro đạo đức và thúc đẩy sự hiệp đồng giữa người và máy.
 - Các yếu tố như mức độ số hóa và tỷ lệ sở hữu cổ phần của ban điều hành giúp tăng cường hiệu quả giảm rủi ro của HCAI.
 
 ## Chi tiết

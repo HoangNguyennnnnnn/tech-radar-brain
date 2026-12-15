@@ -21,7 +21,7 @@ updated: '2026-07-19'
 - CEO Microsoft [[Radar — Lãnh đạo Microsoft cảnh báo khả năng AI lừa đảo và kêu gọi siết chặt quản lý|Satya Nadella]] cảnh báo các doanh nghiệp đang phải "trả tiền hai lần" khi sử dụng các mô hình AI độc quyền: một lần bằng tiền mặt và một lần bằng dữ liệu kinh doanh nhạy cảm.
 - Hiện tượng "nghịch lý thông tin đảo ngược" khiến các nhà phát triển mô hình AI (như OpenAI, Anthropic) ngày càng hiểu rõ về khách hàng doanh nghiệp, trong khi khách hàng không biết AI học được gì từ họ.
 - Ứng dụng Samsung Health gây tranh cãi khi yêu cầu người dùng đồng ý cho phép sử dụng dữ liệu để huấn luyện AI, nếu không sẽ đối mặt với nguy cơ bị xóa dữ liệu.
-- Xu hướng chuyển dịch sang hạ tầng AI riêng tư (Private Cloud) để bảo vệ dữ liệu cốt lõi thay vì phụ thuộc hoàn toàn vào đám mây công cộng.
+- Xu hướng chuyển dịch sang hạ tầng AI [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|riêng tư]] (Private Cloud) để bảo vệ dữ liệu cốt lõi thay vì phụ thuộc hoàn toàn vào đám mây công cộng.
 
 ## Chi tiết
 

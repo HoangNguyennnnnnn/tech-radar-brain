@@ -45,7 +45,7 @@ Dưới đây là bản note tổng hợp tin công nghệ đã được CẬP N
   - `Claude Quickstarts` (33) hướng dẫn xây dựng ứng dụng hỗ trợ khách hàng, phân tích tài chính và điều khiển máy tính (Computer Use).
   - `Salesforce Skills Library` (41) cung cấp bộ kỹ năng tối ưu cho Agentforce Vibes.
   - `AI Job Search` (46) là khung ứng dụng tìm việc tự động chạy trên Claude Code để đánh giá tin tuyển dụng, viết CV và thư xin việc.
-  - `Magnitude` (59) là agent mã nguồn mở chạy hoàn toàn ngoại tuyến (offline) và riêng tư trên phần cứng cục bộ, tự động đề xuất mô hình phù hợp với cấu hình máy.
+  - `Magnitude` (59) là agent mã nguồn mở chạy hoàn toàn ngoại tuyến (offline) và [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|riêng tư]] trên phần cứng cục bộ, tự động đề xuất mô hình phù hợp với cấu hình máy.
 
 ## Nguồn (22)
 - [[2026-12-10_radar_monid-aimonid|monid-ai/monid]] · [link](https://github.com/monid-ai/monid)

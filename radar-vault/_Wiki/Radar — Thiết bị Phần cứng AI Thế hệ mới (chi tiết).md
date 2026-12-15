@@ -31,7 +31,7 @@ updated: '2026-07-14'
 - **Biến động nhân sự:** OpenAI đang trải qua giai đoạn biến động lớn về nhân sự khi Fidji Simo từ chức, buộc Sam Altman phải tìm kiếm người kế nhiệm trong bối cảnh công ty hướng tới IPO.
 - **Phát triển mô hình:** Ra mắt GPT-5.6, được định vị là mô hình mạnh nhất về an ninh mạng, hỗ trợ các tác vụ phòng thủ như rà soát mã nguồn.
 - **Thay đổi chiến lược sản phẩm:** Công ty chuyển hướng từ việc phát triển trình duyệt riêng (Atlas) sang việc tích hợp sâu vào các nền tảng người dùng đang sử dụng (Chrome, desktop).
-- **Pháp lý:** Vụ kiện với NYT leo thang khi các tài liệu tòa án cho thấy OpenAI đã âm thầm thực hiện các đánh giá nội bộ về việc vi phạm bản quyền từ trước, trái với các lập luận trước đó về việc "không thể truy xuất dữ liệu đào tạo".
+- **Pháp lý:** Vụ kiện với NYT leo thang khi các tài liệu tòa án cho thấy OpenAI đã âm thầm thực hiện các đánh giá nội bộ về việc vi phạm [[Radar — Tranh chấp bản quyền và đạo đức AI|bản quyền]] từ trước, trái với các lập luận trước đó về việc "không thể truy xuất dữ liệu đào tạo".
 
 ## Nguồn (9)
 - [[2026-07-10_radar_Fidji_Simo_steps_down_from_Ope|Fidji Simo steps down from OpenAI’s no. 2 role]] · [link](https://techcrunch.com/2026/07/09/fidji-simo-steps-down-from-openais-no-2-role/) · 📅 Thu, 09 Jul 2026 23:38:00 +0000

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - RLVR Overfitting
 - RBioBench
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-04'
+updated: '2026-12-15'
 ---
 
 # Hạn chế và sai số tồn tại trong đánh giá và thực thi của LLM
@@ -48,6 +48,7 @@ updated: '2026-12-04'
 - [[2026-12-04_radar_LatentCommBench_Benchmarking_a|LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems]] · [link](https://arxiv.org/abs/2612.03355) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Bẫy hoàn thành sớm ở các mô hình ngôn ngữ gọi công cụ]]
 - [[Radar — Đánh giá năng lực, độ tin cậy và các lỗ hổng của LLM-Agent]]
 - [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa]]
 - [[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn]]

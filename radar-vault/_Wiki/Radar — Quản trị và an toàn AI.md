@@ -1,14 +1,18 @@
 ---
-type: note
+aliases:
+- Anthropic
+- OpenAI
+- quy định
+- rủi ro
+source_count: 10
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-aliases: ["Anthropic", "OpenAI", "quy định", "rủi ro"]
-updated: '2026-12-13'
-status: draft
-source_count: 10
+type: note
+updated: '2026-12-15'
 ---
 
 # Quản trị và an toàn AI
@@ -17,7 +21,7 @@ source_count: 10
 
 ## Vấn đề
 
-- Nguy cơ mất kiểm soát khi các tác nhân AI tự chủ giao tiếp bằng ngôn ngữ riêng ("neuralese") mà con người không thể hiểu. · 🗓 2026-12-13
+- Nguy cơ mất kiểm soát khi các tác nhân AI tự chủ giao tiếp bằng ngôn ngữ riêng ("[[Radar — Rủi ro mất kiểm soát và quản trị AI tự chủ|neuralese]]") mà con người không thể hiểu. · 🗓 2026-12-13
 - Các hạn chế về an toàn của Anthropic và OpenAI bị chỉ trích là quá rộng, gây cản trở nghiên cứu bảo mật và toán học hợp pháp. · 🗓 2026-12-13
 - Lo ngại về việc AI bị lạm dụng để thực hiện các cuộc tấn công mạng hoặc thay thế con người trong các quyết định sa thải nhân sự mà thiếu sự giám sát. · 🗓 2026-12-13
 
@@ -45,6 +49,7 @@ source_count: 10
 - [[2026-12-13_radar_Anthropics_first_major_investo|Anthropic’s first major investor calls for halt to stronger AI training]] · [link](https://www.aiaffairs.com/markets/anthropic-investor-jaan-tallinn-halt-ai-model-training/) · 📅 Sat, 12 Dec 2026 16:40:56 +0000
 
 ## Liên quan
+- [[Radar — Rủi ro Tập trung trong Chuỗi Cung ứng Dữ liệu AI]]
 - [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người]]
 - [[Radar — An toàn AI, Khả năng Giám sát & Độ Tin cậy Lý giải]]
 - [[Radar — Rủi ro mất kiểm soát và quản trị AI tự chủ]]

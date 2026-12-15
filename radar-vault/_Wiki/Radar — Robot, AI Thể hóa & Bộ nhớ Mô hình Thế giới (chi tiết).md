@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-13
-status: draft
 source_count: 20
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-13
 ---
 
 # Robot, AI Thể hóa & Bộ nhớ Mô hình Thế giới — Chi tiết
@@ -28,7 +32,7 @@ source_count: 20
 *   **Bộ nhớ, mô phỏng và tư duy:**
     *   Ở mảng bộ nhớ dài hạn, DUNE giải quyết vấn đề các kết luận phụ thuộc (derived memories) bị sai lệch khi thông tin gốc thay đổi bằng cách lan truyền cập nhật trên đồ thị phụ thuộc, đạt mức cải thiện F1 trung bình 9,6 điểm trên bộ benchmark DRM-bench (3.200 kịch bản).
     *   CALICO khắc phục sai số quá tự tin khi ghép nối các mô hình thế giới chuyên biệt bằng cách tổng hợp phân phối sai số thay vì dự đoán điểm, giúp giảm hối tiếc (regret) theo hàm logarit.
-    *   Các framework như FireNav (11) và RoboEscape (10) cung cấp môi trường mô phỏng thực tế để kiểm tra khả năng tư duy đa bước (System 2) của robot.
+    *   Các framework như FireNav (11) và RoboEscape (10) cung cấp [[Radar — Agent tìm kiếm và deep research — huấn luyện, đánh giá, đa phương thức|môi trường mô phỏng]] thực tế để kiểm tra khả năng tư duy đa bước (System 2) của robot.
 
 ## Nguồn (20)
 - [[2026-12-09_radar_Exploring_Visual_Representatio|Exploring Visual Representations for World-Action Models]] · [link](https://arxiv.org/abs/2612.12528) · 📅 Wed, 09 Dec 2026 00:00:00 -0500

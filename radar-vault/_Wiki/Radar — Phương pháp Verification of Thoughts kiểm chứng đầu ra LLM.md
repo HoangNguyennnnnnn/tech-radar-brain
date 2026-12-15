@@ -11,7 +11,7 @@ aliases:
 - Chain of Thought
 - Unsupervised Verification
 - Factuality
-updated: '2026-12-12'
+updated: '2026-12-15'
 status: draft
 source_count: 1
 ---
@@ -35,4 +35,5 @@ source_count: 1
 - [[2026-12-10_radar_Verification_of_Thoughts_Lever|Verification of Thoughts: Leveraging Intermediate Thoughts for Unsupervised LLM Output Verification]] · [link](https://arxiv.org/abs/2612.14731) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Hiệu chỉnh độ tin cậy mô hình suy luận bằng LD-SFT]]
 - [[Radar — Kiểm chứng hình thức và bảo đảm có chứng minh cho hệ AI]]

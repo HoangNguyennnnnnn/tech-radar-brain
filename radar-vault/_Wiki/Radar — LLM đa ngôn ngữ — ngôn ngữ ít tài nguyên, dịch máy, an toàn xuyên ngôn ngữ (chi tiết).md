@@ -31,7 +31,7 @@ updated: 2026-12-04
 - 'Nghĩ [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] thay vì nghĩ nhiều hơn': khung phân tích và dạy suy luận trộn mã ([[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|code-switching]]) trong mô hình suy luận. [[2026-11-21_radar_Think_Multilingual_Not_Harder_|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
-4 bài arXiv (3/12) về an toàn, cấu trúc và giá trị của mô hình đa ngôn ngữ.
+4 bài arXiv (3/12) về an toàn, cấu trúc và giá trị của mô hình [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]].
 
 - Tấn công trộn nhiều ngôn ngữ theo từng token có thể làm mô hình khó nhận ra ý đồ xấu; trên 17 nhóm trộn 4 ngôn ngữ và 3 mô hình (Qwen2.5-7B, Llama-3.1-8B, Aya-Expanse-8B), hướng từ chối lấy từ tiếng Anh hay từ chính câu trộn đều tăng tỉ lệ từ chối 14–35 điểm % [[2026-12-03_radar_What_Gets_Lost_in_the_Mix_Revi|nguồn]]
 - Lặp hoặc bỏ một khối 1–4 lớp liên tiếp (không đổi trọng số) trên 3 mô hình tiếng Ba Lan Bielik 4.5B, 7B, 11B để đo độ dư thừa của các lớp [[2026-12-03_radar_Layer_duplication_and_redundan|nguồn]]

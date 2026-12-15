@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-13'
+updated: '2026-12-15'
 ---
 
 # Tình hình tài chính và nguy cơ gián đoạn hạ tầng trung tâm dữ liệu AI
@@ -42,6 +42,7 @@ updated: '2026-12-13'
 - [[2026-12-12_radar_Nscale_pauses_Anthropic_datace|Nscale pauses Anthropic datacentre work in West Virginia to fix financing]] · [link](https://digestai.news/story/nscale-pauses-west-virginia-ai-data-center-construction-amid-nvidia-lo?utm_source=rss) · 📅 Thu, 10 Dec 2026 04:04:14 GMT
 
 ## Liên quan
+- [[Radar — Rủi ro Tập trung trong Chuỗi Cung ứng Dữ liệu AI]]
 - [[Radar — Hạ tầng dữ liệu và phần cứng AI]]
 - [[Radar — Hạ tầng và Áp lực Năng lượng của Trung tâm Dữ liệu AI (chi tiết)]]
 - [[Radar — Giới hạn Tăng trưởng Mô hình và Báo cáo Tài chính NVIDIA]]

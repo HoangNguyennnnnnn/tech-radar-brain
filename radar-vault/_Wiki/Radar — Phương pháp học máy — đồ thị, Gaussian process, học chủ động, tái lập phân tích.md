@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - học đồ thị
 - Gaussian process
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-15'
 ---
 
 # Phương pháp học máy — đồ thị, Gaussian process, học chủ động, tái lập phân tích
@@ -51,3 +51,6 @@ updated: 2026-12-04
 - [[2026-11-21_radar_Risk-Controlled_Correction_for|Risk-Controlled Correction for Frozen Multimodal Models under Missing Modalities]] · [link](https://arxiv.org/abs/2611.23886) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Fast_and_Memory-Light_Evaluati|Fast and Memory-Light Evaluation of Density-Based Clusterings with the DISCO Index in R]] · [link](https://arxiv.org/abs/2611.25114) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Evaluating_invariance_training|Evaluating invariance training with certified answer-changing controls in neural graph algorithms]] · [link](https://arxiv.org/abs/2611.23907) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Phân tích toán học về khả năng phân loại Gaussian Mixture của mạng Leaky ReLU]]

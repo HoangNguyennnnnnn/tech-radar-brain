@@ -21,7 +21,7 @@ updated: '2026-08-28'
 - **Bộ nhớ tự học và đồ thị quan hệ**:
   - **RuVector** kết hợp giữa embedding ngữ nghĩa cục bộ, truy xuất vector bền vững, mối quan hệ đồ thị (graph relationships) và kiểm soát vòng đời bộ nhớ. RuVector học hỏi từ kết quả ghi nhận và phản hồi thực tế (feedback learning) thay vì chỉ đọc dữ liệu đơn thuần. Người dùng có thể lưu trữ và truy xuất nhanh chóng thông qua các lệnh CLI đơn giản mà không cần máy chủ cơ sở dữ liệu.
 - **Tìm kiếm cá nhân hóa tích hợp AI**:
-  - **Hister** là công cụ tìm kiếm riêng tư chạy cục bộ. Nó lập chỉ mục toàn văn (full-text) các trang web người dùng đã truy cập (qua tiện ích mở rộng Firefox/Chrome) và các tệp tin cá nhân. Hister hỗ trợ tìm kiếm ngữ nghĩa (semantic search) tùy chọn và có thể kết nối trực tiếp với các trợ lý AI thông qua giao thức Model Context Protocol (MCP).
+  - **Hister** là công cụ tìm kiếm [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|riêng tư]] chạy cục bộ. Nó lập chỉ mục toàn văn (full-text) các trang web người dùng đã truy cập (qua tiện ích mở rộng Firefox/Chrome) và các tệp tin cá nhân. Hister hỗ trợ tìm kiếm ngữ nghĩa (semantic search) tùy chọn và có thể kết nối trực tiếp với các trợ lý AI thông qua giao thức Model Context Protocol (MCP).
 
 ---
 

@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["Alto", "Salesforce Agentforce", "DoorDash", "Instinct", "SMB AI Agent", "Đặt hàng qua tin nhắn"]
-updated: 2026-12-09
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+aliases:
+- Alto
+- Salesforce Agentforce
+- DoorDash
+- Instinct
+- SMB AI Agent
+- Đặt hàng qua tin nhắn
+updated: '2026-12-15'
 status: draft
 source_count: 3
 ---
@@ -26,3 +36,6 @@ source_count: 3
 - [[2026-12-09_radar_SmallBusinessLoans_launches_Al|SmallBusinessLoans launches Alto, an AI agent built on Salesforce Agentforce]] · [link](https://digestai.news/story/smallbusinessloans-launches-alto-an-ai-agent-built-on-salesforce-agent?utm_source=rss) · 📅 Tue, 08 Dec 2026 17:43:30 GMT
 - [[2026-12-09_radar_DoorDash_partners_with_Instinc|DoorDash partners with Instinct for agent‑led text ordering]] · [link](https://digestai.news/story/doordash-partners-with-instinct-for-agentled-text-ordering?utm_source=rss) · 📅 Mon, 07 Dec 2026 23:21:34 GMT
 - [[2026-12-09_radar_Salesforce_survey_shows_50_of_|Salesforce survey shows 50% of SMBs use AI agents, 54% lack in‑house expertise]] · [link](https://digestai.news/story/salesforce-survey-shows-50-of-smbs-use-ai-agents-54-lack-inhouse-exper?utm_source=rss) · 📅 Tue, 08 Dec 2026 16:00:00 GMT
+
+## Liên quan
+- [[Radar — Sự Phát triển của AI Agent trong Tài chính và Doanh nghiệp]]

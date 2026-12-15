@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-updated: '2026-12-12'
+updated: '2026-12-15'
 status: draft
 source_count: 3
 ---
@@ -28,4 +28,5 @@ Tại Úc, Woolworths — chuỗi siêu thị lớn nhất quốc gia — bị t
 - [[2026-12-10_radar_Nvidia_says_most_data_posted_b|Nvidia says most data posted by hackers came from a supplier’s network]] · [link](https://www.aiaffairs.com/news/nvidia-hackers-data-third-party-supplier/) · 📅 Thu, 10 Dec 2026 00:16:00 +0000
 
 ## Liên quan
+- [[Radar — Tấn công Mạng AI và Giải pháp Phòng thủ Mạng tại Mỹ]]
 - [[Radar — Gia tăng nguy cơ tấn công mạng hỗ trợ bởi AI và phản ứng của Chính phủ Mỹ]]

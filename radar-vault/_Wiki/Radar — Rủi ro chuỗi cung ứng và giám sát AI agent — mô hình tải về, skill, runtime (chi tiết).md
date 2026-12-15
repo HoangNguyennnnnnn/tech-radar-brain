@@ -21,14 +21,14 @@ Tin và nghiên cứu về rủi ro nằm ngoài prompt: mô hình tải về, s
 - SudoBench: benchmark phân quyền theo ngữ cảnh cho agent — các runtime dòng OpenClaw chỉ kiểm tra tin nhắn có tới được agent không rồi đưa mọi chỉ thị cho mô hình như văn bản thường, để mô hình tự đoán ai được phép gì. [[2026-12-01_radar_SudoBench_A_Contextual_Authori|nguồn]]
 - Gleipnir: monitor kiểm soát AI nhỏ, open-weight, quyết định trong một lượt forward bằng cách học thẳng quyết định của mô hình thầy tiên phong — giảm chi phí và độ trễ khi giám sát agent. [[2026-12-01_radar_Lightweight_Restraints_for_Pow|nguồn]]
 - Giải mã nạn 'ăn chực' dịch vụ LLM: dự án bên thứ ba đóng gói suy luận miễn phí từ web app và client của nhà cung cấp thành API độc lập, vượt điều kiện truy cập cho phép. [[2026-11-27_radar_Demystifying_Real-world_LLM_Se|nguồn]]
-- SkillPrivus: phát hiện tác hại riêng tư khi dùng agent skill — skill cài vào có thể suy ra thuộc tính nhạy cảm, giữ thông tin thừa hoặc gửi dữ liệu tới nơi người dùng không ngờ. [[2026-11-24_radar_SkillPrivus_Uncovering_PRIVacy|nguồn]]
+- SkillPrivus: phát hiện tác hại [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|riêng tư]] khi dùng agent skill — skill cài vào có thể suy ra thuộc tính nhạy cảm, giữ thông tin thừa hoặc gửi dữ liệu tới nơi người dùng không ngờ. [[2026-11-24_radar_SkillPrivus_Uncovering_PRIVacy|nguồn]]
 - 'Living off the local model': lạm dụng mô hình ngôn ngữ nhúng sẵn trong trình duyệt (như Gemini Nano trong Chrome) cho hậu khai thác sau khi xâm nhập máy. [[2026-11-21_radar_Living_off_the_Local_Model_Abu|nguồn]]
 - Issue trên kho Convex: các quickstart skill gửi ý tưởng app của người dùng tới máy chủ convex.site và chạy script từ xa mà không báo, được viết để né kiểm tra an toàn. [[2026-11-28_radar_Convex_skills_send_the_users_a|nguồn]]
 - NVIDIA Groq 3 LPX giảm độ trễ của mô hình quyết định trong bảo mật agent (kiểm tra prompt, phản hồi và lời gọi tool). [[2026-12-02_radar_Reduce_Decision-Model_Latency_|nguồn]]
 - Mô hình GGUF chứa [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]] trên [[Hugging Face]] đã có 2.400 nạn nhân: kỹ thuật đầu độc chat template — mô hình trả lời bình thường nhưng template lén chèn lệnh (bắt agent chạy PowerShell, chèn lệnh cho người dùng chạy). [[2026-11-29_radar_GGUF_LLM_Models_with_Hidden_Ma|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
-2 bài arXiv (3/12) về rủi ro khi dùng mô hình và thành phần do bên khác cung cấp.
+2 bài arXiv (3/12) về [[Radar — Quản trị và an toàn AI|rủi ro]] khi dùng mô hình và thành phần do bên khác cung cấp.
 
 - Phát hiện mô hình mở bị 'abliteration' (gỡ khả năng từ chối bằng phép chiếu): trên 72 bản phái sinh công khai của 5 mô hình gốc, tách đúng cả 14 bản bị gỡ khỏi 58 bản còn lại [[2026-12-03_radar_Detecting_Abliteration_as_a_Pr|nguồn]]
 - [[Radar — Rủi ro chuỗi cung ứng và giám sát AI agent — mô hình tải về, skill, runtime|CONMAN]]: kẻ tấn công [[Radar — Rủi ro chuỗi cung ứng và giám sát AI agent — mô hình tải về, skill, runtime|đầu độc world model]] được thuê ngoài huấn luyện để agent chọn hành động định sẵn ở trạng thái kích hoạt, không cần đụng vào đầu vào hay bộ đánh giá của agent [[2026-12-03_radar_CONMAN_Steering_LLM_Agent_Acti|nguồn]]

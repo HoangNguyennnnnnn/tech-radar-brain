@@ -1,0 +1,18 @@
+---
+type: note
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
+updated: 2026-12-15
+status: draft
+source_count: 1
+---
+
+# Tài liệu Tham chiếu Kiến trúc Mã nguồn Mở Arm — Chi tiết
+
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Tài liệu Tham chiếu Kiến trúc Mã nguồn Mở Arm]] · 1 nguồn · 🗓 2026-12-15
+
+## Tổng hợp đầy đủ
+
+Dự án tài liệu cộng đồng dành cho kiến trúc vi xử lý Arm (Armv8-A và Armv9-A) xác nhận đã nhận được sự đồng ý chính thức từ tập đoàn Arm Limited để tiếp tục duy trì hoạt động. Trang web cung cấp cơ sở dữ liệu tra cứu nhanh toàn bộ tập lệnh (Base, SIMD, SVE, SME) và các thanh ghi hệ thống cho các nhà phát triển phần mềm hệ thống và phần cứng.
+
+## Nguồn (1)
+- [[2026-12-15_radar_Permission_received_from_Arm_t|Permission received from Arm to keep running this site]] · [link](https://arm.jonpalmisc.com/?date=20261214) · 📅 Mon, 14 Dec 2026 18:28:49 +0000

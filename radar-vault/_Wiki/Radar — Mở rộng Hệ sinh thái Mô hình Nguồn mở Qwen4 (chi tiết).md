@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-12-09'
+updated: '2026-12-15'
 ---
 
 # Mở rộng Hệ sinh thái Mô hình Nguồn mở Qwen4 — Chi tiết
@@ -26,4 +26,5 @@ Kiến trúc Qwen4 tập trung giải quyết bài toán suy luận hiệu quả
 - [[2026-12-04_radar_Qwen4-35B-A3B|Qwen4-35B-A3B]] · [link](https://huggingface.co/Qwen/Qwen4-35B-A3B) · 📅 Fri, 04 Dec 2026 02:12:12 +0000
 
 ## Liên quan
+- [[Radar — Khắc phục định kiến vị trí trong mô hình ra quyết định với Rev]]
 - [[Radar — Phát triển và Triển khai Mô hình Ngôn ngữ Cục bộ (Local LLM)]]

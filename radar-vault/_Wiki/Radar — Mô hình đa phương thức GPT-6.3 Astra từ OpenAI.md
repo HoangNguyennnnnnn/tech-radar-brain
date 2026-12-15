@@ -14,27 +14,35 @@ aliases:
 - Artificial Analysis
 - mô hình đa phương thức
 - toán học
-updated: '2026-12-13'
+- Sam Altman
+- Persistent Reasoning
+updated: '2026-12-15'
 status: draft
-source_count: 7
+source_count: 12
 ---
 
 # Mô hình đa phương thức GPT-6.3 Astra từ OpenAI
 
-> 📄 Thông tin · 7 nguồn · 🗓 🔄 Cập nhật 2026-12-13
+> 📄 Thông tin · 12 nguồn · 🗓 🔄 Cập nhật 2026-12-15
 
 ## Điểm chính
 
-- OpenAI ra mắt GPT-6.3 Astra với khả năng xử lý trực tiếp âm thanh và video, không cần chuyển đổi sang văn bản hay khung hình.
-- Chế độ "persistent mode" cho phép mô hình làm việc độc lập trên các tác vụ phức tạp trong hơn một ngày.
-- Hiệu suất giải toán tăng từ 67,3% lên 78,5%; tốc độ phản hồi nhanh hơn 25%.
-- OpenAI công bố 12 bản thảo nghiên cứu khẳng định đã chứng minh được 3 giả thuyết toán học lớn (Schanuel, abc, Riemann).
+- OpenAI ra mắt GPT-6.3 Astra với khả năng xử lý trực tiếp âm thanh và video không qua bản ghi chữ hay ảnh tĩnh.
+- Tích hợp chế độ "suy luận bền bỉ" (persistent reasoning) cho phép mô hình hoạt động độc lập lên tới 24 giờ.
+- Tạo video 2D/3D và mô hình hóa thông qua việc tự động sinh mã nguồn kết hợp công cụ tạo ảnh.
+- Lãnh đạo Epic Games đánh giá đây là bước ngoặt cho việc sáng tạo nội dung 3D.
+- CEO Sam Altman khẳng định mô hình không phải là hệ thống tự cải tiến đệ quy (RSI) và lấy an toàn làm lợi thế cạnh tranh.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI (chi tiết)|Mô hình đa phương thức GPT-6.3 Astra từ OpenAI — chi tiết]]
 
-## Nguồn (7)
+## Nguồn (12)
+- [[2026-12-15_radar_GPT-63_Astra_is_a_beast_at_vid|GPT-6.3 Astra is a beast at video creation and 3D modeling]] · [link](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) · 📅 Tue, 15 Dec 2026 00:41:50 +0000
+- [[2026-12-15_radar_OpenAIs_GPT-63_Astra_Can_Think|OpenAI's GPT-6.3 Astra Can Think for 24 Hours, But Is It Worth the Cost?]] · [link](https://www.theneuron.ai/news/gpt-6-3-astra-persistent-reasoning/) · 📅 2026-12-14T10:07:40.448Z
+- [[2026-12-15_radar_Everything_That_Happened_in_AI|Everything That Happened in AI Today (Monday, December 14, 2026)]] · [link](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/) · 📅 2026-12-14T04:55:35.479Z
+- [[2026-12-15_radar_OpenAI_releases_GPT-63_Astra_f|OpenAI releases GPT-6.3 Astra for video and code]] · [link](https://digestai.news/story/openai-releases-gpt-6-3-astra-for-video-and-code?utm_source=rss) · 📅 Fri, 11 Dec 2026 19:22:00 GMT
+- [[2026-12-15_radar_OpenAI_launches_Astra_63_model|OpenAI launches Astra 6.3 model amid calls to slow AI race]] · [link](https://digestai.news/story/openai-launches-astra-6-3-model-amid-calls-to-slow-ai-race?utm_source=rss) · 📅 Fri, 11 Dec 2026 06:59:00 GMT
 - [[2026-12-13_radar_The_Daily_Sunday_13_December_2|The Daily · Sunday 13 December 2026 — OpenAI releases GPT-6.3 Astra with persistent mode and audio input]] · [link](https://ai.info/daily/2026-12-13) · 📅 Sun, 13 Dec 2026 05:00:40 GMT
 - [[2026-12-13_radar_GPT-63_Astra_matches_62_Astras|GPT-6.3 Astra matches 6.2 Astra's API rates at $8/1M input and $40/1M output tokens, with a 25% speed boost and 3x the usage for Plus, Pro, and Business users]] · [link](https://digestai.news/story/openai-launches-gpt-6-3-astra-with-native-audio-and-video-skills?utm_source=rss) · 📅 Fri, 11 Dec 2026 20:20:00 GMT
 - [[2026-12-13_radar_OpenAI_releases_GPT-63_Astra_w|OpenAI releases GPT-6.3 Astra with direct audio-video processing]] · [link](https://digestai.news/story/openai-reports-gpt-6-2-astra-matches-expert-resolutions-on-some-cryoem?utm_source=rss) · 📅 Thu, 10 Dec 2026 20:57:06 GMT
@@ -44,4 +52,7 @@ source_count: 7
 - [[2026-12-12_radar_GPT-63_Astra_is_1_point_behind|GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task]] · [link](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) · 📅 Fri, 11 Dec 2026 21:12:51 +0000
 
 ## Liên quan
-- [[Radar — AI Tự chủ Khám phá Tri thức Khoa học ngoài Yêu cầu]]
+- [[Radar — OpenAI hoãn lịch ra mắt thiết bị phần cứng tiêu dùng sang năm 2027]]
+- [[Radar — OpenAI hoãn lịch ra mắt thiết bị phần cứng tiêu dùng sang năm 2027 (chi tiết)]]
+- [[Radar — Bản tin Tổng hợp An ninh Mạng, Doanh thu và Nghiên cứu AI]]
+- [[Radar — Ứng dụng và tài nguyên phát triển AI từ OpenAI]]

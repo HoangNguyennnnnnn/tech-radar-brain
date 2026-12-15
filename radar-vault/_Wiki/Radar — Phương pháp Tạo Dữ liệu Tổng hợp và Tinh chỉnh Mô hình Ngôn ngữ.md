@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - MarketingSynth
 - Synthetic Data
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-05'
+updated: '2026-12-15'
 ---
 
 # Phương pháp Tạo Dữ liệu Tổng hợp và Tinh chỉnh Mô hình Ngôn ngữ
@@ -41,4 +41,5 @@ updated: '2026-12-05'
 - [[2026-12-05_radar_DECoR_Boosting_Coding_LLMs_Thr|DECoR: Boosting Coding LLMs Through Disciplined and Scalable Code Pre-Training Data Comment Rewriting]] · [link](https://arxiv.org/abs/2612.05203) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Đánh giá mô hình ngôn ngữ lớn qua dữ liệu tổng hợp và định kiến]]
 - [[Radar — Kỹ thuật Tối ưu Thuật toán, Hợp nhất Mô hình và Giải mã Tri thức (LLM]]

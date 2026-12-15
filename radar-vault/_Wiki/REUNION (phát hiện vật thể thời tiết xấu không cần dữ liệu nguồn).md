@@ -1,24 +1,25 @@
 ---
-type: concept
 aliases:
 - REUNION
 - Contrastive Hypergraph Source-free Domain Adaptive Object Detection
 - SFDA object detection adverse weather
 - Source-Free Domain Adaptation
-summary: "Phương pháp source-free domain adaptation dùng hypergraph để detector thích nghi mưa/tuyết/sương/đêm chỉ với ảnh không nhãn (NeurIPS 2026 poster)"
-tags:
-- type/concept
+source_count: 1
 sources:
 - 2026-12-14_REUNION_Contrastive_Hypergraph_Source-fr
-updated: '2026-12-14'
 status: draft
-source_count: 1
+summary: Phương pháp source-free domain adaptation dùng hypergraph để detector thích
+  nghi mưa/tuyết/sương/đêm chỉ với ảnh không nhãn (NeurIPS 2026 poster)
+tags:
+- type/concept
+type: concept
+updated: '2026-12-14'
 ---
 
 # REUNION (phát hiện vật thể thời tiết xấu không cần dữ liệu nguồn)
 
 > 📄 *Contrastive Hypergraph Source-free Domain Adaptive Object Detection in Adverse Weathers* · NeurIPS 2026 poster · Jicheng Yuan, Tung Kieu, Duc Manh Nguyen, Manfred Hauswirth, Danh Le-Phuoc · [OpenReview](https://openreview.net/forum?id=TAXQQlBzoz) · [PDF](https://openreview.net/pdf/e7ea5033747a3fb50ae5d3e045fffd5420e2304f.pdf)
-> ⚠️ Trang này viết từ bản tóm lược (Lacuna Research) — **chưa đọc toàn văn PDF** (OpenReview chặn trình thu thập tự động).
+> ⚠️ Trang này viết từ bản tóm lược (Lacuna Research) — **chưa đọc toàn văn [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]]** (OpenReview chặn trình thu thập tự động).
 
 ## Vấn đề
 

@@ -5,8 +5,12 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-aliases: ["Gavin Newsom", "California", "Ngắt kết nối AI khẩn cấp", "Mã hóa dữ liệu"]
-updated: '2026-12-12'
+aliases:
+- Gavin Newsom
+- California
+- Ngắt kết nối AI khẩn cấp
+- Mã hóa dữ liệu
+updated: '2026-12-15'
 status: draft
 source_count: 1
 ---
@@ -31,4 +35,5 @@ source_count: 1
 - [[2026-12-12_radar_Newsom_orders_California_AI_sh|Newsom orders California AI shutdown plans and stronger encryption]] · [link](https://www.aiaffairs.com/government/newsom-california-ai-shutdown-encryption-order/) · 📅 Fri, 11 Dec 2026 21:00:56 +0000
 
 ## Liên quan
+- [[Radar — Chính sách Quản lý An toàn và Bản quyền AI tại Mỹ]]
 - [[Radar — Đề xuất Đạo luật và Nỗ lực Ban hành Quy định Kiểm soát AI]]

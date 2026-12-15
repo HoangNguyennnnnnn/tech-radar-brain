@@ -10,7 +10,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-04'
+updated: '2026-12-15'
 ---
 
 # Trí tuệ Bầy đàn và Đời sống Nhân tạo trong Không gian Mở
@@ -33,6 +33,7 @@ updated: '2026-12-04'
 - [[2026-07-02_radar_Wisdom_Of_The_AI_Crowd_Investi|Wisdom Of The (AI) Crowd: Investigating Artificial Swarm Intelligence In Large Language Models]] · [link](https://arxiv.org/abs/2606.31404) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Chỉ số Tự nhận thức (Self-Awareness Index) ở các LLM hàng đầu]]
 - [[Radar — Kiểm toán độc lập cơ chế truy vấn web trên API của các LLM lớn]]
 - [[Radar — Tâm lý học nhận thức và Hành vi con người khi dùng AI]]
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents) (chi tiết)]]

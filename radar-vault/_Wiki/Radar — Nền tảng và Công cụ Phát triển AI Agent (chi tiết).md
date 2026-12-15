@@ -75,7 +75,7 @@ Thị trường [[AI Agent]] đang chứng kiến sự bùng nổ với hàng lo
 - **Model Context Protocol (MCP) Integrations** (15, 28, 29, 37, 56, 59): Giao thức mở rộng khả năng tương tác hệ thống của agent, hỗ trợ kết nối trực tiếp với Home Assistant (15), Firebase (29) và nhiều nền tảng khác.
 
 ### Đánh giá, Kiểm thử và Kỹ năng
-- **OpenSpec** (7): Phương pháp phát triển dựa trên đặc tả (SDD) cho trợ lý lập trình AI.
+- **OpenSpec** (7): Phương pháp phát triển dựa trên đặc tả (SDD) cho trợ lý [[Radar — Quy trình Lập trình Kết hợp Gemini Neon và Claude Code|lập trình AI]].
 - **Serena** (28): IDE cho [[AI Agent]], cung cấp công cụ truy xuất, chỉnh sửa, gỡ lỗi qua giao thức **[[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &|MCP]]**.
 - **[[Radar — Tác nhân AI tự động hóa Quy trình & Giao dịch|git-ai]]** (12): [[Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng|Tiện ích]] mở rộng Git liên kết code với agent/model/prompt tạo ra nó.
 - **[[Radar — Nền tảng và Công cụ Phát triển AI Agent|OpenCodeReview]]** (35, 40): Công cụ CLI đánh giá code bằng AI, sử dụng kiến trúc lai để bình luận chi tiết ở cấp độ dòng.

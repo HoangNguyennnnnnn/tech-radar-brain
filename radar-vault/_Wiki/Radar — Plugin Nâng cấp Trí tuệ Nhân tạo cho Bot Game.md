@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - CS2-Bot-Improver
 - Counter-Strike 2
 - Bot AI
 - Game Plugin
-updated: '2026-11-30'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-11-30'
 ---
 
 # Plugin Nâng cấp Trí tuệ Nhân tạo cho Bot Game
@@ -22,7 +22,7 @@ source_count: 1
 ## Điểm chính
 
 - CS2-Bot-Improver là plugin dành cho Counter-Strike 2 giúp cải thiện khả năng ngắm bắn (aim), di chuyển và chiến thuật của Bot.
-- Hỗ trợ cài đặt trên cả máy khách (client offline) và máy chủ riêng (dedicated server).
+- Hỗ trợ cài đặt trên cả máy khách (client offline) và máy chủ riêng ([[Radar — Dự án tái cấu trúc game Minecraft bằng ngôn ngữ Rust|dedicated server]]).
 
 ## Chi tiết
 

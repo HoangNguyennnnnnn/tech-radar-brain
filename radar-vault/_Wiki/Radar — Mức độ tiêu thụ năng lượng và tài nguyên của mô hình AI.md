@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - OpenAI Environmental Impact
 - ChatGPT Power Consumption
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-10'
+updated: '2026-12-15'
 ---
 
 # Mức độ tiêu thụ năng lượng và tài nguyên của mô hình AI
@@ -35,6 +35,7 @@ updated: '2026-12-10'
 - [[2026-12-10_radar_OpenAI_reports_median_ChatGPT_|OpenAI reports median ChatGPT query uses 0.33 watt-hours and 0.002 milliliters of water]] · [link](https://digestai.news/story/openai-reports-median-chatgpt-query-uses-0-33-watt-hours-and-0-002-mil?utm_source=rss) · 📅 Wed, 09 Dec 2026 21:02:22 GMT
 
 ## Liên quan
+- [[Radar — Giải mã Huyền thoại và Thực tế Vận hành của Ngành AI]]
 - [[Radar — Khảo sát mức độ tiêu thụ tin tức qua chatbot AI]]
 - [[Radar — Tác động môi trường của AI]]
 - [[Radar — Tác động môi trường của AI (chi tiết)]]

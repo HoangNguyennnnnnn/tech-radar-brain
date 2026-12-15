@@ -1,17 +1,18 @@
 ---
-type: concept
-tags:
-- type/concept
-sources:
-- 2026-09-24_radar_Targeted_Review_for_AI-Assiste
-updated: '2026-12-14'
-status: draft
-source_count: 1
 aliases:
 - ACORN
 - Active Continuous-Score Occupancy Modeling
 - Targeted Review for AI-Assisted Biodiversity Surveys
-summary: "Phương pháp chọn mẫu cho chuyên gia duyệt khi AI gán nhãn dữ liệu sinh thái, tối ưu kết luận khoa học thay vì độ chính xác bộ phân loại (Best Paper NeurIPS 2026)"
+source_count: 1
+sources:
+- 2026-09-24_radar_Targeted_Review_for_AI-Assiste
+status: draft
+summary: Phương pháp chọn mẫu cho chuyên gia duyệt khi AI gán nhãn dữ liệu sinh thái,
+  tối ưu kết luận khoa học thay vì độ chính xác bộ phân loại (Best Paper NeurIPS 2026)
+tags:
+- type/concept
+type: concept
+updated: '2026-12-14'
 ---
 
 # ACORN (Active Continuous-Score Occupancy Modeling)
@@ -43,9 +44,9 @@ Câu hỏi của paper: **với ngân sách duyệt có hạn, nên đưa chuyê
                  3) Tiêu chí dừng: khi duyệt thêm không còn đổi kết luận
 ```
 
-1. **Mô hình sinh thái.** Dựa trên Mô hình chiếm cứ loài (Occupancy modeling). Điểm ML được mô hình hoá bằng hai phân phối Normal theo lớp (phát hiện / không phát hiện), đổi thành log Bayes factor rồi cộng vào log-odds phát hiện của mẫu chưa duyệt; mẫu đã duyệt dùng nhãn chuyên gia. Khác mô hình "joint" trước đó (Rhinehart et al.): phần hiệu chuẩn điểm chỉ học từ điểm + nhãn đã duyệt, thông tin chỉ chảy một chiều sang mô hình chiếm cứ — tránh vòng phản hồi sai khi mô hình điểm bị đặc tả sai.
-2. **Chính sách duyệt Target EIG (Expected Information Gain hướng mục tiêu).** Mục tiêu φ gồm xác suất chiếm cứ từng điểm khảo sát và các hệ số hồi quy chiếm cứ/phát hiện. Ước lượng bằng mẫu hậu nghiệm + xấp xỉ Gaussian + chiếu PCA, không cần fit lại mô hình cho từng ứng viên. Khởi động bằng vài lô max-score cho tới khi có ít nhất một nhãn dương.
-3. **Tiêu chí dừng.** So 3 cách: chẩn đoán MCMC R̂, ngưỡng "lợi ích kỳ vọng" còn lại, ngưỡng "độ dịch chuyển hậu nghiệm". Tác giả nhấn mạnh dừng là **bài toán ra quyết định**, không phải chẩn đoán hội tụ: R̂ thấp chỉ cho biết mô hình dùng được, chưa chứng tỏ duyệt thêm hết đổi kết luận. Ngưỡng bảo thủ tốn thêm duyệt nhưng ít hối tiếc; ngưỡng mạnh tay tiết kiệm nhưng dừng trước khi hệ số ổn định; mỗi loài có thể dừng ở số lượt khác nhau.
+1. **Mô hình sinh thái.** Dựa trên [[Mô hình chiếm cứ loài (Occupancy modeling)]]. Điểm ML được mô hình hoá bằng hai phân phối Normal theo lớp (phát hiện / không phát hiện), đổi thành log Bayes factor rồi cộng vào log-odds phát hiện của mẫu chưa duyệt; mẫu đã duyệt dùng nhãn chuyên gia. Khác mô hình "joint" trước đó (Rhinehart et al.): phần hiệu chuẩn điểm chỉ học từ điểm + nhãn đã duyệt, thông tin chỉ chảy một chiều sang mô hình chiếm cứ — tránh vòng phản hồi sai khi mô hình điểm bị đặc tả sai.
+2. **Chính sách duyệt [[Target EIG (Expected Information Gain hướng mục tiêu)]].** Mục tiêu φ gồm xác suất chiếm cứ từng điểm khảo sát và các hệ số hồi quy chiếm cứ/phát hiện. Ước lượng bằng mẫu hậu nghiệm + xấp xỉ Gaussian + chiếu PCA, không cần fit lại mô hình cho từng ứng viên. Khởi động bằng vài lô max-score cho tới khi có ít nhất một nhãn dương.
+3. **Tiêu chí dừng.** So 3 cách: chẩn đoán [[Radar — Phương pháp lấy mẫu SPIFFY-MCMC cho mô hình xác suất phức tạp|MCMC]] R̂, ngưỡng "lợi ích kỳ vọng" còn lại, ngưỡng "độ dịch chuyển hậu nghiệm". Tác giả nhấn mạnh dừng là **bài toán ra quyết định**, không phải chẩn đoán hội tụ: R̂ thấp chỉ cho biết mô hình dùng được, chưa chứng tỏ duyệt thêm hết đổi kết luận. Ngưỡng bảo thủ tốn thêm duyệt nhưng ít hối tiếc; ngưỡng mạnh tay tiết kiệm nhưng dừng trước khi hệ số ổn định; mỗi loài có thể dừng ở số lượt khác nhau.
 
 ## Thí nghiệm
 
@@ -57,7 +58,7 @@ Câu hỏi của paper: **với ngân sách duyệt có hạn, nên đưa chuyê
 
 - **Chuẩn so sánh ("oracle")**: mô hình chiếm cứ fit trên **toàn bộ nhãn thật**.
 - **4 thước đo đồng thuận với oracle**: độ khớp xác suất chiếm cứ từng điểm; tương quan thứ hạng điểm (Spearman — quan trọng cho chọn khu ưu tiên bảo tồn); tỷ lệ hệ số chiếm cứ có cùng kết luận (+/−/không rõ); tỷ lệ hệ số phát hiện cùng kết luận.
-- **Baseline chính sách**: Random, Max-score (chọn điểm ML cao nhất — cách ngành sinh thái hay dùng), PPU (độ bất định dự đoán), BALD.
+- **Baseline chính sách**: Random, Max-score (chọn điểm ML cao nhất — cách ngành sinh thái hay dùng), PPU (độ [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]] dự đoán), BALD.
 
 ## Kết quả
 
@@ -72,12 +73,12 @@ Câu hỏi của paper: **với ngân sách duyệt có hạn, nên đưa chuyê
 - Chỉ mô hình **một loài, một mùa**; chưa có mô hình nhiều loài và hiệu ứng ngẫu nhiên không gian.
 - Chính sách tham lam theo lô, tiện ích xấp xỉ → không đảm bảo tối ưu toàn cục; bằng chứng hiện là thực nghiệm, chưa có đảm bảo hội tụ.
 - Bỏ đuôi loài rất hiếm (khó mô hình ngay cả khi đủ nhãn).
-- Chưa trả lời: nên dùng nhãn duyệt để fine-tune bộ phân loại hay để cấp bằng chứng cho mô hình phía sau.
+- Chưa trả lời: nên dùng nhãn duyệt để [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]] bộ phân loại hay để cấp bằng chứng cho mô hình phía sau.
 
 ## Thông điệp chung
 
-Khi AI gán nhãn dữ liệu khoa học, công sức chuyên gia nên được phân bổ theo **kết luận cuối cùng cần trả lời**, không theo độ chính xác của bộ phân loại. Đây là một ví dụ cụ thể của hướng Suy luận khoa học có ML trợ giúp (ML-assisted inference).
+Khi AI [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|gán nhãn]] dữ liệu khoa học, công sức chuyên gia nên được phân bổ theo **kết luận cuối cùng cần trả lời**, không theo độ chính xác của bộ phân loại. Đây là một ví dụ cụ thể của hướng [[Suy luận khoa học có ML trợ giúp (ML-assisted inference)]].
 
 ## Liên quan
 - Mô hình chiếm cứ loài (Occupancy modeling) · Target EIG (Expected Information Gain hướng mục tiêu) · Suy luận khoa học có ML trợ giúp (ML-assisted inference)
-- Cùng nhóm Sara Beery (MIT) tại NeurIPS 2026: MOVEBENCH (Best Paper track Evaluations & Datasets).
+- Cùng nhóm Sara Beery (MIT) tại NeurIPS 2026: [[MoveBench (benchmark dự báo di chuyển động vật hoang dã)|MOVEBENCH]] (Best Paper track Evaluations & Datasets).

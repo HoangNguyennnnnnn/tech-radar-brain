@@ -11,7 +11,7 @@ aliases:
 - Weisfeiler-Lehman
 - Graph Embeddings
 - Possible World Semantics
-updated: '2026-12-05'
+updated: '2026-12-15'
 status: draft
 source_count: 1
 ---
@@ -34,4 +34,6 @@ source_count: 1
 - [[2026-12-04_radar_E-WL_Sampling-Free_Uncertain_G|E-WL: Sampling-Free Uncertain Graph Embeddings]] · [link](https://arxiv.org/abs/2612.03503) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Cấu trúc không gian vector dựa trên khung ngữ nghĩa (Semantic Frames)]]
+- [[Radar — Cá nhân hóa biểu diễn từ ngữ theo nhận thức con người]]
 - [[Radar — Trích xuất Tri thức, Phân tích Ngôn ngữ và Ứng dụng AI Chuyên ngành]]

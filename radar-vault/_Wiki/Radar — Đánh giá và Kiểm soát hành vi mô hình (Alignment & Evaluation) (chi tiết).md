@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-13
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-15'
 status: draft
 source_count: 9
 ---
@@ -26,3 +30,6 @@ Các nghiên cứu này phản ánh những thách thức trong việc căn ch�
 - [[2026-12-09_radar_Can_LLM_Interviewers_Hear_What|Can LLM Interviewers Hear What Is Not Said: A Benchmark and Human Interview Corpus for Deep Listening]] · [link](https://arxiv.org/abs/2612.12757) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_BRIDGE_A_Bias_Register-Integra|BRIDGE: A Bias Register-Integrated Dataset for Generalized Evaluation of LLM Bias Detection]] · [link](https://arxiv.org/abs/2612.12091) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_Argument_Strength_at_Scale_Bay|Argument Strength at Scale: Bayesian Relevance vs. Conditional Probability in Large Language Models]] · [link](https://arxiv.org/abs/2612.12407) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — -Bẫy đồng thuận- trong hệ thống ra quyết định kết hợp Con người - AI]]

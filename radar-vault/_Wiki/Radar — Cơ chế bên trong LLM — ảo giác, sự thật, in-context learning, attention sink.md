@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - diễn giải cơ chế
 - ảo giác
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-15'
 ---
 
 # Cơ chế bên trong LLM — ảo giác, sự thật, in-context learning, attention sink
@@ -47,3 +47,6 @@ updated: 2026-12-04
 - [[2026-11-21_radar_Geometric_Factual_Recall_in_Tr|Geometric Factual Recall in Transformers]] · [link](https://arxiv.org/abs/2605.12426) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Capturing_In-Context_Learning_|Capturing In-Context Learning Dynamics with Task Operators]] · [link](https://arxiv.org/abs/2610.01054) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_BOS_Summary_The_First_Token_Ma|BOS Summary: The First Token Matters]] · [link](https://arxiv.org/abs/2611.23508) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Khả năng nhận biết và điều kiện hóa vector can thiệp (Injected Concepts)]]

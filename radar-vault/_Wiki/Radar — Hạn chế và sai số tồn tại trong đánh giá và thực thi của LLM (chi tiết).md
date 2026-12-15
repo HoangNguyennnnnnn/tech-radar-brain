@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 6
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
+type: note
 updated: '2026-12-12'
-status: draft
-source_count: 6
 ---
 
 # Hạn chế và sai số tồn tại trong đánh giá và thực thi của LLM — Chi tiết
@@ -20,7 +20,7 @@ Nghiên cứu về RLVR trên tập dữ liệu toán MATH-Perturb chỉ ra rằ
 
 Trong lĩnh vực lập trình chuyên biệt, RBioBench (296 tác vụ Bioconductor/Pharmaverse) phát hiện các agent sửa lỗi chạy được mã nhờ phản hồi thực thi (tăng tỷ lệ qua bài từ 55.4% lên 82.4%), nhưng 25% trong số đó vẫn ra kết quả phân tích sai ngầm định do gọi sai hàm hoặc tham số không tồn tại. Tương tự, MergeReady-Bench đánh giá agent trên 50 tác vụ GitHub thực tế cho thấy tỷ lệ mã đạt chuẩn Merge-Ready (đáp ứng tiêu chuẩn code review, bảo mật, báo cáo trung thực) chỉ đạt từ 11% đến 26%, không tương quan với chi phí suy luận của mô hình.
 
-Đối với mô hình thị giác-ngôn ngữ (VLM), việc can thiệp ép bản đồ chú ý (attention map) khớp chính xác với vật thể (tăng gấp 12 lần) không làm tăng hiệu suất giải bài toán căn chỉnh thị giác, chứng minh chú ý thị giác tốt không đủ để kết luận mô hình hiểu hình ảnh. Trong hệ thống multi-agent, LatentCommBench chứng minh phương pháp truyền trạng thái ẩn (latent communication) thất bại trước giao tiếp văn bản đơn thuần ở cả môi trường chia sẻ đầu vào lẫn truyền bằng chứng riêng tư.
+Đối với mô hình thị giác-ngôn ngữ (VLM), việc can thiệp ép bản đồ chú ý (attention map) khớp chính xác với vật thể (tăng gấp 12 lần) không làm tăng hiệu suất giải bài toán căn chỉnh thị giác, chứng minh chú ý thị giác tốt không đủ để kết luận mô hình hiểu hình ảnh. Trong hệ thống multi-agent, LatentCommBench chứng minh phương pháp truyền trạng thái ẩn (latent communication) thất bại trước giao tiếp văn bản đơn thuần ở cả môi trường chia sẻ đầu vào lẫn truyền bằng chứng [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|riêng tư]].
 
 ---
 

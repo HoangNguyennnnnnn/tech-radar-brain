@@ -28,7 +28,7 @@ updated: 2026-12-03
 
 - Các ứng dụng ghi chú và quản lý tri thức tích hợp AI ([[Radar — Trợ lý AI desktop cục bộ, ứng dụng bàn làm việc và tự động hóa tác vụ|EdgeEver]], [[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent|Obsidian]]-second-brain) tập trung vào quyền sở hữu dữ liệu (local-first).
 - `AiSOC` mang tư duy vận hành an ninh mạng (SOC) vào AI để giám sát và triage các mối đe dọa.
-- `Jan` và `anarlog` nhấn mạnh vào tính riêng tư, chạy hoàn toàn offline trên máy tính cá nhân.
+- `Jan` và `anarlog` nhấn mạnh vào tính [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|riêng tư]], chạy hoàn toàn offline trên máy tính cá nhân.
 - EdgeEver là ứng dụng ghi chú AI-native thay thế Evernote/Obsidian, hỗ trợ chạy 100% miễn phí trên Serverless Cloudflare hoặc Docker.
 - anarlog cung cấp giải pháp ghi chú họp riêng tư cục bộ (thay thế Granola), thu âm trực tiếp từ thiết bị không cần bot tham gia cuộc gọi.
 - obsidian-second-brain mở rộng bộ nhớ dài hạn cho 8 loại [[AI Agent]] (Claude Code, Codex, Cursor, Grok...) ngay trong [[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent|Obsidian]] vault dạng tệp [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]].

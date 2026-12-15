@@ -22,8 +22,8 @@ updated: 2026-09-13
   - `freecad-mcp` cung cấp một máy chủ MCP cho phép điều khiển phần mềm FreeCAD trực tiếp từ Claude Desktop bằng ngôn ngữ tự nhiên để thiết kế các bộ phận cơ khí 3D (như mặt bích, xe đồ chơi) từ bản vẽ 2D hoặc mô tả.
   - `pascalorg/editor` là trình chỉnh sửa kiến trúc 3D (React Three Fiber + WebGPU) tích hợp dịch vụ MCP chạy ngầm để kết nối với agent.
 - **An ninh mạng & Tình báo lỗ hổng**:
-  - `cve-mcp-server` cung cấp cho Claude 27 công cụ tình báo bảo mật trên 21 API (NVD, EPSS, CISA KEV, Shodan, VirusTotal), giúp tự động hóa việc đánh giá và tính điểm [[Radar — Quản trị và an toàn AI|rủi ro]] của CVE.
-  - `hexstrike-ai` là nền tảng tự động hóa pentest dựa trên MCP, cho phép [[AI Agent]] chạy hơn 150 công cụ bảo mật để phát hiện lỗ hổng và săn lỗi nhận thưởng (bug bounty).
+  - `cve-mcp-server` cung cấp cho Claude 27 công cụ tình báo bảo mật trên 21 API (NVD, EPSS, [[Radar — Tấn công Mạng AI và Giải pháp Phòng thủ Mạng tại Mỹ|CISA]] KEV, Shodan, VirusTotal), giúp tự động hóa việc đánh giá và tính điểm [[Radar — Quản trị và an toàn AI|rủi ro]] của CVE.
+  - `hexstrike-ai` là nền tảng tự động hóa [[Radar — Công cụ OSINT & Kiểm thử Bảo mật Tự động|pentest]] dựa trên MCP, cho phép [[AI Agent]] chạy hơn 150 công cụ bảo mật để phát hiện lỗ hổng và săn lỗi nhận thưởng (bug bounty).
   - `spiderfoot` tự động hóa OSINT cho tình báo mối đe dọa và lập bản đồ bề mặt tấn công với hơn 200 mô-đun, tích hợp SQLite và giao diện web/CLI.
 - **Điều khiển thiết bị**: 
   - `escrcpy` hỗ trợ hiển thị và điều khiển thiết bị Android trên máy tính, tích hợp tính năng "Copilot" (trợ lý AI dựa trên giao thức MCP) hỗ trợ trò chuyện đa mô hình, thực hiện các lệnh điều khiển thiết bị thông minh bằng nhiều mô hình ngôn ngữ, kết hợp với tính năng kịch bản tự động hóa nhận diện hình ảnh trên màn hình.

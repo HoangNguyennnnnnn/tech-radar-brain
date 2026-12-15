@@ -1,8 +1,19 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["Scientific ML", "VQ-SAD", "RetroTrim", "Text2Flowsheet", "LEVDA", "CFD", "Dynamical Systems"]
-updated: 2026-12-09
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+aliases:
+- Scientific ML
+- VQ-SAD
+- RetroTrim
+- Text2Flowsheet
+- LEVDA
+- CFD
+- Dynamical Systems
+updated: '2026-12-15'
 status: draft
 source_count: 8
 ---
@@ -32,3 +43,6 @@ source_count: 8
 - [[2026-12-09_radar_LEVDA_Latent_Ensemble_Variatio|LEVDA: Latent Ensemble Variational Data Assimilation via Differentiable Dynamics]] · [link](https://arxiv.org/abs/2602.19406) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_Trustworthy_Retrosynthesis_Eli|Trustworthy Retrosynthesis: Eliminating Hallucinations with a Diverse Ensemble of Reaction Scorers]] · [link](https://arxiv.org/abs/2510.10645) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_Text2Flowsheet_Generating_DWSI|Text2Flowsheet: Generating DWSIM-Ready Flowsheets from Natural Language Descriptions]] · [link](https://arxiv.org/abs/2612.11849) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Chắt lọc mô hình suy luận từ Black-Box bằng MinCPSD]]

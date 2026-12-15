@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Web-Check
 - Blackbird
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: 2026-09-19
+updated: '2026-12-15'
 ---
 
 # Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)
@@ -45,6 +45,7 @@ updated: 2026-09-19
 - [[2026-08-07_radar_AdventDevInckudu|AdventDevInc/kudu]] · [link](https://github.com/AdventDevInc/kudu)
 
 ## Liên quan
+- [[Radar — Công cụ Tìm kiếm Dữ liệu và Trợ lý Hỗ trợ Khách hàng]]
 - [[Radar — Công cụ và Nền tảng Giám sát & Cảnh báo]]
 - [[Radar — Công cụ OSINT và Kiểm thử Bảo mật Tự động]]
 - [[Radar — Tiện ích hệ thống, Ứng dụng Desktop & Bảo mật thông tin (OSINT)]]

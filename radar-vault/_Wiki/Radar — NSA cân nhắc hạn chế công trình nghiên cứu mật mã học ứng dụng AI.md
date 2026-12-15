@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - NSA
 - Cryptography
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-08'
+updated: '2026-12-15'
 ---
 
 # NSA cân nhắc hạn chế công trình nghiên cứu mật mã học ứng dụng AI
@@ -33,5 +33,6 @@ updated: '2026-12-08'
 - [[2026-12-07_radar_NSA_weighing_restrictions_on_A|NSA weighing restrictions on AI-powered cryptography work]] · [link](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) · 📅 Sun, 06 Dec 2026 20:29:13 +0000
 
 ## Liên quan
+- [[Radar — Đề xuất Phân loại Bảo mật Nghiên cứu AI Tiên tiến]]
 - [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic]]
 - [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic (chi tiết)]]

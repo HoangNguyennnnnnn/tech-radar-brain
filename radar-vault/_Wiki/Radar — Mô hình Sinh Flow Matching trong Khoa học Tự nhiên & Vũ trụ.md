@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Dirichlet Flow Matching", "Surrogate Model", "Trajectory Optimization", "Lunar Flyby", "Discrete Flow Matching"]
-updated: 2026-12-04
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Dirichlet Flow Matching
+- Surrogate Model
+- Trajectory Optimization
+- Lunar Flyby
+- Discrete Flow Matching
+updated: '2026-12-15'
 status: draft
 source_count: 2
 ---
@@ -24,3 +33,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-12-04_radar_Generalized_Dirichlet_Flow_Mat|Generalized Dirichlet Flow Matching. A Generative Model for Discrete Data Applied to Biology and Chemistry]] · [link](https://arxiv.org/abs/2612.03943) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_Flow_Matching-Based_Surrogate_|Flow Matching-Based Surrogate Model for Solar-Perturbed Lunar Flyby Tours]] · [link](https://arxiv.org/abs/2612.03631) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tối ưu hóa Bayes đa độ chính xác SA-MFBO cho bài toán số chiều cao]]

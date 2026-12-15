@@ -14,7 +14,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-12-13'
+updated: '2026-12-15'
 ---
 
 # Công nghiệp Robot và Tự động hóa
@@ -26,7 +26,7 @@ updated: '2026-12-13'
 - [[Radar — Ứng dụng AI trong Công nghiệp và Robot|Hai Robotics]] đạt cột mốc 20.000 robot HaiClimber, tăng gấp đôi trong 3 tháng.
 - Black Forest Labs mua lại mimic robotics, thành lập bộ phận robot để phát triển hệ thống điều khiển FLUX-mimic.
 - Công nghệ REAClutch mới giúp giảm trọng lượng và tiêu thụ điện năng cho robot đeo trên người (wearable).
-- Instinct mở rộng sang Android và RCS sau khi bị Meta hạn chế trên WhatsApp.
+- Instinct mở rộng sang [[Radar — Trợ lý AI Instinct mở rộng trên Ứng dụng Nhắn tin|Android]] và RCS sau khi bị Meta hạn chế trên WhatsApp.
 
 ## Chi tiết
 
@@ -41,4 +41,5 @@ updated: '2026-12-13'
 - [[2026-12-13_radar_Agencies_retake_programmatic_c|Agencies retake programmatic control, hand it to AI agents?]] · [link](https://digestai.news/story/agencies-retake-programmatic-control-hand-it-to-ai-agents?utm_source=rss) · 📅 Fri, 11 Dec 2026 05:01:00 GMT
 
 ## Liên quan
+- [[Radar — Trợ lý AI Instinct mở rộng trên Ứng dụng Nhắn tin]]
 - [[Radar — Ứng dụng AI trong Công nghiệp và Robot]]

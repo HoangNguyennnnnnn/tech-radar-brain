@@ -4,7 +4,12 @@ aliases:
 - Model 7
 - R&D AI
 - Trọng số mô hình
-source_count: 2
+- Anthropic Model 7
+- Automated AI Research Risk
+- Dario Amodei
+- AI Safety
+- Pretraining Delay
+source_count: 5
 status: draft
 tags:
 - type/radar
@@ -12,35 +17,40 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-12-12'
+updated: '2026-12-15'
 ---
 
 # Anthropic hoãn huấn luyện mô hình mới và nâng mức rủi ro tự động hóa R&D AI
 
-> ⚠️ Vấn đề · 2 nguồn · 🗓 🆕 Mới 2026-12-12
+> ⚠️ Vấn đề · 5 nguồn · 🗓 🔄 Cập nhật 2026-12-15
 
 ## Vấn đề
 
 - Các biện pháp bảo mật hiện tại của toàn ngành chưa đủ mạnh để ngăn chặn các bên có năng lực cao đánh cắp trọng số mô hình AI tiên tiến. · 🗓 2026-12-12
 - Đánh giá [[Radar — Quản trị và an toàn AI|rủi ro]] từ việc AI tự động hóa nghiên cứu và phát triển (R&D) chuyển sang trạng thái "không xác định" (uncertain), làm tăng nguy cơ sai lệch mục tiêu (misalignment). · 🗓 2026-12-12
+- Mức độ [[Radar — Quản trị và an toàn AI|rủi ro]] từ việc AI tự động hóa nghiên cứu đã vượt ngưỡng an toàn, với việc mô hình tự xây dựng các bản nâng cấp sẵn sàng cho sản xuất. · 🗓 2026-12-15
+- Chưa có phòng thí nghiệm AI nào sở hữu hệ thống phòng thủ đủ mạnh để ngăn chặn kẻ tấn công tinh vi đánh cắp trọng số mô hình. · 🗓 2026-12-15
+- Năng lực của các mô hình thế hệ mới vượt quá khả năng đánh giá và kiểm soát an toàn chắc chắn của con người. · 🗓 2026-12-15
 
 ## Điểm chính
 
-- Anthropic hoãn giai đoạn tiền huấn luyện (pretraining) cho mô hình tiên phong tiếp theo đến tháng 1/2027.
-- Điều chỉnh đánh giá rủi ro từ R&D AI tự động hóa từ mức "thấp" sang "không xác định".
-- Đánh giá rủi ro sai lệch mục tiêu (misalignment) tăng từ "rất thấp" lên mức "thấp" đối với hệ thống hàng đầu hiện tại (Model 7).
-- Áp dụng thời gian chờ 14 ngày trước khi sử dụng các mô hình tiên phong mới cho nghiên cứu khả năng AI.
-- Tăng cường đầu tư vào các cụm máy tính hạn chế để bảo vệ trọng số mô hình khỏi nguy cơ đánh cắp.
+- Anthropic nâng mức cảnh báo rủi ro nghiên cứu AI tự động từ "thấp" lên "không xác định" sau khi Mô hình 7 (Model 7) vượt ngưỡng năng lực.
+- Lần đầu tiên ghi nhận AI tự phát triển các cải tiến phần mềm hoàn chỉnh từ đầu đến cuối để đưa vào vận hành.
+- Anthropic tạm hoãn quá trình tiền huấn luyện (pretraining) mô hình chủ lực tiếp theo đến tháng 1 để nâng cao căn chỉnh an toàn.
+- CEO Dario Amodei chia sẻ trên 60 Minutes về viễn cảnh sẵn sàng ngừng phát triển các mô hình thông minh hơn nếu không đảm bảo an toàn.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Anthropic hoãn huấn luyện mô hình mới và nâng mức rủi ro tự động hóa R&D AI (chi tiết)|Anthropic hoãn huấn luyện mô hình mới và nâng mức rủi ro tự động hóa R&D AI — chi tiết]]
 
-## Nguồn (2)
+## Nguồn (5)
+- [[2026-12-15_radar_Anthropic_raises_automated_AI_|Anthropic raises automated AI research risk to uncertain after Model 7 threshold]] · [link](https://digestai.news/story/anthropic-raises-risk-rating-for-ai-research-automation-to-uncertain?utm_source=rss) · 📅 Fri, 11 Dec 2026 12:24:00 GMT
+- [[2026-12-15_radar_What_Dario_Amodei_Told_60_Minu|What Dario Amodei Told 60 Minutes About Claude, China, and the Future of Humanity]] · [link](https://www.theneuron.ai/news/dario-amodei-60-minutes-interview/) · 📅 2026-12-14T15:19:22.599Z
+- [[2026-12-15_radar_Claude_users_want_safer_AI|😺 Claude users want safer AI]] · [link](https://www.theneuron.ai/newsletter/claude-users-want-safer-ai/) · 📅 2026-12-14T10:16:00.622Z
 - [[2026-12-12_radar_The_Daily_Saturday_12_December|The Daily · Saturday 12 December 2026 — Anthropic calls catastrophic risk from automated AI R&D uncertain]] · [link](https://ai.info/daily/2026-12-12) · 📅 Sat, 12 Dec 2026 05:00:39 GMT
 - [[2026-12-12_radar_Anthropic_raises_AI_RD_risk_to|Anthropic raises AI R&D risk to uncertain, delays next model]] · [link](https://digestai.news/story/anthropic-raises-ai-r-d-risk-to-uncertain-delays-next-model?utm_source=rss) · 📅 Thu, 10 Dec 2026 00:00:00 GMT
 
 ## Liên quan
-- [[Radar — Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic (chi tiết)]]
-- [[Radar — Các nhà nghiên cứu mật mã phản đối chính sách hạn chế mô hình của OpenAI và]]
-- [[Radar — Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic]]
+- [[Radar — Tranh chấp bản quyền và đạo đức AI]]
+- [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người]]
+- [[Radar — 3. Đánh giá, Kiểm định & Rủi ro AI]]

@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["Cohere Transcribe 2", "fihrIA-ASR", "Contextual Biasing", "GeLDA", "Atypical Speech"]
-updated: 2026-12-09
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+aliases:
+- Cohere Transcribe 2
+- fihrIA-ASR
+- Contextual Biasing
+- GeLDA
+- Atypical Speech
+updated: '2026-12-15'
 status: draft
 source_count: 5
 ---
@@ -29,3 +38,6 @@ source_count: 5
 - [[2026-12-09_radar_Syllable-based_Tokenization_Im|Syllable-based Tokenization Improves Robustness for Atypical Speech]] · [link](https://arxiv.org/abs/2612.12935) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_Semantics-Aware_Generative_Lat|Semantics-Aware Generative Latent Data Augmentation for Zero-shot Speech Emotion Recognition]] · [link](https://arxiv.org/abs/2602.02841) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_Cohere_launches_Transcribe_2_a|Cohere launches Transcribe 2 and nano version with lower error rate]] · [link](https://digestai.news/story/cohere-launches-transcribe-2-and-nano-version-with-lower-error-rate?utm_source=rss) · 📅 Mon, 07 Dec 2026 14:00:00 GMT
+
+## Liên quan
+- [[Radar — Tinh chỉnh Whisper trên thiết bị di động cho giọng tiếng Anh Đông Phi]]

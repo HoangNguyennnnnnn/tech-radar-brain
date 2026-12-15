@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Neural ODEs
 - Knowledge Distillation
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-10'
+updated: '2026-12-15'
 ---
 
 # Xử lý tín hiệu sinh học và y tế bằng học máy
@@ -39,4 +39,5 @@ updated: '2026-12-10'
 - [[2026-12-10_radar_Continuous_Quantification_of_I|Continuous Quantification of Intervertebral Disc Degeneration on T2-Weighted MRI Using Interpretable Additive Models]] · [link](https://arxiv.org/abs/2612.13762) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Ứng dụng phát hiện OOD bảo vệ mô hình dự đoán rủi ro té ngã ADFICE_IT]]
 - [[Radar — Giao diện não - máy tính và mô hình sinh học]]

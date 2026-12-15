@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Bảo mật thông tin
 - Quyền riêng tư người dùng
@@ -10,6 +9,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
+type: note
 updated: '2026-12-08'
 ---
 
@@ -22,7 +22,7 @@ updated: '2026-12-08'
 - Nhóm tin tặc Trung Quốc UNK_MassTraction tấn công các trường đại học lớn tại Mỹ và Canada thông qua lỗ hổng máy chủ mail Roundcube (CVE-2024-42009).
 - Hãng bảo hiểm AssuranceAmerica xác nhận vụ rò rỉ dữ liệu lớn nhất năm, ảnh hưởng đến thông tin cá nhân và số bằng lái xe của 6.9 triệu người Mỹ.
 - Công nghệ đóng dấu bản quyền ẩn SynthID của Google giúp Snopes vạch trần bức ảnh deepfake giả mạo Thượng nghị sĩ Mitch McConnell nằm viện.
-- Meta cập nhật tính năng tự động tắt camera trên kính thông minh AI nếu đèn LED báo hiệu ghi hình bị che khuất hoặc phá hỏng.
+- Meta cập nhật tính năng tự động tắt camera trên [[Radar — Kính Thông minh Tích hợp Google Gemini|kính thông minh]] AI nếu đèn LED báo hiệu ghi hình bị che khuất hoặc phá hỏng.
 
 ## Chi tiết
 

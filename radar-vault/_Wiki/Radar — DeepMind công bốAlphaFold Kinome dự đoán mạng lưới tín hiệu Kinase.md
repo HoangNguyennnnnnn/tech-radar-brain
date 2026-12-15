@@ -11,7 +11,7 @@ aliases:
 - Kinase
 - Phosphorylation
 - Dự đoán cấu trúc sinh học
-updated: '2026-12-12'
+updated: '2026-12-15'
 status: draft
 source_count: 2
 ---
@@ -36,4 +36,5 @@ source_count: 2
 - [[2026-12-12_radar_The_Daily_Friday_11_December_2|The Daily · Friday 11 December 2026 — UK investigates Meta over WhatsApp restrictions on rival AI agents]] · [link](https://ai.info/daily/2026-12-11) · 📅 Fri, 11 Dec 2026 05:02:14 GMT
 
 ## Liên quan
+- [[Radar — Nén cấu trúc phân tử 3D bằng Transformer Autoencoder siêu nhẹ]]
 - [[Radar — AI trong Y sinh & Di truyền học (AI in Biomedicine & Genomics)]]

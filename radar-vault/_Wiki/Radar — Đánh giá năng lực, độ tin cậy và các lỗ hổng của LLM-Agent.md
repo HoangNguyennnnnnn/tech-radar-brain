@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Đánh giá năng lực
 - độ tin cậy
@@ -10,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-04'
+updated: '2026-12-15'
 ---
 
 # Đánh giá năng lực, độ tin cậy và các lỗ hổng của LLM/Agent
@@ -47,6 +47,7 @@ updated: '2026-12-04'
 - [[2026-06-28_radar_Helpfulness_Hurts_Domain-Depen|Helpfulness Hurts: Domain-Dependent Degradation of Mid-Trained Compassion Values Under Post-Training]] · [link](https://arxiv.org/abs/2606.26102) · 📅 Sat, 27 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent]]
 - [[Radar — Hạn chế và sai số tồn tại trong đánh giá và thực thi của LLM]]
 - [[Radar — An toàn AI, Vượt rào và Khả năng Giải thích]]
 - [[Radar — Nghiên cứu Hệ thống Đa đại lý & Môi trường Đánh giá (Multi-Agent Systems & Evalu]]

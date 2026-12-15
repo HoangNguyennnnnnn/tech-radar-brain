@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-16
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.20185
+published: "Tue, 15 Dec 2026 00:00:00 -0500"
+---
+
+# Intent-Driven Shared Autonomy Enables In-Hand Manipulation in Dexterous Teleoperation
+
+> Nguồn: https://arxiv.org/abs/2612.20185 · 📅 Tue, 15 Dec 2026 00:00:00 -0500
+
+arXiv:2612.20185v1 Announce Type: new 
+Abstract: In-hand manipulation, such as rotating or sliding a grasped object, is central to dexterous hands but is hard to demonstrate through teleoperation for real-world data. Without force feedback, the teleoperator cannot act reactively, and their finger motions do not carry over to a robot hand with a different morphology. We ask whether the operator can instead specify only the desired manipulation intent through hand gestures while a learned controller coordinates the robot's fingers. We propose SAID (Shared Autonomy via Intent Decoding), a teleoperation system that enables rotating, translating, and holding objects of different geometries within a robot hand. An Intent Decoder reads the teleoperator's hand motion and predicts their intent as a command from a motion vocabulary, together with its speed. A General Controller drives the robot hand to execute the command while following the teleoperator's hand motion. It is trained in simulation with reinforcement learning on hundreds of procedurally generated objects and distilled into a point-cloud-based student policy. The system is plug-and-play, allowing the teleoperator to switch assistance on for in-hand manipulation and off to resume direct control. We evaluated SAID on 13 tasks that require in-hand manipulation of unseen real-world objects, with the robot hand both fixed on a table and mounted on a robot arm. The tasks ranged from flipping a cube to rotating and translating a hammer. SAID succeeded in 88 of 130 trials, compared with 6 of 130 for direct kinematic teleoperation, showing that our system can significantly improve dexterity in teleoperation.

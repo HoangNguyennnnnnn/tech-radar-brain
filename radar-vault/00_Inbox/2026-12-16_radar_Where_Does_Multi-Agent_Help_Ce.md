@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-16
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.19414
+published: "Tue, 15 Dec 2026 00:00:00 -0500"
+---
+
+# Where Does Multi-Agent Help? Ceiling Effects, Verified Repair, and a Safety-Refusal Confound
+
+> Nguồn: https://arxiv.org/abs/2612.19414 · 📅 Tue, 15 Dec 2026 00:00:00 -0500
+
+arXiv:2612.19414v1 Announce Type: new 
+Abstract: Multi-agent LLM planning pipelines are often evaluated on benchmarks that a single strong model already solves perfectly, making claims about the benefits of debate, verification, and repair difficult to test. We introduce AJuG, a three-component blocks-world planning pipeline: Adda (multi-persona debate), Guru (solver-grounded verification), and Juggad (LLM-proposed, solver-verified constraint repair). We evaluate it on a hardened nine-task benchmark designed to expose performance differences. Across 10 trials per task, debate, with or without verification, provides no measurable benefit over a single LLM call in plan-or-infeasibility classification, even under compound constraints, adversarial preambles, and resource shortages. All four variants achieve identical results: 30/30 feasible instances solved and 60/60 infeasible instances identified. The main performance gain comes from verified constraint repair: Juggad finds solver-verified fixes for all 60 infeasible instances, including 30 requiring combinatorial edits, with no incorrect proposals accepted. We also identify a methodological confound: a free-play memory mechanism modeled on unsupervised exploration studies degrades downstream performance because API-level safety refusals are triggered by the dramatized framing of prompts, not their benign planning content. After tracing the effect through two initial hypotheses, we identify the framing as its cause, show that rewording alone resolves it, and confirm the fix at full scale. However, the hypothesized link between unstructured free play and greater repair-time inventiveness does not replicate on the one controlled task. We discuss where multi-agent planning architectures offer measurable headroom and propose follow-up experiments involving weaker models, refusal dose-response ablations, and forced transformational repair to further test these findings.

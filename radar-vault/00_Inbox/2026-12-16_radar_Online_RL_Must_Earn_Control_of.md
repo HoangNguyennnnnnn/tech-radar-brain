@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-16
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.19296
+published: "Tue, 15 Dec 2026 00:00:00 -0500"
+---
+
+# Online RL Must Earn Control of the Robot
+
+> Nguồn: https://arxiv.org/abs/2612.19296 · 📅 Tue, 15 Dec 2026 00:00:00 -0500
+
+arXiv:2612.19296v1 Announce Type: new 
+Abstract: Reinforcement learning (RL) policies can outperform hand-designed controllers, but training them requires either a simulator, which takes substantial effort to build for each robot and task, or practice on the robot, where crashes damage hardware and learning is slow. Existing methods reduce these crashes by blending the policy with a classical controller and handing over control on a fixed schedule or by the learner's own uncertainty, neither of which reflects whether the robot is succeeding at its task. We hypothesize that a policy learns to outperform its controller fastest, and with the fewest hardware crashes, when it must earn control of the robot by completing the task. We introduce EARN, an online RL method that transfers control from the naive controller to the policy according to task outcomes. The policy's authority increases each time the robot completes the task and decreases each time it fails, and training keeps the policy similar to the controller while the authority is low. On a Boston Dynamics Spot, EARN doubles the speed of a tuned controller in 75 laps of practice, running at speeds where that controller crashes on every lap, and it is both faster and crashes less than prior online RL methods. On a simulated quadruped, quadrotor, and manipulator, EARN is the fastest of five methods at 1.7 to 2.6 times the controller's speed, and replacing its outcome-based rule with uncertainty-based rules yields a slower policy or more training crashes on every robot. With EARN, a robot can enter service with a simple controller and learn to surpass it on the job, so robots already deployed can improve online. Code is available at https://github.com/ShayManor/EARN

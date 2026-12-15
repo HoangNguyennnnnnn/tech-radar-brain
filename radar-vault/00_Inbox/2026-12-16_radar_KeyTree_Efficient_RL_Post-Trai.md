@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-16
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.19717
+published: "Tue, 15 Dec 2026 00:00:00 -0500"
+---
+
+# KeyTree: Efficient RL Post-Training for Interactive Robot World Models with Adaptive Prefix Trees
+
+> Nguồn: https://arxiv.org/abs/2612.19717 · 📅 Tue, 15 Dec 2026 00:00:00 -0500
+
+arXiv:2612.19717v1 Announce Type: new 
+Abstract: Interactive robot world models let policies be trained and evaluated without real-world interaction, but a policy is only as good as the physics of its model. Reinforcement learning (RL) post-training can optimize physical consistency, yet it is prohibitively expensive for these autoregressive models, and mostly wasted: physically critical moments are sparse, so most frames carry little signal yet cost as much as the rest. We present KeyTree, which organizes each clip's rollouts as a physics-aware prefix tree: rooted at a key moment, it generates its shared prefix once and branches only where the physical outcomes of its leaves can diverge. Rollouts share one copy of the key-value cache, and training computes and back-propagates each shared prefix once. Since sharing favors a late branch, which narrows reward spread, KeyTree decides per clip when to branch, with a speculative fork that keeps a branch only if its probes differ, and where to inject noise, with a noise head that predicts the reward-sensitive region. On a 1B-parameter DROID world model, with the same frames and scored steps as vanilla GRPO, KeyTree runs each update up to 9.0$\times$ faster, and a policy trained in the world model post-trained by KeyTree succeeds in 65.0% of real-robot trials, against 40.0% for the same policy trained in the pretrained world model on the same tasks.

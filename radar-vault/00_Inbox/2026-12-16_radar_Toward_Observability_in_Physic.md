@@ -1,0 +1,18 @@
+---
+type: rss-capture
+created: 2026-12-16
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.19325
+published: "Tue, 15 Dec 2026 00:00:00 -0500"
+---
+
+# Toward Observability in Physical AI: Offline Diagnostics for Imitation-Learning Policies in Robotics
+
+> Nguồn: https://arxiv.org/abs/2612.19325 · 📅 Tue, 15 Dec 2026 00:00:00 -0500
+
+arXiv:2612.19325v1 Announce Type: new 
+Abstract: Imitation learning failing on a robot can have multiple causes, and it is hard to figure out the root cause just by looking at the failure.
+Action Chunking with Transformers (ACT) has a training objective with two parts, one that hits the demonstrated actions and one that keeps the style variable (part of a demonstration that the recording doesn't capture), close to noise.
+I turn those two into ten metric checks you can run on the files a training run leaves behind. Each has a number to compare it against, and they run in a fixed order. I ran the checks on multiple datasets from a robotic arm. They caught a policy that had trained for 2 steps instead of 20,000. They found policies that take 98 to 100% of their output from the cameras and almost nothing from the joint readings. And they gave a measure of how far new demonstrations sit from the training ones, worked out before any training. When that distance is large, the error after training is large too.

@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-16
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.19407
+published: "Tue, 15 Dec 2026 00:00:00 -0500"
+---
+
+# When Do Redundancy Diagnostics for Frozen Representations Agree? A Preregistered, Cross-Domain Evaluation and a Shared Failure Mode
+
+> Nguồn: https://arxiv.org/abs/2612.19407 · 📅 Tue, 15 Dec 2026 00:00:00 -0500
+
+arXiv:2612.19407v1 Announce Type: new 
+Abstract: Practitioners often combine frozen pretrained embeddings with classical descriptor features, yet naive concatenation can fail to improve or even reduce downstream performance. We formalize two complementary diagnostics, motivated by separate unpublished pilot analyses. The residualization score removes the component of an embedding linearly predictable from a classical descriptor, then tests whether the residual improves downstream prediction. The bidirectional-probing asymmetry score measures, without using downstream labels, whether more descriptor information can be recovered from the embedding than vice versa. We identify a small-sample failure in residualization: its principal-component step can retain enough capacity to memorize its regression target, collapsing the diagnostic to a degenerate value. We also identify a related boundary condition in the asymmetry score. We evaluate both diagnostics on 16 preregistered task-encoder configurations, disjoint from the pilot tasks, spanning protein property prediction, natural language understanding, four encoder families, and two label types. The diagnostics agree above chance (Spearman correlation 0.890, p < 1e-5), while the residualization score predicts the sign of held-out outcomes correctly in 12 of 16 cases (p=0.038), matching pilot results on new data. Permutation calibration, intended to guard against dimensionality-driven inflation, is reliable only when descriptor dimensionality is small relative to the training sample. We diagnose its failure otherwise and trace it to the mechanism underlying two additional small-sample failures. Finally, although the diagnostics predict whether pretrained representations are useful, residualized fusion does not reliably outperform naive concatenation on held-out data (7 of 16 cases, not above chance). This limits the practical recommendation supported by either diagnostic alone.

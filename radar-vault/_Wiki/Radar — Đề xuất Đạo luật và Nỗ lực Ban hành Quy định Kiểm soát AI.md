@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Chuck Schumer
 - Assure Act
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-12-15'
 ---
 
@@ -24,7 +24,7 @@ updated: '2026-12-15'
 ## Điểm chính
 
 - Lãnh đạo Đa số [[Radar — Thị trường, Tài chính và Địa chính trị Ngành AI|Thượng viện Mỹ]] Chuck Schumer xếp [[Radar — Chính sách và Quản lý AI|quản lý AI]] vào ưu tiên lưỡng đảng hàng đầu cho Quốc hội khóa mới.
-- Bang California đề xuất Đạo luật Assure Act cho phép đưa kiểm toán viên trực tiếp vào các công ty AI và cấp quyền khẩn cấp để dừng huấn luyện mô hình.
+- Bang [[Radar — Bang California ban hành sắc lệnh khẩn cấp về an toàn và ngắt kết nối hệ thống|California]] đề xuất Đạo luật Assure Act cho phép đưa kiểm toán viên trực tiếp vào các công ty AI và cấp quyền khẩn cấp để dừng huấn luyện mô hình.
 - Microsoft và tạp chí Nature đồng loạt kêu gọi ban hành luật [[An toàn AI]] ràng buộc vào nửa đầu năm 2027.
 - Đề xuất cho phép chính phủ kiểm tra các mô hình AI biên (frontier models) và tạm dừng phát hành nếu phát hiện nguy cơ vượt kiểm soát.
 

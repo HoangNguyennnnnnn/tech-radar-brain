@@ -37,7 +37,7 @@ Giữ nguyên kiến trúc 1,2B tham số của MinerU2.5 (VLM tách rời: phâ
 - Đạt **95,69** trên OmniDocBench v1.6, hơn baseline cùng kiến trúc **2,71 điểm**, vượt mọi phương pháp hiện có kể cả mô hình lớn hơn **200 lần**.
 
 ## Phát hành
-- Mã: github.com/opendatalab/MinerU; mô hình: opendatalab/MinerU2.5-Pro-2604-1.2B trên Hugging Face.
+- Mã: github.com/opendatalab/MinerU; mô hình: opendatalab/MinerU2.5-Pro-2604-1.2B trên [[Hugging Face]].
 
 ## Chưa có trong nguồn
 - Chất lượng với tài liệu tiếng Nhật/Việt chưa được nêu cụ thể trong phần đã đọc.

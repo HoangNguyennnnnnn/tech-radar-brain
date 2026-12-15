@@ -24,7 +24,7 @@ Google DeepMind ra mắt bộ đôi mô hình nhận dạng giọng nói hướn
 
 * **[[Radar — Bộ mô hình nhận dạng giọng nói Gemini Transcribe 1 và Live 1|Gemini Transcribe Live 1]]**:
   * Tối ưu cho luồng phát trực tiếp, cuộc gọi và họp trực tuyến thời gian thực (hỗ trợ chuẩn thoại 8 kHz và phản hồi ngắn trong môi trường nhiều tiếng ồn).
-  * Đạt vị trí dẫn đầu về độ chính xác trên [[Radar — Bộ mô hình nhận dạng giọng nói Gemini Transcribe 1 và Live 1|Voice Arena]] với tỷ lệ lỗi từ (WER) chỉ 2.6%.
+  * Đạt vị trí dẫn đầu về độ chính xác trên [[Radar — Bộ mô hình nhận dạng giọng nói Gemini Transcribe 1 và Live 1|Voice Arena]] với tỷ lệ lỗi từ ([[Radar — Bộ mô hình nhận dạng giọng nói Gemini Transcribe 1 và Live 1|WER]]) chỉ 2.6%.
   * Hỗ trợ 88 ngôn ngữ.
 
 * **[[Radar — Bộ mô hình nhận dạng giọng nói Gemini Transcribe 1 và Live 1|Gemini Transcribe 1]]**:

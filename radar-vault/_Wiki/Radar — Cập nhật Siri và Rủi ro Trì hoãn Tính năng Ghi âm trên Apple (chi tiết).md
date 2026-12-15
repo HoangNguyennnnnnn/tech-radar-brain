@@ -18,7 +18,7 @@ updated: 2026-12-15
 
 Bản cập nhật [[Radar — Cập nhật Siri và Rủi ro Trì hoãn Tính năng Ghi âm trên Apple|Apple]] 27.3 mang đến nâng cấp cho Siri, cho phép trợ lý này thực hiện các yêu cầu phức tạp như gom email trường học vào thư mục, tạo album ảnh chuyến đi, quản lý lịch và thu hồi tin nhắn. Dữ liệu ứng dụng Sức khỏe được xử lý tại thiết bị và qua hệ thống Private Cloud Compute để bảo mật thông tin cá nhân.
 
-Tuy nhiên, Apple xác nhận hoãn vô thời hạn việc ra mắt hai tính năng Siri Recap (tóm tắt cuộc hội thoại) và Live Rewind (ghi lại 15 giây thoại trước đó) trên Apple Watch Series 12 và Ultra 4. Quyết định được đưa ra sau khi nhận các phản hồi quan ngại về quyền riêng tư đối với việc thu âm tiếng của người xung quanh, đồng thời đối mặt với sự rà soát từ giới chức bang New Hampshire.
+Tuy nhiên, [[Radar — Cập nhật Siri và Rủi ro Trì hoãn Tính năng Ghi âm trên Apple|Apple]] xác nhận hoãn vô thời hạn việc ra mắt hai tính năng Siri Recap (tóm tắt cuộc hội thoại) và Live Rewind (ghi lại 15 giây thoại trước đó) trên Apple Watch Series 12 và Ultra 4. Quyết định được đưa ra sau khi nhận các phản hồi quan ngại về quyền riêng tư đối với việc thu âm tiếng của người xung quanh, đồng thời đối mặt với sự rà soát từ giới chức bang New Hampshire.
 
 ---
 

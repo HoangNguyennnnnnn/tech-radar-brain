@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - Anthropic
 - bản quyền
 - Dario Amodei
 - PostHog
-updated: '2026-12-15'
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-15'
 ---
 
 # Tranh chấp bản quyền và đạo đức AI
@@ -21,9 +21,9 @@ source_count: 5
 
 ## Vấn đề
 
-- Cáo buộc Anthropic sử dụng dữ liệu vi phạm bản quyền (sách từ LibGen) để huấn luyện mô hình. · 🗓 2026-12-13
+- Cáo buộc Anthropic sử dụng dữ liệu vi phạm bản quyền (sách từ [[Radar — Thỏa thuận Bản quyền và Tranh cãi Pháp lý Tài chính của Anthropic|LibGen]]) để huấn luyện mô hình. · 🗓 2026-12-13
 - Rủi ro bảo mật khi các khóa API của bên thứ ba bị đánh cắp (sự cố tại PostHog). · 🗓 2026-12-13
-- Tranh cãi về việc liệu trọng số mô hình (model weights) có phải là bản sao vi phạm bản quyền hay không. · 🗓 2026-12-13
+- Tranh cãi về việc liệu [[Radar — Anthropic hoãn huấn luyện mô hình mới và nâng mức rủi ro tự động hóa R&D AI|trọng số mô hình]] (model weights) có phải là bản sao vi phạm bản quyền hay không. · 🗓 2026-12-13
 
 ## Điểm chính
 

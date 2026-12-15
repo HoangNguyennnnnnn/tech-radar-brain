@@ -9,7 +9,7 @@ aliases:
 - abc conjecture
 - Pure Mathematics
 - PDF Paper
-updated: '2026-12-15'
+updated: '2026-12-16'
 status: draft
 source_count: 1
 ---
@@ -30,4 +30,5 @@ source_count: 1
 - [[2026-12-13_radar_The_abc_conjecture_pdf|The abc conjecture [pdf]]] · [link](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) · 📅 Sat, 12 Dec 2026 18:11:14 +0000
 
 ## Liên quan
+- [[Radar — Nghiên cứu và Ứng dụng khoa học]]
 - [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới]]

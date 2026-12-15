@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 ## Tổng hợp đầy đủ
 
-Nhà sản xuất chip Hàn Quốc [[Radar — Kế hoạch Mở Nhà máy Đóng gói Chip SK Hynix tại Nhật Bản|SK Hynix]] đang xem xét lựa chọn một địa điểm tại tỉnh Miyagi (Nhật Bản) để đặt nhà máy đóng gói và kiểm thử chip bán dẫn. Đây sẽ là cơ sở sản xuất đầu tiên của hãng tại Nhật Bản nhằm đáp ứng nhu cầu gia tăng về chip nhớ băng thông cao phục vụ AI. Trước đó, SK Hynix cũng đã thông qua kế hoạch mở một nhà máy đóng gói chip tại Malaysia vào năm 2028.
+Nhà sản xuất chip Hàn Quốc [[Radar — Kế hoạch Mở Nhà máy Đóng gói Chip SK Hynix tại Nhật Bản|SK Hynix]] đang xem xét lựa chọn một địa điểm tại tỉnh Miyagi (Nhật Bản) để đặt nhà máy đóng gói và kiểm thử chip bán dẫn. Đây sẽ là cơ sở sản xuất đầu tiên của hãng tại Nhật Bản nhằm đáp ứng nhu cầu gia tăng về chip nhớ băng thông cao phục vụ AI. Trước đó, [[Radar — Kế hoạch Mở Nhà máy Đóng gói Chip SK Hynix tại Nhật Bản|SK Hynix]] cũng đã thông qua kế hoạch mở một nhà máy đóng gói chip tại Malaysia vào năm 2028.
 
 ---
 

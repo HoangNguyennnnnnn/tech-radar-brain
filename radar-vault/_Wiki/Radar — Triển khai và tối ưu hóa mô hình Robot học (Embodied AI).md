@@ -1,10 +1,20 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["SCOUT", "sigma-Shift", "LAXE", "Kin-Pi", "starRoboEval", "iKUN"]
-updated: 2026-12-15
-status: draft
+aliases:
+- SCOUT
+- sigma-Shift
+- LAXE
+- Kin-Pi
+- starRoboEval
+- iKUN
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-15
 ---
 
 # Triển khai và tối ưu hóa mô hình Robot học (Embodied AI)
@@ -14,7 +24,7 @@ source_count: 6
 ## Điểm chính
 
 - Khung triển khai SCOUT chỉ ra mô hình transformer nén như OWLv2 chỉ đạt 0.32–0.39 Hz trên Jetson Orin Nano, trong khi YOLO-World-S FP16 đạt 6.67 Hz và khoảng cách nhận thức chỉ 3.0 cm.
-- $\sigma$-Shift giúp suy luận 1 bước (one-step prediction) trong mô hình World-Action (WAM) bằng cách dịch chuyển điểm dự đoán vào mức nhiễu nội bộ, giảm độ trễ mà không cần huấn luyện lại.
+- $\sigma$-Shift giúp suy luận 1 bước (one-step prediction) trong mô hình World-Action ([[World-Action Models|WAM]]) bằng cách dịch chuyển điểm dự đoán vào mức nhiễu nội bộ, giảm độ trễ mà không cần huấn luyện lại.
 - LAXE xây dựng không gian hành động ẩn cross-embodiment chung cho nhiều loại robot và video người, vượt trội hơn các đầu hành động riêng lẻ trên RoboLab-120.
 - Kin-$\Pi$ áp dụng chuẩn hóa vật lý Buckingham-$\Pi$ và chú ý cây động học, giúp điều khiển chuyển động zero-shot tới 28 dạng cơ thể robot khác nhau (16.1–171.7 kg).
 - starRoboEval đánh giá GPT-6-Astra trên 14 benchmark tiêu chuẩn; kết quả cho thấy mô hình không qua tinh chỉnh đạt điểm thấp hơn tham chiếu ở 11/12 benchmark thao tác nhưng đạt 84.2% ở bài toán VLN-CE.

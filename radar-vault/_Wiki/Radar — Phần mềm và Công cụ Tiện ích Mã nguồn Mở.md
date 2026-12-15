@@ -26,7 +26,7 @@ updated: 2026-12-15
 
 - Ultimate Vocal Remover 6 nâng cấp giao diện và bổ sung các kiến trúc mạng thần kinh tách âm thanh mới (BS-Roformer, Mel-Band Roformer).
 - Scrypted cập nhật nền tảng tích hợp camera an ninh và NVR tốc độ cao cho HomeKit, Google Home và Alexa.
-- Ra mắt Egron - tường lửa mã nguồn mở theo dõi kết nối mạng cho macOS; Pomar - ngôn ngữ lập trình hệ thống biên dịch siêu nhanh.
+- Ra mắt Egron - tường lửa mã nguồn mở theo dõi kết nối mạng cho macOS; Pomar - [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|ngôn ngữ lập trình]] hệ thống biên dịch siêu nhanh.
 - Bản cập nhật cho các phần mềm quen thuộc: [[Radar — Ứng dụng Di động, Giả lập Game và Tiện ích Người dùng|qBittorrent]], Millida [[Radar — Dự án tái cấu trúc game Minecraft bằng ngôn ngữ Rust|Minecraft]] Launcher, En Croissant Chess Toolkit và mitmproxy.
 
 ## Chi tiết

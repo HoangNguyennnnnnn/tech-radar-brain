@@ -25,7 +25,7 @@ updated: '2026-12-15'
 - Kính thông minh Gemini mở bán tại Mỹ và Hàn Quốc từ ngày 10/12/2026.
 - Sản phẩm không có màn hình, vận hành bằng camera 12MP, giọng nói và cảm ứng.
 - Thiết kế phần cứng do Samsung đảm nhiệm với trọng lượng khoảng 41g, pin 9 giờ.
-- Mức giá dao động từ 395 USD ([[Radar — Kính thông minh Android XR tích hợp trợ lý Gemini|Warby Parker]]) đến 489 USD (Gentle Monster).
+- Mức giá dao động từ 395 USD ([[Radar — Kính thông minh Android XR tích hợp trợ lý Gemini|Warby Parker]]) đến 489 USD ([[Radar — Kính thông minh Android XR tích hợp trợ lý Gemini|Gentle Monster]]).
 
 ## Chi tiết
 

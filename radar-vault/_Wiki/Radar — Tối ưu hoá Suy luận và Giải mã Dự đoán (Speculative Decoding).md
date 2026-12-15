@@ -11,7 +11,7 @@ aliases:
 - Bi-SSD
 - Speculative Decoding
 - KV Cache
-updated: '2026-12-12'
+updated: '2026-12-16'
 status: draft
 source_count: 3
 ---
@@ -36,6 +36,7 @@ source_count: 3
 - [[2026-12-05_radar_Beyond_the_Drafting_Boundary_B|Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned Draft Subnets]] · [link](https://arxiv.org/abs/2612.05672) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tối ưu hóa suy luận và Hiệu năng mô hình]]
 - [[Radar — Các nghiên cứu cải tiến kiến trúc và tối ưu hóa chi phí vận hành Transformer]]
 - [[Radar — Đổi mới trong Tối ưu hóa Chuỗi Suy luận và Mô hình Diffusion LLM]]
 - [[Radar — Tối ưu Phục vụ, Tinh chỉnh & Giải mã LLM]]

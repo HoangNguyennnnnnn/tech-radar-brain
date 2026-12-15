@@ -1,5 +1,4 @@
 ---
-type: note
 source_count: 7
 status: archived
 tags:
@@ -7,6 +6,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
+type: note
 updated: '2026-12-10'
 ---
 
@@ -20,7 +20,7 @@ updated: '2026-12-10'
 - **Micron bứt phá**: Cơn sốt chip nhớ AI đã đẩy vốn hóa của Micron lên 1,2 nghìn tỷ USD (cổ phiếu tăng từ $83 đầu năm 2024 lên $1.048,51). Doanh thu quý 3 đạt 41,45 tỷ USD, lợi nhuận ròng tăng vọt từ 1,88 tỷ USD lên 28,2 tỷ USD so với cùng kỳ năm ngoái. Apple cũng đã cảnh báo việc tăng giá sản phẩm là không thể tránh khỏi do chi phí chip nhớ tăng.
 - **Qualcomm lấn sân**: Qualcomm ra mắt nền tảng Dragonfly sử dụng kiến trúc tùy chỉnh Oryon với CPU C1000 (>250 nhân, tốc độ >5 GHz), tuyên bố mang lại hiệu suất trên mỗi watt tốt gấp 2 lần và tốc độ nhanh hơn 30% so với đối thủ.
 - **Giải pháp tản nhiệt của [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]]**: Thế hệ máy chủ Rubin đạt tỷ lệ tản nhiệt chất lỏng 100% khép kín không dùng quạt, giúp các trung tâm dữ liệu giảm lượng nước tiêu thụ xuống gần như bằng không nhờ thiết kế tham chiếu [[NVIDIA]] DSX.
-- **Cerebras gặp khó về biên lợi nhuận**: Dù doanh thu quý 1 tăng 94% đạt 193 triệu USD, Cerebras dự báo biên lợi nhuận gộp cả năm giảm xuống 38%-41% (so với 47% của quý 1) do phải tạm thời thuê lại hệ thống từ khách hàng trong lúc xây dựng trung tâm dữ liệu riêng.
+- **Cerebras gặp khó về biên lợi nhuận**: Dù doanh thu quý 1 tăng 94% đạt 193 triệu USD, Cerebras dự báo biên lợi nhuận gộp cả năm giảm xuống 38%-41% (so với 47% của quý 1) do phải tạm thời thuê lại hệ thống từ khách hàng trong lúc xây dựng [[Radar — Hạ tầng dữ liệu và phần cứng AI|trung tâm dữ liệu]] riêng.
 - **Vấn đề nghẽn cổ chai lưu trữ**: Nghiên cứu từ Gartner chỉ ra chỉ 28% dự án hạ tầng AI đạt ROI kỳ vọng. Nguyên nhân lớn là do hệ thống lưu trữ cũ không đáp ứng được băng thông và độ trễ của GPU, buộc các đội ngũ phải trả "thuế trung chuyển" (staging tax) để sao chép dữ liệu, khiến GPU đắt đỏ bị lãng phí thời gian chờ.
 
 ## Nguồn (7)

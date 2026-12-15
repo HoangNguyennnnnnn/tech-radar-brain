@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-updated: '2026-12-09'
+updated: '2026-12-16'
 status: draft
 source_count: 9
 ---
@@ -34,4 +34,5 @@ Nhiều nghiên cứu mới tập trung nâng cao năng lực thao tác vật l�
 - [[2026-12-09_radar_Visuo-Functional_Semantic_Anch|Visuo-Functional Semantic Anchors for Cross-Category Grasp Region Transfer between Construction Hand Tools]] · [link](https://arxiv.org/abs/2612.12425) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Robot điều khiển và Điều hướng tự hành]]
 - [[Radar — Robot thao tác và lập kế hoạch vật lý dựa trên mô hình VLA]]

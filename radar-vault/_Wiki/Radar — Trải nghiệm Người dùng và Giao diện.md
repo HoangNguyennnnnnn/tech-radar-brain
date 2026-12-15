@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - User Experience
 - Desktop Companion
 - Interactive UI
 - Privacy Browser
-updated: '2026-11-01'
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-11-01'
 ---
 
 # Trải nghiệm Người dùng và Giao diện
@@ -22,7 +22,7 @@ source_count: 4
 ## Điểm chính
 
 - Các dự án tập trung vào việc cải thiện trải nghiệm người dùng thông qua giao diện trực quan, tương tác và các công cụ hỗ trợ cá nhân.
-- Các ứng dụng desktop companion và trình duyệt tập trung vào quyền riêng tư đang thu hút sự chú ý.
+- Các ứng dụng desktop companion và trình duyệt tập trung vào [[Radar — Cập nhật Siri và Rủi ro Trì hoãn Tính năng Ghi âm trên Apple|quyền riêng tư]] đang thu hút sự chú ý.
 
 ## Chi tiết
 

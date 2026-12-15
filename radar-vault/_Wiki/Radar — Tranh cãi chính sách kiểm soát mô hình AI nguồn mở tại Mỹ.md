@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - TRACE Act
 - SAFE AI Act
@@ -15,9 +9,15 @@ aliases:
 - Open-weight Models
 - Identity Verification
 - Platform Fines
-updated: '2026-12-15'
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-15'
 ---
 
 # Tranh cãi chính sách kiểm soát mô hình AI nguồn mở tại Mỹ
@@ -29,7 +29,7 @@ source_count: 4
 - Các dự luật mới như TRACE Act đòi hỏi xác minh danh tính người tải/đăng mô hình nguồn mở, làm hạn chế quyền truy cập và đe dọa sự phát triển của cộng đồng mã nguồn mở. · 🗓 2026-12-12
 - Nguy cơ các phòng thí nghiệm hàng đầu ngừng phát hành trọng số mô hình công khai do lo ngại trách nhiệm pháp lý và quy định siết chặt từ chính phủ. · 🗓 2026-12-12
 - Nguy cơ thắt chặt quá mức làm triệt hạ sự phát triển của cộng đồng AI mã nguồn mở và hoạt động nghiên cứu tự do. · 🗓 2026-12-15
-- Gánh nặng tuân thủ và chi phí pháp lý khổng lồ đặt lên vai các nền tảng lưu trữ mã nguồn như Hugging Face hay GitHub. · 🗓 2026-12-15
+- Gánh nặng tuân thủ và chi phí pháp lý khổng lồ đặt lên vai các nền tảng lưu trữ mã nguồn như [[Hugging Face]] hay GitHub. · 🗓 2026-12-15
 - Nguy cơ loại bỏ các nhà nghiên cứu độc lập quốc tế khỏi việc truy cập các tài nguyên AI mở do rào cản xác minh danh tính. · 🗓 2026-12-15
 
 ## Điểm chính
@@ -37,7 +37,7 @@ source_count: 4
 - Quốc hội Mỹ đề xuất dự luật TRACE Act bắt buộc xác minh giấy tờ tùy thân do chính phủ cấp khi tải lên/xuống các mô hình mở.
 - Yêu cầu các nền tảng thu thập tên, quốc gia, đơn vị công tác, email, số điện thoại và thông tin thanh toán của người dùng.
 - Mức phạt lên tới 50.000 USD đối với nền tảng vi phạm và 10.000 USD đối với cá nhân người dùng.
-- Áp dụng cho các mô hình vượt ngưỡng tham số do Bộ Thương mại Mỹ quy định.
+- Áp dụng cho các mô hình vượt ngưỡng tham số do Bộ Thương mại Mỹ [[Radar — Quản trị và an toàn AI|quy định]].
 
 ## Chi tiết
 

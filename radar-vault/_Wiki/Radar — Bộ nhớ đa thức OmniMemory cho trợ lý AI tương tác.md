@@ -26,7 +26,7 @@ updated: 2026-12-15
 - OmniMemory là khung tích hợp không cần huấn luyện (training-free) giúp xây dựng bộ nhớ hình-tiếng (audiovisual) tiến trình cho trợ lý AI.
 - Hệ thống giải quyết tình trạng thiếu hụt dữ liệu âm thanh/[[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông|âm nhạc]] và hạn chế của ngữ cảnh cố định trong các tương tác dài hạn.
 - Phân chia bộ nhớ thành Episodic Memory (sự kiện visual/âm thanh), Core Memory (tri thức cô đọng) và Native Memory (truy xuất lại clip gốc).
-- Đạt độ chính xác tổng thể cao nhất trên các bộ kiểm thử M3-Bench-Robot, M3-Bench-Web và VideoOdyssey-AV, vượt trội ở các câu hỏi về âm thanh và âm nhạc.
+- Đạt độ chính xác tổng thể cao nhất trên các bộ kiểm thử M3-Bench-Robot, M3-Bench-Web và VideoOdyssey-AV, vượt trội ở các câu hỏi về âm thanh và [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông|âm nhạc]].
 
 ## Chi tiết
 

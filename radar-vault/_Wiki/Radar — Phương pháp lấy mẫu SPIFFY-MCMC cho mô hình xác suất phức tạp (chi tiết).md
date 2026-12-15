@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 ## Tổng hợp đầy đủ
 
-Thuật toán [[Radar — Phương pháp lấy mẫu SPIFFY-MCMC cho mô hình xác suất phức tạp|MCMC]] rất quan trọng để lấy mẫu từ các phân phối xác suất phức tạp nhưng lại cực kỳ tốn chi phí tính toán khi các mô hình vật lý/thiên văn học yêu cầu chạy các phép mô phỏng nặng. SPIFFY-MCMC giải quyết bằng cách phân loại các biến thành nhóm biến chuyển động nhanh/chậm và sử dụng các mô hình độ chính xác thấp ở các bước trung gian để định hướng. Kết hợp này giúp thuật toán [[Radar — Phương pháp học tăng cường — an toàn khi triển khai, bất định, lý thuyết hội tụ|hội tụ]] về đáp án chính xác với thời gian tính toán ngắn hơn nhiều.
+Thuật toán [[Radar — Phương pháp lấy mẫu SPIFFY-MCMC cho mô hình xác suất phức tạp|MCMC]] rất quan trọng để lấy mẫu từ các phân phối xác suất phức tạp nhưng lại cực kỳ tốn chi phí tính toán khi các mô hình vật lý/thiên văn học yêu cầu chạy các phép mô phỏng nặng. [[Radar — Phương pháp lấy mẫu SPIFFY-MCMC cho mô hình xác suất phức tạp|SPIFFY-MCMC]] giải quyết bằng cách phân loại các biến thành nhóm biến chuyển động nhanh/chậm và sử dụng các mô hình độ chính xác thấp ở các bước trung gian để định hướng. Kết hợp này giúp thuật toán [[Radar — Phương pháp học tăng cường — an toàn khi triển khai, bất định, lý thuyết hội tụ|hội tụ]] về đáp án chính xác với thời gian tính toán ngắn hơn nhiều.
 
 ---
 

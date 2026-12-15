@@ -79,6 +79,14 @@ Register Now
 
 Most Popular 
 
+Oracle said it immediately sold Microsoft’s abandoned GPUs 
+
+Julie Bort 
+
+Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams 
+
+Sarah Perez 
+
 AI agent Instinct rolls out its own app ahead of WhatsApp removal 
 
 Ivan Mehta 
@@ -97,12 +105,4 @@ Jagmeet Singh
 
 Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work 
 
-Lucas Ropek 
-
-Microsoft calls for AI laws, warning that agents are slipping out of human control 
-
-Julie Bort 
-
-The Commodore Callback is the coolest and most functional flip phone 
-
-Amanda Silberling
+Lucas Ropek

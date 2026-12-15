@@ -24,7 +24,7 @@ updated: '2026-10-05'
 
 ## Điểm chính
 
-- `CloddsBot` và `TradingAgents` là các khung tác nhân AI tự vận hành giao dịch tài chính, phân tích xu hướng và quản lý rủi ro tự động.
+- `CloddsBot` và `TradingAgents` là các khung tác nhân AI tự vận hành giao dịch tài chính, phân tích xu hướng và quản lý [[Radar — Quản trị và an toàn AI|rủi ro]] tự động.
 - `Prime Agent` giới thiệu mô hình ngôn ngữ đệ quy (RLM) giúp tác nhân tự cải thiện các kỹ năng lập trình thông qua môi trường REPL Python bền vững.
 - `PI-Desktop` là không gian làm việc cục bộ độc lập (Electron + Rust) dành riêng cho các tác nhân lập trình AI mà không phụ thuộc vào trình soạn thảo.
 - Các công cụ bổ trợ như `git-ai` giúp theo dõi nguồn gốc dòng mã do AI tạo ra, trong khi `herdr-reviewr` cung cấp bảng duyệt mã và gửi phản hồi cho tác nhân ngay trong terminal.

@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 ## Tổng hợp đầy đủ
 
-[[Radar — Gọi vốn cho Startup AI Tài chính|Rogo]] công bố vòng gọi vốn Series E trị giá 400 triệu USD với định giá 3.75 tỷ USD, do Bessemer Venture Partners và General Catalyst đồng dẫn dắt. Các nhà đầu tư khác bao gồm Sapphire Ventures, Pershing Square, Hedosophia, Sequoia, Khosla Ventures, Thrive Capital, Kleiner Perkins và J.P. Morgan Growth Equity Partners. Rogo cung cấp công cụ phân tích tài chính ứng dụng AI cho các ngân hàng đầu tư và đơn vị quản lý quỹ, hiện phục vụ hơn 500 doanh nghiệp (bao gồm 29/30 ngân hàng lớn nhất thế giới như Rothschild & Co, Jefferies, Lazard, Moelis, Nomura).
+[[Radar — Gọi vốn cho Startup AI Tài chính|Rogo]] công bố vòng gọi vốn [[Radar — Gọi vốn cho Startup AI Tài chính|Series E]] trị giá 400 triệu USD với định giá 3.75 tỷ USD, do Bessemer Venture Partners và General Catalyst đồng dẫn dắt. Các nhà đầu tư khác bao gồm Sapphire Ventures, Pershing Square, Hedosophia, Sequoia, Khosla Ventures, Thrive Capital, Kleiner Perkins và J.P. Morgan Growth Equity Partners. Rogo cung cấp công cụ phân tích tài chính ứng dụng AI cho các ngân hàng đầu tư và đơn vị quản lý quỹ, hiện phục vụ hơn 500 doanh nghiệp (bao gồm 29/30 ngân hàng lớn nhất thế giới như Rothschild & Co, Jefferies, Lazard, Moelis, Nomura).
 
 Cùng mảng tài chính, Obin huy động 28 triệu USD vòng Series A từ Peak XV, nâng tổng số vốn huy động lên 35 triệu USD. CEO Apoorv Saxena xác nhận số vốn này sẽ phục vụ mở rộng việc nhúng các AI Agent vào hạ tầng công nghệ hiện có của các ngân hàng và tổ chức tài chính.
 

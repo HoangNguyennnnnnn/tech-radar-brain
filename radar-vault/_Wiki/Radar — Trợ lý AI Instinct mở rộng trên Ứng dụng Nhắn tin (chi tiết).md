@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-15
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-15
 ---
 
 # Trợ lý AI Instinct mở rộng trên Ứng dụng Nhắn tin — Chi tiết
@@ -12,7 +16,7 @@ source_count: 2
 
 ## Tổng hợp đầy đủ
 
-Trợ lý AI cá nhân Instinct (được định giá 10 tỷ USD) vừa ra mắt ứng dụng di động độc lập trên Android, đồng thời hợp tác với Google để đưa trợ lý này vào ứng dụng nhắn tin mặc định Google Messages thông qua chuẩn RCS. Nền tảng này hiện đã hoạt động trên Apple iMessage, WhatsApp, Telegram, SMS và Email.
+Trợ lý AI cá nhân Instinct (được định giá 10 tỷ USD) vừa ra mắt ứng dụng di động độc lập trên [[Radar — Trợ lý AI Instinct mở rộng trên Ứng dụng Nhắn tin|Android]], đồng thời hợp tác với Google để đưa trợ lý này vào ứng dụng nhắn tin mặc định Google Messages thông qua chuẩn RCS. Nền tảng này hiện đã hoạt động trên Apple iMessage, WhatsApp, Telegram, SMS và Email.
 
 CEO của Instinct cho biết ứng dụng sẽ tiếp tục duy trì miễn phí cho người dùng nhờ chi phí vận hành giảm. Mô hình thương mại hóa của công ty dựa trên thu phí hoa hồng giao dịch (từ 20% đến 30% mỗi đơn hàng thực hiện qua trợ lý). Việc hỗ trợ RCS cho phép AI sử dụng các tính năng tin nhắn nâng cao như chỉ báo đang gõ, xác nhận đã đọc và gửi ảnh độ phân giải cao.
 

@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Tác động Môi trường
 - Năng lượng của Hạ tầng Dữ liệu
@@ -10,6 +9,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
+type: note
 updated: '2026-12-10'
 ---
 
@@ -21,7 +21,7 @@ updated: '2026-12-10'
 
 - Lượng điện tiêu thụ của các trung tâm dữ liệu tại Ireland tăng 10% trong năm 2025, chiếm tới 23% tổng lượng điện quốc gia, vượt qua cả mức tiêu thụ của toàn bộ hộ gia đình thành thị.
 - Khí thải nhà kính của Microsoft tăng 25% trong một năm (từ 13 triệu tấn CO2 năm 2020 lên 20 triệu tấn năm 2025) do làn sóng xây dựng trung tâm dữ liệu phục vụ AI.
-- Các tổ chức môi trường yêu cầu Ủy ban Truyền thông Liên bang Mỹ (FCC) tạm dừng cấp phép cho các dự án "trung tâm dữ liệu quỹ đạo" (với đề xuất hơn 1 triệu vệ tinh) để đánh giá tác động môi trường.
+- Các tổ chức môi trường yêu cầu Ủy ban Truyền thông Liên bang Mỹ (FCC) tạm dừng cấp phép cho các dự án "[[Radar — Hạ tầng dữ liệu và phần cứng AI|trung tâm dữ liệu]] quỹ đạo" (với đề xuất hơn 1 triệu vệ tinh) để đánh giá tác động môi trường.
 
 ## Chi tiết
 

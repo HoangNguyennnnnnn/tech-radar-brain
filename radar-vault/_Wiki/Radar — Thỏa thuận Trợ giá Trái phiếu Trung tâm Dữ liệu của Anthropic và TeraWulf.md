@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Anthropic", "TeraWulf", "Data Center", "Bond Yield", "Hawesville Campus"]
-updated: 2026-12-15
-status: draft
+aliases:
+- Anthropic
+- TeraWulf
+- Data Center
+- Bond Yield
+- Hawesville Campus
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-15
 ---
 
 # Thỏa thuận Trợ giá Trái phiếu Trung tâm Dữ liệu của Anthropic và TeraWulf
@@ -16,7 +25,7 @@ source_count: 1
 - Anthropic đồng ý bù chi phí vay cho TeraWulf nếu lợi suất trái phiếu vượt quá mức 8,6%.
 - TeraWulf phát hành 5,3 tỷ USD trái phiếu bảo đảm để xây dựng khuôn viên trung tâm dữ liệu tại Kentucky.
 - Anthropic đã ký hợp đồng thuê khuôn viên dữ liệu này trong thời hạn 20 năm.
-- Đây được coi là trường hợp đầu tiên một bên thuê trung tâm dữ liệu AI đứng ra hỗ trợ chi phí đi vay cho chủ trang web.
+- Đây được coi là trường hợp đầu tiên một bên thuê [[Radar — Tình hình tài chính và nguy cơ gián đoạn hạ tầng trung tâm dữ liệu AI|trung tâm dữ liệu AI]] đứng ra hỗ trợ chi phí đi vay cho chủ trang web.
 
 ## Chi tiết
 

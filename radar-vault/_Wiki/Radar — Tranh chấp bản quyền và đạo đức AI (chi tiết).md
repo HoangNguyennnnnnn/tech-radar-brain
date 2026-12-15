@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-13
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-12-13
 ---
 
 # Tranh chấp bản quyền và đạo đức AI — Chi tiết
@@ -12,7 +16,7 @@ source_count: 5
 
 ## Tổng hợp đầy đủ
 
-Vấn đề bản quyền và bảo mật đang là "gót chân Achilles" của các công ty AI. Các tài liệu tòa án cáo buộc lãnh đạo Anthropic đã phê duyệt việc sử dụng dữ liệu lậu từ các thư viện trực tuyến để huấn luyện mô hình, trái ngược với hình ảnh "an toàn và nghiên cứu" mà công ty xây dựng. Trong khi đó, phán quyết của tòa án Anh về Stable Diffusion mang lại một chiến thắng pháp lý cho các công ty AI, khẳng định trọng số mô hình không tự động là bản sao vi phạm. Tuy nhiên, các rủi ro về an ninh mạng vẫn hiện hữu, điển hình là vụ tấn công vào PostHog, cho thấy việc quản lý khóa API và dữ liệu nhạy cảm vẫn là lỗ hổng lớn cần được khắc phục.
+Vấn đề [[Radar — Tranh chấp bản quyền và đạo đức AI|bản quyền]] và bảo mật đang là "gót chân Achilles" của các công ty AI. Các tài liệu tòa án cáo buộc lãnh đạo Anthropic đã phê duyệt việc sử dụng dữ liệu lậu từ các thư viện trực tuyến để huấn luyện mô hình, trái ngược với hình ảnh "an toàn và nghiên cứu" mà công ty xây dựng. Trong khi đó, phán quyết của tòa án Anh về Stable Diffusion mang lại một chiến thắng pháp lý cho các công ty AI, khẳng định trọng số mô hình không tự động là bản sao vi phạm. Tuy nhiên, các rủi ro về an ninh mạng vẫn hiện hữu, điển hình là vụ tấn công vào PostHog, cho thấy việc quản lý khóa API và dữ liệu nhạy cảm vẫn là lỗ hổng lớn cần được khắc phục.
 
 ## Nguồn (5)
 - [[2026-12-13_radar_Anthropic_CEO_Amodei_allegedly|Anthropic CEO Amodei allegedly authorized mass piracy of copyrighted works in lawsuits]] · [link](https://digestai.news/story/anthropic-ceo-amodei-allegedly-authorized-mass-piracy-of-copyrighted-w?utm_source=rss) · 📅 Thu, 10 Dec 2026 18:56:49 GMT

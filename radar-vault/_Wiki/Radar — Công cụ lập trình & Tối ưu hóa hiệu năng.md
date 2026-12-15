@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Rust
 - Tokenizer
@@ -16,9 +10,15 @@ aliases:
 - LiteBox
 - xtool
 - DeepGEMM
-updated: '2026-10-16'
-status: draft
 source_count: 16
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-16'
 ---
 
 # Công cụ lập trình & Tối ưu hóa hiệu năng

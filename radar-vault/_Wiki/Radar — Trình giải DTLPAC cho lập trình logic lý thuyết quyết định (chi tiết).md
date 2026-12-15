@@ -16,7 +16,7 @@ updated: 2026-12-12
 
 ## Tổng hợp đầy đủ
 
-Lập trình logic lý thuyết quyết định ([[Radar — Trình giải DTLPAC cho lập trình logic lý thuyết quyết định|DTLP]]) kết hợp biểu diễn logic bậc một với mạng quyết định xác suất. Tuy nhiên các trình giải hiện tại bộc lộ rào cản mở rộng kém do phải biên dịch toàn bộ lý thuyết. DTLPAC giải quyết vấn đề bằng cách biến đổi bài toán tối ưu lợi ích thành một mạch số học cho phép áp dụng các thuật toán tối ưu dựa trên gradient cực nhanh. Trên các bộ benchmark chuẩn, DTLPAC không chỉ thu nhỏ kích thước mạch biên dịch mà còn đạt thời gian chạy nhanh hơn hàng trăm lần so với các trình giải chính xác, đồng thời tìm ra chiến lược tối ưu cho 102/102 bài toán thử nghiệm.
+Lập trình logic lý thuyết quyết định ([[Radar — Trình giải DTLPAC cho lập trình logic lý thuyết quyết định|DTLP]]) kết hợp biểu diễn logic bậc một với mạng quyết định xác suất. Tuy nhiên các trình giải hiện tại bộc lộ rào cản mở rộng kém do phải biên dịch toàn bộ lý thuyết. [[Radar — Trình giải DTLPAC cho lập trình logic lý thuyết quyết định|DTLPAC]] giải quyết vấn đề bằng cách biến đổi bài toán tối ưu lợi ích thành một mạch số học cho phép áp dụng các thuật toán tối ưu dựa trên gradient cực nhanh. Trên các bộ benchmark chuẩn, DTLPAC không chỉ thu nhỏ kích thước mạch biên dịch mà còn đạt thời gian chạy nhanh hơn hàng trăm lần so với các trình giải chính xác, đồng thời tìm ra chiến lược tối ưu cho 102/102 bài toán thử nghiệm.
 
 ---
 

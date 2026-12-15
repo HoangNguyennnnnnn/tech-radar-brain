@@ -24,7 +24,7 @@ updated: 2026-12-03
 
 - [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak|Prompt injection]] gián tiếp vẫn lọt vào agent qua kênh mới: lịch sử hội thoại lành tính bị kẻ quan sát lợi dụng [[2026-11-27_radar_ContextLure_Exploiting_Benign_|nguồn]], ảnh nhiễu đối kháng ép VLM gọi tool độc [[2026-11-27_radar_AVERT_Anomalous_Value_Erasure_|nguồn]], agent trên thiết bị bị chính tiền lệ đúng kéo vào vi phạm [[2026-11-24_radar_Correct_Precedents_Induce_Poli|nguồn]]. · 🗓 2026-12-03
 - Bộ lọc làm sạch đầu vào bỏ sót biến thể chưa thấy: 81 kiểu chỉnh sửa lập trình vẫn qua mặt các decision model Laya [[2026-11-27_radar_Antares-Smaug_Adversarial_Name|nguồn]]. · 🗓 2026-12-03
-- Guardrail kẹt giữa hai [[Radar — Quản trị và an toàn AI|rủi ro]]: từ chối cứng làm người dùng thật bế tắc, còn giải thích lý do từ chối lại chỉ đường cho kẻ tấn công [[2026-11-28_radar_FORK_Co-Evolving_Safe_Disclosu|nguồn]]. · 🗓 2026-12-03
+- [[Radar — Bảo mật & Kiểm soát AI Agent|Guardrail]] kẹt giữa hai [[Radar — Quản trị và an toàn AI|rủi ro]]: từ chối cứng làm người dùng thật bế tắc, còn giải thích lý do từ chối lại chỉ đường cho kẻ tấn công [[2026-11-28_radar_FORK_Co-Evolving_Safe_Disclosu|nguồn]]. · 🗓 2026-12-03
 
 ## Điểm chính
 

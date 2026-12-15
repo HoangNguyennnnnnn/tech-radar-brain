@@ -64,7 +64,7 @@ Kiểu cũ (điểm):    "6h con nai ở X"            → chấm khoảng cách
 Kiểu MoveBench:    "phân phối nơi nó có thể ở" → chấm bằng ENERGY SCORE
 ```
 
-- Thước đo chính: **[[Energy score (thước đo dự báo xác suất)|energy score]]** — một *proper scoring rule* chỉ cần **mẫu** rút từ phân phối dự báo (không cần mật độ tường minh như log-likelihood). Thấp hơn = tốt hơn.
+- Thước đo chính: **[[Energy score (thước đo dự báo xác suất)|energy score]]** — một *[[Energy score (thước đo dự báo xác suất)|proper scoring rule]]* chỉ cần **mẫu** rút từ phân phối dự báo (không cần mật độ tường minh như log-likelihood). Thấp hơn = tốt hơn.
 - Chuẩn hoá theo quãng đường di chuyển trung bình của từng nghiên cứu, sao cho dự báo "đứng yên" luôn được 1 → dễ so giữa loài chim bay xa và loài bò sát đi chậm.
 
 ## Các họ phương pháp được so sánh
@@ -72,7 +72,7 @@ Kiểu MoveBench:    "phân phối nơi nó có thể ở" → chấm bằng ENE
 | Họ | Phương pháp |
 |---|---|
 | Baseline | "đứng yên"; correlated random walk (CRW — đi ngẫu nhiên có quán tính hướng) |
-| Thống kê | [[Step-selection function (SSF, iSSF)|iSSF]] (integrated step-selection function) đầu tuyến tính |
+| Thống kê | [[Step-selection function (SSF, iSSF)|iSSF]] ([[Step-selection function (SSF, iSSF)|integrated step-selection function]]) đầu tuyến tính |
 | Học máy | iSSF đầu MLP |
 | Deep learning | deepSSF (CNN đọc raster); MoveFormer (transformer, train chung nhiều nghiên cứu) |
 

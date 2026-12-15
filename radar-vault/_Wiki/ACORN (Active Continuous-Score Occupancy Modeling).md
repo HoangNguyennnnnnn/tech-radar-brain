@@ -63,7 +63,7 @@ Câu hỏi của paper: **với ngân sách duyệt có hạn, nên đưa chuyê
 ## Kết quả
 
 - **Dùng điểm ML ngay cả khi chưa duyệt gì**: độ đồng thuận trung bình tăng 0,434 → 0,693 (âm thanh) và 0,232 → 0,623 (camera trap) so với mô hình chỉ dùng nhãn đã duyệt.
-- **Target EIG hội tụ nhanh nhất ở ngân sách thấp và vừa.** BALD yếu hơn vì ưu tiên nhãn "khó đoán" nhưng không giúp kết luận sinh thái; Max-score là baseline mạnh nhưng chọn trùng lặp nên chỉ đuổi kịp ở ngân sách lớn.
+- **[[Target EIG (Expected Information Gain hướng mục tiêu)|Target EIG]] hội tụ nhanh nhất ở ngân sách thấp và vừa.** BALD yếu hơn vì ưu tiên nhãn "khó đoán" nhưng không giúp kết luận sinh thái; Max-score là baseline mạnh nhưng chọn trùng lặp nên chỉ đuổi kịp ở ngân sách lớn.
 - **Số lượt duyệt để đạt cả 4 ngưỡng**: ACORN ~75 lượt/loài (âm thanh) và ~50 (camera trap), so với 175 và 125 của max-score → tiết kiệm 100 lượt (~16,7 giờ) và 75 lượt (~5,3 giờ) mỗi loài.
 - **Chất lượng bộ phân loại**: bộ phân loại tốt hơn chỉ giúp vừa phải ở thời điểm chưa duyệt; sau khi duyệt theo Target EIG, độ đồng thuận cao **bất kể** bộ phân loại tốt hay kém.
 - **Chi phí tính toán**: mỗi vòng ~15–19 giây (fit MCMC chiếm phần lớn); ~2 giờ/loài trên CPU 16 nhân, 32 GB RAM, **không cần GPU**.
@@ -71,7 +71,7 @@ Câu hỏi của paper: **với ngân sách duyệt có hạn, nên đưa chuyê
 ## Giới hạn (tác giả nêu)
 
 - Chỉ mô hình **một loài, một mùa**; chưa có mô hình nhiều loài và hiệu ứng ngẫu nhiên không gian.
-- Chính sách tham lam theo lô, tiện ích xấp xỉ → không đảm bảo tối ưu toàn cục; bằng chứng hiện là thực nghiệm, chưa có đảm bảo hội tụ.
+- Chính sách tham lam theo lô, tiện ích xấp xỉ → không đảm bảo tối ưu toàn cục; bằng chứng hiện là thực nghiệm, chưa có đảm bảo [[Radar — Phương pháp học tăng cường — an toàn khi triển khai, bất định, lý thuyết hội tụ|hội tụ]].
 - Bỏ đuôi loài rất hiếm (khó mô hình ngay cả khi đủ nhãn).
 - Chưa trả lời: nên dùng nhãn duyệt để [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]] bộ phân loại hay để cấp bằng chứng cho mô hình phía sau.
 
@@ -80,5 +80,5 @@ Câu hỏi của paper: **với ngân sách duyệt có hạn, nên đưa chuyê
 Khi AI [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|gán nhãn]] dữ liệu khoa học, công sức chuyên gia nên được phân bổ theo **kết luận cuối cùng cần trả lời**, không theo độ chính xác của bộ phân loại. Đây là một ví dụ cụ thể của hướng [[Suy luận khoa học có ML trợ giúp (ML-assisted inference)]].
 
 ## Liên quan
-- Mô hình chiếm cứ loài (Occupancy modeling) · Target EIG (Expected Information Gain hướng mục tiêu) · Suy luận khoa học có ML trợ giúp (ML-assisted inference)
+- [[Mô hình chiếm cứ loài (Occupancy modeling)]] · Target EIG (Expected Information Gain hướng mục tiêu) · [[Suy luận khoa học có ML trợ giúp (ML-assisted inference)]]
 - Cùng nhóm Sara Beery (MIT) tại NeurIPS 2026: [[MoveBench (benchmark dự báo di chuyển động vật hoang dã)|MOVEBENCH]] (Best Paper track Evaluations & Datasets).

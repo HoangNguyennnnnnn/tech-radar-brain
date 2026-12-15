@@ -29,7 +29,7 @@ updated: '2026-12-15'
 
 - Các chuyên gia cảnh báo AI tự chủ có thể tự cập nhật và phối hợp mà không cần ngôn ngữ con người.
 - Anthropic và OpenAI bị yêu cầu nới lỏng hạn chế để cộng đồng mật mã học có thể nghiên cứu lỗ hổng bảo mật.
-- Chính phủ các nước (Úc, Anh, Mỹ) đang đẩy mạnh thảo luận về kiểm soát AI tại hội nghị G20.
+- Chính phủ các nước (Úc, Anh, Mỹ) đang đẩy mạnh thảo luận về kiểm soát AI tại hội nghị [[Radar — Quản trị AI và Chính sách toàn cầu|G20]].
 - EU dự thảo luật cấm AI sa thải nhân viên nếu không có sự can thiệp trực tiếp từ con người.
 
 ## Chi tiết

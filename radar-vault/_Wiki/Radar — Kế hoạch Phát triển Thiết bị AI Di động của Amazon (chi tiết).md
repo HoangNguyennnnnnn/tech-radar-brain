@@ -18,7 +18,7 @@ updated: 2026-12-15
 
 Phó Chủ tịch phụ trách Thiết bị và Dịch vụ của Amazon, [[Radar — Kế hoạch Phát triển Thiết bị AI Di động của Amazon|Panos Panay]], cho biết tập đoàn sẽ đẩy mạnh phát triển thiết bị AI di động với mục tiêu ra mắt vào năm 2027. Dù không xác nhận làm smartphone, Panay nhấn mạnh sự quan tâm tới dòng kính thông minh. 
 
-Amazon có kế hoạch đưa khả năng suy luận và thực thi tác vụ của trợ lý Alexa+ vượt ra khỏi phạm vi thiết bị nhà thông minh. Trợ lý này sẽ trở nên chủ động hơn trên di động, hỗ trợ xử lý dữ liệu cá nhân như email, đưa ra gợi ý tự động và quản lý lịch trình cho người dùng.
+Amazon có kế hoạch đưa khả năng suy luận và thực thi tác vụ của trợ lý [[Radar — Kế hoạch Phát triển Thiết bị AI Di động của Amazon|Alexa+]] vượt ra khỏi phạm vi thiết bị nhà thông minh. Trợ lý này sẽ trở nên chủ động hơn trên di động, hỗ trợ xử lý dữ liệu cá nhân như email, đưa ra gợi ý tự động và quản lý lịch trình cho người dùng.
 
 ---
 

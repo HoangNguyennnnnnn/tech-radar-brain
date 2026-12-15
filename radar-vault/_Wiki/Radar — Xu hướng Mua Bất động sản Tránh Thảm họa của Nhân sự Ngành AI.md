@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - Anthropic
 - OpenAI
 - Doomsday Bunkers
 - Real Estate
 - IPO Wealth
-updated: '2026-12-15'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-12-15'
 ---
 
 # Xu hướng Mua Bất động sản Tránh Thảm họa của Nhân sự Ngành AI
@@ -25,7 +25,7 @@ source_count: 1
 - Nhân viên Anthropic và OpenAI gia tăng mua các khu bất động sản hẻm hóc và hầm trú ẩn (bunkers).
 - Đợt IPO ngày 19/11 của Anthropic đã biến khoảng 400 nhân viên sớm thành triệu phú với tài sản vượt 100 triệu USD.
 - Các môi giới nhận được nhiều cuộc gọi tìm mua bất động sản trị giá từ 10 đến 20 triệu USD mỗi tuần.
-- Người mua đồng thời xóa các tài khoản mạng xã hội để giữ riêng tư tuyệt đối.
+- Người mua đồng thời xóa các tài khoản mạng xã hội để giữ [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|riêng tư]] tuyệt đối.
 
 ## Chi tiết
 

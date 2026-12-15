@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - SAGE-Map
 - ST2Nav
@@ -12,9 +6,15 @@ aliases:
 - RPGNav
 - TERN
 - Vision-Language Navigation
-updated: '2026-12-15'
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-15'
 ---
 
 # Điều hướng và lập bản đồ cho robot dựa trên thị giác - ngôn ngữ
@@ -23,7 +23,7 @@ source_count: 5
 
 ## Điểm chính
 
-- SAGE-Map đề xuất cơ chế đề xuất-xác minh không cần huấn luyện (training-free) kết hợp SLAM và đặc trưng thị giác-ngôn ngữ, cắt giảm một nửa sai số quỹ đạo trên EuRoC-MH.
+- SAGE-Map đề xuất cơ chế đề xuất-xác minh không cần huấn luyện (training-free) kết hợp SLAM và [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] thị giác-ngôn ngữ, cắt giảm một nửa sai số quỹ đạo trên EuRoC-MH.
 - ST2Nav kết hợp lý luận thời gian với lập kế hoạch không gian đồ thị (ST-GASA), giải quyết sự khác biệt giữa thứ tự phát hiện đầu tiên và quan sát cuối cùng trong điều hướng VLN.
 - SAFARI cải thiện ObjectNav bằng cách nhóm các vật thể theo vùng chức năng (functional regions) và tái quan sát từ góc nhìn gần dưới sự hướng dẫn của VLM.
 - RPGNav tận dụng chuỗi hành trình tham chiếu thông qua RP-DAgger và RP-Planner, tăng độ trung thực bám đường và thử nghiệm thành công trên humanoid Unitree G1.

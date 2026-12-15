@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-15
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-15
 ---
 
 # Định tuyến LLM bằng kích hoạt chuyên gia nội bộ MoER — Chi tiết
@@ -12,7 +16,7 @@ source_count: 1
 
 ## Tổng hợp đầy đủ
 
-Định tuyến mô hình (Model routing) giúp chọn LLM phù hợp nhất cho từng câu hỏi nhằm tối ưu chi phí và chất lượng. Thay vì huấn luyện các bộ dự đoán riêng hoặc dùng text embedding thông thường, MoER tận dụng chính cơ chế chọn expert của mô hình MoE: nếu một câu hỏi kích hoạt các expert chuyên toán trong MoE, nó sẽ được định tuyến đến mô hình LLM chuyên toán bên ngoài. Nhờ đó, MoER quyết định chính xác khi nào cần gọi thêm mô hình lớn hơn để xử lý truy vấn.
+Định tuyến mô hình (Model routing) giúp chọn LLM phù hợp nhất cho từng câu hỏi nhằm tối ưu chi phí và chất lượng. Thay vì huấn luyện các bộ dự đoán riêng hoặc dùng text embedding thông thường, MoER tận dụng chính cơ chế chọn expert của mô hình MoE: nếu một câu hỏi kích hoạt các expert chuyên toán trong MoE, nó sẽ được định tuyến đến mô hình LLM chuyên toán bên ngoài. Nhờ đó, [[Radar — Định tuyến LLM bằng kích hoạt chuyên gia nội bộ MoER|MoER]] quyết định chính xác khi nào cần gọi thêm mô hình lớn hơn để xử lý truy vấn.
 
 ---
 

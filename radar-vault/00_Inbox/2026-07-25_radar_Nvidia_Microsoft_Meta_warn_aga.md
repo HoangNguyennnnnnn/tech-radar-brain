@@ -91,6 +91,10 @@ The Exchange
 
 Choose CNBC as your preferred source on Google and never miss a moment from the most trusted name in business news. 
 
+OpenAI's Altman, Brockman try to shape DC's AI regulation push 
+
+Ashley Capoot 27 min ago 
+
 What is neuralese? Why Microsoft is worried about how AI agents communicate 
 
 Trevor Laurence Jockims 
@@ -98,9 +102,5 @@ Trevor Laurence Jockims
 Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers 
 
 MacKenzie Sigalos 
-
-Meta’s Muse Charm will cost $299 as company tests whether consumers want AI hardware 
-
-Jonathan Vanian 
 
 Read More

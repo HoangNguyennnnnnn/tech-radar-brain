@@ -5,8 +5,11 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-aliases: ["Business Hub", "công cụ lập trình", "MCP"]
-updated: '2026-12-13'
+aliases:
+- Business Hub
+- công cụ lập trình
+- MCP
+updated: '2026-12-16'
 status: draft
 source_count: 15
 ---
@@ -44,6 +47,7 @@ source_count: 15
 - [[2026-12-13_radar_Ar9avobsidian-wiki|Ar9av/obsidian-wiki]] · [link](https://github.com/Ar9av/obsidian-wiki)
 
 ## Liên quan
+- [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]
 - [[Radar — Tích hợp Trợ lý AI vào Quy trình Doanh nghiệp và Tài chính]]
 - [[Radar — Ứng dụng AI trong dịch vụ tiêu dùng và trải nghiệm người dùng (chi tiết)]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất]]

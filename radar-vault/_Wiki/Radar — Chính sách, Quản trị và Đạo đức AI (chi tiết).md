@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-07-03
+updated: '2026-12-16'
 ---
 
 # Chính sách, Quản trị và Đạo đức AI — Chi tiết
@@ -26,3 +26,6 @@ updated: 2026-07-03
 - [[2026-07-03_radar_OpenAI_proposed_donating_5_of_|OpenAI proposed donating 5% of its equity to a US sovereign wealth fund]] · [link](https://techcrunch.com/2026/07/02/openai-proposed-donating-5-of-its-equity-to-a-us-sovereign-wealth-fund/) · 📅 Thu, 02 Jul 2026 15:20:51 +0000
 - [[2026-07-03_radar_LLMs_in_the_Real_World_Evaluat|LLMs in the Real World: Evaluating "AI" in Emergency Contexts]] · [link](https://arxiv.org/abs/2607.00019) · 📅 Thu, 02 Jul 2026 00:00:00 -0400
 - [[2026-07-03_radar_Bounded_Morality_Defining_the_|Bounded Morality: Defining the Space of Moral Computation]] · [link](https://arxiv.org/abs/2607.00002) · 📅 Thu, 02 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Quản trị AI và Chính sách toàn cầu]]

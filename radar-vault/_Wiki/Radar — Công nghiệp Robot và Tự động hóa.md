@@ -26,7 +26,7 @@ updated: '2026-12-15'
 - [[Radar — Ứng dụng AI trong Công nghiệp và Robot|Hai Robotics]] đạt cột mốc 20.000 robot HaiClimber, tăng gấp đôi trong 3 tháng.
 - Black Forest Labs mua lại mimic robotics, thành lập bộ phận robot để phát triển hệ thống điều khiển FLUX-mimic.
 - Công nghệ REAClutch mới giúp giảm trọng lượng và tiêu thụ điện năng cho robot đeo trên người (wearable).
-- Instinct mở rộng sang [[Radar — Trợ lý AI Instinct mở rộng trên Ứng dụng Nhắn tin|Android]] và RCS sau khi bị Meta hạn chế trên WhatsApp.
+- Instinct mở rộng sang [[Radar — Trợ lý AI Instinct mở rộng trên Ứng dụng Nhắn tin|Android]] và [[Radar — Trợ lý AI Instinct mở rộng trên Ứng dụng Nhắn tin|RCS]] sau khi bị Meta hạn chế trên WhatsApp.
 
 ## Chi tiết
 

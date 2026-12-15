@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-12
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-12
 ---
 
 # Điều khiển bàn tay robot khéo léo và tương tác vật thể — Chi tiết
@@ -13,7 +17,7 @@ source_count: 7
 ## Tổng hợp đầy đủ
 
 Các nghiên cứu tập trung vào việc tối ưu hóa khả năng thao tác khéo léo và tương tác xúc giác tinh vi cho bàn tay robot nhiều ngón:
-- TACT khắc phục hạn chế của việc học mô phỏng khi gặp vật thể có ma sát hoặc khối lượng ngoài tập huấn luyện. Bằng cách định hình lại thành phần nhiễu dọc theo trục lực, TACT cho phép điều chỉnh lực kẹp linh hoạt theo phản hồi từ cảm biến đầu ngón tay.
+- [[Radar — Điều khiển bàn tay robot khéo léo và tương tác vật thể|TACT]] khắc phục hạn chế của việc học mô phỏng khi gặp vật thể có ma sát hoặc khối lượng ngoài tập huấn luyện. Bằng cách định hình lại thành phần nhiễu dọc theo trục lực, TACT cho phép điều chỉnh lực kẹp linh hoạt theo phản hồi từ cảm biến đầu ngón tay.
 - DexCoRe giải quyết sự bất tương thích về hình thái giữa tay người và tay robot trong điều khiển từ xa. Nhờ huấn luyện ngoại tuyến với đồ thị tương tác có bộ nhớ tiếp xúc, DexCoRe dự đoán hành vi chính xác và duy trì tốc độ xử lý dưới 1 ms.
 - DaP chứng minh rằng thay vì huấn luyện chính sách mới, một agent viết mã có thể phân tách tập dữ liệu thao tác cũ thành các mẩu chuyển động tiếp xúc nhỏ và lắp ghép chúng lại để hoàn thành nhiệm vụ phức tạp trên các vật thể chưa từng thấy với tỷ lệ thành công 80%.
 - UGP tích hợp khả năng tính toán độ khả thi của cả tay máy lẫn bàn tay khéo léo trong không gian có chướng ngại vật, khắc phục tình trạng tạo tư thế gắp đúng trên vật thể đơn lẻ nhưng không thể vươn tới trong thực tế.

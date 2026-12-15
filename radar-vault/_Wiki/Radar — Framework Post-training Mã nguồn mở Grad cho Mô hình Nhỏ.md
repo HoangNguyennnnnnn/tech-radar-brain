@@ -22,7 +22,7 @@ updated: 2026-12-15
 
 ## Điểm chính
 
-- Ra mắt Grad, bộ [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất|công cụ mã nguồn mở]] hỗ trợ post-training mô hình nhỏ từ dữ liệu vết (traces) trong môi trường thực tế.
+- Ra mắt Grad, bộ [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất|công cụ mã nguồn mở]] hỗ trợ post-training [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|mô hình nhỏ]] từ dữ liệu vết (traces) trong môi trường thực tế.
 - Giúp các nhà phát triển tự huấn luyện mô hình riêng thay vì gửi toàn bộ dữ liệu về các phòng thí nghiệm AI lớn.
 - Cung cấp sẵn các công thức huấn luyện (training recipes) đã được thử nghiệm trên dữ liệu sản xuất cho tác vụ phân luồng (router) và đưa ra quyết định.
 - Giải quyết thực trạng các nghiên cứu post-training lý thuyết thường không hoạt động hiệu quả trên dữ liệu thực tế.

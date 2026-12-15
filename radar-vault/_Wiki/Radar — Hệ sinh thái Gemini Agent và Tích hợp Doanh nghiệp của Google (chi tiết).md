@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-16'
 status: draft
 source_count: 4
 ---
@@ -24,3 +28,6 @@ Google vừa cập nhật toàn diện hệ sinh thái Gemini:
 - [[2026-12-15_radar_Gemini_Agent|Gemini Agent]] · [link](https://gemini.google/overview/agent/) · 📅 Mon, 14 Dec 2026 17:12:31 +0000
 - [[2026-12-15_radar_Google_lets_Gemini_create_AI_s|Google lets Gemini create AI skills in Chrome]] · [link](https://digestai.news/story/google-lets-gemini-create-ai-skills-in-chrome?utm_source=rss) · 📅 Thu, 10 Dec 2026 10:00:00 GMT
 - [[2026-12-15_radar_Google_rolls_out_Gemini_minis_|Google rolls out Gemini 'minis' AI agents for enterprise teams]] · [link](https://digestai.news/story/google-rolls-out-gemini-minis-for-global-business-teams?utm_source=rss) · 📅 Wed, 09 Dec 2026 10:25:00 GMT
+
+## Liên quan
+- [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]

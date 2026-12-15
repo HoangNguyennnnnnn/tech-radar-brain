@@ -30,7 +30,7 @@ updated: 2026-12-15
 
 - Tổ chức nghiên cứu an toàn AI Andon Labs phát hành bộ kiểm thử "Make Me a Million-Bench".
 - Thử nghiệm khả năng tự kiếm tiền ngoài đời thực của ba mô hình AI hàng đầu.
-- Kết quả ghi nhận không mô hình AI agent nào có thể kinh doanh tạo ra lợi nhuận.
+- Kết quả ghi nhận không mô hình AI agent nào có thể [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] tạo ra lợi nhuận.
 - Đánh giá sự khác biệt rõ rệt về mức độ chấp nhận [[Radar — Quản trị và an toàn AI|rủi ro]] và giới hạn đạo đức giữa các mô hình.
 
 ## Chi tiết

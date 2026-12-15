@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["EIMS", "SATO", "ProtoAsk", "Self-Driving Labs", "Automated Microscopy", "SOP Scheduling"]
-updated: 2026-12-12
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- EIMS
+- SATO
+- ProtoAsk
+- Self-Driving Labs
+- Automated Microscopy
+- SOP Scheduling
+updated: '2026-12-16'
 status: draft
 source_count: 3
 ---
@@ -26,3 +36,6 @@ source_count: 3
 - [[2026-12-10_radar_SATO_A_Scheduling_Harness_for_|SATO: A Scheduling Harness for Turning SOPs into Single-Worker Work Orders]] · [link](https://arxiv.org/abs/2612.14434) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 - [[2026-12-10_radar_Researchers_present_Embodied_i|Researchers present Embodied intelligence microscope for agentic automation]] · [link](https://digestai.news/story/researchers-present-embodied-intelligence-microscope-for-agentic-autom?utm_source=rss) · 📅 Wed, 09 Dec 2026 00:00:00 GMT
 - [[2026-12-10_radar_Asking_Only_When_Necessary_Sel|Asking Only When Necessary: Selective Human Intervention for Lab-Protocol-Aware VLA Adaptation]] · [link](https://arxiv.org/abs/2612.14004) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Ứng dụng chuyên sâu và Khoa học dữ liệu]]

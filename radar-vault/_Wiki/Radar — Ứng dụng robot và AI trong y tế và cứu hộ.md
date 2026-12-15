@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - ARPA-H
 - Isaac for Healthcare
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-07'
+updated: '2026-12-16'
 ---
 
 # Ứng dụng robot và AI trong y tế và cứu hộ
@@ -35,4 +35,5 @@ updated: '2026-12-07'
 - [[2026-12-06_radar_How_DARPA_Challenged_Teams_to_|How DARPA Challenged Teams to Bring Robots Into Disaster Triage]] · [link](https://spectrum.ieee.org/darpa-triage-challenge-final-robots) · 📅 Wed, 25 Nov 2026 15:00:03 +0000
 
 ## Liên quan
+- [[Radar — AI trong Y tế và Robot phẫu thuật]]
 - [[Radar — Robot mô phỏng sinh học và tự động hóa dân dụng]]

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-03
-status: draft
 source_count: 16
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-03
 ---
 
 # Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng — Chi tiết
@@ -19,7 +23,7 @@ Các dự án mã nguồn mở phục vụ hạ tầng, tiện ích máy tính v
 **Tiện ích hệ thống & Ứng dụng Desktop:**
 - **Tối ưu máy tính:** [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng|BleachBit]] hỗ trợ dọn dẹp tập tin rác để giải phóng dung lượng ổ cứng trên Windows và Linux. Vorssaint tích hợp hơn một tá tiện ích hệ thống (điều chỉnh âm lượng từng app, quản lý clipboard, phân cửa sổ) vào một biểu tượng menu bar duy nhất trên macOS.
 - **Trình duyệt & Giải trí:** Ardia mang lại trải nghiệm trình duyệt Chromium trên Mac với thanh bên tương tự Arc Browser và tích hợp sẵn chặn quảng cáo uBlock Origin. BongoCat cung cấp thú cưng Live2D tương tác trên màn hình desktop tương thích Windows và macOS. CS2-Bot-Improver là plugin nâng cao trí tuệ nhân tạo (ngắm, di chuyển, chiến thuật) cho bot trong game [[Radar — Plugin Nâng cấp Trí tuệ Nhân tạo cho Bot Game|Counter-Strike 2]].
-**Tuân thủ quy định & Tự động hóa:**
+**Tuân thủ [[Radar — Quản trị và an toàn AI|quy định]] & Tự động hóa:**
 - **[[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|App Store Compliance Playbook]]:** Cung cấp cơ sở dữ liệu gồm 117 dạng mẫu từ chối ứng dụng phổ biến trên App Store và [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|Google Play]], tích hợp công cụ quét tự động và kiểm tra các đạo luật pháp lý (EU AI Act, DSA, COPPA).
 - **Microsoft Rewards Script:** Kịch bản tự động hóa viết bằng TypeScript và Playwright giúp thực hiện các tác vụ tìm kiếm, điểm danh và nhận điểm thưởng hàng ngày trên hệ thống Microsoft Rewards.
 Tổng hợp các [[Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm|công cụ phát triển phần mềm]], quản lý mạng và tiện ích hệ thống đáng chú ý:

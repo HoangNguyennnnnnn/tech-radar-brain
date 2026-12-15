@@ -23,7 +23,7 @@ Dưới đây là bản ghi chú tổng hợp tin công nghệ đã được tí
   * **Anthropic:** Thực hiện thành công thương vụ IPO đạt mức gọi vốn kỷ lục 81 tỷ USD dù định giá đạt 1,5 nghìn tỷ USD, tạo áp lực cạnh tranh trực tiếp lên OpenAI.
 
 * **Chính trị, Quản lý & An ninh Thương mại:**
-  * CEO Jensen Huang của [[NVIDIA]] đã phân bua trước Thượng viện Mỹ trong cuộc điều tra tập trung vào việc xuất khẩu chip AI, các [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization|thỏa thuận]] [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] liên quan đến thị trường [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]], và việc tuân thủ quy định kiểm soát công nghệ của Mỹ trong bối cảnh siết chặt an ninh mạng và thương mại quốc tế.
+  * CEO Jensen Huang của [[NVIDIA]] đã phân bua trước Thượng viện Mỹ trong cuộc điều tra tập trung vào việc xuất khẩu chip AI, các [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization|thỏa thuận]] [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] liên quan đến thị trường [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]], và việc tuân thủ [[Radar — Quản trị và an toàn AI|quy định]] kiểm soát công nghệ của Mỹ trong bối cảnh siết chặt an ninh mạng và thương mại quốc tế.
 
 * **Tác động Xã hội & Thị trường Lao động:**
   * Các chính phủ và tổ chức đang bắt đầu đánh giá nghiêm túc tác động dài hạn của AI. Trong đó, Trung Quốc đang theo dõi sát sao ảnh hưởng của AI đối với thị trường lao động.

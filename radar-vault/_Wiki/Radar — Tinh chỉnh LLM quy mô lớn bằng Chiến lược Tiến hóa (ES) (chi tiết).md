@@ -16,7 +16,7 @@ updated: 2026-12-12
 
 ## Tổng hợp đầy đủ
 
-Bài báo "[[Radar — Tinh chỉnh LLM quy mô lớn bằng Chiến lược Tiến hóa (ES)|Evolution Strategies]] at Scale: LLM Fine-Tuning Beyond Reinforcement Learning" của nhóm nghiên cứu Xin Qiu và cộng sự đã chứng minh thuật toán Chiến lược Tiến hóa (ES) có thể áp dụng thành công để fine-tune toàn bộ tham số cho các mô hình ngôn ngữ lớn ở quy mô tỷ tham số mà không cần giảm chiều dữ liệu. 
+Bài báo "[[Radar — Tinh chỉnh LLM quy mô lớn bằng Chiến lược Tiến hóa (ES)|Evolution Strategies]] at Scale: [[Radar — Tinh chỉnh LLM quy mô lớn bằng Chiến lược Tiến hóa (ES)|LLM Fine-Tuning]] Beyond Reinforcement Learning" của nhóm nghiên cứu Xin Qiu và cộng sự đã chứng minh thuật toán Chiến lược Tiến hóa (ES) có thể áp dụng thành công để fine-tune toàn bộ tham số cho các mô hình ngôn ngữ lớn ở quy mô tỷ tham số mà không cần giảm chiều dữ liệu. 
 
 Trước đây, ES thường bị bỏ qua do giả định không thể tối ưu trên không gian tham số cực lớn. Kết quả thực nghiệm cho thấy ES không chỉ tìm kiếm hiệu quả mà còn khắc phục nhiều nhược điểm của Học tăng cường (RL): ES xử lý tốt các bài toán có thưởng trễ (long-horizon/delayed reward), ít bị biến dạng hành vi do mô hình tìm cách "ăn gian" điểm phần thưởng (reward hacking), đồng thời duy trì sự ổn định trên nhiều kiến trúc LLM gốc khác nhau.
 

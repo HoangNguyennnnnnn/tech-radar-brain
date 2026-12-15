@@ -1,10 +1,18 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["self-hosting", "Slack", "Notion", "Microsoft 365"]
-updated: 2026-12-03
-status: draft
+aliases:
+- self-hosting
+- Slack
+- Notion
+- Microsoft 365
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Tự host dịch vụ và rời bỏ SaaS lớn
@@ -14,7 +22,7 @@ source_count: 2
 ## Điểm chính
 
 - Blog 'AI made self-hosting fun again': AI làm việc tự host dịch vụ cá nhân trở lại hứng thú [[2026-11-27_radar_AI_made_self-hosting_fun_again|nguồn]].
-- ExitPath: hướng dẫn rời Slack, Notion, Microsoft 365 sang giải pháp mã nguồn mở (250 điểm HN) [[2026-11-21_radar_Show_HN_ExitPath_Open-source_w|nguồn]].
+- ExitPath: hướng dẫn rời Slack, Notion, [[Radar — Sự cố Gián đoạn Dịch vụ Microsoft 365|Microsoft 365]] sang giải pháp mã nguồn mở (250 điểm HN) [[2026-11-21_radar_Show_HN_ExitPath_Open-source_w|nguồn]].
 
 ## Chi tiết
 

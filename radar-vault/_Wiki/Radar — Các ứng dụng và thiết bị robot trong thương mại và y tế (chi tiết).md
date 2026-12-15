@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-16'
 status: draft
 source_count: 4
 ---
@@ -25,3 +29,6 @@ Các sản phẩm và dự án robot phục vụ đời sống, y tế và sản
 - [[2026-12-15_radar_Horizon_Surgical_Systems_repor|Horizon Surgical Systems reports 10 successful robot-assisted cataract surgeries]] · [link](https://digestai.news/story/horizon-surgical-systems-reports-10-successful-robot-assisted-cataract?utm_source=rss) · 📅 Fri, 11 Dec 2026 18:52:13 GMT
 - [[2026-12-15_radar_Apple_reportedly_targets_2027_|Apple reportedly targets 2027 for HomeView robot with 360-degree arm]] · [link](https://digestai.news/story/apple-reportedly-targets-2027-for-homeview-robot-with-360-degree-arm?utm_source=rss) · 📅 Thu, 10 Dec 2026 15:30:00 GMT
 - [[2026-12-15_radar_Microcontroller-Based_Automati|Microcontroller-Based Automatic Winding System for Improved Accuracy and Productivity in Coil Manufacturing]] · [link](https://arxiv.org/abs/2612.18242) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — AI trong Y tế và Robot phẫu thuật]]

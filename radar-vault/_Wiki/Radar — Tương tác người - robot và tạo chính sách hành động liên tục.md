@@ -12,7 +12,7 @@ aliases:
 - Dynamic Trajectory
 - Continuous Action Learning
 - Flow-Matching
-updated: '2026-12-12'
+updated: '2026-12-16'
 status: draft
 source_count: 4
 ---
@@ -39,6 +39,7 @@ source_count: 4
 - [[2026-12-10_radar_Dynamics-Supervised_Continuous|Dynamics-Supervised Continuous Action Learning]] · [link](https://arxiv.org/abs/2612.14443) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Robot điều khiển và Điều hướng tự hành]]
 - [[Radar — Bộ kiểm thử CoVL-Bench cho xe tự lái hợp tác]]
 - [[Radar — Khung GeoAct giải mã hành động hình học cho mô hình VLA]]
 - [[Radar — Điều khiển chuyển động và tự điều chỉnh cho Robot hình người]]

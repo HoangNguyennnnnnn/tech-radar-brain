@@ -1,5 +1,4 @@
 ---
-type: note
 aliases: []
 source_count: 7
 status: archived
@@ -8,6 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
+type: note
 updated: '2026-12-15'
 ---
 
@@ -19,7 +19,7 @@ updated: '2026-12-15'
 
 Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và mới, được sắp xếp gọn gàng theo dạng gạch đầu dòng:
 
-*   **IPO lịch sử của SK Hynix**: 
+*   **IPO lịch sử của [[Radar — Kế hoạch Mở Nhà máy Đóng gói Chip SK Hynix tại Nhật Bản|SK Hynix]]**: 
     *   Gã khổng lồ chip nhớ Hàn Quốc SK Hynix đã bán 177,9 triệu chứng chỉ lưu ký Mỹ (ADR) với giá 149 USD/ADR, huy động thành công 26,5 tỷ USD (40 nghìn tỷ KRW) trên sàn Nasdaq. 
     *   Mã giao dịch tạm thời của công ty là SKHYV, và mã chính thức là SKHY từ ngày 13/7.
     *   Thương vụ này vượt qua kỷ lục 25 tỷ USD của Alibaba năm 2014, trở thành đợt ra mắt lớn nhất của một công ty nước ngoài tại Mỹ. 

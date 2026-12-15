@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-12-05
+updated: '2026-12-16'
 ---
 
 # Tối ưu hoá Suy luận và Giải mã Dự đoán (Speculative Decoding) — Chi tiết
@@ -26,3 +26,6 @@ Một thách thức khác là việc chọn độ dài bản dự thảo $k$ ph�
 - [[2026-12-05_radar_DStreamer_Acceptance-Aligned_D|DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR]] · [link](https://arxiv.org/abs/2612.04814) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 - [[2026-12-05_radar_CurveK_Throughput-Curve_Estima|CurveK: Throughput-Curve Estimation for Batched Speculative Decoding]] · [link](https://arxiv.org/abs/2612.05252) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 - [[2026-12-05_radar_Beyond_the_Drafting_Boundary_B|Beyond the Drafting Boundary: Bi-Grained Self-Speculative Decoding via Verifier-Aligned Draft Subnets]] · [link](https://arxiv.org/abs/2612.05672) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tối ưu hóa suy luận và Hiệu năng mô hình]]

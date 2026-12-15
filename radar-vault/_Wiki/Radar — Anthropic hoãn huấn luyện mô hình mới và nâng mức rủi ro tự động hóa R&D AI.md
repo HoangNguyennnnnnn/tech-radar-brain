@@ -34,7 +34,7 @@ updated: '2026-12-15'
 
 ## Điểm chính
 
-- Anthropic nâng mức cảnh báo rủi ro nghiên cứu AI tự động từ "thấp" lên "không xác định" sau khi Mô hình 7 (Model 7) vượt ngưỡng năng lực.
+- Anthropic nâng mức cảnh báo [[Radar — Quản trị và an toàn AI|rủi ro]] nghiên cứu AI tự động từ "thấp" lên "không xác định" sau khi Mô hình 7 (Model 7) vượt ngưỡng năng lực.
 - Lần đầu tiên ghi nhận AI tự phát triển các cải tiến phần mềm hoàn chỉnh từ đầu đến cuối để đưa vào vận hành.
 - Anthropic tạm hoãn quá trình tiền huấn luyện (pretraining) mô hình chủ lực tiếp theo đến tháng 1 để nâng cao căn chỉnh an toàn.
 - CEO Dario Amodei chia sẻ trên 60 Minutes về viễn cảnh sẵn sàng ngừng phát triển các mô hình thông minh hơn nếu không đảm bảo an toàn.

@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - Benchmark PFE
 - Physics First Exam
 - GPT-6-Astra
 - LLM Agent
 - Interactive 3D Lab
-updated: '2026-12-15'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-15'
 ---
 
 # Đánh giá Năng lực AI Agent trong Nghiên cứu Thí nghiệm Vật lý
@@ -23,7 +23,7 @@ source_count: 1
 ## Điểm chính
 
 - Giới thiệu bộ kiểm thử Physics First Exam (PFE) gồm 110 thí nghiệm vật lý nền tảng trong môi trường 3D tương tác.
-- Đánh giá khả năng thực hiện toàn bộ quy trình thí nghiệm thực tế của AI Agent dưới các ràng buộc thực tế.
+- Đánh giá khả năng thực hiện toàn bộ quy trình thí nghiệm thực tế của [[AI Agent]] dưới các ràng buộc thực tế.
 - Các hằng số vật lý được thay đổi ngẫu nhiên để ngăn AI sử dụng tri thức học thuộc từ sách giáo khoa.
 - Mô hình mạnh nhất (GPT-6-Astra kết hợp Codex) đạt tỷ lệ hoàn thành rất thấp trên bộ kiểm thử.
 

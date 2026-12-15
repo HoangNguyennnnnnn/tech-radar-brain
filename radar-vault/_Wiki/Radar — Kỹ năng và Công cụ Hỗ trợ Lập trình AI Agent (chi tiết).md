@@ -18,7 +18,7 @@ updated: 2026-12-15
 
 [[Radar — Hệ sinh thái Công cụ và Hạ tầng Mã nguồn Mở cho DevOps và Kubernetes|Hệ sinh thái công cụ]] dành cho [[AI Agent]] đón nhận nhiều dự án mã nguồn mở:
 - **LobeHub**: Nền tảng cho phép đưa các trợ lý siêu cấp (Super-Agents) vào các kênh chat hiện có của doanh nghiệp để tự động nhận và cải thiện công việc hàng tuần.
-- **TokenEconomizer**: Nghiên cứu từ Microsoft Research giúp giảm chi phí token cho các AI Agent coding bằng cách học và ghi nhớ các tri thức nhỏ (micro-skills) từ những lần chạy trước trong repository.
+- **TokenEconomizer**: Nghiên cứu từ Microsoft Research giúp giảm chi phí token cho các [[AI Agent]] coding bằng cách học và ghi nhớ các tri thức nhỏ (micro-skills) từ những lần chạy trước trong repository.
 - **Công cụ bổ trợ**: `youtube-agent-skill` cung cấp 11 kỹ năng giúp Claude phân tích gián đoạn người xem và viết kịch bản; `agent-device` cho phép agent điều khiển và kiểm thử ứng dụng di động/web/TV; `blender-skills` tích hợp 95 kỹ năng dựng hình 3D chuyên sâu cho Claude Code/Cursor; cùng với công cụ tinh chỉnh giao diện No Slop UI và tập hợp 15 prompt ChatGPT tối ưu tác vụ văn phòng.
 
 ---

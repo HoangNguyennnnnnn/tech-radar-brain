@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-09
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-12-16'
 status: draft
 source_count: 5
 ---
@@ -24,3 +28,6 @@ Về mặt hành vi tương tác, thử nghiệm trên 32 mô hình open-weight 
 - [[2026-12-09_radar_LLM_Capability_Is_Not_a_Scalar|LLM Capability Is Not a Scalar: Measuring the Shape of Reasoning-Model Behavior with Path Consistency and Sampling Fingerprints]] · [link](https://arxiv.org/abs/2612.12138) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_How_Compression_Breaks_Long_Ch|How Compression Breaks Long Chain-of-Thought: Collapse, Dilation and Non-Termination]] · [link](https://arxiv.org/abs/2612.11997) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_Seeing_Is_Not_Using_Revisiting|Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models]] · [link](https://arxiv.org/abs/2612.11792) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Nghiên cứu về Bias và Tổng quát hóa (OOD)]]

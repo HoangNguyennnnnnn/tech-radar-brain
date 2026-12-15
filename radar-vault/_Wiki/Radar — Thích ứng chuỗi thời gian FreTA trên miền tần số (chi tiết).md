@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-15
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-15
 ---
 
 # Thích ứng chuỗi thời gian FreTA trên miền tần số — Chi tiết
@@ -12,7 +16,7 @@ source_count: 1
 
 ## Tổng hợp đầy đủ
 
-Các mô hình dự báo chuỗi thời gian sâu thường bị hỏng khi gặp dữ liệu thực tế biến động khác với tập huấn luyện. Các phương pháp hiệu chỉnh truyền thống chỉ thao tác trên miền thời gian cục bộ nên dễ bị ảnh hưởng bởi nhiễu. FreTA chuyển sang thao tác trên miền tần số (frequency domain), tách biệt các thành phần xu hướng dài hạn và tính mùa vụ để hiệu chỉnh. Với kiến trúc cắm-là-chạy (plug-and-play), FreTA cập nhật mô hình đã đóng băng với chi phí tính toán cực thấp.
+Các mô hình dự báo chuỗi thời gian sâu thường bị hỏng khi gặp dữ liệu thực tế biến động khác với tập huấn luyện. Các phương pháp hiệu chỉnh truyền thống chỉ thao tác trên miền thời gian cục bộ nên dễ bị ảnh hưởng bởi nhiễu. [[Radar — Thích ứng chuỗi thời gian FreTA trên miền tần số|FreTA]] chuyển sang thao tác trên miền tần số (frequency domain), tách biệt các thành phần xu hướng dài hạn và tính mùa vụ để hiệu chỉnh. Với kiến trúc cắm-là-chạy (plug-and-play), FreTA cập nhật mô hình đã đóng băng với chi phí tính toán cực thấp.
 
 ---
 

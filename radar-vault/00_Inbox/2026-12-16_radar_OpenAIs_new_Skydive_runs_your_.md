@@ -1,11 +1,13 @@
 ---
-type: rss-capture
-created: 2026-12-16
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-12-16
+published: '2026-12-15T09:30:23.187Z'
 source: https://www.theneuron.ai/newsletter/openai-s-new-skydive-runs-your-mac/
-published: "2026-12-15T09:30:23.187Z"
+status: draft
+tags:
+- type/rss-capture
+- radar
+type: rss-capture
 ---
 
 # 😺 OpenAI's new Skydive runs your Mac

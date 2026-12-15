@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 ## Tổng hợp đầy đủ
 
-Nghiên cứu từ Bài 21 chỉ ra rủi ro an ninh mạng vật lý (cyber-physical risks) mới khi triển khai các mô hình [[Radar — AI trong Robot Tự chủ (Physical AI) và Giao diện Người dùng (GUI Agents)|Vision-Language-Action]] (VLA) qua mạng:
+Nghiên cứu từ Bài 21 chỉ ra [[Radar — Quản trị và an toàn AI|rủi ro]] an ninh mạng vật lý (cyber-physical risks) mới khi triển khai các mô hình [[Radar — AI trong Robot Tự chủ (Physical AI) và Giao diện Người dùng (GUI Agents)|Vision-Language-Action]] (VLA) qua mạng:
 - Bối cảnh: Khi robot gửi hình ảnh lên máy chủ từ xa và nhận về một chuỗi hành động (action chunk) để tự thực thi, khoảng thời gian truyền tín hiệu trở thành mục tiêu tấn công của kẻ gian trên đường truyền (on-path adversary).
 - Các hình thức tấn công: Bài báo thử nghiệm 5 dạng can thiệp gồm: Delay (làm trễ), Selective Holding (giữ tin chọn lọc), Replay (phát lại khối cũ), Bounded Modification (chỉnh sửa biên độ hành động) và Message Dropping (bỏ gói tin).
 - Tác động thực tế: Sự can thiệp làm sai lệch tọa độ có kiểm soát khiến hiệu suất SmolVLA tụt thảm hại từ 87% xuống 17%. Khi áp dụng độ trễ 500 ms cho mỗi khối hành động của mô hình $\pi_0$, tỷ lệ thành công giảm từ 97% xuống 20%. Tuy nhiên, nếu cho phép robot thực hiện nhiều bước di chuyển hơn trong mỗi chunk, khả năng chống chịu độ trễ của $\pi_0$ tăng lên đáng kể.

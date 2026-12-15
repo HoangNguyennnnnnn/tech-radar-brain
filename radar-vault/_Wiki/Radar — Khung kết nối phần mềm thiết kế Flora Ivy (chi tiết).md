@@ -16,7 +16,7 @@ updated: 2026-12-12
 
 ## Tổng hợp đầy đủ
 
-[[Radar — Khung kết nối phần mềm thiết kế Flora Ivy|Flora]] - startup có trụ sở tại New York - công bố phát hành [[Radar — Khung kết nối phần mềm thiết kế Flora Ivy|Ivy]], một AI agent hoạt động như khung điều phối trung gian cho các ứng dụng sáng tạo đồ họa. Thay vì người dùng phải làm thủ công từng bước trên Photoshop hay Figma, họ có thể đưa ra yêu cầu tổng thể cho Ivy. Agent này hiểu ý định, phân chia công việc cho đúng ứng dụng chuyên biệt và trả lại tệp tin nguyên bản dưới dạng các layer có thể chỉnh sửa tiếp. Hiện Ivy đang được các nhóm sáng tạo tại [[Radar — Khung kết nối phần mềm thiết kế Flora Ivy|Nike]] và Netflix sử dụng để tối ưu hóa quy trình làm việc.
+[[Radar — Khung kết nối phần mềm thiết kế Flora Ivy|Flora]] - startup có trụ sở tại New York - công bố phát hành [[Radar — Khung kết nối phần mềm thiết kế Flora Ivy|Ivy]], một AI agent hoạt động như khung điều phối trung gian cho các ứng dụng sáng tạo đồ họa. Thay vì người dùng phải làm thủ công từng bước trên Photoshop hay Figma, họ có thể đưa ra yêu cầu tổng thể cho Ivy. Agent này hiểu ý định, phân chia công việc cho đúng ứng dụng chuyên biệt và trả lại tệp tin nguyên bản dưới dạng các layer có thể chỉnh sửa tiếp. Hiện [[Radar — Khung kết nối phần mềm thiết kế Flora Ivy|Ivy]] đang được các nhóm sáng tạo tại [[Radar — Khung kết nối phần mềm thiết kế Flora Ivy|Nike]] và Netflix sử dụng để tối ưu hóa quy trình làm việc.
 
 ---
 

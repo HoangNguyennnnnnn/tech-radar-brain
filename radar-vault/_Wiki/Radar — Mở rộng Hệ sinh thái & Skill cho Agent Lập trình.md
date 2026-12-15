@@ -27,7 +27,7 @@ updated: '2026-10-19'
 - [[Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent|oh-my-claudecode]] cung cấp framework điều phối đa agent (multi-agent [[Radar — Hệ sinh thái Agent & Công cụ hỗ trợ (Frameworks & Orchestration)|orchestration]]) cho Claude Code.
 - SwiftUI Agent Skill hướng dẫn agent viết mã SwiftUI chuẩn hóa về hiệu năng và VoiceOver.
 - video-shotcraft biến Claude Code/Codex thành studio dựng video thương mại điện ảnh với Remotion.
-- [[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|Agency Agents]] ra mắt ứng dụng native quản lý và cài đặt các nhân dạng (personas) agent trên nhiều công cụ lập trình.
+- [[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|Agency Agents]] ra mắt ứng dụng native quản lý và cài đặt các nhân dạng (personas) agent trên nhiều [[Radar — Hệ sinh thái công cụ và ứng dụng AI|công cụ lập trình]].
 
 ## Chi tiết
 

@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - Google
 - Mercor
@@ -12,9 +6,15 @@ aliases:
 - Data Distillation
 - Reasoning Traces
 - Export Controls
-updated: '2026-12-15'
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-15'
 ---
 
 # Tranh chấp Dữ liệu AI và Kiểm soát Chuyển giao Công nghệ Mỹ - Trung
@@ -24,12 +24,12 @@ source_count: 2
 ## Vấn đề
 
 - Mối lo ngại rò rỉ tài sản chiến lược và tri thức của các mô hình AI hàng đầu Mỹ cho các phòng thí nghiệm Trung Quốc. · 🗓 2026-12-15
-- Thiếu các quy định thống nhất và cơ chế giám sát nguồn gốc dữ liệu gán nhãn/post-training bán xuyên biên giới. · 🗓 2026-12-15
+- Thiếu các [[Radar — Quản trị và an toàn AI|quy định]] thống nhất và cơ chế giám sát nguồn gốc dữ liệu gán nhãn/post-training bán xuyên biên giới. · 🗓 2026-12-15
 - Nguy cơ các bên trung gian thương mại hóa dấu vết suy luận (reasoning traces) làm suy yếu lợi thế công nghệ của Mỹ. · 🗓 2026-12-15
 
 ## Điểm chính
 
-- Google tạm dừng hợp tác với nhà cung cấp dữ liệu Mercor do các quan ngại liên quan đến giao dịch dữ liệu với Trung Quốc.
+- Google tạm dừng hợp tác với nhà cung cấp dữ liệu Mercor do các quan ngại liên quan đến giao dịch dữ liệu với [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]].
 - Đối thủ micro1 ước tính các phòng thí nghiệm Trung Quốc chi khoảng 500 triệu USD/năm mua dữ liệu chuyên gia từ các nhà cung cấp Mỹ.
 - Mercor phủ nhận cáo buộc bán dấu vết suy luận (reasoning traces) và khẳng định thị trường Trung Quốc chiếm dưới 1% doanh thu.
 - Tình huống phản ánh sự thắt chặt kiểm soát từ chính quyền và doanh nghiệp Mỹ đối với việc xuất khẩu dữ liệu huấn luyện AI.

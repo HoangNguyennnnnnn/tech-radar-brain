@@ -27,7 +27,7 @@ updated: '2026-12-15'
 
 - OpenAI lùi lịch ra mắt thiết bị phần cứng AI hợp tác cùng cựu thiết kế trưởng Apple Jony Ive sang năm 2027.
 - Nguyên nhân hoãn xuất phát từ các trở ngại sản xuất và vụ kiện bí mật thương mại với Apple.
-- Vụ kiện tiết lộ một số nhà cung ứng đã hủy hợp tác hoặc chuyển việc của OpenAI sang ca đêm do lo ngại mất hợp đồng với Apple.
+- Vụ kiện tiết lộ một số nhà cung ứng đã hủy hợp tác hoặc chuyển việc của OpenAI sang ca đêm do lo ngại mất hợp đồng với [[Radar — Cập nhật Siri và Rủi ro Trì hoãn Tính năng Ghi âm trên Apple|Apple]].
 - CEO [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI|Sam Altman]] xác nhận thông tin trong cuộc họp báo công bố mô hình GPT-6.3 Astra.
 
 ## Chi tiết

@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 4
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
+type: note
 updated: '2026-12-15'
-status: draft
-source_count: 4
 ---
 
 # Tranh cãi chính sách kiểm soát mô hình AI nguồn mở tại Mỹ — Chi tiết
@@ -20,9 +20,9 @@ Các đề xuất lập pháp tại Mỹ nhằm tăng cường kiểm soát vi�
 
 *   **Dự luật [[Radar — Tranh cãi chính sách kiểm soát mô hình AI nguồn mở tại Mỹ|TRACE Act]]:** 
     *   Đã được trình lên Hạ viện Mỹ, đề xuất yêu cầu tất cả người dùng khi đăng tải hoặc tải xuống các dòng mô hình AI đạt ngưỡng dung lượng quy định (đặc biệt là các mô hình liên quan đến đối thủ nước ngoài) phải cung cấp giấy tờ tùy thân do chính phủ cấp.
-    *   Các nền tảng lưu trữ mã nguồn mở (như Hugging Face hay GitHub) buộc phải thu thập, xác minh và lưu trữ danh tính, email, số điện thoại cùng dữ liệu thanh toán của người dùng.
+    *   Các nền tảng lưu trữ mã nguồn mở (như [[Hugging Face]] hay GitHub) buộc phải thu thập, xác minh và lưu trữ danh tính, email, số điện thoại cùng dữ liệu thanh toán của người dùng.
     *   **Mức phạt vi phạm:** Có thể lên tới 50.000 USD đối với nền tảng và 10.000 USD đối với cá nhân.
-*   **Dự thảo SAFE AI Act:** Bị cảnh báo sẽ tạo ra rào cản pháp lý khiến các tổ chức nghiên cứu lo ngại rủi ro và ngừng phát hành các trọng số mô hình (open-weight models).
+*   **Dự thảo SAFE AI Act:** Bị cảnh báo sẽ tạo ra rào cản pháp lý khiến các tổ chức nghiên cứu lo ngại [[Radar — Quản trị và an toàn AI|rủi ro]] và ngừng phát hành các trọng số mô hình (open-weight models).
 *   **Định kiến dư luận & Quan điểm chính trị:** 
     *   Các nhà lập pháp ủng hộ các dự luật vì lý do an ninh quốc gia.
     *   Dư luận xuất hiện góc nhìn tiêu cực khi coi việc cá nhân tự vận hành mô hình AI cục bộ (như Llama.cpp, Ollama, DeepSeek) trên phần cứng riêng là nguy cơ an ninh mạng.

@@ -24,7 +24,7 @@ updated: '2026-09-26'
 - Stagehand SDK (hỗ trợ TS, Python, Go) giúp Agent tương tác và trích xuất dữ liệu từ bất kỳ trang web nào giống như con người.
 - Agent Desktop sử dụng cây truy cập (accessibility trees) của hệ điều hành thay vì đoán pixel để giúp Agent điều khiển máy tính an toàn và chính xác.
 - Mimik là tiện ích mở rộng trình duyệt tự động ghi lại quy trình làm việc và chuyển thành hướng dẫn từng bước kèm ảnh chụp màn hình.
-- AgenticSeek cung cấp giải pháp thay thế Manus AI chạy hoàn toàn cục bộ, hỗ trợ duyệt web và lập trình riêng tư không cần API đám mây.
+- AgenticSeek cung cấp giải pháp thay thế Manus AI chạy hoàn toàn cục bộ, hỗ trợ duyệt web và lập trình [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|riêng tư]] không cần API đám mây.
 
 ## Chi tiết
 

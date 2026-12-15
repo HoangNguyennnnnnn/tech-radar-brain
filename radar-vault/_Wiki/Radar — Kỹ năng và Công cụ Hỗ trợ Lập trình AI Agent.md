@@ -26,7 +26,7 @@ updated: 2026-12-15
 - LobeHub ra mắt nền tảng Super-Agents tích hợp trực tiếp vào các ứng dụng chat làm việc của nhóm.
 - Bộ 11 kỹ năng Claude (youtube-agent-skill) mã nguồn mở hỗ trợ vận hành toàn bộ kênh YouTube từ kịch bản đến giữ chân khán giả.
 - Microsoft Research giới thiệu TokenEconomizer cắt giảm 18.4% - 30.9% chi phí token cho các [[AI Agent]] lập trình.
-- Phát hành bộ công cụ kiểm thử thiết bị `agent-device` và 95 kỹ năng thiết kế 3D `blender-skills` cho AI Agent.
+- Phát hành bộ công cụ kiểm thử thiết bị `agent-device` và 95 kỹ năng thiết kế 3D `blender-skills` cho [[AI Agent]].
 - Bộ 15 câu lệnh mẫu ChatGPT (Cheat Sheet) và công cụ [[Radar — Công cụ Điều chỉnh Giao diện No Slop UI cho AI Agent|No Slop UI]] giúp tinh chỉnh giao diện người dùng do AI tạo.
 
 ## Chi tiết

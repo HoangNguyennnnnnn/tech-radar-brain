@@ -11,7 +11,7 @@ aliases:
 - Ego-Exo
 - Multimodal Audit
 - Skill Assessment
-updated: '2026-12-12'
+updated: '2026-12-16'
 status: draft
 source_count: 2
 ---
@@ -36,4 +36,5 @@ source_count: 2
 - [[2026-12-04_radar_Alignment-Gated_Cross-View_Lea|Alignment-Gated Cross-View Learning for Reference-Guided Skill Assessment]] · [link](https://arxiv.org/abs/2612.03213) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tối ưu hóa suy luận và Hiệu năng mô hình]]
 - [[Radar — Xác minh dựa trên vết thực thi (Provenance-Guided) cho AI Agent]]

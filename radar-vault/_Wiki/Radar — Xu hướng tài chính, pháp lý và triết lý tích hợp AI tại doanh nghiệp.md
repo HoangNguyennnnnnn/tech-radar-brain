@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Xu hướng tài chính
 - triết lý tích hợp AI tại doanh nghiệp
@@ -10,6 +9,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-12-09'
 ---
 
@@ -22,7 +22,7 @@ updated: '2026-12-09'
 - Khảo sát của KPMG cho thấy 29% lãnh đạo doanh nghiệp gặp khó khăn trong việc kiểm soát chi phí vận hành AI do các hãng chuyển sang mô hình tính phí theo mức sử dụng (usage-based pricing).
 - Gần một nửa số tổ chức được khảo sát đã phải tạm hoãn hoặc điều chỉnh lộ trình triển khai AI khi chi phí vượt quá giá trị mang lại.
 - Startup AI Pháp [[Radar — Mistral ra mắt AI Agent -Vibe- tối ưu cho mã nguồn quy mô lớn|Mistral AI]] đạt mức tăng trưởng doanh thu vượt bậc với doanh thu định kỳ hàng năm (ARR) vượt 400 triệu USD và đang đàm phán gọi vốn 3,5 tỷ USD ở mức định giá 23,15 tỷ USD.
-- Midjourney yêu cầu tòa án buộc các hãng phim Hollywood (Disney, Universal, Warner Bros.) tiết lộ cách họ sử dụng AI nội bộ để phục vụ cho lập luận "sử dụng hợp lý" (fair use) trong vụ kiện bản quyền.
+- Midjourney yêu cầu tòa án buộc các hãng phim Hollywood (Disney, Universal, Warner Bros.) tiết lộ cách họ sử dụng AI nội bộ để phục vụ cho lập luận "sử dụng hợp lý" (fair use) trong vụ kiện [[Radar — Tranh chấp bản quyền và đạo đức AI|bản quyền]].
 - Xu hướng "Quiet AI" (AI thầm lặng) được đề cao, tập trung vào việc tích hợp liền mạch các tính năng AI chạy ngầm vào các công cụ sẵn có thay vì tạo ra các ứng dụng độc lập mới.
 
 ## Chi tiết

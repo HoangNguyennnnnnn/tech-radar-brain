@@ -28,7 +28,7 @@ updated: '2026-12-15'
 ## Điểm chính
 
 - Mô hình toán học chứng minh tồn tại ngưỡng đồng thuận tới hạn (critical agreement threshold); vượt qua ngưỡng này, AI sàng lọc gây ra kết quả kém hơn cả chọn lọc ngẫu nhiên.
-- Thử nghiệm trên 799.000 hồ sơ ứng tuyển từ 3.608 tin tuyển dụng cho thấy [[Radar — Quản trị và an toàn AI|rủi ro]] suy giảm chất lượng ứng viên diễn ra phổ biến.
+- Thử nghiệm trên 799.000 hồ sơ ứng tuyển từ 3.608 tin [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|tuyển dụng]] cho thấy [[Radar — Quản trị và an toàn AI|rủi ro]] suy giảm chất lượng ứng viên diễn ra phổ biến.
 - Đánh giá lại tư duy [[Radar — Khóa Học Đánh Giá Hệ Thống AI Do Google và Kaggle Tổ Chức|đánh giá AI]] tuyển dụng: Độ tương đồng cao giữa AI và nhà [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|tuyển dụng]] không đồng nghĩa với hiệu quả tuyển dụng tốt hơn.
 
 ## Chi tiết

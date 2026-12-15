@@ -29,7 +29,7 @@ updated: '2026-09-27'
 - Ruffle (trình giả lập Flash Player bằng Rust) và RomM (trình quản lý ROM tự lưu trữ) giúp bảo tồn và chơi lại các tựa game cổ điển trên trình duyệt.
 - MoneyPrinterTurbo tích hợp mô hình Kimi K3 để tự động hóa quy trình tạo video ngắn HD từ từ khóa hoặc chủ đề.
 - tchMaterial-parser đạt top trending trên GitHub, hỗ trợ tải và tự động đánh dấu sách giáo khoa điện tử từ Nền tảng Giáo dục Thông minh Trung Quốc.
-- Handy cung cấp ứng dụng chuyển giọng nói thành văn bản hoàn toàn ngoại tuyến bằng Whisper, đề cao tính riêng tư và khả năng fork mã nguồn.
+- Handy cung cấp ứng dụng chuyển giọng nói thành văn bản hoàn toàn ngoại tuyến bằng Whisper, đề cao tính [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|riêng tư]] và khả năng fork mã nguồn.
 
 ## Chi tiết
 

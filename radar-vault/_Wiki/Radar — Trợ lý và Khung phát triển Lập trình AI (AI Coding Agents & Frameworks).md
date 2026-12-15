@@ -23,7 +23,7 @@ updated: '2026-09-18'
 
 ## Điểm chính
 
-- [[Radar — Kỷ nguyên AI Coding Agent và Trợ lý Lập trình Thế hệ mới|Qwen Code]] ra mắt trợ lý lập trình AI mã nguồn mở chạy trực tiếp trên terminal, hỗ trợ đa giao thức API và có khả năng tự lặp (self-iterating).
+- [[Radar — Kỷ nguyên AI Coding Agent và Trợ lý Lập trình Thế hệ mới|Qwen Code]] ra mắt trợ lý [[Radar — Quy trình Lập trình Kết hợp Gemini Neon và Claude Code|lập trình AI]] mã nguồn mở chạy trực tiếp trên terminal, hỗ trợ đa giao thức API và có khả năng tự lặp (self-iterating).
 - AionUi cung cấp ứng dụng Cowork mã nguồn mở chạy 24/7, cho phép các [[AI Agent]] như Claude Code, Codex hoạt động tự động trên máy tính người dùng.
 - BitFun kết hợp runtime hiệu năng cao viết bằng Rust với ứng dụng desktop để thực hiện các tác vụ lập trình và văn phòng thông qua Mini Apps.
 - Open SWE là khung phát triển mã nguồn mở xây dựng trên LangGraph giúp các tổ chức tự tạo trợ lý lập trình nội bộ tương tự Stripe hay Coinbase.

@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - US Triage Bench
 - PharmkGPT
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-12-09'
 ---
 
@@ -26,7 +26,7 @@ updated: '2026-12-09'
 - US Triage Bench chỉ ra AI y tế thường mắc sai lầm nguy hiểm (20%-45%) khi trả lời ngay câu hỏi của bệnh nhân mà không hỏi thêm các chi tiết triệu chứng cốt lõi.
 - PharmkGPT kết hợp Đồ thị tri thức (KG) với RAG đạt độ chính xác 95.62% trong việc giải đáp thắc mắc y sinh về bệnh Alzheimer và sảng (Delirium).
 - Trợ lý Plato dùng hội thoại đa phương thức để truy vấn các thành phần dinh dưỡng ẩn trong ảnh chụp bữa ăn, giảm đáng kể sai số tính calo.
-- Ứng dụng AI trong phân loại báo cáo [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|chụp CT]] ngực tại Đức và đánh giá rủi ro hòa giải tranh chấp Sở hữu trí tuệ (đạt độ chính xác 81-93%).
+- Ứng dụng AI trong phân loại báo cáo [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|chụp CT]] ngực tại Đức và đánh giá [[Radar — Quản trị và an toàn AI|rủi ro]] hòa giải tranh chấp Sở hữu trí tuệ (đạt độ chính xác 81-93%).
 
 ## Chi tiết
 

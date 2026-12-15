@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - Thỏa thuận Bản quyền
 - Anthropic
@@ -12,9 +6,15 @@ aliases:
 - LibGen
 - Copyright Lawsuit
 - Bloomsbury
-updated: '2026-12-13'
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-13'
 ---
 
 # Thỏa thuận Bản quyền và Tranh cãi Pháp lý Tài chính của Anthropic
@@ -29,7 +29,7 @@ source_count: 4
 
 - CEO Anthropic Dario Amodei thừa nhận đã trực tiếp phê duyệt việc tải torrent 5 triệu cuốn sách lậu từ thư viện LibGen vào năm 2021.
 - Anthropic chấp nhận trả 7,2 triệu Bảng Anh cho nhà xuất bản Bloomsbury trong thỏa thuận dàn xếp bản quyền tổng trị giá 1,1 tỷ USD.
-- Các hãng ghi âm Universal, Concord, ABKCO và Sony Music tiếp tục kiện Anthropic đòi bồi thường lên tới 107 triệu USD vì vi phạm bản quyền hàng trăm bài hát.
+- Các hãng ghi âm Universal, Concord, ABKCO và Sony Music tiếp tục kiện Anthropic đòi bồi thường lên tới 107 triệu USD vì vi phạm [[Radar — Tranh chấp bản quyền và đạo đức AI|bản quyền]] hàng trăm bài hát.
 
 ## Chi tiết
 

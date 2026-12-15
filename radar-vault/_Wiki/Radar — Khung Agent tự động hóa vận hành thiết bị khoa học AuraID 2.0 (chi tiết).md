@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 ## Tổng hợp đầy đủ
 
-Đo đạc khoa học chuyên sâu phụ thuộc rất lớn vào kỹ thuật viên lành nghề để đọc kết quả trung gian và chỉnh máy. [[Radar — Khung Agent tự động hóa vận hành thiết bị khoa học AuraID 2.0|AuraID 2.0]] giải quyết bằng cách kết hợp các mô hình nền tảng đa thức với các computer-use agent. Hệ thống có khả năng quan sát màn hình điều khiển kính hiển vi, nhận biết ảnh bị mờ hay đúng tâm, từ đó tự thao tác chuột/bàn phím hoặc gọi lệnh lập trình để lấy nét, chuyển vùng mẫu và chụp lại phổ với độ chính xác cao mà không cần con người túc trực.
+Đo đạc khoa học chuyên sâu phụ thuộc rất lớn vào kỹ thuật viên lành nghề để đọc kết quả trung gian và chỉnh máy. [[Radar — Khung Agent tự động hóa vận hành thiết bị khoa học AuraID 2.0|AuraID 2.0]] giải quyết bằng cách kết hợp các [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|mô hình nền]] tảng đa thức với các computer-use agent. Hệ thống có khả năng quan sát màn hình điều khiển kính hiển vi, nhận biết ảnh bị mờ hay đúng tâm, từ đó tự thao tác chuột/bàn phím hoặc gọi lệnh lập trình để lấy nét, chuyển vùng mẫu và chụp lại phổ với độ chính xác cao mà không cần con người túc trực.
 
 ---
 

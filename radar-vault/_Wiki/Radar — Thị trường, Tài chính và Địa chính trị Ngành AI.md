@@ -25,7 +25,7 @@ updated: '2026-12-12'
 
 ## Điểm chính
 
-- Trung Quốc lần đầu đưa tác động của AI đối với [[Radar — AI và việc làm — lập trình viên, freelancer, tổ chức|việc làm]] vào chương trình nghị sự kinh tế quốc gia.
+- [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]] lần đầu đưa tác động của AI đối với [[Radar — AI và việc làm — lập trình viên, freelancer, tổ chức|việc làm]] vào chương trình nghị sự kinh tế quốc gia.
 - Anthropic dự báo AI có 69% khả năng vượt qua chuyên gia con người trong hầu hết các công việc nhận thức vào năm 2028.
 - Các tranh chấp bản quyền giữa OpenAI và các nhà xuất bản tin tức vẫn đang tiếp diễn tại tòa án.
 - Xu hướng "Generative Engine Optimization" ([[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent|GEO]]) đang thay đổi cách các trang web tối ưu hóa nội dung để được AI trích dẫn.

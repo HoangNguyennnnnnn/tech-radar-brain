@@ -18,7 +18,7 @@ updated: 2026-12-15
 
 Các công cụ khai thác và quản lý dữ liệu mới bao gồm:
 - **[[Radar — Công cụ OSINT và Bảo mật thông tin thế hệ mới (Next-Gen OSINT & Security Tools)|Blackbird]]**: Công cụ truy vết thông tin tình báo mở (OSINT) tìm kiếm sự tồn tại của tài khoản người dùng trên 600 trang mạng xã hội, tích hợp AI lập hồ sơ hành vi mà không chia sẻ dữ liệu nhạy cảm.
-- **[[Radar — Công cụ Tìm kiếm Dữ liệu và Trợ lý Hỗ trợ Khách hàng|AutoRAG]] / Dazzi**: Trợ lý "thủ thư" cá nhân giúp tìm kiếm, trích dẫn và đọc mọi định dạng tệp ([[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]], Office, tin nhắn Slack/Telegram, code) trên máy tính thông qua công nghệ tìm kiếm lai (hybrid search) và reranker local.
+- **[[Radar — Công cụ Tìm kiếm Dữ liệu và Trợ lý Hỗ trợ Khách hàng|AutoRAG]] / [[Radar — Công cụ Tìm kiếm Dữ liệu và Trợ lý Hỗ trợ Khách hàng|Dazzi]]**: Trợ lý "thủ thư" cá nhân giúp tìm kiếm, trích dẫn và đọc mọi định dạng tệp ([[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]], Office, tin nhắn Slack/Telegram, code) trên máy tính thông qua công nghệ tìm kiếm lai (hybrid search) và reranker local.
 - **LibreDesk**: Nền tảng chăm sóc khách hàng tự lưu trữ (self-hosted) thay thế Intercom/Zendesk, hỗ trợ quản lý hợp nhất Email, Live Chat, WhatsApp, tích hợp sẵn AI Copilot trợ giúp văn thư.
 - **Datasette-graphql**: Bản cập nhật 3.2a0 thêm tính năng tự động phối hợp với Datasette Agent để tạo truy vấn dữ liệu GraphQL.
 

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - AI Myths
 - Water Consumption
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-15'
+updated: '2026-12-16'
 ---
 
 # Giải mã Huyền thoại và Thực tế Vận hành của Ngành AI
@@ -35,5 +35,6 @@ updated: '2026-12-15'
 - [[2026-12-15_radar_Bens_Bites_debunks_common_AI_m|Ben's Bites debunks common AI myths on water, jobs, and hallucinations]] · [link](https://digestai.news/story/ben-s-bites-debunks-common-ai-myths-on-water-jobs-and-hallucinations?utm_source=rss) · 📅 Fri, 11 Dec 2026 14:02:23 GMT
 
 ## Liên quan
+- [[Radar — Kinh tế AI và Tăng trưởng doanh nghiệp]]
 - [[Radar — Tác động môi trường của AI]]
 - [[Radar — Mức độ tiêu thụ năng lượng và tài nguyên của mô hình AI]]

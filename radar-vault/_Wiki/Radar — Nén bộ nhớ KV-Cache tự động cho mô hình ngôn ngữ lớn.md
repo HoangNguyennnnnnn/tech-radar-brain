@@ -1,5 +1,9 @@
 ---
-aliases: ["AutoCache", "KV-Cache Compression", "Qwen3.5-9B", "RULER Benchmark"]
+aliases:
+- AutoCache
+- KV-Cache Compression
+- Qwen3.5-9B
+- RULER Benchmark
 source_count: 1
 status: draft
 tags:
@@ -19,7 +23,7 @@ updated: '2026-12-04'
 
 - Giới thiệu AutoCache, khung tự động tìm kiếm công thức nén và khôi phục bộ nhớ prefix cache cho LLM.
 - Đạt tỷ lệ nén KV-cache lên tới 291.1x trên mô hình Qwen3.5-9B với ngữ cảnh 32K (so với 16.0x của phương pháp cơ sở mạnh nhất).
-- Hỗ trợ nén cả KV-cache truyền thống lẫn các trạng thái lặp (recurrent states) trong kiến trúc mô hình hỗn hợp ([[Radar — Lý thuyết, Tiền huấn luyện & Cơ chế Hoạt động của LLM|hybrid models]]).
+- Hỗ trợ nén cả [[Radar — Tối ưu hóa suy luận và Hiệu năng mô hình|KV-cache]] truyền thống lẫn các trạng thái lặp (recurrent states) trong kiến trúc mô hình hỗn hợp ([[Radar — Lý thuyết, Tiền huấn luyện & Cơ chế Hoạt động của LLM|hybrid models]]).
 
 ## Chi tiết
 

@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 ## Tổng hợp đầy đủ
 
-Giải mã suy đoán giúp tăng tốc LLM bằng cách dùng mô hình nhỏ sinh từ và mô hình lớn xác thực. Tuy nhiên, huấn luyện mô hình draft đòi hỏi truy cập vào các đặc trưng trung gian của mô hình lớn, tạo ra gánh nặng lưu trữ khổng lồ (ví dụ 250 tỷ token cần 7.68 PB bộ nhớ). [[Radar — Hệ thống luồng dữ liệu Millrace huấn luyện mô hình dự đoán (Draft Model)|Millrace]] giải quyết bằng cơ chế lập lịch song song thông minh, dự đoán trước luồng dữ liệu mà trình lấy mẫu (sampler) sẽ yêu cầu để nạp sẵn vào bộ nhớ [[Radar — Hạ tầng dữ liệu và phần cứng AI|HBM]], giúp quá trình huấn luyện mô hình draft diễn ra liên tục không bị gián đoạn.
+Giải mã suy đoán giúp tăng tốc LLM bằng cách dùng mô hình nhỏ sinh từ và mô hình lớn xác thực. Tuy nhiên, huấn luyện mô hình draft đòi hỏi truy cập vào các [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] trung gian của mô hình lớn, tạo ra gánh nặng lưu trữ khổng lồ (ví dụ 250 tỷ token cần 7.68 PB bộ nhớ). [[Radar — Hệ thống luồng dữ liệu Millrace huấn luyện mô hình dự đoán (Draft Model)|Millrace]] giải quyết bằng cơ chế lập lịch song song thông minh, dự đoán trước [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|luồng dữ liệu]] mà trình lấy mẫu (sampler) sẽ yêu cầu để nạp sẵn vào bộ nhớ [[Radar — Hạ tầng dữ liệu và phần cứng AI|HBM]], giúp quá trình huấn luyện mô hình draft diễn ra liên tục không bị gián đoạn.
 
 ---
 

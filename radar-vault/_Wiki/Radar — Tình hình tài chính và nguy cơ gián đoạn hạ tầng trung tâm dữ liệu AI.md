@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Nscale
 - Anthropic
@@ -13,6 +12,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
+type: note
 updated: '2026-12-15'
 ---
 
@@ -22,7 +22,7 @@ updated: '2026-12-15'
 
 ## Vấn đề
 
-- [[Radar — Hạ tầng và Áp lực Năng lượng của Trung tâm Dữ liệu AI|Nscale]] phải dừng tạm thời dự án trung tâm dữ liệu lớn cho Anthropic tại West Virginia do thiếu hụt dòng tiền và vướng mắc tài chính. · 🗓 2026-12-12
+- [[Radar — Hạ tầng và Áp lực Năng lượng của Trung tâm Dữ liệu AI|Nscale]] phải dừng tạm thời dự án [[Radar — Hạ tầng dữ liệu và phần cứng AI|trung tâm dữ liệu]] lớn cho Anthropic tại West Virginia do thiếu hụt dòng tiền và vướng mắc tài chính. · 🗓 2026-12-12
 - Các công ty hạ tầng AI mới nổi (neoclouds) gánh rủi ro nợ vay cực lớn trong bối cảnh thị trường biến động và cổ phiếu Nvidia sụt giảm. · 🗓 2026-12-12
 
 ## Điểm chính

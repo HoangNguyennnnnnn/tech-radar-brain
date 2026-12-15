@@ -25,7 +25,7 @@ updated: 2026-12-15
 - SMSPsych là phương pháp tự động ánh xạ tin nhắn SMS rác/lừa đảo sang các nhãn Kỹ thuật Tâm lý (PT) và Yếu tố Nhận thức (PF) của nạn nhân.
 - Khác với bộ lọc nhị phân truyền thống, SMSPsych tập trung khai thác góc độ thao túng tâm lý người dùng của kẻ tấn công.
 - Sử dụng LLM thương mại (Claude, GPT, Grok) để đề xuất nhãn và chuẩn hóa qua chuyên gia con người trên 2.110 tin nhắn.
-- Đánh giá 11 cấu trúc mô hình nhỏ (3.8B-9B tham số và mô hình mã hóa 110M) cho thấy [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|mô hình nhỏ]] tinh chỉnh LoRA hoàn toàn đáp ứng tốt việc phân loại đa nhãn này.
+- Đánh giá 11 cấu trúc [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|mô hình nhỏ]] (3.8B-9B tham số và mô hình mã hóa 110M) cho thấy [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|mô hình nhỏ]] tinh chỉnh LoRA hoàn toàn đáp ứng tốt việc phân loại đa nhãn này.
 
 ## Chi tiết
 

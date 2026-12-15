@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - Soft Nationalization
 - Frontier AI Research
 - Security Clearances
 - US Officials
 - Classified AI
-updated: '2026-12-15'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-15'
 ---
 
 # Đề xuất Phân loại Bảo mật Nghiên cứu AI Tiên tiến
@@ -30,7 +30,7 @@ source_count: 1
 
 - Các quan chức chính phủ Mỹ và các phòng thí nghiệm AI đàm phán về phương án "quốc hữu hóa mềm" (soft nationalization).
 - Đề xuất phân loại các nghiên cứu AI tiên tiến (frontier AI) vào danh mục tài liệu mật quốc gia.
-- Đặt ra rào cản lớn khi nhiều nhà nghiên cứu hàng đầu không đủ điều kiện đáp ứng các quy định miễn trừ an ninh.
+- Đặt ra rào cản lớn khi nhiều nhà nghiên cứu hàng đầu không đủ điều kiện đáp ứng các [[Radar — Quản trị và an toàn AI|quy định]] miễn trừ an ninh.
 - Nhằm ngăn chặn các năng lực AI nguy hiểm rơi vào tay các đối thủ cạnh tranh quốc tế.
 
 ## Chi tiết

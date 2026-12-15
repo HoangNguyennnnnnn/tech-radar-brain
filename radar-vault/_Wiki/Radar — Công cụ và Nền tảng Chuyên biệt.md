@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Computer Vision
 - Supervision
@@ -10,12 +9,13 @@ aliases:
 - Aether
 - TradingAgents
 source_count: 12
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-16'
 ---
 

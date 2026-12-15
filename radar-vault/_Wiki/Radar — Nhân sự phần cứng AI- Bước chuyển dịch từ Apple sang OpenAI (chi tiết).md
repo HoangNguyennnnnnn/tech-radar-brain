@@ -31,7 +31,7 @@ Dưới đây là bản cập nhật tích hợp toàn bộ thông tin cũ và m
     *   Apple cáo buộc hành vi này không phải cá biệt mà là một phần trong văn hóa của OpenAI, được dung túng bởi ban lãnh đạo cấp cao (bao gồm Tang Tan), những người trực tiếp chỉ đạo việc đánh cắp bí mật công nghệ từ các cựu nhân viên Apple.
     *   **Trường hợp của Chang Liu:** Cựu kỹ sư điện hệ thống của Apple sau khi quyết định chuyển sang OpenAI bị cáo buộc đã khai thác một lỗ hổng xác thực zero-day hiếm gặp để truy cập trái phép vào các thư mục mạng dùng chung của Apple, tải xuống hàng tá tài liệu phần cứng nhạy cảm. Apple phát hiện sự cố qua nhật ký máy chủ, sau đó đã vá lỗi và cắt quyền truy cập của Liu.
     *   **Các phương thức đánh cắp công nghệ và tuyển dụng bị cáo buộc:**
-        *   Tang Tan bị cáo buộc sử dụng mật danh dự án của Apple trong tuyển dụng, hướng dẫn nhân viên sắp nghỉ việc cách lách hệ thống an ninh của Apple và hỏi chi tiết về các sản phẩm chưa công bố.
+        *   Tang Tan bị cáo buộc sử dụng mật danh dự án của Apple trong tuyển dụng, hướng dẫn nhân viên sắp nghỉ việc cách lách hệ thống an ninh của [[Radar — Cập nhật Siri và Rủi ro Trì hoãn Tính năng Ghi âm trên Apple|Apple]] và hỏi chi tiết về các sản phẩm chưa công bố.
         *   Một cựu nhân viên khác của [[Radar — Cập nhật Siri và Rủi ro Trì hoãn Tính năng Ghi âm trên Apple|Apple]] sau khi sang OpenAI đã tự gửi thông tin chuỗi cung ứng về email cá nhân.
         *   Trong các buổi phỏng vấn ứng viên từ Apple, phía OpenAI (bao gồm Tang Tan và cựu nhân viên trên) yêu cầu ứng viên mang theo "linh kiện thực tế" từ Apple để thực hiện các buổi trình diễn "show and tell".
 **2. Vụ kiện giữa hai ứng dụng diễn đàn ẩn danh Fizz và Sidechat**

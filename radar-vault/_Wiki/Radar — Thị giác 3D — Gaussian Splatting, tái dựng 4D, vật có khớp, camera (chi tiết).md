@@ -38,7 +38,7 @@ updated: '2026-12-04'
 - [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera|ARC3D]]: agent LLM dựng lại cảnh đường phố ngoài trời từ video nhiều góc và [[Radar — Xe tự hành và physical AI — dữ liệu tổng hợp, cảnh nguy hiểm, mô hình trên xe|LiDAR]] thành mô hình 3D đầy đủ (cả phần bị che) và tách được từng vật [[2026-12-03_radar_ARC3D_Agentic_Reconstruction_o|nguồn]]
 - PHT: 3 chỉ số không cần nhãn để chọn cách sinh lỗi giả (cố định, định hình hay thích ứng) khi huấn luyện bộ [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera|phát hiện bất thường 3D]] [[2026-12-03_radar_A_Label-Free_Rule_for_Choosing|nguồn]]
 - [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera|ExRaGS]]: dựng cảnh và mô phỏng cảm biến radar cho xe tự hành bằng [[Gaussian Splatting]], tách hình học cảnh khỏi hiệu ứng tạo ảnh [[2026-12-03_radar_ExRaGS_Explaining_Radar_Observ|nguồn]]
-- GRACE: mô hình dựng 3D một lượt khái quát được cho nhiều loại camera (cả góc rộng) và nhiều môi trường [[2026-12-03_radar_GRACE_Generalizable_Reconstruc|nguồn]]
+- [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera|GRACE]]: mô hình dựng 3D một lượt khái quát được cho nhiều loại camera (cả góc rộng) và nhiều môi trường [[2026-12-03_radar_GRACE_Generalizable_Reconstruc|nguồn]]
 
 ## Nguồn (17)
 - [[2026-12-03_radar_AGPO_Anchor-guided_progressive|AGPO: Anchor-guided progressive optimization for enhancing 3D Gaussian representations]] · [link](https://arxiv.org/abs/2612.02955) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

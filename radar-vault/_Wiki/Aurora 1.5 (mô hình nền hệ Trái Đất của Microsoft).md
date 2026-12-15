@@ -22,7 +22,7 @@ updated: '2026-12-07'
 ## Aurora 1.5 có gì mới
 - Thêm **22 biến** (từ 4 lên 26): bề mặt, mực áp suất, gió, nhiệt độ, độ ẩm, mưa, bức xạ, mây.
 - **Độ phân giải thời gian theo giờ**: cho thời điểm bắt đầu mưa, quyết định giao dịch, bão đổ bộ.
-- **Dự báo tổ hợp xác suất (ensemble)**: nhiễu ngẫu nhiên có kiểm soát đưa vào đường conditioning tiềm ẩn → nhiều phương án dự báo để ước lượng độ bất định. Huấn luyện qua [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]] nhiều giai đoạn, cuối cùng fine-tune tự hồi quy trên dữ liệu ECMWF HRES 2018–2023.
+- **Dự báo tổ hợp xác suất (ensemble)**: nhiễu ngẫu nhiên có kiểm soát đưa vào đường conditioning tiềm ẩn → nhiều phương án dự báo để ước lượng độ [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]]. Huấn luyện qua [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]] nhiều giai đoạn, cuối cùng [[Radar — Hạ tầng huấn luyện — dự đoán thời gian job, nút cổ chai rollout RL|fine-tune]] tự hồi quy trên dữ liệu ECMWF HRES 2018–2023.
 
 ## Kết quả
 - Hơn ensemble vật lý ECMWF ENS ở **88,9%** mục tiêu (biến × tầm dự báo) được đánh giá.
@@ -35,7 +35,7 @@ updated: '2026-12-07'
 - Ngành mục tiêu: năng lượng, nông nghiệp, [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]], [[Radar — Quản trị và an toàn AI|rủi ro]] khí hậu.
 
 ## Phát hành
-- Mã mở trên GitHub, checkpoint trên Hugging Face; có trên Microsoft Foundry; kèm Agent Skills để thích nghi Aurora cho ứng dụng mới. Dùng thương mại: liên hệ Microsoft.
+- Mã mở trên GitHub, checkpoint trên [[Hugging Face]]; có trên Microsoft Foundry; kèm Agent Skills để thích nghi Aurora cho ứng dụng mới. Dùng thương mại: liên hệ Microsoft.
 
 ## Lưu ý từ nguồn
 - Mô hình nền nên **bổ trợ, không thay thế** mô hình vật lý và chuyên môn ngành.

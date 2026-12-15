@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - HBM4
 - Nvidia B300
@@ -13,6 +12,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
+type: note
 updated: '2026-12-15'
 ---
 
@@ -28,10 +28,10 @@ updated: '2026-12-15'
 
 ## Điểm chính
 
-- Bộ Tư pháp Mỹ khởi tố bổ sung giám đốc người [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]] Shuwei Shao trong vụ án chuyển trái phép 2,5 tỷ USD máy chủ chip NVIDIA sang [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]].
+- Bộ Tư pháp Mỹ khởi tố bổ sung giám đốc người [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]] Shuwei Shao trong vụ án chuyển trái phép 2,5 tỷ USD máy chủ chip [[NVIDIA]] sang [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]].
 - Các nhà bán chip NVIDIA ưu tiên đơn hàng trung tâm dữ liệu tại Mỹ (như các hợp đồng máy chủ B300 trị giá 75 triệu USD) do lo ngại kiểm tra xuất khẩu từ Bộ Thương mại Mỹ (BIS).
 - Samsung và SK hynix chuẩn bị trình diễn bộ nhớ HBM4 và HBM4E cho siêu chip NVIDIA Vera Rubin tại CES 2027.
-- Micron cam kết đầu tư 250 tỷ USD xây dựng 6 nhà máy chip tại Mỹ, nhưng Hiệp hội Bán dẫn (SIA) cảnh báo nguy cơ thiếu 67.000 công nhân kỹ thuật vào năm 2030.
+- Micron cam kết đầu tư 250 tỷ USD xây dựng 6 nhà máy chip tại Mỹ, nhưng Hiệp hội [[Radar — Kế hoạch Mở Nhà máy Đóng gói Chip SK Hynix tại Nhật Bản|Bán dẫn]] (SIA) cảnh báo nguy cơ thiếu 67.000 công nhân kỹ thuật vào năm 2030.
 
 ## Chi tiết
 

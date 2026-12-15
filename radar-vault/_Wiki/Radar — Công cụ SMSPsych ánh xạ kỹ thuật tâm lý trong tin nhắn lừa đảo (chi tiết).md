@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 ## Tổng hợp đầy đủ
 
-[[Radar — Tội phạm mạng và các mối đe dọa an ninh liên quan đến AI|Tội phạm mạng]] ngày càng tập trung khai thác điểm yếu tâm lý con người thay vì lỗ hổng kỹ thuật. [[Radar — Công cụ SMSPsych ánh xạ kỹ thuật tâm lý trong tin nhắn lừa đảo|SMSPsych]] cung cấp công cụ phân tích ngữ cảnh tâm lý trong tin nhắn smishing. Bằng cách gán nhãn chính xác các chiêu trò thao túng (như tạo sự sợ hãi, thúc giục thời gian, giả danh niềm tin), công cụ giúp các hệ thống phòng thủ hiểu rõ hơn ý đồ của kẻ lừa đảo mà không cần tốn chi phí vận hành các mô hình LLM khổng lồ ở thời điểm thực thi.
+[[Radar — Tội phạm mạng và các mối đe dọa an ninh liên quan đến AI|Tội phạm mạng]] ngày càng tập trung khai thác điểm yếu tâm lý con người thay vì lỗ hổng kỹ thuật. [[Radar — Công cụ SMSPsych ánh xạ kỹ thuật tâm lý trong tin nhắn lừa đảo|SMSPsych]] cung cấp công cụ phân tích ngữ cảnh tâm lý trong tin nhắn [[Radar — Công cụ SMSPsych ánh xạ kỹ thuật tâm lý trong tin nhắn lừa đảo|smishing]]. Bằng cách gán nhãn chính xác các chiêu trò thao túng (như tạo sự sợ hãi, thúc giục thời gian, giả danh niềm tin), công cụ giúp các hệ thống phòng thủ hiểu rõ hơn ý đồ của kẻ lừa đảo mà không cần tốn chi phí vận hành các mô hình LLM khổng lồ ở thời điểm thực thi.
 
 ---
 

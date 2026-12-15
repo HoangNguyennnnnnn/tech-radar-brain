@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - OCR
 - Automation
@@ -7,12 +6,13 @@ aliases:
 - WhatsApp
 - Video
 source_count: 9
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-16'
 ---
 
@@ -22,7 +22,7 @@ updated: '2026-10-16'
 
 ## Điểm chính
 
-- Công nghệ [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|OCR]] (Chandra, [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|olmocr]]) đã đạt đến khả năng xử lý bảng biểu, công thức toán học và bố cục phức tạp với độ chính xác cao.
+- Công nghệ [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|OCR]] (Chandra, [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|olmocr]]) đã đạt đến khả năng xử lý bảng biểu, công thức [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI|toán học]] và bố cục phức tạp với độ chính xác cao.
 - Các công cụ tự động hóa (automation) đang chuyển dịch sang mô hình "chạy ngầm" (background mode) và nhận diện hình ảnh thay vì can thiệp vào bộ nhớ game/ứng dụng.
 - Giải pháp DNS [[Radar — Tiện ích & Ứng dụng Chuyên dụng|ad-blocker]] siêu nhẹ (ESP32-C3) cho thấy [[Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI|xu hướng tối ưu hóa]] phần cứng cực hạn.
 

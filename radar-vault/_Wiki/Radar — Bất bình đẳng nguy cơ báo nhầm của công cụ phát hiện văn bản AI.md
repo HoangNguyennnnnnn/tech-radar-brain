@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - AI-Text Detection
 - False-Positive Risk
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: 2026-12-15
+updated: '2026-12-16'
 ---
 
 # Bất bình đẳng nguy cơ báo nhầm của công cụ phát hiện văn bản AI
@@ -38,3 +38,6 @@ updated: 2026-12-15
 
 ## Nguồn (1)
 - [[2026-12-15_radar_When_High_Accuracy_Misleads_Un|When High Accuracy Misleads: Unequal False-Positive Risk and Bias in AI-Text Detection]] · [link](https://arxiv.org/abs/2612.17477) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Vấn đề và Thách thức trong triển khai AI]]

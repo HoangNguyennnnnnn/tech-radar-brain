@@ -13,7 +13,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-12-12'
+updated: '2026-12-16'
 ---
 
 # Rủi ro bảo mật và Đạo đức trong AI
@@ -28,7 +28,7 @@ updated: '2026-12-12'
 
 ## Điểm chính
 
-- Hugging Face đã cập nhật khóa SSH hỗ trợ hậu lượng tử (post-quantum) để chống lại các cuộc tấn công giải mã trong tương lai.
+- [[Hugging Face]] đã cập nhật khóa SSH hỗ trợ hậu lượng tử (post-quantum) để chống lại các cuộc tấn công giải mã trong tương lai.
 - Nghiên cứu tại NeurIPS cho thấy các nhà nghiên cứu học thuật đang mất dần quyền kiểm soát đối với các mô hình AI biên (frontier models) của các tập đoàn lớn.
 - Các benchmark mới như PatchlessBench và CaP-Safe cảnh báo về [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point|lỗ hổng]] bảo mật trong quy trình [[Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình|phát triển phần mềm]] và robot bằng AI.
 
@@ -45,5 +45,7 @@ updated: '2026-12-12'
 - [[2026-12-10_radar_CaP-Safe_Benchmarking_Adversar|CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs]] · [link](https://arxiv.org/abs/2612.13899) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Rủi ro an ninh và sự cố AI]]
+- [[Radar — Kiểm chứng, Bảo mật và Quản trị AI]]
 - [[Radar — Rủi ro Lừa đảo, Tấn công Trọng số và Vi phạm Quyền Phép Truy cập Web của AI]]
 - [[Radar — 3. Đánh giá, Kiểm định & Rủi ro AI]]

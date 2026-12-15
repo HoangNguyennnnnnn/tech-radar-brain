@@ -31,7 +31,7 @@ updated: 2026-12-04
 **🔄 Bổ sung 2026-12-04:**
 1 bài arXiv (3/12) về phát hiện nội dung do AI tạo đa phương thức.
 
-- Phát hiện nội dung do AI tạo cho cả văn bản, ảnh, âm thanh, video bằng cách thêm 2 token REAL/AIGEN vào một MLLM đóng băng, chỉ huấn luyện dưới 0,001% tham số [[2026-12-03_radar_Multimodal_AI_Detection_In_Two|nguồn]]
+- Phát hiện nội dung do AI tạo cho cả văn bản, ảnh, âm thanh, video bằng cách thêm 2 token [[Radar — Backdoor, watermark và truy nguồn nội dung do AI tạo|REAL/AIGEN]] vào một MLLM đóng băng, chỉ huấn luyện dưới 0,001% tham số [[2026-12-03_radar_Multimodal_AI_Detection_In_Two|nguồn]]
 
 ## Nguồn (10)
 - [[2026-12-03_radar_Multimodal_AI_Detection_In_Two|Multimodal AI Detection In Two Words]] · [link](https://arxiv.org/abs/2612.02621) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

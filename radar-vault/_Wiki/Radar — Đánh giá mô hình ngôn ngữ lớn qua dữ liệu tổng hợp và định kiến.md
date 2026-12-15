@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - MetaTool Task2
 - SynthDocQA
 - SwingState
 - Position Bias
 - Synthetic PDF
-updated: '2026-12-15'
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-15'
 ---
 
 # Đánh giá mô hình ngôn ngữ lớn qua dữ liệu tổng hợp và định kiến
@@ -23,8 +23,8 @@ source_count: 3
 ## Điểm chính
 
 - Nghiên cứu trên MetaTool Task2 chỉ ra rằng đặt đáp án đúng ở vị trí đầu tiên khiến độ chính xác của các LLM nhỏ bị giảm tới 23.3 điểm do định kiến chọn/từ chối.
-- SynthDocQA tạo ra đường ống tự động sản xuất các bộ dữ liệu thử nghiệm tài liệu doanh nghiệp PDF tổng hợp mà không cần gán nhãn thủ công.
-- SwingState benchmark khả năng dự báo bầu cử của AI so với thị trường dự đoán (Polymarket), cho thấy mô hình thường dừng tìm kiếm quá sớm.
+- SynthDocQA tạo ra đường ống tự động sản xuất các bộ dữ liệu thử nghiệm tài liệu doanh nghiệp [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] tổng hợp mà không cần gán nhãn thủ công.
+- SwingState benchmark khả năng dự báo bầu cử của AI so với thị trường dự đoán ([[Radar — Agent Giao dịch Tài chính & Thị trường Dự đoán|Polymarket]]), cho thấy mô hình thường dừng tìm kiếm quá sớm.
 
 ## Chi tiết
 

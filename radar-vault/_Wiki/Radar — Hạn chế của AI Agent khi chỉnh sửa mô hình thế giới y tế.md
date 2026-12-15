@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-15'
+updated: '2026-12-16'
 ---
 
 # Hạn chế của AI Agent khi chỉnh sửa mô hình thế giới y tế
@@ -41,6 +41,7 @@ updated: '2026-12-15'
 - [[2026-12-10_radar_Can_AI_Agents_Repair_Patient_W|Can AI Agents Repair Patient World Models?]] · [link](https://arxiv.org/abs/2612.13763) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Vấn đề và Thách thức trong triển khai AI]]
 - [[Radar — Chỉnh sửa trọng số trực tiếp (WSP) bằng AI Agent để khắc phục lỗi biểu diễn]]
 - [[Radar — Dữ liệu lâm sàng và AI điều trị — xạ trị, insulin, hồ sơ bệnh án]]
 - [[Radar — Sai số trong Chuẩn đoán Y tế, Mã hóa và Kiểm toán An toàn AI]]

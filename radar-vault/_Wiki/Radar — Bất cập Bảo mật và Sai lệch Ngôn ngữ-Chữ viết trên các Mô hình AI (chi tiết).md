@@ -43,8 +43,8 @@ updated: 2026-12-10
 - **Giải pháp phòng thủ kỹ thuật và Quản lý [[Radar — Quản trị và an toàn AI|rủi ro]] / [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization|Thỏa thuận]] quốc tế:**
   - **Giải pháp kỹ thuật:** AWS ra mắt tính năng Policy cho Bedrock AgentCore, cho phép kiểm duyệt đầu vào/đầu ra và chặn injection ngay ở cấp cổng kết nối.
   - **Chính sách & [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization|Thỏa thuận]]:**
-    - CEO Anthropic Dario Amodei công khai kêu gọi một [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization|thỏa thuận]] quốc tế tạm dừng phát triển AI có sự tham gia của cả Trung Quốc, đồng thời cảnh báo [[Radar — Quản trị và an toàn AI|rủi ro]] mất kiểm soát từ các hệ thống AI tự cải tiến.
-    - Viện Tiêu chuẩn và Công nghệ Quốc gia Mỹ (NIST) đang lấy ý kiến cho Khung quản lý rủi ro [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người|Siêu trí tuệ]] (Super Intelligence Risk Management Framework 2.0).
+    - CEO Anthropic Dario Amodei công khai kêu gọi một [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization|thỏa thuận]] quốc tế tạm dừng phát triển AI có sự tham gia của cả [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]], đồng thời cảnh báo [[Radar — Quản trị và an toàn AI|rủi ro]] mất kiểm soát từ các hệ thống AI tự cải tiến.
+    - Viện Tiêu chuẩn và Công nghệ Quốc gia Mỹ (NIST) đang lấy ý kiến cho Khung quản lý [[Radar — Quản trị và an toàn AI|rủi ro]] [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người|Siêu trí tuệ]] (Super Intelligence Risk Management Framework 2.0).
 
 ## Nguồn (14)
 - [[2026-12-10_radar_Nvidia_falls_576_on_governance|Nvidia falls 5.76% on governance probe; Anthropic drops 8.19% on slowdown warning]] · [link](https://digestai.news/story/investor-leopold-aschenbrenner-is-bearish-on-nvidia-and-bullish-on-ant?utm_source=rss) · 📅 Sun, 06 Dec 2026 14:00:00 GMT

@@ -10,7 +10,7 @@ aliases:
 - Apple HomeView
 - UruBots ROBBIE
 - Automatic Winding Machine
-updated: '2026-12-15'
+updated: '2026-12-16'
 status: draft
 source_count: 4
 ---
@@ -37,5 +37,6 @@ source_count: 4
 - [[2026-12-15_radar_Microcontroller-Based_Automati|Microcontroller-Based Automatic Winding System for Improved Accuracy and Productivity in Coil Manufacturing]] · [link](https://arxiv.org/abs/2612.18242) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — AI trong Y tế và Robot phẫu thuật]]
 - [[Radar — Tự động hóa Y tế và Rô-bốt Kho hàng]]
 - [[Radar — Robot mô phỏng sinh học và tự động hóa dân dụng]]

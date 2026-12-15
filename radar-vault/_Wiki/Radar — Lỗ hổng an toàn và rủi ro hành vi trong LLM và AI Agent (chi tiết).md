@@ -25,11 +25,11 @@ updated: 2026-12-15
 - **Bảo mật hệ thống, quyền riêng tư dữ liệu và quản trị hệ thống đa agent:**
   - Định tuyến cùng một prompt độc hại qua các bề mặt tấn công nhạy cảm (prompt hệ thống, trạng thái môi trường, đầu ra công cụ) làm tăng ASR lên đến 100%.
   - Benchmark ImpliCue (1,036 hội thoại giả lập) cho thấy mô hình dễ dàng phát hiện các thuộc tính ẩn (thu nhập, sức khỏe, mối quan hệ) nhưng gặp khó khăn trong việc xác thực bằng bằng chứng hội thoại chuẩn xác.
-  - Để khắc phục rủi ro hành vi nhóm trong hệ thống đa agent (DCI), phương pháp "[[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent|Mechanical Conscience]]" tích hợp tín hiệu lệch chuẩn vào quá trình RL giúp nâng tỷ lệ thành công của nhóm agent lên 81% và giảm [[Radar — Quản trị và an toàn AI|rủi ro]] sụp đổ hệ thống xuống 4%.
+  - Để khắc phục [[Radar — Quản trị và an toàn AI|rủi ro]] hành vi nhóm trong hệ thống đa agent (DCI), phương pháp "[[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent|Mechanical Conscience]]" tích hợp tín hiệu lệch chuẩn vào quá trình RL giúp nâng tỷ lệ thành công của nhóm agent lên 81% và giảm [[Radar — Quản trị và an toàn AI|rủi ro]] sụp đổ hệ thống xuống 4%.
 
 - **[[Radar — Quản trị và an toàn AI|Rủi ro]] rò rỉ API key và an toàn thông tin khi chạy [[AI Agent]] cục bộ (Mới cập nhật):**
-  - Cảnh báo thực tế về nguy cơ mất an toàn thông tin khi chạy AI agent trên máy tính cá nhân: Ghi nhận trường hợp tài khoản OpenAI bị đột nhập và dùng vượt hạn ngạch sau khi hệ thống phát cảnh báo.
-  - Nguyên nhân xuất phát từ việc sử dụng các công cụ LLM Router (bộ định tuyến dùng một API key chung để truy cập nhiều mô hình như DeepSeek, Claude Code). Do AI agent có quyền đọc dữ liệu cục bộ, API key đã bị rò rỉ thông qua lịch sử lệnh shell hoặc các tệp cấu hình.
+  - Cảnh báo thực tế về nguy cơ mất an toàn thông tin khi chạy [[AI Agent]] trên máy tính cá nhân: Ghi nhận trường hợp tài khoản OpenAI bị đột nhập và dùng vượt hạn ngạch sau khi hệ thống phát cảnh báo.
+  - Nguyên nhân xuất phát từ việc sử dụng các công cụ [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent|LLM Router]] (bộ định tuyến dùng một API key chung để truy cập nhiều mô hình như DeepSeek, Claude Code). Do AI agent có quyền đọc dữ liệu cục bộ, API key đã bị rò rỉ thông qua lịch sử lệnh shell hoặc các tệp cấu hình.
   - Sự cố cảnh báo tình trạng lập trình viên quá ỷ lại vào độ an toàn của môi trường máy cục bộ và nhấn mạnh việc bắt buộc phải thiết lập hạn mức chi tiêu cố định để bảo vệ tài khoản API.
 
 ## Nguồn (6)

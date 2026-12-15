@@ -24,7 +24,7 @@ updated: '2026-12-12'
 - Các mẫu lỗi khi LLM mô hình hoá bài toán tối ưu công nghiệp từ ngôn ngữ tự nhiên — hay sinh mô hình không chạy được hoặc sai ràng buộc. [[2026-11-27_radar_Understanding_Failure_Patterns|nguồn]]
 - I-PRP: tinh chỉnh sau ủ cho [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu tổ hợp]], khai thác cả quần thể lời giải của annealer song song thay vì chỉ tinh chỉnh lời giải tốt nhất. [[2026-11-27_radar_Dont_Waste_the_Population_Post|nguồn]]
 - Scone: [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu tổ hợp]] bằng mạng nơ-ron nhận biết đối xứng cho bài toán tô màu đồ thị (NP-khó). [[2026-11-21_radar_Scone_Symmetry-aware_Neural_Co|nguồn]]
-- Học với lớp MCMC tìm kiếm cục bộ — tích hợp lớp [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu tổ hợp]] vào mạng nơ-ron có bảo đảm lý thuyết kể cả khi solver không chính xác. [[2026-11-21_radar_Learning_with_Local_Search_MCM|nguồn]]
+- Học với lớp [[Radar — Phương pháp lấy mẫu SPIFFY-MCMC cho mô hình xác suất phức tạp|MCMC]] tìm kiếm cục bộ — tích hợp lớp [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu tổ hợp]] vào mạng nơ-ron có bảo đảm lý thuyết kể cả khi solver không chính xác. [[2026-11-21_radar_Learning_with_Local_Search_MCM|nguồn]]
 - HapBO: [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu Bayes]] khai thác prior chuyên gia diễn đạt bằng ngôn ngữ tự nhiên (trực giác, tài liệu) thay vì phân phối toán học. [[2026-11-21_radar_HapBO_Harnessed_alpha-pi_Bayes|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
@@ -32,7 +32,7 @@ updated: '2026-12-12'
 
 - [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|EpicCO]]: agent LLM cải tiến các bộ giải [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu tổ hợp]] hàng đầu, không chỉ sửa hàm lẻ trong bộ giải đơn giản [[2026-12-03_radar_EpicCO_Evolving_Frontier_Solve|nguồn]]
 - Thiết kế thí nghiệm Bayes trên đồ thị tìm kiếm: chứng nhận hành động đầu tiên là tối ưu mà không cần biết hết các bước tiếp theo [[2026-12-03_radar_Certify_the_decision_not_the_o|nguồn]]
-- Logic vị từ lạc quan (OPL) cho tối ưu Bayes đa mục tiêu khi các mục tiêu được đánh giá đồng thời ở những điểm khác nhau [[2026-12-03_radar_Optimistic_Predicate_Logic_Ret|nguồn]]
+- Logic vị từ lạc quan (OPL) cho [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu Bayes đa mục tiêu]] khi các mục tiêu được đánh giá đồng thời ở những điểm khác nhau [[2026-12-03_radar_Optimistic_Predicate_Logic_Ret|nguồn]]
 - Phân tích nền tảng của bộ giải SAT dựa trên gradient: tương tác giữa quá trình tối ưu, cấu trúc bài toán, phép biến đổi công thức và mạng nơ-ron [[2026-12-03_radar_On_the_fundamentals_of_gradien|nguồn]]
 - Học cách giải bất đẳng thức biến phân không thế năng (cân bằng nhiều bên trong thị trường năng lượng, đấu giá, [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]]) bằng extragradient khấu hao, thay vì giải lại mỗi khi đổi tham số [[2026-12-03_radar_Learning_to_Solve_Non-Potentia|nguồn]]
 - Kiểm chứng và tinh chỉnh kết hợp nơ-ron–ký hiệu khi LLM dịch bài toán thực tế thành mô hình tối ưu, vì kiểm tra cả mô hình bằng tay rất khó [[2026-12-03_radar_Neuro-Symbolic_Verification_an|nguồn]]

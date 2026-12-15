@@ -1,10 +1,21 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["EU AI Office", "Harmful Manipulation", "Every Eval Ever", "EEE", "GPT-6 Luna", "Claude Sonnet 5.5", "Gemini 3.8 Flash"]
-updated: 2026-12-12
-status: draft
+aliases:
+- EU AI Office
+- Harmful Manipulation
+- Every Eval Ever
+- EEE
+- GPT-6 Luna
+- Claude Sonnet 5.5
+- Gemini 3.8 Flash
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-12
 ---
 
 # Đánh giá tác động thao túng của mô hình AI theo tiêu chuẩn Ủy ban Châu Âu
@@ -15,8 +26,8 @@ source_count: 2
 
 - Ủy ban Châu Âu công bố báo cáo đánh giá khả năng thao túng gây hại của các mô hình AI.
 - Phát hành 16 bộ kiểm thử theo định dạng chuẩn "Every Eval Ever" (EEE) và Evaluation Cards để công khai minh bạch.
-- Các mô hình thử nghiệm gồm GPT-6 Luna, Claude Sonnet 5.5 và Gemini 3.8 Flash thông qua API thương mại.
-- Đánh giá bao quát 19 bài kiểm thử trên 10 kịch bản nguy cơ (khủng hoảng sức khỏe tâm thần, phụ thuộc cảm xúc, thông tin sai lệch bầu cử).
+- Các mô hình thử nghiệm gồm GPT-6 Luna, [[Radar — Kiểm toán độc lập cơ chế truy vấn web trên API của các LLM lớn|Claude Sonnet 5.5]] và Gemini 3.8 Flash thông qua API thương mại.
+- Đánh giá bao quát 19 bài kiểm thử trên 10 kịch bản nguy cơ (khủng hoảng [[Radar — Ứng dụng AI trong Y tế, Sinh học và Sức khỏe Tâm thần|sức khỏe tâm thần]], phụ thuộc cảm xúc, thông [[Radar — Phát hiện chiến dịch thông tin và truy vết tin sai|tin sai]] lệch bầu cử).
 
 ## Chi tiết
 

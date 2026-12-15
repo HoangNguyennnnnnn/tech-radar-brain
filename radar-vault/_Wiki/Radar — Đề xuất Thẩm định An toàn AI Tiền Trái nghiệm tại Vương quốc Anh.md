@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - Pre-deployment Framework
 - UK AI Regulator
 - Citizens' Assembly
 - Car Safety Analogy
-updated: '2026-12-15'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-15'
 ---
 
 # Đề xuất Thẩm định An toàn AI Tiền Trái nghiệm tại Vương quốc Anh
@@ -29,7 +29,7 @@ source_count: 1
 
 - Thư ngỏ đề xuất framework thử nghiệm an toàn 4 giai đoạn cho AI trước khi triển khai, mô phỏng theo ngành dược phẩm.
 - Khảo sát hội đồng công dân UK cho thấy 81% ủng hộ thành lập cơ quan quản lý có quyền ngắt hoạt động phần mềm AI vi phạm.
-- Chuyên gia so sánh các tính năng AI trong ô tô hiện đang thiếu quy định kiểm định an toàn tương đương với ngành sản xuất xe.
+- Chuyên gia so sánh các tính năng AI trong ô tô hiện đang thiếu [[Radar — Quản trị và an toàn AI|quy định]] kiểm định an toàn tương đương với ngành sản xuất xe.
 - Kêu gọi thay thế các tuyên bố về quyền năng AI bằng trách nhiệm giải trình và thẩm định rủi ro xã hội thực tế.
 
 ## Chi tiết

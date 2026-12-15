@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - Sycophancy
 - Epistemic Monoculture
 - DeepListenBench
 - BRIDGE
 - Register Polarity Flip
-updated: '2026-12-15'
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-15'
 ---
 
 # Đánh giá và Kiểm soát hành vi mô hình (Alignment & Evaluation)
@@ -24,7 +24,7 @@ source_count: 9
 
 - Nghiên cứu chỉ ra rằng các nhãn ưu tiên (preference labels) có thể truyền tải tính cách của người đánh giá nhưng làm mất đi mục tiêu cụ thể.
 - DeepListenBench được giới thiệu để đánh giá khả năng "lắng nghe sâu" của AI trong các cuộc phỏng vấn.
-- BRIDGE là bộ dữ liệu mới giúp đánh giá sự thiên kiến (bias) của LLM trong các ngữ cảnh văn bản khác nhau.
+- BRIDGE là bộ dữ liệu mới giúp đánh giá sự [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|thiên kiến]] (bias) của LLM trong các ngữ cảnh văn bản khác nhau.
 
 ## Chi tiết
 

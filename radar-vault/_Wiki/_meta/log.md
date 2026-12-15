@@ -7170,3 +7170,50 @@ orphan=0 broken=0 stale=0
 → nối Radar — Tài chính Công nghệ- Thương vụ IPO Lịch sử & Mô hình Vốn ngành Bán dẫn (chi tiết)
 
 ## [2026-12-15] repair | 4 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+
+## [2026-12-16] radar | 16 note
+→ mode=llm · 1 cập nhật · 7 archived · hàng đợi: 240 tin (137 vào chủ đề, 43 bỏ sót) · còn chờ 60
+
+## [2026-12-16] evolve | Radar — Tối ưu hóa suy luận và Hiệu năng mô hình
+→ nối Radar — Tối ưu hoá Suy luận và Giải mã Dự đoán (Speculative Decoding), Radar — Tối ưu hoá Suy luận và Giải mã Dự đoán (Speculative Decoding) (chi tiết), Radar — Đánh giá quyết định đa phương thức và phân tích kỹ năng đa góc nhìn
+
+## [2026-12-16] evolve | Radar — Kiểm chứng, Bảo mật và Quản trị AI
+→ nối Radar — Rủi ro bảo mật và Đạo đức trong AI
+
+## [2026-12-16] evolve | Radar — Ứng dụng chuyên sâu và Khoa học dữ liệu
+→ nối Radar — Tự động hóa quy trình thí nghiệm và thiết bị khoa học bằng AI, Radar — Bộ dữ liệu chuẩn SpectraNet cho định danh vật liệu quang phổ
+
+## [2026-12-16] evolve | Radar — Nghiên cứu về Bias và Tổng quát hóa (OOD)
+→ nối Radar — Nhược điểm và hạn chế trong hành vi, lập luận của mô hình ngôn ngữ lớn (chi tiết)
+
+## [2026-12-16] evolve | Radar — Robot điều khiển và Điều hướng tự hành
+→ nối Radar — Kỹ thuật điều khiển, thao tác an toàn và quản lý bộ nhớ cho robot, Radar — Kỹ thuật điều khiển, thao tác an toàn và quản lý bộ nhớ cho robot (chi tiết), Radar — Tương tác người - robot và tạo chính sách hành động liên tục
+
+## [2026-12-16] evolve | Radar — AI trong Y tế và Robot phẫu thuật
+→ nối Radar — Các ứng dụng và thiết bị robot trong thương mại và y tế (chi tiết), Radar — Ứng dụng robot và AI trong y tế và cứu hộ, Radar — Các ứng dụng và thiết bị robot trong thương mại và y tế
+
+## [2026-12-16] evolve | Radar — Khoa học vật liệu và Khám phá khoa học
+→ nối Radar — Học máy áp dụng cho Khoa học Tự nhiên và Kỹ thuật
+
+## [2026-12-16] evolve | Radar — Vấn đề và Thách thức trong triển khai AI
+→ nối Radar — Bất bình đẳng nguy cơ báo nhầm của công cụ phát hiện văn bản AI, Radar — Hạn chế của AI Agent khi chỉnh sửa mô hình thế giới y tế, Radar — Rủi ro rò rỉ thông tin định danh cá nhân trên các mô hình AI đa thức
+
+## [2026-12-16] evolve | Radar — Quản trị AI và Chính sách toàn cầu
+→ nối Radar — Chính sách, Quản trị và Đạo đức AI (chi tiết), Radar — Chính sách, Quản trị và Đạo đức AI, Radar — Thay đổi nhân sự và chính sách quản lý công nghệ của các chính phủ
+
+## [2026-12-16] evolve | Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp
+→ nối Radar — Ứng dụng và tài nguyên phát triển AI từ OpenAI (chi tiết), Radar — Hệ sinh thái công cụ và ứng dụng AI, Radar — Hệ sinh thái Gemini Agent và Tích hợp Doanh nghiệp của Google (chi tiết)
+
+## [2026-12-16] evolve | Radar — Rủi ro an ninh và sự cố AI
+→ nối Radar — Rủi ro bảo mật và Đạo đức trong AI, Radar — Tấn công Mạng AI và Giải pháp Phòng thủ Mạng tại Mỹ, Radar — Rủi ro Lừa đảo, Tấn công Trọng số và Vi phạm Quyền Phép Truy cập Web của AI
+
+## [2026-12-16] evolve | Radar — Hạ tầng AI và Cuộc đua chip bán dẫn
+→ nối Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI, Radar — Tăng trưởng Doanh thu Cloud AI và Các Hợp đồng Hạ tầng Đỉnh cao, Radar — Hạ tầng dữ liệu và phần cứng AI
+
+## [2026-12-16] evolve | Radar — Nghiên cứu và Ứng dụng khoa học
+→ nối Radar — AI Tự chủ Khám phá Tri thức Khoa học ngoài Yêu cầu, Radar — Nghiên cứu toán học thuần túy về giả thuyết abc
+
+## [2026-12-16] evolve | Radar — Kinh tế AI và Tăng trưởng doanh nghiệp
+→ nối Radar — Bản tin Tổng hợp An ninh Mạng, Doanh thu và Nghiên cứu AI (chi tiết), Radar — Bản tin Tổng hợp An ninh Mạng, Doanh thu và Nghiên cứu AI, Radar — Giải mã Huyền thoại và Thực tế Vận hành của Ngành AI
+
+## [2026-12-16] repair | 2 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm

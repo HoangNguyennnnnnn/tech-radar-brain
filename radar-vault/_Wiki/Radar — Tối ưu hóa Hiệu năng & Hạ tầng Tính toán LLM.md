@@ -30,7 +30,7 @@ updated: '2026-08-16'
 - Microsoft phát hành [[Radar — Nội dung & Ứng dụng AI thực tế|VibeVoice]]-[[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói|ASR]]-BitNet giúp nén mô hình nhận dạng giọng nói từ 4.62 GB xuống 1.58 GB để chạy thời gian thực trên CPU.
 - Burn là thư viện tensor và deep learning thế hệ mới viết bằng Rust, hợp nhất quá trình huấn luyện và suy luận trên cùng một mã nguồn.
 - TensorZero là nền tảng LLMOps mã nguồn mở hợp nhất cổng LLM, khả năng quan sát, đánh giá và tối ưu hóa prompt/mô hình.
-- Dự án ANE chứng minh khả năng huấn luyện mạng thần kinh trực tiếp trên Apple Neural Engine (NPU) thông qua các API riêng tư được dịch ngược.
+- Dự án ANE chứng minh khả năng huấn luyện mạng thần kinh trực tiếp trên Apple Neural Engine (NPU) thông qua các API [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|riêng tư]] được dịch ngược.
 
 ## Chi tiết
 

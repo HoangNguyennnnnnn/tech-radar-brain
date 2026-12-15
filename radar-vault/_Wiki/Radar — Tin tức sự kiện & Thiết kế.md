@@ -22,7 +22,7 @@ updated: '2026-07-16'
 - Tin tặc ủng hộ người Kurd tấn công thay đổi giao diện (deface) hai trang web thử nghiệm công nghệ AI của Lục quân Mỹ (U.S. Army).
 - Startup Savi Security gọi vốn 7 triệu USD để phát triển ứng dụng di động chống các vụ lừa đảo bắt cóc tống tiền bằng giọng nói AI giả mạo.
 - Các vụ rò rỉ dữ liệu nhạy cảm tại Cơ quan An sinh Xã hội Mỹ (SSA) diễn ra sau đợt cắt giảm nhân sự diện rộng của bộ phận DOGE do Elon Musk dẫn đầu.
-- Thử nghiệm trên 14 mô hình tạo ảnh AI phổ biến cho thấy tất cả đều dễ dàng vượt qua rào cản bảo vệ để tạo ra các hình ảnh vi phạm bản quyền thương hiệu và người nổi tiếng.
+- Thử nghiệm trên 14 mô hình tạo ảnh AI phổ biến cho thấy tất cả đều dễ dàng vượt qua rào cản bảo vệ để tạo ra các hình ảnh vi phạm [[Radar — Tranh chấp bản quyền và đạo đức AI|bản quyền]] thương hiệu và người nổi tiếng.
 
 ## Chi tiết
 

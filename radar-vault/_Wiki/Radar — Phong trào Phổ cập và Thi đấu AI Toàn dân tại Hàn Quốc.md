@@ -24,7 +24,7 @@ updated: '2026-12-15'
 - Hơn 5 triệu người dân Hàn Quốc đã tham gia Cuộc thi AI Quốc gia Toàn dân, vượt xa mục tiêu 2 triệu ban đầu.
 - Chương trình do Bộ Khoa học và CNTT-TT tổ chức từ tháng 3 với khoảng 60 cuộc thi thành phần.
 - Thu hút đa dạng đối tượng từ học sinh sinh viên, người cao tuổi tới các cơ quan hành chính công.
-- Tiếp tục lên kế hoạch cho các cuộc thi về AI Agent và [[Radar — AI vật lý, Robot học và Mô hình Thế giới (World-Action Models)|AI Vật lý]] trong năm 2027.
+- Tiếp tục lên kế hoạch cho các cuộc thi về [[AI Agent]] và [[Radar — AI vật lý, Robot học và Mô hình Thế giới (World-Action Models)|AI Vật lý]] trong năm 2027.
 
 ## Chi tiết
 

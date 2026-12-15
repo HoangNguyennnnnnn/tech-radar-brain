@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - PivotDraft
 - Mid-Reasoning Revision
 - PMI-Outcome-Entropy
 - Speculative Decoding
-updated: '2026-12-15'
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-15'
 ---
 
 # Tối ưu suy luận, tự điều chỉnh và quản lý độ bất định của LLM
@@ -22,7 +22,7 @@ source_count: 3
 ## Điểm chính
 
 - PivotDraft bổ sung giai đoạn xem trước FP8 trực tiếp từ KV cache BF16, giúp tăng độ dài chấp nhận lên 16.75–19.57 token và tăng tốc suy luận từ 7.54 đến 13.07 lần.
-- Phương pháp huấn luyện mới (Bài 42) giúp LLM tự sửa đổi chuỗi suy luận khi nhận thông tin cập nhật giữa chừng mà vẫn giữ nguyên các đoạn đúng, tăng 4.1–8.6% độ chính xác.
+- Phương pháp huấn luyện mới (Bài 42) giúp LLM tự sửa đổi [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|chuỗi suy luận]] khi nhận thông tin cập nhật giữa chừng mà vẫn giữ nguyên các đoạn đúng, tăng 4.1–8.6% độ chính xác.
 - PMI-Outcome-Entropy (PMI-OE) đo lường sự lan truyền bất định từ các bước quyết định trung gian đến kết quả cuối cùng, đạt chỉ số AUPR phát hiện lỗi tốt nhất trên 9 kịch bản thử nghiệm.
 
 ## Chi tiết

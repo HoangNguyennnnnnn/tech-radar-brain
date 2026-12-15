@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Reward-Tilted Noise
 - Active Perception
@@ -13,9 +7,15 @@ aliases:
 - APRO
 - LightMem-Ego
 - LION
-updated: '2026-12-15'
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-15'
 ---
 
 # Trí tuệ Nhân tạo Tương tác, Robot và Hệ thống Multi-Agent
@@ -28,7 +28,7 @@ source_count: 9
 - VLM thụ động (như Qwen3.8-27B) chứng minh khả năng tự khám phá chủ động (Active Perception), đạt độ chính xác cận kề mức quan sát toàn năng (oracle-view).
 - Mid-JEPA kết hợp phân rã mục tiêu đa tỷ lệ và mô hình động lực học, cải thiện 13.1% tỷ lệ điều khiển robot thành công.
 - Bộ dữ liệu PrimAsm cung cấp 1.8 triệu ràng buộc hình học nguyên thủy phục vụ bài toán lắp ráp CAD tự động.
-- LightMem-Ego mang lại hệ thống bộ nhớ đa phương thức phân cấp theo luồng thời gian thực cho trợ lý AI trên kính thông minh và điện thoại.
+- LightMem-Ego mang lại hệ thống bộ nhớ đa phương thức phân cấp theo luồng thời gian thực cho trợ lý AI trên [[Radar — Kính Thông minh Tích hợp Google Gemini|kính thông minh]] và điện thoại.
 
 ## Chi tiết
 

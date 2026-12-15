@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - Open-weight Models
 - AI Traffic
 - Model Adoption
 - Open Source Growth
-updated: '2026-12-15'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-12-15'
 ---
 
 # Thị phần và Sự Phát triển của Mô hình Mã nguồn Mở
@@ -22,7 +22,7 @@ source_count: 1
 ## Điểm chính
 
 - Các mô hình AI mã nguồn mở (open-weight models) chiếm tới 62% tổng lưu lượng truy cập AI.
-- Đánh dấu sự chuyển dịch mạnh mẽ từ các API đóng sang việc tự triển khai mô hình mở.
+- Đánh dấu sự chuyển dịch mạnh mẽ từ các API đóng sang việc tự triển khai [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người|mô hình mở]].
 - Tăng trưởng lưu lượng truy cập củng cố vị thế của cộng đồng mã nguồn mở trong hạ tầng AI.
 
 ## Chi tiết

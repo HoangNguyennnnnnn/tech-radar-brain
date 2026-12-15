@@ -5,8 +5,11 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-aliases: ["P4Ms", "PII Leakage", "Privacy Audit"]
-updated: '2026-12-15'
+aliases:
+- P4Ms
+- PII Leakage
+- Privacy Audit
+updated: '2026-12-16'
 status: draft
 source_count: 1
 ---
@@ -35,6 +38,7 @@ source_count: 1
 - [[2026-12-15_radar_P4Ms_Privacy_Measurements_for_|P4Ms: Privacy Measurements for Multistage and Multimodal Models]] · [link](https://arxiv.org/abs/2612.17696) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Vấn đề và Thách thức trong triển khai AI]]
 - [[Radar — Nghiên cứu lý thuyết về quyền riêng tư dữ liệu, xử lý tài liệu và tổng hợp]]
 - [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá]]
 - [[Radar — Rủi ro rò rỉ dữ liệu trong Machine Unlearning]]

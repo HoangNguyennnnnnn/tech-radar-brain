@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - pháp lý trong đào tạo AI
 source_count: 1
@@ -9,6 +8,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
+type: note
 updated: '2026-12-10'
 ---
 
@@ -21,7 +21,7 @@ updated: '2026-12-10'
 - Một nhóm các nhà xuất bản lớn (Hachette, Cengage, Elsevier) và các tác giả đã đệ đơn kiện tập thể cáo buộc Google sử dụng tác phẩm có bản quyền của họ để huấn luyện Gemini.
 - Đơn kiện cáo buộc Google cố tình xóa hoặc thay đổi thông tin quản lý bản quyền để che giấu việc sử dụng tài liệu "đánh cắp".
 - Anthropic từng bị phạt khoản tiền kỷ lục 1,5 tỷ USD trong lịch sử luật bản quyền Mỹ vì hành vi vi phạm bản quyền khi đào tạo mô hình.
-- Hai phán quyết ban đầu của tòa án California có lợi cho các công ty AI khi coi việc sử dụng tác phẩm có bản quyền để đào tạo là "sử dụng hợp lý" (fair use).
+- Hai phán quyết ban đầu của tòa án California có lợi cho các công ty AI khi coi việc sử dụng tác phẩm có [[Radar — Tranh chấp bản quyền và đạo đức AI|bản quyền]] để đào tạo là "sử dụng hợp lý" (fair use).
 
 ## Chi tiết
 

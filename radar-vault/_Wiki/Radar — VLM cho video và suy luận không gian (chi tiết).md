@@ -16,7 +16,7 @@ updated: 2026-12-04
 
 ## Tổng hợp đầy đủ
 
-10 bài arXiv về mô hình đa phương thức hiểu video và không gian.
+10 bài arXiv về [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI|mô hình đa phương thức]] hiểu video và không gian.
 
 - '[[Radar — VLM cho video và suy luận không gian|Streaming]] tax': VLM [[Radar — VLM cho video và suy luận không gian|streaming]] (tương tác trực tiếp) có thay được mô hình offline gốc trên tác vụ offline không — để bớt phải duy trì hai mô hình. [[2026-11-27_radar_Streaming_Tax_Can_Streaming_VL|nguồn]]
 - SpatialCraft: [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|tiến hoá]] trí tuệ thủ tục từ kinh nghiệm và kỹ năng cho agent [[Radar — VLM cho video và suy luận không gian|suy luận không gian]] dùng tool ([[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera|tái dựng 3D]], phân đoạn, tính hình học). [[2026-11-27_radar_SpatialCraft_Evolving_Procedur|nguồn]]

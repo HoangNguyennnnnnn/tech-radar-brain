@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Neural ODEs
 - Knowledge Distillation
@@ -13,6 +12,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-12-15'
 ---
 
@@ -25,7 +25,7 @@ updated: '2026-12-15'
 - Mô hình Neural ODEs kết hợp chưng cất trí thức (Knowledge Distillation) cải thiện hiệu năng dự báo chuỗi thời gian y tế so với LSTM.
 - Thuật toán phương trình vi phân thường (ODE) vượt trội hơn LSTM từ 44,86% đến 95,27% ở các chỉ số sai số SMAPE, MAE và MSE khi dự báo ca nhiễm COVID-19.
 - Mạng đồ thị ký hiệu gần cân bằng (Near-Balanced Signed Graph) giúp giảm hơn 95% tham số so với SOTA trong dự báo điểm trầm cảm qua [[Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI|fMRI]].
-- Khung mẫu mờ phân lớp EEG cải thiện khả năng phân loại tải công việc trí óc khi chuyển đổi giữa các đối tượng và phiên đo.
+- Khung mẫu mờ phân lớp [[Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI|EEG]] cải thiện khả năng phân loại tải công việc trí óc khi chuyển đổi giữa các đối tượng và phiên đo.
 - Mô hình cộng tính liên tục đạt chỉ số Kappa 0,870 trong đánh giá thoái hóa đĩa đệm cột sống thắt lưng trên ảnh [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI]] T2.
 
 ## Chi tiết

@@ -31,7 +31,7 @@ updated: '2026-12-15'
 ## Điểm chính
 
 - [[Radar — Đề xuất Đạo luật và Nỗ lực Ban hành Quy định Kiểm soát AI|Brad Smith]] (Microsoft) cảnh báo AI đang vượt khỏi tầm kiểm soát của con người và đề xuất áp dụng luật KYC cho dịch vụ đám mây.
-- Phân tích từ Forethought chỉ ra AI thuyết phục siêu việt là rủi ro an toàn hàng đầu, có thể xuất hiện trước AI tự chủ nghiên cứu.
+- Phân tích từ Forethought chỉ ra AI thuyết phục siêu việt là [[Radar — Quản trị và an toàn AI|rủi ro]] an toàn hàng đầu, có thể xuất hiện trước AI tự chủ nghiên cứu.
 - Nhà khoa học trưởng Jakub Pachocki của OpenAI đề xuất ngành AI cần thiết lập "điểm dừng" (stopping point) cho việc huấn luyện mô hình.
 - Cơ quan An ninh Quốc gia Mỹ (NSA) xem xét hạn chế các nghiên cứu AI đe dọa giao thức mã hóa.
 - White Circle huy động 60 triệu USD (định giá 500 triệu USD) để phát triển lớp giám sát [[Radar — Nền tảng red-teaming DecodingTrust-Lab đánh giá rủi ro AI Agent|red-teaming]] độc lập cho AI.

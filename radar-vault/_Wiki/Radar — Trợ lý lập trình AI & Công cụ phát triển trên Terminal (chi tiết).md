@@ -16,7 +16,7 @@ updated: '2026-08-06'
 
 ## Tổng hợp đầy đủ
 
-- **[[Radar — Trợ lý lập trình AI & Công cụ phát triển trên Terminal|Codebuff]]**: Công cụ hỗ trợ lập trình AI mã nguồn mở điều phối các agent chuyên biệt sử dụng mô hình nguồn mở (DeepSeek, MiMo, MiniMax) để chỉnh sửa mã nguồn qua ngôn ngữ tự nhiên. Phiên bản miễn phí Freebuff (hỗ trợ quảng cáo) cho phép cài đặt qua npm và chạy trực tiếp trong terminal mà không cần đăng ký hay cấu hình phức tạp.
+- **[[Radar — Trợ lý lập trình AI & Công cụ phát triển trên Terminal|Codebuff]]**: Công cụ hỗ trợ [[Radar — Quy trình Lập trình Kết hợp Gemini Neon và Claude Code|lập trình AI]] mã nguồn mở điều phối các agent chuyên biệt sử dụng mô hình nguồn mở (DeepSeek, MiMo, MiniMax) để chỉnh sửa mã nguồn qua ngôn ngữ tự nhiên. Phiên bản miễn phí Freebuff (hỗ trợ quảng cáo) cho phép cài đặt qua npm và chạy trực tiếp trong terminal mà không cần đăng ký hay cấu hình phức tạp.
 - **Happy**: Cho phép lập trình viên theo dõi và điều khiển các phiên làm việc của Claude Code/Codex từ điện thoại (iOS/Android) hoặc web với kết nối mã hóa đầu-cuối. Hệ thống hỗ trợ thông báo đẩy khi agent cần cấp quyền hoặc gặp lỗi, và cho phép chuyển đổi thiết bị điều khiển tức thì chỉ bằng một phím nhấn.
 - **Destructive Command Guard (dcg)**: Là một hook hiệu năng cao giúp bảo vệ mã nguồn khỏi việc bị xóa nhầm bởi các công cụ như Claude Code, Cursor, Copilot CLI, Gemini CLI, Grok, và các trợ lý AI khác bằng cách chặn các lệnh git và shell nguy hiểm trước khi chúng thực thi.
 - **Phân tích mã nguồn bằng Đồ thị**: 

@@ -19,7 +19,7 @@ updated: '2026-12-05'
 Các phát triển công nghệ tập trung vào tính bản địa hóa và hiệu quả xử lý dữ liệu đặc thù:
 
 - **Mô hình Ngôn ngữ và Nhận dạng Giọng nói Bản địa:** 
-  - Mô hình `VAI-1.3` được post-training từ Nemotron 3 Super 120B-A12B Base với hơn 80 tỷ token tiếng Việt qua các giai đoạn CPT, SFT (8K/128K), RLVR và Distillation (OPD), giữ nguyên năng lực toán/mã hóa (AIME 93.33) đồng thời tối ưu hóa vượt trội cho tri thức tiếng Việt.
+  - Mô hình `VAI-1.3` được post-training từ [[Radar — Công bố 72 Bộ Dữ liệu Huấn luyện Mở Nemotron của Nvidia|Nemotron 3]] Super 120B-A12B Base với hơn 80 tỷ token tiếng Việt qua các giai đoạn CPT, SFT (8K/128K), RLVR và Distillation (OPD), giữ nguyên năng lực toán/mã hóa (AIME 93.33) đồng thời tối ưu hóa vượt trội cho tri thức tiếng Việt.
   - Mô hình ASR `Paxa PoopeyASR` (50.5M tham số) tính toán chi phí theo âm tiết (syllable-rate), đạt chỉ số lỗi ký tự (WCER) 13.33 trên tiếng Thái, vượt qua mô hình VISAI 337M trong khi chỉ tiêu tốn 2.0 GFLOPs/giây audio.
   - Ngữ liệu `NaijaWeb` được lọc kỹ lưỡng từ Common Crawl thông qua người bản xứ đánh giá và bộ phân loại AI, giúp quá trình pretrain mô hình ngôn ngữ cho tiếng Hausa, Igbo và Yorùbá đạt loss thấp nhất so với các tập dữ liệu hiện có như FineWeb-2 hay WURA.
 - **Phương pháp Tối ưu Truy xuất và Đánh giá:** 

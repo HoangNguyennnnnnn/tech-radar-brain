@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - HBM
 - trung tâm dữ liệu
@@ -10,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-13'
+updated: '2026-12-16'
 ---
 
 # Hạ tầng dữ liệu và phần cứng AI
@@ -38,6 +38,7 @@ updated: '2026-12-13'
 - [[2026-12-10_radar_Solve_NCCL_Communication_Issue|Solve NCCL Communication Issues Faster with Runtime Diagnostics]] · [link](https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/) · 📅 2026-12-10T02:37:41Z
 
 ## Liên quan
+- [[Radar — Hạ tầng AI và Cuộc đua chip bán dẫn]]
 - [[Radar — Tình hình tài chính và nguy cơ gián đoạn hạ tầng trung tâm dữ liệu AI]]
 - [[Radar — Hạ tầng AI quy mô lớn — hiệu năng, chi phí, nhiệt và sự cố phần cứng]]
 - [[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính]]

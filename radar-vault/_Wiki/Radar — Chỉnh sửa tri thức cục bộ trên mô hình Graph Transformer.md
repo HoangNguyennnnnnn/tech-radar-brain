@@ -24,7 +24,7 @@ updated: '2026-12-12'
 
 - Xây dựng khung chỉnh sửa tri thức (knowledge editing) đầu tiên dành riêng cho mô hình Graph Transformer trên dữ liệu cấu trúc đồ thị.
 - Sử dụng phân tích trung gian nhân quả (causal mediation analysis) để xác định chính xác các mô-đun và tầng lưu trữ tri thức thực tế.
-- Áp dụng mục tiêu chỉnh sửa tái ánh xạ Key-Value cục bộ, tránh việc phải huấn luyện lại toàn bộ hoặc gây [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|quên]] thảm họa (catastrophic forgetting).
+- Áp dụng mục tiêu chỉnh sửa tái ánh xạ Key-Value cục bộ, tránh việc phải huấn luyện lại toàn bộ hoặc gây [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|quên]] thảm họa ([[Radar — Vấn đề và Thách thức trong triển khai AI|catastrophic forgetting]]).
 - Đánh giá thành công trên 8 tập dữ liệu thuộc 3 tác vụ: phân loại đồ thị, phân loại nút và dự đoán liên kết.
 - Hỗ trợ cả 3 kịch bản: chỉnh sửa đơn đơn lẻ, chỉnh sửa theo lô và chỉnh sửa nối tiếp nhiều tri thức.
 

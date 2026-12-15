@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-16'
 status: draft
 source_count: 3
 ---
@@ -20,3 +24,6 @@ Các phát hành mới nhằm mở rộng hệ sinh thái người dùng và nh�
 - [[2026-12-15_radar_OpenAI_rolls_out_Skydive_for_f|OpenAI rolls out Skydive for faster computer control in ChatGPT on Mac]] · [link](https://www.aiaffairs.com/technology/openai-skydive-chatgpt-mac-computer-control/) · 📅 Mon, 14 Dec 2026 21:25:56 +0000
 - [[2026-12-15_radar_openaiopenai-cookbook|openai/openai-cookbook]] · [link](https://github.com/openai/openai-cookbook)
 - [[2026-12-15_radar_Skydive|Skydive]] · [link](https://openai.com/index/meet-skydive/) · 📅 Mon, 14 Dec 2026 19:02:44 +0000
+
+## Liên quan
+- [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]

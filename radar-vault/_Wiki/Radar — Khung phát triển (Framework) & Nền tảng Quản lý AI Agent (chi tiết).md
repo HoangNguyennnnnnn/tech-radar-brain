@@ -36,7 +36,7 @@ Vấn đề mất ngữ cảnh giữa các phiên làm việc của agent đư�
 - **iFixAi**: Cung cấp giải pháp kiểm định độc lập trong vòng 120 giây. Khác với các công cụ đánh giá kỹ thuật thông thường (đo lường độ trễ, token), iFixAi tập trung đánh giá xem agent có hoàn thành công việc theo KPI doanh nghiệp và cấu trúc tổ chức hay không thông qua 32 chỉ số kiểm tra thuộc 5 trụ cột cốt lõi.
 
 **Ứng dụng thực thi và quy trình làm việc:**
-- **[[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|Agency Agents]]**: Giải quyết bài toán phân mảnh định dạng agent bằng cách cung cấp một trình cài đặt native giúp đồng bộ hóa các vai trò agent trên các công cụ lập trình phổ biến như Claude Code, Cursor, hay Copilot.
+- **[[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|Agency Agents]]**: Giải quyết bài toán phân mảnh định dạng agent bằng cách cung cấp một trình cài đặt native giúp đồng bộ hóa các vai trò agent trên các [[Radar — Hệ sinh thái công cụ và ứng dụng AI|công cụ lập trình]] phổ biến như Claude Code, Cursor, hay Copilot.
 - **[[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|pstack-claude]]**: Mang đến các quy trình làm việc (workflow) nghiêm ngặt được tối ưu hóa từ Cursor sang các nền tảng agent khác, hỗ trợ cả kiểm chứng mô hình TLA+ và chứng minh Lean thông qua plugin bổ sung.
 
 ## Nguồn (11)

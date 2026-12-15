@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-12-12
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-12-12
 ---
 
 # Xu hướng Bùng nổ Lưu lượng Token và Sự Trỗi dậy của AI Agent — Chi tiết
@@ -18,7 +22,7 @@ source_count: 6
   - Báo cáo "State of AI, 2026" (bài 48) ghi nhận sự dịch chuyển lịch sử khi các tác vụ thực thi bởi [[AI Agent]] vượt qua thao tác gõ chat của con người. Các đại lý tự chủ gọi mô hình liên tục để lập kế hoạch và sử dụng công cụ, đẩy sản lượng token tiêu thụ lên mức kỷ lục.
   - Trên nền tảng OpenRouter, lần đầu tiên từ tháng 2/2026, lưu lượng do agent khởi tạo đã chính thức vượt qua thao tác trực tiếp của con người. Chi phí vận hành giảm mạnh nhờ tối ưu hóa bộ nhớ đệm đầu vào (cached input), ưu tiên mô hình mở giá rẻ và tỷ lệ input/output cao. Hiện tệp khách hàng doanh nghiệp trung vị đang sử dụng 3 mô hình từ 2 nhà cung cấp khác nhau.
   - Nhu cầu hạ tầng AI và mô hình nền tảng thúc đẩy nền tảng gom định tuyến OpenRouter đạt mốc xử lý khoảng 250 nghìn tỷ token chỉ trong một tuần cuối tháng 11/2026, tăng gấp 46 lần quy mô cùng kỳ năm 2025.
-  - Báo cáo dữ liệu năm 2026 từ Stripe ghi nhận sự bứt phá tài chính mạnh mẽ: Gần 100% trong nhóm 100 công ty AI tăng trưởng nhanh nhất đã nhân đôi tổng giá trị giao dịch xử lý qua Stripe so với 2025 (trong đó hơn 80% tăng gấp 3 lần). Mức chi tiêu của nhóm khách hàng cũ ở top 100 này tăng 65% YoY, cho thấy các ứng dụng AI đã tạo giá trị sử dụng thực tế và gắn chặt vào quy trình vận hành kinh doanh toàn cầu.
+  - Báo cáo dữ liệu năm 2026 từ Stripe ghi nhận sự bứt phá tài chính mạnh mẽ: Gần 100% trong nhóm 100 công ty AI tăng trưởng nhanh nhất đã nhân đôi tổng giá trị giao dịch xử lý qua Stripe so với 2025 (trong đó hơn 80% tăng gấp 3 lần). Mức chi tiêu của nhóm khách hàng cũ ở top 100 này tăng 65% YoY, cho thấy các ứng dụng AI đã tạo giá trị sử dụng thực tế và gắn chặt vào quy trình vận hành [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] toàn cầu.
 
 - **Chuẩn hóa hạ tầng và giải quyết manh mún dữ liệu**:
   - Nhằm giải quyết tình trạng manh mún dữ liệu (bài 51), Nvidia, Microsoft, OpenAI và Notion lập liên minh xây dựng API tương thích chung. Chuẩn giao tiếp này giúp người dùng không phải nhập lại hướng dẫn hoặc dữ liệu bối cảnh khi chuyển đổi [[AI Agent]] giữa các nền tảng doanh nghiệp khác nhau.

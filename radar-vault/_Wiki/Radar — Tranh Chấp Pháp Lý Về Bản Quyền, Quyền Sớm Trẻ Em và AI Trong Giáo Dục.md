@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - New York Times
 - Grok
@@ -12,9 +6,15 @@ aliases:
 - Google Gemini
 - NYC Schools
 - Tranh chấp bản quyền
-updated: '2026-12-09'
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-09'
 ---
 
 # Tranh Chấp Pháp Lý Về Bản Quyền, Quyền Sớm Trẻ Em và AI Trong Giáo Dục
@@ -23,7 +23,7 @@ source_count: 4
 
 ## Vấn đề
 
-- Việc thu thập dữ liệu báo chí có bản quyền không qua xin phép để huấn luyện mô hình AI gây tổn hại nghiêm trọng đến doanh thu thu phí người dùng. · 🗓 2026-12-09
+- Việc thu thập dữ liệu báo chí có [[Radar — Tranh chấp bản quyền và đạo đức AI|bản quyền]] không qua xin phép để huấn luyện mô hình AI gây tổn hại nghiêm trọng đến doanh thu thu phí người dùng. · 🗓 2026-12-09
 - Sự xuất hiện của nội dung lạm dụng tình dục trẻ em liên quan đến các nền tảng mạng xã hội và AI gây ra nhiều vụ kiện tập thể phức tạp. · 🗓 2026-12-09
 - Công cụ tìm kiếm tích hợp AI không thể tắt hoàn toàn gây ảnh hưởng đến tư duy phản biện của học sinh, buộc nhiều học khu lớn phải cấm triệt để. · 🗓 2026-12-09
 

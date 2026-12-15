@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["SpectraNet", "Spectroscopy Benchmark", "Material Identification", "Raman", "XRD", "Multimodal Benchmark"]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- SpectraNet
+- Spectroscopy Benchmark
+- Material Identification
+- Raman
+- XRD
+- Multimodal Benchmark
+updated: '2026-12-16'
 status: draft
 source_count: 1
 ---
@@ -24,3 +34,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-15_radar_SpectraNet_An_Experimental_Mul|SpectraNet: An Experimental Multimodal Spectroscopy Benchmark for Material Identification]] · [link](https://arxiv.org/abs/2612.17756) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Ứng dụng chuyên sâu và Khoa học dữ liệu]]

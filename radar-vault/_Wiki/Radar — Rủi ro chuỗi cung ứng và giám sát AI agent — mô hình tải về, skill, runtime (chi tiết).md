@@ -30,7 +30,7 @@ Tin và nghiên cứu về rủi ro nằm ngoài prompt: mô hình tải về, s
 **🔄 Bổ sung 2026-12-04:**
 2 bài arXiv (3/12) về [[Radar — Quản trị và an toàn AI|rủi ro]] khi dùng mô hình và thành phần do bên khác cung cấp.
 
-- Phát hiện mô hình mở bị 'abliteration' (gỡ khả năng từ chối bằng phép chiếu): trên 72 bản phái sinh công khai của 5 mô hình gốc, tách đúng cả 14 bản bị gỡ khỏi 58 bản còn lại [[2026-12-03_radar_Detecting_Abliteration_as_a_Pr|nguồn]]
+- Phát hiện [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người|mô hình mở]] bị 'abliteration' (gỡ khả năng từ chối bằng phép chiếu): trên 72 bản phái sinh công khai của 5 mô hình gốc, tách đúng cả 14 bản bị gỡ khỏi 58 bản còn lại [[2026-12-03_radar_Detecting_Abliteration_as_a_Pr|nguồn]]
 - [[Radar — Rủi ro chuỗi cung ứng và giám sát AI agent — mô hình tải về, skill, runtime|CONMAN]]: kẻ tấn công [[Radar — Rủi ro chuỗi cung ứng và giám sát AI agent — mô hình tải về, skill, runtime|đầu độc world model]] được thuê ngoài huấn luyện để agent chọn hành động định sẵn ở trạng thái kích hoạt, không cần đụng vào đầu vào hay bộ đánh giá của agent [[2026-12-03_radar_CONMAN_Steering_LLM_Agent_Acti|nguồn]]
 
 ## Nguồn (10)

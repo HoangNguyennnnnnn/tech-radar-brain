@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Huawei
 - Ascend AI Chips
 - 1 Million Units
 - Hardware Expansion
 - China AI Infrastructure
-updated: '2026-12-15'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-15'
 ---
 
 # Tăng trưởng Sản lượng Chip AI Ascend và Doanh thu của Huawei
@@ -25,7 +25,7 @@ source_count: 1
 - Huawei xuất khẩu/giao hàng hơn 1 triệu đơn vị chip AI Ascend trong năm 2026, vượt mục tiêu nội bộ.
 - Quy mô kinh doanh năm 2026 của tập đoàn dự kiến đạt mức kỷ lục khoảng 150 tỷ USD.
 - Khẳng định khả năng tự chủ và mở rộng chuỗi sản xuất hạ tầng AI nội địa của Trung Quốc bất chấp áp lực trừng phạt.
-- Tạo ra giải pháp thay thế nội địa có quy mô thương mại đối với chip AI của Nvidia tại thị trường Trung Quốc.
+- Tạo ra giải pháp thay thế nội địa có quy mô thương mại đối với chip AI của Nvidia tại thị trường [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]].
 
 ## Chi tiết
 

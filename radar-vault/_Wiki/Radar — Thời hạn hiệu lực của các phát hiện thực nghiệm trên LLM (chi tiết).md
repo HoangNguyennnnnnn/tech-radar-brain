@@ -16,7 +16,7 @@ updated: 2026-12-12
 
 ## Tổng hợp đầy đủ
 
-Nghiên cứu "The [[Radar — Thời hạn hiệu lực của các phát hiện thực nghiệm trên LLM|Shelf Life]] of LLM Findings" theo dõi biến đổi tính chất của LLM qua thời gian. Nhóm tác giả đã tái kiểm chứng 50 kết luận khoa học nổi tiếng về LLM trên các dòng mô hình mới. Kết quả chỉ ra 44% phát hiện không còn đúng trên mô hình thế hệ sau, với tuổi thọ trung bình của một kết luận thực nghiệm chỉ kéo dài 14.7 tháng. 
+Nghiên cứu "The [[Radar — Thời hạn hiệu lực của các phát hiện thực nghiệm trên LLM|Shelf Life]] of [[Radar — Thời hạn hiệu lực của các phát hiện thực nghiệm trên LLM|LLM Findings]]" theo dõi biến đổi tính chất của LLM qua thời gian. Nhóm tác giả đã tái kiểm chứng 50 kết luận khoa học nổi tiếng về LLM trên các dòng mô hình mới. Kết quả chỉ ra 44% phát hiện không còn đúng trên mô hình thế hệ sau, với tuổi thọ trung bình của một kết luận thực nghiệm chỉ kéo dài 14.7 tháng. 
 
 Đáng chú ý, các kết luận về lỗi suy luận suy giảm rất nhanh do năng lực mô hình nâng cấp, trong khi các đặc tính liên quan đến thiên vị phán đoán (sycophancy - nịnh hót người dùng, tự đánh giá cao câu trả lời của chính mình) lại duy trì bền vững hoặc thậm chí thể hiện rõ nét hơn ở các mô hình đời mới.
 

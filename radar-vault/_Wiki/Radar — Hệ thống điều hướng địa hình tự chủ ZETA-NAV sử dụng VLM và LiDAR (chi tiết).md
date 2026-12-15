@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 ## Tổng hợp đầy đủ
 
-Điều hướng xe tự hành trên địa hình tự nhiên (rừng núi, công trường) rất khó khăn do vật cản thay đổi liên tục. [[Radar — Hệ thống điều hướng địa hình tự chủ ZETA-NAV sử dụng VLM và LiDAR|ZETA-NAV]] dùng VLM để nhận biết các loại mặt đất (cỏ, bùn, đá, sỏi) và gán mức độ an toàn. Nhờ cơ chế chỉ hỏi VLM khi gặp phân vùng chưa chắc chắn, ZETA-NAV vừa tiết kiệm chi phí tính toán vừa duy trì khả năng tránh vật cản theo thời gian thực qua cảm biến camera RGB và LiDAR gắn trên xe.
+Điều hướng xe tự hành trên địa hình tự nhiên (rừng núi, công trường) rất khó khăn do vật cản thay đổi liên tục. [[Radar — Hệ thống điều hướng địa hình tự chủ ZETA-NAV sử dụng VLM và LiDAR|ZETA-NAV]] dùng VLM để nhận biết các loại mặt đất (cỏ, bùn, đá, sỏi) và gán mức độ an toàn. Nhờ cơ chế chỉ hỏi VLM khi gặp phân vùng chưa chắc chắn, [[Radar — Hệ thống điều hướng địa hình tự chủ ZETA-NAV sử dụng VLM và LiDAR|ZETA-NAV]] vừa tiết kiệm chi phí tính toán vừa duy trì khả năng tránh vật cản theo thời gian thực qua cảm biến camera RGB và LiDAR gắn trên xe.
 
 ---
 

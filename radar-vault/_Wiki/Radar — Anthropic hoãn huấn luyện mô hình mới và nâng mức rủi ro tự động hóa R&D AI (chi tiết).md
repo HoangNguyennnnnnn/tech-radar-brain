@@ -19,7 +19,7 @@ updated: 2026-12-15
 - **Hoãn huấn luyện mô hình mới**: Anthropic đã chính thức thông báo hoãn tiến trình tiền huấn luyện cho mô hình cờ đầu/tiên phong tiếp theo cho đến tháng 1/2027 để tập trung gia cố hệ thống bảo mật và cải thiện công tác an toàn.
 - **Thách thức bảo vệ trọng số**: Công ty thừa nhận hiện chưa có đơn vị phát triển AI tiên phong nào sở hữu giải pháp bảo vệ đủ mạnh để ngăn chặn các tác nhân đe dọa trình độ cao đánh cắp [[Radar — Anthropic hoãn huấn luyện mô hình mới và nâng mức rủi ro tự động hóa R&D AI|trọng số mô hình]] (weights).
 - **Khả năng tự nâng cấp mã nguồn**: Trong các thử nghiệm nội bộ, Anthropic lần đầu tiên xác nhận các mô hình AI đã có khả năng tự thiết lập, phát triển độc lập và hoàn thiện các nâng cấp mã nguồn đủ tiêu chuẩn đưa vào hệ thống sản xuất thực tế.
-- **Điều chỉnh mức độ rủi ro**:
+- **Điều chỉnh mức độ [[Radar — Quản trị và an toàn AI|rủi ro]]**:
   - Sau khi Mô hình 7 ([[Radar — Anthropic hoãn huấn luyện mô hình mới và nâng mức rủi ro tự động hóa R&D AI|Model 7]]) vượt qua các ngưỡng năng lực kiểm thử, Anthropic đã nâng mức đánh giá [[Radar — Quản trị và an toàn AI|rủi ro]] đối với khả năng tự động hóa quy trình [[Radar — Anthropic hoãn huấn luyện mô hình mới và nâng mức rủi ro tự động hóa R&D AI|R&D AI]] (nghiên cứu AI) từ "thấp" sang "không xác định" (uncertain).
   - Đồng thời, [[Radar — Quản trị và an toàn AI|rủi ro]] về sai lệch mục tiêu của Mô hình 7 cũng được nâng từ "rất thấp" lên "thấp".
 - **Biện pháp kiểm soát mới**: Để ứng phó, Anthropic áp dụng quy trình kiểm soát mới bao gồm:

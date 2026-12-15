@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-15
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.17480
+published: "Mon, 14 Dec 2026 00:00:00 -0500"
+---
+
+# On-Device Adaptation of Whisper to East African Accented English for an Offline Personal Assistant
+
+> Nguồn: https://arxiv.org/abs/2612.17480 · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+arXiv:2612.17480v1 Announce Type: new 
+Abstract: Speech recognisers trained mostly on Western English make many errors on East African accented English, and offline phone assistants cannot fix this with larger models. We adapt English-only Whisper tiny, base and small models in two steps, first to the accent and then to the individual user, and run the second step on the phone. On the East African subset of AfriSpeech-200 (eight accents, 83 unseen test speakers) we report dataset issues that change conclusions: recordings duplicated across splits, read-aloud punctuation that the references omit, and glued words. A LoRA adapter on whisper-small.en lowers word error rate from 0.279 to 0.169, better than a full fine-tune of whisper-medium, but raises LibriSpeech error from 0.036 to 0.055; halving the update before merging removes the forgetting and lowers accented error to 0.153. For the user, the assistant enrols the voice from five minutes of read sentences and trains a personal adapter on the device, with a backward pass written in whisper.cpp's tensor library whose gradients match PyTorch. On ten held-out speakers this lowers base.en error by 3.4 percent relative on top of the accent model, and from 0.329 to 0.202 on the stock model for all ten; twelve held-out sentences decide whether the personal model is used. In a first on-device enrolment, word errors on those sentences fell from 22 to 10 of 109. A wake-word detector for the assistant's name makes 0.53 false accepts per hour on held-out East African speech at 89 percent recall. The models run unchanged in whisper.cpp after quantisation; on a 2017 phone the adapted tiny.en is more accurate than stock base.en at half its latency.

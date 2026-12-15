@@ -1,0 +1,44 @@
+---
+type: rss-capture
+created: 2026-12-15
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arm.jonpalmisc.com/?date=20261214
+published: "Mon, 14 Dec 2026 18:28:49 +0000"
+---
+
+# Permission received from Arm to keep running this site
+
+> Nguồn: https://arm.jonpalmisc.com/?date=20261214 · 📅 Mon, 14 Dec 2026 18:28:49 +0000
+
+Update: This site is here to stay! :) 
+
+Thanks to the massive community response to the takedown notice, I was
+able to get in touch with the right people at Arm and get permission to
+keep running this site. Thank you all for your support! 
+
+Happy holidays! 
+
+— Jon 
+Jon's Arm® Instruction Set Architecture Reference 
+This site is a community resource providing documentation for the the
+Armv8-A and Armv9-A architectures; the original documentation from Arm can
+be found here . 
+The search field below (and at the top of every page) lets you quickly
+jump to any instruction or system register. Alternatively, you can browse
+the full listings manually: 
+All Instructions: Base | SIMD | SVE | SME 
+All Registers: AArch64 | AArch32 
+
+If you see this note instead of a search field, your browser either does
+not support WebAssembly or it has
+been disabled, e.g. in Apple's Lockdown Mode . 
+
+Copyright (c) 1995-2026 Arm Limited (or its subsidiaries or affiliates).
+Arm®, AMBA®, and CoreSight® are registered trademarks of Arm
+Limited (or its subsidiaries or affiliates) in the US and/or elsewhere.
+This site is a community resource and is not affiliated with nor endorsed
+by Arm Limited. 
+
+Version 2026.09

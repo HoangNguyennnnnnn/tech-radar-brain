@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-15
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.17911
+published: "Mon, 14 Dec 2026 00:00:00 -0500"
+---
+
+# Two-Stage Manifold Condensation and Re-Expansion: A Geometric Account of Emergence in Pre-Training
+
+> Nguồn: https://arxiv.org/abs/2612.17911 · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+arXiv:2612.17911v1 Announce Type: new 
+Abstract: Pre-training loss in large language models improves smoothly with parameter count and data according to empirical scaling laws. However, downstream capabilities such as in-context learning often exhibit sharp scale thresholds, fueling debate over whether emergence reflects genuine internal restructuring or merely metric nonlinearity. We track representation geometry across six pure non-deduped Pythia models spanning a 100-fold parameter range from 70M to 6.9B and replicate our analysis on an independent pre-training family, AI2 OLMo-1B trained to 3.05 trillion Dolma tokens. We show that pre-training unfolds through two universal geometric stages: a top-down early condensation wave in which all scales collapse into a shared low-dimensional floor, followed by a scale-gated late-layer re-expansion. Small models remain frozen at the condensation floor and never acquire 3-shot in-context learning, whereas larger models re-expand in tight linear correspondence with emergent in-context learning ($R^2 = 0.984$) and standard HellaSwag accuracy ($R^2 = 0.974$). Fixed-width depth controls, matched-loss comparisons, effective-rank cross-checks, and OLMo-1B replication on HellaSwag and ARC-Easy confirm that two-stage manifold geometry underlies emergent scaling.

@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-15
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.18312
+published: "Mon, 14 Dec 2026 00:00:00 -0500"
+---
+
+# Adaptive-TIR: Mitigating Tool Overuse in Tool-Integrated Reasoning through Latent Knowledge Probing
+
+> Nguồn: https://arxiv.org/abs/2612.18312 · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+arXiv:2612.18312v1 Announce Type: new 
+Abstract: Tool-integrated reasoning (TIR) augments language models with retrieval and computation, but models often use tools even when their parametric knowledge is sufficient, increasing cost and sometimes coinciding with correct-to-incorrect answer flips relative to Tool-Free execution. We study selective tool use as a routing problem under uncertainty. From query-level Tool-Free outcomes, we train a lightweight linear probe on the final input-token hidden state of a frozen backbone to estimate model-specific answerability. Although this pre-generation score is informative, its discrimination degrades near the knowledge boundary. We therefore introduce Adaptive-TIR, a three-band router that directly dispatches high- and low-score queries to Tool-Free and TIR execution, while reserving a bounded short draft ($\leq 80$ tokens) for uncertain cases. Within this band, Probe-Cascade combines the pre-generation score with draft entropy to resolve ambiguous decisions. Across two 8B backbones, eight QA and mathematical reasoning datasets, and retrieval and Python tools, Adaptive-TIR matches or exceeds TIR point-estimate accuracy in 13 of 16 settings while dispatching 19.5-95.4% fewer queries to the TIR policy. It reduces the observed harmful-call rate from 16.6% to 6.6% on average and lowers estimated latency by up to 31%. These results show that model-specific knowledge signals can support selective tool use by concentrating additional computation near the knowledge boundary.

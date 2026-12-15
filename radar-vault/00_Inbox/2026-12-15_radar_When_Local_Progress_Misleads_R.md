@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-15
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.17897
+published: "Mon, 14 Dec 2026 00:00:00 -0500"
+---
+
+# When Local Progress Misleads: Reachability Judgment and Premature Completion in Tool-Calling Language Models
+
+> Nguồn: https://arxiv.org/abs/2612.17897 · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+arXiv:2612.17897v1 Announce Type: new 
+Abstract: On real-world tasks, large language models (LLMs) often invoke external tools to perform operations within a broader workflow or to retrieve information beyond their parametric knowledge, extending their capabilities without frequent parameter updates. A central question in this setting is whether models can use interaction histories and context to make reachability judgments when a task cannot be completed with the available tools. To investigate this, we develop a controlled framework for evaluating early reachability judgments when required operations are missing or available actions do not fulfill the user's goal. We further estimate a completion direction in the residual stream from complete tool chains alone, and strengthen or suppress it where the model chooses its next action. Our experiments show that local progress in multi-step tool chains leads models to claim completion before the goal is reached, and a successful action with the wrong effect does the same. This direction is an intervenable link in feature space between local success and early completion commitment: local success partly activates it, strengthening it makes models claim completion even when a missing step is in plain view, and suppressing it reduces premature claims in multi-step chains while leaving genuine completion intact.

@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-15
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.18017
+published: "Mon, 14 Dec 2026 00:00:00 -0500"
+---
+
+# HeadFreeVLN: Bridging Actuation and Collision Gaps in Panoramic Vision-and-Language Navigation
+
+> Nguồn: https://arxiv.org/abs/2612.18017 · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+arXiv:2612.18017v1 Announce Type: new 
+Abstract: Panoramic vision-language models achieve strong simulation accuracy in vision-and-language navigation (VLN), yet unexpected mid-path obstacles make real-world deployment unreliable. Standard training data rarely covers detours around blocked routes, and rotating the chassis in place under actuation noise causes turning drift and wall collisions even on a planned detour. We present HeadFreeVLN, a panoramic VLN framework for reliable physical obstacle avoidance without architectural changes or retraining from scratch. We place procedural obstacles along reference routes, synthesize history-consistent detours on existing navigation meshes, and lightly post-train the policy. At deployment, a virtual heading (VH) interface cyclically shifts 360-degree panoramas to decouple policy heading from chassis yaw for zero-rotation linear motion. On held-out obstacles, post-training raises collision-free success (CFS) from 39.6% to 60.6%, while VH improves CFS by 11.0 points over body rotation under actuation noise and cuts wall-collision steps by 58% / 56% on noisy R2R-CE and RxR-CE. Real-world deployment on a four-wheel-steered robot raises CFS from 0% to 80% and cuts body rotation by 97.0%.

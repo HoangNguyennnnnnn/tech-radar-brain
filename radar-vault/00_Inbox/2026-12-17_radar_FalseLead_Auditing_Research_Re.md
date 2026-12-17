@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-17
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.23467
+published: "Wed, 16 Dec 2026 00:00:00 -0500"
+---
+
+# FalseLead: Auditing Research Records for Reliable AI Self-Improvement
+
+> Nguồn: https://arxiv.org/abs/2612.23467 · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+
+arXiv:2612.23467v1 Announce Type: new 
+Abstract: Imagine a recursive self-improvement (RSI) system that uses the records of its past experiments to decide what to try next. If those records contain incorrect or unsupported conclusions, the system may pursue unpromising ideas or abandon useful ones. Because these records can grow faster than people can check them, the system needs to be able to check its conclusions against the experimental evidence. We introduce FALSELEAD, a benchmark that evaluates this ability using experimental records from a real language model training project. Domain experts used AI agents to run and document experiments, then consulted these records to decide what to try next. Each of the 33 tasks presents the records as they stood at a particular point in the project. The agent must identify misleading claims and support each finding with evidence available at that time. Among the six systems in our main comparison, Claude Opus 5.5 in Claude Code scores highest, finding an average of 38.9% of the reference problems per run. It also misses nearly two thirds of the errors that the research team later corrected, even though the earlier records contain enough evidence to identify each one. Across the full benchmark, recall rises to 53.7% when we combine Opus's three runs per task, and to 84.6% when we combine all 18 runs from the six systems. Current models still miss many errors in a single audit, but the high combined recall suggests that their complementary findings could provide supervision for training more thorough auditors.

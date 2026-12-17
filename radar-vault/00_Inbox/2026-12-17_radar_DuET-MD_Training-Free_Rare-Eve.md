@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-17
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.23629
+published: "Wed, 16 Dec 2026 00:00:00 -0500"
+---
+
+# DuET-MD: Training-Free Rare-Event Steering for Frozen Molecular Dynamics Surrogates
+
+> Nguồn: https://arxiv.org/abs/2612.23629 · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+
+arXiv:2612.23629v1 Announce Type: new 
+Abstract: Protein dynamics is central to understanding biological function, while atomistic molecular dynamics simulation is too costly to observe rare transitions across high free-energy barriers. Recent MD surrogates accelerate trajectory generation by learning ps-to-ns finite-lag transitions, but faster propagation alone does not solve rare-event sampling: their default rollouts remain dominated by common transitions, making rare conformational transitions difficult to observe. We introduce DuET-MD, a training-free inference-time framework for steering frozen iterative MD surrogates. DuET-MD couples two particle processes along distinct inference axes: the internal decoder steps of next-frame generation and the physical-time steps of trajectory evolution. Within each next-frame generation, inner particles use guidance and intermediate resampling to discover promising transitions before frame completion. Across physical time, an outer particle process uses the selected frame together with an estimated local normalizer to properly weight and resample competing trajectory prefixes. This enables path conditioning without retraining the surrogate. Across protein-folding and cryptic-pocket-opening tasks, DuET-MD increases the recovery of rare-transition candidates over default surrogate rollouts under matched decoder-sampling budgets. We further evaluate geometric validity and mechanistic ordering not encoded in the steering objective. DuET-MD thus extends accelerated MD surrogates from fast rollout to training-free rare-transition sampling.

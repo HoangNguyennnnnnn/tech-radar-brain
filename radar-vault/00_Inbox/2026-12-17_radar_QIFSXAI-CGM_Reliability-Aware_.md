@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-17
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.23494
+published: "Wed, 16 Dec 2026 00:00:00 -0500"
+---
+
+# QIFSXAI-CGM: Reliability-Aware Quantum-Inspired Feature Selection for Glucose Estimation and Glycemic State Classification from Multimodal Wearable Signals
+
+> Nguồn: https://arxiv.org/abs/2612.23494 · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+
+arXiv:2612.23494v1 Announce Type: new 
+Abstract: Accurate glucose estimation from wearable physiological signals remains challenging, particularly in underrepresented glycemic ranges. Conventional feature-selection methods primarily optimize aggregate predictive performance, potentially overlooking substantial errors at glycemic extremes. This study introduces QIFSXAI-CGM, a reliability-aware quantum-inspired feature-selection framework integrating global and worst-range regression errors, feature redundancy, selector consensus, and modality-aware acquisition burden under an exact feature-budget constraint. Preliminary reliability-aware local-search (RA-LS) experiments on a recorded-group-held-out PhysioCGM-derived benchmark retain 10 of 27 candidate features and achieve a mean absolute error (MAE) of 20.05 mg/dL, compared with 23.31 mg/dL for QIFSXAI-REG and 21.12 mg/dL for mutual-information selection. Worst-range MAE decreases from 65.36 to 51.81 mg/dL relative to QIFSXAI-REG, while a paired recorded-group bootstrap yields an MAE difference of -3.27 mg/dL (95% interval: [-3.87,-2.65]). Direct five-state classification using the selected features achieves a macro-F1 score of 0.734 and a quadratic-weighted kappa of 0.777. Nevertheless, regression predictions remain concentrated within the target glucose range, limiting hypoglycemia recognition. These findings motivate reliability-aware feature selection while emphasizing the distinction between numerical accuracy and glycemic state recognition. Validation of the integrated optimizer, authenticated participant-independent evaluation, and prospective synchronized measurements remain necessary before clinical application.

@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-17
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.23452
+published: "Wed, 16 Dec 2026 00:00:00 -0500"
+---
+
+# Agreement in Disagreement: Probing Consensus Across Vision Foundation Model Paradigms and Tasks
+
+> Nguồn: https://arxiv.org/abs/2612.23452 · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+
+arXiv:2612.23452v1 Announce Type: new 
+Abstract: When five vision foundation models spanning four training objectives (masked reconstruction, language alignment, contrastive self-distillation, joint-embedding prediction) look at the same image, do they see the same thing? We study this question across eight benchmarks, six experimental conditions, and over 680 controlled probe-training runs (each averaged over four seeds), arriving at three findings that challenge common assumptions. First, inter-model agreement is not a continuous quantity: it is binary-gated by training paradigm. DINOv2-B and DINOv2-L share CKA$\,\approx\,$1.00 despite a $3.5\times$ parameter gap, while cross-paradigm pairs fall to 0.05. An exhaustive pairwise analysis (all 10 pairs, 4 datasets) confirms that same-paradigm pairs \emph{always} reduce ensemble accuracy, while cross-paradigm pairs almost always improve it (35/36 positive, $p = 1.1\!\times\!10^{-5}$), closing a 16\,pp gap on CIFAR-100. Second, inter-FM disagreement reliably indexes sample difficulty ($\rho$ up to $-0.48$), yet difficulty-based selection, including EL2N and forgetting scores, fails catastrophically at low label budgets (EL2N: 33.6% vs. random 73.7% on CIFAR-100 at 10% labels): label efficiency turns out to be a coverage problem, not a difficulty problem. Third, image-level FM agreement cannot detect spatial annotation errors (AUROC$\,\approx\,$0.50 across four segmentation datasets), and neither can Confident Learning, because global pooling discards the spatial resolution that boundary errors require. These findings yield concrete guidelines: select ensemble members by paradigm diversity, label samples by geometric coverage, and audit spatial annotations at the patch level.

@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-17
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.23745
+published: "Wed, 16 Dec 2026 00:00:00 -0500"
+---
+
+# TrustLoco: Robust Quadrupedal Parkour via Trust-Aware Vision-Proprioception Fusion
+
+> Nguồn: https://arxiv.org/abs/2612.23745 · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+
+arXiv:2612.23745v1 Announce Type: new 
+Abstract: Robust locomotion in challenging terrain requires proprioceptive feedback to track body motion and contact states during execution, together with visual perception, such as depth, to anticipate upcoming geometry before contact. However, sensor noise, physical occlusion, and illumination-induced artifacts in real-world deployment can locally corrupt depth observations, thereby degrading locomotion performance and even causing unrecoverable failure states. To address this challenge, we propose TrustLoco, a unified locomotion policy that uses trust-aware vision--proprioception fusion to remain robust under visual degradation. The Trust-Conditioned Fusion (TCF) module fuses proprioceptive observations with trusted visual observations within a unified actor policy, while the Visual Trust Estimator (VTE) module identifies and masks unreliable regions in the visual input. A student-centric training scheme progressively transfers the unified policy from privileged geometric guidance to its deployable student interface within a single reinforcement-learning process. We deploy the learned policy on a wheeled quadruped robot and test it in both laboratory and outdoor environments. Across visual degradation levels, TrustLoco enables robust locomotion for climbing (0.8 m, twice the standing height), leaping (0.9 m, twice the body length), and traversing heterogeneous real world terrain. Together, these results demonstrate the potential of TrustLoco as a practical solution for robust locomotion under visual degradation in challenging outdoor environments.

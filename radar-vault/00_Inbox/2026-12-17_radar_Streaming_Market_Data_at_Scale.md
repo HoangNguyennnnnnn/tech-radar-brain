@@ -1,0 +1,148 @@
+---
+type: rss-capture
+created: 2026-12-17
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/
+published: "2026-12-15T20:27:03Z"
+---
+
+# Streaming Market Data at Scale with NVIDIA Holoscan Finance
+
+> Nguồn: https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/ · 📅 2026-12-15T20:27:03Z
+
+Data Science 
+Streaming Market Data at Scale with NVIDIA Holoscan Finance 
+Dec 16, 2026 
+By Bruce Hashemian , Yuliana Zamora , Jake Goldberg , Julien Jomier and Ioana Boier 
+
+Discuss (0) 
+
+L 
+T 
+F 
+R 
+E 
+
+AI-Generated Summary 
+NVIDIA Holoscan Finance provides reusable Python operators and example applications for streaming market data and running risk analytics on the GPU using NVIDIA Holoscan SDK 5.0. 
+The equity analytics pipeline processes synthetic FIX SBE packets through GPU decoding, quote-bar construction, and rolling risk calculations for volatility, covariance, and correlation. 
+Validation checks compare GPU results against CPU references with tolerances of one ULP for bars and 1e-8 relative tolerance for risk metrics, ensuring numerical consistency. 
+Changing the sampling interval to 10 seconds and history to 10 minutes alters the annualized volatility calculation, which uses sqrt(252 × 23,400 / bar_seconds) for a 6.5-hour trading session. 
+The execution graph uses DROP_OLDEST with queue depth 1 between bar and risk lanes so analytics backlogs cannot apply backpressure to ingestion. 
+A paced benchmark tests 200,000 packets per second with requirements for lossless processing, real-time progress, and 99th-percentile replay lag of 5 milliseconds or less. 
+Next Steps 
+Run the Holoscan Finance examples to reproduce the GPU streaming pipeline on synthetic equity data. 
+Review the validation guide when modifying input sources, operators, or execution policies. 
+Follow the NVIDIA IGX Thor deployment guide for hardware deployments using GPUDirect RDMA with ConnectX NICs. 
+
+Powered by NVIDIA Nemotron. AI-generated content may summarize information incompletely. Verify important information. Learn more 
+
+Market data arrives continuously, but rolling analytics need a consistent history of observations. If a calculation falls behind, processing every queued window can keep a dashboard from showing the latest data. A missing packet or stale quote can leave the next return without a valid starting or ending midpoint. You need a way to keep ingestion moving, define which observations enter the calculation, and check the results as the pipeline changes. 
+NVIDIA Holoscan Finance provides reusable Python operators (the processing stages of a Holoscan graph) and example applications for streaming market data and running risk analytics on the GPU. Built on NVIDIA Holoscan SDK 5.0 , it connects receive, decode, quote-bar, and analytics stages in one streaming graph. NVIDIA DAQIRI provides a separate network receive path for supported hardware. You can extend the graph to other streaming sources and binary formats by implementing source and decoding operators that produce the payloads the downstream stages expect. 
+In this tutorial, you will run a GPU streaming pipeline that turns synthetic equity quotes into rolling volatility, covariance, and correlation estimates. You will change the sampling interval and history length, validate quote bars and risk calculations against CPU references, and inspect the execution graph before extending it. The replay workflow requires no exchange connection or dedicated network card. 
+Prerequisites 
+A Linux host (x86_64 or aarch64) with a supported NVIDIA GPU and a driver compatible with CUDA 13. 
+Docker with the NVIDIA Container Toolkit configured and permission to run containers. 
+Python 3.12 or later with pip and venv on the host, basic familiarity with Python, and a local clone of the Holoscan Finance repository . 
+About 8 GB of free disk space for generated data, plus the container image. 
+Follow the repository quick start to create the host virtual environment and install requirements-cli.txt , and stop before the holoscan run command. You’ll run it in step 1. The repository pins Holoscan SDK 5.0.0 and holoscan-cli 5.0.0. Run host commands from the repository root with that virtual environment active. The SDK executes inside the project container. On a multi-GPU host, the quick start also shows how to select a GPU. 
+1. Replay synthetic market data through the GPU pipeline 
+Start the equity analytics example: 
+holoscan run equity_analytics replay 
+The replay preset generates a synthetic trading day under data/synth/ , stages its packet capture in GPU memory, and replays it at 2,000 packets per second in a loop. The first run builds the container and downloads dependencies. When the log reports that the dashboard has started, open http://localhost:8080/ on the host running the application. For a remote host, use the SSH forwarding instructions in the quick start . 
+Figure 1 shows the processing stages. In replay mode, GpuSbeReplaySourceOp gathers and decodes FIX Simple Binary Encoding (SBE) packets on the GPU. QuoteBarsOp builds quote bars (one bid–ask midpoint per instrument and interval) and calculates returns between bars. RollingRiskOp computes rolling volatility, covariance, and correlation. The default compare mode also checks analyzed windows on the CPU. After warm-up, check that the dashboard resembles Figure 2, with at least one eligible instrument, and confirm that its validation panel reads “Results agree.” An empty analytics result can indicate that too few instruments currently meet the eligibility rules described in the next section. 
+Figure 1. The equity analytics pipeline, with source and decode operators you can adapt for other streams and formats and two extension points for custom analytics 
+Figure 2. The equity analytics dashboard during GPU replay, with summary tiles above the correlation heatmap of the 24 most volatile instruments 
+The dashboard starts calculating risk after 20 returns and expands the window to 60 returns. With five-second bars, the full window covers five minutes of market time. Market time is based on the timestamps in the data. Each pass over the synthetic day takes 200 seconds. Pause, seek, and speed controls require the external UDP sender. 
+2. Trace a quote into a return window 
+Before changing the calculation, inspect the quote and return rules in the methodology guide . QuoteBarsOp uses the last valid bid–ask midpoint strictly before each event-time boundary. By default, the quote must be no more than 30 seconds old, have positive prices and sizes, an ask at least as high as the bid, a spread no wider than 100 basis points of the midpoint, and no halt flag. An invalid quote update clears the instrument’s current mark (its last valid midpoint), so the estimator stops using that midpoint. 
+A return requires valid midpoints at both ends of the interval: 
+r[t] = log(mid[t] / mid[t-1]) 
+Trades are displayed separately and do not enter this estimator. A sequence gap invalidates marks and the previous endpoint, so a return cannot span the missing updates. A replay loop starts a new generation (a new pass over the data) and resets rolling history. 
+RollingRiskOp includes an instrument only when every return in the current window is finite, and its sample variance passes the eligibility checks. A missing return excludes the instrument from the calculation until that return leaves the window. Missing values are never interpreted as zero returns. The engine adds new bars and removes expired bars from its second-moment matrix and rebuilds the matrix as needed. Successive analyses can reuse this work even when the pipeline skips intermediate windows. 
+These rules explain why the number of eligible instruments can change while packets continue arriving. Check the counters and instrument eligibility when interpreting the analytics. An empty result gives you no estimate of volatility. 
+Stop the replay with Ctrl+C before the next step. 
+3. Validate the bars and risk calculations 
+Run the two validation checks from the host: 
+holoscan run equity_analytics smoke
+holoscan run market_data_bench smoke 
+The equity check runs without the dashboard and requires at least one analyzed window, a completed CPU comparison, and agreement on all completed comparisons. Its report is build/equity_analytics/equity_smoke.json . Check the termination, error diagnostics, risk counters, and comparison result. 
+The market-data check generates 50,000 data packets, compares GPU quote bars with both a CPU bar builder and an independent host decode, and requires lossless processing. In build/market_data_bench/bench_smoke.json , confirm that ok is true . The check object reports timestamp equality, matching missing-value patterns, return differences, and final-state agreement. A nonzero exit status indicates a run failure or an unmet validation gate. 
+The tolerances have distinct scopes. The bar check allows a difference of up to one unit in the last place (ULP), accounting for CUDA and NumPy logarithm rounding. The CPU and GPU must select the same eligible and displayed instruments. Volatilities, covariance probes, and heatmap values must agree within a relative tolerance of 1e-8. Mean correlation is not part of that risk comparison. The validation guide describes the checks and their limits. The CPU and GPU risk backends implement the same estimator. Agreement shows numerical consistency for the outputs under comparison. Evaluating the estimator for a financial use case requires separate validation. 
+In compare mode, the pipeline copies return windows from the GPU to the host for the CPU cross-check. Measure standalone GPU throughput separately because the correctness run waits for the CPU reference. 
+4. Change the sampling interval and validate the new window 
+Double the bar interval to 10 seconds and the history to 10 minutes. A full window still contains 60 returns. Use the synthetic capture generated by the equity check so that the experiment finishes without waiting for a full dashboard replay. 
+Open the project container from the host: 
+holoscan run-container 
+From the repository root inside the container, run the application script directly. Calling the script directly lets you configure options that the holoscan run presets set for you. 
+export PYTHONPATH="${PYTHONPATH:+$PYTHONPATH:}$PWD/python"
+python3 examples/equity_analytics/equity_analytics.py \
+--ingest replay \
+--pcap data/synth-smoke/day.pcap \
+--tape data/synth-smoke/tape \
+--replay-pps 0 \
+--bar-seconds 10 --window-seconds 600 --min-bars 20 \
+--analytics-backend compare \
+--port 0 --exit-when-drained --expect-windows 1 \
+--report build/tutorial-window.json 
+Use --replay-pps 0 for unpaced replay and --port 0 to disable the dashboard. The application stops after it finishes processing the capture and drains pending work. A successful run requires at least one analyzed window and passing comparison checks. 
+With 10-second bars, the minimum of 20 returns spans 200 seconds of market time, and a full window spans 600 seconds. The application also uses the new bar duration to annualize volatility. Keep that relationship intact when composing your own graph. RollingRiskOp annualizes volatility by multiplying the sample standard deviation by sqrt(252 × 23,400 / bar_seconds) , assuming 252 trading days per year and a 6.5-hour trading session. Adapt this convention when applying the pipeline to markets with different trading calendars or session lengths. 
+In build/tutorial-window.json , confirm that config.bar_seconds is 10, config.window_seconds is 600, and results.agreement is true . The report should show no errors or unmet_expectations . 
+Expect different estimates with five- and 10-second bars because the sampling interval and history differ. To check correctness, compare CPU and GPU estimates for the same 10-second-bar windows. 
+Type exit to leave the container before running the remaining host commands. 
+5. Inspect the graph before extending the analytics 
+Compile the example’s execution plan without replaying data: 
+holoscan run equity_analytics plan 
+The command prints a summary of the lanes, edges, and clocks and writes the full compiler plan to build/equity_analytics/equity_analytics.plan.json . The application defines an ingest lane for the source and bars, an analytics lane for risk and publication, and a cross-check lane in compare mode. A lane is a runtime thread with its own CPU placement. In the plan summary, look for the edge from bars.window to risk.window . It uses DROP_OLDEST with a queue depth of 1. 
+The following excerpt from equity_analytics.py shows the handoff to analytics. Match the first line to that edge in the plan output. 
+g.add_flow(bars.window, risk.window, **LATEST)
+g.add_flow(risk.risk, publish.items, **lossless(8))
+lanes.add("analytics", risk, publish) 
+LATEST uses DROP_OLDEST with a queue depth of 1, so a new return window replaces a waiting one. If several windows arrive while an analysis runs, the next analysis takes the newest waiting window. We chose this policy so that a backlog of analytics windows cannot apply backpressure to bar construction. The lanes still share compute resources, so verify sustained ingestion under representative load. The drop policy applies only to queued analytics windows. The downstream lossless edge preserves risk updates within the graph. Check network reception for packet loss separately. 
+When adding features or inference at the extension points in Figure 1, decide whether your consumer needs the newest window or every window. Keep expensive work off the ingest lane, preserve generation boundaries, and rerun the plan and correctness checks. A consumer that must process every window needs a different buffering and backpressure design. The architecture guide and operator catalog describe those choices. 
+6. Measure paced replay separately from correctness 
+After correctness passes, run the paced benchmark: 
+holoscan run market_data_bench paced 
+This preset requests 200,000 packets per second on a synthetic capture, enables GPU risk and a NIC buffer model, and requires lossless processing, real-time progress, and 99th-percentile replay lag of 5 milliseconds or less. Read build/market_data_bench/bench_paced.json and check ok , the loss counters, achieved_pps versus requested_pps , replay lag, and risk timing. Before replay starts, the first run generates about 6 GB of synthetic data under data/synth-day/ and stages the 2.8 GB capture in GPU memory. A passing run prints the report with ok set to true . 
+Use these thresholds to evaluate your run. Replay lag measures how long after its scheduled replay time the pipeline gathers each burst. Measuring sender-to-receiver latency requires network timing data. 
+Test the physical network interface and its handling of feed bursts on the target hardware. Use the GPU ingest guide to choose measurements appropriate to a hardware deployment, and record the device, driver, software revision, and settings with any published results. 
+7. Connect another streaming source or binary format 
+To use a different stream, adapt the source and decoder to its transport and binary format. Keep the downstream operators when their input contracts still match the decoded data. For another kind of streamed data, replace the feature and analytics stages as needed. 
+Implement the source and decode stages. The host path in this example uses separate receive and decode operators; the GPU path decodes packets in the source operator. Extend the corresponding path for your input. The architecture guide lists the steps for adding an operator . 
+Map decoded records to the downstream payloads. To reuse QuoteBarsOp , supply the expected equity observations, instrument identifiers, timestamps, and sequence and generation information. You can reuse RollingRiskOp as long as it receives return windows in the expected format. 
+Validate the new input path. Check the decoder against known records, verify ordering and loss handling, then rerun downstream correctness and load checks with representative input. The architecture guide describes the payloads exchanged between operators. 
+For a hardware deployment, follow the NVIDIA IGX Thor deployment guide . DAQIRI can receive into pinned host memory or use NVIDIA GPUDirect RDMA to place packet payloads in GPU memory. Figure 3 shows the latter processing path. Use the deployment launchers, the DAQIRI image, and a configured NVIDIA ConnectX NIC to run the NIC modes. The generic holoscan run presets cover the replay and validation workflows shown in this tutorial. 
+Figure 3. The GPUDirect path keeps packet payloads, decoding, quote bars, and analytics on the GPU. The host handles control and publishes results. CPU validation also copies return windows to the host (outside the path shown) 
+The supplied replay example uses the module’s FIX SBE schema , with one message per UDP datagram and a matching tape directory and symbol manifest. That format is specific to this example’s source and decoder. You can use other formats by adapting those stages. The synthetic equity quotes used here do not reconstruct an exchange order book or represent the National Best Bid and Offer. 
+Try the Holoscan Finance examples 
+The examples calculate risk metrics on synthetic data to demonstrate the pipeline. With 60 returns, the centered covariance matrix has rank at most 59. Annualized volatility expresses historical variability on a yearly basis. Assess whether the estimator and its assumptions fit your use case before using it for production risk decisions. 
+Run the examples in the Holoscan Finance repository and use the validation guide when changing the input, operators, or execution policy. 
+Acknowledgments 
+Adam Thompson 
+
+Discuss (0) 
+
+Tags 
+
+Data Science | Developer Tools & Techniques | Edge Computing | Financial Services | Holoscan | IGX | Intermediate Technical | Tutorial 
+
+About the Authors 
+
+About Bruce Hashemian 
+Bruce Hashemian leads the physical AI sensing ecosystem at NVIDIA. He launched the Human-AI Symbiosis Initiative, which explores how humans and AI systems can co-evolve to augment human cognition and creativity, and chairs the Human-AI Interaction working group for MONAI. Bruce holds a Ph.D. in machine learning with a focus on biotechnology. Before joining NVIDIA, he led AI initiatives at MIT and Mass General Brigham and served as vice president of AI at VideaHealth. His technical interests include human-centric intelligence, physical AI, and emerging technologies for healthcare and the life sciences. View all posts by Bruce Hashemian 
+
+About Yuliana Zamora 
+Yuliana Zamora is a senior developer relations manager driving the adoption of NVIDIA AI and accelerated computing across the capital markets ecosystem. She brings extensive experience from the high-performance computing world, where she championed implementation strategies for critical workloads. She holds a Ph.D. and M.S. in computer science from the University of Chicago and a B.S. from Cornell University. View all posts by Yuliana Zamora 
+
+About Jake Goldberg 
+Jake Goldberg is a senior developer relations manager at NVIDIA, where he works with the financial services community to apply accelerated computing and artificial intelligence to capital markets. He collaborates with developers, researchers, and financial institutions on challenges ranging from analyzing market data to optimizing portfolios and evaluating risk. His work includes helping teams adopt GPU computing and understand how it affects the performance of their models and applications. Jake also brings feedback from the financial developer community to engineering teams at NVIDIA, helping shape tools and software that support the way practitioners build, test, and deploy applications in quantitative finance. View all posts by Jake Goldberg 
+
+About Julien Jomier 
+Julien Jomier is a senior software engineering manager at NVIDIA, where he leads developer experience for Holoscan. Before joining NVIDIA, he served as director of commercial solutions at Kitware in the U.S. and as CEO of Kitware France, leading the development of open-source solutions for high-performance computing, computer vision, and medical imaging. Julien brings more than 20 years of experience in the medical field and previously served as a research lecturer in radiology. View all posts by Julien Jomier 
+
+About Ioana Boier 
+Ioana Boier is the global head of Capital Markets Strategy at NVIDIA. Her background is in Quantitative Finance and Computer Science research. Prior to joining NVIDIA, she was the head of Quantitative Portfolio Solutions at Alphadyne Asset Management, and led research teams at Citadel LLC, BNP Paribas, and IBM T.J. Watson Research. She has a PhD in Computer Science from Purdue University and is the author of multiple peer-reviewed publications, patents, and the winner of several awards for applied research delivered into products. View all posts by Ioana Boier 
+
+Comments

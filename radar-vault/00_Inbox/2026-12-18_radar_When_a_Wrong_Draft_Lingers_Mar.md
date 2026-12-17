@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-18
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.26098
+published: "Thu, 17 Dec 2026 00:00:00 -0500"
+---
+
+# When a Wrong Draft Lingers: Markov-Consistent Policy Optimization for Math Reasoning
+
+> Nguồn: https://arxiv.org/abs/2612.26098 · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+
+arXiv:2612.26098v1 Announce Type: new 
+Abstract: A model receives a math problem, a discarded attempt, and a working state from which it can finish the solution. How much does the discarded attempt still matter? We compare an incorrect attempt on the same problem with an equally long attempt on another problem. On 63 MATH development questions, a GRPO-trained Qwen3-4B solver loses 20.63 accuracy points when the unrelated attempt is replaced by the same-problem error. We introduce Markov-Consistent Policy Optimization (MPO). It replays a successful continuation twice and trains the policy exposed to the error to match its predictions with the draft removed. At equal generation budgets, MPO reduces this difference to 8.33 points, primarily by improving accuracy with same-problem errors. On a second development panel the direction agrees, with an interval that includes zero. On public Minerva problems, accuracy improves with and without the draft, yet the gap grows. These results distinguish progress in solving problems from progress in ignoring obsolete evidence.

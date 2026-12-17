@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-18
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.25711
+published: "Thu, 17 Dec 2026 00:00:00 -0500"
+---
+
+# K-Morph = K-POS + K-Surf: Korean morphological analysis and generation
+
+> Nguồn: https://arxiv.org/abs/2612.25711 · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+
+arXiv:2612.25711v1 Announce Type: new 
+Abstract: We present K-Morph, the morphological component of the K-NLP Python library, combining K-POS for morphological analysis and morpheme-level POS tagging with K-Surf for surface generation under the Sejong, KAIST, and Penn Korean annotation schemes. To our knowledge, K-NLP is the first Python library to integrate analysis and generation for all three native representations through a common interface. These schemes differ in morpheme boundaries, grammatical categories, and canonical forms; preserving these distinctions is essential for processing text according to the selected corpus conventions. K-POS constructs analyses through inverse realization rules and a Hangul-letter chart, verifies them by forward generation, and ranks them using contextual features and a fine-tuned Kanana model. K-Surf generates written sentences from tagged or untagged morpheme sequences, using argument evidence and corpus-derived preferences to select lexical realization classes. Exact full-analysis accuracy reaches 94.01\%, 84.67\%, and 89.83\% on Sejong, KAIST, and Penn, respectively. Gold-input generation reaches 99.75\%, 99.74\%, and 98.59\% when supported spelling variants are accepted. The demonstration shows how annotation choices affect morphological analysis and how the resulting representations support text generation and grammatical editing.

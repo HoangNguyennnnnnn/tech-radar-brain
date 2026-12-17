@@ -1,0 +1,18 @@
+---
+type: rss-capture
+created: 2026-12-18
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.25861
+published: "Thu, 17 Dec 2026 00:00:00 -0500"
+---
+
+# Autonomy Levels of AI in Business Operations
+
+> Nguồn: https://arxiv.org/abs/2612.25861 · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+
+arXiv:2612.25861v1 Announce Type: new 
+Abstract: Problem definition: A differentiating feature of AI, compared with other information technologies, is that it forces clarity in decision rights: which operational decisions are retained by humans and which are delegated to an AI system. A retained decision is executed only after human approval; a delegated decision is executed and later checked by human verifiers. As more decisions are delegated to AI, this verification can become the scarce resource.
+Methodology/results: We model a firm that decides what share of decisions to delegate to AI in each of two linked tasks: task 1 proposes actions (e.g., plans and diagnoses), and task 2 commits resources to them (e.g., orders and treatments). We show that when the same verifiers handle both tasks, more valuable proposals lead the firm to delegate more of task 1. Checking the delegated decisions raises the verification load, so the firm requires approval for more commitments in task 2. When the firm learns by delegating task 1, this learning effect leads it to delegate more of that task, requiring approval for more commitments. More readily verifiable proposals can produce a verification rebound, in which the firm's verification load increases.
+Managerial implications: Better AI in one task can call for less autonomy in a linked task. When tasks share verifiers, managers left siloed can grant AI more autonomy than the firm would. A firm should therefore set autonomy for the whole workflow or charge each manager for verifier capacity at its marginal cost. Delegation decisions should weigh how readily AI's output can be verified along with how valuable it is. We also propose six Operations Autonomy Levels, from AI that only reports (level 0) to AI that controls a whole domain (level 5); better AI in task 1 can move a workflow to a lower autonomy level.

@@ -26,7 +26,7 @@ updated: '2026-12-10'
 - Trình làng Basalt, công cụ suy luận cục bộ (local inference engine) dành cho các mô hình ngôn ngữ lớn, được tối ưu riêng cho kiến trúc chip [[Radar — Tối ưu hoá hiệu năng phần cứng AI Blackwell|NVIDIA Blackwell]] (sm_120, GB10).
 - Hỗ trợ hàng loạt mô hình tiên tiến như Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Gemma 4, GLM-5.3-Flash và ERNIE-5.5-Flash.
 - Cho phép chạy các mô hình chuyên gia (Mixture-of-Experts - MoE) bằng cách đẩy phần chuyên gia không chứa vừa VRAM sang RAM của hệ thống.
-- Tương thích chuẩn API của OpenAI và Anthropic, hỗ trợ hệ điều hành Linux (x86_64, Arm64) và [[Radar — Hệ điều hành & Tương tác người dùng|Windows]].
+- Tương thích chuẩn API của OpenAI và Anthropic, hỗ trợ hệ điều hành [[Radar — Phát hành máy chủ đồ họa X.Org Server 26.1.0|Linux]] (x86_64, Arm64) và [[Radar — Hệ điều hành & Tương tác người dùng|Windows]].
 
 ## Chi tiết
 

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Human-Robot Interaction
 - Real2Sim2Real
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-10'
+updated: '2026-12-17'
 ---
 
 # Rô-bốt xã hội và tương tác vật lý
@@ -45,6 +45,7 @@ updated: '2026-12-10'
 - [[2026-12-10_radar_Beyond_Physiological_Feedback_|Beyond Physiological Feedback: A Closed-Loop Heart-Rate-Adaptive Humanoid Robot Pacer for Exercise Regulation]] · [link](https://arxiv.org/abs/2612.14487) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tương tác người - máy và mô hình hóa nhận thức nhóm trong thực tế mở rộng]]
 - [[Radar — Mô phỏng và chuyển giao Sim-to-Real cho robot di chuyển (chi tiết)]]
 - [[Radar — Nghiên cứu âm thanh giao tiếp không lời cho robot công nghiệp (chi tiết)]]
 - [[Radar — Mô phỏng và chuyển giao Sim-to-Real cho robot di chuyển]]

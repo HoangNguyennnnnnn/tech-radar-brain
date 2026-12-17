@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-12-17'
 status: draft
 source_count: 4
 ---
@@ -21,3 +25,6 @@ Tình hình an ninh mạng tại Mỹ đang diễn biến phức tạp do sự x
 - [[2026-12-15_radar_Former_CISA_director_says_AI_s|Former CISA director says AI security risks may create closing window of peril]] · [link](https://digestai.news/story/former-cisa-director-says-ai-security-risks-may-create-closing-window?utm_source=rss) · 📅 Sat, 12 Dec 2026 13:00:00 GMT
 - [[2026-12-15_radar_Trump_signs_memo_directing_fed|Trump signs memo directing federal agencies to use AI for cybersecurity]] · [link](https://digestai.news/story/trump-signs-memo-directing-federal-agencies-to-use-ai-for-cybersecurit?utm_source=rss) · 📅 Sat, 12 Dec 2026 00:00:14 GMT
 - [[2026-12-15_radar_Maryland_declares_state_of_eme|Maryland declares state of emergency over AI-driven cyber-attacks]] · [link](https://digestai.news/story/maryland-declares-state-of-emergency-over-ai-driven-cyber-attacks?utm_source=rss) · 📅 Fri, 11 Dec 2026 21:17:05 GMT
+
+## Liên quan
+- [[Radar — Cuộc tấn công mạng bằng công cụ AI nhắm vào hãng bảo hiểm Allstate]]

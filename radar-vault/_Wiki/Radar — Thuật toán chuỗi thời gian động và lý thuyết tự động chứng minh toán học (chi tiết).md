@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-04
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-17'
 status: draft
 source_count: 3
 ---
@@ -21,3 +25,6 @@ Nhóm các nghiên cứu chuyên sâu về lý thuyết thuật toán và toán 
 - [[2026-12-04_radar_Adaptive_Quantization_in_Gener|Adaptive Quantization in Generative Flow Networks for Probabilistic Sequential Prediction]] · [link](https://arxiv.org/abs/2612.03658) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_Ad_hoc_proof_automation_via_Mo|Ad hoc proof automation via Monte Carlo tree search]] · [link](https://arxiv.org/abs/2612.03569) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_A_Counterexample_to_Conditiona|A Counterexample to Conditional Utility Dominance under Marginal Policy Consistency]] · [link](https://arxiv.org/abs/2612.03174) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Nghiên cứu lý thuyết chuỗi thời gian không gian định hình vùng chuyển động]]

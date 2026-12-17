@@ -13,7 +13,7 @@ aliases:
 - Pro-1
 - Generative Bionics
 - DroneIQ
-updated: '2026-12-07'
+updated: '2026-12-17'
 status: draft
 source_count: 3
 ---
@@ -39,6 +39,7 @@ source_count: 3
 - [[2026-12-06_radar_Proception_takes_hands-first_a|Proception takes hands-first approach with Pro-1 robot]] · [link](https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/) · 📅 Tue, 01 Dec 2026 17:08:29 +0000
 
 ## Liên quan
+- [[Radar — Thương mại hóa và đầu tư robot trong kho vận logistics]]
 - [[Radar — Robot mô phỏng sinh học và tự động hóa dân dụng]]
 - [[Radar — Robot thông minh và Công nghệ xe tự hành (chi tiết)]]
 - [[Radar — Robot nhân hình và làn sóng đổ vốn từ thị trường tài chính]]

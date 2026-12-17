@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - SAGE-Map
 - ST2Nav
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-15'
+updated: '2026-12-17'
 ---
 
 # Điều hướng và lập bản đồ cho robot dựa trên thị giác - ngôn ngữ
@@ -41,5 +41,6 @@ updated: '2026-12-15'
 - [[2026-12-15_radar_TERN_Training-Free_Interaction|TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation]] · [link](https://arxiv.org/abs/2612.18284) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tối ưu hóa và Độ tin cậy cho Robot dựa trên Vision-Language-Action (VLA)]]
 - [[Radar — Hệ thống điều hướng địa hình tự chủ ZETA-NAV sử dụng VLM và LiDAR]]
 - [[Radar — Agent robot di động và định hướng trong môi trường không gian]]

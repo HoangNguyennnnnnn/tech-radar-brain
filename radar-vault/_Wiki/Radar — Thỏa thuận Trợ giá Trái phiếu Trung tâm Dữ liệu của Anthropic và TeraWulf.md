@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Anthropic
 - TeraWulf
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: 2026-12-15
+updated: '2026-12-17'
 ---
 
 # Thỏa thuận Trợ giá Trái phiếu Trung tâm Dữ liệu của Anthropic và TeraWulf
@@ -33,3 +33,6 @@ updated: 2026-12-15
 
 ## Nguồn (1)
 - [[2026-12-15_radar_Anthropic_to_cover_TeraWulf_bo|Anthropic to cover TeraWulf bond costs above an 8.6% yield]] · [link](https://www.aiaffairs.com/markets/anthropic-terawulf-5-billion-bonds-interest-costs/) · 📅 Mon, 14 Dec 2026 23:40:56 +0000
+
+## Liên quan
+- [[Radar — Hợp đồng thuê trung tâm dữ liệu 15 năm của Anthropic tại Úc]]

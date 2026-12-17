@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-10-17
-status: draft
 source_count: 2
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-10-17
 ---
 
 # Mô Phỏng Phần Cứng & Dựng Hình 3D Chuỗi Thời Gian — Chi tiết

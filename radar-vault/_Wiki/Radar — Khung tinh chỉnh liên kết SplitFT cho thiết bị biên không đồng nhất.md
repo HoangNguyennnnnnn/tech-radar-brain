@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["SplitFT", "Split Federated Fine-Tuning", "Pipeline Parallelism", "Device-Server System", "Edge Devices"]
-updated: 2026-12-15
-status: draft
+aliases:
+- SplitFT
+- Split Federated Fine-Tuning
+- Pipeline Parallelism
+- Device-Server System
+- Edge Devices
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-15
 ---
 
 # Khung tinh chỉnh liên kết SplitFT cho thiết bị biên không đồng nhất
@@ -15,7 +24,7 @@ source_count: 1
 
 - SplitFT là khung tinh chỉnh liên kết tách biệt (split federated fine-tuning) cho phép song song hóa đường ống (pipeline parallelism) bằng cách loại bỏ phép lan truyền ngược (backward pass) trên thiết bị biên.
 - Giải quyết sự không đồng nhất về hệ thống và dữ liệu bằng cách tự động điều chỉnh lớp tách (split layer) và sử dụng cơ chế vá đặc trưng (feature patching).
-- Đánh giá thực nghiệm trên hệ thống thực gồm 80 thiết bị NVIDIA Jetson.
+- Đánh giá thực nghiệm trên hệ thống thực gồm 80 thiết bị NVIDIA [[Radar — Giải pháp AI biên trên nền tảng phần cứng NVIDIA Jetson|Jetson]].
 - Tăng tốc độ tinh chỉnh từ 1.65x đến 2.98x và cải thiện độ chính xác mô hình từ 1.9% đến 3.7% so với các phương pháp cơ sở.
 
 ## Chi tiết

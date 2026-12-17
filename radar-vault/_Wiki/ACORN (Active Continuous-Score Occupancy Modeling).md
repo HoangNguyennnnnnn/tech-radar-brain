@@ -58,12 +58,12 @@ Câu hỏi của paper: **với ngân sách duyệt có hạn, nên đưa chuyê
 
 - **Chuẩn so sánh ("oracle")**: mô hình chiếm cứ fit trên **toàn bộ nhãn thật**.
 - **4 thước đo đồng thuận với oracle**: độ khớp xác suất chiếm cứ từng điểm; tương quan thứ hạng điểm (Spearman — quan trọng cho chọn khu ưu tiên bảo tồn); tỷ lệ hệ số chiếm cứ có cùng kết luận (+/−/không rõ); tỷ lệ hệ số phát hiện cùng kết luận.
-- **Baseline chính sách**: Random, Max-score (chọn điểm ML cao nhất — cách ngành sinh thái hay dùng), PPU (độ [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]] dự đoán), BALD.
+- **Baseline chính sách**: Random, Max-[[Radar — Các giải pháp bảo vệ LLM trước nguy cơ chắt lọc dữ liệu và đầu độc dữ liệu|score]] (chọn điểm ML cao nhất — cách ngành sinh thái hay dùng), PPU (độ [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]] dự đoán), BALD.
 
 ## Kết quả
 
 - **Dùng điểm ML ngay cả khi chưa duyệt gì**: độ đồng thuận trung bình tăng 0,434 → 0,693 (âm thanh) và 0,232 → 0,623 (camera trap) so với mô hình chỉ dùng nhãn đã duyệt.
-- **[[Target EIG (Expected Information Gain hướng mục tiêu)|Target EIG]] hội tụ nhanh nhất ở ngân sách thấp và vừa.** BALD yếu hơn vì ưu tiên nhãn "khó đoán" nhưng không giúp kết luận sinh thái; Max-score là baseline mạnh nhưng chọn trùng lặp nên chỉ đuổi kịp ở ngân sách lớn.
+- **[[Target EIG (Expected Information Gain hướng mục tiêu)|Target EIG]] hội tụ nhanh nhất ở ngân sách thấp và vừa.** [[Target EIG (Expected Information Gain hướng mục tiêu)|BALD]] yếu hơn vì ưu tiên nhãn "khó đoán" nhưng không giúp kết luận sinh thái; Max-score là baseline mạnh nhưng chọn trùng lặp nên chỉ đuổi kịp ở ngân sách lớn.
 - **Số lượt duyệt để đạt cả 4 ngưỡng**: ACORN ~75 lượt/loài (âm thanh) và ~50 (camera trap), so với 175 và 125 của max-score → tiết kiệm 100 lượt (~16,7 giờ) và 75 lượt (~5,3 giờ) mỗi loài.
 - **Chất lượng bộ phân loại**: bộ phân loại tốt hơn chỉ giúp vừa phải ở thời điểm chưa duyệt; sau khi duyệt theo Target EIG, độ đồng thuận cao **bất kể** bộ phân loại tốt hay kém.
 - **Chi phí tính toán**: mỗi vòng ~15–19 giây (fit MCMC chiếm phần lớn); ~2 giờ/loài trên CPU 16 nhân, 32 GB RAM, **không cần GPU**.

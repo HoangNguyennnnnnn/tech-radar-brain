@@ -25,7 +25,7 @@ updated: '2026-09-06'
 - Các dự án liên quan đến việc sử dụng AI để tối ưu hóa hiển thị nội dung, tạo nội dung và cải thiện trải nghiệm người dùng trên các nền tảng.
 - **X For You Feed (22)**: Thuật toán cung cấp feed "For You" trên X (Twitter).
 - **prompts.chat (30)**: Thư viện prompt mã nguồn mở lớn nhất thế giới cho AI chat models.
-- **GEO-SEO (38)**: Tối ưu hóa SEO cho AI search engines, tập trung vào yếu tố địa lý.
+- **GEO-SEO (38)**: Tối ưu hóa [[Radar — Cập nhật Thuật toán Tìm kiếm Google và Tỉ lệ Nhấp chuột của AI Overview|SEO]] cho AI search engines, tập trung vào yếu tố địa lý.
 - **Humanizer (54)**: Kỹ năng agent loại bỏ dấu hiệu văn bản do AI tạo ra.
 - **SIE (56)**: Máy chủ inference cho các mô hình AI, hỗ trợ các tác vụ như retrieval và content safety.
 

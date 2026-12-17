@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Lovable
 - Programmatic Inference
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-15'
+updated: '2026-12-17'
 ---
 
 # Công nghệ tạo mã nguồn và thực thi lập trình tự chứng thực của LLM
@@ -33,4 +33,5 @@ updated: '2026-12-15'
 - [[2026-12-15_radar_Programmatic_Inference_Compili|Programmatic Inference: Compiling Requests into Self-Verifying Programs]] · [link](https://huggingface.co/blog/ibm-research/programmatic-inference) · 📅 Mon, 14 Dec 2026 21:49:44 GMT
 
 ## Liên quan
+- [[Radar — Hệ thống Benchmark Đánh giá AI Agent Chuyên biệt]]
 - [[Radar — Hiệu chỉnh độ tin cậy mô hình suy luận bằng LD-SFT]]

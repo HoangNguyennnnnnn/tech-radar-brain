@@ -12,7 +12,7 @@ aliases:
 - WebGL2
 - WebGPU
 - Streaming Data
-updated: '2026-11-30'
+updated: '2026-12-17'
 status: draft
 source_count: 3
 ---
@@ -37,6 +37,7 @@ source_count: 3
 - [[2026-11-03_radar_motiondivisionmotion|motiondivision/motion]] · [link](https://github.com/motiondivision/motion)
 
 ## Liên quan
+- [[Radar — Các công cụ lập trình đồ họa và hoạt hình nguồn mở]]
 - [[Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở]]
 - [[Radar — Công cụ Phát triển Phần mềm, Hạ tầng Hệ thống & Trực quan hóa Dữ liệu (chi tiết)]]
 - [[Radar — Nền tảng xử lý đồ họa, trực quan hóa dữ liệu và công cụ ảnh-video mở (chi tiết)]]

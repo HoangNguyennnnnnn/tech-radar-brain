@@ -1,10 +1,18 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["PriceAI", "Prompt Optimizer", "AI Subscription", "API Radar"]
-updated: 2026-10-17
-status: draft
+aliases:
+- PriceAI
+- Prompt Optimizer
+- AI Subscription
+- API Radar
 source_count: 2
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-10-17
 ---
 
 # Tối Ưu Prompt & So Sánh Chi Phí / Dịch Vụ AI

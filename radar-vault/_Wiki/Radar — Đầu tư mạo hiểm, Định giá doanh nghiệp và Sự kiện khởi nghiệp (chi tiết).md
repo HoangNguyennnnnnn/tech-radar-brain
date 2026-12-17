@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-07-17
+updated: '2026-12-17'
 ---
 
 # Đầu tư mạo hiểm, Định giá doanh nghiệp và Sự kiện khởi nghiệp — Chi tiết
@@ -28,3 +28,6 @@ updated: 2026-07-17
 - [[2026-07-17_radar_Nuclear_startup_Valar_Atomics_|Nuclear startup Valar Atomics in talks to raise new funding at $6B valuation]] · [link](https://techcrunch.com/2026/07/17/nuclear-startup-valar-atomics-in-talks-to-raise-new-funding-at-6b-valuation/) · 📅 Fri, 17 Jul 2026 19:22:00 +0000
 - [[2026-07-17_radar_No_product_No_problem_This_Dis|No product? No problem. This Disrupt 2026 session shows how to get pre-seed funding with conviction, storytelling]] · [link](https://techcrunch.com/2026/07/17/no-product-no-problem-this-disrupt-2026-session-shows-how-to-get-pre-seed-funding-with-conviction-storytelling/) · 📅 Fri, 17 Jul 2026 14:30:00 +0000
 - [[2026-07-17_radar_Why_the_first_GPU_financiers_a|Why the first GPU financiers are turning to inference chips in a $400 million deal]] · [link](https://techcrunch.com/2026/07/17/why-the-first-gpu-financiers-are-turning-to-inference-chips-in-a-400-million-deal/) · 📅 Fri, 17 Jul 2026 12:00:00 +0000
+
+## Liên quan
+- [[Radar — Hoạt động gọi vốn và định giá các công ty hạ tầng AI]]

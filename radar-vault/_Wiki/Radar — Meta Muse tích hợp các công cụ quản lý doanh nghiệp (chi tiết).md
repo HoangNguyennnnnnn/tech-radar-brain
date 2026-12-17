@@ -16,7 +16,7 @@ updated: 2026-12-12
 
 ## Tổng hợp đầy đủ
 
-Meta mở rộng năng lực của trợ lý [[Radar — Meta Muse tích hợp các công cụ quản lý doanh nghiệp|Muse]] bằng việc tích hợp sẵn với các phần mềm doanh nghiệp phổ biến gồm Adobe, [[Radar — Meta Muse tích hợp các công cụ quản lý doanh nghiệp|HubSpot]], [[Radar — Meta Muse tích hợp các công cụ quản lý doanh nghiệp|Xero]] và [[Radar — Meta Muse tích hợp các công cụ quản lý doanh nghiệp|Zendesk]]. Sự nâng cấp này giúp Muse trích xuất dữ liệu từ nhiều nguồn để thực thi trọn vẹn quy trình công việc, ví dụ như tự động phát hiện cơ hội bán hàng mới hoặc cập nhật chiến dịch marketing. 
+Meta mở rộng năng lực của trợ lý [[Radar — Meta Muse tích hợp các công cụ quản lý doanh nghiệp|Muse]] bằng việc tích hợp sẵn với các phần mềm doanh nghiệp phổ biến gồm Adobe, [[Radar — Meta Muse tích hợp các công cụ quản lý doanh nghiệp|HubSpot]], [[Radar — Meta Muse tích hợp các công cụ quản lý doanh nghiệp|Xero]] và [[Radar — Meta Muse tích hợp các công cụ quản lý doanh nghiệp|Zendesk]]. Sự nâng cấp này giúp [[Radar — Meta Muse tích hợp các công cụ quản lý doanh nghiệp|Muse]] trích xuất dữ liệu từ nhiều nguồn để thực thi trọn vẹn quy trình công việc, ví dụ như tự động phát hiện cơ hội bán hàng mới hoặc cập nhật chiến dịch marketing. 
 
 Meta nhấn mạnh yếu tố kiểm soát thuộc về người dùng: người dùng tự chọn tài khoản kết nối và Muse bắt buộc phải có sự xác nhận trực tiếp trước khi thực hiện các hành động có phát sinh chi phí hoặc gửi thông tin ra ngoài. Cùng với việc ra mắt tích hợp, Meta sẽ thử nghiệm Muse trong gói dịch vụ Meta One với giá khởi điểm từ $14.99/tháng.
 

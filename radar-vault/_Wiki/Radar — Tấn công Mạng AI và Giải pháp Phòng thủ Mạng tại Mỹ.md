@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - AI Cyberattacks
 - CISA
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-16'
+updated: '2026-12-17'
 ---
 
 # Tấn công Mạng AI và Giải pháp Phòng thủ Mạng tại Mỹ
@@ -44,6 +44,7 @@ updated: '2026-12-16'
 - [[2026-12-15_radar_Maryland_declares_state_of_eme|Maryland declares state of emergency over AI-driven cyber-attacks]] · [link](https://digestai.news/story/maryland-declares-state-of-emergency-over-ai-driven-cyber-attacks?utm_source=rss) · 📅 Fri, 11 Dec 2026 21:17:05 GMT
 
 ## Liên quan
+- [[Radar — Cuộc tấn công mạng bằng công cụ AI nhắm vào hãng bảo hiểm Allstate]]
 - [[Radar — Rủi ro an ninh và sự cố AI]]
 - [[Radar — Đề xuất Phân loại Bảo mật Nghiên cứu AI Tiên tiến]]
 - [[Radar — Chuỗi Tấn công Mạng do AI Hỗ trợ vào Hạ tầng Công và Doanh nghiệp (chi tiết)]]

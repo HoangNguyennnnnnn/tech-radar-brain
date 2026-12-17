@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-12-13
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+updated: '2026-12-17'
 status: draft
 source_count: 11
 ---
@@ -26,3 +30,7 @@ Ngành marketing đang trải qua sự thay đổi lớn do AI. Dù các công c
 - [[2026-12-12_radar_Guide_lists_11_common_robotstx|Guide lists 11 common robots.txt errors affecting AI crawler access]] · [link](https://digestai.news/story/guide-lists-11-common-robots-txt-errors-affecting-ai-crawler-access?utm_source=rss) · 📅 Thu, 10 Dec 2026 20:00:09 GMT
 - [[2026-12-13_radar_Google_adds_Where_to_learn_mor|Google adds 'Where to learn more' cards to AI Mode]] · [link](https://digestai.news/story/google-adds-where-to-learn-more-cards-to-ai-mode?utm_source=rss) · 📅 Fri, 11 Dec 2026 12:41:00 GMT
 - [[2026-12-13_radar_Perplexity_adds_Chromium_brows|Perplexity adds Chromium browser control to its Agent API]] · [link](https://digestai.news/story/perplexity-adds-chromium-browser-control-to-its-agent-api?utm_source=rss) · 📅 Thu, 10 Dec 2026 19:10:02 GMT
+
+## Liên quan
+- [[Radar — Khoảng cách năng lực đánh giá của nhân sự marketing khi dùng AI]]
+- [[Radar — Xu hướng tối ưu hóa quy trình làm Marketing trong kỷ nguyên AI]]

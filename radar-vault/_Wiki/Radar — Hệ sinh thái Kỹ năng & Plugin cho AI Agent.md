@@ -26,7 +26,7 @@ updated: '2026-09-14'
 
 - Vercel phát hành `skills` CLI (`npx skills`) hỗ trợ cài đặt và sử dụng kỹ năng cho hơn 75 tác nhân AI bao gồm Claude Code, Codex, Cursor.
 - Dự án `anbeime/skill` xây dựng cửa hàng kỹ năng [[AI Agent]] toàn diện, tự động cập nhật từ GitHub và sao lưu 100% các gói kỹ năng gốc.
-- `NotFair Plugin` cung cấp các kỹ năng tiếp thị, SEO và GEO (Generative Engine Optimization) thực tế cho các tác nhân AI.
+- `NotFair Plugin` cung cấp các kỹ năng tiếp thị, [[Radar — Cập nhật Thuật toán Tìm kiếm Google và Tỉ lệ Nhấp chuột của AI Overview|SEO]] và GEO (Generative Engine Optimization) thực tế cho các tác nhân AI.
 - Tencent giới thiệu `teamai-cli` giúp các đội ngũ quản lý tập trung kỹ năng, quy tắc, MCP và kiến thức dùng chung cho AI Agent.
 - OpenAI duy trì kho lưu trữ plugin Codex mẫu hỗ trợ tích hợp sâu với Figma, Notion, Expo và các quy trình phát triển ứng dụng.
 

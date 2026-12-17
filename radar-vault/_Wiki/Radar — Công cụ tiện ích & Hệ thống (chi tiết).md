@@ -16,7 +16,7 @@ updated: '2026-10-13'
 
 ## Tổng hợp đầy đủ
 
-Nhóm này bao gồm các tiện ích tập trung vào trải nghiệm người dùng cuối. **RapidRAW** là trình chỉnh sửa ảnh RAW hiệu năng cao thay thế Lightroom. **Kudu** cung cấp giải pháp dọn dẹp hệ thống minh bạch, không quảng cáo. **NoSignups** là một kho lưu trữ các công cụ web không yêu cầu tài khoản, phản ánh triết lý đề cao quyền riêng tư và sự đơn giản. **RenoDX** và **Impactor** phục vụ cộng đồng người dùng muốn can thiệp sâu vào phần mềm và trò chơi trên các nền tảng đóng.
+Nhóm này bao gồm các tiện ích tập trung vào trải nghiệm người dùng cuối. **RapidRAW** là trình chỉnh sửa ảnh RAW hiệu năng cao thay thế [[Radar — Bổ sung tùy chọn tắt tính năng AI tạo sinh trong Photoshop và Lightroom|Lightroom]]. **Kudu** cung cấp giải pháp dọn dẹp hệ thống minh bạch, không quảng cáo. **NoSignups** là một kho lưu trữ các công cụ web không yêu cầu tài khoản, phản ánh triết lý đề cao quyền riêng tư và sự đơn giản. **RenoDX** và **Impactor** phục vụ cộng đồng người dùng muốn can thiệp sâu vào phần mềm và trò chơi trên các nền tảng đóng.
 
 ## Nguồn (7)
 - [[2026-09-08_radar_CyberTimonRapidRAW|CyberTimon/RapidRAW]] · [link](https://github.com/CyberTimon/RapidRAW)

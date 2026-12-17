@@ -1,25 +1,24 @@
 ---
-source_count: 21
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-detail
 type: note
-updated: '2026-12-15'
+tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
+updated: 2026-12-17
+status: draft
+source_count: 23
 ---
 
 # Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo]] · 21 nguồn · 🗓 2026-12-15
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo]] · 23 nguồn · 🗓 2026-12-17
 
 ## Tổng hợp đầy đủ
+
+Dưới đây là bản tổng hợp tin tức đã được CẬP NHẬT, tích hợp đầy đủ thông tin mới và bảo lưu TOÀN BỘ thông tin, số liệu, tên riêng và liên kết từ bản cũ:
 
 # TỔNG HỢP TIN TỨC VỀ NVIDIA VÀ THUNG LŨNG SILICON
 
 ### 1. Quản trị doanh nghiệp, Pháp lý & Tài chính (Nvidia)
 - **Cáo buộc kế toán & Kiểm soát nội bộ**: SEC Mỹ điều tra Nvidia, đang xem xét khả năng có vấn đề kế toán (nguồn tin qua MarketScreener; 252 điểm HN). [[2026-11-21_radar_US_SECs_Nvidia_probe_is_examin|nguồn]] Nvidia cũng đã nộp chậm báo cáo tài chính quý (Form 10-Q), chính thức thừa nhận có các "điểm yếu nghiêm trọng" trong hệ thống kiểm soát nội bộ, đồng thời bổ sung các cảnh báo về nguy cơ chịu án phạt tài chính nặng và gián đoạn hoạt động.
+- **Điều chỉnh chính sách tín dụng thương mại**: Nhằm mục tiêu ghi nhận doanh thu năm 2026, Nvidia đã cho phép Amazon và Meta hoãn trả tiền chip với thời hạn tương ứng là 364 ngày (Amazon) và 90 ngày (Meta).
 - **Biến động lãnh đạo & Can thiệp từ chính phủ**: 
   - [[NVIDIA]] phục chức CEO cho Jensen Huang (ông từng từ chức ngày 13/11 sau tin về quan hệ ngoài hôn nhân). HĐQT cho biết đã nhận ý kiến từ cấp cao chính phủ Mỹ (CNBC). [[2026-11-24_radar_Nvidia_Reinstates_Jensen_Huang|nguồn]] 
   - Trước khi phục chức, HĐQT Nvidia đã tiến hành điều tra ông Huang về các xung đột lợi ích và khả năng vi phạm hạn chế xuất khẩu; Phó Tổng thống Mỹ JD Vance đã phải trực tiếp can thiệp với HĐQT để hỗ trợ khôi phục chức vụ cho ông.
@@ -28,6 +27,10 @@ updated: '2026-12-15'
 - **Thay đổi đãi ngộ lãnh đạo**: Hậu quả từ đợt điều tra, lương cơ bản của Jensen Huang bị cắt xuống còn 1 USD cho đến năm tài chính 2028, không nhận thưởng tiền mặt hay cổ phiếu mới, đồng thời ông phải từ bỏ 189 triệu USD cổ phiếu chưa xác lập quyền sở hữu. Trong thời gian này, CFO Colette Kress tạm thời giữ vai trò điều hành và nhận 20 triệu USD thưởng cổ phiếu.
 
 ### 2. Kiểm soát xuất khẩu, Buôn lậu chip & An ninh quốc gia
+- **Siết chặt xuất khẩu & Động thái mới về Trung Quốc**:
+  - Nvidia phải dừng giao các dòng chip đáp ứng chuẩn xuất khẩu cũ sang Trung Quốc do quy định tiếp tục siết chặt từ chính phủ Mỹ.
+  - Tại cuộc gặp ở Doral, đại diện Trung Quốc cho biết Tổng thống Trump thể hiện thiện chí xuất khẩu thêm chip sang nước này.
+  - Tuy nhiên, các Thượng sĩ Mỹ đang ráo riết yêu cầu Bộ Thương mại báo cáo chi tiết về tình hình kiểm soát và thắt chặt hơn nữa danh sách thực thể (Entity List).
 - **Điều tra diện rộng & Các vụ án buôn lậu chip sang [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]]**:
   - Các cơ quan chức năng Mỹ đã khởi động cuộc điều tra diện rộng đối với Nvidia liên quan đến các vi phạm kiểm soát xuất khẩu chip sang [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]] và mối quan hệ của CEO [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Jensen Huang]].
   - Bốn thượng nghị sĩ Mỹ đã gửi thư yêu cầu Bộ Thương mại thu hồi giấy phép bán chip H200 và chặn các tuyến đường chuyển tải qua [[Radar — Giới hạn Kiểm soát Xuất khẩu Chip Mỹ đối với Trung tâm Dữ liệu Đông Nam Á|Malaysia]], [[Radar — Giới hạn Kiểm soát Xuất khẩu Chip Mỹ đối với Trung tâm Dữ liệu Đông Nam Á|Thái Lan]], Việt Nam và Singapore.
@@ -48,7 +51,9 @@ updated: '2026-12-15'
 - **Điều tra chống cạnh tranh với Meta**: Cơ quan Cạnh tranh và Thị trường Anh (CMA) tiến hành điều tra Meta do nghi vấn cản trở các trợ lý AI đối thủ tích hợp vào ứng dụng WhatsApp.
 - **Thắng lợi pháp lý của Stability AI**: Stability AI giành chiến thắng pháp lý quan trọng khi Tòa Phúc thẩm bác bỏ yêu cầu bồi thường bản quyền của Getty Images liên quan đến việc huấn luyện mô hình sinh ảnh Stable Diffusion.
 
-## Nguồn (21)
+## Nguồn (23)
+- [[2026-12-17_radar_Nvidia_Reportedly_Extends_AI_C|Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers – Stops Sale Of Approved Chips To Chinese Customers]] · [link](https://digestai.news/story/nvidia-grants-amazon-and-meta-extended-payment-terms-for-ai-chips?utm_source=rss) · 📅 Tue, 15 Dec 2026 05:50:14 GMT
+- [[2026-12-17_radar_China_says_Trump_was_willing_t|China says Trump was willing to export more chips as US senators seek tighter controls]] · [link](https://www.aiaffairs.com/government/china-trump-xi-chip-exports-congress-controls/) · 📅 Wed, 16 Dec 2026 17:50:57 +0000
 - [[2026-12-15_radar_Four_senators_ask_Lutnick_to_h|Four senators ask Lutnick to halt Nvidia chip export licences]] · [link](https://www.aiaffairs.com/government/senators-lutnick-nvidia-chip-export-licences/) · 📅 Mon, 14 Dec 2026 22:20:55 +0000
 - [[2026-12-15_radar_Dutch_PM_Jetten_to_raise_propo|Dutch PM Jetten to raise proposed US curbs on ASML in China with Trump at G20]] · [link](https://www.aiaffairs.com/government/jetten-trump-g20-match-act-asml-china-sales/) · 📅 Mon, 14 Dec 2026 17:15:58 +0000
 - [[2026-12-15_radar_Nvidia_CEO_Jensen_Huang_faces_|Nvidia CEO Jensen Huang faces new congressional hearings over alleged spy affair]] · [link](https://digestai.news/story/nvidia-ceo-jensen-huang-faces-new-congressional-hearings-over-alleged?utm_source=rss) · 📅 Sat, 12 Dec 2026 12:00:35 GMT
@@ -70,6 +75,3 @@ updated: '2026-12-15'
 - [[2026-11-24_radar_Nvidia_Reinstates_Jensen_Huang|Nvidia Reinstates Jensen Huang as CEO]] · [link](https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html) · 📅 Mon, 23 Nov 2026 14:00:18 +0000
 - [[2026-11-23_radar_What_Happened_to_Silicon_Valle|What Happened to Silicon Valley?]] · [link](https://www.oreilly.com/radar/what-happened-to-silicon-valley/) · 📅 Sun, 22 Nov 2026 19:20:15 +0000
 - [[2026-11-21_radar_US_SECs_Nvidia_probe_is_examin|US SEC's Nvidia probe is examining potential accounting issues – sources]] · [link](https://www.marketscreener.com/news/us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say-ce785ed3dd8ff627) · 📅 Fri, 20 Nov 2026 20:22:41 +0000
-
-## Liên quan
-- [[Radar — Xác định Phần cứng GPU Qua Dấu vết Trọng số Mô hình PyTorch]]

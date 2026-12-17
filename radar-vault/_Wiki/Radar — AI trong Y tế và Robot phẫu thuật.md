@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - OCT
 - Robotic Palpation
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-16'
+updated: '2026-12-17'
 ---
 
 # AI trong Y tế và Robot phẫu thuật
@@ -39,6 +39,7 @@ updated: '2026-12-16'
 - [[2026-12-15_radar_Design_Shape_Sensing_and_Contr|Design, Shape Sensing and Control of an AGF-Integrated Hybrid Robotic Cannula for Neurosurgery]] · [link](https://arxiv.org/abs/2612.18126) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — AI trong Chẩn đoán Hình ảnh Y tế và Phẫu thuật]]
 - [[Radar — Các ứng dụng và thiết bị robot trong thương mại và y tế]]
 - [[Radar — Ứng dụng robot và AI trong y tế và cứu hộ]]
 - [[Radar — Các ứng dụng và thiết bị robot trong thương mại và y tế (chi tiết)]]

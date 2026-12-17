@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-12-16'
+updated: '2026-12-17'
 status: draft
 source_count: 3
 ---
@@ -26,4 +26,5 @@ Các phát hành mới nhằm mở rộng hệ sinh thái người dùng và nh�
 - [[2026-12-15_radar_Skydive|Skydive]] · [link](https://openai.com/index/meet-skydive/) · 📅 Mon, 14 Dec 2026 19:02:44 +0000
 
 ## Liên quan
+- [[Radar — Dự án mã nguồn mở Agent AI máy tính Opensky]]
 - [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]

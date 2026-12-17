@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - PaperOrchestra
 - NGINX
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-12-02'
 ---
 
@@ -26,7 +26,7 @@ updated: '2026-12-02'
 - Google Research giới thiệu PaperOrchestra: khung đa agent tự động tổng hợp tài liệu và ghi chép thí nghiệm thành bài báo khoa học chuẩn LaTeX.
 - anarlog mang lại giải pháp ghi chú cuộc họp AI bảo mật dữ liệu cục bộ, hoạt động không cần bot tham gia cuộc gọi.
 - NyaTerm tích hợp không gian làm việc terminal từ xa GPUI với [[AI Agent]] phân tích và tự động thực thi dòng lệnh.
-- Các cập nhật từ các dự án mã nguồn mở tiêu biểu: NGINX, Apache Airflow, PR Agent, BleachBit, Ardia Browser, CS2-Bot-Improver.
+- Các cập nhật từ các dự án mã nguồn mở tiêu biểu: NGINX, Apache Airflow, PR Agent, BleachBit, [[Radar — Các thư viện và khung phần mềm nguồn mở cho phát triển ứng dụng|Ardia Browser]], CS2-Bot-Improver.
 
 ## Chi tiết
 

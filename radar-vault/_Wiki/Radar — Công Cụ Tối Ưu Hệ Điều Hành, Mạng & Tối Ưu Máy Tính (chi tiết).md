@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-03
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-17'
 status: draft
 source_count: 4
 ---
@@ -25,3 +29,6 @@ Dự án **OpenCore Legacy Patcher** (32) cập nhật giải pháp cho phép c�
 - [[2026-10-16_radar_ntdevlabstiny11builder|ntdevlabs/tiny11builder]] · [link](https://github.com/ntdevlabs/tiny11builder)
 - [[2026-10-09_radar_harry0703MangoDisk|harry0703/MangoDisk]] · [link](https://github.com/harry0703/MangoDisk)
 - [[2026-10-07_radar_dortaniaOpenCore-Legacy-Patche|dortania/OpenCore-Legacy-Patcher]] · [link](https://github.com/dortania/OpenCore-Legacy-Patcher)
+
+## Liên quan
+- [[Radar — Nền tảng truy cập từ xa UniFi Remote và Hardware KVM của Ubiquiti]]

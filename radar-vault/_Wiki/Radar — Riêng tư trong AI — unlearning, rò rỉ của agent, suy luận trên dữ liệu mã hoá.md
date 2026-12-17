@@ -16,7 +16,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-15'
+updated: '2026-12-17'
 ---
 
 # Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá
@@ -49,5 +49,6 @@ updated: '2026-12-15'
 - [[2026-12-01_radar_Homomorphic_encrypted_Llama_31|Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second]] · [link](https://bel.belfortlabs.com/) · 📅 Mon, 30 Nov 2026 22:27:19 +0000
 
 ## Liên quan
+- [[Radar — Bảo mật và ẩn danh dữ liệu trong nhật ký hoạt động của Agent AI]]
 - [[Radar — Rủi ro rò rỉ thông tin định danh cá nhân trên các mô hình AI đa thức]]
 - [[Radar — Rủi ro rò rỉ dữ liệu trong Machine Unlearning]]

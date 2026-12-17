@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 2
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-15
+updated: '2026-12-17'
 ---
 
 # Gọi vốn cho Startup AI Tài chính — Chi tiết
@@ -25,3 +25,6 @@ Cùng mảng tài chính, Obin huy động 28 triệu USD vòng Series A từ Pe
 ## Nguồn (2)
 - [[2026-12-13_radar_Rogo_raises_400M_Series_E_at_3|Rogo raises $400M Series E at $3.75B valuation]] · [link](https://digestai.news/story/rogo-raises-400m-series-e-at-3-75b-valuation?utm_source=rss) · 📅 Thu, 10 Dec 2026 22:10:00 GMT
 - [[2026-12-15_radar_Obin_raises_28M_Series_A_led_b|Obin raises $28M Series A led by Peak XV]] · [link](https://digestai.news/story/obin-raises-28m-series-a-led-by-peak-xv?utm_source=rss) · 📅 Tue, 08 Dec 2026 21:30:01 GMT
+
+## Liên quan
+- [[Radar — Hoạt động gọi vốn và định giá các công ty hạ tầng AI]]

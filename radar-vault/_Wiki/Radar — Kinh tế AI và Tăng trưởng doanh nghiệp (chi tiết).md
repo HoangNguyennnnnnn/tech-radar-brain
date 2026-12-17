@@ -16,7 +16,7 @@ updated: 2026-12-16
 
 ## Tổng hợp đầy đủ
 
-Bức tranh kinh tế AI đang có sự phân hóa rõ rệt. Trong khi OpenAI đối mặt với sự chững lại về tăng trưởng doanh thu, các đối thủ như Anthropic đang bứt phá mạnh mẽ. Các startup trung gian như LiteLLM hay các nền tảng chuyên biệt như Tapstitch (thời trang) đang cho thấy mô hình [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] AI đang dần đi vào thực chất và tạo ra dòng tiền lớn. Dữ liệu từ Anthropic cũng cho thấy AI đang thực sự thúc đẩy năng suất lao động, dù tác động đến tiền lương và việc làm vẫn còn ở giai đoạn đầu.
+Bức tranh kinh tế AI đang có sự phân hóa rõ rệt. Trong khi OpenAI đối mặt với sự chững lại về tăng trưởng doanh thu, các đối thủ như Anthropic đang bứt phá mạnh mẽ. Các startup trung gian như LiteLLM hay các nền tảng chuyên biệt như [[Radar — Kinh tế AI và Tăng trưởng doanh nghiệp|Tapstitch]] (thời trang) đang cho thấy mô hình [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] AI đang dần đi vào thực chất và tạo ra dòng tiền lớn. Dữ liệu từ Anthropic cũng cho thấy AI đang thực sự thúc đẩy năng suất lao động, dù tác động đến tiền lương và việc làm vẫn còn ở giai đoạn đầu.
 
 ## Nguồn (7)
 - [[2026-12-16_radar_Anthropic_releases_monthly_Eco|Anthropic releases monthly Economic Index data through October 2026]] · [link](https://digestai.news/story/anthropic-releases-monthly-economic-index-data-through-october-2026?utm_source=rss) · 📅 Tue, 15 Dec 2026 00:00:00 GMT

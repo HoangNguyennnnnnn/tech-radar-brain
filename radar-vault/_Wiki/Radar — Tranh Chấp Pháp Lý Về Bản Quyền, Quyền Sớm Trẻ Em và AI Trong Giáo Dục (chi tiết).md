@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-09
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-12-17'
 status: draft
 source_count: 4
 ---
@@ -23,3 +27,6 @@ Trong mảng giáo dục, Google đang đối mặt với sự phản ứng gay 
 - [[2026-12-09_radar_New_York_Times_sues_SpaceX_for|New York Times sues SpaceX for copyright over Grok’s use of its articles]] · [link](https://digestai.news/story/new-york-times-sues-spacex-for-copyright-over-groks-use-of-its-article?utm_source=rss) · 📅 Tue, 08 Dec 2026 11:35:34 GMT
 - [[2026-12-09_radar_Parents_sue_to_keep_Gemini_out|Parents sue to keep Gemini out of schools in growing backlash]] · [link](https://digestai.news/story/parents-sue-to-keep-gemini-out-of-schools-in-growing-backlash?utm_source=rss) · 📅 Tue, 08 Dec 2026 03:01:00 GMT
 - [[2026-12-09_radar_NYC_schools_block_AI_features_|NYC schools block AI features in Google Search amid standoff with tech giant]] · [link](https://digestai.news/story/nyc-schools-block-ai-features-in-google-search-amid-standoff-with-tech?utm_source=rss) · 📅 Mon, 07 Dec 2026 18:47:02 GMT
+
+## Liên quan
+- [[Radar — Vụ kiện từ 4 bang Mỹ chống lại các tập đoàn AI về rủi ro nguy hiểm cực độ]]

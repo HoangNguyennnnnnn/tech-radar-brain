@@ -10,7 +10,7 @@ aliases:
 - Cadence
 - Layer-Streamed QLoRA
 - Exploratory Decoding
-updated: '2026-12-05'
+updated: '2026-12-17'
 status: draft
 source_count: 4
 ---
@@ -37,6 +37,7 @@ source_count: 4
 - [[2026-12-04_radar_Cadence_Regulating_the_Specula|Cadence: Regulating the Speculation Externality in LLM Serving]] · [link](https://arxiv.org/abs/2612.04294) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tăng tốc suy luận LLM với phương pháp suy đoán nội tại SoloSpec]]
 - [[Radar — Tối ưu hoá Suy luận và Giải mã Dự đoán (Speculative Decoding)]]
 - [[Radar — Trí tuệ nhân tạo ngoại tuyến và trích xuất dữ liệu cục bộ]]
 - [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention (chi tiết)]]

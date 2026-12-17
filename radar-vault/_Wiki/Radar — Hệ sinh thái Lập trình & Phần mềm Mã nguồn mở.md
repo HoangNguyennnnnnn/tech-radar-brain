@@ -21,7 +21,7 @@ updated: '2026-07-17'
 
 - Giới thiệu Ant - một hệ sinh thái và runtime JavaScript mới tích hợp trình quản lý gói, registry ants.land và nền tảng xây dựng ứng dụng desktop.
 - Nền tảng giáo dục lập trình thực tế qua việc tự xây dựng lại các hệ thống lớn như Redis, Git, cơ sở dữ liệu từ con số 0.
-- Linux Mint công bố Cinnamon 6.8 sẽ chính thức hỗ trợ đầy đủ giao thức hiển thị Wayland vào dịp Giáng sinh 2026.
+- [[Radar — Phát hành máy chủ đồ họa X.Org Server 26.1.0|Linux]] Mint công bố Cinnamon 6.8 sẽ chính thức hỗ trợ đầy đủ giao thức hiển thị Wayland vào dịp Giáng sinh 2026.
 - Red Hat ra mắt gói hỗ trợ "RHEL forever" (The Long-Life Add-On) không giới hạn thời gian cho các hệ thống di sản (legacy).
 
 ## Chi tiết

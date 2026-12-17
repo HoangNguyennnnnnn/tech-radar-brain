@@ -22,7 +22,7 @@ updated: '2026-09-06'
 
 - Các dự án tập trung vào việc cải thiện khả năng tìm kiếm và truy xuất thông tin bằng cách sử dụng AI.
 - **Context7 (3)**: Cung cấp tài liệu code cập nhật cho LLM, hỗ trợ truy xuất thông tin chính xác.
-- **GEO-SEO (38)**: Tối ưu hóa SEO cho AI search engines, tập trung vào yếu tố địa lý để cải thiện khả năng hiển thị và truy xuất.
+- **GEO-SEO (38)**: Tối ưu hóa [[Radar — Cập nhật Thuật toán Tìm kiếm Google và Tỉ lệ Nhấp chuột của AI Overview|SEO]] cho AI search engines, tập trung vào yếu tố địa lý để cải thiện khả năng hiển thị và truy xuất.
 - **SIE (56)**: Máy chủ inference cho các mô hình AI, hỗ trợ các tác vụ như retrieval.
 
 ## Chi tiết

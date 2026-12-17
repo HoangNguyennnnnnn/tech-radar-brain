@@ -29,7 +29,7 @@ updated: 2026-12-15
 
 - **[[Radar — Quản trị và an toàn AI|Rủi ro]] rò rỉ API key và an toàn thông tin khi chạy [[AI Agent]] cục bộ (Mới cập nhật):**
   - Cảnh báo thực tế về nguy cơ mất an toàn thông tin khi chạy [[AI Agent]] trên máy tính cá nhân: Ghi nhận trường hợp tài khoản OpenAI bị đột nhập và dùng vượt hạn ngạch sau khi hệ thống phát cảnh báo.
-  - Nguyên nhân xuất phát từ việc sử dụng các công cụ [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent|LLM Router]] (bộ định tuyến dùng một API key chung để truy cập nhiều mô hình như DeepSeek, Claude Code). Do AI agent có quyền đọc dữ liệu cục bộ, API key đã bị rò rỉ thông qua lịch sử lệnh shell hoặc các tệp cấu hình.
+  - Nguyên nhân xuất phát từ việc sử dụng các công cụ [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent|LLM Router]] (bộ định tuyến dùng một API key chung để truy cập nhiều mô hình như DeepSeek, Claude Code). Do [[AI Agent]] có quyền đọc dữ liệu cục bộ, API key đã bị rò rỉ thông qua lịch sử lệnh shell hoặc các tệp cấu hình.
   - Sự cố cảnh báo tình trạng lập trình viên quá ỷ lại vào độ an toàn của môi trường máy cục bộ và nhấn mạnh việc bắt buộc phải thiết lập hạn mức chi tiêu cố định để bảo vệ tài khoản API.
 
 ## Nguồn (6)

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Công nghệ Tái tạo 3D-4D
 - Đồ họa Máy tính
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-04'
+updated: '2026-12-17'
 ---
 
 # Công nghệ Tái tạo 3D/4D, Đồ họa Máy tính và Thị giác Máy tính
@@ -57,6 +57,7 @@ updated: '2026-12-04'
 - [[2026-07-02_radar_Thinking_Before_Retrieving_Rob|Thinking Before Retrieving: Robust Zero-Shot Composed Image Retrieval via Strategic Planning and Self-Criticism]] · [link](https://arxiv.org/abs/2606.31222) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera]]
 - [[Radar — Vision 3D, Hình học & Tái tạo Hình ảnh]]
 - [[Radar — Nghiên cứu AI- Thị giác máy tính, Gaussian Splatting và định vị không gian]]
 - [[Radar — AI đa phương tiện (Multimodal), xử lý hình ảnh, video và đồ họa 3D-4D]]

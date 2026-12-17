@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Google", "SynthID", "Verify AI", "C2PA Content Credentials", "Thủy ấn AI"]
-updated: 2026-12-12
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Google
+- SynthID
+- Verify AI
+- C2PA Content Credentials
+- Thủy ấn AI
+updated: '2026-12-17'
 status: draft
 source_count: 1
 ---
@@ -24,3 +33,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-12_radar_Googles_SynthID_Detector_now_c|Google’s SynthID Detector now checks signed records of media origins and edits]] · [link](https://www.aiaffairs.com/technology/google-synthid-detector-c2pa-credentials-verify-ai-images/) · 📅 Sat, 12 Dec 2026 01:45:57 +0000
+
+## Liên quan
+- [[Radar — Mô hình sáng tạo âm nhạc AI Google Lyria 4]]

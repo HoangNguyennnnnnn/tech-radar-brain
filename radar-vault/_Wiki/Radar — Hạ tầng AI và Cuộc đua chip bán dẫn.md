@@ -1,5 +1,10 @@
 ---
-aliases: ["Oracle", "Hygon", "SMIC", "TSMC", "Data Center"]
+aliases:
+- Oracle
+- Hygon
+- SMIC
+- TSMC
+- Data Center
 source_count: 14
 status: draft
 tags:
@@ -19,7 +24,7 @@ updated: '2026-12-16'
 
 - Oracle đẩy nhanh tiến độ xây dựng trung tâm dữ liệu cho OpenAI, doanh thu hạ tầng đám mây tăng 146%.
 - Nvidia tạm dừng xuất khẩu một số chip AI sang [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]]; cổ phiếu Nvidia giảm xuống dưới mức trước khi Jensen Huang trở lại làm CEO.
-- Trung Quốc bị đánh giá chậm hơn TSMC 5-6 năm trong sản xuất chip tiên tiến.
+- [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]] bị đánh giá chậm hơn TSMC 5-6 năm trong sản xuất chip tiên tiến.
 - Nợ vay được bảo đảm bằng chip AI vượt mốc 200 tỷ USD, gây lo ngại về [[Radar — Quản trị và an toàn AI|rủi ro]] tài chính.
 
 ## Chi tiết

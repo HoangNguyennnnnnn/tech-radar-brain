@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-17'
 status: draft
 source_count: 1
 ---
@@ -18,3 +22,6 @@ Các nhà phát triển đang kết hợp các mô hình AI tiên tiến như GP
 
 ## Nguồn (1)
 - [[2026-12-15_radar_Into_the_Omniverse_How_Develop|Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents]] · [link](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/) · 📅 Thu, 10 Dec 2026 17:00:35 +0000
+
+## Liên quan
+- [[Radar — Giải pháp AI biên trên nền tảng phần cứng NVIDIA Jetson]]

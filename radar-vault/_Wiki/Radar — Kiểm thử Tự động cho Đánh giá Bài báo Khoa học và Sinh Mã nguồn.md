@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["PreReviewBench", "NL2FullStack", "Micro-Perturb", "Peer Review AI", "Code Generation"]
-updated: 2026-12-09
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- PreReviewBench
+- NL2FullStack
+- Micro-Perturb
+- Peer Review AI
+- Code Generation
+updated: '2026-12-17'
 status: draft
 source_count: 3
 ---
@@ -26,3 +35,6 @@ source_count: 3
 - [[2026-12-09_radar_PreReviewBench_Benchmarking_LL|PreReviewBench: Benchmarking LLMs for Editorial Desk Screening in Scholarly Publishing]] · [link](https://arxiv.org/abs/2612.11746) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_NL2FullStack_Evaluating_Data_M|NL2FullStack: Evaluating Data Modeling and Full-Stack Application Generation from Natural Language]] · [link](https://arxiv.org/abs/2612.11756) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_Micro-Perturb_An_Automated_Per|Micro-Perturb: An Automated Perturbation-Based Framework for Evaluating LLMs on Table-Text Weakness Detection]] · [link](https://arxiv.org/abs/2612.13188) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Hệ thống Benchmark Đánh giá AI Agent Chuyên biệt]]

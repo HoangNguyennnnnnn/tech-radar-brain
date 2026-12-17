@@ -12,7 +12,7 @@ aliases:
 - Self-Driving Labs
 - Automated Microscopy
 - SOP Scheduling
-updated: '2026-12-16'
+updated: '2026-12-17'
 status: draft
 source_count: 3
 ---
@@ -38,4 +38,5 @@ source_count: 3
 - [[2026-12-10_radar_Asking_Only_When_Necessary_Sel|Asking Only When Necessary: Selective Human Intervention for Lab-Protocol-Aware VLA Adaptation]] · [link](https://arxiv.org/abs/2612.14004) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình AI cho Hệ thống Vật lý, Hóa học và Sinh học Máy tính]]
 - [[Radar — Ứng dụng chuyên sâu và Khoa học dữ liệu]]

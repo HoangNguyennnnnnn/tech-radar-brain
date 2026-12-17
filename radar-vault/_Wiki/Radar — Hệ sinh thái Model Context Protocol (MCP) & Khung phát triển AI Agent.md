@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Model Context Protocol
 - MCP
@@ -8,12 +7,13 @@ aliases:
 - awesome-mcp-servers
 - Mobile Next
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-10-17'
 ---
 

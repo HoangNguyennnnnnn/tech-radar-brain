@@ -13,7 +13,7 @@ aliases:
 - brain-to-text
 - ảnh thần kinh
 - mất ngôn ngữ
-updated: '2026-12-10'
+updated: '2026-12-17'
 status: draft
 source_count: 6
 ---
@@ -43,4 +43,5 @@ source_count: 6
 - [[2026-11-21_radar_GALA_Gallery-Level_Alignment_f|GALA: Gallery-Level Alignment for Real-Life Vision Decoding from EEG]] · [link](https://arxiv.org/abs/2611.24206) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Phân tích Tín hiệu Sinh học, Thị giác-Âm thanh và Nâng cao Chất lượng Ảnh]]
 - [[Radar — Giao diện não - máy tính và mô hình sinh học]]

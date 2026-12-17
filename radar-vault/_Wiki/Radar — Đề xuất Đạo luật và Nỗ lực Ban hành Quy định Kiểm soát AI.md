@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Chuck Schumer
 - Assure Act
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-12-15'
+updated: '2026-12-17'
 ---
 
 # Đề xuất Đạo luật và Nỗ lực Ban hành Quy định Kiểm soát AI
@@ -41,6 +41,8 @@ updated: '2026-12-15'
 - [[2026-12-09_radar_Nature_calls_for_binding_inter|Nature calls for binding international AI safety rules in 2027]] · [link](https://digestai.news/story/nature-calls-for-binding-international-ai-safety-rules-in-2027?utm_source=rss) · 📅 Tue, 08 Dec 2026 00:00:00 GMT
 
 ## Liên quan
+- [[Radar — OpenAI đề xuất thành lập Cơ quan An toàn AI Liên bang]]
+- [[Radar — Khung Đạo luật Quyền AI (AI Bill of Rights) của Hạ viện Mỹ]]
 - [[Radar — Chính sách Quản lý An toàn và Bản quyền AI tại Mỹ]]
 - [[Radar — Bang California ban hành sắc lệnh khẩn cấp về an toàn và ngắt kết nối hệ thống]]
 - [[Radar — Tranh cãi chính sách kiểm soát mô hình AI nguồn mở tại Mỹ]]

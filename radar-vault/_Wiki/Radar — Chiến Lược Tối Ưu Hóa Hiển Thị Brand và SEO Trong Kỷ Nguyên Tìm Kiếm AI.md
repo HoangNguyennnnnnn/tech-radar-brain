@@ -12,7 +12,7 @@ aliases:
 - PrivacyAI
 - Tim Soulo
 - Google Discover
-updated: '2026-12-09'
+updated: '2026-12-17'
 status: draft
 source_count: 5
 ---
@@ -41,5 +41,6 @@ source_count: 5
 - [[2026-12-09_radar_Ahrefs_CMO_Tim_Soulo_details_b|Ahrefs CMO Tim Soulo details brand discoverability strategy in podcast interview]] · [link](https://digestai.news/story/ahrefs-cmo-tim-soulo-details-brand-discoverability-strategy-in-podcast?utm_source=rss) · 📅 Tue, 08 Dec 2026 13:00:32 GMT
 
 ## Liên quan
+- [[Radar — Phân tích SEO và quảng cáo dựa trên AI]]
 - [[Radar — Mô Hình Quảng Cáo Trực Tiếp Trong Tìm Kiếm và Chatbot AI]]
 - [[Radar — Ứng dụng AI, Trình duyệt Thế hệ Mới và Trải nghiệm Người dùng]]

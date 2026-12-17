@@ -10,7 +10,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-12-13'
+updated: '2026-12-17'
 ---
 
 # Hạ tầng Triển khai và Giám sát Sức khỏe GPU trên Đám mây
@@ -33,4 +33,5 @@ updated: '2026-12-13'
 - [[2026-12-09_radar_Evaluating_GPU_Node_Health_in_|Evaluating GPU Node Health in AI Factories with NVIDIA Health Validation]] · [link](https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/) · 📅 2026-12-08T18:23:10Z
 
 ## Liên quan
+- [[Radar — Đánh giá khả năng quản lý hạ tầng đám mây dùng chung của Agent AI]]
 - [[Radar — Quản trị dữ liệu và Tối ưu hóa hạ tầng AI]]

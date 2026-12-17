@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - agent skill
 - SkillsBench
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-03
+updated: '2026-12-17'
 ---
 
 # Agent skill — hiệu quả thật, ghép nối và tái dùng an toàn
@@ -39,3 +39,6 @@ updated: 2026-12-03
 - [[2026-11-27_radar_AGL-SKILL_Coding_Harnesses_as_|AGL-SKILL: Coding Harnesses as Agentic Optimizers]] · [link](https://arxiv.org/abs/2611.31794) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_SCAFFOLD_Toward_Warrant-Preser|SCAFFOLD: Toward Warrant-Preserving Evidence Transport for Reusable LLM-Agent Skills]] · [link](https://arxiv.org/abs/2611.23990) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Continual_Tool-Space_Extension|Continual Tool-Space Extension Learning for Multimodal Agents]] · [link](https://arxiv.org/abs/2611.23810) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Technical Writing
 - Ask HN
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-12-10'
+updated: '2026-12-17'
 ---
 
 # Phương pháp Viết Kỹ thuật trong Thời đại AI
@@ -32,6 +32,7 @@ updated: '2026-12-10'
 - [[2026-12-10_radar_Ask_HN_What_are_the_best_resou|Ask HN: What are the best resources/examples for writing well?]] · [link](https://news.ycombinator.com/item?id=50820868) · 📅 Wed, 09 Dec 2026 10:29:58 +0000
 
 ## Liên quan
+- [[Radar — Thực trạng quá tải văn bản do AI tạo ra trong môi trường làm việc]]
 - [[Radar — AI và việc làm — lập trình viên, freelancer, tổ chức]]
 - [[Radar — Nhận thức về giá trị kỹ năng lập trình và tác động của AI trong phát triển phần]]
 - [[Radar — Nhận thức về giá trị kỹ năng lập trình và tác động của AI trong phát triển phần (chi tiết)]]

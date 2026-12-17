@@ -4,7 +4,10 @@ aliases:
 - Human-AI Decision Making
 - Screening Pipeline
 - Recruiter AI
-source_count: 1
+- Human-AI Decision-Making
+- Algorithmic Screener
+- Two-Stage Pipeline
+source_count: 2
 status: draft
 tags:
 - type/radar
@@ -12,32 +15,32 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-12-15'
+updated: 2026-12-17
 ---
 
 # "Bẫy đồng thuận" trong hệ thống ra quyết định kết hợp Con người - AI
 
-> ⚠️ Vấn đề · 1 nguồn · 🗓 🆕 Mới 2026-12-15
+> ⚠️ Vấn đề · 2 nguồn · 🗓 🔄 Cập nhật 2026-12-17
 
 ## Vấn đề
 
 - Việc tối ưu mô hình AI sàng lọc để đạt mức độ đồng thuận cao với đánh giá của chuyên gia con người có thể làm giảm chất lượng tổng thể của danh sách được chọn. · 🗓 2026-12-15
 - Trong hệ thống 2 giai đoạn (AI lọc hồ sơ -> Con người quyết định), AI loại bỏ sớm các ứng viên mà lẽ ra con người có thể đánh giá cao nếu họ xuất hiện trong danh sách ngắn. · 🗓 2026-12-15
 - Ước tính có khoảng 26% các đợt tuyển dụng thực tế bị giảm chất lượng ứng viên được chọn do rơi vào "bẫy đồng thuận" này. · 🗓 2026-12-15
+- Việc tăng mức độ đồng thuận (agreement) giữa công cụ AI sơ tuyển và chuyên gia con người ở bước quyết định cuối cùng có thể vô tình làm giảm chất lượng tổng thể của danh sách được chọn. · 🗓 2026-12-17
+- Trong các quy trình tuyển dụng 2 bước, sàng lọc bằng AI có xác suất trung bình 26% làm chất lượng ứng viên thấp hơn cả phương pháp chọn ngẫu nhiên vào vòng trong. · 🗓 2026-12-17
 
 ## Điểm chính
 
-- Mô hình toán học chứng minh tồn tại ngưỡng đồng thuận tới hạn (critical agreement threshold); vượt qua ngưỡng này, AI sàng lọc gây ra kết quả kém hơn cả chọn lọc ngẫu nhiên.
-- Thử nghiệm trên 799.000 hồ sơ ứng tuyển từ 3.608 tin [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|tuyển dụng]] cho thấy [[Radar — Quản trị và an toàn AI|rủi ro]] suy giảm chất lượng ứng viên diễn ra phổ biến.
-- Đánh giá lại tư duy [[Radar — Khóa Học Đánh Giá Hệ Thống AI Do Google và Kaggle Tổ Chức|đánh giá AI]] tuyển dụng: Độ tương đồng cao giữa AI và nhà [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|tuyển dụng]] không đồng nghĩa với hiệu quả tuyển dụng tốt hơn.
+- Nghiên cứu chỉ ra bẫy đồng thuận ("Agreement Trap") trong mô hình ra quyết định kết hợp hai bước giữa bộ lọc AI và chuyên gia con người.
+- Quan niệm phổ biến cho rằng AI có độ tương đồng cao với đánh giá của chuyên gia sẽ luôn tốt hoặc vô hại là sai lầm về mặt toán học.
+- Đạt qua ngưỡng đồng thuận tới hạn (critical agreement threshold), công cụ lọc AI làm suy giảm chất lượng ứng viên được giữ lại.
+- Dữ liệu thực nghiệm trên 355 bài đăng [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|tuyển dụng]] xác nhận tỷ lệ [[Radar — Quản trị và an toàn AI|rủi ro]] suy giảm chất lượng đầu ra trung bình là 26%.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — -Bẫy đồng thuận- trong hệ thống ra quyết định kết hợp Con người - AI (chi tiết)|"Bẫy đồng thuận" trong hệ thống ra quyết định kết hợp Con người - AI — chi tiết]]
 
-## Nguồn (1)
+## Nguồn (2)
+- [[2026-12-17_radar_The_Agreement_Trap_in_Human-AI|The Agreement Trap in Human-AI Decision-Making]] · [link](https://digestai.news/story/the-agreement-trap-in-human-ai-decision-making?utm_source=rss) · 📅 Mon, 14 Dec 2026 05:00:00 GMT
 - [[2026-12-15_radar_The_Agreement_Trap_in_Human-AI|The Agreement Trap in Human-AI Decision-Making]] · [link](https://arxiv.org/abs/2612.17588) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
-
-## Liên quan
-- [[Radar — AI và việc làm — lập trình viên, freelancer, tổ chức]]
-- [[Radar — Đánh giá và Kiểm soát hành vi mô hình (Alignment & Evaluation) (chi tiết)]]

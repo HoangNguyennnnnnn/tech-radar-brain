@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Đầu tư tỷ đô tại Ấn Độ
 - Neoclouds
@@ -10,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-06-26'
+updated: '2026-12-17'
 ---
 
 # Hạ tầng đám mây: Đầu tư tỷ đô tại Ấn Độ, Neoclouds và Siết chặt quản lý tại Châu
@@ -36,6 +36,7 @@ updated: '2026-06-26'
 - [[2026-06-26_radar_Amazon_ups_India_bet_with_fres|Amazon ups India bet with fresh $13B AI infrastructure investment]] · [link](https://techcrunch.com/2026/06/25/amazon-ups-india-bet-with-fresh-13b-ai-infrastructure-investment/) · 📅 Thu, 25 Jun 2026 12:00:38 +0000
 
 ## Liên quan
+- [[Radar — Giải pháp hạ tầng đám mây Dedalus Machines]]
 - [[Radar — Tin tức Công nghệ và Tài chính nổi bật khác]]
 - [[Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ (chi tiết)]]
 - [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu]]

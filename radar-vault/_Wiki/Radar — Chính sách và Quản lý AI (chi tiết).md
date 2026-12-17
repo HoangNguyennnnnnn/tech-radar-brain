@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-type: note
-updated: '2026-07-06'
+updated: '2026-12-17'
 ---
 
 # Chính sách và Quản lý AI — Chi tiết
@@ -27,6 +27,7 @@ Chính phủ Mỹ đang gia tăng quyền kiểm soát đối với các mô hì
 - [[2026-06-27_radar_Italy_probes_AI-fueled_price_h|Italy probes AI-fueled price hikes in Microsoft 365]] · [link](https://www.theregister.com/saas/2026/06/26/italy-probes-ai-fueled-price-hikes-in-microsoft-365/5262986) · 📅 Fri, 26 Jun 2026 13:25:00 +0200
 
 ## Liên quan
+- [[Radar — Tranh cãi chính sách kiểm soát mô hình AI nguồn mở tại Mỹ]]
 - [[Radar — Chính sách công nghệ, Pháp lý & Dự án hạ tầng]]
 - [[Radar — Chính sách, Quản trị và Đạo đức AI]]
 - [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization]]

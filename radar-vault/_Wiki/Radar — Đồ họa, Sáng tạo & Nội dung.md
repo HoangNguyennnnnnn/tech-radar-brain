@@ -1,17 +1,17 @@
 ---
-type: note
+aliases:
+- Generative UI
+- 3D Reconstruction
+- ArtCraft
+source_count: 4
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-aliases:
-- Generative UI
-- 3D Reconstruction
-- ArtCraft
+type: note
 updated: '2026-10-17'
-status: draft
-source_count: 4
 ---
 
 # Đồ họa, Sáng tạo & Nội dung

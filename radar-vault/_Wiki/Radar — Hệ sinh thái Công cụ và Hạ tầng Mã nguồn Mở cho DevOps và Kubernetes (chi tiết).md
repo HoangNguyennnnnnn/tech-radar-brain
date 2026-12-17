@@ -24,7 +24,7 @@ updated: 2026-12-09
 - **Helm** (bài 19): Trình quản lý gói Kubernetes phát triển phiên bản ổn định Helm v4.
 - **Harbor** (bài 22): Kho chứa container chuẩn CNCF tích hợp quét lỗ hổng và ký số OCI artifacts.
 - **Flux v2** (bài 32): Bộ công cụ GitOps hỗ trợ đồng bộ hóa trạng thái cụm Kubernetes tự động.
-- **DefectDojo** (bài 30): Nền tảng quản lý [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point|lỗ hổng]] DevSecOps và ASPM thống nhất.
+- **DefectDojo** (bài 30): Nền tảng quản lý [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point|lỗ hổng]] [[Radar — Công cụ quét lỗ hổng bảo mật nguồn mở Trivy|DevSecOps]] và ASPM thống nhất.
 - **Netwatch** (bài 17): Công cụ CLI bằng Rust giám sát chi tiết lưu lượng, độ trễ từng hop và tiến trình mạng.
 - **actions/setup-node v7** (bài 33): Nâng cấp mã nguồn nội bộ sang ESM và gỡ bỏ token NODE_AUTH_TOKEN dự phòng.
 

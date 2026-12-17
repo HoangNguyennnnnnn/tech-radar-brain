@@ -23,9 +23,9 @@ updated: '2026-12-15'
 ## Điểm chính
 
 - [[Radar — Đề xuất thành lập Viện An toàn AI độc lập do doanh nghiệp tài trợ tại Mỹ|Nhà Trắng]] xem xét kế hoạch yêu cầu các công ty công nghệ đóng góp ngân sách thành lập [[Radar — Đề xuất thành lập Viện An toàn AI độc lập do doanh nghiệp tài trợ tại Mỹ|Viện An toàn AI]] độc lập.
-- Dự luật ngân sách tạm thời cho phép Tổng thống Mỹ có quyền bổ nhiệm Giám đốc Cục Bản quyền, mở đường cho chính sách thân thiện với AI.
+- Dự luật ngân sách tạm thời cho phép Tổng thống Mỹ có quyền bổ nhiệm Giám đốc Cục [[Radar — Tranh chấp bản quyền và đạo đức AI|Bản quyền]], mở đường cho chính sách thân thiện với AI.
 - Thống đốc [[Radar — Bang California ban hành sắc lệnh khẩn cấp về an toàn và ngắt kết nối hệ thống|California]] [[Radar — Bang California ban hành sắc lệnh khẩn cấp về an toàn và ngắt kết nối hệ thống|Gavin Newsom]] ký sắc lệnh hành pháp thứ 5 về AI, tập trung vào cơ chế ngắt khẩn cấp (shutoffs) và chỉ số RSI.
-- Sắc lệnh của California yêu cầu tăng cường chuẩn mã hóa bảo mật và theo dõi sự phát triển tự cải tiến đệ quy của mô hình.
+- Sắc lệnh của [[Radar — Bang California ban hành sắc lệnh khẩn cấp về an toàn và ngắt kết nối hệ thống|California]] yêu cầu tăng cường chuẩn mã hóa bảo mật và theo dõi sự phát triển tự cải tiến đệ quy của mô hình.
 
 ## Chi tiết
 

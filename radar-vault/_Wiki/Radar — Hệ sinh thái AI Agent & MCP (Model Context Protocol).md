@@ -36,7 +36,7 @@ updated: '2026-10-28'
 - Microsoft giới thiệu HVE Core, một thư viện prompt và quy trình AI được chuẩn hóa cho GitHub Copilot.
 - OpenWorker (phát triển từ [[Radar — Nền tảng phát triển ứng dụng AI và Điều phối Agent (Agent Orchestration)|aisuite]] của [[Radar — Sự phát triển của các mô hình AI chạy cục bộ|Andrew Ng]]) và Deep Agents Code cung cấp các trợ lý AI chạy trực tiếp trên máy tính để thực hiện tác vụ văn phòng và lập trình.
 - Giao thức Model Context Protocol (MCP) bùng nổ với kho lưu trữ `awesome-mcp-servers` tổng hợp hàng loạt máy chủ kết nối LLM với tài nguyên cục bộ.
-- Khung đại lý [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Khung phát triển AI Agent|Agent Zero]] cung cấp cho AI một máy tính Linux ảo (Dockerized) đầy đủ tính năng để thực thi tác vụ phức tạp thay vì chỉ trò chuyện.
+- Khung đại lý [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Khung phát triển AI Agent|Agent Zero]] cung cấp cho AI một máy tính [[Radar — Phát hành máy chủ đồ họa X.Org Server 26.1.0|Linux]] ảo (Dockerized) đầy đủ tính năng để thực thi tác vụ phức tạp thay vì chỉ trò chuyện.
 - [[Radar — Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI|Open Interpreter]] tái triển khai bộ khung Kimi Code bằng Rust để tối ưu hóa hiệu suất của mô hình 3T-class Kimi K3 trên giao diện dòng lệnh.
 - Xuất hiện các kỹ năng (skills) chuyên biệt cho Claude Code và các agent: biên tập video tự động (video-use), hỗ trợ nghiên cứu học thuật (academic-research-skills) và viết tiểu thuyết dài tập (webnovel-writer).
 - Các công cụ quản lý như CC Switch, Workmux và [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Khung phát triển AI Agent|DevSpace]] giúp lập trình viên điều phối, chạy song song nhiều agent và kết nối an toàn LLM với máy cục bộ.

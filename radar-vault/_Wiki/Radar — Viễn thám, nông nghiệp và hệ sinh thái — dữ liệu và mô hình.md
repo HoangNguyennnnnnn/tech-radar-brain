@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - viễn thám
 - rừng ngập mặn
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-17'
 ---
 
 # Viễn thám, nông nghiệp và hệ sinh thái — dữ liệu và mô hình
@@ -49,3 +49,6 @@ updated: 2026-12-04
 - [[2026-11-21_radar_VLRS-Bench_A_Vision-Language_R|VLRS-Bench: A Vision-Language Reasoning Benchmark for Remote Sensing]] · [link](https://arxiv.org/abs/2602.07045) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Bridging_Supervision_Gaps_A_Un|Bridging Supervision Gaps: A Unified Framework for Remote Sensing Change Detection]] · [link](https://arxiv.org/abs/2601.17747) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Beyond_Visual_Fidelity_Benchma|Beyond Visual Fidelity: Benchmarking Super-Resolution Models for Large-Scale Remote Sensing Imagery via Downstream Task Integration]] · [link](https://arxiv.org/abs/2605.00310) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Phân tích Tín hiệu Sinh học, Thị giác-Âm thanh và Nâng cao Chất lượng Ảnh]]

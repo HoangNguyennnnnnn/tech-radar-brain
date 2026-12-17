@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - LingBot-Map
 - Velxio
 - 3D Reconstruction
 - Circuit Simulator
-updated: '2026-10-17'
-status: draft
 source_count: 2
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-10-17'
 ---
 
 # Mô Phỏng Phần Cứng & Dựng Hình 3D Chuỗi Thời Gian

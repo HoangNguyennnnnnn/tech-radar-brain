@@ -83,7 +83,19 @@ Oracle said it immediately sold Microsoft’s abandoned GPUs
 
 Julie Bort 
 
+Perplexity raises at $35B valuation with participation from Nvidia 
+
+Russell Brandom 
+
+OpenAI’s Skydive offers high-speed voice-controlled computer use 
+
+Tim Fernholz 
+
 Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams 
+
+Sarah Perez 
+
+This iPhone app re-creates the iPod — and turns the Duo into an iTunes library 
 
 Sarah Perez 
 
@@ -93,16 +105,4 @@ Ivan Mehta
 
 Government immigration systems around the world exposed millions of people’s passports and travel data 
 
-Zack Whittaker 
-
-Nvidia has reduced CEO Jensen Huang’s salary to $1 
-
-Russell Brandom 
-
-Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses 
-
-Jagmeet Singh 
-
-Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work 
-
-Lucas Ropek
+Zack Whittaker

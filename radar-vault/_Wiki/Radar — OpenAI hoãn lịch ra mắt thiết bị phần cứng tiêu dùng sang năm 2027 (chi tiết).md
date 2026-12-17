@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-12-15'
+updated: '2026-12-17'
 status: draft
 source_count: 2
 ---
@@ -28,5 +28,6 @@ source_count: 2
 - [[2026-12-12_radar_OpenAI_delays_first_look_at_co|OpenAI delays first look at consumer hardware device until 2027]] · [link](https://www.aiaffairs.com/technology/openai-hardware-device-reveal-delayed-2027/) · 📅 Sat, 12 Dec 2026 03:30:55 +0000
 
 ## Liên quan
+- [[Radar — Chiến lược Agent AI và bảo mật của OpenAI hướng tới IPO 2027]]
 - [[Radar — Kế hoạch IPO và Rủi ro Tài chính của OpenAI]]
 - [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI]]

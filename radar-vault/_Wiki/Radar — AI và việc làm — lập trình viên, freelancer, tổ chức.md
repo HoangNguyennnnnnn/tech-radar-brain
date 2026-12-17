@@ -15,7 +15,7 @@ aliases:
 - Job Apocalypse
 - Mental Health
 - Ask HN
-updated: '2026-12-15'
+updated: '2026-12-17'
 status: draft
 source_count: 6
 ---
@@ -52,6 +52,7 @@ source_count: 6
 - [[2026-11-21_radar_We_promoted_developers_into_ar|We promoted developers into architects without informing them]] · [link](https://manidoraisamy.com/developer-to-architect.html) · 📅 Fri, 20 Nov 2026 18:17:51 +0000
 
 ## Liên quan
+- [[Radar — Thực trạng quá tải văn bản do AI tạo ra trong môi trường làm việc]]
 - [[Radar — Thị trường Việc làm Công nghệ (Hacker News)]]
 - [[Radar — Nhận thức về giá trị kỹ năng lập trình và tác động của AI trong phát triển phần]]
 - [[Radar — -Bẫy đồng thuận- trong hệ thống ra quyết định kết hợp Con người - AI]]

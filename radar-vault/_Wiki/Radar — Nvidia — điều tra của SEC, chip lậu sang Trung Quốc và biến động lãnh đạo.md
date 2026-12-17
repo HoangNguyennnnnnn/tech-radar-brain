@@ -1,19 +1,15 @@
 ---
 type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
+tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
 aliases: ["SEC", "kiểm soát xuất khẩu", "Jensen Huang", "Trung Quốc", "Howard Lutnick", "FBI", "BIS", "Megaspeed", "Mellanox"]
-updated: '2026-12-15'
+updated: 2026-12-17
 status: draft
-source_count: 21
+source_count: 23
 ---
 
 # Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo
 
-> ⚠️ Vấn đề · 21 nguồn · 🗓 🔄 Cập nhật 2026-12-15
+> ⚠️ Vấn đề · 23 nguồn · 🗓 🔄 Cập nhật 2026-12-17
 
 ## Vấn đề
 
@@ -30,18 +26,23 @@ source_count: 21
 - CEO Jensen Huang bị điều tra điều trần kín về các thiết bị cá nhân không bảo mật và nghi vấn mối quan hệ gián điệp ảnh hưởng đến việc xuất khẩu chip. · 🗓 2026-12-15
 - Đạo luật MATCH Act của Mỹ đe dọa ép buộc ASML ngừng bán và bảo dưỡng các máy quang khắc thế hệ cũ cho thị trường Trung Quốc. · 🗓 2026-12-15
 - Cổ phiếu Nvidia bốc hơi hơn 40% giá trị so với đỉnh tháng 10 do các cuộc điều tra từ SEC, Bộ Tư pháp và Bộ Thương mại Mỹ. · 🗓 2026-12-15
+- Mỹ thắt chặt kiểm soát xuất khẩu chip AI khiến Nvidia phải dừng giao các dòng chip hạ cấp đã tuân thủ trước đó (L20, RTX Pro) sang thị trường Trung Quốc. · 🗓 2026-12-17
+- Áp lực từ việc nới thời hạn thanh toán cho Amazon (364 ngày) và Meta (90 ngày) khiến nhà đầu tư lo ngại về chất lượng doanh thu và dòng tiền của Nvidia. · 🗓 2026-12-17
 
 ## Điểm chính
 
-- Bốn thượng nghị sĩ Mỹ yêu cầu Bộ Thương mại đình chỉ giấy phép xuất khẩu chip Nvidia sang Trung Quốc và Đông Nam Á.
-- CEO Jensen Huang điều trần trước Ủy ban Tình báo Hạ viện Mỹ; SEC mở điều tra các nghi vấn thao túng thị trường và công bố thông tin sai lệch.
-- Thủ tướng Hà Lan sẽ thảo luận với Tổng thống Mỹ về rủi ro từ đạo luật MATCH Act đối với doanh số của ASML.
+- Nvidia nới thời hạn thanh toán tiền mua chip AI cho Amazon lên 364 ngày và Meta lên 90 ngày.
+- Tạm dừng xuất khẩu các dòng chip AI tuân thủ quy định xuất khẩu sang Trung Quốc như L20, RTX Pro 5000/6000D và hủy đơn giao RTX Pro 5500.
+- Doanh thu từ Trung Quốc trong Q3/2026 của Nvidia đạt 11,05 tỷ USD, nhưng giá cổ phiếu NVDA đã giảm 46% trong quý hiện tại.
+- Thượng viện Mỹ yêu cầu báo cáo minh bạch về các quyết định cấp phép xuất khẩu chip.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo (chi tiết)|Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo — chi tiết]]
 
-## Nguồn (21)
+## Nguồn (23)
+- [[2026-12-17_radar_Nvidia_Reportedly_Extends_AI_C|Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers – Stops Sale Of Approved Chips To Chinese Customers]] · [link](https://digestai.news/story/nvidia-grants-amazon-and-meta-extended-payment-terms-for-ai-chips?utm_source=rss) · 📅 Tue, 15 Dec 2026 05:50:14 GMT
+- [[2026-12-17_radar_China_says_Trump_was_willing_t|China says Trump was willing to export more chips as US senators seek tighter controls]] · [link](https://www.aiaffairs.com/government/china-trump-xi-chip-exports-congress-controls/) · 📅 Wed, 16 Dec 2026 17:50:57 +0000
 - [[2026-12-15_radar_Four_senators_ask_Lutnick_to_h|Four senators ask Lutnick to halt Nvidia chip export licences]] · [link](https://www.aiaffairs.com/government/senators-lutnick-nvidia-chip-export-licences/) · 📅 Mon, 14 Dec 2026 22:20:55 +0000
 - [[2026-12-15_radar_Dutch_PM_Jetten_to_raise_propo|Dutch PM Jetten to raise proposed US curbs on ASML in China with Trump at G20]] · [link](https://www.aiaffairs.com/government/jetten-trump-g20-match-act-asml-china-sales/) · 📅 Mon, 14 Dec 2026 17:15:58 +0000
 - [[2026-12-15_radar_Nvidia_CEO_Jensen_Huang_faces_|Nvidia CEO Jensen Huang faces new congressional hearings over alleged spy affair]] · [link](https://digestai.news/story/nvidia-ceo-jensen-huang-faces-new-congressional-hearings-over-alleged?utm_source=rss) · 📅 Sat, 12 Dec 2026 12:00:35 GMT
@@ -63,6 +64,3 @@ source_count: 21
 - [[2026-11-24_radar_Nvidia_Reinstates_Jensen_Huang|Nvidia Reinstates Jensen Huang as CEO]] · [link](https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html) · 📅 Mon, 23 Nov 2026 14:00:18 +0000
 - [[2026-11-23_radar_What_Happened_to_Silicon_Valle|What Happened to Silicon Valley?]] · [link](https://www.oreilly.com/radar/what-happened-to-silicon-valley/) · 📅 Sun, 22 Nov 2026 19:20:15 +0000
 - [[2026-11-21_radar_US_SECs_Nvidia_probe_is_examin|US SEC's Nvidia probe is examining potential accounting issues – sources]] · [link](https://www.marketscreener.com/news/us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say-ce785ed3dd8ff627) · 📅 Fri, 20 Nov 2026 20:22:41 +0000
-
-## Liên quan
-- [[Radar — Xác định Phần cứng GPU Qua Dấu vết Trọng số Mô hình PyTorch]]

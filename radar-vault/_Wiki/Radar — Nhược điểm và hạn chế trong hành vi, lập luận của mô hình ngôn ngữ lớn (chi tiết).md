@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-updated: '2026-12-16'
+updated: '2026-12-17'
 status: draft
 source_count: 5
 ---
@@ -30,4 +30,5 @@ Về mặt hành vi tương tác, thử nghiệm trên 32 mô hình open-weight 
 - [[2026-12-09_radar_Seeing_Is_Not_Using_Revisiting|Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models]] · [link](https://arxiv.org/abs/2612.11792) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Rủi ro An toàn, Học Ngầm và Lỗi Tối ưu hóa Căn chỉnh trong Mô hình Ngôn ngữ Lớn]]
 - [[Radar — Nghiên cứu về Bias và Tổng quát hóa (OOD)]]

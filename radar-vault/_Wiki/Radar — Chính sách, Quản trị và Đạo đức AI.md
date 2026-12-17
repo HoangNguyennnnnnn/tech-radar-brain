@@ -9,7 +9,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-16'
+updated: '2026-12-17'
 ---
 
 # Chính sách, Quản trị và Đạo đức AI
@@ -32,6 +32,7 @@ updated: '2026-12-16'
 - [[2026-07-03_radar_Bounded_Morality_Defining_the_|Bounded Morality: Defining the Space of Moral Computation]] · [link](https://arxiv.org/abs/2607.00002) · 📅 Thu, 02 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — OpenAI đề xuất thành lập Cơ quan An toàn AI Liên bang]]
 - [[Radar — Quản trị AI và Chính sách toàn cầu]]
 - [[Radar — Chính sách và Quản lý AI (chi tiết)]]
 - [[Radar — Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ (chi tiết)]]

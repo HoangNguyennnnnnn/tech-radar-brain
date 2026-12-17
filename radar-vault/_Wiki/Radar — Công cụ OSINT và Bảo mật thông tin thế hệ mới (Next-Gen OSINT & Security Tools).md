@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Web-Check
 - Blackbird
@@ -15,6 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-12-15'
 ---
 
@@ -30,7 +30,7 @@ updated: '2026-12-15'
 - witr giải quyết câu hỏi "Tại sao tiến trình này lại chạy?" bằng cách truy vết chuỗi nguyên nhân khởi chạy của bất kỳ tiến trình, cổng mạng hay container nào.
 - Blackbird là công cụ OSINT mạnh mẽ hỗ trợ tìm kiếm tài khoản theo username và email trên hơn 600 nền tảng, tích hợp phân tích hồ sơ bằng AI miễn phí.
 - Legendary OSINT tổng hợp danh sách đồ sộ các công cụ và tài nguyên [[Radar — Bảo mật, OSINT & Công cụ Hacking|OSINT]] phục vụ cho điều tra gian lận, phân tích [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]] và tình báo an ninh mạng.
-- Kudu cung cấp giải pháp dọn dẹp hệ thống và quét bảo mật mã nguồn mở, hoàn toàn miễn phí và không chứa quảng cáo hay telemetry cho [[Radar — Hệ điều hành & Tương tác người dùng|Windows]], [[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính|macOS]], Linux.
+- Kudu cung cấp giải pháp dọn dẹp hệ thống và quét bảo mật mã nguồn mở, hoàn toàn miễn phí và không chứa quảng cáo hay telemetry cho [[Radar — Hệ điều hành & Tương tác người dùng|Windows]], [[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính|macOS]], [[Radar — Phát hành máy chủ đồ họa X.Org Server 26.1.0|Linux]].
 
 ## Chi tiết
 

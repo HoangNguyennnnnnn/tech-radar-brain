@@ -11,7 +11,7 @@ aliases:
 - Innovation Window
 - Fourier Domain
 - Sheaf Neural Networks
-updated: '2026-12-09'
+updated: '2026-12-17'
 status: draft
 source_count: 4
 ---
@@ -39,6 +39,7 @@ source_count: 4
 - [[2026-12-09_radar_Learned_Relied_Upon_or_Necessa|Learned, Relied Upon, or Necessary? Separating Checkpoint Dependence from Task-Level Value in Sheaf Graph Neural Networks]] · [link](https://arxiv.org/abs/2607.25387) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Nghiên cứu lý thuyết chuỗi thời gian không gian định hình vùng chuyển động]]
 - [[Radar — Mô hình Sinh Flow Matching trong Khoa học Tự nhiên & Vũ trụ (chi tiết)]]
 - [[Radar — Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý]]
 - [[Radar — Thuật toán chuỗi thời gian động và lý thuyết tự động chứng minh toán học]]

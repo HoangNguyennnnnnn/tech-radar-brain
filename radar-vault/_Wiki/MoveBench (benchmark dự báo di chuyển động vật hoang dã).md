@@ -73,7 +73,7 @@ Kiểu MoveBench:    "phân phối nơi nó có thể ở" → chấm bằng ENE
 |---|---|
 | Baseline | "đứng yên"; correlated random walk (CRW — đi ngẫu nhiên có quán tính hướng) |
 | Thống kê | [[Step-selection function (SSF, iSSF)|iSSF]] ([[Step-selection function (SSF, iSSF)|integrated step-selection function]]) đầu tuyến tính |
-| Học máy | iSSF đầu MLP |
+| Học máy | [[Step-selection function (SSF, iSSF)|iSSF]] đầu MLP |
 | Deep learning | deepSSF (CNN đọc raster); MoveFormer (transformer, train chung nhiều nghiên cứu) |
 
 ## Phát hiện chính
@@ -96,5 +96,5 @@ Kiểu MoveBench:    "phân phối nơi nó có thể ở" → chấm bằng ENE
 Thiết kế khu bảo tồn và hành lang di cư, dự báo xung đột người–động vật (đường [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]], nông trại), đánh giá tác động biến đổi khí hậu lên tuyến di chuyển.
 
 ## Liên quan
-- Step-selection function (SSF, iSSF) · Energy score (thước đo dự báo xác suất)
+- Step-selection function (SSF, iSSF) · [[Energy score (thước đo dự báo xác suất)]]
 - Cùng nhóm Sara Beery tại NeurIPS 2026: [[ACORN (Active Continuous-Score Occupancy Modeling)]]

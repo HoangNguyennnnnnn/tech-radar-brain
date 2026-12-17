@@ -1,5 +1,10 @@
 ---
 type: note
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
 aliases:
 - Google Search Console API
 - SmarterX
@@ -7,40 +12,38 @@ aliases:
 - Generative Search Ads
 - ChatGPT Ads
 - GA4 Integration
-source_count: 4
+- Google Analytics
+- Search Console
+- AI Overviews
+- AI Mode
+updated: '2026-12-17'
 status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
-updated: '2026-12-13'
+source_count: 5
 ---
 
 # Phân tích SEO và quảng cáo dựa trên AI
 
-> 📈 Xu hướng · 4 nguồn · 🗓 🆕 Mới 2026-12-10
+> 📄 Thông tin · 5 nguồn · 🗓 🔄 Cập nhật 2026-12-17
 
 ## Điểm chính
 
-- Google Search Console API bổ sung các chỉ số đo lường hiển thị Generative AI (AI Overviews, AI Mode, Discover).
-- WPP Media nâng dự báo tăng trưởng doanh thu quảng cáo toàn cầu năm 2026 lên 11% nhờ sự bùng nổ của quảng cáo tìm kiếm AI.
-- SmarterX rút ngắn thời gian lập báo cáo nghiên cứu thị trường từ nhiều tuần xuống còn 1 ngày nhờ quy trình AI 4 bước.
-- OpenAI cho phép người dùng [[Radar — Mô Hình Quảng Cáo Trực Tiếp Trong Tìm Kiếm và Chatbot AI|ChatGPT Ads]] tích hợp dữ liệu Google Analytics 4 (GA4) để theo dõi hiệu quả chuyển đổi.
+- Google bổ sung báo cáo "Generative AI" trong Google Analytics cho một số người dùng từ giữa tháng 12/2026.
+- Theo dõi các chỉ số Lượt hiển thị (Impressions), Lượt nhấp (Clicks) và Tỷ lệ nhấp (CTR) từ tính năng AI Overviews và AI Mode.
+- Yêu cầu liên kết tài khoản Search Console với Google Analytics, không mất thêm chi phí.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Phân tích SEO và quảng cáo dựa trên AI (chi tiết)|Phân tích SEO và quảng cáo dựa trên AI — chi tiết]]
 
-## Nguồn (4)
+## Nguồn (5)
+- [[2026-12-17_radar_Google_adds_generative_AI_sear|Google adds generative AI search report to Analytics for some users]] · [link](https://digestai.news/story/google-adds-generative-ai-search-report-to-analytics-for-some-users?utm_source=rss) · 📅 Wed, 16 Dec 2026 12:08:00 GMT
 - [[2026-12-10_radar_Google_adds_generative_AI_metr|Google adds generative AI metrics to Search Console API]] · [link](https://digestai.news/story/google-adds-generative-ai-metrics-to-search-console-api?utm_source=rss) · 📅 Wed, 09 Dec 2026 00:00:00 GMT
 - [[2026-12-10_radar_SmarterX_cuts_AI_research_repo|SmarterX cuts AI research report time to one day]] · [link](https://digestai.news/story/smarterx-cuts-ai-research-report-time-to-one-day?utm_source=rss) · 📅 Tue, 08 Dec 2026 14:00:03 GMT
 - [[2026-12-10_radar_WPP_raises_2026_global_ad_grow|WPP raises 2026 global ad growth forecast to 11% on AI search ad surge]] · [link](https://digestai.news/story/wpp-raises-2026-global-ad-growth-forecast-to-11-on-ai-search-ad-surge?utm_source=rss) · 📅 Mon, 07 Dec 2026 12:15:00 GMT
 - [[2026-12-10_radar_OpenAI_lets_ChatGPT_Ads_users_|OpenAI lets ChatGPT Ads users import GA4 data in new beta]] · [link](https://digestai.news/story/openai-lets-chatgpt-ads-users-import-ga4-data-in-new-beta?utm_source=rss) · 📅 Mon, 07 Dec 2026 11:00:27 GMT
 
 ## Liên quan
-- [[Radar — AI trong Marketing và Tìm kiếm]]
-- [[Radar — Xu hướng Bùng nổ Lưu lượng Token và Sự Trỗi dậy của AI Agent]]
-- [[Radar — Các Công Ty Quảng Cáo Đẩy Mạnh Tăng Trưởng Nhờ Tự Động Hóa AI]]
-- [[Radar — Các Công Ty Quảng Cáo Đẩy Mạnh Tăng Trưởng Nhờ Tự Động Hóa AI (chi tiết)]]
-- [[Radar — Mô Hình Quảng Cáo Trực Tiếp Trong Tìm Kiếm và Chatbot AI]]
+- [[Radar — Chiến Lược Tối Ưu Hóa Hiển Thị Brand và SEO Trong Kỷ Nguyên Tìm Kiếm AI]]
+- [[Radar — Tính năng tự động tạo tiêu đề ngắn trên Google Merchant Center]]
+- [[Radar — Cập nhật Thuật toán Tìm kiếm Google và Tỉ lệ Nhấp chuột của AI Overview (chi tiết)]]
+- [[Radar — Cập nhật Thuật toán Tìm kiếm Google và Tỉ lệ Nhấp chuột của AI Overview]]

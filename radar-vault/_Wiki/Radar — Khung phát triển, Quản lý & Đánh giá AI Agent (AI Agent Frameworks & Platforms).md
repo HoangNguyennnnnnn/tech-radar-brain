@@ -10,33 +10,35 @@ aliases:
 - Dyad
 - SkillMediator
 - agentest
-source_count: 13
+source_count: 15
 status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/thông-tin
+- radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-12-09'
+updated: '2026-12-17'
 ---
 
 # Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)
 
-> 📄 Thông tin · 13 nguồn · 🗓 🔄 Cập nhật 2026-12-09
+> 🔬 Nghiên cứu · 15 nguồn · 🗓 🔄 Cập nhật 2026-12-17
 
 ## Điểm chính
 
-- SkillMediator thiết lập 3 cổng kiểm soát (vật lý, ủy quyền tác vụ, chứa hành vi) để chặn các kỹ năng (skills) độc hại của agent trước khi thi hành.
-- Bộ công cụ agentest cung cấp 110 thiết kế kiểm thử mã nguồn mở giúp xác minh hành vi thực tế của agent sử dụng công cụ qua dữ liệu vết OpenTelemetry GenAI.
-- RoboCommons là khung đánh giá tiến hoá mở dành cho chính sách robot tổng quát, tích hợp trình xác minh tự động đạt độ chính xác 98.5%.
-- ProxyPilot chứng minh khả năng tấn công đối kháng vật lý (physical adversarial patch) làm sai lệch quyết định của các mô hình VLA và [[World-Action Models|WAM]] trên robot thực.
+- Nghiên cứu SkillSkepticBench chỉ ra các bộ thử nghiệm môi trường đơn lẻ chưa thể phân biệt chính xác khả năng áp dụng kỹ năng thực tế của [[AI Agent]] với việc tuân thủ mù quáng.
+- Đánh giá trên DeepSeek-v4.1-Flash và Claude-Haiku-4.5 cho thấy sự cần thiết của các bài kiểm tra được đăng ký trước và kiểm toán lỗi kỹ thuật nghiêm ngặt.
+- Phương pháp SkillRefiner giúp tinh chỉnh kỹ năng của Agent AI ngoại tuyến (offline) từ dữ liệu lịch sử thực thi mà không cần tạo vòng lặp chạy lại (rollout).
+- SkillRefiner giảm từ 1,4 đến 42 lần lượng token sử dụng so với các phương pháp tinh chỉnh khác, đồng thời vượt trội hơn các hướng dẫn do con người hoặc LLM tự viết.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms) (chi tiết)|Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms) — chi tiết]]
 
-## Nguồn (13)
+## Nguồn (15)
+- [[2026-12-17_radar_SkillSkepticBench_Auditing_Ski|SkillSkepticBench: Auditing Skill Applicability and Precondition Gating via Counterfactual Pairs]] · [link](https://arxiv.org/abs/2612.23635) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+- [[2026-12-17_radar_SkillRefiner_Offline_Skill_Ref|SkillRefiner: Offline Skill Refinement from Historical Agent Traces]] · [link](https://arxiv.org/abs/2612.22969) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_Right_Tool_Wrong_Task_Stopping|Right Tool, Wrong Task: Stopping Malicious Agent Skills Before They Act]] · [link](https://arxiv.org/abs/2612.11838) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_Testing_What_Agents_Do_An_Open|Testing What Agents Do: An Open Checklist of 110 Test Designs and an Offline, Deterministic Runner for Tool-Using LLM Agents]] · [link](https://arxiv.org/abs/2612.11767) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_Task-agnostic_Agent_Based_Adve|Task-agnostic Agent Based Adversarial Policy Learning against Deep Reinforcement Learning in General Environments]] · [link](https://arxiv.org/abs/2510.10937) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
@@ -52,6 +54,6 @@ updated: '2026-12-09'
 - [[2026-10-10_radar_dyad-shdyad|dyad-sh/dyad]] · [link](https://github.com/dyad-sh/dyad)
 
 ## Liên quan
-- [[Radar — Khung phát triển & Kỹ năng cho AI Agent]]
-- [[Radar — Khung phát triển (Framework) & Đánh giá (Benchmark) AI Agent (chi tiết)]]
-- [[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent]]
+- [[Radar — Rủi ro chuỗi cung ứng và giám sát AI agent — mô hình tải về, skill, runtime (chi tiết)]]
+- [[Radar — Đánh giá Năng lực và Kiểm thử AI Agent trong Doanh nghiệp và Y tế]]
+- [[Radar — Agent skill — hiệu quả thật, ghép nối và tái dùng an toàn]]

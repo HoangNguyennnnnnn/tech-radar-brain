@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Model Context Protocol
 - MCP Server
@@ -12,12 +11,13 @@ aliases:
 - Escrcpy
 - PostHog
 source_count: 9
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-10-17'
 ---
 

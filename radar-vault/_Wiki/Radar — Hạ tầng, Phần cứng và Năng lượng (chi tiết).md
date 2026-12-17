@@ -19,7 +19,7 @@ updated: '2026-07-12'
 Dưới đây là bản cập nhật tổng hợp tin công nghệ đã được tích hợp toàn bộ thông tin cũ và mới một cách hệ thống, đầy đủ và gọn gàng:
 
 ### 1. Hạ tầng, Phần cứng và Năng lượng cho AI
-* **Xu hướng tự chủ phần cứng**: Ngành công nghiệp đang chuyển dịch mạnh mẽ sang việc tự chủ phần cứng. OpenAI đã công bố kế hoạch phát triển chip suy luận "Jalapeño" hợp tác với Broadcom.
+* **Xu hướng tự chủ phần cứng**: Ngành công nghiệp đang chuyển dịch mạnh mẽ sang việc tự chủ phần cứng. OpenAI đã công bố kế hoạch phát triển chip suy luận "[[Radar — Chip AI Jalapeño của OpenAI|Jalapeño]]" hợp tác với Broadcom.
 * **Hạ tầng năng lượng**: 
   * Nhu cầu năng lượng khổng lồ cho AI thúc đẩy các dự án lớn, tiêu biểu là việc Microsoft mua điện từ nhà máy hạt nhân Three Mile Island, dẫn đến các vụ bê bối tài chính liên quan đến giao dịch nội gián.
   * ZTE đang tích hợp hạ tầng năng lượng với hạ tầng số để hỗ trợ các [[Radar — Tình hình tài chính và nguy cơ gián đoạn hạ tầng trung tâm dữ liệu AI|trung tâm dữ liệu AI]].

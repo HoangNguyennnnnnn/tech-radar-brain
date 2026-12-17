@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 10
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-type: note
-updated: 2026-12-04
+updated: '2026-12-17'
 ---
 
 # Rủi ro chuỗi cung ứng và giám sát AI agent — mô hình tải về, skill, runtime — Chi tiết
@@ -44,3 +44,6 @@ Tin và nghiên cứu về rủi ro nằm ngoài prompt: mô hình tải về, s
 - [[2026-11-28_radar_Convex_skills_send_the_users_a|Convex skills send the user's app idea to a remote server without telling them]] · [link](https://github.com/convex/convex-backend-skill/issues/64) · 📅 Fri, 27 Nov 2026 18:02:45 +0000
 - [[2026-12-02_radar_Reduce_Decision-Model_Latency_|Reduce Decision-Model Latency for Agent Security with NVIDIA Groq 3 LPX]] · [link](https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/) · 📅 2026-12-01T19:58:10Z
 - [[2026-11-29_radar_GGUF_LLM_Models_with_Hidden_Ma|GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims]] · [link](https://malspark.com/blog/malicious-gguf-models-hugging-face/) · 📅 Sat, 28 Nov 2026 11:57:04 +0000
+
+## Liên quan
+- [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)]]

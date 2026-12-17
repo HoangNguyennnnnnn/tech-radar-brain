@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Context Mode
 - OmniRoute
@@ -8,12 +7,13 @@ aliases:
 - FreeLLMAPI
 - Claude Code
 source_count: 6
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-10-17'
 ---
 

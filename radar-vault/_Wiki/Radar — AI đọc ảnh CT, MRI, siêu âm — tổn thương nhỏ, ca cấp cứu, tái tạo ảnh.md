@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - chẩn đoán hình ảnh
 - chụp CT
@@ -16,8 +17,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-17'
 ---
 
 # AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh
@@ -53,3 +53,6 @@ updated: 2026-12-04
 - [[2026-11-21_radar_Diagnostic_Accuracy_and_Naviga|Diagnostic Accuracy and Navigation Behavior of Vision-Language Model Agents Reading Emergency CT and MRI Examinations]] · [link](https://arxiv.org/abs/2611.23480) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Component-Adaptive_and_Lesion-|Component-Adaptive and Lesion-Level Supervision for Improved Small Structure Segmentation in Brain MRI]] · [link](https://arxiv.org/abs/2604.08015) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_CAG-VLM_Fine-Tuning_of_a_Large|CAG-VLM: Fine-Tuning of a Large-Scale Model to Recognize Angiographic Images for Next-Generation Diagnostic Systems]] · [link](https://arxiv.org/abs/2505.04964) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — AI trong Chẩn đoán Hình ảnh Y tế và Phẫu thuật]]

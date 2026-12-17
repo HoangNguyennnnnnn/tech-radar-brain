@@ -11,7 +11,7 @@ aliases:
 - Chrome AI skills
 - Personal Intelligence
 - Google Pay
-updated: '2026-12-15'
+updated: '2026-12-17'
 status: draft
 source_count: 4
 ---
@@ -39,6 +39,7 @@ source_count: 4
 - [[2026-12-15_radar_Google_rolls_out_Gemini_minis_|Google rolls out Gemini 'minis' AI agents for enterprise teams]] · [link](https://digestai.news/story/google-rolls-out-gemini-minis-for-global-business-teams?utm_source=rss) · 📅 Wed, 09 Dec 2026 10:25:00 GMT
 
 ## Liên quan
+- [[Radar — Sự mở rộng của các Agent AI cá nhân trên thiết bị di động Meta Muse và Google]]
 - [[Radar — Mở rộng hệ sinh thái ứng dụng kết nối trên Google Gemini]]
 - [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]
 - [[Radar — Hợp tác Scale AI và Google Cloud triển khai AI Agent doanh nghiệp]]

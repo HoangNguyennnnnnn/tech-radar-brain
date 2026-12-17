@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 12
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-10-17'
-status: draft
-source_count: 12
 ---
 
 # Công cụ hỗ trợ AI Agent & Tối ưu hóa Prompt — Chi tiết

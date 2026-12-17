@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-15
+updated: '2026-12-17'
 ---
 
 # Công bố 72 Bộ Dữ liệu Huấn luyện Mở Nemotron của Nvidia — Chi tiết
@@ -22,3 +22,6 @@ Nvidia đã đăng tải chi tiết và mở cửa 72 bộ dữ liệu dùng đ�
 
 ## Nguồn (1)
 - [[2026-12-13_radar_Nvidia_details_72_open_trainin|Nvidia details 72 open training datasets behind its Nemotron 3 and 3.5 models]] · [link](https://digestai.news/story/nvidia-details-72-open-training-datasets-behind-its-nemotron-3-and-3-5?utm_source=rss) · 📅 Thu, 10 Dec 2026 19:15:09 GMT
+
+## Liên quan
+- [[Radar — Kiến trúc Mô hình Quyết định Không Sinh văn bản]]

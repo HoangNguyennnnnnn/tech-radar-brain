@@ -11,7 +11,7 @@ aliases:
 - Computer Science
 - Human Thinking
 - Cognitive Atrophy
-updated: '2026-12-10'
+updated: '2026-12-17'
 status: draft
 source_count: 1
 ---
@@ -35,5 +35,6 @@ source_count: 1
 - [[2026-12-10_radar_Donald_Knuth_says_AI_makes_thi|Donald Knuth says AI makes thinking easier, not harder]] · [link](https://digestai.news/story/donald-knuth-says-ai-makes-thinking-easier-not-harder?utm_source=rss) · 📅 Fri, 04 Dec 2026 00:00:00 GMT
 
 ## Liên quan
+- [[Radar — Phương pháp Luận Giải quyết Vấn đề trong Kỷ nguyên AI]]
 - [[Radar — Góc nhìn và Lịch sử Phát triển Trí tuệ Nhân tạo (chi tiết)]]
 - [[Radar — Góc nhìn và Lịch sử Phát triển Trí tuệ Nhân tạo]]

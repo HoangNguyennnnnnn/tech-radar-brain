@@ -12,7 +12,7 @@ aliases:
 - Early Intervention
 - Safety Safeguards
 - Timeout
-updated: '2026-12-15'
+updated: '2026-12-17'
 status: draft
 source_count: 2
 ---
@@ -37,5 +37,6 @@ source_count: 2
 - [[2026-12-10_radar_OpenAI_adds_violence-preventio|OpenAI adds violence-prevention safeguards to ChatGPT with Moonshot]] · [link](https://digestai.news/story/openai-adds-violence-prevention-safeguards-to-chatgpt-with-moonshot?utm_source=rss) · 📅 Thu, 03 Dec 2026 12:00:00 GMT
 
 ## Liên quan
+- [[Radar — Vụ kiện OpenAI liên quan đến vụ xả súng học đường tại Canada]]
 - [[Radar — Ứng dụng và tài nguyên phát triển AI từ OpenAI]]
 - [[Radar — OpenAI Thay đổi Chiến lược Sản phẩm Tiêu dùng]]

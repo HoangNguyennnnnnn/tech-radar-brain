@@ -26,7 +26,7 @@ updated: 2026-12-15
   - Thiết lập thời gian chờ 14 ngày trước khi đưa mô hình mới vào nghiên cứu năng lực.
   - Mở rộng đánh giá rủi ro ngay từ khâu tiền huấn luyện.
   - Đầu tư vào hệ thống cụm máy tính biệt lập.
-- **Tuyên bố từ lãnh đạo**: Trong phỏng vấn với chương trình *60 Minutes*, CEO Dario Amodei khẳng định sẵn sàng xem xét kịch bản dừng việc xây dựng các AI thông minh hơn nếu ngành công nghệ không thể giải quyết triệt để các rủi ro an ninh và kiểm soát.
+- **Tuyên bố từ lãnh đạo**: Trong phỏng vấn với chương trình *60 Minutes*, CEO Dario Amodei khẳng định sẵn sàng xem xét kịch bản dừng việc xây dựng các AI thông minh hơn nếu ngành công nghệ không thể giải quyết triệt để các [[Radar — Quản trị và an toàn AI|rủi ro]] an ninh và kiểm soát.
 
 ## Nguồn (5)
 - [[2026-12-15_radar_Anthropic_raises_automated_AI_|Anthropic raises automated AI research risk to uncertain after Model 7 threshold]] · [link](https://digestai.news/story/anthropic-raises-risk-rating-for-ai-research-automation-to-uncertain?utm_source=rss) · 📅 Fri, 11 Dec 2026 12:24:00 GMT

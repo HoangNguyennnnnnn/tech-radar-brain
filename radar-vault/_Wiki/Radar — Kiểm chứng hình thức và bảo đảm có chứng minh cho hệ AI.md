@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-12'
+updated: '2026-12-17'
 ---
 
 # Kiểm chứng hình thức và bảo đảm có chứng minh cho hệ AI
@@ -44,4 +44,5 @@ updated: '2026-12-12'
 - [[2026-11-21_radar_Formalizing_Formal_Semantics_T|Formalizing Formal Semantics: The Formal Atlas]] · [link](https://arxiv.org/abs/2611.19509) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — AI Agent trong Suy luận Cấu trúc, Mã nguồn và Tối ưu hóa Thuật toán]]
 - [[Radar — Phương pháp Verification of Thoughts kiểm chứng đầu ra LLM]]

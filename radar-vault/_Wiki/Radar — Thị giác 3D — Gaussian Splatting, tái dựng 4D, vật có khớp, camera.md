@@ -1,4 +1,10 @@
 ---
+type: note
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
 aliases:
 - tái dựng 3D
 - tái dựng 4D
@@ -9,35 +15,34 @@ aliases:
 - GRACE
 - ExRaGS
 - phát hiện bất thường 3D
-source_count: 17
+- 3D Gaussian Splatting
+updated: '2026-12-17'
 status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
-type: note
-updated: '2026-12-04'
+source_count: 22
 ---
 
 # Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera
 
-> 🔬 Nghiên cứu · 17 nguồn · 🗓 🔄 Cập nhật 2026-12-04
+> 🔬 Nghiên cứu · 22 nguồn · 🗓 🔄 Cập nhật 2026-12-17
 
 ## Điểm chính
 
-- [[Gaussian Splatting]]: cảnh động chuyển động nhanh — phương pháp hiện có tụt 1,1–4,0 dB PSNR ở cảnh múa nhanh (VersionGS) [[2026-11-27_radar_VersionGS_Compact_and_Motion-R|nguồn]]; HDR nhanh gấp 1.000 lần (HDR-GS) [[2026-11-21_radar_HDR-GS_Efficient_High_Dynamic_|nguồn]]; môi trường tán xạ như nước, sương, khói (FoamSurf) [[2026-11-27_radar_FoamSurf_A_Voronoi-Surfel_Repr|nguồn]].
-- Tái dựng từ video: trên [[Radar — VLM cho video và suy luận không gian|video dài]], chính sự [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|quên]] giới hạn tái dựng 4D feed-forward (Recall4D) [[2026-11-27_radar_Recall4D_Forgetting_Not_Misali|nguồn]]; [[Radar — Lý thuyết, Tiền huấn luyện & Cơ chế Hoạt động của LLM|transformer]] hình học trực tuyến thời gian tuyến tính [[2026-11-27_radar_Linear-Time_Online_Visual_Geom|nguồn]]; đồng bộ nhiều video qua quan hệ vật thể 3D [[2026-11-27_radar_Synchronizing_Cameras_via_3D_O|nguồn]].
-- Vật có khớp: dựng mesh kín và khớp từ hai trạng thái (ArtTet) [[2026-11-27_radar_ArtTet_Watertight_Part_Meshes_|nguồn]]; dựng cây động học từ video RGB-D (ArtKit) [[2026-11-27_radar_ArtKit_Motion-Driven_Re-Segmen|nguồn]].
-- Camera và hình học: mô hình camera radiometric [[2026-11-21_radar_Real_Cameras_are_Radiometric|nguồn]]; tái dựng ở góc nhìn cực đoan (Infer3D) [[2026-11-21_radar_Infer3D_Inverse_Generative_Mod|nguồn]]; stereo có học tiên nghiệm hình dạng không [[2026-11-21_radar_Do_Deep_Stereo_Models_Learn_Sh|nguồn]]; định vị thước đo thật từ một camera cộng IMU (Accord) [[2026-11-21_radar_Accord_Universal_Online_Metric|nguồn]].
-- Dựng cảnh: agent LLM dựng cảnh đường phố 3D đầy đủ từ video và [[Radar — Xe tự hành và physical AI — dữ liệu tổng hợp, cảnh nguy hiểm, mô hình trên xe|LiDAR]] (ARC3D) [[2026-12-03_radar_ARC3D_Agentic_Reconstruction_o|nguồn]]; mô hình dựng một lượt cho nhiều loại camera (GRACE) [[2026-12-03_radar_GRACE_Generalizable_Reconstruc|nguồn]]; mô phỏng radar bằng [[Gaussian Splatting]] (ExRaGS) [[2026-12-03_radar_ExRaGS_Explaining_Radar_Observ|nguồn]].
-- Sửa chi tiết 3D Gaussian (AGPO) [[2026-12-03_radar_AGPO_Anchor-guided_progressive|nguồn]]; chọn cách sinh lỗi giả cho phát hiện bất thường 3D không cần nhãn [[2026-12-03_radar_A_Label-Free_Rule_for_Choosing|nguồn]].
+- Khung TV-GS nén dữ liệu 3DGS động thành các video triplane tương thích trực tiếp với chuẩn nén 2D.
+- RigidPE mã hóa vị trí 3D dưới dạng phép biến đổi hình học SE(3) giúp cải thiện độ chính xác cho Multi-View Transformer.
+- PivotSplat tổng hợp 3DGS dạng feed-forward từ nhiều góc nhìn dày đặc không cần tối ưu hóa riêng từng cảnh.
+- Phương pháp Minimum Cost Multicut giải quyết triệt để bài toán định danh đối tượng 3D đa góc nhìn mà không phụ thuộc vào mô hình end-to-end.
+- Kỹ thuật Distillation với Feature Fields giúp học biểu diễn không giám sát từ dữ liệu góc nhìn hạn chế dựa trên tiền đề hình học 3D.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera (chi tiết)|Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera — chi tiết]]
 
-## Nguồn (17)
+## Nguồn (22)
+- [[2026-12-17_radar_TV-GS_Triplane_Video-based_Dyn|TV-GS: Triplane Video-based Dynamic 3D Gaussian Splatting Representation for 2D Video Coding]] · [link](https://arxiv.org/abs/2612.23454) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+- [[2026-12-17_radar_Rigid_Positional_Encoding_for_|Rigid Positional Encoding for Multi-View Transformers]] · [link](https://arxiv.org/abs/2612.23668) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+- [[2026-12-17_radar_PivotSplat_Geometrically_Accur|PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views]] · [link](https://arxiv.org/abs/2612.23577) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+- [[2026-12-17_radar_Learning_Affinities_Optimizing|Learning Affinities, Optimizing Identities: Minimum Cost Multicut for 3D Object Mapping]] · [link](https://arxiv.org/abs/2612.23742) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+- [[2026-12-17_radar_Semantics_from_Structure_Unsup|Semantics from Structure: Unsupervised Representation Learning from Multi-View Images via Distillation with Feature Fields]] · [link](https://arxiv.org/abs/2612.23249) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 - [[2026-12-03_radar_AGPO_Anchor-guided_progressive|AGPO: Anchor-guided progressive optimization for enhancing 3D Gaussian representations]] · [link](https://arxiv.org/abs/2612.02955) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-03_radar_ARC3D_Agentic_Reconstruction_o|ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments]] · [link](https://arxiv.org/abs/2612.02599) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-03_radar_A_Label-Free_Rule_for_Choosing|A Label-Free Rule for Choosing Between Fixed, Shaped, and Adaptive Pseudo-Anomaly Sampling in 3D Anomaly Detection]] · [link](https://arxiv.org/abs/2612.02950) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
@@ -57,5 +62,6 @@ updated: '2026-12-04'
 - [[2026-11-21_radar_Accord_Universal_Online_Metric|Accord: Universal Online Metric Localization and Dense Mapping from one Camera and an IMU]] · [link](https://arxiv.org/abs/2611.25279) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
-- [[Radar — Vision 3D, Hình học & Tái tạo Hình ảnh]]
-- [[Radar — 4. Đồ họa 3D & Gaussian Splatting]]
+- [[Gaussian Splatting]]
+- [[Radar — Nghiên cứu AI- Thị giác máy tính, Gaussian Splatting và định vị không gian (chi tiết)]]
+- [[Radar — Công nghệ Tái tạo 3D-4D, Đồ họa Máy tính và Thị giác Máy tính]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Meta Muse
 - Agentic Commerce
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-10'
+updated: '2026-12-17'
 ---
 
 # Thương mại tự chủ và tích hợp agent cá nhân
@@ -38,5 +38,7 @@ updated: '2026-12-10'
 - [[2026-12-10_radar_OpenAI_Business_Hub_lets_SMBs_|OpenAI Business Hub lets SMBs claim profiles, but may not boost visibility]] · [link](https://digestai.news/story/openai-business-hub-lets-smbs-claim-profiles-but-may-not-boost-visibil?utm_source=rss) · 📅 Tue, 08 Dec 2026 15:00:46 GMT
 
 ## Liên quan
+- [[Radar — Sự mở rộng của các Agent AI cá nhân trên thiết bị di động Meta Muse và Google]]
+- [[Radar — Công cụ định giá cá nhân hóa cho Agent AI mua sắm của Adobe]]
 - [[Radar — Mạng Di Động Cho Robot Công Nghiệp và Nhân Sự Lãnh Đạo OpenAI Tại Hàn Quốc]]
 - [[Radar — Meta- AI Chip, Mô hình và Tranh cãi dữ liệu (chi tiết)]]

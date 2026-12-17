@@ -1,8 +1,20 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["UniFi Toolkit", "Tiny11 Builder", "MangoDisk", "OpenCore Legacy Patcher", "OpenCore", "macOS", "Storage Cleanup", "Legacy Hardware"]
-updated: 2026-12-03
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- UniFi Toolkit
+- Tiny11 Builder
+- MangoDisk
+- OpenCore Legacy Patcher
+- OpenCore
+- macOS
+- Storage Cleanup
+- Legacy Hardware
+updated: '2026-12-17'
 status: draft
 source_count: 4
 ---
@@ -32,6 +44,7 @@ source_count: 4
 - [[2026-10-07_radar_dortaniaOpenCore-Legacy-Patche|dortania/OpenCore-Legacy-Patcher]] · [link](https://github.com/dortania/OpenCore-Legacy-Patcher)
 
 ## Liên quan
+- [[Radar — Nền tảng truy cập từ xa UniFi Remote và Hardware KVM của Ubiquiti]]
 - [[Radar — Phần mềm Tiện ích Hệ thống, Dọn dẹp & Phân tích Dữ liệu Cục bộ]]
 - [[Radar — Công cụ giải trí, mô phỏng & Tiện ích cá nhân]]
 - [[Radar — Giả lập, Porting và Tối ưu hóa Phần cứng-Hệ điều hành]]

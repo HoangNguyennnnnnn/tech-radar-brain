@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Show HN", "học tập", "lưu trữ web", "kanji", "Arm"]
-updated: 2026-12-03
-status: draft
+aliases:
+- Show HN
+- học tập
+- lưu trữ web
+- kanji
+- Arm
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Học tập, lưu trữ web và cộng đồng trên Show HN
@@ -16,7 +25,7 @@ source_count: 8
 - Học tập: học kanji qua thành phần chữ [[2026-12-02_radar_Show_HN_Learn_Japanese_kanji_b|nguồn]]; DragDropMath học biến đổi biểu thức bằng kéo thả [[2026-11-28_radar_Show_HN_DragDropMath_Learn_mat|nguồn]]; Venndetta đố Venn bằng số liệu thật [[2026-11-30_radar_Show_HN_Venndetta_daily_Venn_d|nguồn]].
 - Lưu trữ và dữ liệu: Archive95 lưu ~270.000 trang web thời kỳ đầu [[2026-11-29_radar_Show_HN_Archive95_an_independe|nguồn]]; phân tích dự đoán trên HN từ 2008 [[2026-11-28_radar_Show_HN_Analysis_of_Hacker_New|nguồn]].
 - Viết và tin tức: Foolscap — app viết không bao giờ viết hộ để tránh teo khả năng viết [[2026-11-21_radar_Show_HN_Foolscap_a_writing_app|nguồn]]; Cornhole News cho vùng Trung Tây Mỹ [[2026-11-21_radar_Show_HN_Cornhole_News_A_Hacker|nguồn]].
-- Một trang tham khảo dùng lâu năm phải đóng ngày 4/12/2026 vì luật sư Arm yêu cầu gỡ [[2026-11-24_radar_Per_Arms_request_this_site_wil|nguồn]].
+- Một trang tham khảo dùng lâu năm phải đóng ngày 4/12/2026 vì luật sư [[Radar — Tiêu chuẩn Model Hardware Standard cho điều khiển thiết bị và robot|Arm]] yêu cầu gỡ [[2026-11-24_radar_Per_Arms_request_this_site_wil|nguồn]].
 
 ## Chi tiết
 

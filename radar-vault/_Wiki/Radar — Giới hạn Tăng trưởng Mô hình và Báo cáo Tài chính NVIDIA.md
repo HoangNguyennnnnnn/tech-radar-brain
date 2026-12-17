@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-12-12'
+updated: '2026-12-17'
 ---
 
 # Giới hạn Tăng trưởng Mô hình và Báo cáo Tài chính NVIDIA
@@ -35,5 +35,6 @@ updated: '2026-12-12'
 - [[2026-12-05_radar_Measuring_model_capabilities_f|Measuring model capabilities for pacing the frontier]] · [link](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) · 📅 Fri, 04 Dec 2026 19:32:35 +0000
 
 ## Liên quan
+- [[Radar — Phân tích đầu tư dài hạn giữa Nvidia và Anthropic]]
 - [[Radar — Tình hình tài chính và nguy cơ gián đoạn hạ tầng trung tâm dữ liệu AI]]
 - [[Radar — Thị trường, Tài chính và Địa chính trị Ngành AI]]

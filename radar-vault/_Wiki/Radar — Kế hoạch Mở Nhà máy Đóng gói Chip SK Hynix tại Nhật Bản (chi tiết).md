@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-15
+updated: '2026-12-17'
 ---
 
 # Kế hoạch Mở Nhà máy Đóng gói Chip SK Hynix tại Nhật Bản — Chi tiết
@@ -22,3 +22,6 @@ Nhà sản xuất chip Hàn Quốc [[Radar — Kế hoạch Mở Nhà máy Đón
 
 ## Nguồn (1)
 - [[2026-12-15_radar_SK_Hynix_plans_its_first_Japan|SK Hynix plans its first Japan chip plant in Miyagi prefecture]] · [link](https://www.aiaffairs.com/markets/sk-hynix-first-japan-chip-plant-miyagi/) · 📅 Tue, 15 Dec 2026 00:20:55 +0000
+
+## Liên quan
+- [[Radar — Hợp tác sản xuất bộ nhớ chip modem 5G giữa Apple và Micron]]

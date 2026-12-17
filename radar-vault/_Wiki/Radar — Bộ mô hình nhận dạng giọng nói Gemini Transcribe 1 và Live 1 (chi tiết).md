@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 2
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-15
+updated: '2026-12-17'
 ---
 
 # Bộ mô hình nhận dạng giọng nói Gemini Transcribe 1 và Live 1 — Chi tiết
@@ -37,3 +37,6 @@ Google DeepMind ra mắt bộ đôi mô hình nhận dạng giọng nói hướn
 ## Nguồn (2)
 - [[2026-12-15_radar_Google_releases_Gemini_Transcr|Google releases Gemini Transcribe Live 1 and Gemini Transcribe 1 audio models]] · [link](https://digestai.news/story/google-releases-gemini-transcribe-live-1-and-gemini-transcribe-1-audio?utm_source=rss) · 📅 Sat, 12 Dec 2026 14:10:00 GMT
 - [[2026-12-12_radar_Google_announces_Gemini_Transc|Google announces Gemini Transcribe Live 1 and Gemini Transcribe 1]] · [link](https://digestai.news/story/google-announces-gemini-transcribe-live-1-and-gemini-transcribe-1?utm_source=rss) · 📅 Thu, 10 Dec 2026 17:06:40 GMT
+
+## Liên quan
+- [[Radar — Google DeepMind ra mắt mô hình Gemini Live 1 và Gemini Live Duplex 1]]

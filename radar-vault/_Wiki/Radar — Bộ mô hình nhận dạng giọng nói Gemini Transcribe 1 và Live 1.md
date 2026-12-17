@@ -13,7 +13,7 @@ aliases:
 - WER
 - Google
 - Speech-to-Text
-updated: '2026-12-15'
+updated: '2026-12-17'
 status: draft
 source_count: 2
 ---
@@ -38,6 +38,7 @@ source_count: 2
 - [[2026-12-12_radar_Google_announces_Gemini_Transc|Google announces Gemini Transcribe Live 1 and Gemini Transcribe 1]] · [link](https://digestai.news/story/google-announces-gemini-transcribe-live-1-and-gemini-transcribe-1?utm_source=rss) · 📅 Thu, 10 Dec 2026 17:06:40 GMT
 
 ## Liên quan
+- [[Radar — Google DeepMind ra mắt mô hình Gemini Live 1 và Gemini Live Duplex 1]]
 - [[Radar — Kính Thông minh Tích hợp Google Gemini]]
 - [[Radar — Kính thông minh Android XR tích hợp trợ lý Gemini]]
 - [[Radar — Kính Thông minh Tích hợp Google Gemini (chi tiết)]]

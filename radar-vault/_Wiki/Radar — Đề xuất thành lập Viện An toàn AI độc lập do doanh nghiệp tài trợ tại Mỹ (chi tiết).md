@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-12
+updated: '2026-12-17'
 ---
 
 # Đề xuất thành lập Viện An toàn AI độc lập do doanh nghiệp tài trợ tại Mỹ — Chi tiết
@@ -24,3 +24,6 @@ Theo thiết kế, tổ chức này sẽ thiết lập các tiêu chuẩn kỹ t
 
 ## Nguồn (1)
 - [[2026-12-12_radar_White_House_reviews_plan_for_a|White House reviews plan for an industry-funded AI safety institute]] · [link](https://www.aiaffairs.com/government/white-house-reviews-industry-funded-ai-safety-institute-plan/) · 📅 Sat, 12 Dec 2026 01:25:55 +0000
+
+## Liên quan
+- [[Radar — Đề xuất ngân sách 50 tỷ USD cho AI của Bộ Quốc phòng Mỹ]]

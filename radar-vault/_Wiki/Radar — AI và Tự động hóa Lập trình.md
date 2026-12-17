@@ -31,7 +31,7 @@ updated: '2026-09-17'
 - **AI-DLC (25)**: Quy trình làm việc thích ứng cho [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] agents.
 - **DeepSWE (27)**: [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|Benchmark]] đo lường [[Radar — Kinh tế học và Kỹ thuật Sinh Mã nguồn với AI Agent|coding agents]] trên các tác vụ kỹ thuật phần mềm dài hạn.
 - **Agent Skills (28)**, **[[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent|Skills Hub]] (29)**: Công cụ quản lý và triển khai các kỹ năng cho [[Radar — AI hỗ trợ Lập trình và Quản lý Mã nguồn|AI coding]] agents.
-- **GEO-SEO (38)**: Kỹ năng SEO cho Claude Code.
+- **GEO-SEO (38)**: Kỹ năng [[Radar — Cập nhật Thuật toán Tìm kiếm Google và Tỉ lệ Nhấp chuột của AI Overview|SEO]] cho Claude Code.
 - **NotebookLM (41)**: API cho Google [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] Notebook, tích hợp với các agent lập trình.
 - **Hello-Agents (46)**: Hướng dẫn xây dựng [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|hệ thống agent]], bao gồm các khía cạnh lập trình.
 - **pi (48)**, **BrowserOS (49)**: Bộ công cụ và trình duyệt cho AI agents, hỗ trợ lập trình.

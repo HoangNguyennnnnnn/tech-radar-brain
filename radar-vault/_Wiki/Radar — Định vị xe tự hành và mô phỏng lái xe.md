@@ -11,7 +11,7 @@ aliases:
 - Visual-Wheel Odometry
 - Autonomous Driving Simulator
 - GRPO
-updated: '2026-12-12'
+updated: '2026-12-17'
 status: draft
 source_count: 2
 ---
@@ -35,4 +35,5 @@ source_count: 2
 - [[2026-12-10_radar_Scalable_Rollout_Generation_fo|Scalable Rollout Generation for Generative Driving Simulators]] · [link](https://arxiv.org/abs/2612.13933) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình dự báo và điều khiển xe tự hành]]
 - [[Radar — Giám sát, lọc an toàn và tự cải thiện chính sách robot]]

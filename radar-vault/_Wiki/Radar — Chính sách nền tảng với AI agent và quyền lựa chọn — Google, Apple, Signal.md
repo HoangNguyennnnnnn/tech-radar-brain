@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - MCP
 - Google Workspace
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: 2026-12-03
+updated: '2026-12-17'
 ---
 
 # Chính sách nền tảng với AI agent và quyền lựa chọn — Google, Apple, Signal
@@ -40,3 +40,6 @@ updated: 2026-12-03
 - [[2026-11-27_radar_Google_Will_Make_AI_Agents_Use|Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email]] · [link](https://techstackups.com/articles/google-workspace-ai-agents-mcp/) · 📅 Thu, 26 Nov 2026 09:44:23 +0000
 - [[2026-11-22_radar_Why_there_are_still_no_non-Web|Why there are still no non-WebKit browsers on iOS]] · [link](https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/) · 📅 Fri, 20 Nov 2026 15:03:31 +0000
 - [[2026-11-21_radar_Restricting_AI_agents_in_mobil|Restricting AI agents in mobile operating systems platforms from capturing data]] · [link](https://signal.org/blog/protecting-your-privacy/) · 📅 Fri, 20 Nov 2026 09:42:16 +0000
+
+## Liên quan
+- [[Radar — Sự mở rộng của các Agent AI cá nhân trên thiết bị di động Meta Muse và Google]]

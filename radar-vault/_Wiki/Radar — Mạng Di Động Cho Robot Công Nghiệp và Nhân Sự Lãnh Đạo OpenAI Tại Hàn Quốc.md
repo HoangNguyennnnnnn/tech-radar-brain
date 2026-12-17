@@ -11,7 +11,7 @@ aliases:
 - OpenAI South Korea
 - Jung Ki-hyun
 - HD Hyundai
-updated: '2026-12-15'
+updated: '2026-12-17'
 status: draft
 source_count: 2
 ---
@@ -35,6 +35,7 @@ source_count: 2
 - [[2026-12-09_radar_OpenAI_names_former_LG_vice_pr|OpenAI names former LG vice president Jung Ki-hyun as South Korea chief]] · [link](https://www.aiaffairs.com/news/openai-jung-ki-hyun-south-korea-office/) · 📅 Wed, 09 Dec 2026 02:45:55 +0000
 
 ## Liên quan
+- [[Radar — Nền tảng phần mềm và phần cứng mô phỏng robot]]
 - [[Radar — Bản tin Tổng hợp An ninh Mạng, Doanh thu và Nghiên cứu AI]]
 - [[Radar — Phong trào Phổ cập và Thi đấu AI Toàn dân tại Hàn Quốc]]
 - [[Radar — Thương mại tự chủ và tích hợp agent cá nhân]]

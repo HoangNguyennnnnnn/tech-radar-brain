@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-16'
+updated: '2026-12-17'
 ---
 
 # Bất bình đẳng nguy cơ báo nhầm của công cụ phát hiện văn bản AI
@@ -40,4 +40,5 @@ updated: '2026-12-16'
 - [[2026-12-15_radar_When_High_Accuracy_Misleads_Un|When High Accuracy Misleads: Unequal False-Positive Risk and Bias in AI-Text Detection]] · [link](https://arxiv.org/abs/2612.17477) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khoảng cách năng lực đánh giá của nhân sự marketing khi dùng AI]]
 - [[Radar — Vấn đề và Thách thức trong triển khai AI]]

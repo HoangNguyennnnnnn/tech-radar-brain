@@ -25,7 +25,7 @@ updated: '2026-12-04'
 - Kiến nghị chuyển đổi truyền thông khoa học từ file [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] tĩnh sang Mô hình Thế giới Khoa học (Scientific World Models - SWMs).
 - MMSearchArt phát triển [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị|agent nghiên cứu]] sâu đa phương thức hợp nhất thông qua tổng hợp dữ liệu vòng lặp thị giác.
 - Copanion giới thiệu khung làm việc [[Radar — Agent nghiên cứu khoa học — sinh giả thuyết, tự chạy thí nghiệm ML, quản trị|agent nghiên cứu]] tự túc đáng tin cậy tích hợp sự can thiệp của con người.
-- [[AI Agent]] tạo ra các chứng minh toán học trong Lean/Mathlib có nợ nén tri thức (compression debt) cao gấp 20 lần con người.
+- [[AI Agent]] tạo ra các chứng minh toán học trong Lean/[[Radar — Kiểm chứng định lý toán học bằng Lean và Claude Code|Mathlib]] có nợ nén tri thức (compression debt) cao gấp 20 lần con người.
 
 ## Chi tiết
 

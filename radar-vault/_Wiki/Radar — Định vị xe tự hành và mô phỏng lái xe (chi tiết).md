@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-12
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-17'
 status: draft
 source_count: 2
 ---
@@ -21,3 +25,6 @@ Tăng cường độ chính xác định vị và hiệu suất tính toán cho 
 ## Nguồn (2)
 - [[2026-12-10_radar_WOLF_Monocular_Visual-Wheel_Od|WOLF: Monocular Visual-Wheel Odometry with SE(3)-Lifted Wheel Motion using Foundation Model-based Ground Surface Estimation]] · [link](https://arxiv.org/abs/2612.14306) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 - [[2026-12-10_radar_Scalable_Rollout_Generation_fo|Scalable Rollout Generation for Generative Driving Simulators]] · [link](https://arxiv.org/abs/2612.13933) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Mô hình dự báo và điều khiển xe tự hành]]

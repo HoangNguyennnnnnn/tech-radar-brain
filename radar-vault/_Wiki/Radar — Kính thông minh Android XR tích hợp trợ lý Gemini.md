@@ -24,7 +24,7 @@ updated: '2026-12-15'
 
 ## Điểm chính
 
-- Google ra mắt [[Radar — Kính Thông minh Tích hợp Google Gemini|kính thông minh]] Android XR đầu tiên hợp tác sản xuất cùng Samsung, [[Radar — Kính Thông minh Tích hợp Google Gemini|Warby Parker]] và Gentle Monster.
+- Google ra mắt [[Radar — Kính Thông minh Tích hợp Google Gemini|kính thông minh]] Android XR đầu tiên hợp tác sản xuất cùng Samsung, [[Radar — Kính Thông minh Tích hợp Google Gemini|Warby Parker]] và [[Radar — Kính Thông minh Tích hợp Google Gemini|Gentle Monster]].
 - Trang bị camera 12 MP và tích hợp trợ lý Gemini hỗ trợ dịch thuật, tóm tắt văn bản và gợi ý địa điểm.
 - Hạn chế phần cứng: Đèn LED bảo mật khó quan sát ngoài trời, LED bên trong mờ, chỉ kết nối được với 1 điện thoại tại một thời điểm.
 - Hạn chế phần mềm: Cuộc gọi video chỉ hỗ trợ Google Meet; tính năng đọc thông báo beta chỉ chạy khi điện thoại khóa; chưa hỗ trợ báo thức/đếm giờ trên iPhone.

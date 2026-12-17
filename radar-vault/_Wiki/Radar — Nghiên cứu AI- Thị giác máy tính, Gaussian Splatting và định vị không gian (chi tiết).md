@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 10
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-07-13
+updated: '2026-12-17'
 ---
 
 # Nghiên cứu AI: Thị giác máy tính, Gaussian Splatting và định vị không gian — Chi tiết
@@ -39,3 +39,6 @@ Các nghiên cứu khác bao gồm: REMIND (hệ thống theo dõi trực tuyế
 - [[2026-07-13_radar_Probing_Diffusion_Denoising_Dy|Probing Diffusion Denoising Dynamics for Contrastive Representation Learning]] · [link](https://arxiv.org/abs/2607.09067) · 📅 Mon, 13 Jul 2026 00:00:00 -0400
 - [[2026-07-13_radar_StereoSplat_Feed-Forward_Stere|StereoSplat+: Feed-Forward Stereo Gaussian Splatting with Diffusion-Assisted Progressive Inference]] · [link](https://arxiv.org/abs/2607.08808) · 📅 Mon, 13 Jul 2026 00:00:00 -0400
 - [[2026-07-13_radar_REBASE_Reference-Background_Su|REBASE: Reference-Background Subspace Elimination for Training-Free In-Context Segmentation]] · [link](https://arxiv.org/abs/2607.09082) · 📅 Mon, 13 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera]]

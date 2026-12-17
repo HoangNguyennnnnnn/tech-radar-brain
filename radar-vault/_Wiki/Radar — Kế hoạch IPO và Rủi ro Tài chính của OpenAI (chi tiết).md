@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-type: note
-updated: '2026-12-15'
+updated: '2026-12-17'
 ---
 
 # Kế hoạch IPO và Rủi ro Tài chính của OpenAI — Chi tiết
@@ -26,4 +26,5 @@ OpenAI được cho là đang chuẩn bị cho đợt phát hành cổ phiếu l
 - [[2026-12-15_radar_OpenAI_reportedly_missed_Novem|OpenAI reportedly missed November revenue targets, WSJ says]] · [link](https://digestai.news/story/openai-trails-q4-revenue-targets-business-product-down-42-amid-weak-gp?utm_source=rss) · 📅 Fri, 11 Dec 2026 23:48:35 GMT
 
 ## Liên quan
+- [[Radar — Chiến lược Agent AI và bảo mật của OpenAI hướng tới IPO 2027]]
 - [[Radar — OpenAI hoãn lịch ra mắt thiết bị phần cứng tiêu dùng sang năm 2027]]

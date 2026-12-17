@@ -1,10 +1,22 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Impactor", "Playwright", "ZLUDA", "xtool", "OpenIntelligentUI", "Velxio", "LiteBox", "Open Ontologies"]
-updated: 2026-12-03
-status: draft
+aliases:
+- Impactor
+- Playwright
+- ZLUDA
+- xtool
+- OpenIntelligentUI
+- Velxio
+- LiteBox
+- Open Ontologies
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # Khung Phát triển Ứng dụng, Giả lập & Công cụ Lập trình
@@ -13,7 +25,7 @@ source_count: 11
 
 ## Điểm chính
 
-- xtool cho phép biên dịch và triển khai ứng dụng iOS bằng SwiftPM trực tiếp trên Linux, Windows và macOS mà không cần Xcode.
+- xtool cho phép biên dịch và triển khai ứng dụng iOS bằng SwiftPM trực tiếp trên [[Radar — Phát hành máy chủ đồ họa X.Org Server 26.1.0|Linux]], Windows và macOS mà không cần Xcode.
 - Playwright và Video.js v10 chính thức bổ sung các bộ Agent Skills giúp các AI coding agent tự động đọc tài liệu và viết mã chính xác.
 - Velxio giả lập 40 bo mạch vi điều khiển (Arduino, ESP32, Raspberry Pi) cùng 150+ linh kiện điện tử trực tiếp trên trình duyệt web.
 - ZLUDA duy trì giải pháp chạy ứng dụng CUDA trực tiếp trên phần cứng GPU AMD.

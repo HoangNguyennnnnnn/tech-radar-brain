@@ -12,7 +12,7 @@ aliases:
 - PreAlign
 - ChunkAlign
 - Robot Manipulation
-updated: '2026-12-12'
+updated: '2026-12-17'
 status: draft
 source_count: 1
 ---
@@ -36,6 +36,7 @@ source_count: 1
 - [[2026-12-10_radar_ViewLA_Recovering_Frozen_VLA_P|ViewLA: Recovering Frozen VLA Performance through Active Camera Control]] · [link](https://arxiv.org/abs/2612.14488) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tối ưu hóa và Độ tin cậy cho Robot dựa trên Vision-Language-Action (VLA)]]
 - [[Radar — Khung GeoAct giải mã hành động hình học cho mô hình VLA]]
 - [[Radar — Mô hình Vision-Language-Action và cơ chế bộ nhớ]]
 - [[Radar — Bộ thích ứng RayWrist khôi phục góc nhìn cổ tay cho mô hình VLA]]

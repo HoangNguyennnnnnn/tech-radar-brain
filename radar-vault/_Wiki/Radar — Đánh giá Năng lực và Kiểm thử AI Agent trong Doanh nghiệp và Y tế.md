@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - HealthOpsBench
 - HarnessTax
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-05'
+updated: '2026-12-17'
 ---
 
 # Đánh giá Năng lực và Kiểm thử AI Agent trong Doanh nghiệp và Y tế
@@ -45,4 +45,5 @@ updated: '2026-12-05'
 - [[2026-12-05_radar_A_Survey_for_LLM_Agent_Traject|A Survey for LLM Agent Trajectory Analysis: From Failure Attribution to Enhancement]] · [link](https://arxiv.org/abs/2612.05702) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)]]
 - [[Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng]]

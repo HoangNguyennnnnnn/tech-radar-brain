@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - OpenAI
 - Sam Altman
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-16'
+updated: '2026-12-17'
 ---
 
 # Quản trị AI và Chính sách toàn cầu
@@ -39,6 +39,8 @@ updated: '2026-12-16'
 - [[2026-12-16_radar_EU_Parliament_backs_jail_for_m|EU Parliament backs jail for making AI tools that produce child sexual abuse material]] · [link](https://www.aiaffairs.com/government/european-parliament-ai-child-sexual-abuse-material-vote/) · 📅 Tue, 15 Dec 2026 14:00:56 +0000
 
 ## Liên quan
+- [[Radar — Thỏa thuận an toàn AI toàn cầu (Manchester Compact) do Anh khởi xướng]]
+- [[Radar — OpenAI đề xuất thành lập Cơ quan An toàn AI Liên bang]]
 - [[Radar — Thay đổi nhân sự và chính sách quản lý công nghệ của các chính phủ]]
 - [[Radar — Chính sách, Quản trị và Đạo đức AI]]
 - [[Radar — Chính sách, Quản trị và Đạo đức AI (chi tiết)]]

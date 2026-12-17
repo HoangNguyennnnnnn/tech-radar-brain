@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-17'
 status: draft
 source_count: 1
 ---
@@ -18,3 +22,6 @@ Hầu hết mô hình suy luận mạnh nhất hiện nay đều hoạt động 
 
 ## Nguồn (1)
 - [[2026-12-15_radar_MinCPSD_Distillation_of_a_Blac|MinCPSD: Distillation of a Black-Box Model into a Thinking Model with Minimal Contrastive On-Policy Self-Distillation]] · [link](https://arxiv.org/abs/2612.17933) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Các giải pháp bảo vệ LLM trước nguy cơ chắt lọc dữ liệu và đầu độc dữ liệu]]

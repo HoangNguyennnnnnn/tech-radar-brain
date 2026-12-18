@@ -350,7 +350,7 @@ class Candidate:
     bridge: list[str]
     parts: dict[str, float]
     pre: float
-    mode: str = "pairs"           # pairs | transfer
+    mode: str = "pairs"           # pairs | transfer | typed (dịch kết quả, ghép theo loại lỗi)
     source_result: str = ""       # transfer: câu KẾT QUẢ đã có ở lĩnh vực A (trang năng lực)
     target_pain: str = ""         # transfer: câu VẤN ĐỀ ở lĩnh vực B có cùng lỗi
     domain_sim: float = 0.0       # transfer: độ giống hai TRANG (thấp = dịch xa)
@@ -369,10 +369,12 @@ class Candidate:
             "pre_score": round(self.pre, 3),
             "parts": {k: round(v, 3) for k, v in self.parts.items()},
         }
-        if self.mode == "transfer":
+        if self.mode in TRANSFER_LIKE:
             out.update({"source_result": self.source_result, "target_pain": self.target_pain,
                         "pain_similarity": round(self.sim, 3),
                         "domain_similarity": round(self.domain_sim, 3)})
+        if self.mode == "typed":
+            out["shared_failure_and_metric"] = self.bridge   # cái hỏng chung + chỉ số đúng chiều
         return out
 
 
@@ -479,6 +481,7 @@ _OBJECT_END = re.compile(r"[,.;:()\[\]]|(?<!\w)(và|so với|nhờ|khi|trong khi
 TRANSFER_ALPHA = 1.0     # trừ độ giống TRANG: phần 'cùng bệnh' VƯỢT phần 'cùng chỗ' mới là loại suy
 TRANSFER_FLOOR = 0.4     # câu kết quả phải giống ≥ 40% mức giống tốt nhất của vấn đề (bỏ nhiễu)
 TRANSFER_MAX_DOMAIN = 0.85   # hai trang giống hơn ngưỡng này = cùng một lĩnh vực → để chế độ pairs
+TRANSFER_LIKE = ("transfer", "typed")   # thẻ dạng 'kết quả ở A → vấn đề ở B' (mapping, breaks_if)
 
 
 def result_sentences(sig: Signal, limit: int = 4) -> list[str]:
@@ -642,7 +645,7 @@ JUDGE_PROMPT = (
 
 
 def card_prompt(cand: Candidate) -> str:
-    head = TRANSFER_INSTRUCTIONS if cand.mode == "transfer" else CARD_INSTRUCTIONS
+    head = TRANSFER_INSTRUCTIONS if cand.mode in TRANSFER_LIKE else CARD_INSTRUCTIONS
     return head + "\n\nỨNG VIÊN:\n" + json.dumps(cand.to_brief(), ensure_ascii=False)
 
 
@@ -1245,9 +1248,14 @@ def plan_and_write(vault: str | Path, *, weeks: float = DEFAULT_WEEKS,
 
 # ── 6. Hai cửa vào: brief cho agent MCP · chạy trọn bằng LLM cho CLI ────────────────────────────
 def generate(vault: str | Path, *, mode: str = "pairs", **kw) -> list[Candidate]:
-    """Ứng viên theo chế độ: 'pairs' (vấn đề × năng lực chưa nối) | 'transfer' (dịch kết quả)."""
+    """Ứng viên theo chế độ: 'pairs' (vấn đề × năng lực chưa nối) | 'transfer' (dịch kết quả, ghép
+    theo độ giống câu) | 'typed' (dịch kết quả, ghép theo loại lỗi chung — relations.py)."""
+    if mode == "typed":
+        from .relations import typed_candidates
+
+        return typed_candidates(vault, **kw)
     if mode not in ("pairs", "transfer"):
-        raise ValueError("mode phải là 'pairs' hoặc 'transfer'")
+        raise ValueError("mode phải là 'pairs', 'transfer' hoặc 'typed'")
     return (transfer_candidates if mode == "transfer" else candidates)(vault, **kw)
 
 
@@ -1257,10 +1265,11 @@ def brief(vault: str | Path, *, n: int = 8, focus: str = "", use_embeddings: boo
     return {
         "mode": mode,
         "candidates": [c.to_brief() for c in cands],
-        "instructions": TRANSFER_INSTRUCTIONS if mode == "transfer" else CARD_INSTRUCTIONS,
+        "instructions": TRANSFER_INSTRUCTIONS if mode in TRANSFER_LIKE else CARD_INSTRUCTIONS,
         "steps": [
             "1. Mỗi ứng viên: viết 1 thẻ JSON theo 'instructions' (giữ id/problem/capability"
-            + ("/mode/source_result/target_pain" if mode == "transfer" else "") + "). "
+            + ("/source_result/target_pain, mode='transfer'" if mode in TRANSFER_LIKE else "")
+            + "). "
             "Cầu nối yếu (bridge_terms rỗng/chung chung, relevance thấp) → được ĐỔI 'capability' "
             "sang trang năng lực hợp hơn tìm bằng wiki_query, ghi ĐÚNG tên trang.",
             "2. Có công cụ tìm paper/web: tra nhanh 'đã có ai ghép đúng như vậy chưa' → ghi "
@@ -1291,7 +1300,7 @@ def run_llm(vault: str | Path, cands: list[Candidate], *, rounds: int = 2,
             failed.append(cand.id)
             continue
         extra = ({"mode": "transfer", "source_result": cand.source_result,
-                  "target_pain": cand.target_pain} if cand.mode == "transfer" else {})
+                  "target_pain": cand.target_pain} if cand.mode in TRANSFER_LIKE else {})
         cards.append({**data, "id": cand.id, "problem": cand.problem.title,
                       "capability": cand.capability.title, **extra})
     out = save_cards(vault, cards)

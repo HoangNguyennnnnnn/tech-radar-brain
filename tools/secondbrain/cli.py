@@ -479,7 +479,8 @@ def radar_conjecture(
         False, "--apply", help="LLM viết thẻ + đấu cặp + ghi trang (mặc định DRY-RUN, 0 LLM)"),
     mode: str = typer.Option(
         "pairs", "--mode",
-        help="pairs = vấn đề × năng lực chưa nối · transfer = dịch kết quả đã có ở lĩnh vực khác"),
+        help="pairs = vấn đề × năng lực chưa nối · transfer = dịch kết quả đã có ở lĩnh vực khác · "
+        "typed = dịch kết quả, ghép theo loại lỗi chung (lớp quan hệ)"),
     plan: bool = typer.Option(
         False, "--plan", help="Bộ ý NÊN THỬ trong ngân sách (kiểu ACORN), ghi lại bảng"),
     weeks: float = typer.Option(4.0, "--weeks", help="Ngân sách (tuần) cho --plan"),
@@ -537,7 +538,12 @@ def radar_conjecture(
         return
     with console.status("Ghép vấn đề × năng lực…" if mode == "pairs" else "Dịch kết quả A → B…"):
         cands = conjecture.generate(vault, mode=mode, n=n, focus=focus)
-    if mode == "transfer":
+    if mode == "typed":
+        table = Table("id", "Vấn đề (B)", "Kết quả đã có (A)", "Cái hỏng chung · chỉ số", "Sơ bộ")
+        for c in cands:
+            table.add_row(c.id, escape(c.target_pain[:60]), escape(c.source_result[:70]),
+                          escape(", ".join(c.bridge)), f"{c.pre:.2f}")
+    elif mode == "transfer":
         table = Table("id", "Vấn đề (B)", "Kết quả đã có (A)", "Lĩnh vực A", "Sơ bộ")
         for c in cands:
             table.add_row(c.id, escape(c.target_pain[:60]), escape(c.source_result[:70]),
@@ -562,6 +568,47 @@ def radar_conjecture(
     if nxt:
         console.print("Nên thử tiếp: " + " · ".join(escape(r["page"]) for r in nxt))
     console.print(f"→ {_wl(conjecture.BOARD_TITLE)}")
+
+
+@radar_app.command("relations")
+def radar_relations(
+    sample: int = typer.Option(0, "--sample", help="In N quan hệ ngẫu nhiên để soát tay"),
+    out: str = typer.Option("", "--out", help="Ghi mọi quan hệ ra file JSON"),
+    seed: int = typer.Option(0, "--seed", help="Hạt ngẫu nhiên cho --sample"),
+) -> None:
+    """Lớp quan hệ có kiểu (0 LLM): Vấn đề —gặp→ Loại lỗi, —đo-bằng→ Chỉ số; Phương pháp
+    —khắc-phục→ Loại lỗi, —cải-thiện→ Chỉ số, —trên→ Benchmark. Mỗi quan hệ kèm câu nguồn và cờ
+    kiểm số với note thô. Dùng cho `radar conjecture --mode typed`."""
+    import json
+    import random
+
+    from . import relations as R
+
+    vault = _radar_vault()
+    with console.status("Trích quan hệ…"):
+        facts = R.extract(vault)
+    st = R.stats(facts)
+    table = Table("Quan hệ", "Số lượng")
+    for k, v in sorted(st["by_relation"].items(), key=lambda kv: -kv[1]):
+        table.add_row(k, str(v))
+    console.print(table)
+    top_f = sorted(st["failure_types"].items(), key=lambda kv: -kv[1])
+    console.print("Loại lỗi: " + " · ".join(f"{escape(k)} {v}" for k, v in top_f))
+    top_m = sorted(st["metrics"].items(), key=lambda kv: -kv[1])
+    console.print("Chỉ số: " + " · ".join(f"{escape(k)} {v}" for k, v in top_m))
+    if st["numbers_checked"]:
+        console.print(f"Số liệu kiểm với note thô: {st['numbers_verified']}/{st['numbers_checked']}"
+                      f" quan hệ khớp ({st['numbers_verified'] / st['numbers_checked']:.0%})")
+    if sample:
+        rng = random.Random(seed or None)
+        for f in rng.sample(facts, min(sample, len(facts))):
+            mark = {True: "✓", False: "✗", None: "·"}[f.verified]
+            console.print(f"{mark} [{escape(f.relation)} → {escape(f.obj)}] "
+                          f"{escape(f.subject[:50])} | {escape(f.sentence[:140])}")
+    if out:
+        Path(out).write_text(json.dumps(R.to_rows(facts), ensure_ascii=False, indent=1),
+                             encoding="utf-8")
+        console.print(f"[green]✓[/] {len(facts)} quan hệ → {escape(out)}")
 
 
 @radar_app.command("focus")

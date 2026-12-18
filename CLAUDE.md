@@ -35,8 +35,8 @@ luôn cập nhật. Người dùng: tìm nguồn, hỏi câu đúng. LLM: tóm t
 | `radar/` | Crawl RSS → chủ đề 2 lớp (tóm tắt ↔ chi tiết) → dedupe/merge/relink/autolink |
 | `wikilink.py` `linking.py` | Auto-wikilink cascade T0 Aho-Corasick → T1 cổng ngữ nghĩa · gợi ý note liên quan |
 | `eval.py` `ragas_eval.py` `errorbook.py` `facts.py` | Recall@k đường production · RAGAS native · golden từ NGUỒN THÔ · sổ lỗi 7 loại → luật vào prompt + luật HỌC được (designer kiểu MemSkill, `--evolve`) · trích fact + biên dịch ĐỆ QUY nguồn ≥40 fact (RLM) |
-| `conjecture.py` `focus.py` `deep.py` | Giả thuyết ý tưởng (ghép chưa nối / dịch kết quả A→B, chọn bộ nên thử kiểu ACORN) · tiêu điểm radar theo mục tiêu · đọc sâu note thô kiểu RLM-lite (code lọc → model đọc lô có trần → code gộp/đếm) |
-| `cli.py` `mcp_server.py` | CLI `sb` (53 lệnh) · MCP 23 tool |
+| `conjecture.py` `relations.py` `focus.py` `deep.py` | Giả thuyết ý tưởng (ghép chưa nối / dịch kết quả A→B / ghép theo loại lỗi qua lớp quan hệ có kiểu, chọn bộ nên thử kiểu ACORN) · tiêu điểm radar theo mục tiêu · đọc sâu note thô kiểu RLM-lite (code lọc → model đọc lô có trần → code gộp/đếm) |
+| `cli.py` `mcp_server.py` | CLI `sb` (54 lệnh) · MCP 23 tool |
 
 ## 3. Lệnh (giải thích + số đo từng lệnh: [`docs/BAN-DO-CODE-VA-LENH.md`](docs/BAN-DO-CODE-VA-LENH.md))
 
@@ -57,6 +57,8 @@ uv run sb radar terms · dedupe · merge · autolink · concepts   # phân tích
 uv run sb radar reground [--apply]                           # trang khái niệm tự sinh 0 nguồn → gắn bài Wikipedia + viết lại từ bài
 uv run sb radar conjecture [--focus X] [--mode transfer] [--apply]   # giả thuyết: vấn đề × năng lực CHƯA nối, hoặc DỊCH kết quả A→B → thẻ + điểm + Elo (DRY-RUN 0 LLM)
 uv run sb radar conjecture --plan [--weeks 4] · --mark <trang> --status xác-nhận|bác-bỏ   # bộ ý NÊN THỬ kiểu ACORN, tự hiệu chỉnh theo kết quả
+uv run sb radar conjecture --mode typed · --save thẻ.json   # ghép theo LOẠI LỖI chung (lớp quan hệ) · nạp thẻ viết sẵn
+uv run sb radar relations [--sample 30] [--out f.json]   # lớp quan hệ có kiểu (0 LLM): loại lỗi, chỉ số, benchmark; kiểm số với note thô
 uv run sb wiki deep "<câu hỏi gom/đếm>" [--terms a,b] [--since 90d] [--no-llm]   # đọc sâu nhiều note thô kiểu RLM-lite, kèm độ phủ
 uv run sb radar focus [--days 1] [--write] [--backtest] [--mark <note> --useful|--not-useful]  # tiêu điểm theo mục tiêu (kiểu ACORN, 0 LLM)
 $env:SB_VAULT_PATH="radar-vault"; uv run sb …                # mọi lệnh chạy được trên vault radar

@@ -331,10 +331,12 @@ _TOOLS = [
                           "description": "Chỉ xét vấn đề chứa MỌI từ này (vd 'gấu Hokkaido')"},
                 "n": {"type": "integer", "default": 8},
                 "mode": {
-                    "type": "string", "enum": ["pairs", "transfer"], "default": "pairs",
+                    "type": "string", "enum": ["pairs", "transfer", "typed"], "default": "pairs",
                     "description": (
                         "pairs = vấn đề × năng lực chưa nối · transfer = DỊCH một kết quả đã có "
-                        "ở lĩnh vực A sang vấn đề cùng lỗi ở lĩnh vực B (thẻ cần mapping A↔B)"),
+                        "ở lĩnh vực A sang vấn đề cùng lỗi ở lĩnh vực B (thẻ cần mapping A↔B) · "
+                        "typed = như transfer nhưng ghép theo LOẠI LỖI chung + chỉ số đúng chiều "
+                        "(lớp quan hệ có kiểu), không theo độ giống câu chữ"),
                 },
             },
         },

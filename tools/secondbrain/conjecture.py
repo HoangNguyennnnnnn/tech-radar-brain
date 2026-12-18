@@ -18,8 +18,20 @@ kiểu Swanson (A—B—C: hai mảng chưa gặp nhau, nối qua thuật ngữ 
 - Bằng chứng + độ nóng tính bằng CODE từ vault (số nguồn, ngày cập nhật), không để LLM tự khai.
 - Người chốt: AI sinh + người xếp lại cho điểm cao nhất (Si et al.: 5,34 so với 4,68 của người).
 
-Hai chế độ: CLI `sb radar conjecture --apply` (LLM qua `llm.complete`) · MCP `conjecture_brief` →
-agent viết thẻ + đấu cặp → `conjecture_save` (server kiểm, tính điểm, ghi trang + bảng).
+Hai cách SINH ý:
+- `pairs` (mặc định): vấn đề × năng lực gần nghĩa mà chưa nối (Swanson, như trên).
+- `transfer` — DỊCH KẾT QUẢ kiểu 'từ điển' (định lý đã biết ở A dịch thành giả thuyết ở B, như từ
+  điển Vojta Nevanlinna ↔ xấp xỉ Diophantine): câu KẾT QUẢ đã có ở lĩnh vực A ('X giảm lặp vô hạn
+  ở mô hình lượng tử hoá') × câu VẤN ĐỀ ở lĩnh vực B có CÙNG lỗi. Điểm = giống ở mức câu (cùng
+  bệnh) − giống ở mức trang (cùng chỗ) — tìm phép dịch XA (structure-mapping, Gentner 1983:
+  loại suy tốt là cùng quan hệ, khác bề mặt). Thẻ bắt buộc có bảng tương ứng A↔B + 'phép dịch hỏng
+  nếu…'.
+CHỌN ý nên thử (`plan`) kiểu ACORN: điểm sàng lọc → xác suất qua bài thử (hồi quy logistic có
+prior, tự hiệu chỉnh từ ý đã xác-nhận / bác-bỏ) → chọn tham lam theo lợi ích biên / tuần trong
+ngân sách, ý cùng vấn đề giảm dần (phủ nhiều vấn đề), + 1 suất ngẫu nhiên chống buồng vang.
+
+Cửa vào: CLI `sb radar conjecture [--mode transfer] [--apply] [--plan]` (LLM qua `llm.complete`)
+· MCP `conjecture_brief` → agent viết thẻ + đấu cặp → `conjecture_save` · `conjecture_plan`.
 ponytail: chưa tự kiểm 'đã có ai làm chưa' ngoài vault ở chế độ CLI (agent MCP tự tra rồi ghi
 `prior_art`); chưa chấm lại giả thuyết cũ khi có nguồn mới — nâng cấp khi cần.
 """
@@ -332,10 +344,15 @@ class Candidate:
     bridge: list[str]
     parts: dict[str, float]
     pre: float
+    mode: str = "pairs"           # pairs | transfer
+    source_result: str = ""       # transfer: câu KẾT QUẢ đã có ở lĩnh vực A (trang năng lực)
+    target_pain: str = ""         # transfer: câu VẤN ĐỀ ở lĩnh vực B có cùng lỗi
+    domain_sim: float = 0.0       # transfer: độ giống hai TRANG (thấp = dịch xa)
 
     def to_brief(self, max_items: int = 4) -> dict:
-        return {
+        out = {
             "id": self.id,
+            "mode": self.mode,
             "problem": self.problem.title,
             "problem_kind": self.problem.kind,
             "problem_items": self.problem.items[:3],
@@ -346,6 +363,11 @@ class Candidate:
             "pre_score": round(self.pre, 3),
             "parts": {k: round(v, 3) for k, v in self.parts.items()},
         }
+        if self.mode == "transfer":
+            out.update({"source_result": self.source_result, "target_pain": self.target_pain,
+                        "pain_similarity": round(self.sim, 3),
+                        "domain_similarity": round(self.domain_sim, 3)})
+        return out
 
 
 def _existing(vault: str | Path, pages: list[Note] | None) -> dict[str, Note]:
@@ -417,10 +439,15 @@ def candidates(
         scored.append(Candidate(pair_id(p.title, c.title), p, c, s,
                                 _bridge(p, c, df, total), parts, pre))
 
+    return _diversify(scored, n)
+
+
+def _diversify(scored: list[Candidate], n: int) -> list[Candidate]:
+    """Xếp theo điểm sơ bộ, mỗi vấn đề ≤1, mỗi năng lực ≤2 — chống 'nhiều biến thể của một ý'."""
     picked: list[Candidate] = []
     used_p: Counter = Counter()
     used_c: Counter = Counter()
-    for cand in sorted(scored, key=lambda x: -x.pre):
+    for cand in sorted(scored, key=lambda x: (-x.pre, x.id)):
         if used_p[cand.problem.title] >= 1 or used_c[cand.capability.title] >= 2:
             continue
         picked.append(cand)
@@ -431,6 +458,138 @@ def candidates(
     return picked
 
 
+# ── 2b. Dịch kết quả A → B (0 LLM) ───────────────────────────────────────────────────────────────
+# Câu KẾT QUẢ = câu nói một CÁCH LÀM đã chữa/cải thiện được gì (động từ hiệu quả + đối tượng).
+# Loại: dự báo ('sẽ tăng', 'dự kiến'), tác dụng phụ ('làm giảm', 'gây'), 'vượt quá' (= quá sức).
+_FIX_VERB = (r"giảm thiểu|cắt giảm|giảm|khắc phục|chữa|loại bỏ|ngăn chặn|ngăn|tránh|chống|hạn chế|"
+             r"cải thiện|nâng cao|nâng|tăng|rút ngắn|tiết kiệm|giúp|vượt trội|vượt qua|"
+             r"reduces?|reduced|improves?|improved|fix(?:es|ed)?|prevents?|cuts?|boosts?|"
+             r"outperforms?|beats?")
+_RESULT_CUE = re.compile(rf"(?<!\w)({_FIX_VERB})(?!\w)", re.I)
+_NOT_RESULT = re.compile(r"(?<!\w)(làm|gây|khiến|có thể làm)\s+(giảm|tăng)(?!\w)|(?<!\w)(vượt quá|"
+                         r"dự báo|dự kiến|sẽ tăng|sẽ giảm|nguy cơ)(?!\w)", re.I)
+_OBJECT_END = re.compile(r"[,.;:()\[\]]|(?<!\w)(và|so với|nhờ|khi|trong khi|mà|bằng cách|"
+                         r"than|by|when|while)(?!\w)", re.I)
+TRANSFER_ALPHA = 1.0     # trừ độ giống TRANG: phần 'cùng bệnh' VƯỢT phần 'cùng chỗ' mới là loại suy
+TRANSFER_FLOOR = 0.4     # câu kết quả phải giống ≥ 40% mức giống tốt nhất của vấn đề (bỏ nhiễu)
+TRANSFER_MAX_DOMAIN = 0.85   # hai trang giống hơn ngưỡng này = cùng một lĩnh vực → để chế độ pairs
+
+
+def result_sentences(sig: Signal, limit: int = 4) -> list[str]:
+    """Câu kết quả của một trang năng lực (≤ limit, ưu tiên câu có số liệu)."""
+    hits = [(k, s[:300]) for k, s in enumerate(sig.items)
+            if _RESULT_CUE.search(s) and not _NOT_RESULT.search(s)]
+    hits.sort(key=lambda t: (not re.search(r"\d", t[1]), t[0]))
+    return [s for _, s in hits[:limit]]
+
+
+def effect_object(sentence: str) -> str:
+    """Thứ được chữa/cải thiện: cụm ngay sau động từ hiệu quả, tới dấu câu hoặc liên từ
+    ('giảm 60% vòng lặp vô hạn của …' → '60% vòng lặp vô hạn của …'). Quá ngắn → cả câu."""
+    m = _RESULT_CUE.search(sentence)
+    if not m or re.match(r"vượt|outperform|beat", m.group(1), re.I):   # đối tượng = baseline
+        return sentence
+    rest = sentence[m.end():]
+    cut = _OBJECT_END.search(rest)
+    obj = (rest[:cut.start()] if cut else rest).strip(" \"'“”")
+    return obj if len(obj.split()) >= 2 else sentence
+
+
+def transfer_candidates(
+    vault: str | Path, *, n: int = 8, focus: str = "", per_problem: int = 3,
+    use_embeddings: bool = True, pages: list[Note] | None = None,
+    today: _dt.date | None = None, alpha: float = TRANSFER_ALPHA,
+) -> list[Candidate]:
+    """Ứng viên DỊCH KẾT QUẢ: kết quả đã có ở trang năng lực A × câu vấn đề ở B có cùng lỗi.
+
+    s = max cos(câu vấn đề, câu kết quả) — cùng bệnh, lẫn cả độ trùng bề mặt; d = cos(trang B,
+    trang A) — trùng bề mặt/lĩnh vực. Điểm = s − alpha·d: phần giống ở mức câu mà mức trang KHÔNG
+    giải thích được (alpha = 1 ≈ tách phần quan hệ khỏi phần bề mặt). Câu có s < 40% mức tốt nhất
+    của vấn đề bị bỏ (nhiễu). Cùng loại trừ như `candidates` + bỏ cặp cùng lĩnh vực.
+    """
+    import numpy as np
+
+    today = today or _dt.date.today()
+    problems, caps = harvest(vault, pages)
+    if focus.strip():
+        want = set(_tok(focus))
+        problems = [p for p in problems if want <= set(_tok(p.title + " " + p.text))]
+    results = [(j, s) for j, c in enumerate(caps) for s in result_sentences(c)]
+    pains = [(i, s[:300]) for i, p in enumerate(problems) for s in p.items[:4]]
+    if not results or not pains:
+        return []
+    existing = _existing(vault, pages)
+    objects = [effect_object(s) for _, s in results]
+    texts = ([p.text for p in problems] + [c.text for c in caps]
+             + [s for _, s in pains] + [s for _, s in results] + objects)
+    vecs = text_vectors(vault, texts, use_embeddings=use_embeddings,
+                        cache=".transfer.embcache.json")
+    np_, nc, npain, nr = len(problems), len(caps), len(pains), len(results)
+    dom = vecs[:np_] @ vecs[np_:np_ + nc].T
+    pain_v = vecs[np_ + nc:np_ + nc + npain]
+    res_v = vecs[np_ + nc + npain:np_ + nc + npain + nr]
+    obj_v = vecs[np_ + nc + npain + nr:]
+    # 'cùng bệnh': so vấn đề với THỨ được chữa (đối tượng) nặng hơn với cả câu kết quả
+    sent = 0.6 * (pain_v @ obj_v.T) + 0.4 * (pain_v @ res_v.T)
+    pain_owner = np.array([i for i, _ in pains])
+    res_owner = np.array([j for j, _ in results])
+    df = Counter(f for s in problems + caps for f in set(_features(s.text)))
+    total = len(problems) + len(caps)
+
+    raw: list[tuple[int, int, int, int, float, float]] = []   # i, j, pain idx, result idx, s, d
+    for i in range(np_):
+        rows = np.where(pain_owner == i)[0]
+        best: dict[int, tuple[float, int, int]] = {}
+        sub = sent[rows]                                    # câu vấn đề của B × mọi câu kết quả
+        for r_local, col in zip(*np.unravel_index(np.argsort(-sub, axis=None)[:200], sub.shape),
+                                strict=False):
+            j = int(res_owner[col])
+            s = float(sub[r_local, col])
+            if j not in best or s > best[j][0]:
+                best[j] = (s, int(rows[r_local]), int(col))
+        p = problems[i]
+        top = max((v[0] for v in best.values()), default=0.0)
+        ranked = sorted(best.items(), key=lambda kv: -(kv[1][0] - alpha * float(dom[i, kv[0]])))
+        kept = 0
+        for j, (s, pk, rk) in ranked:
+            c, d = caps[j], float(dom[i, j])
+            if d >= TRANSFER_MAX_DOMAIN or s <= 0 or s < TRANSFER_FLOOR * top:
+                continue
+            if (c.title in p.links or p.title in c.links or (p.sources & c.sources)
+                    or pair_key(p.title, c.title) in existing):
+                continue
+            raw.append((i, j, pk, rk, s, d))
+            kept += 1
+            if kept >= per_problem:
+                break
+    if not raw:
+        return []
+
+    def norm(vals: list[float]) -> list[float]:
+        lo, hi = min(vals), max(vals)
+        return [(v - lo) / (hi - lo) if hi > lo else 1.0 for v in vals]
+
+    transfer_n = norm([r[4] - alpha * r[5] for r in raw])
+    scored: list[Candidate] = []
+    for (i, j, pk, rk, s, d), tn in zip(raw, transfer_n, strict=True):
+        p, c = problems[i], caps[j]
+        res = results[rk][1]
+        parts = {
+            "transfer": tn,                              # cùng bệnh vượt cùng chỗ (chuẩn hoá)
+            "pain": s, "domain": d,                      # thô, để người đọc hiểu vì sao
+            "evidence": _log_count(c.count),
+            "momentum": _recency(c.date, today),
+            "quantified": 1.0 if re.search(r"\d", res) else 0.0,   # kết quả có số = đã đo
+        }
+        pre = _CAP_KIND_WEIGHT.get(c.kind, 0.7) * (
+            0.7 * parts["transfer"] + 0.1 * parts["evidence"]
+            + 0.1 * parts["momentum"] + 0.1 * parts["quantified"])
+        scored.append(Candidate(pair_id(p.title, c.title), p, c, s, _bridge(p, c, df, total),
+                                parts, pre, mode="transfer", source_result=res,
+                                target_pain=pains[pk][1], domain_sim=d))
+    return _diversify(scored, n)
+
+
 # ── 3. Thẻ giả thuyết: hướng dẫn, kiểm tra, chấm điểm ───────────────────────────────────────────
 CARD_INSTRUCTIONS = (
     "Viết THẺ GIẢ THUYẾT cho mỗi ứng viên (vấn đề × năng lực). Chỉ dùng điều có trong bằng chứng "
@@ -439,6 +598,8 @@ CARD_INSTRUCTIONS = (
     ' "title": "tên ngắn ≤12 từ, tự nhiên, không viết HOA",\n'
     ' "hypothesis": "Nếu <dùng năng lực gì> cho <ai/việc gì> thì <chỉ số> tốt hơn <baseline>",\n'
     ' "mechanism": "1–3 câu: vì sao có thể đúng", "who_cares": "ai hưởng lợi / ai trả tiền",\n'
+    ' "value_if_true": "nếu ĐÚNG thì đem lại gì, cho ai, cỡ bao nhiêu (ước bằng số: giờ, tiền, '
+    'số người, tỉ lệ lỗi) — đây là căn cứ chấm impact",\n'
     ' "facets": {"purpose": "...", "mechanism": "...", "evaluation": "..."},\n'
     ' "cheapest_test": "bài thử NHỎ NHẤT cho ra tín hiệu (dữ liệu, cách đo, thời gian)",\n'
     ' "kill_criteria": "kết quả nào thì BỎ giả thuyết", "assumptions": ["..."],\n'
@@ -449,25 +610,57 @@ CARD_INSTRUCTIONS = (
     + "; ".join(f"{k} = {v}" for k, v in FEASIBILITY.items())
     + ".\nThang điểm: " + "; ".join(f"{k}: {v}" for k, v in RATINGS.items())
     + ".\nÝ tưởng chỉ là chỉnh nhỏ trên đúng một nguồn thì breadth thấp và novelty không được cao. "
-    "Không có cách đo rõ thì testability ≤2."
+    "Không có cách đo rõ thì testability ≤2. Thêm \"test_weeks\": số tuần ước cho bài thử nhỏ nhất "
+    "(1 ngày = 0.2)."
+)
+
+TRANSFER_INSTRUCTIONS = CARD_INSTRUCTIONS + (
+    "\n\nCHẾ ĐỘ DỊCH KẾT QUẢ (mode = transfer): 'source_result' là kết quả ĐÃ CÓ ở lĩnh vực A "
+    "(trang capability), 'target_pain' là vấn đề ở lĩnh vực B (trang problem). Giữ \"mode\": "
+    "\"transfer\" và chép nguyên 'source_result', 'target_pain'. 'hypothesis' viết dạng: 'Ở <A>, "
+    "<cách X> đã <kết quả>. Nếu dùng phiên bản tương ứng của X cho <B> thì <chỉ số> tốt hơn "
+    "<baseline>.' Thêm 2 khoá:\n"
+    ' "mapping": [["thứ ở A", "thứ tương ứng ở B"], ...] — 2–5 cặp: đối tượng, lỗi, cách đo,\n'
+    ' "breaks_if": "điểm khác giữa A và B có thể làm phép dịch hỏng".\n'
+    "Kết quả gốc thật ra KHÔNG cùng lỗi với vấn đề ở B (chỉ trùng chữ) → bỏ ứng viên, "
+    "không viết thẻ."
 )
 
 JUDGE_PROMPT = (
     "Hai giả thuyết A và B. Nếu chỉ được làm BÀI THỬ NHỎ NHẤT của một cái trong 2 tuần, cái nào "
-    "đáng làm hơn? Xét theo thứ tự: khả thi thật sự → kết quả có đổi được quyết định không → tác "
-    "động → độ mới. Đừng thưởng câu chữ bóng bẩy hay chi tiết hẹp. Dòng đầu chỉ ghi A, B hoặc HOA; "
-    "dòng hai 1 câu lý do.\n\nA:\n{a}\n\nB:\n{b}"
+    "có GIÁ TRỊ KỲ VỌNG cao hơn = (khả năng bài thử thành công, xét khả thi thật sự) × (giá trị "
+    "nếu đúng: cho ai, bao nhiêu)? Kết quả đổi được quyết định thì cộng; độ mới chỉ để phân xử "
+    "khi ngang nhau. Đừng thưởng câu chữ bóng bẩy hay chi tiết hẹp. Dòng đầu chỉ ghi A, B hoặc "
+    "HOA; dòng hai 1 câu lý do.\n\nA:\n{a}\n\nB:\n{b}"
 )
 
 
 def card_prompt(cand: Candidate) -> str:
-    return CARD_INSTRUCTIONS + "\n\nỨNG VIÊN:\n" + json.dumps(cand.to_brief(), ensure_ascii=False)
+    head = TRANSFER_INSTRUCTIONS if cand.mode == "transfer" else CARD_INSTRUCTIONS
+    return head + "\n\nỨNG VIÊN:\n" + json.dumps(cand.to_brief(), ensure_ascii=False)
+
+
+def _mapping(card: dict) -> list[tuple[str, str]]:
+    rows = []
+    for row in card.get("mapping") or []:
+        if isinstance(row, dict):
+            row = [row.get("a"), row.get("b")]
+        if (isinstance(row, (list, tuple)) and len(row) == 2
+                and all(str(x or "").strip() for x in row)):
+            rows.append((str(row[0]).strip(), str(row[1]).strip()))
+    return rows
 
 
 def validate_card(card: dict) -> list[str]:
-    """Lỗi của thẻ (rỗng = hợp lệ). Khả thi phải là true/false, điểm phải là số nguyên 1–5."""
+    """Lỗi của thẻ (rỗng = hợp lệ). Khả thi phải là true/false, điểm phải là số nguyên 1–5; thẻ
+    dịch kết quả phải có ≥2 cặp tương ứng A↔B + điều kiện phép dịch hỏng."""
     errs = [f"thiếu '{f}'" for f in ("id", "problem", "capability", *CARD_FIELDS)
             if not str(card.get(f) or "").strip()]
+    if card.get("mode") == "transfer":
+        if len(_mapping(card)) < 2:
+            errs.append("mapping cần ≥2 cặp [thứ ở A, thứ tương ứng ở B]")
+        if not str(card.get("breaks_if") or "").strip():
+            errs.append("thiếu 'breaks_if'")
     feas = card.get("feasibility") or {}
     errs += [f"feasibility.{k} phải true/false" for k in FEASIBILITY
              if not isinstance(feas.get(k), bool)]
@@ -527,7 +720,8 @@ def swiss_pairs(ids: list[str], ratings: dict[str, float],
 
 def _card_digest(card: dict) -> str:
     return "\n".join(f"- {k}: {card.get(k, '')}" for k in
-                     ("title", "hypothesis", "cheapest_test", "kill_criteria", "who_cares"))
+                     ("title", "hypothesis", "value_if_true", "cheapest_test", "kill_criteria",
+                      "who_cares"))
 
 
 def judge(card_a: dict, card_b: dict, complete: Callable[..., str]) -> float:
@@ -570,21 +764,39 @@ def render_page(card: dict, problem: Signal, capability: Signal, scores: dict) -
     ]
     table = "\n".join(f"| {a} | {b:.2f} | {c} |" for a, b, c in rows)
     prior = card.get("prior_art") or []
+    value = (f"\n## Giá trị nếu đúng\n{card['value_if_true']}\n"
+             if str(card.get("value_if_true") or "").strip() else "")
+    how = ("dịch một kết quả đã có ở lĩnh vực khác sang vấn đề này"
+           if card.get("mode") == "transfer" else "một vấn đề × một năng lực mà vault chưa nối")
+    transfer = ""
+    if card.get("mode") == "transfer":
+        maps = "\n".join(f"| {a} | {b} |" for a, b in _mapping(card))
+        transfer = f"""
+## Phép dịch A → B
+- Kết quả đã có (A): {card.get('source_result') or '—'}
+- Vấn đề đích (B): {card.get('target_pain') or '—'}
+
+| Ở A | Tương ứng ở B |
+|---|---|
+{maps}
+
+**Phép dịch hỏng nếu:** {card.get('breaks_if')}
+"""
     return f"""# {page_title(card)}
 
 > [!note] Giả thuyết CHƯA kiểm chứng — gợi ý để người duyệt, không phải kết luận
-> Sinh bởi conjecture engine từ một vấn đề × một năng lực mà vault chưa nối. Điểm sàng lọc
+> Sinh bởi conjecture engine: {how}. Điểm sàng lọc
 > {scores['triage']:.2f}; thứ hạng cuối theo đấu cặp ở [[{BOARD_TITLE}]].
 
 ## Giả thuyết
 {card['hypothesis']}
-
+{transfer}
 ## Vì sao có thể đúng
 {card['mechanism']}
 
 ## Ai quan tâm
 {card['who_cares']}
-
+{value}
 ## Bài thử nhỏ nhất
 {card['cheapest_test']}
 
@@ -621,26 +833,290 @@ def _conjecture_pages(vault: str | Path) -> list[Note]:
     return [p for p in iter_wiki_pages(vault) if "type/conjecture" in {str(t) for t in p.tags}]
 
 
-def render_board(vault: str | Path) -> str:
-    rows = []
-    for p in _conjecture_pages(vault):
+# ── 5b. Chọn bộ ý nên thử (kiểu ACORN) ──────────────────────────────────────────────────────────
+# Xác suất QUA bài thử nhỏ nhất = σ(α + β·z), z = (điểm sàng lọc − 0,65)/0,12. Prior là GIẢ ĐỊNH
+# (chưa có dữ liệu thật): ~30% ý qua, điểm sàng lọc chỉ dự báo YẾU (β = 0,5) vì một nửa do LLM chấm.
+# Mỗi ý xác-nhận / bác-bỏ là một nhãn → hồi quy logistic MAP tự kéo α, β về dữ liệu thật.
+PASS_PRIOR, PASS_PRIOR_SD = 0.30, 1.0
+SLOPE_PRIOR, SLOPE_PRIOR_SD = 0.5, 1.0
+TRIAGE_CENTER, TRIAGE_SCALE = 0.65, 0.12
+DEFAULT_WEEKS = 4.0
+MIN_WEEKS = 0.2                      # 1 ngày làm việc
+VALUE_FLOOR = 0.25                   # giá trị v = 0,25 + 0,75 × tác động (ưu tiên ý nhiều giá trị)
+EXACT_MAX = 16                       # ≤16 ý đang mở → tìm bộ tối ưu đúng bằng vét cạn
+_DURATION = re.compile(
+    r"(\d+(?:[.,]\d+)?)(?:\s*[–-]\s*(\d+(?:[.,]\d+)?))?\s*"
+    r"(ngày|tuần|tháng|days?|weeks?|months?)\b", re.I)
+_UNIT_WEEKS = {"ngày": 0.2, "day": 0.2, "days": 0.2, "tuần": 1.0, "week": 1.0, "weeks": 1.0,
+               "tháng": 4.3, "month": 4.3, "months": 4.3}
+
+
+def test_weeks(text: str, *, feasible_2w: bool | None = None) -> float:
+    """Ước số tuần của bài thử từ chữ: câu ĐẦU có thời lượng; phần nối '+' cộng lại; khoảng '1–2'
+    lấy cận TRÊN (kế hoạch hay lạc quan). Không có thời lượng → 2 tuần nếu checklist '≤2 tuần'
+    đạt, không thì 4."""
+    for sent in re.split(r"(?<=[.;!?])\s+|\n", text or ""):
+        total, found = 0.0, False
+        for part in sent.split("+"):
+            vals = [float((m.group(2) or m.group(1)).replace(",", "."))
+                    * _UNIT_WEEKS[m.group(3).lower()] for m in _DURATION.finditer(part)]
+            if vals:
+                total += max(vals)
+                found = True
+        if found:
+            return round(max(total, MIN_WEEKS), 2)
+    return 2.0 if feasible_2w else 4.0
+
+
+def card_weeks(card: dict) -> float:
+    w = card.get("test_weeks")
+    if isinstance(w, (int, float)) and not isinstance(w, bool) and w > 0:
+        return round(max(float(w), MIN_WEEKS), 2)
+    feas = (card.get("feasibility") or {}).get("test_within_2_weeks")
+    return test_weeks(str(card.get("cheapest_test") or ""), feasible_2w=bool(feas))
+
+
+def _logit(p: float) -> float:
+    return math.log(p / (1 - p))
+
+
+def fit_pass_model(outcomes: list[tuple[float, int]]) -> dict:
+    """Hồi quy logistic MAP (prior Gauss trên α, β) từ [(điểm sàng lọc, 1 xác-nhận | 0 bác-bỏ)].
+    0 nhãn → đúng prior. Newton 2 chiều, hội tụ vài bước."""
+    a0, b0 = _logit(PASS_PRIOR), SLOPE_PRIOR
+    va, vb = PASS_PRIOR_SD ** 2, SLOPE_PRIOR_SD ** 2
+    xs = [(t - TRIAGE_CENTER) / TRIAGE_SCALE for t, _ in outcomes]
+    ys = [int(y) for _, y in outcomes]
+    a, b = a0, b0
+    for _ in range(50):
+        ga, gb = -(a - a0) / va, -(b - b0) / vb
+        haa, hbb, hab = -1 / va, -1 / vb, 0.0
+        for x, y in zip(xs, ys, strict=True):
+            p = 1 / (1 + math.exp(-(a + b * x)))
+            ga += y - p
+            gb += (y - p) * x
+            w = p * (1 - p)
+            haa -= w
+            hab -= w * x
+            hbb -= w * x * x
+        det = haa * hbb - hab * hab
+        da, db = (hbb * ga - hab * gb) / det, (haa * gb - hab * ga) / det
+        a, b = a - da, b - db
+        if abs(da) + abs(db) < 1e-9:
+            break
+    return {"alpha": round(a, 4), "beta": round(b, 4), "n": len(ys), "n_pass": sum(ys),
+            "prior": PASS_PRIOR}
+
+
+def pass_probability(triage: float, calib: dict) -> float:
+    z = (triage - TRIAGE_CENTER) / TRIAGE_SCALE
+    return 1 / (1 + math.exp(-(calib["alpha"] + calib["beta"] * z)))
+
+
+def _ideas(vault: str | Path, pages: list[Note] | None = None) -> list[dict]:
+    notes = ([p for p in pages if "type/conjecture" in {str(t) for t in p.tags}]
+             if pages is not None else _conjecture_pages(vault))
+    out = []
+    for p in notes:
         m = p.meta
-        rows.append((float(m.get("elo") or ELO_START), int(m.get("matches") or 0),
-                     float(m.get("triage") or 0), str(m.get("conjecture_status") or STATUSES[0]),
-                     p.title))
-    rows.sort(key=lambda r: (-(r[0] if r[1] else 0), -r[2]))
-    lines = "\n".join(f"| {i} | [[{t}]] | {st} | {tr:.2f} | {round(e) if n else '—'} | {n} |"
-                      for i, (e, n, tr, st, t) in enumerate(rows, 1))
+        body_test = _section_text(p.body, "Bài thử nhỏ nhất")
+        feas_2w = bool(re.search(r"✅\s*Bài thử nhỏ nhất làm xong trong ≤2 tuần", p.body))
+        weeks = m.get("test_weeks")
+        out.append({
+            "title": p.title,
+            "status": str(m.get("conjecture_status") or STATUSES[0]),
+            "mode": str(m.get("conjecture_mode") or "pairs"),
+            "triage": float(m.get("triage") or 0),
+            "impact": float((m.get("scores") or {}).get("impact") or 0.5),
+            "problem": str(m.get("conjecture_pair") or "").split("||")[0] or p.title,
+            "weeks": (round(max(float(weeks), MIN_WEEKS), 2)
+                      if isinstance(weeks, (int, float)) and not isinstance(weeks, bool)
+                      and weeks > 0 else test_weeks(body_test, feasible_2w=feas_2w)),
+            "elo": float(m.get("elo") or ELO_START),
+            "matches": int(m.get("matches") or 0),
+        })
+    return out
+
+
+def _section_text(body: str, header: str) -> str:
+    m = re.search(rf"^##\s+{re.escape(header)}\s*\n(.*?)(?=^##\s|\Z)", body, re.S | re.M)
+    return m.group(1).strip() if m else ""
+
+
+def plan(vault: str | Path, *, weeks: float = DEFAULT_WEEKS, today: _dt.date | None = None,
+         explore: bool = True, pages: list[Note] | None = None) -> dict:
+    """Bộ ý NÊN THỬ trong ngân sách `weeks` tuần, kiểu ACORN.
+
+    Mục tiêu F(S) = Σ_vấn đề [1 − Π_{i∈S, i thuộc vấn đề}(1 − q_i·v_i)]: khả năng mỗi vấn đề có ít
+    nhất một ý thành công CÓ GIÁ TRỊ (q = xác suất qua bài thử, v = 0,25 + 0,75·tác động — ưu tiên
+    ý đem lại nhiều giá trị, ý tác động thấp vẫn còn 1/4 sức nặng). ≤16 ý: vét cạn lấy bộ tối ưu
+    đúng trong ngân sách; nhiều hơn: tham lam theo lợi ích biên / tuần rồi so với ý lẻ tốt nhất
+    (F submodular → đảm bảo hằng số kiểu Khuller 1999). Ý 'đang-thử' đã ở trong bộ (không tốn
+    ngân sách mới) → ý khác cùng vấn đề bị giảm điểm.
+    Thêm 1 suất NGẪU NHIÊN (hạt = ngày) trong số ý còn lại — chống chỉ thử thứ mình đã thích.
+    """
+    import random
+
+    today = today or _dt.date.today()
+    ideas = _ideas(vault, pages)
+    outcomes = [(i["triage"], 1 if i["status"] == "xác-nhận" else 0)
+                for i in ideas if i["status"] in ("xác-nhận", "bác-bỏ")]
+    calib = fit_pass_model(outcomes)
+    for i in ideas:
+        i["q"] = round(pass_probability(i["triage"], calib), 3)
+        i["value"] = round(VALUE_FLOOR + (1 - VALUE_FLOOR) * i["impact"], 3)
+    active = [i for i in ideas if i["status"] == "đang-thử"]
+    pool = [i for i in ideas if i["status"] == "đề-xuất"]
+    miss: dict[str, float] = {}
+    for i in active:
+        miss[i["problem"]] = miss.get(i["problem"], 1.0) * (1 - i["q"] * i["value"])
+
+    def gain(i: dict, m: dict[str, float]) -> float:
+        return m.get(i["problem"], 1.0) * i["q"] * i["value"]
+
+    affordable = [i for i in pool if i["weeks"] <= weeks + 1e-9]
+    if len(affordable) <= EXACT_MAX:
+        chosen_set = _best_subset(affordable, miss, float(weeks))
+    else:                                    # nhiều ý: tham lam lợi ích biên / tuần + ý lẻ tốt nhất
+        budget, chosen_set, left, m = float(weeks), [], list(affordable), dict(miss)
+        while True:
+            fit = [i for i in left if i["weeks"] <= budget + 1e-9]
+            if not fit:
+                break
+            best = max(fit, key=lambda i: (gain(i, m) / max(i["weeks"], MIN_WEEKS),
+                                           -i["weeks"], i["title"]))
+            chosen_set.append(best)
+            budget -= best["weeks"]
+            m[best["problem"]] = m.get(best["problem"], 1.0) * (1 - best["q"] * best["value"])
+            left.remove(best)
+        single = max(affordable, key=lambda i: gain(i, miss), default=None)
+        if single and _coverage([single], miss) > _coverage(chosen_set, miss) + 1e-9:
+            chosen_set = [single]
+    picks, m = [], dict(miss)            # thứ tự hiển thị: tham lam trong bộ đã chọn
+    rest_sel = list(chosen_set)
+    while rest_sel:
+        best = max(rest_sel, key=lambda i: (gain(i, m) / max(i["weeks"], MIN_WEEKS), i["title"]))
+        picks.append({**best, "gain": round(gain(best, m), 3)})
+        m[best["problem"]] = m.get(best["problem"], 1.0) * (1 - best["q"] * best["value"])
+        rest_sel.remove(best)
+    chosen = {p["title"] for p in picks}
+    rest = sorted((i for i in pool if i["title"] not in chosen), key=lambda i: i["title"])
+    extra = random.Random(today.toordinal()).choice(rest) if explore and rest else None
+    in_play = active + picks
+    p_any = 1 - math.prod(1 - i["q"] for i in in_play) if in_play else 0.0
+    return {
+        "budget_weeks": float(weeks),
+        "used_weeks": round(sum(p["weeks"] for p in picks), 2),
+        "picks": picks,
+        "active": active,
+        "explore": extra,
+        "p_any_pass": round(p_any, 3),
+        "calibration": calib,
+        "ideas": ideas,
+        "resolved": len(outcomes),
+    }
+
+
+def _coverage(sel: list[dict], miss: dict[str, float]) -> float:
+    """F(S) = Σ_vấn đề [1 − Π(1 − q·v)] — tính cả ý đang thử (đã có trong `miss`)."""
+    m = dict(miss)
+    for i in sel:
+        m[i["problem"]] = m.get(i["problem"], 1.0) * (1 - i["q"] * i["value"])
+    return sum(1 - x for x in m.values())
+
+
+def _best_subset(items: list[dict], miss: dict[str, float], budget: float) -> list[dict]:
+    """Vét cạn mọi bộ ý vừa ngân sách (≤ EXACT_MAX ý → ≤ 65.536 bộ): lấy F lớn nhất, hoà thì ít
+    tuần hơn. Tham lam theo tỉ lệ dễ bỏ ý giá trị cao nhưng tốn (ngân sách lẻ còn thừa)."""
+    from itertools import combinations
+
+    best, best_key = [], (_coverage([], miss), 0.0)
+    for r in range(1, len(items) + 1):
+        for combo in combinations(items, r):
+            w = sum(i["weeks"] for i in combo)
+            if w > budget + 1e-9:
+                continue
+            key = (round(_coverage(list(combo), miss), 9), -w)
+            if key > best_key:
+                best, best_key = list(combo), key
+    return best
+
+
+def set_status(vault: str | Path, page: str, status: str) -> dict:
+    """Đổi `conjecture_status` của 1 giả thuyết (tên đầy đủ, hoặc phần sau 'Giả thuyết — ', hoặc
+    một đoạn chữ khớp DUY NHẤT) — nhãn này hiệu chỉnh xác suất qua bài thử của `plan`."""
+    from .vault_io import patch_frontmatter
+
+    if status not in STATUSES:
+        raise ValueError(f"trạng thái phải là một trong: {', '.join(STATUSES)}")
+    notes = _conjecture_pages(vault)
+    key = page.strip().lower()
+    exact = [n for n in notes if n.title.lower() in (key, (PAGE_PREFIX + page.strip()).lower())]
+    hits = exact or [n for n in notes if key and key in n.title.lower()]
+    if len(hits) != 1:
+        raise ValueError(f"'{page}' khớp {len(hits)} giả thuyết — ghi rõ hơn")
+    patch_frontmatter(hits[0].path, {"conjecture_status": status})
+    return {"page": hits[0].title, "status": status}
+
+
+def _pct(x: float) -> str:
+    return f"{round(100 * x)}%"
+
+
+def _weeks_label(w: float) -> str:
+    return f"{round(w * 5)} ngày" if w < 1 else f"{w:g} tuần"
+
+
+def render_plan(res: dict) -> str:
+    cal = res["calibration"]
+    lines = [f"## Nên thử tiếp (ngân sách {res['budget_weeks']:g} tuần)", "",
+             "> Chọn kiểu ACORN: bộ ý làm khả năng **mỗi vấn đề có ít nhất một ý thành công, có "
+             "giá trị** cao nhất trên mỗi tuần công sức (tác động nặng ký: ý đem lại nhiều giá trị "
+             "được ưu tiên); ý cùng vấn đề với ý đã chọn bị giảm điểm.",
+             f"> 'Khả năng qua' là ước lượng: hiệu chỉnh từ {cal['n']} kết quả thật "
+             f"({cal['n_pass']} xác-nhận) trên prior {_pct(cal['prior'])} — đổi trạng thái sang "
+             "xác-nhận / bác-bỏ sau mỗi bài thử để nó tự chỉnh.", ""]
+    if res["picks"]:
+        lines += ["| Thứ tự | Giả thuyết | Khả năng qua | Thời gian thử | Lợi ích biên |",
+                  "|---|---|---|---|---|"]
+        lines += [f"| {k} | [[{p['title']}]] | {_pct(p['q'])} | {_weeks_label(p['weeks'])} | "
+                  f"{p['gain']:.2f} |" for k, p in enumerate(res["picks"], 1)]
+    else:
+        lines.append("_Không ý nào vừa ngân sách._")
+    if res["active"]:
+        lines += ["", "Đang thử (đã tính vào bộ): "
+                  + " · ".join(f"[[{i['title']}]]" for i in res["active"])]
+    if res["explore"]:
+        e = res["explore"]
+        lines += ["", f"Suất ngẫu nhiên (chống bỏ sót): [[{e['title']}]] — "
+                  f"{_pct(e['q'])}, {_weeks_label(e['weeks'])}"]
+    lines += ["", f"Khả năng có ít nhất 1 ý qua: **{_pct(res['p_any_pass'])}** · dùng "
+              f"{res['used_weeks']:g}/{res['budget_weeks']:g} tuần."]
+    return "\n".join(lines) + "\n"
+
+
+def render_board(vault: str | Path, plan_res: dict | None = None) -> str:
+    res = plan_res or plan(vault)
+    by_title = {i["title"]: i for i in res["ideas"]}
+    rows = sorted(res["ideas"], key=lambda i: (-(i["elo"] if i["matches"] else 0), -i["triage"]))
+    lines = "\n".join(
+        f"| {k} | [[{i['title']}]] | {i['status']} | {i['triage']:.2f} | "
+        f"{round(i['elo']) if i['matches'] else '—'} | {i['matches']} | {_pct(i['q'])} | "
+        f"{_weeks_label(i['weeks'])} |"
+        for k, i in enumerate(rows, 1))
+    plan_md = render_plan(res) if by_title else ""
     return f"""# {BOARD_TITLE}
 
-> Giả thuyết ý tưởng tự sinh từ vault (vấn đề × năng lực chưa nối). Xếp theo Elo đấu cặp, chưa đấu
-> thì theo điểm sàng lọc. Đổi `conjecture_status` trong frontmatter từng trang:
+> Giả thuyết ý tưởng tự sinh từ vault (vấn đề × năng lực chưa nối, hoặc dịch kết quả từ lĩnh vực
+> khác). Xếp theo Elo đấu cặp, chưa đấu thì theo điểm sàng lọc. Đổi `conjecture_status` trong
+> frontmatter từng trang (hoặc `sb radar conjecture --mark <trang> --status …`):
 > {' → '.join(STATUSES[:3])} / {STATUSES[3]}.
 
-| # | Giả thuyết | Trạng thái | Sàng lọc | Elo | Số trận |
-|---|---|---|---|---|---|
+| # | Giả thuyết | Trạng thái | Sàng lọc | Elo | Số trận | Khả năng qua | Thời gian thử |
+|---|---|---|---|---|---|---|---|
 {lines}
-"""
+
+{plan_md}"""
 
 
 def _write(vault: str | Path, title: str, body: str, *, sources: list[str], board: bool = False):
@@ -686,8 +1162,10 @@ def save_cards(vault: str | Path, cards: list[dict], *, matches: list[dict] | No
             "conjecture_id": pair_id(p.title, c.title),
             "conjecture_pair": pair_key(p.title, c.title),
             "conjecture_status": old.get("conjecture_status") or STATUSES[0],
+            "conjecture_mode": card.get("mode") or "pairs",
             "triage": scores["triage"],
             "scores": {k: v for k, v in scores.items() if k != "triage"},
+            "test_weeks": card_weeks(card),
             "elo": old.get("elo") or ELO_START,
             "matches": old.get("matches") or 0,
         })
@@ -711,7 +1189,8 @@ def save_cards(vault: str | Path, cards: list[dict], *, matches: list[dict] | No
         if i in by_id:
             patch_frontmatter(by_id[i].path, {"elo": round(ratings[i], 1), "matches": counts[i]})
 
-    _write(vault, BOARD_TITLE, render_board(vault), sources=[], board=True)
+    pl = plan(vault, today=today)
+    _write(vault, BOARD_TITLE, render_board(vault, pl), sources=[], board=True)
     ranking = sorted(ratings, key=lambda i: (-(ratings[i] if counts[i] else 0),
                                              -float(by_id[i].meta.get("triage") or 0)))
     return {
@@ -720,18 +1199,62 @@ def save_cards(vault: str | Path, cards: list[dict], *, matches: list[dict] | No
                      "matches": counts[i], "triage": by_id[i].meta.get("triage")}
                     for i in ranking],
         "next_pairs": [list(x) for x in swiss_pairs(list(ratings), ratings)],
+        "plan": plan_summary(pl),
         "board": BOARD_TITLE,
     }
 
 
-# ── 6. Hai cửa vào: brief cho agent MCP · chạy trọn bằng LLM cho CLI ────────────────────────────
-def brief(vault: str | Path, *, n: int = 8, focus: str = "", use_embeddings: bool = True) -> dict:
-    cands = candidates(vault, n=n, focus=focus, use_embeddings=use_embeddings)
+def plan_summary(res: dict) -> dict:
+    """Bản gọn của `plan` cho MCP/CLI (không kèm danh sách ý đầy đủ)."""
+    def row(i: dict) -> dict:
+        return {"page": i["title"], "p_pass": i["q"], "weeks": i["weeks"], "problem": i["problem"],
+                **({"gain": i["gain"]} if "gain" in i else {})}
+
     return {
+        "budget_weeks": res["budget_weeks"], "used_weeks": res["used_weeks"],
+        "try_next": [row(p) for p in res["picks"]],
+        "in_progress": [row(i) for i in res["active"]],
+        "explore": row(res["explore"]) if res["explore"] else None,
+        "p_any_pass": res["p_any_pass"],
+        "calibration": res["calibration"],
+    }
+
+
+def plan_and_write(vault: str | Path, *, weeks: float = DEFAULT_WEEKS,
+                   updates: list[dict] | None = None, write: bool = True,
+                   today: _dt.date | None = None) -> dict:
+    """Áp nhãn trạng thái (nếu có) → lập bộ nên thử → (tuỳ chọn) ghi lại Bảng giả thuyết."""
+    applied, errors = [], []
+    for u in updates or []:
+        try:
+            applied.append(set_status(vault, str(u.get("page") or ""), str(u.get("status") or "")))
+        except ValueError as e:
+            errors.append({"page": u.get("page"), "error": str(e)})
+    res = plan(vault, weeks=weeks, today=today)
+    if write and res["ideas"]:
+        _write(vault, BOARD_TITLE, render_board(vault, res), sources=[], board=True)
+    return {**plan_summary(res), "updated": applied, "errors": errors,
+            "board": BOARD_TITLE if write else None}
+
+
+# ── 6. Hai cửa vào: brief cho agent MCP · chạy trọn bằng LLM cho CLI ────────────────────────────
+def generate(vault: str | Path, *, mode: str = "pairs", **kw) -> list[Candidate]:
+    """Ứng viên theo chế độ: 'pairs' (vấn đề × năng lực chưa nối) | 'transfer' (dịch kết quả)."""
+    if mode not in ("pairs", "transfer"):
+        raise ValueError("mode phải là 'pairs' hoặc 'transfer'")
+    return (transfer_candidates if mode == "transfer" else candidates)(vault, **kw)
+
+
+def brief(vault: str | Path, *, n: int = 8, focus: str = "", use_embeddings: bool = True,
+          mode: str = "pairs") -> dict:
+    cands = generate(vault, mode=mode, n=n, focus=focus, use_embeddings=use_embeddings)
+    return {
+        "mode": mode,
         "candidates": [c.to_brief() for c in cands],
-        "instructions": CARD_INSTRUCTIONS,
+        "instructions": TRANSFER_INSTRUCTIONS if mode == "transfer" else CARD_INSTRUCTIONS,
         "steps": [
-            "1. Mỗi ứng viên: viết 1 thẻ JSON theo 'instructions' (giữ id/problem/capability). "
+            "1. Mỗi ứng viên: viết 1 thẻ JSON theo 'instructions' (giữ id/problem/capability"
+            + ("/mode/source_result/target_pain" if mode == "transfer" else "") + "). "
             "Cầu nối yếu (bridge_terms rỗng/chung chung, relevance thấp) → được ĐỔI 'capability' "
             "sang trang năng lực hợp hơn tìm bằng wiki_query, ghi ĐÚNG tên trang.",
             "2. Có công cụ tìm paper/web: tra nhanh 'đã có ai ghép đúng như vậy chưa' → ghi "
@@ -740,7 +1263,9 @@ def brief(vault: str | Path, *, n: int = 8, focus: str = "", use_embeddings: boo
             "4. Đấu cặp: với mỗi cặp trong 'next_pairs' trả về, chọn thẻ có BÀI THỬ đáng làm hơn "
             "(khả thi → đổi được quyết định → tác động → độ mới; đọc cả hai thứ tự A/B), rồi gọi "
             "conjecture_save(cards=[], matches=[{a,b,winner: a|b|tie}]). 2–3 vòng là đủ.",
-            "5. Báo người dùng bảng xếp hạng + nhắc: đây là giả thuyết để NGƯỜI duyệt.",
+            "5. Gọi conjecture_plan → bộ ý NÊN THỬ trong ngân sách (kiểu ACORN). Báo người dùng "
+            "bảng xếp hạng + bộ nên thử + nhắc: đây là giả thuyết để NGƯỜI duyệt; thử xong thì "
+            "đánh dấu xác-nhận / bác-bỏ (conjecture_plan updates=[...]) để xác suất tự chỉnh.",
         ],
         "note": "Điểm LLM (novelty/feasibility) kém tin cậy theo các nghiên cứu → ưu tiên "
                 "checklist khả thi + bài thử nhỏ; người chốt cuối.",
@@ -759,8 +1284,10 @@ def run_llm(vault: str | Path, cands: list[Candidate], *, rounds: int = 2,
         if not data:
             failed.append(cand.id)
             continue
+        extra = ({"mode": "transfer", "source_result": cand.source_result,
+                  "target_pain": cand.target_pain} if cand.mode == "transfer" else {})
         cards.append({**data, "id": cand.id, "problem": cand.problem.title,
-                      "capability": cand.capability.title})
+                      "capability": cand.capability.title, **extra})
     out = save_cards(vault, cards)
     by_id = {c["id"]: c for c in cards}
     played: set[frozenset] = set()

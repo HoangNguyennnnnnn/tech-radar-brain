@@ -294,6 +294,29 @@ _TOOLS = [
         },
     },
     {
+        "name": "wiki_deep",
+        "description": (
+            "ĐỌC SÂU nhiều note thô (kiểu RLM-lite) cho câu hỏi phải GOM / ĐẾM từ rất nhiều tin "
+            "('3 tháng qua có bao nhiêu tin về X, công ty nào, số liệu gì') — top-k của "
+            "wiki_query không đủ. Code lọc theo từ khoá + ngày trên chỉ mục thô (bỏ note nhạy "
+            "cảm), model rẻ đọc theo lô (≤ max_calls lần), code gộp + đếm theo tháng / thực thể, "
+            "kèm độ phủ + kiểm chéo. llm=false → chỉ lọc + đếm bằng code (0 LLM)."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "question": {"type": "string"},
+                "terms": {"type": "array", "items": {"type": "string"},
+                          "description": "Từ khoá BẮT BUỘC có đủ (mặc định rút từ câu hỏi)"},
+                "since": {"type": "string", "description": "YYYY-MM-DD hoặc '90d'"},
+                "until": {"type": "string", "description": "YYYY-MM-DD"},
+                "max_calls": {"type": "integer", "default": 8},
+                "llm": {"type": "boolean", "default": True},
+            },
+            "required": ["question"],
+        },
+    },
+    {
         "name": "conjecture_brief",
         "description": (
             "SINH GIẢ THUYẾT Ý TƯỞNG từ vault (0 LLM): ghép VẤN ĐỀ (trang ⚠️ + hạt giống "
@@ -307,6 +330,12 @@ _TOOLS = [
                 "focus": {"type": "string",
                           "description": "Chỉ xét vấn đề chứa MỌI từ này (vd 'gấu Hokkaido')"},
                 "n": {"type": "integer", "default": 8},
+                "mode": {
+                    "type": "string", "enum": ["pairs", "transfer"], "default": "pairs",
+                    "description": (
+                        "pairs = vấn đề × năng lực chưa nối · transfer = DỊCH một kết quả đã có "
+                        "ở lĩnh vực A sang vấn đề cùng lỗi ở lĩnh vực B (thẻ cần mapping A↔B)"),
+                },
             },
         },
     },
@@ -323,6 +352,33 @@ _TOOLS = [
             "properties": {
                 "cards": {"type": "array", "items": {"type": "object"}},
                 "matches": {"type": "array", "items": {"type": "object"}},
+            },
+        },
+    },
+    {
+        "name": "conjecture_plan",
+        "description": (
+            "CHỌN Ý NÊN THỬ TIẾP từ Bảng giả thuyết (kiểu ACORN, 0 LLM): ước xác suất mỗi ý qua "
+            "bài thử nhỏ nhất (tự hiệu chỉnh từ ý đã xác-nhận / bác-bỏ), chọn bộ ý trong ngân sách "
+            "tuần sao cho mỗi vấn đề có khả năng thành công cao nhất, ý cùng vấn đề giảm điểm, + 1 "
+            "suất ngẫu nhiên. Gọi khi người dùng hỏi 'nên thử ý nào', hoặc báo kết quả thử một "
+            "ý (updates) — server ghi nhãn rồi lập lại bộ và cập nhật bảng."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "weeks": {"type": "number", "default": 4,
+                          "description": "Ngân sách thời gian (tuần)"},
+                "updates": {
+                    "type": "array",
+                    "items": {"type": "object", "properties": {
+                        "page": {"type": "string"},
+                        "status": {"type": "string",
+                                   "enum": ["đề-xuất", "đang-thử", "xác-nhận", "bác-bỏ"]}}},
+                    "description": "Đổi trạng thái trước khi lập bộ (vd thử xong → bác-bỏ)",
+                },
+                "write": {"type": "boolean", "default": True,
+                          "description": "Ghi lại 'Bảng giả thuyết' (mục Nên thử tiếp)"},
             },
         },
     },
@@ -601,8 +657,14 @@ class MCPServer:
                 a.get("title"), a.get("old_claim"), a.get("new_claim"), a.get("sources")),
             "wiki_lint": lambda a: self.wiki_lint(),
             "wiki_dream": lambda a: self.wiki_dream(a.get("threshold", 0.55)),
-            "conjecture_brief": lambda a: self.conjecture_brief(a.get("focus", ""), a.get("n", 8)),
+            "conjecture_brief": lambda a: self.conjecture_brief(
+                a.get("focus", ""), a.get("n", 8), a.get("mode", "pairs")),
             "conjecture_save": lambda a: self.conjecture_save(a.get("cards"), a.get("matches")),
+            "wiki_deep": lambda a: self.wiki_deep(
+                a.get("question", ""), a.get("terms"), a.get("since", ""), a.get("until", ""),
+                a.get("max_calls", 8), a.get("llm", True)),
+            "conjecture_plan": lambda a: self.conjecture_plan(
+                a.get("weeks", 4), a.get("updates"), a.get("write", True)),
             "radar_focus": lambda a: self.radar_focus(a.get("days", 1), a.get("k", 5)),
             "radar_focus_feedback": lambda a: self.radar_focus_feedback(
                 a.get("note", ""), a.get("useful", True), a.get("target", "")),
@@ -1172,15 +1234,36 @@ class MCPServer:
             ),
         }
 
-    def conjecture_brief(self, focus: str = "", n: int = 8) -> dict:
+    def conjecture_brief(self, focus: str = "", n: int = 8, mode: str = "pairs") -> dict:
         from . import conjecture
 
-        return conjecture.brief(self.vault_path, n=int(n or 8), focus=focus or "")
+        return conjecture.brief(self.vault_path, n=int(n or 8), focus=focus or "",
+                                mode=mode or "pairs")
 
     def conjecture_save(self, cards: list | None = None, matches: list | None = None) -> dict:
         from . import conjecture
 
         return conjecture.save_cards(self.vault_path, cards or [], matches=matches or [])
+
+    def wiki_deep(self, question: str, terms: list | None = None, since: str = "",
+                  until: str = "", max_calls: int = 8, llm: bool = True) -> dict:
+        from . import deep
+
+        if not str(question or "").strip():
+            return {"error": "thiếu 'question'"}
+        res = deep.deep_query(
+            self.vault_path, question, terms=[str(x) for x in terms or []] or None,
+            since=deep.parse_day(since), until=deep.parse_day(until),
+            max_calls=int(max_calls or 8), use_llm=bool(llm))
+        res["summary"] = deep.summarize(res)
+        return res
+
+    def conjecture_plan(self, weeks: float = 4, updates: list | None = None,
+                        write: bool = True) -> dict:
+        from . import conjecture
+
+        return conjecture.plan_and_write(self.vault_path, weeks=float(weeks or 4),
+                                         updates=updates or [], write=bool(write))
 
     def radar_focus(self, days: int = 1, k: int = 5) -> dict:
         from . import focus

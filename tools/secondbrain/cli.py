@@ -466,18 +466,57 @@ def radar_conjecture(
     rounds: int = typer.Option(2, "--rounds", help="Số vòng đấu cặp Swiss (mỗi trận chấm 2 lượt)"),
     apply: bool = typer.Option(
         False, "--apply", help="LLM viết thẻ + đấu cặp + ghi trang (mặc định DRY-RUN, 0 LLM)"),
+    mode: str = typer.Option(
+        "pairs", "--mode",
+        help="pairs = vấn đề × năng lực chưa nối · transfer = dịch kết quả đã có ở lĩnh vực khác"),
+    plan: bool = typer.Option(
+        False, "--plan", help="Bộ ý NÊN THỬ trong ngân sách (kiểu ACORN), ghi lại bảng"),
+    weeks: float = typer.Option(4.0, "--weeks", help="Ngân sách (tuần) cho --plan"),
+    mark: str = typer.Option("", "--mark", help="Giả thuyết cần đổi trạng thái (tên/đoạn tên)"),
+    status: str = typer.Option("", "--status", help="đề-xuất | đang-thử | xác-nhận | bác-bỏ"),
 ) -> None:
-    """Giả thuyết ý tưởng: VẤN ĐỀ (⚠️ + _meta/problem-seeds.md) × NĂNG LỰC vault chưa nối → thẻ
-    kiểm chứng được (bài thử nhỏ nhất, bỏ nếu…) → chấm điểm + đấu cặp Elo → 'Bảng giả thuyết'."""
+    """Giả thuyết ý tưởng: VẤN ĐỀ (⚠️ + _meta/problem-seeds.md) × NĂNG LỰC vault chưa nối (hoặc
+    dịch kết quả từ lĩnh vực khác) → thẻ kiểm chứng được → điểm + Elo → 'Bảng giả thuyết'.
+    --plan / --mark: chọn bộ ý nên thử theo xác suất qua bài thử, phủ vấn đề, thời gian."""
     from . import conjecture
 
     vault = get_settings().vault_path
-    with console.status("Ghép vấn đề × năng lực…"):
-        cands = conjecture.candidates(vault, n=n, focus=focus)
-    table = Table("id", "Vấn đề", "Năng lực", "Cầu nối", "Sơ bộ")
-    for c in cands:
-        table.add_row(c.id, escape(c.problem.title[:60]), escape(c.capability.title[:60]),
-                      escape(", ".join(c.bridge)), f"{c.pre:.2f}")
+    if mark or plan:
+        if mark and not status:
+            console.print("[red]--mark cần --status (đề-xuất | đang-thử | xác-nhận | bác-bỏ)[/]")
+            raise typer.Exit(1)
+        res = conjecture.plan_and_write(
+            vault, weeks=weeks, updates=[{"page": mark, "status": status}] if mark else None)
+        for u in res["updated"]:
+            console.print(f"[green]✓[/] {_wl(u['page'])} → {u['status']}")
+        for e in res["errors"]:
+            console.print(f"[red]✗[/] {escape(str(e['page']))}: {escape(e['error'])}")
+        table = Table("#", "Nên thử", "Khả năng qua", "Tuần", "Lợi ích biên")
+        for i, r in enumerate(res["try_next"], 1):
+            table.add_row(str(i), escape(r["page"].replace(conjecture.PAGE_PREFIX, "")),
+                          f"{r['p_pass']:.0%}", f"{r['weeks']:g}", f"{r['gain']:.2f}")
+        console.print(table)
+        for r in res["in_progress"]:
+            console.print(f"đang thử: {escape(r['page'])}")
+        if res["explore"]:
+            console.print(f"suất ngẫu nhiên: {escape(res['explore']['page'])}")
+        cal = res["calibration"]
+        console.print(f"Khả năng ≥1 ý qua: {res['p_any_pass']:.0%} · dùng {res['used_weeks']:g}/"
+                      f"{res['budget_weeks']:g} tuần · hiệu chỉnh từ {cal['n']} kết quả thật"
+                      + (f" → {_wl(res['board'])}" if res["board"] else ""))
+        return
+    with console.status("Ghép vấn đề × năng lực…" if mode == "pairs" else "Dịch kết quả A → B…"):
+        cands = conjecture.generate(vault, mode=mode, n=n, focus=focus)
+    if mode == "transfer":
+        table = Table("id", "Vấn đề (B)", "Kết quả đã có (A)", "Lĩnh vực A", "Sơ bộ")
+        for c in cands:
+            table.add_row(c.id, escape(c.target_pain[:60]), escape(c.source_result[:70]),
+                          escape(c.capability.title[:40]), f"{c.pre:.2f}")
+    else:
+        table = Table("id", "Vấn đề", "Năng lực", "Cầu nối", "Sơ bộ")
+        for c in cands:
+            table.add_row(c.id, escape(c.problem.title[:60]), escape(c.capability.title[:60]),
+                          escape(", ".join(c.bridge)), f"{c.pre:.2f}")
     console.print(table)
     if not apply:
         console.print(f"{len(cands)} ứng viên [dim](DRY-RUN — thêm --apply để LLM viết thẻ)[/]")
@@ -488,6 +527,9 @@ def radar_conjecture(
         console.print(f"{i:>2}. {_wl(r['page'])} · Elo {r['elo']} · sàng lọc {r['triage']}")
     for r in out["rejected"]:
         console.print(f"[yellow]bỏ thẻ[/] {r['id']}: {'; '.join(r['errors'])}")
+    nxt = out.get("plan", {}).get("try_next") or []
+    if nxt:
+        console.print("Nên thử tiếp: " + " · ".join(escape(r["page"]) for r in nxt))
     console.print(f"→ {_wl(conjecture.BOARD_TITLE)}")
 
 
@@ -1198,6 +1240,30 @@ def wiki_archive(
         console.print(f"[red]{res['error']}[/]")
     else:
         console.print(f"[green]✓ Archived → {res['path']}[/] (loại khỏi tra cứu, giữ lịch sử)")
+
+
+@wiki_app.command("deep")
+def wiki_deep(
+    question: str = typer.Argument(..., help="Câu hỏi kiểu gom/đếm trên nhiều note thô"),
+    terms: str = typer.Option("", "--terms", help="Từ khoá BẮT BUỘC, cách nhau dấu phẩy"),
+    since: str = typer.Option("", "--since", help="Từ ngày YYYY-MM-DD hoặc '90d'"),
+    until: str = typer.Option("", "--until", help="Đến ngày YYYY-MM-DD"),
+    max_calls: int = typer.Option(8, "--max-calls", help="Trần số lần gọi model đọc lô"),
+    no_llm: bool = typer.Option(False, "--no-llm", help="Chỉ lọc + đếm bằng code (0 LLM)"),
+) -> None:
+    """ĐỌC SÂU kiểu RLM-lite: code lọc note thô theo từ khoá + ngày → model rẻ đọc theo lô
+    (một tầng, có trần) → code gộp + đếm theo tháng/thực thể, kèm độ phủ + kiểm chéo."""
+    from . import deep
+
+    vault = get_settings().vault_path
+    with console.status("Lọc note thô + đọc theo lô…"):
+        res = deep.deep_query(
+            vault, question, terms=[t for t in terms.split(",") if t.strip()] or None,
+            since=deep.parse_day(since), until=deep.parse_day(until), max_calls=max_calls,
+            use_llm=not no_llm)
+    console.print(escape(deep.summarize(res)))
+    if res.get("answer"):
+        console.print("\n" + escape(res["answer"]))
 
 
 @wiki_app.command("lint")

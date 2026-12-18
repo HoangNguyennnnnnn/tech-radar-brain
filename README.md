@@ -84,6 +84,7 @@ uv run sb wiki ingest x.md --verify          # WiCER: kiểm chứng fact không
 # 3. QUERY: hỏi dựa trên wiki (hybrid search xếp hạng + index.md bù trang sót, 0 LLM ở khâu tìm)
 uv run sb wiki query "câu hỏi của bạn"       # trả về trang liên quan
 uv run sb wiki ask "câu hỏi của bạn"         # LLM tổng hợp câu trả lời + trích nguồn (cần LLM)
+uv run sb wiki deep "3 tháng qua bao nhiêu tin về X?" --since 90d   # gom/đếm trên NHIỀU note thô (kiểu RLM-lite), có độ phủ
 echo "<nội dung>" | uv run sb wiki save "Tên trang"   # lưu câu trả lời thành trang wiki
 
 # 4. LINT: kiểm tra sức khoẻ wiki định kỳ (0 LLM)
@@ -98,9 +99,9 @@ uv run sb wiki dedupe   # trang trùng nghĩa → `sb wiki merge` / `sb wiki ren
 > Antigravity): *"tổng hợp bài này vào não"*, *"tra trong não xem có gì về X"*. Agent tự đọc/viết
 > `_Wiki/`, bạn mở Obsidian xem graph + đọc trang.
 
-**MCP tools (21):** `read_brain` · `reflect_to_brain` · `save_learning` · `list_notes` ·
+**MCP tools (23):** `read_brain` · `reflect_to_brain` · `save_learning` · `list_notes` ·
 `wiki_ingest` · `wiki_query` · `wiki_ask` · `wiki_read` · `wiki_grep` · `wiki_save` · `wiki_update` ·
-`wiki_supersede` · `wiki_lint` · `wiki_dream` · `conjecture_brief` · `conjecture_save` · `radar_focus` · `radar_focus_feedback` · `capture_from_url` · `capture_file` · `capture_text`.
+`wiki_supersede` · `wiki_lint` · `wiki_dream` · `wiki_deep` · `conjecture_brief` · `conjecture_save` · `conjecture_plan` · `radar_focus` · `radar_focus_feedback` · `capture_from_url` · `capture_file` · `capture_text`.
 
 ---
 

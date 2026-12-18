@@ -74,7 +74,8 @@ AI/IT gom mỗi đêm (server **tech-radar**, job `.github/workflows/nightly.yml
 | `facts.py` `errorbook.py` | Trích fact 2 pha cho ingest · sổ lỗi 7 loại → luật nhét vào prompt ingest |
 | `eval.py` `ragas_eval.py` | Recall@k của đường production `query_context` (0 LLM) · A/B multihop · bench công khai · **RAGAS native** chấm câu trả lời (+ trần relevancy) |
 | `repair.py` | `sb wiki repair` — vault tự sạch (0 LLM, idempotent, nightly `--apply`): alias từ thân, khối Type/Summary di sản, stub radar + MOC khái niệm · opt-in LLM `--summaries` / `--aliases` |
-| `cli.py` `mcp_server.py` | CLI `sb` (52 lệnh) · MCP 21 tool |
+| `conjecture.py` `focus.py` `deep.py` | Giả thuyết ý tưởng + chọn bộ nên thử (ACORN) · tiêu điểm radar · đọc sâu note thô kiểu RLM-lite |
+| `cli.py` `mcp_server.py` | CLI `sb` (53 lệnh) · MCP 23 tool |
 
 ## 3. Lệnh hay dùng
 ```bash

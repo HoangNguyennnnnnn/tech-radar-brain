@@ -22,8 +22,8 @@ conjecture_pair: "Radar — Nhược điểm và hạn chế trong hành vi, l�
 conjecture_status: "đề-xuất"
 triage: 0.773
 scores: {"feasibility": 1.0, "testability": 1.0, "impact": 0.5, "evidence": 0.779, "novelty": 0.25, "momentum": 0.812}
-elo: 1016.0
-matches: 3
+elo: 999.3
+matches: 4
 ---
 
 # Giả thuyết — Chưng cất on-policy chữa vòng lặp vô hạn của mô hình lập luận bị prune

@@ -20,8 +20,8 @@ conjecture_pair: "Radar — -Bẫy đồng thuận- trong hệ thống ra quyế
 conjecture_status: "đề-xuất"
 triage: 0.834
 scores: {"feasibility": 1.0, "testability": 1.0, "impact": 0.75, "evidence": 0.663, "novelty": 0.625, "momentum": 0.724}
-elo: 1048.0
-matches: 3
+elo: 1029.8
+matches: 4
 ---
 
 # Giả thuyết — Trộn danh sách ngắn theo độ đồng thuận để thoát bẫy đồng thuận

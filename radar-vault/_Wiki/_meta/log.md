@@ -7704,3 +7704,16 @@ orphan=0 broken=0 stale=0
 → nối Radar — Kiểm chứng định lý toán học bằng Lean và Claude Code, Radar — Kiểm chứng định lý toán học bằng Lean và Claude Code (chi tiết), Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới
 
 ## [2026-12-18] repair | 8 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+## [2026-12-18] query | JEPA LeJEPA Platonic Representation Hypothesis biểu diễn hội tụ
+
+## [2026-12-18] save | Good-view và bad-view JEPA
+→ [[Good-view và bad-view JEPA]] (created)
+
+## [2026-12-18] save | Định lý biểu diễn Platonic (Balestriero & LeCun)
+→ [[Định lý biểu diễn Platonic (Balestriero & LeCun)]] (created)
+
+## [2026-12-18] save | Phản biện cặp cùng trạng thái cho định lý biểu diễn Platonic
+→ [[Phản biện cặp cùng trạng thái cho định lý biểu diễn Platonic]] (created)
+
+## [2026-12-18] save | Giả thuyết biểu diễn Platonic (PRH)
+→ [[Giả thuyết biểu diễn Platonic (PRH)]] (created)

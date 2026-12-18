@@ -8348,3 +8348,78 @@ orphan=0 broken=0 stale=206
 orphan=0 broken=0 stale=206
 
 ## [2026-12-18] repair | 2 trang · gỡ 0 file lạ
+## [2026-12-07] query | warm up cache
+
+## [2026-12-07] query | warm up cache
+
+## [2026-12-07] query | warm up cache
+
+## [2026-12-07] query | viết mạng nơ-ron thành phương trình toán học, symbolic regression, KAN, luật ngắ
+
+## [2026-12-08] query | warm up cache
+
+## [2026-12-08] query | warm up cache
+
+## [2026-12-08] query | warm up cache
+
+## [2026-12-08] query | warm up cache
+
+## [2026-12-08] query | warm up cache
+
+## [2026-12-09] query | warm up cache
+
+## [2026-12-09] query | warm up cache
+
+## [2026-12-09] query | warm up cache
+
+## [2026-12-10] query | warm up cache
+
+## [2026-12-10] query | warm up cache
+
+## [2026-12-11] query | warm up cache
+
+## [2026-12-11] query | warm up cache
+
+## [2026-12-11] query | warm up cache
+
+## [2026-12-11] query | warm up cache
+
+## [2026-12-11] query | warm up cache
+
+## [2026-12-11] query | warm up cache
+
+## [2026-12-11] query | warm up cache
+
+## [2026-12-14] query | warm up cache
+
+## [2026-12-14] query | warm up cache
+
+## [2026-12-14] query | warm up cache
+
+## [2026-12-15] query | warm up cache
+
+## [2026-12-15] query | warm up cache
+
+## [2026-12-16] query | warm up cache
+
+## [2026-12-16] query | warm up cache
+
+## [2026-12-16] query | warm up cache
+
+## [2026-12-16] query | warm up cache
+
+## [2026-12-16] query | warm up cache
+
+## [2026-12-16] query | warm up cache
+
+## [2026-12-17] query | warm up cache
+
+## [2026-12-17] query | warm up cache
+
+## [2026-12-18] query | warm up cache
+
+## [2026-12-18] query | warm up cache
+
+## [2026-12-18] query | warm up cache
+
+## [2026-12-18] query | warm up cache

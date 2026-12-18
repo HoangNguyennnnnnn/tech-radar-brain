@@ -43,4 +43,3 @@ source_count: 0
 Suất ngẫu nhiên (chống bỏ sót): [[Giả thuyết — Khảo sát độ phản quang vạch kẻ đường sau mùa tuyết bằng điện thoại]] — 16%, 1.2 tuần
 
 Khả năng có ít nhất 1 ý qua: **82%** · dùng 3.2/4 tuần.
-

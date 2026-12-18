@@ -544,6 +544,38 @@ def radar_rekind(
                   " [dim](DRY-RUN — thêm --apply để ghi)[/]"))
 
 
+@radar_app.command("conjecture")
+def radar_conjecture(
+    n: int = typer.Option(8, "--n", help="Số giả thuyết mỗi lượt"),
+    focus: str = typer.Option("", "--focus", help="Chỉ xét vấn đề chứa MỌI từ này"),
+    rounds: int = typer.Option(2, "--rounds", help="Số vòng đấu cặp Swiss (mỗi trận chấm 2 lượt)"),
+    apply: bool = typer.Option(
+        False, "--apply", help="LLM viết thẻ + đấu cặp + ghi trang (mặc định DRY-RUN, 0 LLM)"),
+) -> None:
+    """Giả thuyết ý tưởng: VẤN ĐỀ (⚠️ + _meta/problem-seeds.md) × NĂNG LỰC vault chưa nối → thẻ
+    kiểm chứng được (bài thử nhỏ nhất, bỏ nếu…) → chấm điểm + đấu cặp Elo → 'Bảng giả thuyết'."""
+    from . import conjecture
+
+    vault = get_settings().vault_path
+    with console.status("Ghép vấn đề × năng lực…"):
+        cands = conjecture.candidates(vault, n=n, focus=focus)
+    table = Table("id", "Vấn đề", "Năng lực", "Cầu nối", "Sơ bộ")
+    for c in cands:
+        table.add_row(c.id, escape(c.problem.title[:60]), escape(c.capability.title[:60]),
+                      escape(", ".join(c.bridge)), f"{c.pre:.2f}")
+    console.print(table)
+    if not apply:
+        console.print(f"{len(cands)} ứng viên [dim](DRY-RUN — thêm --apply để LLM viết thẻ)[/]")
+        return
+    with console.status("LLM viết thẻ + đấu cặp…"):
+        out = conjecture.run_llm(vault, cands, rounds=rounds)
+    for i, r in enumerate(out["ranking"], 1):
+        console.print(f"{i:>2}. {_wl(r['page'])} · Elo {r['elo']} · sàng lọc {r['triage']}")
+    for r in out["rejected"]:
+        console.print(f"[yellow]bỏ thẻ[/] {r['id']}: {'; '.join(r['errors'])}")
+    console.print(f"→ {_wl(conjecture.BOARD_TITLE)}")
+
+
 @radar_app.command("autolink")
 def radar_autolink(
     apply: bool = typer.Option(False, "--apply", help="Ghi link vào file (mặc định DRY-RUN diff)"),

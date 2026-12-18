@@ -294,6 +294,39 @@ _TOOLS = [
         },
     },
     {
+        "name": "conjecture_brief",
+        "description": (
+            "SINH GIẢ THUYẾT Ý TƯỞNG từ vault (0 LLM): ghép VẤN ĐỀ (trang ⚠️ + hạt giống "
+            "_meta/problem-seeds.md) × NĂNG LỰC (paper/model/công cụ) mà vault CHƯA nối, trả ứng "
+            "viên + bằng chứng + hướng dẫn viết thẻ. Gọi khi người dùng muốn brainstorm ý tưởng / "
+            "giả thuyết / cơ hội từ những gì đã thu thập. Sau đó viết thẻ rồi gọi conjecture_save."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "focus": {"type": "string",
+                          "description": "Chỉ xét vấn đề chứa MỌI từ này (vd 'gấu Hokkaido')"},
+                "n": {"type": "integer", "default": 8},
+            },
+        },
+    },
+    {
+        "name": "conjecture_save",
+        "description": (
+            "Lưu THẺ GIẢ THUYẾT (từ conjecture_brief) và/hoặc KẾT QUẢ ĐẤU CẶP: server kiểm thẻ, "
+            "chấm điểm (khả thi theo checklist, bằng chứng/độ nóng từ vault), ghi trang "
+            "'Giả thuyết — …' + 'Bảng giả thuyết', cập nhật Elo; trả bảng xếp hạng + next_pairs "
+            "cho vòng đấu tiếp. matches = [{a, b, winner: a|b|tie}]."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "cards": {"type": "array", "items": {"type": "object"}},
+                "matches": {"type": "array", "items": {"type": "object"}},
+            },
+        },
+    },
+    {
         "name": "capture_from_url",
         "description": (
             "THÊM 1 NGUỒN WEB vào bộ não: lưu nguồn THÔ vào 00_Inbox/ RỒI INGEST vào wiki trong "
@@ -535,6 +568,8 @@ class MCPServer:
                 a.get("title"), a.get("old_claim"), a.get("new_claim"), a.get("sources")),
             "wiki_lint": lambda a: self.wiki_lint(),
             "wiki_dream": lambda a: self.wiki_dream(a.get("threshold", 0.55)),
+            "conjecture_brief": lambda a: self.conjecture_brief(a.get("focus", ""), a.get("n", 8)),
+            "conjecture_save": lambda a: self.conjecture_save(a.get("cards"), a.get("matches")),
             "capture_from_url": lambda a: self.capture_from_url(
                 a.get("url"), a.get("ingest", True)),
             "capture_file": lambda a: self.capture_file(a.get("path"), a.get("ingest", True)),
@@ -1100,6 +1135,16 @@ class MCPServer:
                 "[[link]] 2 chiều. Forgotten → wiki_ingest. Low-coverage → bổ sung nguồn."
             ),
         }
+
+    def conjecture_brief(self, focus: str = "", n: int = 8) -> dict:
+        from . import conjecture
+
+        return conjecture.brief(self.vault_path, n=int(n or 8), focus=focus or "")
+
+    def conjecture_save(self, cards: list | None = None, matches: list | None = None) -> dict:
+        from . import conjecture
+
+        return conjecture.save_cards(self.vault_path, cards or [], matches=matches or [])
 
     def capture_from_url(self, url: str, ingest: bool = True) -> dict:
         try:

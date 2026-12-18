@@ -43,6 +43,7 @@ dist/
 .bench_wiki/
 docs/nightly/            # báo cáo dreaming/lint tự-sinh theo ngày (đã đổi sang docs/nightly-latest.md)
 **/.embcache.json
+**/.conjecture.embcache.*
 **/.linkcache.json
 **/.embcache.sqlite*
 **/.linkcache.sqlite*

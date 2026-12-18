@@ -8,16 +8,18 @@ quen thuộc trên CÙNG model, CÙNG 83 paper, CÙNG đáp án (gold.json):
   · RAG      — BM25 lấy 12 paper liên quan nhất rồi hỏi (cách mở rộng được)
 
 Chạy qua run.sh (venv riêng .venv-sliders, không đụng venv chính):
-  bash scripts/sliders_pilot/run.sh check              # kiểm LLM nội bộ trước (1 phút)
+  bash scripts/sliders_pilot/run.sh check              # kiểm model trước (1 phút)
   bash scripts/sliders_pilot/run.sh pilot              # chạy thử 83 paper + chấm điểm
   bash scripts/sliders_pilot/run.sh score              # chấm lại từ kết quả đã lưu
   bash scripts/sliders_pilot/run.sh full --limit 500   # in ước tính; thêm --yes để chạy thật
 
-Cần trong .env (tự gõ vào file, KHÔNG dán khoá vào chat):
-  OPENAI_BASE_URL=<địa chỉ LiteLLM, kết thúc bằng /v1>
-  OPENAI_API_KEY=<khoá LiteLLM>
-  SLIDERS_MODEL=<tên model trên LiteLLM>      # `check` in ra danh sách nếu chưa biết
-  (tuỳ chọn) SLIDERS_MODEL_MINI, SLIDERS_MAX_TOKENS=8192
+Model: mặc định dùng ĐÚNG Gemini của vault — GEMINI_API_KEY + SB_LLM_MODEL trong .env (hoặc Secret
+GEMINI_API_KEY khi chạy bằng workflow sliders-pilot trên GitHub). Việc gọi nhiều (lọc/trích từng
+đoạn) đi model rẻ SLIDERS_MODEL_MINI (mặc định gemini-3.5-flash-lite). Tuỳ chọn:
+  SLIDERS_MODEL / SLIDERS_MODEL_MINI   đổi model · SLIDERS_RPM=30 trần lời gọi/phút (gói free)
+  SLIDERS_PROVIDER=openai + OPENAI_BASE_URL + OPENAI_API_KEY   endpoint OpenAI-compatible khác
+  (Ollama: http://localhost:11434/v1) · SLIDERS_MAX_TOKENS=8192
+Khoá chỉ gõ vào .env hoặc Secret — KHÔNG dán vào chat.
 """
 
 from __future__ import annotations
@@ -76,7 +78,32 @@ def load_env(path: Path = ROOT / ".env") -> None:
         os.environ["OPENAI_BASE_URL"] = os.environ["OPENAI_API_BASE"]
 
 
+GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta/openai"
+
+
+def _bare(name: str) -> str:
+    """'gemini/gemini-3.6-flash' (kiểu litellm của vault) hay 'models/x' → tên trần cho endpoint."""
+    return (name or "").strip().split("/")[-1]
+
+
+def provider() -> str:
+    p = os.environ.get("SLIDERS_PROVIDER", "").strip().lower()
+    if p:
+        return p
+    has_gemini = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY")
+    return "gemini" if has_gemini else "openai"
+
+
 def creds() -> tuple[str, str, str, str]:
+    """(base_url, key, model, model_mini). Mặc định Gemini của vault; key không bao giờ được in."""
+    if provider() == "gemini":
+        key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY", "")
+        if not key:
+            sys.exit("Thiếu GEMINI_API_KEY trong .env (tự gõ vào file, không dán vào chat).")
+        model = _bare(os.environ.get("SLIDERS_MODEL") or os.environ.get("SB_LLM_MODEL")
+                      or "gemini-3.6-flash")
+        mini = _bare(os.environ.get("SLIDERS_MODEL_MINI") or "gemini-3.5-flash-lite")
+        return GEMINI_BASE, key, model, mini
     base = os.environ.get("OPENAI_BASE_URL", "").rstrip("/")
     key = os.environ.get("OPENAI_API_KEY", "")
     model = os.environ.get("SLIDERS_MODEL", "")
@@ -261,7 +288,19 @@ def report(res: dict, papers: list[dict], gold: dict) -> str:
 def list_models(base: str, key: str) -> list[str]:
     req = urllib.request.Request(f"{base}/models", headers={"Authorization": f"Bearer {key}"})
     with urllib.request.urlopen(req, timeout=30) as r:
-        return sorted(m.get("id", "") for m in json.load(r).get("data", []))
+        return sorted(_bare(m.get("id", "")) for m in json.load(r).get("data", []))
+
+
+def patch_rate_limit(rpm: float) -> None:
+    """Một bộ hãm CHUNG cho mọi client của SLIDERS (bản gốc: 40 lời gọi/giây cho MỖI client)."""
+    if rpm <= 0:
+        return
+    import sliders.llm.llm as sl
+    from langchain_core.rate_limiters import InMemoryRateLimiter
+
+    shared = InMemoryRateLimiter(requests_per_second=rpm / 60, check_every_n_seconds=0.05,
+                                 max_bucket_size=1)
+    sl._build_rate_limiter = lambda slow_rate_limiter=False: shared
 
 
 def patch_structured_output(method: str) -> None:
@@ -295,18 +334,21 @@ def chat(messages: list[dict], max_tokens: int = 4096) -> str:
 
 
 def cmd_check(args) -> int:
-    base, key, model, _ = creds()
+    base, key, model, mini = creds()
+    print(f"Nhà cung cấp: {provider()} · model chính {model or '?'} · model rẻ {mini or '?'}")
     try:
         models = list_models(base, key)
+        print(f"✓ Endpoint trả lời — {len(models)} model")
     except Exception as e:  # noqa: BLE001
-        print(f"✗ Không gọi được {base}/models: {str(e)[:200]}")
-        return 2
-    print(f"✓ LiteLLM trả lời — {len(models)} model: {', '.join(models[:20])}")
+        models = []
+        print(f"⚠ Không lấy được danh sách model ({str(e)[:160]}) — vẫn thử gọi trực tiếp.")
     if not model:
-        print("→ Thêm SLIDERS_MODEL=<một tên ở trên> vào .env rồi chạy lại `check`.")
+        print("→ Đặt SLIDERS_MODEL=<tên model> trong .env rồi chạy lại `check`.")
+        print("  Có: " + ", ".join(models[:30]))
         return 2
-    if models and model not in models:
-        print(f"⚠ SLIDERS_MODEL={model} không có trong danh sách trên.")
+    for m in {model, mini}:
+        if models and m not in models:
+            print(f"⚠ {m} không có trong danh sách của endpoint. Có: {', '.join(models[:30])}")
     from langchain_openai import ChatOpenAI
     from pydantic import BaseModel
 
@@ -314,24 +356,40 @@ def cmd_check(args) -> int:
         city: str
         count: int
 
-    llm = ChatOpenAI(
-        model=model, base_url=base, api_key=key, temperature=0, max_tokens=512, timeout=180
-    )
+    class Field(BaseModel):  # lồng nhau như schema bảng của SLIDERS ($defs/$ref)
+        name: str
+        data_type: str
+
+    class Table(BaseModel):
+        name: str
+        fields: list[Field]
+
+    class Tables(BaseModel):
+        tables: list[Table]
+
+    def probe(m: str, method: str) -> tuple[bool, str]:
+        llm = ChatOpenAI(model=m, base_url=base, api_key=key, temperature=0, max_tokens=1024,
+                         timeout=180)
+        try:
+            a = llm.with_structured_output(Probe, method=method).invoke(
+                "Return the city Sapporo and the count 3 as JSON with keys city and count.")
+            b = llm.with_structured_output(Tables, method=method).invoke(
+                "Return JSON describing one table named Paper with two fields: "
+                "arxiv_id (data_type str) and deployed (data_type bool).")
+            ok = (isinstance(a, Probe) and a.count == 3 and isinstance(b, Tables)
+                  and len(b.tables) >= 1 and len(b.tables[0].fields) >= 2)
+            return ok, "" if ok else "trả lời sai nội dung"
+        except Exception as e:  # noqa: BLE001
+            return False, str(e).splitlines()[0][:160]
+
     chosen = ""
     for method in ("json_schema", "function_calling", "json_mode"):
         t0 = time.time()
-        try:
-            out = llm.with_structured_output(Probe, method=method).invoke(
-                "Return the city Sapporo and the count 3 as JSON with keys city and count."
-            )
-            ok = isinstance(out, Probe) and out.count == 3
-            msg = ""
-        except Exception as e:  # noqa: BLE001
-            ok, msg = False, str(e).splitlines()[0][:160]
-        print(
-            f"  {'✓' if ok else '✗'} structured output kiểu {method} "
-            f"({time.time() - t0:.1f}s) {msg}"
-        )
+        res = {m: probe(m, method) for m in dict.fromkeys([model, mini])}
+        ok = all(r[0] for r in res.values())
+        msg = "; ".join(f"{m}: {r[1]}" for m, r in res.items() if not r[0])
+        print(f"  {'✓' if ok else '✗'} structured output kiểu {method} "
+              f"({time.time() - t0:.1f}s) {msg}")
         if ok:
             chosen = method
             break
@@ -340,12 +398,9 @@ def cmd_check(args) -> int:
         return 2
     OUT.mkdir(exist_ok=True)
     (OUT / "llm_check.json").write_text(
-        json.dumps({"model": model, "so_method": chosen}), encoding="utf-8"
-    )
-    print(
-        f"✓ Sẵn sàng: SLIDERS sẽ dùng {model}, structured output kiểu {chosen}. "
-        "Chạy tiếp: run.sh pilot"
-    )
+        json.dumps({"model": model, "mini": mini, "so_method": chosen}), encoding="utf-8")
+    print(f"✓ Sẵn sàng: SLIDERS dùng {model} (+ {mini} cho việc gọi nhiều), "
+          f"structured output kiểu {chosen}. Chạy tiếp: run.sh pilot --questions q1,q3,q5")
     return 0
 
 
@@ -363,7 +418,9 @@ def sliders_config(model: str, mini: str, out_dir: Path) -> dict:
 
     def walk(o):
         if isinstance(o, dict):
-            for k, v in o.items():
+            if "model" in o:  # mỗi cấu hình model: thử lại lâu hơn khi bị giới hạn tốc độ (429)
+                o.setdefault("max_retries", 8)
+            for k, v in list(o.items()):
                 if isinstance(v, str) and v.startswith("gpt-"):
                     o[k] = mini if "mini" in v else model
                 elif k == "max_tokens" and isinstance(v, int):
@@ -375,6 +432,10 @@ def sliders_config(model: str, mini: str, out_dir: Path) -> dict:
                 walk(v)
 
     walk(cfg)
+    conc = os.environ.get("SLIDERS_CONCURRENCY") or ("4" if provider() == "gemini" else "")
+    ext = cfg.get("system_config", {}).get("extract_schema")
+    if conc and isinstance(ext, dict):
+        ext["max_concurrent_calls"] = int(conc)
     (out_dir / "sliders_config.yaml").write_text(
         yaml.safe_dump(cfg, allow_unicode=True), encoding="utf-8"
     )
@@ -397,6 +458,7 @@ def run_sliders(
         os.environ.get("SLIDERS_SO_METHOD")
         or (json.loads(chk.read_text())["so_method"] if chk.is_file() else "")
     )
+    patch_rate_limit(float(os.environ.get("SLIDERS_RPM") or (30 if provider() == "gemini" else 0)))
     from sliders.llm.llm import set_llm_credentials
 
     set_llm_credentials(openai_api_key=key, openai_base_url=base)
@@ -488,6 +550,7 @@ def safe(fn, *a) -> str:
 
 
 def cmd_pilot(args) -> int:
+    _, _, model, mini = creds()  # dừng sớm nếu thiếu khoá, trước khi tốn lời gọi nào
     gold, papers = load_gold(load_papers())
     run_dir = OUT / "pilot"
     docs = export_packs(papers, run_dir / "docs", pack=args.pack)
@@ -497,10 +560,10 @@ def cmd_pilot(args) -> int:
         qs = [q for q in qs if q["id"] in keep or q["id"].split("_")[0] in keep]
     print(
         f"Bộ thử: {len(papers)} paper → {len(docs)} file, {len(qs)} câu hỏi, "
-        f"model {os.environ.get('SLIDERS_MODEL')}"
+        f"model {model} (+ {mini} cho việc gọi nhiều trong SLIDERS)"
     )
     saved = run_dir.parent / "pilot_results.json"  # ngoài thư mục bị xoá khi xuất lại
-    res = {"model": os.environ.get("SLIDERS_MODEL"), "questions": [q["id"] for q in qs],
+    res = {"model": f"{model} + {mini}", "questions": [q["id"] for q in qs],
            "answers": {}, "seconds": {}}
     old = json.loads(saved.read_text(encoding="utf-8")) if saved.is_file() else {}
     if args.skip_baselines and old.get("questions", res["questions"]) == res["questions"]:

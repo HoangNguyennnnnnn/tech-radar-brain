@@ -93,3 +93,19 @@ def test_report_decision_and_gold_file(tmp_path):
     for qq in real["questions"]:
         assert set(qq.get("required", [])) <= ids and set(qq.get("optional", [])) <= ids
         assert not set(qq.get("required", [])) & set(qq.get("optional", []))
+
+
+def test_creds_default_to_the_vault_gemini(monkeypatch):
+    for k in ("SLIDERS_PROVIDER", "SLIDERS_MODEL", "SLIDERS_MODEL_MINI", "OPENAI_BASE_URL",
+              "OPENAI_API_KEY", "GOOGLE_API_KEY"):
+        monkeypatch.delenv(k, raising=False)
+    monkeypatch.setenv("GEMINI_API_KEY", "k")
+    monkeypatch.setenv("SB_LLM_MODEL", "gemini/gemini-3.6-flash")
+    base, key, model, mini = P.creds()
+    assert base == P.GEMINI_BASE and key == "k"
+    assert (model, mini) == ("gemini-3.6-flash", "gemini-3.5-flash-lite")
+    monkeypatch.setenv("SLIDERS_PROVIDER", "openai")            # endpoint khác vẫn chọn được
+    monkeypatch.setenv("OPENAI_BASE_URL", "http://localhost:11434/v1/")
+    monkeypatch.setenv("OPENAI_API_KEY", "x")
+    monkeypatch.setenv("SLIDERS_MODEL", "qwen3")
+    assert P.creds() == ("http://localhost:11434/v1", "x", "qwen3", "qwen3")

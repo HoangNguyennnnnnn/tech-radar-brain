@@ -1,0 +1,75 @@
+# Thử SLIDERS trên radar-vault bằng CHÍNH Gemini của vault (Secret GEMINI_API_KEY như nightly) —
+# không cần khoá trên máy. Chạy tay: Actions → sliders-pilot → Run workflow, hoặc
+#   gh workflow run sliders-pilot.yml -f mode=pilot -f questions=q1,q3,q5
+# Kết quả: bảng điểm ở Summary của lần chạy + artifact "sliders-out"; mode=full còn commit bảng
+# vào radar-vault/_meta/sliders/. Dùng chung quota Gemini với nightly → tránh chạy sát giờ nightly.
+name: sliders-pilot
+
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check = kiểm model · pilot = 83 paper + chấm điểm · full = mở rộng"
+        type: choice
+        options: [check, pilot, full]
+        default: pilot
+      questions:
+        description: "pilot: câu hỏi (vd q1,q3,q5; để trống = cả 6)"
+        default: "q1,q3,q5"
+      limit:
+        description: "full: số paper mới nhất (0 = toàn bộ ~20 nghìn)"
+        default: "500"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sliders-pilot
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      TZ: Asia/Tokyo
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      SB_LLM_MODEL: gemini/gemini-3.5-flash
+      SLIDERS_MODEL_MINI: gemini-3.5-flash-lite
+      MODE: ${{ inputs.mode }}
+      QUESTIONS: ${{ inputs.questions }}
+      LIMIT: ${{ inputs.limit }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+
+      - name: Kiểm model
+        run: bash scripts/sliders_pilot/run.sh check
+
+      - name: Chạy thử 83 paper
+        if: env.MODE == 'pilot'
+        run: bash scripts/sliders_pilot/run.sh pilot --questions "$QUESTIONS"
+
+      - name: Mở rộng
+        if: env.MODE == 'full'
+        run: bash scripts/sliders_pilot/run.sh full --limit "$LIMIT" --yes
+
+      - name: Bảng điểm lên Summary
+        if: always()
+        run: cat scripts/sliders_pilot/out/pilot_report.md >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sliders-out
+          path: scripts/sliders_pilot/out
+          if-no-files-found: ignore
+
+      - name: Lưu bảng vào radar-vault
+        if: env.MODE == 'full'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add radar-vault/_meta/sliders
+          git commit -m "sliders: bảng paper $(date +%F)" || exit 0
+          git pull --rebase && git push

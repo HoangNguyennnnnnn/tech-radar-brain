@@ -7717,3 +7717,7 @@ orphan=0 broken=0 stale=0
 
 ## [2026-12-18] save | Giả thuyết biểu diễn Platonic (PRH)
 → [[Giả thuyết biểu diễn Platonic (PRH)]] (created)
+
+## [2026-12-18] query | căn chỉnh biểu diễn giữa các modality, embedding, JEPA, world model, self-superv
+
+## [2026-12-18] query | ý tưởng giả thuyết có thể dùng embedding chung ảnh chữ, robot, tìm kiếm, caption

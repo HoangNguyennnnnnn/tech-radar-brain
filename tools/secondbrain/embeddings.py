@@ -78,13 +78,23 @@ def _gemma():
     from huggingface_hub import snapshot_download
     from tokenizers import Tokenizer
 
-    local = snapshot_download(_GEMMA_REPO, cache_dir=_cache_dir(), allow_patterns=[
-        "tokenizer.json", "onnx/model_quantized.onnx", "onnx/model_quantized.onnx_data"])
+    pats = ["tokenizer.json", "onnx/model_quantized.onnx", "onnx/model_quantized.onnx_data"]
+
+    def fetch(**kw):
+        return snapshot_download(_GEMMA_REPO, cache_dir=_cache_dir(), allow_patterns=pats, **kw)
+
+    try:  # đủ file trong cache → không gọi mạng, không in thanh tiến độ
+        local = fetch(local_files_only=True)
+        if not all(os.path.exists(f"{local}/{x}") for x in pats):
+            raise FileNotFoundError(local)
+    except Exception:  # lần đầu hoặc cache thiếu file: tải về (có thanh tiến độ)
+        local = fetch()
     tok = Tokenizer.from_file(f"{local}/tokenizer.json")
     tok.enable_truncation(max_length=512)
     tok.enable_padding(pad_id=0, pad_token="<pad>")  # Gemma pad_id=0; BOS đã trong tokenizer.json
     so = ort.SessionOptions()
     so.intra_op_num_threads = os.cpu_count() or 4
+    ort.set_default_logger_severity(3)  # tắt cảnh báo dò GPU (WSL không có /sys/class/drm)
     sess = ort.InferenceSession(f"{local}/onnx/model_quantized.onnx", sess_options=so,
                                 providers=["CPUExecutionProvider"])
     return tok, sess

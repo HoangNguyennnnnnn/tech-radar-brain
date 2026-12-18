@@ -142,3 +142,18 @@ def test_cli_relations_writes_json(tmp_path: Path, monkeypatch):
 
     rows = json.loads(out.read_text(encoding="utf-8"))
     assert rows and {"subject", "relation", "obj", "sentence", "verified"} <= set(rows[0])
+
+
+def test_cli_relations_sample_keeps_relation_labels(tmp_path: Path, monkeypatch):
+    import pytest
+    from secondbrain import cli
+
+    console_mod = pytest.importorskip("rich.console")
+    if not hasattr(console_mod.Console, "export_text"):
+        pytest.skip("cần thư viện rich thật (môi trường này dùng bản giả)")
+    v = _vault(tmp_path)
+    monkeypatch.setattr(cli, "get_settings", lambda: SimpleNamespace(vault_path=v))
+    rec = console_mod.Console(record=True, width=300)
+    monkeypatch.setattr(cli, "console", rec)
+    cli.radar_relations(sample=50, out=None, seed=1)
+    assert "[cải-thiện → " in rec.export_text()   # Rich không được nuốt nhãn như thẻ style

@@ -603,8 +603,8 @@ def radar_relations(
         rng = random.Random(seed or None)
         for f in rng.sample(facts, min(sample, len(facts))):
             mark = {True: "✓", False: "✗", None: "·"}[f.verified]
-            console.print(f"{mark} [{escape(f.relation)} → {escape(f.obj)}] "
-                          f"{escape(f.subject[:50])} | {escape(f.sentence[:140])}")
+            label = escape(f"[{f.relation} → {f.obj}]")  # escape cả ngoặc, kẻo Rich coi là thẻ
+            console.print(f"{mark} {label} {escape(f.subject[:50])} | {escape(f.sentence[:140])}")
     if out:
         Path(out).write_text(json.dumps(R.to_rows(facts), ensure_ascii=False, indent=1),
                              encoding="utf-8")

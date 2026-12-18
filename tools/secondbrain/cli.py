@@ -576,6 +576,67 @@ def radar_conjecture(
     console.print(f"→ {_wl(conjecture.BOARD_TITLE)}")
 
 
+@radar_app.command("focus")
+def radar_focus(
+    days: int = typer.Option(1, "--days", help="Cửa sổ ngày tin thô, tính tới --date"),
+    k: int = typer.Option(5, "--k", help="Số tin đọc trước"),
+    day: str = typer.Option("", "--date", help="Ngày mốc YYYY-MM-DD (mặc định hôm nay)"),
+    review: int = typer.Option(0, "--review", help="LLM đọc kỹ N ứng viên trước khi chọn (0 LLM)"),
+    write: bool = typer.Option(False, "--write", help="Ghi đè trang 'Tiêu điểm radar'"),
+    backtest: bool = typer.Option(
+        False, "--backtest", help="So 3 cách chọn trên các tin bạn từng tự capture"),
+    mark: str = typer.Option("", "--mark", help="Ghi phản hồi cho note thô (slug) rồi thoát"),
+    useful: bool = typer.Option(True, "--useful/--not-useful", help="Phản hồi đi kèm --mark"),
+    target: str = typer.Option("", "--target", help="Mục tiêu liên quan cho --mark (tuỳ chọn)"),
+) -> None:
+    """Tiêu điểm theo mục tiêu (kiểu ACORN): tin nào đáng đọc trước vì có thể đổi quyết định về
+    giả thuyết / hạt giống / mối quan tâm bạn tự viết. Mặc định 0 LLM."""
+    import datetime as _dt
+
+    from . import focus as F
+
+    vault = get_settings().vault_path
+    if mark:
+        out = F.record_feedback(vault, mark, useful, target)
+        console.print(out.get("error") or f"đã ghi phản hồi · tổng {out['n_feedback']} nhãn")
+        return
+    if backtest:
+        with console.status("Backtest trên các tin bạn từng tự capture…"):
+            res = F.backtest(vault, k=k)
+        if "error" in res:
+            console.print(f"[yellow]{res['error']}[/]")
+            raise typer.Exit(1)
+        table = Table("Cách chọn", "Trúng / điểm thử", "Số mục tiêu phủ (TB)", "Tỉ lệ trùng")
+        for name, s in res["summary"].items():
+            table.add_row(name, f"{s['hits']} / {s['of']}", str(s["mean_targets"]),
+                          str(s["dup_rate"]))
+        console.print(table)
+        for r in res["points"]:
+            console.print(f"{r['day']} {'chèn' if r['injected'] else 'radar'} · "
+                          f"{escape(r['positive'])} · focus {r['focus']} · max {r['max_score']}")
+        return
+    today = _dt.date.fromisoformat(day) if day else None
+    with console.status("Chấm tin theo mục tiêu…"):
+        res = F.focus(vault, days=days, k=k, today=today, review=review)
+    if "error" in res:
+        console.print(f"[yellow]{res['error']}[/]")
+        raise typer.Exit(1)
+    if res["calibration"].get("backend") == "tfidf":
+        console.print("[yellow]Không có model embedding — điểm TF-IDF chỉ để thử.[/]")
+    table = Table("#", "Tin", "Mục tiêu", "Liên quan")
+    for p in res["picks"]:
+        table.add_row(str(p["rank"]), escape(p["title"][:70]), escape(p["target"][:50]),
+                      f"{p['q']:.2f}")
+    console.print(table)
+    if res.get("explore"):
+        console.print(f"Ngoài mục tiêu: {escape(res['explore']['title'][:90])}")
+    console.print(f"{res['n_items']} tin · {len(res['quiet'])} mục tiêu yên ắng · hiệu chỉnh từ "
+                  f"{res['calibration']['n_pos']} nhãn")
+    if write:
+        F.write_page(vault, res)
+        console.print(f"→ {_wl(F.PAGE_TITLE)}")
+
+
 @radar_app.command("autolink")
 def radar_autolink(
     apply: bool = typer.Option(False, "--apply", help="Ghi link vào file (mặc định DRY-RUN diff)"),

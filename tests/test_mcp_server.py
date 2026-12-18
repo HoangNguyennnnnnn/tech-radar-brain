@@ -554,7 +554,7 @@ class TestMCPRequestHandling:
         assert server._process_line(init)
         assert server._process_line(notif) is None
         data = json.loads(server._process_line(tools))
-        assert data["id"] == 2 and len(data["result"]["tools"]) == 19   # +conjecture_* (2026-12-18)
+        assert data["id"] == 2 and len(data["result"]["tools"]) == 21   # +radar_focus* (2026-12-18)
 
     def test_process_line_missing_params_no_crash(self, server):
         # thiếu params/jsonrpc không được TypeError (trước đây MCPRequest(**) sập)

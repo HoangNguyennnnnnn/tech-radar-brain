@@ -95,7 +95,7 @@ claude mcp list      # kiểm tra
 
 **15 tool:** `read_brain` · `reflect_to_brain` · `save_learning` · `list_notes` ·
 `wiki_ingest` · `wiki_query` · `wiki_ask` · `wiki_read` · `wiki_save` · `wiki_update` ·
-`wiki_supersede` · `wiki_lint` · `wiki_dream` · `conjecture_brief` · `conjecture_save` · `capture_from_url` · `capture_file`.
+`wiki_supersede` · `wiki_lint` · `wiki_dream` · `conjecture_brief` · `conjecture_save` · `radar_focus` · `radar_focus_feedback` · `capture_from_url` · `capture_file`.
 
 ---
 

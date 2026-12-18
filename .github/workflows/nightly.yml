@@ -116,6 +116,10 @@ jobs:
           # Sức khoẻ radar (0 LLM): 4 bất biến — phủ theo nguồn · không gom lặp · không trùng chủ đề
           # · nhãn ⚠️ có thật. Ghi đè mỗi đêm; xem nhanh trên GitHub.
           uv run sb radar health --out docs/radar-health.md || true
+          # Tiêu điểm theo mục tiêu (0 LLM, kiểu ACORN): tin hôm nay nào đáng đọc trước vì có thể
+          # đổi quyết định về giả thuyết / hạt giống / _meta/focus-targets.md → ghi đè trang
+          # 'Tiêu điểm radar'. Embedding ~10 tin/giây trên CPU runner → vài phút.
+          timeout 20m uv run sb radar focus --days 1 --write || true
 
       - name: Vault cá nhân — bảo trì 0-LLM (validate + dreaming + lint + Error Book + index)
         if: steps.gate.outputs.run == 'true'

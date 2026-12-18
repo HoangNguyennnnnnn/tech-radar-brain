@@ -216,23 +216,34 @@ def _hash_vectors(texts: list[str], dim: int = 4096):
     return mat / norm
 
 
-def _vectors(vault: str | Path, signals: list[Signal], use_embeddings: bool):
+LAST_BACKEND = {"name": "tfidf"}   # backend của lần gọi text_vectors gần nhất (embedding|tfidf)
+
+
+def text_vectors(vault: str | Path, texts: list[str], *, use_embeddings: bool = True,
+                 cache: str = ".conjecture.embcache.json"):
+    """Vector chuẩn hoá L2 cho `texts`: embedding (cache riêng trong _meta — cache dùng chung tự
+    prune entry không dùng) → lỗi/offline thì TF-IDF băm. Dùng chung cho conjecture + focus."""
     import numpy as np
 
-    texts = [s.text for s in signals]
-    if use_embeddings:
+    LAST_BACKEND["name"] = "tfidf"
+    if use_embeddings and texts:
         try:
             from . import embeddings
             from .wiki.base import meta_dir
 
-            vecs = np.asarray(embeddings.embed_cached(
-                texts, meta_dir(vault) / ".conjecture.embcache.json"), dtype=np.float32)
+            vecs = np.asarray(embeddings.embed_cached(texts, meta_dir(vault) / cache),
+                              dtype=np.float32)
             norm = np.linalg.norm(vecs, axis=1, keepdims=True)
             norm[norm == 0] = 1
+            LAST_BACKEND["name"] = "embedding"
             return vecs / norm
         except Exception:  # noqa: BLE001 — offline / chưa cài model → TF-IDF băm, không sập
             pass
     return _hash_vectors(texts)
+
+
+def _vectors(vault: str | Path, signals: list[Signal], use_embeddings: bool):
+    return text_vectors(vault, [s.text for s in signals], use_embeddings=use_embeddings)
 
 
 def _shared_grams(a: list[str], b: list[str], sizes=(4, 3, 2)) -> list[tuple[str, ...]]:

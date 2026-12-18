@@ -327,6 +327,39 @@ _TOOLS = [
         },
     },
     {
+        "name": "radar_focus",
+        "description": (
+            "TIÊU ĐIỂM RADAR THEO MỤC TIÊU (0 LLM, kiểu ACORN): tin thô hôm nay nào ĐÁNG ĐỌC "
+            "TRƯỚC vì có thể đổi quyết định về giả thuyết (Bảng giả thuyết), hạt giống vấn đề hay "
+            "mối quan tâm người dùng tự viết (_meta/focus-targets.md). Chọn không trùng chuyện + 1 "
+            "tin ngẫu nhiên ngoài mục tiêu; kèm P(có tin đổi quyết định) theo mục tiêu. Gọi khi "
+            "người dùng hỏi hôm nay có gì đáng đọc / quan trọng VỚI HỌ, hoặc trước báo cáo ngày."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "days": {"type": "integer", "default": 1, "description": "Cửa sổ ngày tin thô"},
+                "k": {"type": "integer", "default": 5, "description": "Số tin đọc trước"},
+            },
+        },
+    },
+    {
+        "name": "radar_focus_feedback",
+        "description": (
+            "Ghi phản hồi của NGƯỜI DÙNG cho một tin thô (hữu ích / không) để radar_focus hiệu "
+            "chỉnh lần sau. Chỉ gọi khi người dùng tự nói tin nào hữu ích hay không — không đoán."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "note": {"type": "string", "description": "slug note thô trong 00_Inbox"},
+                "useful": {"type": "boolean"},
+                "target": {"type": "string", "description": "Mục tiêu liên quan (tuỳ chọn)"},
+            },
+            "required": ["note", "useful"],
+        },
+    },
+    {
         "name": "capture_from_url",
         "description": (
             "THÊM 1 NGUỒN WEB vào bộ não: lưu nguồn THÔ vào 00_Inbox/ RỒI INGEST vào wiki trong "
@@ -570,6 +603,9 @@ class MCPServer:
             "wiki_dream": lambda a: self.wiki_dream(a.get("threshold", 0.55)),
             "conjecture_brief": lambda a: self.conjecture_brief(a.get("focus", ""), a.get("n", 8)),
             "conjecture_save": lambda a: self.conjecture_save(a.get("cards"), a.get("matches")),
+            "radar_focus": lambda a: self.radar_focus(a.get("days", 1), a.get("k", 5)),
+            "radar_focus_feedback": lambda a: self.radar_focus_feedback(
+                a.get("note", ""), a.get("useful", True), a.get("target", "")),
             "capture_from_url": lambda a: self.capture_from_url(
                 a.get("url"), a.get("ingest", True)),
             "capture_file": lambda a: self.capture_file(a.get("path"), a.get("ingest", True)),
@@ -1145,6 +1181,26 @@ class MCPServer:
         from . import conjecture
 
         return conjecture.save_cards(self.vault_path, cards or [], matches=matches or [])
+
+    def radar_focus(self, days: int = 1, k: int = 5) -> dict:
+        from . import focus
+
+        res = focus.focus(self.vault_path, days=int(days or 1), k=int(k or 5))
+        if "error" not in res:
+            res["steps"] = [
+                "1. Đọc nhanh các tin trong 'picks' (wiki_read với slug 'note'); 'candidates' là "
+                "tin kế tiếp nếu muốn thay.",
+                "2. Báo cáo: mỗi tin → mục tiêu nào → vì sao có thể đổi quyết định; giữ nội dung "
+                "khách quan, mục tiêu chỉ quyết định THỨ TỰ đọc.",
+                "3. Nêu tin 'explore' (ngoài mục tiêu) và các mục tiêu 'quiet' (hôm nay yên ắng).",
+                "4. Người dùng nói tin nào hữu ích / không → radar_focus_feedback.",
+            ]
+        return res
+
+    def radar_focus_feedback(self, note: str, useful: bool = True, target: str = "") -> dict:
+        from . import focus
+
+        return focus.record_feedback(self.vault_path, note, bool(useful), target or "")
 
     def capture_from_url(self, url: str, ingest: bool = True) -> dict:
         try:

@@ -22,7 +22,7 @@ Ba câu hỏi cần trả lời bằng **số**, không bằng lời hứa:
 
 | Bước | Cơ chế | Lệnh |
 |---|---|---|
-| ① Thu nhận thông tin cá nhân | Thả nguồn thô (web/commit/file/RSS) vào `00_Inbox/` (bất biến) | `sb capture …` |
+| ① Thu nhận thông tin cá nhân | Thả nguồn thô (web/file/văn bản dán) vào `00_Inbox/` (bất biến) | `sb capture …` |
 | ② Biên dịch MỘT LẦN | LLM tổng hợp raw → trang concept/entity liên kết `[[…]]` | `sb wiki ingest` |
 | ③ Hợp nhất dư thừa | ADD/UPDATE/NOOP lúc ghi (Mem0/A-MEM) → không tạo trùng | (tự động) |
 | ④ ○○さんAI | Chắt lọc hồ sơ chủ nhân → tiêm vào mọi câu trả lời | `sb wiki persona` |

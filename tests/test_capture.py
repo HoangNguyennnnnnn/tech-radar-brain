@@ -9,9 +9,6 @@ from secondbrain.capture import (
     _parse_feed,
     _slugify,
     _strip_html,
-    capture_from_commit,
-    capture_from_rss,
-    capture_from_transcript,
     capture_from_url,
 )
 
@@ -119,16 +116,6 @@ def test_fetch_url_rejects_non_http_scheme():
         _fetch_url("file:///etc/passwd")
 
 
-# ── capture_from_commit ───────────────────────────────────────────────────────
-
-def test_capture_from_commit_creates_decision_note(tmp_path: Path):
-    result = capture_from_commit("feat: add noise gate\n\nReduces graph noise", tmp_path, repo="sb")
-    assert result.saved_path is not None
-    content = (tmp_path / result.saved_path).read_text(encoding="utf-8")
-    assert "type/decision" in content
-    assert "feat: add noise gate" in content
-
-
 # ── _parse_feed ───────────────────────────────────────────────────────────────
 
 def test_parse_feed_rss():
@@ -160,37 +147,6 @@ def test_parse_feed_atom_prefers_alternate_link(tmp_path):
     </feed>"""
     items = _parse_feed(xml)
     assert items[0]["link"] == "https://arxiv.org/abs/2607.1"
-
-
-# ── capture_from_rss ──────────────────────────────────────────────────────────
-
-def test_capture_from_rss_saves_items(tmp_path: Path):
-    xml = """<?xml version="1.0"?>
-    <rss><channel>
-      <item><title>News A</title><link>https://n.com/a</link>
-        <description>Body A</description></item>
-    </channel></rss>"""
-    with patch("secondbrain.capture._fetch_url", return_value=xml):
-        results = capture_from_rss(["https://feed.com/rss"], tmp_path)
-    assert len(results) == 1
-    assert results[0].title == "News A"
-    assert results[0].saved_path is not None
-
-
-# ── capture_from_transcript ───────────────────────────────────────────────────
-
-def test_capture_from_transcript_saves_meeting(tmp_path: Path):
-    # Pivot LLM-Wiki: transcript lưu raw vào 00_Inbox, không còn causal extract (0 LLM).
-    result = capture_from_transcript(
-        "We decided to use Neo4j because of graph traversal.",
-        tmp_path,
-        title="Sprint Planning",
-    )
-    assert result.saved_path is not None
-    content = (tmp_path / result.saved_path).read_text(encoding="utf-8")
-    assert "type/meeting" in content
-    assert "Sprint Planning" in content
-    assert "Transcript" in content
 
 
 _ARXIV_ABS = """<html><head><title>[2210.17323] GPTQ</title>

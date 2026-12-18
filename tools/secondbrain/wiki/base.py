@@ -75,7 +75,7 @@ def vault_lock(vault: str | Path, *, timeout: float = 10.0, stale: float = 60.0)
     """Khoá GHI cấp vault, hiệu lực LIÊN TIẾN TRÌNH — bọc cả chuỗi đọc-sửa-ghi của một trang.
 
     Điểm yếu #9: MCP là mặt phẳng ĐA CLIENT (Claude Code · Antigravity · Cursor) trên cùng 1 vault,
-    lại còn `scripts/nightly.ps1` chạy `repair --apply`. Hai bên cùng `wiki_update` một trang thì
+    lại còn job đêm (`nightly.yml`) chạy `repair --apply`. Hai bên cùng `wiki_update` một trang thì
     bên ghi sau ĐÈ mất phần bổ sung của bên kia, âm thầm. Khoá này tuần tự hoá chúng.
 
     Cơ chế: tạo file khoá bằng `O_CREAT|O_EXCL` (nguyên tử trên cả Windows/POSIX, không cần dep).

@@ -844,44 +844,6 @@ def _write_topic(wdir: Path, title: str, *, aliases=None, body: str = "") -> Non
     (wdir / f"{title}.md").write_text(frontmatter.dumps(post), encoding="utf-8")
 
 
-def test_radar_prune_generic_links_unlinks_and_purges(tmp_path: Path):
-    """Alias PHỔ THÔNG ('AI Agent', df≥4) → gỡ khỏi frontmatter + unlink [[X|AI Agent]], nhưng
-    GIỮ link Liên quan/Chi tiết. Đây là fix 'bấm khái niệm ra 1 tin lạc' trong radar."""
-    import frontmatter
-    wdir = tmp_path / "_Wiki"
-    wdir.mkdir(parents=True)
-    _write_topic(wdir, "Radar — Sự cố X", aliases=["AI Agent"], body="Trang về AI Agent tấn công.")
-    _write_topic(wdir, "Radar — Chủ đề B", body="Bàn về AI Agent hôm nay.")
-    _write_topic(wdir, "Radar — Chủ đề C", body="Thêm AI Agent nữa nhé.")
-    _write_topic(
-        wdir, "Radar — Chủ đề D",
-        body=("Sự bùng nổ [[Radar — Sự cố X|AI Agent]] gây lo ngại.\n"
-              "## Liên quan\n- [[Radar — Chủ đề C]]\n"
-              "Đọc: [[Radar — Sự cố X (chi tiết)|chi tiết]]"),
-    )
-
-    rep = radar.prune_generic_links(tmp_path, min_df=4, apply=True)
-
-    assert rep["links_unlinked"] == 1
-    assert rep["aliases_removed"] == 1
-    assert "AI Agent" not in (frontmatter.load(wdir / "Radar — Sự cố X.md").get("aliases") or [])
-    d = (wdir / "Radar — Chủ đề D.md").read_text(encoding="utf-8")
-    assert "[[Radar — Sự cố X|AI Agent]]" not in d          # link sai đã gỡ
-    assert "AI Agent" in d                                   # chữ vẫn còn (unlink, không xoá)
-    assert "[[Radar — Chủ đề C]]" in d                       # Liên quan → GIỮ
-    assert "(chi tiết)|chi tiết]]" in d                      # Chi tiết → GIỮ
-
-
-def test_radar_prune_dry_run_writes_nothing(tmp_path: Path):
-    wdir = tmp_path / "_Wiki"
-    wdir.mkdir(parents=True)
-    _write_topic(wdir, "Radar — Sự cố X", aliases=["AI Agent"], body="Chỉ 1 body có AI Agent.")
-    before = (wdir / "Radar — Sự cố X.md").read_text(encoding="utf-8")
-    rep = radar.prune_generic_links(tmp_path, min_df=4, apply=False)   # df=1 < 4 → không 'chung'
-    assert rep["aliases_removed"] == 0 and rep["links_unlinked"] == 0
-    assert (wdir / "Radar — Sự cố X.md").read_text(encoding="utf-8") == before
-
-
 def test_build_alias_index_df_filters_generic_alias(tmp_path: Path):
     """df-filter (chống-tái-diễn): alias KHÔNG-phải-tiêu-đề xuất hiện nhiều thân trang → loại khỏi
     automaton; TIÊU ĐỀ luôn giữ (vault cá nhân nối bằng tên nên không hồi quy)."""

@@ -101,16 +101,11 @@ from .ledger import (
     mark_sources_from_cites,
 )
 from .maintenance import (
-    AutolinkReport,
     DreamReport,
     LintReport,
     WikiMetrics,
-    _autolink_body,
-    _autolink_segment,
     _casefold_collisions,
-    _semantic_confirm,
     archive_page,
-    autolink,
     dream,
     epistemic_status,
     forgotten_sources,
@@ -212,7 +207,6 @@ from .retrieval import (
     search_raw,
 )
 from .templates import (
-    _DIALOGUE_SUMMARY_PROMPT,
     _HEADER_TRANSLATIONS,
     _INSTRUCTION_TRANSLATIONS,
     _LANG_DISPLAY,
@@ -233,7 +227,6 @@ from .templates import (
     deprioritize_noise,
     detect_mode,
     report_template,
-    summarize_dialogue,
 )
 from .text import (
     _MATH_RE,

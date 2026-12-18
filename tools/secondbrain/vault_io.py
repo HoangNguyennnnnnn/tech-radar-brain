@@ -63,7 +63,7 @@ class Note:
 class _FastYAMLHandler(frontmatter.default_handlers.YAMLHandler):
     """Parse frontmatter bằng loader C của libyaml (cùng ngữ nghĩa SafeLoader, nhanh hơn nhiều).
 
-    `python-frontmatter` mặc định dùng `yaml.SafeLoader` thuần Python. Profile `sb wiki search`
+    `python-frontmatter` mặc định dùng `yaml.SafeLoader` thuần Python. Profile `wiki.search`
     trên vault 454 trang: YAML parse chiếm ~1/4 thời gian mỗi câu query vì mỗi lượt đọc lại
     toàn bộ trang. Máy không có libyaml → tự rơi về SafeLoader cũ.
     """

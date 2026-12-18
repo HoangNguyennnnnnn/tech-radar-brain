@@ -44,14 +44,15 @@ Chọn **một** tùy nhu cầu (không chồng lấn để tránh xung đột):
 
 ## 4. Tự động hoá (tùy chọn)
 
-Chạy `scripts/backup.ps1` (Windows) để commit + push snapshot nhanh:
+Snapshot nhanh bằng git (WSL/Git Bash):
 
-```powershell
-powershell -File scripts/backup.ps1              # commit + push
-powershell -File scripts/backup.ps1 -NoPush      # chỉ commit cục bộ
+```bash
+git add -A && git commit -m "vault: snapshot $(date +%F)" && git push   # commit + push
+git add -A && git commit -m "vault: snapshot $(date +%F)"               # chỉ commit cục bộ
 ```
 
-Đặt lịch: Task Scheduler (Windows) hoặc cron (`0 22 * * *`) gọi script mỗi tối.
+Đặt lịch: cron (`0 22 * * *`) chạy dòng trên mỗi tối. Radar-vault đã có job đêm
+`.github/workflows/nightly.yml` tự commit.
 
 ## 5. Kiểm tra khôi phục (đừng bỏ qua)
 

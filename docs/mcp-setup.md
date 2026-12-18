@@ -11,7 +11,7 @@
 ```bash
 cd c:/Users/admin/Desktop/Hoc/Intern/Second_Brain
 uv sync --extra ai                          # cài litellm (ingest) + fastembed (search)
-uv run python scripts/fetch_embed_model.py  # tải model embedding (1 lần)
+                                            # model embedding tự tải ở lần dùng đầu
 echo '{"jsonrpc":"2.0","method":"initialize","params":{},"id":1}' | uv run sb-mcp
 # ↑ phải in ra 1 dòng JSON serverInfo "secondbrain" → server chạy được
 ```
@@ -41,7 +41,7 @@ Giá trị `SB_MCP_CLIENT`: `cursor` · `claude-code` · `claude-desktop` · `an
 
 > Khi có `SB_MCP_CLIENT`, `wiki_ingest` **không** đốt `GEMINI_API_KEY` trong `.env` — agent host
 > (Cursor/Claude/Antigravity) tự tổng hợp bằng subscription của bạn rồi gọi `wiki_save`.
-> CLI `sb wiki ingest` và web panel vẫn dùng `SB_LLM_COMPILE` / API key trong `.env`.
+> CLI `sb wiki ingest` vẫn dùng `SB_LLM_COMPILE` / API key trong `.env`.
 
 > Tìm đường dẫn `uv.exe` máy bạn: PowerShell → `(Get-Command uv).Source`.
 

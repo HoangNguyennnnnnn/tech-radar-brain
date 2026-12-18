@@ -9,7 +9,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from .. import wiki as _w  # tra qua package → monkeypatch còn hiệu lực
-from ..vault_io import Note, load_note, save_note
+from ..vault_io import Note, load_note
 from .base import (
     _NAV_TYPES,
     DEEPLINK_RE,
@@ -25,7 +25,6 @@ from .ledger import is_source_ingested
 from .pages import (
     _acro_lookup,
     _alias_map,
-    _page_aliases,
     rebuild_index,
     safe_title,
     write_page,
@@ -413,8 +412,8 @@ def lint(vault: str | Path, *, stale_days: int = 120) -> LintReport:
             from ..wikilink import _mask_regions
 
             seen: set[str] = set()
-            # Dòng BẢNG cũng che: autolink không nối trong bảng (`_autolink_body` bỏ dòng '|') →
-            # đòi link ở đó là cờ không bao giờ tự hết (2026-12-06: 55 cờ, gần hết ở trang bảng).
+            # Dòng BẢNG cũng che: không đòi link trong bảng → tránh cờ không bao giờ tự hết
+            # (2026-12-06: 55 cờ, gần hết ở trang bảng).
             text = _mask_regions(re.sub(r"(?m)^\s*\|.*$", "", p.body)).lower()
             found = (_leftmost_longest(text, xref_auto) if xref_auto is not None
                      else [m.group(0) for m in xref_re.finditer(text)])
@@ -982,33 +981,13 @@ def measure_report(vault: str | Path) -> str:
 """
 
 
-@dataclass
-class AutolinkReport:
-    """Kết quả quét-cả-vault gắn wikilink cho 'nhắc tên trang nhưng chưa link' (alias-aware)."""
-
-    scanned: int = 0
-    links_added: int = 0
-    applied: bool = False
-    by_page: dict[str, list[str]] = field(default_factory=dict)
-
-    def to_text(self) -> str:
-        mode = "ĐÃ GHI" if self.applied else "DRY-RUN (chưa ghi, thêm --apply để ghi)"
-        head = f"🔗 Autolink — {mode}: {self.links_added} link trên {len(self.by_page)} trang " \
-               f"(quét {self.scanned})"
-        lines = [head]
-        for page, items in sorted(self.by_page.items()):
-            lines.append(f"\n  ▸ {page}")
-            lines.extend(f"      {it}" for it in items)
-        return "\n".join(lines)
-
-
 def _is_word(c: str) -> bool:
     return c.isalnum() or c == "_"                 # đúng định nghĩa \w của `re` với str
 
 
 def _surface_automaton(surfaces: list[str]):
     """Automaton Aho-Corasick của mọi tên/alias (khớp chồng lấn, O(độ dài đoạn)); None nếu thiếu
-    pyahocorasick → `_autolink_segment` rơi về vòng `re.search` cũ (đúng, chỉ chậm)."""
+    pyahocorasick → caller (lint) rơi về regex alternation cũ (đúng, chỉ chậm)."""
     if not surfaces:
         return None
     try:
@@ -1020,25 +999,6 @@ def _surface_automaton(surfaces: list[str]):
         a.add_word(s, s)
     a.make_automaton()
     return a
-
-
-def _first_hits(seg: str, automaton) -> dict[str, int] | None:
-    """Vị trí lần xuất hiện ĐẦU của từng surface trong `seg`, cùng ngữ nghĩa
-    `re.search(r'\\bS\\b', seg, re.I)` của bản cũ. None khi `lower()` đổi độ dài chuỗi (vài ký tự
-    Unicode hiếm) → caller dùng vòng cũ cho đoạn đó."""
-    low = seg.lower()
-    if len(low) != len(seg):
-        return None
-
-    def bnd(i: int) -> bool:                       # \b tại vị trí i
-        return (i > 0 and _is_word(seg[i - 1])) != (i < len(seg) and _is_word(seg[i]))
-
-    first: dict[str, int] = {}
-    for end, surf in automaton.iter(low):          # theo vị trí KẾT THÚC tăng dần
-        start = end - len(surf) + 1
-        if surf not in first and bnd(start) and bnd(end + 1):
-            first[surf] = start
-    return first
 
 
 def _leftmost_longest(text: str, automaton) -> list[str]:
@@ -1057,157 +1017,3 @@ def _leftmost_longest(text: str, automaton) -> list[str]:
             out.append(surf)
             cursor = end
     return out
-
-
-def _autolink_segment(
-    seg: str, surfaces: list[str], surface_map: dict[str, str],
-    linked: set[str], added: list[str], confirm=None, automaton=None,
-) -> str:
-    """Gắn `[[link]]` cho lần-nhắc-ĐẦU của mỗi trang trong 1 đoạn prose (đã tách code/link sẵn).
-
-    Thu mọi match, chọn KHÔNG chồng lấn (trái→phải, ưu tiên surface dài: 'Knowledge Graph' trước
-    'Graph'), mỗi trang đích link đúng 1 lần/trang. Giữ nguyên chữ gốc qua nhãn `[[Canon|chữ gốc]]`.
-    ``confirm(canon, ctx)``: cổng tuỳ chọn — chỉ nối nếu ngữ cảnh đủ gần nghĩa trang đích.
-
-    ``automaton``: tìm lần-đầu của MỌI surface trong một lượt quét. Bản cũ chạy `re.search` cho
-    TỪNG surface trên TỪNG đoạn (O(trang × surface), vượt cache 512 regex của `re`) — đó là lý do
-    `sb wiki autolink` mất nhiều phút.
-    """
-    hits = _first_hits(seg, automaton) if automaton is not None else None
-    if hits is None:
-        hits = {}
-        for surf in surfaces:
-            if surface_map[surf] in linked:
-                continue
-            if m := re.search(rf"\b{re.escape(surf)}\b", seg, re.IGNORECASE):
-                hits[surf] = m.start()
-    matches = []
-    for surf, start in hits.items():
-        canon = surface_map[surf]
-        if canon in linked:
-            continue
-        if confirm is not None and not confirm(canon, seg):   # cổng ngữ nghĩa
-            continue
-        end = start + len(surf)
-        matches.append((start, end, canon, seg[start:end]))
-    matches.sort(key=lambda x: (x[0], -(x[1] - x[0])))
-    out: list[str] = []
-    cursor = 0
-    for start, end, canon, matched in matches:
-        if start < cursor or canon in linked:        # chồng lấn / đã link ở match trước
-            continue
-        out.append(seg[cursor:start])
-        out.append(f"[[{canon}]]" if matched == canon else f"[[{canon}|{matched}]]")
-        cursor = end
-        linked.add(canon)
-        added.append(f"{matched} → [[{canon}]]")
-    out.append(seg[cursor:])
-    return "".join(out)
-
-
-def _autolink_body(
-    page: Note, surfaces: list[str], surface_map: dict[str, str], confirm=None, automaton=None,
-) -> tuple[str, list]:
-    """Quét thân 1 trang, gắn link cho mention chưa nối. Bỏ qua code/heading/callout/link sẵn."""
-    linked = {
-        surface_map.get(t.split("|")[0].strip().lower(), t.split("|")[0].strip())
-        for t in page.wikilinks
-    }
-    linked.add(page.title)                            # không tự-link chính mình
-    added: list[str] = []
-    out_lines: list[str] = []
-    in_fence = False
-    for line in page.body.split("\n"):
-        stripped = line.lstrip()
-        if stripped.startswith("```"):
-            in_fence = not in_fence
-            out_lines.append(line)
-            continue
-        if in_fence or stripped.startswith(("#", ">", "|")):   # code/heading/callout/bảng
-            out_lines.append(line)
-            continue
-        # Bảo vệ [[link]] sẵn và `inline code` — chỉ sửa các đoạn xen giữa.
-        parts = re.split(r"(\[\[[^\]]*\]\]|`[^`]*`)", line)
-        for i in range(0, len(parts), 2):
-            parts[i] = _autolink_segment(parts[i], surfaces, surface_map, linked, added, confirm,
-                                         automaton)
-        out_lines.append("".join(parts))
-    return "\n".join(out_lines), added
-
-
-def _semantic_confirm(vault: str | Path, pages: list[Note], threshold: float):
-    """Trả callback ``confirm(canon, ctx)`` dựa cosine(ngữ cảnh, vector trang); None nếu offline.
-
-    'Chuẩn hơn' min_len thuần từ vựng: chỉ nối khi CÂU chứa mention thật sự gần nghĩa trang — chặn
-    đồng âm khác nghĩa (vd 'Python' con rắn vs ngôn ngữ). 0 LLM (embedding cục bộ), cache ngữ cảnh.
-    """
-    from .. import embeddings
-
-    try:
-        vecs = _w._page_vectors(vault, pages)
-    except Exception:  # noqa: BLE001 — offline / no model → bỏ cổng, quay về thuần từ vựng
-        return None
-    title_vec = {p.title: vecs[i] for i, p in enumerate(pages)}
-    ctx_cache: dict[str, list[float]] = {}
-
-    def confirm(canon: str, ctx: str) -> bool:
-        tv = title_vec.get(canon)
-        if tv is None:
-            return True
-        cv = ctx_cache.get(ctx)
-        if cv is None:
-            cv = embeddings.embed([ctx])[0]
-            ctx_cache[ctx] = cv
-        return embeddings.cosine(cv, tv) >= threshold
-
-    return confirm
-
-
-def autolink(
-    vault: str | Path, *, apply: bool = False, min_len: int = 4,
-    semantic: bool = False, sem_threshold: float = 0.35,
-) -> AutolinkReport:
-    """Quét CẢ vault: chỗ nào nhắc tên/alias 1 trang mà chưa `[[link]]` → tự gắn (alias-aware).
-
-    Bổ trợ `evolve_neighbors` (nối theo cosine) bằng nối theo **mention thực sự**. Mặc định DRY-RUN:
-    chỉ báo cáo; `apply=True` mới ghi. An toàn: lần-nhắc-đầu, bỏ qua code/heading/link-sẵn.
-
-    ``semantic=True``: bật **cổng ngữ nghĩa** — chỉ nối khi ngữ cảnh đủ gần nghĩa trang đích (chống
-    đồng âm). Chính xác hơn nhưng cần model embedding; offline → tự bỏ cổng.
-    """
-    pages = list(iter_wiki_pages(vault))
-    surface_map: dict[str, str] = {}
-    for p in pages:
-        # Trang ĐIỀU HƯỚNG (moc/guide) không làm ĐÍCH — như wikilink.build_alias_index: alias chung
-        # 'Thuật toán' của MOC 'Bản đồ — Thuật toán…' nối mọi lần nhắc chữ đó (2026-12-05, 5 chỗ).
-        if str(p.meta.get("type")) in _NAV_TYPES:
-            continue
-        for name in (p.title, *_page_aliases(p.meta)):
-            # Alias MỘT TỪ (không phải tên trang, không phải viết tắt in hoa) quá mơ hồ để tự nối:
-            # ca 2026-10-04 alias 'Orca' của Orca (ADE) nối nhầm hệ thống serving Orca trong trang
-            # LLM Serving. Tên trang vẫn khớp; alias nhiều từ / viết tắt (MRL, KV) vẫn khớp.
-            if name != p.title and len(name.split()) == 1 and not name.isupper():
-                continue
-            # ≥ min_len (4): tránh nối nhầm từ ngắn (vd 'ai' tiếng Việt = đại từ).
-            # Alias/acronym ngắn vẫn được resolve_action/check_links lo (dedup + validate link).
-            key = name.replace("_", " ").lower()
-            if len(key) >= min_len:
-                surface_map.setdefault(key, p.title)
-    surfaces = sorted(surface_map, key=len, reverse=True)   # dài trước để khớp cụm trước từ đơn
-    confirm = _semantic_confirm(vault, pages, sem_threshold) if semantic else None
-    automaton = _surface_automaton(surfaces)
-    rep = AutolinkReport(scanned=len(pages), applied=apply)
-    for p in pages:
-        new_body, added = _autolink_body(p, surfaces, surface_map, confirm, automaton)
-        if not added:
-            continue
-        rep.by_page[p.title] = added
-        rep.links_added += len(added)
-        if apply:
-            meta = dict(p.meta)
-            meta["updated"] = datetime.date.today().isoformat()
-            save_note(Note(path=p.path, meta=meta, body=new_body))
-    if apply and rep.links_added:
-        rebuild_index(vault)
-        log_event(vault, "autolink", f"{rep.links_added} link", f"trên {len(rep.by_page)} trang")
-    return rep

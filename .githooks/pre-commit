@@ -1,11 +1,11 @@
 #!/bin/sh
 # Second Brain — pre-commit gate (0 LLM).
 # CHẶN commit nếu _Wiki có [[link]] gãy hoặc case-collision (2 trang khác hoa/thường → git
-# ping-pong trên Windows). Chỉ chạy khi commit ĐỘNG tới _Wiki → commit code/web vẫn nhanh.
+# ping-pong trên Windows). Chỉ chạy khi commit ĐỘNG tới _Wiki → commit code vẫn nhanh.
 # Fail-OPEN: nếu uv/sb không chạy được (thiếu dep) → CHO QUA, không brick git.
 # Bỏ qua khẩn cấp: git commit --no-verify
 #
-# Cài (1 lần/clone):  git config core.hooksPath .githooks   (wizard `sb setup` tự làm)
+# Cài (1 lần/clone):  git config core.hooksPath .githooks
 
 # Chỉ gate khi có file trong _Wiki/ được staged (gồm cả xoá → có thể tạo link gãy).
 git diff --cached --name-only | grep -q '_Wiki/' || exit 0

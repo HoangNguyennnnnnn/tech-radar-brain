@@ -431,7 +431,7 @@ def merge_topics(
     if report["dangling_after"]:
         logger.warning(
             "radar merge: %d tham chiếu [[%s]] CÒN SÓT sau redirect — vault có link treo, "
-            "chạy `sb wiki lint` + `sb radar relink --apply` để dọn (redirect có lỗ hổng).",
+            "chạy `sb wiki lint` + `sb wiki fix-links --apply` để dọn (redirect có lỗ hổng).",
             report["dangling_after"], drop_stem,
         )
     wiki.rebuild_index(vault)

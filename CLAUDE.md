@@ -31,28 +31,28 @@ luôn cập nhật. Người dùng: tìm nguồn, hỏi câu đúng. LLM: tóm t
 | `config.py` `llm.py` `embeddings.py` `vault_io.py` | Settings `SB_*` · `llm.complete(task=compile\|cheap\|privacy)` · embed EmbeddingGemma-300M ONNX (cache `.fastembed_cache/`) · đọc/ghi note |
 | `wiki/` ★ (14 module) | Lõi: `retrieval` search/`query_context` · `memory` save/update/merge/evolve · `ingestion` ingest + WiCER · `pages` ghi trang + sanitize link · `maintenance` lint/gate/dream · `answering` · `multihop` · `ledger` provenance · `persona` · `templates` mẫu báo cáo |
 | `repair.py` `concepts.py` | Vault tự sạch 0-LLM (nightly `--apply`) · trang khái niệm tự xây + MOC |
-| `capture.py` `office.py` | Web/commit/rss/file → `00_Inbox` (paper = toàn văn HTML/PDF/bản mở, `capture upgrade` nâng note chỉ-tóm-tắt; chống trùng theo nguồn) · .docx/.xlsx/.pptx/.pdf |
+| `capture.py` `office.py` | Web/file/text → `00_Inbox` (paper = toàn văn HTML/PDF/bản mở, `capture upgrade` nâng note chỉ-tóm-tắt; chống trùng theo nguồn) · .docx/.xlsx/.pptx/.pdf |
 | `radar/` | Crawl RSS → chủ đề 2 lớp (tóm tắt ↔ chi tiết) → dedupe/merge/relink/autolink |
 | `wikilink.py` `linking.py` | Auto-wikilink cascade T0 Aho-Corasick → T1 cổng ngữ nghĩa · gợi ý note liên quan |
 | `eval.py` `ragas_eval.py` `errorbook.py` `facts.py` | Recall@k đường production · RAGAS native · golden từ NGUỒN THÔ · sổ lỗi 7 loại → luật vào prompt + luật HỌC được (designer kiểu MemSkill, `--evolve`) · trích fact + biên dịch ĐỆ QUY nguồn ≥40 fact (RLM) |
-| `cli.py` `mcp_server.py` `web_bridge.py` | CLI `sb` · MCP 17 tool · cầu nối web `web/` (Next.js, localhost:8765) |
+| `cli.py` `mcp_server.py` | CLI `sb` (52 lệnh) · MCP 21 tool |
 
 ## 3. Lệnh (giải thích + số đo từng lệnh: [`docs/BAN-DO-CODE-VA-LENH.md`](docs/BAN-DO-CODE-VA-LENH.md))
 
 ```bash
 uv sync --all-extras && uv run pytest && uv run ruff check .   # (--all-extras: chỉ --extra ai sẽ GỠ pytest/ruff/pypdf) PHẢI xanh trước khi báo "xong"
-uv run sb setup                      # wizard non-tech: chọn AI + key → .env, model, MCP, Obsidian
-uv run sb capture url|file|rss|commit|meeting <...>          # → 00_Inbox (raw, bất biến)
+cp .env.example .env                 # cấu hình AI/key 1 lần (MCP: docs/mcp-setup.md)
+uv run sb capture url|file <...>                             # → 00_Inbox (raw, bất biến)
 uv run sb capture upgrade [--apply]                          # note chỉ-tóm-tắt → toàn văn tại chỗ (bản cũ → .trash)
 uv run sb wiki ingest <note> [--verify]                      # raw → trang wiki (cần LLM)
-uv run sb wiki query|ask|search "<câu hỏi>"                  # truy hồi (ask theo mẫu báo cáo; --multihop cho câu đa-hop)
+uv run sb wiki query|ask "<câu hỏi>"                         # truy hồi (ask theo mẫu báo cáo; --multihop cho câu đa-hop)
 uv run sb wiki lint · gate · repair [--apply] · fix-links    # sức khoẻ vault (0 LLM, repair/fix-links DRY-RUN)
 uv run sb wiki dedupe → merge "<GIỮ>" "<GỘP>" [--apply]      # gộp trang trùng (DRY-RUN mặc định)
 uv run sb wiki rename "<CŨ>" "<MỚI>" [--apply]                # đổi tên sai nghĩa + redirect link
-uv run sb wiki index · persona · dream · autolink · link · alias-index · consolidate · archive · measure · errorbook
+uv run sb wiki index · persona · dream · link · alias-index · consolidate · archive · measure · errorbook
 uv run sb eval qa · raw · bench · multihop · ragas · longctx · golden  # đo truy hồi (raw = hỏi bằng chữ NGUỒN, chống thiên vị self-test; longctx = wiki vs đọc thẳng nguồn thô)
-uv run sb radar crawl --days 7 --enrich → notes → prune-links → concepts   # nightly: scripts/nightly.ps1
-uv run sb radar terms · dedupe · merge · autolink · relink   # phân tích + dọn radar (DRY-RUN mặc định)
+uv run sb radar crawl --days 7 --enrich → notes → rekind → focus   # nightly: .github/workflows/nightly.yml
+uv run sb radar terms · dedupe · merge · autolink · concepts   # phân tích + dọn radar (DRY-RUN mặc định)
 uv run sb radar reground [--apply]                           # trang khái niệm tự sinh 0 nguồn → gắn bài Wikipedia + viết lại từ bài
 uv run sb radar conjecture [--focus X] [--apply]             # giả thuyết ý tưởng: vấn đề × năng lực CHƯA nối → thẻ kiểm chứng + điểm + Elo (DRY-RUN 0 LLM)
 uv run sb radar focus [--days 1] [--write] [--backtest] [--mark <note> --useful|--not-useful]  # tiêu điểm theo mục tiêu (kiểu ACORN, 0 LLM)

@@ -3,9 +3,7 @@
     "deny": [
       "Read(.fastembed_cache/**)",
       "Read(.bench_wiki/**)",
-      "Read(.gitnexus/**/*.db)",
-      "Read(web/node_modules/**)",
-      "Read(web/.next/**)"
+      "Read(.gitnexus/**/*.db)"
     ]
   },
   "mcpServers": {

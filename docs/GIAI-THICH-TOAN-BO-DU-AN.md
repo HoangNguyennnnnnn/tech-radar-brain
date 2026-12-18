@@ -1,7 +1,7 @@
 # Giải thích TOÀN BỘ dự án — Second Brain (LLM-Wiki), từng phần một
 
-> **Mục đích tài liệu:** giải thích **mọi phần** của dự án — từ triết lý nền, engine Python, mặt
-> tiền web, MCP, cài đặt, kiểm chứng, đến kiểm thử — **kèm nguồn ý tưởng rõ ràng** cho từng kỹ thuật.
+> **Mục đích tài liệu:** giải thích **mọi phần** của dự án — từ triết lý nền, engine Python,
+> MCP, vận hành, kiểm chứng, đến kiểm thử — **kèm nguồn ý tưởng rõ ràng** cho từng kỹ thuật.
 > Diễn giải tiếng Việt; thuật ngữ + định danh code giữ tiếng Anh.
 >
 > **Cách đọc:** đây là bản đồ tổng. Muốn đào sâu **thuật toán + "hơn SOTA ở đâu"** →
@@ -26,15 +26,14 @@ Kết quả rà soát toàn diện tại thời điểm viết:
 |---|---|
 | **Unit/integration test** (`uv run pytest`) | **302 passed** (~13s) |
 | **Lint code** (`uv run ruff check .`) | All checks passed |
-| **Typecheck web** (`npx tsc --noEmit`) | exit 0 |
 | **Sức khoẻ wiki — vault cá nhân** (`sb wiki lint`) | **broken link = 0**; orphan 9, thiếu-alias 23 *(cảnh báo tư vấn)* |
 | **Sức khoẻ wiki — radar-vault** | **broken link = 0**; orphan 13 |
 | **Git** | `master` đồng bộ `origin/master`, cây sạch |
-| **Quy mô** | 18 module engine · 15 API route web · 15 MCP tool · 19 file test |
+| **Quy mô** | 18 module engine · 15 MCP tool · 19 file test |
 
 **Kết luận hoàn thành:** vòng lõi **capture → ingest → wiki → truy hồi/trả lời → bảo trì** đã
-xong, có kiểm chứng bằng số; mặt tiền **web Control Panel** + **wizard cài đặt 1 lệnh** + **nightly
-tự động** đã xong; **MCP đa-client** chạy. Đây là hệ **dùng được thật, không phải prototype**. Việc
+xong, có kiểm chứng bằng số; **nightly tự động** đã xong (web Control Panel + wizard cài đặt đã gỡ
+2026-12-18 — chỉ một người dùng); **MCP đa-client** chạy. Đây là hệ **dùng được thật, không phải prototype**. Việc
 còn mở đều là *tuỳ chọn nâng cao* (xem [Phần 13](#phần-13--việc-còn-mở-đã-cân-nhắc-không-chặn-hoàn-thành)),
 không phải nợ chặn.
 
@@ -92,15 +91,14 @@ ingest**; query-time gần như **0 LLM** (chỉ tìm trên tri thức đã chư
 đôi khi xung đột merge, xử lý bằng lấy bản mới/union, **vô hại**) · `.error_book.jsonl`/`.embcache.json`/
 `.linkcache.json` = sổ lỗi + cache (gitignore, tái tạo được).
 
-### 2.3. Bốn mặt tiền (cùng đọc/ghi 1 vault)
-1. **CLI** `uv run sb …` (power-user).
-2. **Web Control Panel** (Next.js, `localhost:8765`) — mặt tiền chính cho non-tech.
-3. **MCP** (Claude Code / Claude Desktop / Cursor / Antigravity) — hỏi bằng ngôn ngữ tự nhiên.
-4. **Obsidian** — đọc sâu + graph view trực tiếp trên file `.md`.
+### 2.3. Ba mặt tiền (cùng đọc/ghi 1 vault)
+1. **CLI** `uv run sb …`.
+2. **MCP** (Claude Code / Claude Desktop / Cursor / Antigravity) — hỏi bằng ngôn ngữ tự nhiên.
+3. **Obsidian** — đọc sâu + graph view trực tiếp trên file `.md`.
 
 ### 2.4. Stack
 Python 3.11 + uv · Typer/Rich CLI · python-frontmatter · litellm (ingest) · onnxruntime/fastembed
-(search/link) · pytest/ruff. Web: Next.js 15 (App Router) + React 19 + `marked`. **0 Neo4j, 0
+(search/link) · pytest/ruff. **0 Neo4j, 0
 vector DB** — `index.md` + hybrid search đủ ở quy mô vừa.
 
 ---
@@ -121,7 +119,7 @@ Biến chính: `SB_VAULT_PATH`, `SB_LLM_MODEL/COMPILE/CHEAP/PRIVACY/FALLBACK`, `
 **`llm.py`** — `complete(prompt, task=...)`: mọi lời gọi LLM đi qua một cửa. Route đa-model + chuỗi
 `SB_LLM_FALLBACK` + `num_retries=3` backoff (429/503 không rớt).
 > **Nguồn:** *multi-model routing / fallback chain* là pattern vận hành LLM sản xuất (litellm). Ý
-> "đúng model cho đúng việc" = cost-first + privacy-first (xem [3.14](#314-multi-ai-routing-llmpy--configpy)).
+> "đúng model cho đúng việc" = cost-first + privacy-first (xem [3.12](#312-multi-ai-routing-llmpy--configpy)).
 
 **`embeddings.py`** — `embed()` + `embed_cached()` (cache vector theo **hash nội dung + tên model**)
 + `rerank()` (cross-encoder). Model **mặc định EmbeddingGemma-300M int8** chạy **thẳng onnxruntime**
@@ -133,7 +131,7 @@ rơi `%TEMP%` — Windows dọn temp xoá `model.onnx` → tầng ngữ nghĩa *
 > **A/B:** `docs/eval/bench-embeddinggemma.md` (Gemma thắng mpnet+Qwen3 EN+JA), `bench-qwen3.md`.
 
 ### 3.2. `capture.py` — nạp nguồn thô (0 LLM)
-`capture web|commit|rss|meeting|file` → 1 file markdown + frontmatter trong `00_Inbox/`. **Một
+`capture url|file` (+ MCP `capture_text`) → 1 file markdown + frontmatter trong `00_Inbox/`. **Một
 inbox duy nhất, bất biến** — không phân loại sớm (phân loại là việc của tầng wiki, làm sau bằng LLM).
 
 ### 3.3. `office.py` — trích text tài liệu văn phòng
@@ -142,7 +140,7 @@ dep nặng cho định dạng phổ biến.
 
 ### 3.4. `radar/` — Tech-Radar 2 lớp, tích hợp zero-loss
 > Package 6 module (tách 2026-09-18 từ `radar.py`, `radar.X` không đổi): `feeds` (crawl/lọc) →
-> `notes` (parse/2 lớp/tích hợp chi tiết) → `trends` (term/decay) → `links` (relink/prune) → `topics`
+> `notes` (parse/2 lớp/tích hợp chi tiết) → `trends` (term/decay) → `links` (relink/alias) → `topics`
 > (khớp chủ đề ổn định, dedupe/merge) → `pipeline` (`synthesize_notes`).
 
 Pipeline: **`crawl`** (0 LLM, hút RSS/Atom công khai — hợp pháp, $0, **không scrape HTML thẳng**; lọc
@@ -213,7 +211,7 @@ Mặc định TẮT (+2–4s/câu CPU; CE thiên tiếng Anh → VI/JA đã bão
 
 #### 3.5.6. Các luồng phụ trong `wiki/` (`answering.py`, `templates.py`, `memory.py`)
 `answer()` (trả lời theo **mẫu báo cáo** auto-detect: qa/news/deepdive/daily/compare/decision +
-**chat/study/research/plan** cho web) · `summarize_dialogue()` (nén hồi quy hội thoại, [Phần 4.4]) ·
+**chat/study/research/plan**) ·
 `persona` (hồ sơ chủ nhân → tiêm vào mọi câu trả lời) · `dream` (nightly weak-tie + nguồn quên +
 coverage) · `lint` (orphan/broken/stale/mâu thuẫn/thiếu-alias) · `index` · `measure` · `archive`.
 
@@ -229,8 +227,8 @@ coverage) · `lint` (orphan/broken/stale/mâu thuẫn/thiếu-alias) · `index` 
 > kiểm soát chi phí (đa số link ở T0 miễn phí). T2 (LLM/**GLiNER** NER) là hướng mở rộng chưa hiện thực.
 
 ### 3.7. `linking.py` — gợi ý note liên quan (cosine, 0 LLM)
-`sb link <note>` — auto-link theo cosine giữa các note (khác `wikilink` nối trong-thân-trang). Nền
-cho panel "Liên quan" ở web khi trang chưa có backlink.
+`linking.find_related` — auto-link theo cosine giữa các note (khác `wikilink` nối trong-thân-trang).
+MCP `save_learning` dùng nó để thêm mục `## Liên quan`.
 
 ### 3.8. `errorbook.py` — sổ lỗi tự-tiến-hoá (evolvability)
 Khác `lint` (phát hiện 1 lần), Error Book **giữ sổ lỗi bền** ở `_meta/.error_book.jsonl` và biến
@@ -262,97 +260,24 @@ Tăng tốc scoring numpy (`_bm25_prep` 1 lần/corpus): **58.6s→1.7s = 35×**
 → deterministic map về `[[raw-slug]]` thật (số→file theo digest; arXiv→note chứa ID; không map→bỏ
 link). **Sửa tại nguồn** (nightly hết đẻ link gãy): radar-vault broken **17→0**.
 
-### 3.12. `web_bridge.py` — cầu nối engine ↔ web
-Worker JSON-line qua stdin/stdout (`--serve`): mỗi lệnh (`ask`/`search`/`pages`/`page`/`new_note`/
-`save_raw`/`append_note`/`summarize`/`capture`/`ingest`/`status`…) map sang hàm engine. **Guard ghi
-file:** `new_note`/`save_raw`/`append_note` chỉ ghi trong `Daily/` + `Notes/` (chặn traversal +
-chặn `_Wiki`/`00_Inbox`). `new_note` daily idempotent; note thường thêm hậu tố `(2)`,`(3)` để KHÔNG
-đè. `append_note` = collector gom phát hiện vào note ổn định theo ngày.
-
-### 3.13. `setup.py` — wizard cài đặt 1 lệnh (giết rào cản non-tech)
-`sb setup`: chọn AI + dán key → ghi `.env` · tải model embedding · **MERGE** MCP config (KHÔNG đè
-server khác) · cài Obsidian + Claude Desktop (winget, hỏi trước) + mở vault · tạo shortcut desktop
-"🧠 Bộ Não". Bootstrap: `CAI-DAT.bat` → `scripts/install.ps1` (tự cài uv → sync → setup).
-
-### 3.14. Multi-AI routing (`llm.py` + `config.py`)
+### 3.12. Multi-AI routing (`llm.py` + `config.py`)
 `task="compile"` (nặng: ingest/persona/answer/verify → Claude) · `task="cheap"` (batch rẻ: radar
 gom tin, chat nhanh → Gemini Flash) · `task="privacy"` (note nhạy cảm/offline → Ollama local) ·
 `task="default"`. Rỗng ⇒ rơi `llm_model`; mọi task qua `SB_LLM_FALLBACK` chain.
 > **Nguồn:** cost-first + privacy-first có cấu trúc. MCP là mặt phẳng đa-client (Claude Code /
 > Cursor / Antigravity cùng đọc-ghi 1 vault).
 
-### 3.15. `cli.py` · `mcp_server.py`
+### 3.13. `cli.py` · `mcp_server.py`
 `cli.py` = Typer (mọi lệnh `sb …`). `mcp_server.py` = bọc engine cho MCP (xem [Phần 5]).
 
 ---
 
-## Phần 4 — Mặt tiền Web (`web/`) — Control Panel Next.js
+## Phần 4 — Mặt tiền Web (đã gỡ 2026-12-18)
 
-### 4.1. Kiến trúc
-- **Next.js 15 App Router + React 19**, bind `127.0.0.1:8765` (không phơi mạng).
-- **Worker Python thường trực** (`lib/engine.ts`): giữ 1 tiến trình `web_bridge --serve` sống trên
-  `globalThis.__sbWorker` (sống sót HMR) → **trả giá khởi động (uv-resolve + import litellm + load
-  model ~10–15s) đúng 1 lần**; call sau chỉ tốn việc thật (search ~0.2s). Timeout → giết worker để
-  respawn sạch. Đây là tối ưu độ trễ quan trọng nhất của web.
-- **15 API route** (`app/api/*`) → `lib/api.ts` (client) → `runBridge()` → worker → engine.
-- **i18n VI/EN/JA** (`lib/i18n.ts` flat dict + `t(key, vars)`); theme sáng/tối.
-
-### 4.2. Bản đồ UI (`app/page.tsx` + `app/ui/*`)
-| Vùng | Component | Chức năng |
-|---|---|---|
-| Sidebar trái | `page.tsx` | Chuyển vault · nav · **danh sách note kéo-giãn được** (nhớ `--side-w`) · **drawer + backdrop** ở màn hẹp · nút **＋ Tạo mới** (7 loại + nguồn) |
-| Trò chuyện | `ChatPanel.tsx` | Chat 3-tầng trí nhớ + **chế độ** + **peek link** + **lưu phát hiện** ([4.4](#44-chatpaneltsx--trò-chuyện-có-trí-nhớ)) |
-| Xem nhanh | `PeekPanel.tsx` | Bấm `[[link]]` trong chat → slide-over đọc nhanh, không rời chat; đi tiếp link lồng nhau; "Mở đầy đủ" |
-| Tạo/sửa note | `QuickAdd.tsx` + `Modal.tsx` | Menu 7 loại + nguồn → tạo từ mẫu → editor trong modal (textarea + Lưu + link Obsidian) |
-| Đọc trang | `Reader.tsx` + `RightPane.tsx` | Render markdown; outline; **backlink** hoặc (0 backlink → `search` "Liên quan") |
-| Đồ thị | `GraphView.tsx` | Graph `[[link]]` |
-| Radar/Tools/Status | `RadarPanel`/`ToolsPanel`/`StatusPanel` | Tin radar · lệnh bảo trì · sức khoẻ wiki |
-| Điều hướng nhanh | `QuickSwitcher.tsx` | Ctrl+K mở nhanh trang |
-
-### 4.3. Hệ thống note (phủ mọi ca)
-`lib/noteTypes.ts` — **7 loại**: basic (ghi nhanh) · daily · idea · task · meeting · study ·
-research; `NEEDS_TITLE` cho meeting/study/research. Tạo được **cả từ sidebar lẫn header** → note
-sinh từ mẫu (`_Templates/`) vào `Daily/YYYY-MM-DD.md` (idempotent) hoặc `Notes/YYYY-MM-DD <tựa>.md`
-(không đè). Mẫu ở [`vault/_Templates/`](../vault/_Templates/); quy trình vận hành ở vault doc
-*"Hướng dẫn — Vận hành note hằng ngày"*.
-
-### 4.4. `ChatPanel.tsx` — Trò chuyện có TRÍ NHỚ
-
-**Trí nhớ hội thoại 3 TẦNG** (thay "nhớ 6 tin gần nhất" — cửa sổ trượt cứng là cách yếu nhất vì
-QUÊN HẲN phần cũ):
-1. **Tầng 1 — Verbatim gần** (working memory): giữ NGUYÊN VĂN ~6 tin gần nhất.
-   > **Nguồn:** *"Verbatim Chunks Beat Extracted Artifacts"* *(theo tài liệu dự án: arXiv 2601.00821)*.
-2. **Tầng 2 — Tóm tắt hồi quy** (episodic): lượt CŨ tràn cửa sổ → nén dồn vào 1 bản tóm tắt bền
-   (`summarize_dialogue`, chạy **async** model rẻ) → **token bounded mà KHÔNG quên**.
-   > **Nguồn:** *recursive summarization* *(theo tài liệu dự án: arXiv 2308.15022)*.
-3. **Tầng 3 — Vault = trí nhớ dài hạn xuyên phiên**: câu trả lời giá trị → lưu wiki → phiên sau
-   truy hồi lại như mọi kiến thức.
-   > **Nguồn:** ≈ **MemoRAG** global-memory-guided RAG (arXiv **2409.05591**).
-
-Gửi LLM mỗi lượt = `[tóm tắt tầng 2] + [verbatim tầng 1] + [trang vault truy hồi]` — nhỏ, bounded.
-**Rẻ + nhanh:** chat dùng model rẻ (`task="cheap"`) + mẫu súc tích `_TEMPLATE_CHAT` (≤5 câu) → cắt
-OUTPUT token (nút thắt độ trễ). Đo thực: **6k→~700 ký tự**, độ trễ ấm **~19s→~6s**.
-
-> **Vì sao KHÔNG dùng nén KV-cache / recurrent memory:** hai nhóm SOTA đó tác động **KV cache nội
-> bộ / kiến trúc model** → cần tự-host/tự-train. Dự án gọi **API đóng** (Gemini/Claude) nên chúng
-> **lạc tuyến**; chỉ hưởng gián tiếp qua **prompt caching** của nhà cung cấp. Quyết định + đối
-> chiếu AtomMem/Infini Memory/Mandol/RaMem/MemoRAG với thành phần đã có: vault doc
-> *"Kiến trúc — Trí nhớ hội thoại (chọn hướng SOTA)"*.
-
-**Chế độ chat** (định hình câu trả lời): 💬 Trò chuyện · 📚 Học · 🔬 Nghiên cứu · 🗺️ Kế hoạch (mỗi
-mode → template riêng trong `wiki.py`). **Lưu phát hiện**: nút 💾 dồn Q&A vào note gom theo ngày
-(`Notes/YYYY-MM-DD Nghiên cứu.md` — `append_note` collector). **UI hội thoại dài**: câu hỏi gần nhất
-**dính (sticky)** khi cuộn, trả lời full-width, nút copy + scroll-to-bottom.
-
-**Hai chế độ nâng cao OPT-IN (toggle ở ô nhập, mặc định TẮT — bật khi cần, chấp nhận chậm hơn):**
-| Toggle | Bật gì | Khi nào dùng | Nguồn |
-|---|---|---|---|
-| 🔎 **Đa bước** | `answer_multihop` — compositional retrieval: search→read→đi theo `[[link]]`→sufficiency→replan (dùng model mạnh `compile`, có `history` để hiểu câu tiếp nối) | Câu **bắc cầu** A→B→đáp án; câu cần tổng hợp nhiều trang | LLM-Wiki SOTA *(arXiv 2605.25480)* + bandit *(2510.18633)* |
-| 🎯 **Chính xác cao** | `rerank=True` — cross-encoder re-score cửa sổ top-20 (thread qua `answer`→`query_context`→`search`, và qua `_traverse` khi kết hợp Đa bước) | Câu **tiếng Anh** cần độ chính xác cao (VI/JA đã bão hoà) | CE MS MARCO — HotpotQA 81→91% hit@1 |
-> Hai toggle **kết hợp được** (đa bước + rerank ở seed frontier). Cả hai có **thoái-lui an toàn**:
-> thiếu model/offline → giữ nguyên thứ tự hybrid / rơi FIFO, không sập. Đây là hiện thực đúng yêu
-> cầu "chế độ tốt thì cho người dùng option bật ở web UI" — mặc định TẮT để không cộng độ trễ cho
-> mọi câu, bật một chạm khi câu hỏi thực sự cần.
+Control Panel Next.js (`web/` + `web_bridge.py`) và wizard cài đặt đã gỡ: dự án chỉ một người dùng,
+mọi việc đi qua **CLI `sb`**, **MCP** và **Obsidian**. Khả năng engine mà web từng gọi vẫn còn:
+trả lời đa bước (`wiki.answer_multihop`, `sb wiki ask` bật sẵn), rerank (`SB_RERANKER=1`), mẫu trả
+lời theo `--mode`. Mã cũ: lịch sử git trước 2026-12-18.
 
 ---
 
@@ -376,15 +301,14 @@ mode → template riêng trong `wiki.py`). **Lưu phát hiện**: nút 💾 dồ
 
 ---
 
-## Phần 6 — Cài đặt & vận hành cho người non-tech
+## Phần 6 — Cài đặt & vận hành
 
 | Việc | Công cụ | Ghi chú |
 |---|---|---|
-| Cài lần đầu | `CAI-DAT.bat` → `scripts/install.ps1` → `sb setup` | 1 việc tay duy nhất; tự cài uv → sync → wizard |
-| Dùng hằng ngày | shortcut **🧠 Bộ Não** hoặc chat MCP | KHÔNG terminal sau khi cài |
-| Web | `scripts/start-web.ps1` / `npm run dev` | localhost:8765 |
-| Tự động đêm | `scripts/nightly.ps1` (crawl→notes→prune-links→concepts→dream) + `schedule-nightly.ps1` (Task Scheduler 02:00) | radar tự cập nhật |
-| Sao lưu/đồng bộ | `scripts/backup.ps1` (git commit+push) | vault là thư mục Git |
+| Cài lần đầu | `uv sync --extra ai` → `cp .env.example .env` → `uv run sb init --create` | model embedding tự tải ở lần dùng đầu |
+| Dùng hằng ngày | chat qua MCP (Claude Code / Claude Desktop / Cursor) · Obsidian | `docs/mcp-setup.md` |
+| Tự động đêm | `.github/workflows/nightly.yml` (radar: crawl→enrich→notes→rekind→repair→focus; vault cá nhân: dream→lint→errorbook→repair) | radar tự cập nhật |
+| Sao lưu/đồng bộ | `git add -A && git commit && git push` (`docs/backup-sync.md`) | vault là thư mục Git |
 
 ---
 
@@ -409,9 +333,7 @@ mode → template riêng trong `wiki.py`). **Lưu phát hiện**: nút 💾 dồ
 summarize) · `test_wikilink` (T0/T1, mask giữ-offset, boundary VN, CJK longest-match) ·
 `test_japanese` (mọi ca tiếng Nhật) · `test_errorbook` (7 loại lỗi + constraint injection) ·
 `test_multihop` (bandit/sufficiency/budget) · `test_eval` (recall đường production + bench) ·
-`test_radar` (2 lớp/decay/zero-loss/roll-archive) · `test_concepts` · `test_web_bridge` (new_note
-idempotent/no-overwrite, save_raw guard, append collector) · `test_setup` (.env/MCP merge
-không-đè/shortcut) · `test_integration_memory` (vòng đời E2E) · `test_capture`/`office`/`llm`/
+`test_radar` (2 lớp/decay/zero-loss/roll-archive) · `test_concepts` · `test_integration_memory` (vòng đời E2E) · `test_capture`/`office`/`llm`/
 `linking`/`vault_io`/`mcp_server`.
 
 ---
@@ -503,11 +425,9 @@ fusion; Qwen3 chậm; KV-cache/recurrent lạc tuyến với API model).
 ## Phần 13 — Việc còn mở (đã cân nhắc, không chặn hoàn thành)
 
 Đều là **tuỳ chọn nâng cao**, có thoái-lui an toàn khi tắt:
-- **Reranker** + **Đa bước (multihop)** — nay **đã có toggle web** (🎯 Chính xác cao · 🔎 Đa bước,
-  [Phần 4.4](#44-chatpaneltsx--trò-chuyện-có-trí-nhớ)); vẫn mặc định TẮT để không cộng độ trễ cho
-  mọi câu. Env `SB_RERANKER=1` vẫn bật toàn cục cho CLI/MCP.
+- **Reranker** — mặc định TẮT để không cộng độ trễ cho mọi câu; env `SB_RERANKER=1` bật toàn cục
+  cho CLI/MCP. **Đa bước (multihop)** bật sẵn ở `sb wiki ask` (`--no-multihop` để tắt).
 - **T2 auto-wikilink** (LLM/GLiNER) — hướng mở rộng, chưa hiện thực (T0/T1 đã đủ precision).
-- **Turn-retrieval** (embed từng lượt chat) + **streaming token** — nâng cấp hội thoại rất dài.
 - **Cảnh báo tư vấn (không phải lỗi):** vault còn 9 orphan + 23 trang thiếu-alias; radar 13 orphan.
   `sb wiki dream` + backfill alias xử lý dần; **không ảnh hưởng broken link (=0)**.
 
@@ -527,11 +447,7 @@ fusion; Qwen3 chậm; KV-cache/recurrent lạc tuyến với API model).
 | Multi-AI routing | `llm.py`,`config.py` | KIEN-TRUC §12 |
 | Eval | `eval.py`,`ragas_eval.py` | KIEN-TRUC §13, `docs/eval/*` |
 | Embeddings hạ tầng | `embeddings.py` | KIEN-TRUC §14 |
-| Web Control Panel | `web/` | Phần 4 (tài liệu này) |
-| Trí nhớ hội thoại | `ChatPanel.tsx`,`wiki.summarize_dialogue` | vault *"Trí nhớ hội thoại"* |
-| Note system | `noteTypes.ts`,`web_bridge.py` | vault *"Vận hành note hằng ngày"* |
 | MCP đa-client | `mcp_server.py` | `docs/mcp-setup.md`, `docs/cach-su-dung-da-client.md` |
-| Cài đặt non-tech | `setup.py`,`scripts/install.ps1` | `docs/huong-dan-don-gian.md` |
 
 ---
 

@@ -465,7 +465,7 @@ def ingest(
     written = _write_pages_evolving(vault, pages, src_link, replace=force)
     gaps = _close_loss_gaps(vault, written[0]["title"], src.title, failed)
     if not failed:   # đoạn trích lỗi → KHÔNG neo: lint còn thấy, lần nạp sau làm lại đủ
-        mark_source_ingested(vault, src.path, h)  # frontmatter + ledger → MCP/web/CLI đồng bộ
+        mark_source_ingested(vault, src.path, h)  # frontmatter + ledger → MCP/CLI đồng bộ
     # Coverage guard (0-LLM, anti-loss): fact (số/công thức/nội dung) KHÔNG vào được trang → PIN
     # để lần recompile sau bù vào → tự lành, KHÔNG mất thông tin âm thầm. Bổ trợ WiCER (probe 1
     # fact/vòng) bằng QUÉT TOÀN BỘ fact list.

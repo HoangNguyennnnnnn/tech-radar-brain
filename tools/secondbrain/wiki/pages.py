@@ -213,7 +213,7 @@ def sanitize_wikilinks(
     """Gỡ self-link + dangling → chữ thường (0 LLM). Giữ link resolve được tới trang/raw khác.
 
     Root-cause: LLM hay (1) bọc tên trang đang viết thành ``[[Trang này]]``, (2) ``[[Local SSDs]]``
-    cho cụm từ chung chưa có trang. Web/Obsidian rồi bấm vào trang ma / tự vòng. Idempotent.
+    cho cụm từ chung chưa có trang. Obsidian rồi bấm vào trang ma / tự vòng. Idempotent.
     """
     amap = alias_map or {}
     page_cf = (page_title or "").casefold()

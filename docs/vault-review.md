@@ -58,7 +58,7 @@ khỏi dòng đầu) · `patch_frontmatter` bỏ sót list sát lề · lint bá
 trùng giữa các lô (chủ đề mới giờ vào index ngay) · parser radar giữ `<…>` · gate cho qua YAML hỏng.
 
 **Đợt 2 (2026-09-19) — biến việc dọn tay thành hàm, vault tự sạch mỗi đêm:**
-- `sb wiki repair` (0 LLM, idempotent; `nightly.ps1` + `nightly.yml` chạy `--apply` cả 2 vault rồi `gate`): gỡ
+- `sb wiki repair` (0 LLM, idempotent; `nightly.yml` chạy `--apply` cả 2 vault rồi `gate`): gỡ
   khối `Type/Summary/Aliases` di sản ở 239 trang (Summary giữ thành đoạn văn; 23 trang có link chỉ nằm trong dòng
   bị gỡ → khôi phục ở `## Liên quan`, không trang nào mồ côi thêm); alias trong thân GỘP vào frontmatter ở 17
   trang (8 alias chung chung đã gỡ trước đó ghi vào `_meta/_data/blocklist.txt` để không quay lại); stub radar

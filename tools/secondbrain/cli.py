@@ -2,9 +2,9 @@
 
 Surface gọn sau pivot:
   init / validate         — vault scaffold + schema check
-  capture url|commit|rss|meeting — nạp nguồn raw vào 00_Inbox/ (immutable sources)
-  link <note>             — gợi ý note liên quan (cosine embedding, local)
-  wiki ingest|query|search|index|lint — lớp wiki LLM tự bảo trì (_Wiki/)
+  capture url|file|upgrade — nạp nguồn raw vào 00_Inbox/ (immutable sources)
+  wiki ingest|query|ask|index|lint — lớp wiki LLM tự bảo trì (_Wiki/)
+  radar …  /  eval …      — tin công nghệ (radar-vault) / đo chất lượng truy hồi
 """
 
 from __future__ import annotations
@@ -232,14 +232,6 @@ def init(create: bool = typer.Option(False, "--create", help="Tạo các thư m�
         console.print("[yellow]Chạy lại với --create để tạo thư mục còn thiếu.[/]")
 
 
-@app.command(name="setup")
-def setup_cmd() -> None:
-    """WIZARD cài đặt 1 lệnh: chọn AI + dán key → tự ghi .env, tải model, cấu hình MCP, shortcut."""
-    from . import setup
-
-    setup.run_wizard()
-
-
 @app.command()
 def validate() -> None:
     """Kiểm tra YAML frontmatter của mọi note trong vault."""
@@ -261,33 +253,6 @@ def validate() -> None:
     else:
         console.print(f"[red]{bad}/{total} note lỗi schema.[/]")
         raise typer.Exit(code=1)
-
-
-@app.command()
-def link(note_path: str = typer.Argument(..., help="Đường dẫn note cần gợi ý liên kết")) -> None:
-    """Gợi ý note liên quan qua embedding cosine, phân loại link mạnh/yếu."""
-    from .linking import find_related
-
-    p = Path(note_path)
-    if not p.exists():
-        console.print(f"[red]Không tìm thấy: {note_path}[/]")
-        raise typer.Exit(1)
-    note = vault_io.load_note(p)
-    vault = get_settings().vault_path
-    with console.status("Đang embed vault..."):
-        try:
-            results = find_related(note, vault)
-        except Exception as e:
-            console.print(f"[red]Lỗi embedding: {e}[/]")
-            raise typer.Exit(1) from e
-    if not results:
-        console.print("[dim]Không tìm thấy note liên quan (ngưỡng cosine chưa đạt).[/]")
-        return
-    tbl = Table("Strength", "Note", "Cosine")
-    for r in results:
-        colour = "green" if r.strength == "strong" else "yellow"
-        tbl.add_row(f"[{colour}]{r.strength}[/]", r.note.title, f"{r.similarity:.4f}")
-    console.print(tbl)
 
 
 # ── Capture (raw sources) ─────────────────────────────────────────────────────
@@ -360,56 +325,6 @@ def capture_file(
         console.print(f"[green]✓ Đã lưu: {result.saved_path}[/]")
     else:
         console.print(f"[bold]{result.title}[/]\n\n{result.content[:600]}...")
-
-
-@capture_app.command("commit")
-def capture_commit(
-    message: str = typer.Argument(..., help="Commit message"),
-    repo: str = typer.Option("", "--repo", help="Tên repo"),
-) -> None:
-    """Git commit message → Decision note trong 00_Inbox/."""
-    from .capture import capture_from_commit
-
-    vault = get_settings().vault_path
-    result = capture_from_commit(message, vault, repo=repo)
-    console.print(f"[green]✓ Đã lưu: {result.saved_path}[/]")
-
-
-@capture_app.command("rss")
-def capture_rss(
-    feeds: list[str] = typer.Argument(..., help="Danh sách feed URL"),
-    max_items: int = typer.Option(10, "--max", help="Số item tối đa mỗi feed"),
-) -> None:
-    """Fetch RSS/Atom feeds → note mỗi item trong 00_Inbox/."""
-    from .capture import capture_from_rss
-
-    vault = get_settings().vault_path
-    with console.status("Đang fetch feeds..."):
-        try:
-            results = capture_from_rss(feeds, vault, max_items=max_items)
-        except Exception as e:
-            console.print(f"[red]Lỗi: {e}[/]")
-            raise typer.Exit(1) from e
-    console.print(f"[green]✓ {len(results)} item từ {len(feeds)} feed.[/]")
-    for r in results[:10]:
-        console.print(f"  • {r.title}")
-
-
-@capture_app.command("meeting")
-def capture_meeting(
-    transcript_file: str = typer.Argument(..., help="File transcript (.txt/.md)"),
-    title: str = typer.Option("", "--title", help="Tiêu đề meeting"),
-) -> None:
-    """Meeting transcript file → Meeting note trong 00_Inbox/."""
-    from .capture import capture_from_transcript
-
-    p = Path(transcript_file)
-    if not p.exists():
-        console.print(f"[red]Không tìm thấy: {transcript_file}[/]")
-        raise typer.Exit(1)
-    vault = get_settings().vault_path
-    result = capture_from_transcript(p.read_text(encoding="utf-8"), vault, title=title)
-    console.print(f"[green]✓ Đã lưu: {result.saved_path}[/]")
 
 
 # ── Radar (tech news → opportunity brief) ─────────────────────────────────────
@@ -766,41 +681,8 @@ def radar_merge(
     if res.get("dangling_after"):          # bất biến vỡ → link treo còn sót, cảnh báo ĐỎ
         console.print(
             f"[red]⚠ {res['dangling_after']} link {_wl(res['drop'])} CÒN SÓT (vault gãy) → "
-            "`sb wiki lint` rồi `sb radar relink --apply`.[/]"
+            "`sb wiki lint` rồi `sb wiki fix-links --apply`.[/]"
         )
-
-
-@radar_app.command("relink")
-def radar_relink(
-    apply: bool = typer.Option(False, "--apply", help="Ghi thay đổi (mặc định DRY-RUN)"),
-) -> None:
-    """Dọn link LLM tự bịa ([[Tin N]]/[[arXiv:ID]]) trong trang radar → [[raw-slug]] (0 LLM)."""
-    from . import radar
-
-    vault = get_settings().vault_path
-    res = radar.relink_pages(vault, apply=apply)
-    verb = "đã sửa" if apply else "sẽ sửa (DRY-RUN, thêm --apply để ghi)"
-    console.print(f"[green]{verb}: {res['links']} link / {res['pages']} trang.[/]")
-
-
-@radar_app.command("prune-links")
-def radar_prune_links(
-    min_df: int = typer.Option(4, "--min-df", help="Alias ở ≥ df thân trang = 'chung' → gỡ"),
-    apply: bool = typer.Option(False, "--apply", help="Ghi thay đổi (mặc định DRY-RUN)"),
-) -> None:
-    """Dọn link SAI do alias PHỔ THÔNG: gỡ alias chung khỏi frontmatter + unlink
-    [[Radar — X|từ-chung]] → chữ thường (giữ Nguồn/Chi tiết/Liên quan). 0 LLM."""
-    from . import radar
-
-    vault = get_settings().vault_path
-    rep = radar.prune_generic_links(vault, min_df=min_df, apply=apply)
-    verb = "ĐÃ" if apply else "SẼ (DRY-RUN, thêm --apply để ghi)"
-    console.print(
-        f"[green]{verb} gỡ {rep['links_unlinked']} link sai + {rep['aliases_removed']} alias chung "
-        f"/ {rep['pages_changed']} trang[/] (chung: {rep['generic_aliases']}, df≥{rep['min_df']})"
-    )
-    for ex in rep["examples"]:
-        console.print(f"  [dim]{ex}[/]")
 
 
 @radar_app.command("concepts")
@@ -1009,31 +891,6 @@ def wiki_recompile(
     )
 
 
-@wiki_app.command("clean")
-def wiki_clean(
-    artifacts: bool = typer.Option(
-        True, "--artifacts/--no-artifacts",
-        help="Gỡ ## Facts / ## Narrative dump trên mọi trang (0 LLM).",
-    ),
-    list_only: bool = typer.Option(False, "--list", help="Chỉ liệt kê trang còn ## Facts"),
-) -> None:
-    """Dọn artifact pipeline cũ trên toàn vault (không gọi LLM)."""
-    from . import wiki
-
-    vault = get_settings().vault_path
-    if list_only:
-        bad = wiki.pages_with_facts_dump(vault)
-        console.print(f"{len(bad)} trang còn ## Facts:")
-        for t in bad[:50]:
-            console.print(f"  - {_wl(t)}")
-        if len(bad) > 50:
-            console.print(f"  … và {len(bad) - 50} trang nữa")
-        return
-    if artifacts:
-        res = wiki.clean_wiki_artifacts(vault)
-        console.print(f"[green]✓ Dọn {res['cleaned']} trang, {res['skipped']} giữ nguyên[/]")
-
-
 @wiki_app.command("query")
 def wiki_query(
     question: str = typer.Argument(..., help="Câu hỏi"),
@@ -1136,25 +993,6 @@ def wiki_save(
     vault = get_settings().vault_path
     res = wiki.save_page(vault, title, body)
     console.print(f"[green]✓ {res['action']}: {res['page']}[/]")
-
-
-@wiki_app.command("search")
-def wiki_search(
-    query: str = typer.Argument(..., help="Từ khoá / câu"),
-    k: int = typer.Option(5, "--k"),
-) -> None:
-    """Hybrid BM25 + cosine trên trang wiki."""
-    from . import wiki
-
-    vault = get_settings().vault_path
-    hits = wiki.search(vault, query, k=k)
-    if not hits:
-        console.print("[dim]Không có kết quả.[/]")
-        return
-    tbl = Table("Score", "Trang", "Snippet")
-    for h in hits:
-        tbl.add_row(f"{h.score:.3f}", h.title, h.snippet[:70])
-    console.print(tbl)
 
 
 @wiki_app.command("warm")
@@ -1660,26 +1498,6 @@ def wiki_errorbook(
     console.print(text)
     if out:
         _save_report(text, out)
-
-
-@wiki_app.command("autolink")
-def wiki_autolink(
-    apply: bool = typer.Option(
-        False, "--apply", help="Ghi link vào file (mặc định DRY-RUN, chỉ báo cáo)"
-    ),
-    semantic: bool = typer.Option(
-        False, "--semantic", help="Cổng ngữ nghĩa: chỉ nối khi ngữ cảnh gần nghĩa trang"
-    ),
-    threshold: float = typer.Option(0.35, "--threshold", help="Ngưỡng cosine cho cổng ngữ nghĩa"),
-) -> None:
-    """Quét cả vault: nhắc tên/alias trang nhưng chưa [[link]] → tự gắn (alias-aware, 0 LLM)."""
-    from . import wiki
-
-    vault = get_settings().vault_path
-    rep = wiki.autolink(vault, apply=apply, semantic=semantic, sem_threshold=threshold)
-    console.print(rep.to_text())
-    if not apply and rep.links_added:
-        console.print("\n[yellow]Đây là DRY-RUN. Chạy lại với --apply để ghi link.[/]")
 
 
 @wiki_app.command("link")

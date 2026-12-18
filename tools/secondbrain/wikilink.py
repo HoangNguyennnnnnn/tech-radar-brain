@@ -1,6 +1,6 @@
 """Cascade auto-wikilink — PRECISION-FIRST, đa ngữ (VN/JP/EN), dry-run mặc định.
 
-Nâng cấp `wiki.autolink` (cosine) thành cascade "rẻ trước, đắt sau":
+Linker trong-thân-trang DUY NHẤT (thay `wiki autolink` cũ), cascade "rẻ trước, đắt sau":
   T0 (0 LLM): Aho-Corasick khớp title + `aliases` frontmatter → mask code/frontmatter/link sẵn có
               → boundary check → longest-match → first-occurrence → cap. 1 candidate → auto-link;
               ≥2 candidate (mention nhập nhằng) → T1.

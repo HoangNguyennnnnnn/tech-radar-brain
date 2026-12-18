@@ -1,4 +1,4 @@
-"""Vệ sinh link: [[Tin N]]/arXiv → [[raw-slug]] thật, alias 0-LLM, gỡ alias phổ thông."""
+"""Vệ sinh link: [[Tin N]]/arXiv → [[raw-slug]] thật, alias 0-LLM (backfill alias tiêu đề)."""
 
 from __future__ import annotations
 
@@ -7,7 +7,6 @@ import re
 from pathlib import Path
 
 from .feeds import _recent_radar_records
-from .notes import _DETAIL_SUFFIX
 
 # LLM khi gom tin hay TỰ BỊA link tham chiếu trong body: [[Tin 28]] / [[Bài 5]] (số thứ tự
 # trong digest) hoặc [[arXiv:2606.24051v1]] (ID thấy trong tin). Đó KHÔNG phải trang wiki nào →
@@ -154,69 +153,3 @@ def backfill_aliases(vault: str | Path) -> int:
         fp.write_text(frontmatter.dumps(post), encoding="utf-8")
         n += 1
     return n
-
-
-def prune_generic_links(vault: str | Path, *, min_df: int = 4, apply: bool = False) -> dict:
-    """DỌN link SAI do alias PHỔ THÔNG (0 LLM). DRY-RUN mặc định.
-
-    Gốc bệnh: 1 trang tin lẻ nhận từ khoá CHUNG ('AI Agent', 'NVIDIA', 'An ninh mạng') làm alias →
-    cascade autolink nối MỌI lần nhắc từ đó về đúng trang tin lẻ (bấm 'AI Agent' ra 1 tin lạc).
-    Hàm này: (1) gỡ alias xuất hiện ở ≥`min_df` thân trang khỏi frontmatter, (2) unlink
-    ``[[Radar — X|từ-chung]]`` → chữ thường (giữ link Nguồn/Chi tiết/Liên quan). Trả thống kê.
-    """
-    import re as _re
-
-    import frontmatter
-
-    from .. import wiki
-
-    wdir = wiki.wiki_dir(vault)
-    posts: list[tuple[Path, object]] = []
-    bodies: list[str] = []
-    for fp in sorted(wdir.glob("*.md")):
-        if fp.stem.startswith("_") or fp.stem.endswith(_DETAIL_SUFFIX):
-            continue
-        try:
-            post = frontmatter.load(fp)
-        except Exception:  # noqa: BLE001 — frontmatter hỏng → bỏ trang đó
-            continue
-        posts.append((fp, post))
-        bodies.append(post.content.lower())
-
-    alias_terms = {str(a).strip() for _, post in posts for a in (post.get("aliases") or [])}
-    df = {t: sum(1 for b in bodies if t.lower() in b) for t in alias_terms if t}
-    generic = {t.lower() for t, d in df.items() if d >= min_df}
-
-    link_pat = _re.compile(r"\[\[(Radar — [^\]|]+?)(?:\|([^\]]+))?\]\]")
-    rep = {"min_df": min_df, "generic_aliases": len(generic), "pages_changed": 0,
-           "aliases_removed": 0, "links_unlinked": 0, "examples": [], "applied": apply}
-
-    def _unlink(m):
-        target, label = m.group(1), (m.group(2) or m.group(1))
-        if target.endswith(_DETAIL_SUFFIX):            # link sang bản chi tiết → giữ
-            return m.group(0)
-        if label.strip().lower() in generic:
-            rep["links_unlinked"] += 1
-            if len(rep["examples"]) < 12:
-                rep["examples"].append(f"[[{target[:34]}|{label}]] → {label}")
-            return label
-        return m.group(0)
-
-    for fp, post in posts:
-        new_body = link_pat.sub(_unlink, post.content)
-        aliases = list(post.get("aliases") or [])
-        kept = [a for a in aliases if str(a).strip().lower() not in generic]
-        removed = len(aliases) - len(kept)
-
-        if removed or new_body != post.content:
-            rep["pages_changed"] += 1
-            rep["aliases_removed"] += removed
-            if apply:
-                if removed:
-                    post["aliases"] = kept
-                post.content = new_body
-                fp.write_text(frontmatter.dumps(post), encoding="utf-8")
-
-    if apply:
-        wiki.rebuild_index(vault)
-    return rep

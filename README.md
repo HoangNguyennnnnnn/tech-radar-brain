@@ -1,9 +1,7 @@
 # Second Brain — LLM-Wiki
 
-> 🟢 **Người mới / không rành kỹ thuật?** Cài 1 lần: double-click **`CAI-DAT.bat`** → wizard tự cài + kết nối **Obsidian** (bản đồ kiến thức) & **Claude Desktop** (chat với bộ não). Hằng ngày: chat với AI ("trong bộ não có gì về X?") hoặc bấm shortcut **🧠 Bộ Não** mở bản đồ kiến thức trong Obsidian. KHÔNG cần terminal. Chi tiết: [**Hướng dẫn dễ hiểu nhất**](docs/huong-dan-don-gian.md) (5 phút).
-> · 📎 **Lưu bài web 1 phím** vào bộ não bằng [Obsidian Web Clipper](https://microsoftedge.microsoft.com/addons/detail/obsidian-web-clipper/eigdjhmgnaaeaonimdklocfekkaanfme): [**cách cài + template**](docs/web-clipper.md).
+> 📎 **Lưu bài web 1 phím** vào bộ não bằng [Obsidian Web Clipper](https://microsoftedge.microsoft.com/addons/detail/obsidian-web-clipper/eigdjhmgnaaeaonimdklocfekkaanfme): [**cách cài + template**](docs/web-clipper.md).
 > · 🤖 Dùng trên **nhiều AI** (Antigravity/Claude/Claude Code/Cursor…): [**Cách dùng đa-client**](docs/cach-su-dung-da-client.md).
-> · 🖥️ **Giao diện web cục bộ** (Next.js): [`web/`](web/) — `cd web && npm install && npm run dev` → localhost:8765. Tab **Trò chuyện** có trí nhớ 3 tầng + 4 chế độ (Trò chuyện/Học/Nghiên cứu/Kế hoạch) + 2 toggle nâng cao **🔎 Đa bước** (multihop) & **🎯 Chính xác cao** (rerank); tạo note 7 loại + thêm nguồn + duyệt + graph + radar.
 > · 🔧 Hiểu sâu [**luồng chi tiết từng pipeline**](docs/luong-chi-tiet.md) (sơ đồ + code).
 > · ⚠️ Biết trước [**điểm yếu & giới hạn**](docs/diem-yeu-va-gioi-han.md) (trung thực, không tô hồng).
 
@@ -45,20 +43,15 @@ vault/
 ## Cài đặt
 
 ```bash
-uv run sb setup                    # WIZARD 1 lệnh: chọn AI + dán key → .env, tải model, MCP config, mở Obsidian
-```
-Hoặc từng bước:
-```bash
 # 1. Tooling (Python 3.11+ qua uv)
 uv sync --extra ai                 # base + litellm (ingest) + fastembed (search/link)
+#    Model embedding (EmbeddingGemma, local) TỰ TẢI ở lần search/ingest đầu — không cần bước riêng.
 
-# 2. Model embedding cho search/auto-link (local, chạy 1 lần)
-uv run python scripts/fetch_embed_model.py
-
-# 3. Tạo cấu trúc vault
+# 2. Tạo cấu trúc vault
 uv run sb init --create            # 00_Inbox + _Wiki + _Templates
 
-# 4. Mở thư mục vault/ bằng Obsidian (xem docs/plugin-setup.md để cài plugin)
+# 3. Mở thư mục vault/ bằng Obsidian (xem docs/plugin-setup.md để cài plugin)
+#    MCP cho Claude Code / Cursor / Claude Desktop: docs/mcp-setup.md
 ```
 
 ### Chọn "bộ não" LLM (chỉ cần cho `ingest` — tổng hợp nguồn)
@@ -91,7 +84,6 @@ uv run sb wiki ingest x.md --verify          # WiCER: kiểm chứng fact không
 # 3. QUERY: hỏi dựa trên wiki (hybrid search xếp hạng + index.md bù trang sót, 0 LLM ở khâu tìm)
 uv run sb wiki query "câu hỏi của bạn"       # trả về trang liên quan
 uv run sb wiki ask "câu hỏi của bạn"         # LLM tổng hợp câu trả lời + trích nguồn (cần LLM)
-uv run sb wiki search "từ khoá"              # BM25 + cosine thuần
 echo "<nội dung>" | uv run sb wiki save "Tên trang"   # lưu câu trả lời thành trang wiki
 
 # 4. LINT: kiểm tra sức khoẻ wiki định kỳ (0 LLM)
@@ -106,9 +98,9 @@ uv run sb wiki dedupe   # trang trùng nghĩa → `sb wiki merge` / `sb wiki ren
 > Antigravity): *"tổng hợp bài này vào não"*, *"tra trong não xem có gì về X"*. Agent tự đọc/viết
 > `_Wiki/`, bạn mở Obsidian xem graph + đọc trang.
 
-**MCP tools (15):** `read_brain` · `reflect_to_brain` · `save_learning` · `list_notes` ·
-`wiki_ingest` · `wiki_query` · `wiki_ask` · `wiki_read` · `wiki_save` · `wiki_update` ·
-`wiki_supersede` · `wiki_lint` · `wiki_dream` · `conjecture_brief` · `conjecture_save` · `radar_focus` · `radar_focus_feedback` · `capture_from_url` · `capture_file`.
+**MCP tools (21):** `read_brain` · `reflect_to_brain` · `save_learning` · `list_notes` ·
+`wiki_ingest` · `wiki_query` · `wiki_ask` · `wiki_read` · `wiki_grep` · `wiki_save` · `wiki_update` ·
+`wiki_supersede` · `wiki_lint` · `wiki_dream` · `conjecture_brief` · `conjecture_save` · `radar_focus` · `radar_focus_feedback` · `capture_from_url` · `capture_file` · `capture_text`.
 
 ---
 
@@ -123,7 +115,7 @@ uv run sb wiki dedupe   # trang trùng nghĩa → `sb wiki merge` / `sb wiki ren
 
 ## Tài liệu
 - 👉 **[docs/huong-dan-tong-quan.md](docs/huong-dan-tong-quan.md)** — **bắt đầu từ đây** nếu bạn mới: giải thích toàn bộ ứng dụng từ số 0 (làm gì, phương pháp, thiết kế hệ thống, cách dùng, thuật ngữ).
-- 📘 **[docs/GIAI-THICH-TOAN-BO-DU-AN.md](docs/GIAI-THICH-TOAN-BO-DU-AN.md)** — **bản đồ TOÀN BỘ dự án từng phần** (engine + web + MCP + cài đặt + kiểm chứng + test) kèm **nguồn ý tưởng** cho từng kỹ thuật.
+- 📘 **[docs/GIAI-THICH-TOAN-BO-DU-AN.md](docs/GIAI-THICH-TOAN-BO-DU-AN.md)** — **bản đồ TOÀN BỘ dự án từng phần** (engine + MCP + kiểm chứng + test) kèm **nguồn ý tưởng** cho từng kỹ thuật.
 - **[CLAUDE.md](CLAUDE.md)** — schema cho AI agent (kiến trúc, lệnh, quy ước, guardrails).
 - **[vault/_Wiki/_meta/_SCHEMA.md](vault/_Wiki/_meta/_SCHEMA.md)** — hợp đồng bảo trì wiki. Đọc trước khi sửa `_Wiki/`.
 - [docs/mcp-setup.md](docs/mcp-setup.md) — **cài MCP cho Claude Code / Antigravity / Cursor / Claude Desktop / Windsurf**.
@@ -134,9 +126,9 @@ uv run sb wiki dedupe   # trang trùng nghĩa → `sb wiki merge` / `sb wiki ren
 
 ## Phát triển
 ```bash
-uv run pytest && uv run ruff check .    # 442 test xanh
-git config core.hooksPath .githooks    # bật cổng pre-commit `sb wiki gate` (wizard tự làm)
+uv run pytest && uv run ruff check .    # 596 test xanh
+git config core.hooksPath .githooks    # bật cổng pre-commit `sb wiki gate` (1 lần/clone)
 ```
 Code: `tools/secondbrain/` — `wiki/` (lõi LLM-Wiki, 14 module) · `radar/` (tin công nghệ) · `eval.py` +
-`ragas_eval.py` (đo) · `cli.py` / `mcp_server.py` / `web_bridge.py` (3 mặt tiền). Bối cảnh cho AI agent: [AGENTS.md](AGENTS.md).
+`ragas_eval.py` (đo) · `cli.py` / `mcp_server.py` (2 mặt tiền). Bối cảnh cho AI agent: [AGENTS.md](AGENTS.md).
 Stack: Python 3.11 · uv · Typer/Rich · python-frontmatter · litellm · fastembed · pytest/ruff.

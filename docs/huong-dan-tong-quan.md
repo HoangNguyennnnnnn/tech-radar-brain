@@ -172,12 +172,11 @@ Second_Brain/
 │   ├── llm.py                      # gọi LLM (qua litellm) + chuỗi fallback
 │   ├── embeddings.py               # vector embedding cục bộ (fastembed) + cache
 │   ├── linking.py                  # auto-link 2 note giống nhau (cosine, 0 LLM)
-│   ├── capture.py                  # hút nguồn web/commit/rss/họp → 00_Inbox
+│   ├── capture.py                  # hút nguồn web/file/văn bản dán → 00_Inbox
 │   ├── wiki.py  ★                  # LÕI: ingest/query/lint/search/index/measure
 │   ├── cli.py                      # giao diện dòng lệnh `sb`
 │   └── mcp_server.py               # cầu nối cho AI agent (Claude Code/Antigravity)
 │
-├── web/                        ← Control Panel web cục bộ (Next.js) — localhost:8765
 ├── docs/                       ← tài liệu (file bạn đang đọc nằm đây)
 ├── tests/                      ← 302 test tự động
 └── .env                        ← token LLM của bạn (KHÔNG commit)

@@ -1,5 +1,5 @@
 """Obsidian Web Clipper: template `docs/web-clipper/second-brain.json` + clip mặc định
-(`Clippings/`) đều hợp lệ và được pipeline thấy (validate · panel Nạp wiki · sync) — không cần
+(`Clippings/`) đều hợp lệ và được pipeline thấy (validate · inbox · sync) — không cần
 chuyển/sửa tay."""
 
 from __future__ import annotations
@@ -8,7 +8,7 @@ import json
 import re
 from pathlib import Path
 
-from secondbrain import vault_io, web_bridge
+from secondbrain import vault_io
 from secondbrain.vault_io import REQUIRED_FIELDS, VALID_CONFIDENCE, VALID_STATUS
 
 TEMPLATE = Path(__file__).parents[1] / "docs" / "web-clipper" / "second-brain.json"
@@ -60,8 +60,7 @@ def test_clip_from_template_is_valid_and_listed_for_ingest(tmp_path: Path):
     note = vault_io.load_note(f)
     assert vault_io.validate_frontmatter(note) == []
     assert note.meta["source"] == SAMPLE["url"] and note.body.startswith("# Bài viết mẫu")
-    items = web_bridge.handle({"cmd": "inbox_list", "vault": str(tmp_path)})["items"]
-    assert [i["name"] for i in items] == [f.name]
+    assert [p.name for p in vault_io.inbox_files(tmp_path)] == [f.name]
 
 
 def test_default_clipper_template_in_clippings_folder_works(tmp_path: Path, monkeypatch):
@@ -75,7 +74,7 @@ def test_default_clipper_template_in_clippings_folder_works(tmp_path: Path, monk
                                                        "tags": ["clippings"]}, "x")
     issues = vault_io.validate_frontmatter(vault_io.load_note(bad))
     assert issues == ["thiếu field bắt buộc: source"]
-    assert web_bridge.handle({"cmd": "inbox_list", "vault": str(tmp_path)})["total"] == 2
+    assert len(vault_io.inbox_files(tmp_path)) == 2
 
     from secondbrain.wiki import ingestion
 

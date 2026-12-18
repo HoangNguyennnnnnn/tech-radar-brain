@@ -1,9 +1,6 @@
 """Passive Capture — thu nguồn raw vào 00_Inbox/ thay vì bắt user viết note thủ công.
 
   - capture_from_url(url)         : fetch web page → strip HTML → note (gist: raw + comment API)
-  - capture_from_commit(message)  : git commit message → Decision note
-  - capture_from_rss(feeds)       : RSS/Atom feed → note mỗi item
-  - capture_from_transcript(text) : meeting transcript → Meeting note
   - capture_from_file(path)       : .docx/.xlsx/.pptx/.pdf → trích text → note
 
 Core Python: dùng stdlib (urllib + html.parser + xml.etree), không dep nặng.
@@ -891,33 +888,6 @@ def capture_from_text(
     return CaptureResult(title=title, content=content, source=source, saved_path=saved)
 
 
-def capture_from_commit(
-    message: str,
-    vault: Path,
-    repo: str = "",
-    save: bool = True,
-) -> CaptureResult:
-    """Git commit message → Decision note (link với Project trong graph sau)."""
-    first_line = message.strip().splitlines()[0] if message.strip() else "commit"
-    title = f"Commit: {first_line[:60]}"
-    body_parts = [f"```\n{message.strip()}\n```"]
-    if repo:
-        body_parts.insert(0, f"> Repo: {repo}")
-    content = _build_note(
-        title,
-        "\n\n".join(body_parts),
-        source=f"git:{repo}" if repo else "git",
-        tags=["type/decision", "type/commit"],
-    )
-
-    saved = None
-    if save:
-        fname = f"{date.today().isoformat()}_commit_{_slugify(first_line, 30)}.md"
-        saved = _save(content, fname, vault)
-
-    return CaptureResult(title=title, content=content, source="git", saved_path=saved)
-
-
 def _parse_feed(xml_text: str) -> list[dict]:
     """Parse RSS hoặc Atom feed → list[{title, link, summary}]. Stdlib xml.etree."""
     import xml.etree.ElementTree as ET
@@ -958,65 +928,3 @@ def _parse_feed(xml_text: str) -> list[dict]:
             if entry["title"]:
                 items.append(entry)
     return items
-
-
-def capture_from_rss(
-    feed_urls: list[str],
-    vault: Path,
-    save: bool = True,
-    max_items: int = 10,
-) -> list[CaptureResult]:
-    """Fetch RSS/Atom feeds → note mỗi item (đã strip HTML trong summary)."""
-    results: list[CaptureResult] = []
-    for feed_url in feed_urls:
-        try:
-            xml_text = _fetch_url(feed_url)
-        except Exception as e:
-            logger.warning(f"fetch feed failed {feed_url}: {e}")
-            continue
-
-        for item in _parse_feed(xml_text)[:max_items]:
-            _, summary = _strip_html(item.get("summary", ""))
-            link = item.get("link", feed_url)
-            body = f"> Nguồn: {link}\n\n{summary}"
-            content = _build_note(
-                item["title"],
-                body,
-                source=link,
-                tags=["type/rss-capture"],
-            )
-            saved = None
-            if save:
-                fname = f"{date.today().isoformat()}_rss_{_slugify(item['title'], 30)}.md"
-                saved = _save(content, fname, vault)
-            results.append(CaptureResult(
-                title=item["title"], content=content, source=link, saved_path=saved
-            ))
-    return results
-
-
-def capture_from_transcript(
-    text: str,
-    vault: Path,
-    title: str = "",
-    save: bool = True,
-) -> CaptureResult:
-    """Meeting transcript → Meeting note trong 00_Inbox (nguồn raw để ingest sau).
-
-    Whisper transcription nằm ngoài scope — user cung cấp transcript text sẵn.
-    """
-    title = title or f"Meeting {date.today().isoformat()}"
-    body = f"## Transcript\n\n{text}"
-    content = _build_note(
-        title,
-        body,
-        source="transcript",
-        tags=["type/meeting"],
-    )
-
-    saved = None
-    if save:
-        fname = f"{date.today().isoformat()}_meeting_{_slugify(title, 30)}.md"
-        saved = _save(content, fname, vault)
-
-    return CaptureResult(title=title, content=content, source="transcript", saved_path=saved)

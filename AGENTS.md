@@ -60,7 +60,7 @@ liên kết chéo rồi giữ nó cập nhật — thay vì RAG tra lại từ �
 | Hợp đồng | `vault/_Wiki/_meta/_SCHEMA.md` — **đọc trước khi đụng `_Wiki/`** | người + LLM |
 
 Hai vault, 1 MCP server/vault: `vault/` = kiến thức cá nhân (server **secondbrain**) · `radar-vault/` = tin
-AI/IT gom mỗi đêm (server **tech-radar**, `scripts/nightly.ps1` 02:00).
+AI/IT gom mỗi đêm (server **tech-radar**, job `.github/workflows/nightly.yml`).
 
 ## 2. Bản đồ code (`tools/secondbrain/`, import `secondbrain`)
 > Mô tả CHI TIẾT từng module + mọi lệnh `sb` kèm số đo/bẫy: [`docs/BAN-DO-CODE-VA-LENH.md`](docs/BAN-DO-CODE-VA-LENH.md).
@@ -68,18 +68,18 @@ AI/IT gom mỗi đêm (server **tech-radar**, `scripts/nightly.ps1` 02:00).
 |---|---|
 | `config.py` `llm.py` | Settings `SB_*` · MỌI LLM qua `llm.complete(prompt, task=compile\|cheap\|privacy)` + fallback chain; `llm.parse_json` bóc JSON từ output LLM |
 | `vault_io.py` `embeddings.py` | Đọc/ghi note (`patch_frontmatter` sửa tại chỗ) · embed EmbeddingGemma-300M ONNX + cache theo hash |
-| `wiki/` ★ | Lõi, package 14 module (`wiki.X` như cũ — `__init__` re-export): `text` tách từ + BM25 · `privacy` · `templates` mẫu báo cáo · `base` đường dẫn/log · `pages` ghi trang an toàn + index + alias · `ledger` provenance · `retrieval` `search`/`query_context` (đường truy hồi PRODUCTION) · `persona` · `memory` add/update/merge/supersede · `ingestion` ingest + vòng WiCER · `consolidation` · `maintenance` lint/gate/dream/measure/autolink · `answering` `answer` · `multihop` `answer_multihop` |
+| `wiki/` ★ | Lõi, package 14 module (`wiki.X` như cũ — `__init__` re-export): `text` tách từ + BM25 · `privacy` · `templates` mẫu báo cáo · `base` đường dẫn/log · `pages` ghi trang an toàn + index + alias · `ledger` provenance · `retrieval` `search`/`query_context` (đường truy hồi PRODUCTION) · `persona` · `memory` add/update/merge/supersede · `ingestion` ingest + vòng WiCER · `consolidation` · `maintenance` lint/gate/dream/measure · `answering` `answer` · `multihop` `answer_multihop` |
 | `wikilink.py` `linking.py` | Auto-wikilink cascade T0 Aho-Corasick → T1 cổng ngữ nghĩa · gợi ý note liên quan |
 | `radar/` `concepts.py` | Tech-radar, package: `feeds` crawl → `notes` chủ đề 2 lớp (tóm tắt ↔ chi tiết) → `trends` · `links` relink/alias → `topics` khớp/dedupe/merge → `pipeline` `synthesize_notes` · tự xây trang khái niệm |
 | `facts.py` `errorbook.py` | Trích fact 2 pha cho ingest · sổ lỗi 7 loại → luật nhét vào prompt ingest |
 | `eval.py` `ragas_eval.py` | Recall@k của đường production `query_context` (0 LLM) · A/B multihop · bench công khai · **RAGAS native** chấm câu trả lời (+ trần relevancy) |
 | `repair.py` | `sb wiki repair` — vault tự sạch (0 LLM, idempotent, nightly `--apply`): alias từ thân, khối Type/Summary di sản, stub radar + MOC khái niệm · opt-in LLM `--summaries` / `--aliases` |
-| `cli.py` `mcp_server.py` `web_bridge.py` | CLI `sb` · MCP 17 tool · cầu nối web Next.js (`web/`, localhost:8765) |
+| `cli.py` `mcp_server.py` | CLI `sb` (52 lệnh) · MCP 21 tool |
 
 ## 3. Lệnh hay dùng
 ```bash
 uv sync --all-extras && uv run pytest && uv run ruff check .      # (--all-extras: chỉ --extra ai sẽ GỠ pytest/ruff/pypdf) PHẢI xanh trước khi báo "xong"
-uv run sb wiki query|ask|search "<câu hỏi>"                      # truy hồi (ask cần LLM)
+uv run sb wiki query|ask "<câu hỏi>"                             # truy hồi (ask cần LLM)
 uv run sb wiki lint · sb wiki gate · sb wiki repair [--apply]    # sức khoẻ vault (0 LLM, repair DRY-RUN)
 uv run sb wiki dedupe → sb wiki merge "<GIỮ>" "<GỘP>" [--apply]  # gộp trùng (DRY-RUN mặc định)
 uv run sb wiki rename "<CŨ>" "<MỚI>" [--apply]                    # đổi tên trang sai nghĩa + redirect link
@@ -139,7 +139,7 @@ link tới trang có chữ cái đầu khớp. `sb wiki fix-links` redirect link
 `sources` về `[[slug|nhãn]]`, ghi đè thân có guard (thân mới < 40% cũ → từ chối). Note radar (tag `type/radar`)
 không bị repair đòi summary/alias (pipeline radar viết lại mỗi đêm).
 
-**Vault TỰ SẠCH (không cần dọn tay):** job đêm (`scripts/nightly.ps1`, `.github/workflows/nightly.yml`) chạy
+**Vault TỰ SẠCH (không cần dọn tay):** job đêm (`.github/workflows/nightly.yml`) chạy
 `sb wiki repair --apply` (0 LLM, idempotent — lần 2 luôn "0 việc") cho cả 2 vault rồi `sb wiki gate`. Repair lo:
 source_count · alias trong dòng `Aliases:` của thân → frontmatter (GỘP, qua bộ lọc + `_meta/_data/blocklist.txt`
 — alias đã gỡ vì chung chung ghi vào đây để KHÔNG quay lại) · khối `Type/Summary/Aliases` di sản (mọi hoa/thường,
@@ -159,7 +159,7 @@ PHÁT LẠI `sb radar merge` (union dedup theo dòng) thay vì sửa tay từng 
 
 **Obsidian Web Clipper:** template `docs/web-clipper/second-brain.json` (→ `00_Inbox/`, đủ schema, tên có ngày) —
 hướng dẫn `docs/web-clipper.md`. Clip bằng template GỐC (`Clippings/`, không status/confidence) vẫn hợp lệ:
-`vault_io.INBOX_DIRS`/`inbox_files` (sync, panel Nạp wiki, web `findRaw`/status) + `validate` chỉ đòi
+`vault_io.INBOX_DIRS`/`inbox_files` (sync, ingest) + `validate` chỉ đòi
 `created`+`source` cho clip.
 
 **Đã xong:** RAGAS native (chỉ wiki; naive-RAG đã gỡ) + trần relevancy · sửa `query_context` index-first (recall

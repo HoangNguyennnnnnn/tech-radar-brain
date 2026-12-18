@@ -1020,7 +1020,7 @@ class MCPServer:
         # A-MEM: tự nối 2 chiều tới trang giống nhất chưa nối → graph tự dày lên.
         res["auto_linked"] = wiki.evolve_neighbors(self.vault_path, title)
         # Luồng Antigravity: agent wiki_save thay wiki_ingest → đóng dấu raw Inbox (sources=)
-        # để web/MCP list_notes thấy 'đã nạp' (không chỉ khi gọi wiki.ingest litellm).
+        # để MCP list_notes thấy 'đã nạp' (không chỉ khi gọi wiki.ingest litellm).
         res["marked_sources"] = wiki.mark_sources_from_cites(self.vault_path, sources)
         if captured:                        # URL → vừa capture bản thô: trang phải viết TỪ nguồn
             res["captured_sources"] = captured

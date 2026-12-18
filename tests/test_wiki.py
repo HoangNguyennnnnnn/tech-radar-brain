@@ -505,20 +505,6 @@ def test_answer_chat_mode_injects_history_and_routes_fast(tmp_path: Path, monkey
     assert "ĐẦY ĐỦ" in cap["p"]                               # đúng mẫu chat đầy đủ
 
 
-def test_summarize_dialogue_folds_and_falls_back(monkeypatch):
-    # Nén hồi quy: gộp lượt mới vào tóm tắt; lượt rỗng giữ cũ; LLM lỗi → giữ tóm tắt cũ (0 mất).
-    import secondbrain.llm as llm
-    monkeypatch.setattr(llm, "complete", lambda p, **k: "- tóm tắt gộp")
-    assert wiki.summarize_dialogue("- cũ", "Bạn: X\nAI: Y") == "- tóm tắt gộp"
-    assert wiki.summarize_dialogue("- cũ", "   ") == "- cũ"      # rỗng → không gọi LLM
-
-    def boom(*a, **k):
-        raise RuntimeError("503")
-
-    monkeypatch.setattr(llm, "complete", boom)
-    assert wiki.summarize_dialogue("- giữ cũ", "Bạn: Z") == "- giữ cũ"
-
-
 def test_answer_daily_injects_recent_activity(tmp_path: Path, monkeypatch):
     # Mẫu 'daily' bổ sung khối hoạt động gần đây (log.md + trang mới) vào ngữ cảnh.
     _page(tmp_path, "Dự án X", "Ghi chú dự án.")
@@ -1792,31 +1778,6 @@ def test_write_page_update_keeps_unmanaged_meta(tmp_path: Path):
     assert "bản 2" in vault_io.load_note(pf).body
 
 
-# ── Autolink: quét cả vault, gắn [[link]] cho mention chưa nối ───────────────────
-
-def test_autolink_automaton_matches_regex_loop_exactly():
-    # Automaton (1 lượt quét) phải cho ĐÚNG kết quả vòng re.search cũ — kể cả ca 'Graph' chỉ xuất
-    # hiện lần đầu BÊN TRONG 'Knowledge Graph' (cũ: không nối lần sau), ranh giới quanh ký hiệu.
-    from secondbrain.vault_io import Note
-    from secondbrain.wiki.maintenance import _autolink_body, _surface_automaton
-
-    smap = {"knowledge graph": "Knowledge Graph", "graph": "Graph Theory", "c++": "C++",
-            "rag": "RAG", "vector database": "Vector Database", "database": "Database"}
-    surfaces = sorted(smap, key=len, reverse=True)
-    bodies = [
-        "Knowledge Graph dùng graph; sau đó lại nói Graph.",
-        "Dùng C++ và c++17, không phải xc++ hay RAGs; RAG thì có.",
-        "A vector database (Vector Database) khác database thường. Database!",
-        "`rag` trong code, [[RAG]] sẵn có, còn rag ở đây.",
-        "Đoạn tiếng Việt có İstanbul và graph-theory.",
-    ]
-    auto = _surface_automaton(surfaces)
-    for b in bodies:
-        note = Note(path=Path("T.md"), meta={}, body=b)
-        assert _autolink_body(note, surfaces, smap, None, auto) == \
-            _autolink_body(note, surfaces, smap, None, None), b
-
-
 def test_save_refuses_empty_shell_page_from_source_but_allows_short_real_page(tmp_path: Path):
     # Di sản: 'Online WiCER' chỉ còn tiêu đề + mục lục link, 'Redis' rỗng — dù có nguồn thô.
     _paper_raw(tmp_path, "src", "Some Paper", "Nội dung nguồn.")
@@ -1902,100 +1863,6 @@ def test_leftmost_longest_matches_regex_finditer():
                  "kv cachex không khớp nhưng cache thì có; c++ và xc++ và c++17.",
                  "graphrag, ragtime, knowledge graphs, agentic ragx rag."]:
         assert _leftmost_longest(text, auto) == [m.group(0) for m in pat.finditer(text)], text
-
-
-def test_autolink_skips_ambiguous_single_word_alias(tmp_path: Path):
-    # Ca thật: alias 'Orca' của 'Orca (ADE)' nối nhầm 'Orca' (hệ thống serving) trong LLM Serving.
-    wiki.write_page(tmp_path, "Orca (ADE)", "Môi trường chạy agent song song.",
-                    aliases=["Orca", "Orca ADE", "ADE"])
-    wiki.write_page(tmp_path, "LLM Serving", "So với FasterTransformer và Orca, còn Orca ADE "
-                    "là chuyện khác; ADE cũng vậy.")
-    added = wiki.autolink(tmp_path).by_page.get("LLM Serving", [])
-    assert any("Orca ADE" in a for a in added)                  # alias nhiều từ vẫn nối
-    assert not any(a.startswith("Orca →") for a in added)
-
-
-def test_autolink_never_targets_navigation_pages(tmp_path: Path):
-    # Ca thật 2026-12-05: alias 'Thuật toán' của MOC 'Bản đồ — Thuật toán…' nối mọi lần nhắc chữ đó.
-    wiki.write_page(tmp_path, "Bản đồ — Thuật toán", "Mục lục.", page_type="moc",
-                    aliases=["Thuật toán", "Bản đồ thuật toán"])
-    wiki.write_page(tmp_path, "GraphRAG", "Đồ thị tri thức cho RAG.")
-    wiki.write_page(tmp_path, "Note", "Thuật toán này dùng GraphRAG.")
-    added = wiki.autolink(tmp_path).by_page.get("Note", [])
-    assert any("GraphRAG" in a for a in added)
-    assert not any("Bản đồ" in a for a in added)
-
-
-def test_autolink_wraps_first_mention_only(tmp_path: Path):
-    _page(tmp_path, "GraphRAG", "đồ thị")
-    _page(tmp_path, "Note", "GraphRAG rất tốt. GraphRAG cũng mạnh.")
-    rep = wiki.autolink(tmp_path, apply=True)
-    body = (tmp_path / "_Wiki" / "Note.md").read_text(encoding="utf-8")
-    assert body.count("[[GraphRAG]]") == 1          # chỉ lần nhắc ĐẦU
-    assert "GraphRAG cũng mạnh" in body             # lần 2 giữ nguyên
-    assert rep.links_added == 1 and rep.applied is True
-
-
-def test_autolink_dry_run_does_not_modify(tmp_path: Path):
-    _page(tmp_path, "GraphRAG", "x")
-    _page(tmp_path, "Note", "GraphRAG tốt")
-    before = (tmp_path / "_Wiki" / "Note.md").read_text(encoding="utf-8")
-    rep = wiki.autolink(tmp_path, apply=False)
-    after = (tmp_path / "_Wiki" / "Note.md").read_text(encoding="utf-8")
-    assert before == after                          # DRY-RUN: không ghi
-    assert rep.links_added == 1 and rep.applied is False
-
-
-def test_autolink_skips_code_and_existing_link(tmp_path: Path):
-    _page(tmp_path, "GraphRAG", "x")
-    _page(tmp_path, "Note", "Đã có [[GraphRAG]]. Còn `GraphRAG` trong code.")
-    rep = wiki.autolink(tmp_path, apply=True)
-    body = (tmp_path / "_Wiki" / "Note.md").read_text(encoding="utf-8")
-    assert body.count("[[GraphRAG]]") == 1          # không nhân đôi link sẵn
-    assert "`GraphRAG`" in body                     # trong code giữ nguyên
-    assert "Note" not in rep.by_page                # không gắn gì mới
-
-
-def test_autolink_uses_alias_with_label(tmp_path: Path):
-    _page(tmp_path, "Mem0", "bộ nhớ", aliases=["Memory Zero"])
-    _page(tmp_path, "Note", "Tôi thích Memory Zero lắm.")
-    wiki.autolink(tmp_path, apply=True)
-    body = (tmp_path / "_Wiki" / "Note.md").read_text(encoding="utf-8")
-    assert "[[Mem0|Memory Zero]]" in body           # alias → link có nhãn giữ chữ gốc
-
-
-def test_autolink_skips_heading_and_self(tmp_path: Path):
-    _page(tmp_path, "GraphRAG", "# GraphRAG\n\nGraphRAG là chính nó, không tự link.")
-    rep = wiki.autolink(tmp_path, apply=True)
-    body = (tmp_path / "_Wiki" / "GraphRAG.md").read_text(encoding="utf-8")
-    assert "[[GraphRAG]]" not in body               # không tự-link + không đụng heading
-    assert "GraphRAG" not in rep.by_page
-
-
-def test_autolink_semantic_gate_filters_homonym(tmp_path: Path, monkeypatch):
-    # 'Python' (ngôn ngữ) vs câu nói về con rắn → cổng ngữ nghĩa chỉ nối câu ĐÚNG chủ đề.
-    _page(tmp_path, "Python", "ngôn ngữ lập trình để code")
-    _page(tmp_path, "Note A", "Tôi học Python để code mỗi ngày.")     # liên quan
-    _page(tmp_path, "Note B", "Con Python siết chặt con mồi rồi nuốt.")  # con rắn
-
-    def fake_embed(texts, **kw):
-        out = []
-        for t in texts:
-            tl = t.lower()
-            prog = 1.0 if ("code" in tl or "lập trình" in tl or "học" in tl) else 0.0
-            snake = 1.0 if ("mồi" in tl or "siết" in tl or "nuốt" in tl) else 0.0
-            out.append([prog, snake] if (prog or snake) else [0.0, 0.0])
-        return out
-
-    monkeypatch.setattr(
-        wiki, "_page_vectors", lambda v, pages: fake_embed([wiki._emb_text(p) for p in pages])
-    )
-    monkeypatch.setattr("secondbrain.embeddings.embed", fake_embed)
-    wiki.autolink(tmp_path, apply=True, semantic=True, sem_threshold=0.5)
-    a = (tmp_path / "_Wiki" / "Note A.md").read_text(encoding="utf-8")
-    b = (tmp_path / "_Wiki" / "Note B.md").read_text(encoding="utf-8")
-    assert "[[Python]]" in a                         # ngữ cảnh lập trình → nối
-    assert "[[Python]]" not in b                     # ngữ cảnh con rắn → cổng chặn
 
 
 def test_find_duplicates_flags_near_dupe_keeps_canonical(tmp_path: Path, monkeypatch):

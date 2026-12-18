@@ -79,9 +79,9 @@ dense + hybrid, mà chỉ trả giá ~20% tốc-độ-ingest (không phải 3.5�
   (fastembed lấy nhầm `last_hidden_state`); tokenize bằng `tokenizers` (BOS sẵn trong tokenizer.json,
   **khớp `transformers` từng token** — không cần thêm dep). Không prompt (đối xứng).
 - `config.embedding_model` + `.env`/`.env.example` = `onnx-community/embeddinggemma-300m-ONNX`;
-  `scripts/fetch_embed_model.py` tải sẵn; cache ghim `.fastembed_cache/` (nightly cache cùng path).
+  model tự tải ở lần dùng đầu; cache ghim `.fastembed_cache/` (nightly cache cùng path).
 - **Re-embed tự động:** `embed_cached` băm gồm tên model → đổi mặc định là cache miss → trang tự
-  embed lại bằng Gemma ở lần search/ingest kế (đã kiểm chứng: `sb wiki search` trên vault trả đúng).
+  embed lại bằng Gemma ở lần search/ingest kế (đã kiểm chứng: search trên vault trả đúng).
 - Đổi ngược qua `SB_EMBEDDING_MODEL` (mpnet nhanh hơn ~20% / Qwen3 đa-hop EN).
 
 > Caveat: dùng int8 (fp32 nhỉnh hơn chút về chất nhưng chậm hơn); tiếng Việt chưa đo lại vòng này

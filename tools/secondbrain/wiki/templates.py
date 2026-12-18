@@ -342,37 +342,6 @@ def deprioritize_noise(pages: list[dict]) -> list[dict]:
     return sorted(pages, key=_is_noise)   # False (0) đứng trước, noise (1) dồn về cuối
 
 
-_DIALOGUE_SUMMARY_PROMPT = """Bạn giữ TRÍ NHỚ CÔ ĐỌNG của một hội thoại. Cập nhật bản tóm tắt: gộp \
-thông tin 'lượt mới' vào 'tóm tắt cũ', GIỮ mọi dữ kiện/ý định/chủ đề quan trọng để hiểu câu hỏi kế \
-tiếp. Viết TIẾNG VIỆT, ≤6 gạch đầu dòng, không lan man, không lặp.
-
-# Tóm tắt cũ
-{old}
-
-# Lượt hội thoại mới (gộp vào)
-{turns}
-
-# Tóm tắt cập nhật (≤6 gạch đầu dòng):"""
-
-
-def summarize_dialogue(old_summary: str, new_turns: str, *, task: str = "cheap") -> str:
-    """Nén hồi quy (recursive summarization, SOTA arXiv 2308.15022): gộp lượt CŨ tràn khỏi cửa sổ
-    verbatim vào 1 tóm tắt BỀN → hội thoại dài vẫn 'nhớ' mà token BOUNDED (khác cửa sổ trượt cứng
-    vốn QUÊN hẳn phần cũ). Rẻ: model nhanh, output ngắn. Lỗi → giữ tóm tắt cũ (0 mất)."""
-    new_turns = (new_turns or "").strip()
-    if not new_turns:
-        return (old_summary or "").strip()
-    from .. import llm
-
-    try:
-        return llm.complete(
-            _DIALOGUE_SUMMARY_PROMPT.format(old=(old_summary or "(chưa có)"), turns=new_turns),
-            task=task,
-        ).strip()
-    except Exception:  # noqa: BLE001 — LLM lỗi → giữ tóm tắt cũ, không chặn chat
-        return (old_summary or "").strip()
-
-
 _LANG_DISPLAY = {"en": ("English", "English"), "ja": ("日本語", "Japanese")}
 
 

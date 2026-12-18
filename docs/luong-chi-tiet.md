@@ -1,7 +1,7 @@
 # Luồng chi tiết — Từng pipeline một (đồng bộ với code)
 
 > Giải thích TỪNG luồng dữ liệu, kèm sơ đồ mermaid + tên hàm THẬT trong code để tra thẳng.
-> Cập nhật cùng code. Tổng quan ngắn: [huong-dan-don-gian.md](huong-dan-don-gian.md) · điểm yếu: [diem-yeu-va-gioi-han.md](diem-yeu-va-gioi-han.md).
+> Cập nhật cùng code. Tổng quan: [huong-dan-tong-quan.md](huong-dan-tong-quan.md) · điểm yếu: [diem-yeu-va-gioi-han.md](diem-yeu-va-gioi-han.md).
 
 Kiến trúc 3 lớp: **raw** (`00_Inbox/`, bất biến) → **wiki** (`_Wiki/`, LLM sở hữu) → **_meta** (index/log/persona/error_book). Mọi LLM qua `llm.complete(task=…)`; embedding qua `embeddings.embed`; đọc note qua `vault_io`.
 
@@ -11,14 +11,14 @@ Kiến trúc 3 lớp: **raw** (`00_Inbox/`, bất biến) → **wiki** (`_Wiki/`
 
 ```mermaid
 flowchart LR
-    U[Người dùng] -->|url/commit/rss/file| CAP[capture.py]
+    U[Người dùng] -->|url/file/text| CAP[capture.py]
     CAP -->|fetch + convert markdown| RAW[("00_Inbox/*.md<br/>raw, immutable")]
 ```
 
-- **Vào:** URL / git commit / RSS / file `.docx/.pdf/.pptx` (qua `office.py`).
-- **Hàm:** `capture.capture_url/commit/rss/meeting/file` → ghi note markdown + frontmatter `source:` vào `00_Inbox/`.
+- **Vào:** URL / file `.docx/.pdf/.pptx` (qua `office.py`) / văn bản dán (MCP `capture_text`).
+- **Hàm:** `capture.capture_from_url/file/text` → ghi note markdown + frontmatter `source:` vào `00_Inbox/`.
 - **Ra:** note raw BẤT BIẾN. LLM chỉ ĐỌC, không sửa (guardrail §6).
-- CLI: `sb capture url|commit|rss|meeting|file`.
+- CLI: `sb capture url|file|upgrade`.
 
 ---
 
@@ -62,7 +62,7 @@ flowchart LR
 - **Hàm:** `wiki.search(vault, q, k)` → hit có `.title`. Nền cho mọi truy hồi.
 - **Tín hiệu:** BM25 (khớp từ) + cosine (khớp nghĩa, đa ngữ) + **title-boost** (tìm đúng "trang tên nó") + **recency** (mới hơn nhỉnh, không lấn relevance).
 - **Lọc:** `_is_active` (bỏ `archive/`, status archived/superseded) + `is_sensitive_note`.
-- CLI: `sb wiki search "<từ khoá>"`.
+- Dùng bởi `sb wiki query`/`ask` và MCP `wiki_query`.
 
 ---
 

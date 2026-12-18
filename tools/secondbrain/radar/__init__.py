@@ -42,7 +42,6 @@ from .links import (
     _relink_inline_sources,
     _title_aliases,
     backfill_aliases,
-    prune_generic_links,
     relink_pages,
 )
 from .notes import (

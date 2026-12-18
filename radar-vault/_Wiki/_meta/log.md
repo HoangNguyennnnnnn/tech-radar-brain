@@ -7417,3 +7417,66 @@ orphan=0 broken=0 stale=0
 → nối Radar — Thuật toán chuỗi thời gian động và lý thuyết tự động chứng minh toán học (chi tiết), Radar — Lý thuyết nền tảng và Động lực học trong Mô hình Học sâu, Radar — Thuật toán chuỗi thời gian động và lý thuyết tự động chứng minh toán học
 
 ## [2026-12-17] repair | 10 trang · gỡ 0 file lạ · dựng lại danh mục khái niệm
+## [2026-12-15] query | warm up cache
+
+## [2026-12-15] query | warm up cache
+
+## [2026-12-16] query | warm up cache
+
+## [2026-12-16] query | warm up cache
+
+## [2026-12-16] query | warm up cache
+
+## [2026-12-16] query | warm up cache
+
+## [2026-12-16] query | warm up cache
+
+## [2026-12-16] query | warm up cache
+
+## [2026-12-17] query | warm up cache
+
+## [2026-12-17] query | warm up cache
+
+## [2026-12-18] query | warm up cache
+
+## [2026-12-18] query | warm up cache
+
+## [2026-12-18] save | Ontology (bản đồ khái niệm cho máy) và các biến thể
+→ [[Ontology (bản đồ khái niệm cho máy) và các biến thể]] (created)
+
+## [2026-12-18] save | AgentOnto (agent phân tích dữ liệu doanh nghiệp dẫn đường bằng ontology)
+→ [[AgentOnto (agent phân tích dữ liệu doanh nghiệp dẫn đường bằng ontology)]] (created)
+
+## [2026-12-18] save | OntologyBench (benchmark dựng, dùng và sửa ontology cho dữ liệu doanh nghiệp)
+→ [[OntologyBench (benchmark dựng, dùng và sửa ontology cho dữ liệu doanh nghiệp)]] (created)
+
+## [2026-12-18] save | UniDataAgent (agent câu hỏi ra báo cáo dựa trên ontology, China Unicom)
+→ [[UniDataAgent (agent câu hỏi ra báo cáo dựa trên ontology, China Unicom)]] (created)
+
+## [2026-12-18] save | ISTO và SEELE (agent vận hành thiết bị công nghiệp dẫn đường bằng ontology)
+→ [[ISTO và SEELE (agent vận hành thiết bị công nghiệp dẫn đường bằng ontology)]] (created)
+
+## [2026-12-18] evolve | ISTO và SEELE (agent vận hành thiết bị công nghiệp dẫn đường bằng ontology)
+→ nối OntologyBench (benchmark dựng, dùng và sửa ontology cho dữ liệu doanh nghiệp), UniDataAgent (agent câu hỏi ra báo cáo dựa trên ontology, China Unicom)
+
+## [2026-12-18] save | OntoSkills (biên dịch skill của agent thành ontology OWL 2)
+→ [[OntoSkills (biên dịch skill của agent thành ontology OWL 2)]] (created)
+
+## [2026-12-18] evolve | OntoSkills (biên dịch skill của agent thành ontology OWL 2)
+→ nối OntologyBench (benchmark dựng, dùng và sửa ontology cho dữ liệu doanh nghiệp)
+
+## [2026-12-18] save | OntoSkills (biên dịch skill của agent thành ontology OWL 2)
+→ REPLACE [[OntoSkills (biên dịch skill của agent thành ontology OWL 2)]]
+
+## [2026-12-18] evolve | OntoSkills (biên dịch skill của agent thành ontology OWL 2)
+→ nối UniDataAgent (agent câu hỏi ra báo cáo dựa trên ontology, China Unicom)
+
+## [2026-12-18] save | AgentOnto (agent phân tích dữ liệu doanh nghiệp dẫn đường bằng ontology)
+→ REPLACE [[AgentOnto (agent phân tích dữ liệu doanh nghiệp dẫn đường bằng ontology)]]
+
+## [2026-12-18] save | Ontology (bản đồ khái niệm cho máy) và các biến thể
+→ REPLACE [[Ontology (bản đồ khái niệm cho máy) và các biến thể]]
+
+## [2026-12-18] query | warm up cache
+
+## [2026-12-18] query | warm up cache

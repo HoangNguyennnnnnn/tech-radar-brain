@@ -28,7 +28,7 @@ updated: '2026-12-17'
 ## Điểm chính
 
 - Apple phát hành bản cập nhật phần mềm 27.3 hỗ trợ [[Radar — Giới hạn dịch vụ Siri trên Apple iOS 27.3|Siri]] sắp xếp email, tạo album ảnh và quản lý lịch làm việc.
-- Siri hỗ trợ thêm các ngôn ngữ mới bao gồm tiếng Việt, Na Uy, Thổ Nhĩ Kỳ và Trung Quốc (Phồn thể).
+- [[Radar — Giới hạn dịch vụ Siri trên Apple iOS 27.3|Siri]] hỗ trợ thêm các ngôn ngữ mới bao gồm tiếng Việt, Na Uy, Thổ Nhĩ Kỳ và Trung Quốc (Phồn thể).
 - Hoãn vô thời hạn hai tính năng tóm tắt hội thoại (Siri Recap) và xem lại bản ghi âm 15 giây trước (Live Rewind) trên Apple Watch.
 
 ## Chi tiết

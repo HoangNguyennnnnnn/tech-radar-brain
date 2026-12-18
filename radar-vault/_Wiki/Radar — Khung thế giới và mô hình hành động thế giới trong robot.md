@@ -5,8 +5,13 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-aliases: ["StateWAM", "RoT-WAM", "RoboKata", "WorldTruth", "SMWM"]
-updated: '2026-12-09'
+aliases:
+- StateWAM
+- RoT-WAM
+- RoboKata
+- WorldTruth
+- SMWM
+updated: '2026-12-18'
 status: draft
 source_count: 6
 ---
@@ -36,6 +41,7 @@ source_count: 6
 - [[2026-12-09_radar_Sensorimotor_World_Models_Perc|Sensorimotor World Models: Perception for Action via Inverse Dynamics]] · [link](https://arxiv.org/abs/2606.20104) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Sai lệch Khi Sử dụng Mô hình Thế giới Làm Đánh giá Viên Cho Robot]]
 - [[Radar — World model — video dài hạn, 3D thời gian thực, lập kế hoạch, xã hội ảo]]
 - [[Radar — Robot học — world model phản thực tế, tự cải thiện VLA, đồng thiết kế robot]]
 - [[Radar — Robot, AI Thể hóa & Bộ nhớ Mô hình Thế giới]]

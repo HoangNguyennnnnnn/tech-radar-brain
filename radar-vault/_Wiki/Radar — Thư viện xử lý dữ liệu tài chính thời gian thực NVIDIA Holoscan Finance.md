@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Holoscan Finance", "GPU Acceleration", "Market Data", "Risk Analytics", "FIX SBE"]
-updated: 2026-12-17
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Holoscan Finance
+- GPU Acceleration
+- Market Data
+- Risk Analytics
+- FIX SBE
+updated: '2026-12-18'
 status: draft
 source_count: 1
 ---
@@ -23,3 +32,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-17_radar_Streaming_Market_Data_at_Scale|Streaming Market Data at Scale with NVIDIA Holoscan Finance]] · [link](https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/) · 📅 2026-12-15T20:27:03Z
+
+## Liên quan
+- [[Radar — Tối ưu hóa suy luận mô hình Diffusion trên GPU RTX]]

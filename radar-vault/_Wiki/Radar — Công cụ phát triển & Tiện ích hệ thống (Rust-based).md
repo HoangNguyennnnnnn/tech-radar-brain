@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Rust
 - Tauri
@@ -13,6 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-26'
 ---
 
@@ -22,7 +22,7 @@ updated: '2026-10-26'
 
 ## Điểm chính
 
-- Ngôn ngữ Rust đang thống trị trong việc xây dựng các công cụ hệ thống hiệu năng cao, thay thế cho các giải pháp cũ (Electron, C++).
+- Ngôn ngữ Rust đang thống trị trong việc xây dựng các công cụ hệ thống hiệu năng cao, thay thế cho các giải pháp cũ ([[Radar — Tối ưu hóa kiến trúc ứng dụng OpenCode với ngôn ngữ Rust|Electron]], C++).
 - Các ứng dụng desktop hiện đại ưu tiên kiến trúc "[[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|Local-first]]" (dữ liệu nằm trên máy người dùng) và bảo mật.
 - Sự xuất hiện của các giải pháp thay thế mã nguồn mở cho các dịch vụ trả phí (Cap thay Loom, [[Radar — Công cụ Phát triển Phần mềm, Lưu trữ & Giám sát Hệ thống|RustFS]] thay MinIO, Invidious thay YouTube).
 

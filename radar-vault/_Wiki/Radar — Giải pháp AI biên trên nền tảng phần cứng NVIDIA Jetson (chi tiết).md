@@ -16,7 +16,7 @@ updated: 2026-12-17
 
 ## Tổng hợp đầy đủ
 
-[[NVIDIA]] công bố tính linh hoạt của dòng bo mạch [[Radar — Giải pháp AI biên trên nền tảng phần cứng NVIDIA Jetson|Jetson]] trong việc kết hợp nhiều họ mô hình (LLM, VLM, World Models, Decision Models). Các ứng dụng thực tế bao gồm robot Reachy Mini có khả năng cử chỉ/trò chuyện (dùng Nemotron 3.5 Bolt) và hệ thống giám sát [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]] 2 giai đoạn kết hợp Liquid AI d1-2B với Cosmos 3 Nano Reasoner.
+[[NVIDIA]] công bố tính linh hoạt của dòng bo mạch [[Radar — Giải pháp AI biên trên nền tảng phần cứng NVIDIA Jetson|Jetson]] trong việc kết hợp nhiều họ mô hình (LLM, VLM, World Models, Decision Models). Các ứng dụng thực tế bao gồm robot Reachy Mini có khả năng cử chỉ/trò chuyện (dùng Nemotron 3.5 Bolt) và hệ thống giám sát [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]] 2 giai đoạn kết hợp [[Radar — AMD thâu tóm nhà phát triển phần mềm mô phỏng Robotec.ai|Liquid AI]] d1-2B với [[Radar — Giải pháp AI biên trên nền tảng phần cứng NVIDIA Jetson|Cosmos 3]] Nano Reasoner.
 
 ---
 

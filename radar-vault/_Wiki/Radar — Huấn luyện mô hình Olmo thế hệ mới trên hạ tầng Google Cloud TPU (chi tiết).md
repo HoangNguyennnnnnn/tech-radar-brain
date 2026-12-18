@@ -19,7 +19,7 @@ updated: 2026-12-12
 **KẾT QUẢ TỔNG HỢP VÀ CẬP NHẬT TIN CÔNG NGHỆ:**
 
 * **Hợp tác & Hạ tầng:** Viện Trí tuệ Nhân tạo Allen ([[Radar — Huấn luyện mô hình Olmo thế hệ mới trên hạ tầng Google Cloud TPU|Ai2]]) hợp tác với Google Cloud sử dụng hạ tầng Cloud [[Radar — Huấn luyện mô hình Olmo thế hệ mới trên hạ tầng Google Cloud TPU|TPU]] làm phần cứng tiền huấn luyện cho thế hệ mô hình Olmo tiếp theo.
-* **Lịch sử thử nghiệm:** Vào tháng 9, Google Cloud đã chứng minh năng lực khi tái hiện thành công quy trình huấn luyện mô hình Olmo 3 7B bằng framework [[Radar — Huấn luyện mô hình Olmo thế hệ mới trên hạ tầng Google Cloud TPU|MaxText]] trên [[Radar — Huấn luyện mô hình Olmo thế hệ mới trên hạ tầng Google Cloud TPU|TPU]], cho ra kết quả đánh giá tương đồng với bản gốc chạy trên PyTorch.
+* **Lịch sử thử nghiệm:** Vào tháng 9, Google Cloud đã chứng minh năng lực khi tái hiện thành công quy trình huấn luyện mô hình Olmo 3 7B bằng framework [[Radar — Huấn luyện mô hình Olmo thế hệ mới trên hạ tầng Google Cloud TPU|MaxText]] trên [[Radar — Huấn luyện mô hình Olmo thế hệ mới trên hạ tầng Google Cloud TPU|TPU]], cho ra kết quả đánh giá tương đồng với bản gốc chạy trên [[Radar — Huấn luyện mô hình Olmo thế hệ mới trên hạ tầng Google Cloud TPU|PyTorch]].
 * **Thành tựu mới – Mô hình [[Radar — Huấn luyện mô hình Olmo thế hệ mới trên hạ tầng Google Cloud TPU|Olmo 72.6B]]:** 
   * Hai bên công bố tiền huấn luyện thành công mô hình nguồn mở thế hệ tiếp theo Olmo 72.6B với kiến trúc hỗn hợp chuyên gia (Mixture-of-Experts - MoE).
   * Mô hình sở hữu tổng cộng 72.6 tỷ tham số, nhưng chỉ kích hoạt 4.1 tỷ tham số cho mỗi token xử lý.

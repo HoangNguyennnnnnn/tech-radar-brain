@@ -1,18 +1,14 @@
 ---
-source_count: 11
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-detail
 type: note
-updated: 2026-12-04
+tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
+updated: 2026-12-18
+status: draft
+source_count: 14
 ---
 
 # AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh]] · 11 nguồn · 🗓 2026-12-04
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh]] · 14 nguồn · 🗓 2026-12-18
 
 ## Tổng hợp đầy đủ
 
@@ -34,7 +30,17 @@ updated: 2026-12-04
 - Kết hợp CNN với lý thuyết đáp ứng câu hỏi (IRT) trong [[Radar — AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh|thi thích ứng]] trên máy để ước lượng năng lực chính xác hơn khi ít dữ liệu [[2026-12-03_radar_Convolutional_Neural_Network-D|nguồn]]
 - So sánh [[Radar — AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh|wiki do LLM biên soạn]] với RAG cho trợ giảng AI của môn học máy DS3001, khi tài liệu môn học thay đổi trong học kỳ [[2026-12-03_radar_LLM-Compiled_Wiki_versus_RAG_f|nguồn]]
 
-## Nguồn (11)
+**🔄 Bổ sung mới:**
+Ứng dụng LLM trong giáo dục dịch chuyển từ giải bài tập sang phân tích sâu trạng thái tri thức người học:
+
+- Khung Tóm tắt trạng thái tri thức (LIT): dùng sinh cấu trúc lặp lại tổng hợp lịch sử làm bài (lập trình/toán) thành nhận xét ngắn gọn; thử nghiệm trên 2.240 học sinh và triển khai thực tế cho 5.449 học sinh cùng 451 giáo viên, giữ được hầu hết tín hiệu dự đoán kết quả tương lai so với dữ liệu thô.
+- Khung tạo micro-assessment: dùng Llama-3.1-70B-Instruct chia nhỏ câu hỏi kiểm tra phức tạp thành các câu hỏi con; tự động đánh giá theo 5 chiều (giữ nguyên ý định, độ bao phủ khái niệm, tính nguyên tử, độ dư thừa, trôi lệch ngữ nghĩa), đạt điểm chuyên gia 4.2/5.
+- Nghiên cứu suy giảm năng lực toán (GradeDescent): các tác vụ tương tác với học sinh (truy vết tri thức, chấm điểm) đòi hỏi tập kỹ năng khác giải bài tập toán; mô hình toán yếu hơn cần gấp 2,5 lần dữ liệu fine-tuning để đuổi kịp mô hình mạnh, nhưng khoảng cách bị xóa bỏ hoàn toàn khi có đủ dữ liệu.
+
+## Nguồn (14)
+- [[2026-12-18_radar_Learner_Insight_Tracing_Natura|Learner Insight Tracing: Natural Language Knowledge States that Predict Future Work]] · [link](https://arxiv.org/abs/2612.27012) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+- [[2026-12-18_radar_From_Macro_to_Micro_Intent-Awa|From Macro to Micro: Intent-Aware Micro-Assessment Generation]] · [link](https://arxiv.org/abs/2612.26970) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+- [[2026-12-18_radar_Does_Performance_on_Educationa|Does Performance on Educational Tasks Depend on LLMs' Math Ability?]] · [link](https://arxiv.org/abs/2612.25177) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 - [[2026-12-03_radar_Beyond_the_Implant_AI_and_the_|Beyond the Implant: AI and the Burden of Reaching the Scientific Frontier]] · [link](https://arxiv.org/abs/2612.02860) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-03_radar_Convolutional_Neural_Network-D|Convolutional Neural Network-Driven Item Response Theory: Mechanisms for Accuracy Improvement in Computerized Adaptive Testing]] · [link](https://arxiv.org/abs/2612.02461) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-03_radar_LLM-Compiled_Wiki_versus_RAG_f|LLM-Compiled Wiki versus RAG for Classroom Question Answering]] · [link](https://arxiv.org/abs/2612.02851) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

@@ -16,7 +16,7 @@ aliases:
 - VLA
 - Robot Manipulation
 - Reinforcement Learning
-updated: '2026-12-17'
+updated: '2026-12-18'
 status: draft
 source_count: 20
 ---
@@ -59,6 +59,7 @@ source_count: 20
 - [[2026-12-04_radar_CALICO_Why_Planning_Agents_Bec|CALICO: Why Planning Agents Become Overconfident When Composing Heterogeneous World Models]] · [link](https://arxiv.org/abs/2612.03945) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình nền tảng vật lý và giao thức hợp nhất cho robot]]
 - [[Radar — Mô hình Vision-Language-Action và chiến lược thao tác robot]]
 - [[Radar — AI vật lý, Robot học và Mô hình Thế giới (World-Action Models)]]
 - [[Radar — Khung thế giới và mô hình hành động thế giới trong robot (chi tiết)]]

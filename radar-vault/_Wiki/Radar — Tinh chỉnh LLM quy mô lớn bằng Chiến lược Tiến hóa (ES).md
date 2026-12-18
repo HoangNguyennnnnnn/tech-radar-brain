@@ -10,7 +10,7 @@ aliases:
 - LLM Fine-Tuning
 - Reinforcement Learning
 - High-Dimensional Search
-updated: '2026-12-12'
+updated: '2026-12-18'
 status: draft
 source_count: 1
 ---
@@ -34,6 +34,7 @@ source_count: 1
 - [[2026-12-12_radar_Evolution_strategies_at_scale_|Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning]] · [link](https://arxiv.org/abs/2509.24372) · 📅 Fri, 11 Dec 2026 17:12:56 +0000
 
 ## Liên quan
+- [[Radar — Quy trình Huấn luyện và Chưng cất Hậu Huấn luyện cho LLM]]
 - [[Radar — Tối ưu hóa LLM gia sư dựa trên mô hình phản hồi học sinh thực tế]]
 - [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic]]
 - [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic (chi tiết)]]

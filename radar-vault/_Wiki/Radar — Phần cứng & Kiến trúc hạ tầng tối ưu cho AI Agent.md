@@ -12,7 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-12-15'
+updated: '2026-12-18'
 ---
 
 # Phần cứng & Kiến trúc hạ tầng tối ưu cho AI Agent
@@ -35,6 +35,7 @@ updated: '2026-12-15'
 - [[2026-07-21_radar_Inside_NVIDIA_Rubin_GPU_Archit|Inside NVIDIA Rubin GPU Architecture: Powering the Era of Agentic AI]] · [link](https://developer.nvidia.com/blog/inside-nvidia-rubin-gpu-architecture-powering-the-era-of-agentic-ai/feed/) · 📅 2026-07-21T19:15:30Z
 
 ## Liên quan
+- [[Radar — Mô hình sở hữu và kiểm soát máy chủ AI tại nước ngoài của Nvidia]]
 - [[Radar — Hạ tầng AI quy mô lớn — hiệu năng, chi phí, nhiệt và sự cố phần cứng]]
 - [[Radar — Phần cứng và hạ tầng điện toán cho Physical AI]]
 - [[Radar — Hệ sinh thái Phần cứng & Tính toán hiệu năng cao của NVIDIA]]

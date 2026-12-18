@@ -80,5 +80,5 @@ Câu hỏi của paper: **với ngân sách duyệt có hạn, nên đưa chuyê
 Khi AI [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|gán nhãn]] dữ liệu khoa học, công sức chuyên gia nên được phân bổ theo **kết luận cuối cùng cần trả lời**, không theo độ chính xác của bộ phân loại. Đây là một ví dụ cụ thể của hướng [[Suy luận khoa học có ML trợ giúp (ML-assisted inference)]].
 
 ## Liên quan
-- [[Mô hình chiếm cứ loài (Occupancy modeling)]] · Target EIG (Expected Information Gain hướng mục tiêu) · [[Suy luận khoa học có ML trợ giúp (ML-assisted inference)]]
+- [[Mô hình chiếm cứ loài (Occupancy modeling)]] · [[Target EIG (Expected Information Gain hướng mục tiêu)]] · [[Suy luận khoa học có ML trợ giúp (ML-assisted inference)]]
 - Cùng nhóm Sara Beery (MIT) tại NeurIPS 2026: [[MoveBench (benchmark dự báo di chuyển động vật hoang dã)|MOVEBENCH]] (Best Paper track Evaluations & Datasets).

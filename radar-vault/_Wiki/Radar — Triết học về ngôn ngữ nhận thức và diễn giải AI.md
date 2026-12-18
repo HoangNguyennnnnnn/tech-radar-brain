@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - nhân hoá AI
 - triết học ngôn ngữ
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-18'
 ---
 
 # Triết học về ngôn ngữ nhận thức và diễn giải AI
@@ -40,3 +40,6 @@ updated: 2026-12-04
 - [[2026-11-28_radar_Familiar_Words_Unfamiliar_Mind|Familiar Words, Unfamiliar Minds: Conventionalization without Calibration in the Vocabulary of Mind]] · [link](https://arxiv.org/abs/2611.34179) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-28_radar_Disciplined_Anthropomorphism_H|Disciplined Anthropomorphism: How to Extend Cognitive Language to Artificial Intelligence]] · [link](https://arxiv.org/abs/2611.34090) · 📅 Fri, 27 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Mechanistic_Interpretability_N|Mechanistic Interpretability Needs Philosophy]] · [link](https://arxiv.org/abs/2506.18852) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Cơ chế Nội tại và Tính Giải thích được của AI Tạo sinh]]

@@ -12,7 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-12-15'
+updated: '2026-12-18'
 ---
 
 # Hệ sinh thái Phần cứng & Tính toán hiệu năng cao của NVIDIA
@@ -39,6 +39,7 @@ updated: '2026-12-15'
 - [[2026-07-24_radar_A_Practical_Guide_to_GPU-Initi|A Practical Guide to GPU-Initiated Communication for Molecular Dynamics at Scale]] · [link](https://developer.nvidia.com/blog/a-practical-guide-to-gpu-initiated-communication-for-molecular-dynamics-at-scale/) · 📅 2026-07-23T18:54:20Z
 
 ## Liên quan
+- [[Radar — Mô hình sở hữu và kiểm soát máy chủ AI tại nước ngoài của Nvidia]]
 - [[Radar — Hạ tầng AI quy mô lớn — hiệu năng, chi phí, nhiệt và sự cố phần cứng]]
 - [[Radar — Phần cứng và hạ tầng điện toán cho Physical AI]]
 - [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI]]

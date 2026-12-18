@@ -24,7 +24,7 @@ updated: '2026-12-12'
 
 - Các framework mới như vLLM-Omni hỗ trợ phục vụ mô hình đa phương thức (text, audio, video) hiệu quả.
 - LobsterAI và các công cụ như Weave Router giúp tối ưu hóa chi phí và hiệu suất cho các Agent chạy cục bộ hoặc trên đám mây.
-- GPUI (Rust) đang trở thành nền tảng UI phổ biến cho các ứng dụng AI hiệu năng cao, thay thế Electron.
+- GPUI (Rust) đang trở thành nền tảng UI phổ biến cho các ứng dụng AI hiệu năng cao, thay thế [[Radar — Tối ưu hóa kiến trúc ứng dụng OpenCode với ngôn ngữ Rust|Electron]].
 - Các [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất|công cụ mã nguồn mở]] như Freqtrade và PathOfBuilding tiếp tục phát triển mạnh mẽ trong cộng đồng.
 
 ## Chi tiết

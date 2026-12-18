@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 7
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-12-12
+updated: '2026-12-18'
 ---
 
 # Điều khiển bàn tay robot khéo léo và tương tác vật thể — Chi tiết
@@ -35,3 +35,6 @@ Các nghiên cứu tập trung vào việc tối ưu hóa khả năng thao tác 
 - [[2026-12-10_radar_Dataset_as_Policy_Generalizing|Dataset as Policy: Generalizing Dexterity through Agentic Composition]] · [link](https://arxiv.org/abs/2612.14378) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 - [[2026-12-10_radar_Contact-Centric_Intelligence_f|Contact-Centric Intelligence for Physical AI: Action-Dependent Perception, Embodied Learning, and Predictive Robotic Manipulation]] · [link](https://arxiv.org/abs/2612.13773) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 - [[2026-12-10_radar_Unified_Grasp_Planning_Feasibi|Unified Grasp Planning: Feasibility-Aware Refinement for Dexterous Grasping]] · [link](https://arxiv.org/abs/2612.14616) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Học kỹ năng thao tác khéo léo và tự thích ứng cho robot]]

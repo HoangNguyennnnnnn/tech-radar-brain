@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - hiệu quả năng lượng
 - lưu trữ carbon
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-18'
 ---
 
 # AI cho năng lượng, khí hậu và ô nhiễm — toà nhà, carbon, phát thải, thời tiết
@@ -41,3 +41,6 @@ updated: 2026-12-04
 - [[2026-11-27_radar_FlowersBench_A_FluidFlower-Ins|FlowersBench: A FluidFlower-Inspired Dataset for Benchmarking Carbon Storage Surrogates Across Geological Structures]] · [link](https://arxiv.org/abs/2611.33335) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Deep_Learning-Based_Mesoscopic|Deep Learning-Based Mesoscopic Emission Modeling]] · [link](https://arxiv.org/abs/2611.33179) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Auditing_Learned_Dynamics_in_W|Auditing Learned Dynamics in Weather Models]] · [link](https://arxiv.org/abs/2611.25119) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — AI Agent Mô phỏng Đánh đổi Trong Thiết kế Kiến trúc]]

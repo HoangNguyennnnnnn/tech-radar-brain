@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-17
+updated: '2026-12-18'
 ---
 
 # Khung chạy mô hình khuếch tán trên trình duyệt Diffusers.js — Chi tiết
@@ -24,3 +24,6 @@ Diffusers.js hỗ trợ 8 họ mô hình chính: tạo và xử lý ảnh với 
 
 ## Nguồn (1)
 - [[2026-12-17_radar_Introducing_Diffusersjs_local_|Introducing Diffusers.js: local image, video and music generation in your browser]] · [link](https://huggingface.co/blog/diffusersjs) · 📅 Tue, 15 Dec 2026 00:00:00 GMT
+
+## Liên quan
+- [[Radar — Tối ưu hóa suy luận mô hình Diffusion trên GPU RTX]]

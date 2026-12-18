@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Kỷ nguyên AI Agent
 - Ứng dụng di động tự trị
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-07-09'
+updated: '2026-12-18'
 ---
 
 # Kỷ nguyên AI Agent & Ứng dụng di động tự trị
@@ -56,6 +56,7 @@ updated: '2026-07-09'
 - [[2026-07-01_radar_Crypto_exchange_OKX_wants_AI_a|Crypto exchange OKX wants AI agents to hire and pay each other]] · [link](https://techcrunch.com/2026/06/30/crypto-exchange-okx-wants-ai-agents-to-hire-and-pay-each-other/) · 📅 Tue, 30 Jun 2026 09:00:00 +0000
 
 ## Liên quan
+- [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]
 - [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp (chi tiết)]]
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents) (chi tiết)]]
 - [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)]]

@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 2
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-09
+updated: '2026-12-18'
 ---
 
 # Quản lý Pháp lý và Giám sát AI Chatbot tại Anh và Châu Âu — Chi tiết
@@ -25,3 +25,6 @@ Tại Anh (bài 59), chính phủ đề xuất bổ sung mảng "dịch vụ AI"
 ## Nguồn (2)
 - [[2026-12-09_radar_The_Daily_Wednesday_9_December|The Daily · Wednesday 9 December 2026 — EU designates Amazon and Microsoft as cloud gatekeepers under DMA]] · [link](https://ai.info/daily/2026-12-09) · 📅 Wed, 09 Dec 2026 05:00:44 GMT
 - [[2026-12-09_radar_UK_proposes_bringing_standalon|UK proposes bringing standalone AI chatbots under online safety law]] · [link](https://www.aiaffairs.com/government/uk-standalone-ai-chatbots-online-safety-act-consultation/) · 📅 Tue, 08 Dec 2026 13:40:56 +0000
+
+## Liên quan
+- [[Radar — Rủi ro tạm khóa tài khoản đám mây bất ngờ khi sử dụng AI API]]

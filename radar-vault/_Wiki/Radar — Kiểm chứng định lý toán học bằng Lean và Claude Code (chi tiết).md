@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-17
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-18'
 status: draft
 source_count: 2
 ---
@@ -21,3 +25,6 @@ Nghiên cứu thể hiện bước tiến lớn của AI trong việc hỗ trợ
 ## Nguồn (2)
 - [[2026-12-17_radar_Further_theorems_beyond_the_41|Further theorems beyond the 41 dropped by Alpöge–Anon–Claude]] · [link](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html) · 📅 Wed, 16 Dec 2026 19:15:05 +0000
 - [[2026-12-17_radar_AlpögeAnonClaude_Lean_proofs_v|Alpöge–Anon–Claude Lean proofs verify 62 further theorems, checks pass]] · [link](https://digestai.news/story/alpogeanonclaude-lean-proofs-verify-62-further-theorems-checks-pass?utm_source=rss) · 📅 Wed, 16 Dec 2026 19:15:05 GMT
+
+## Liên quan
+- [[Radar — Kiểm chứng chính xác mã máy giao thức Signal bằng AI]]

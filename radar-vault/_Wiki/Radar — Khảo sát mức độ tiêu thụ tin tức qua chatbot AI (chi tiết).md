@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-10
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-18'
 status: draft
 source_count: 1
 ---
@@ -18,3 +22,6 @@ Khảo sát thực hiện trên 5.166 người trưởng thành tại Mỹ vào 
 
 ## Nguồn (1)
 - [[2026-12-10_radar_15_of_Americans_get_news_from_|15% of Americans get news from AI chatbots, up from 9% in 2025]] · [link](https://digestai.news/story/15-of-americans-get-news-from-ai-chatbots-up-from-9-in-2025?utm_source=rss) · 📅 Tue, 08 Dec 2026 11:06:05 GMT
+
+## Liên quan
+- [[Radar — Xu hướng ưu tiên trích dẫn tài liệu trợ giúp sản phẩm của ChatGPT]]

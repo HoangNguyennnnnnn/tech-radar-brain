@@ -12,7 +12,7 @@ aliases:
 - CORE-Bench
 - MDIP
 - ExAb-OPT
-updated: '2026-12-04'
+updated: '2026-12-18'
 status: draft
 source_count: 6
 ---
@@ -42,5 +42,6 @@ source_count: 6
 - [[2026-12-04_radar_Continual_Concept_Erasure_and_|Continual Concept Erasure and Restoration of Diffusion Models]] · [link](https://arxiv.org/abs/2612.05275) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Cơ chế Nội tại và Tính Giải thích được của AI Tạo sinh]]
 - [[An toàn AI]]
 - [[Radar — AI Agent Nghiên cứu Khoa học và Quản trị Tri thức]]

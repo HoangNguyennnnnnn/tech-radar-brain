@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Healthcare LLM", "ReCAT", "Uncertainty Calibration", "Emotion Classification", "Clinical Safety"]
-updated: 2026-12-09
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Healthcare LLM
+- ReCAT
+- Uncertainty Calibration
+- Emotion Classification
+- Clinical Safety
+updated: '2026-12-18'
 status: draft
 source_count: 4
 ---
@@ -28,3 +37,6 @@ source_count: 4
 - [[2026-12-09_radar_Trustworthy_LLMs_for_Healthcar|Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy]] · [link](https://arxiv.org/abs/2612.11759) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_ReCAT_Recalibrating_LLM_Confid|ReCAT: Recalibrating LLM Confidence on African-Language Tasks]] · [link](https://arxiv.org/abs/2612.12449) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_Overlap-Aware_Soft-InfoNCE_for|Overlap-Aware Soft-InfoNCE for Fine-Grained Emotion Classification]] · [link](https://arxiv.org/abs/2612.11754) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Sự Bất ổn Phân loại Theo Dạng Diễn đạt Trong Phân luồng Y tế Bằng LLM]]

@@ -25,7 +25,7 @@ updated: 2026-12-12
 - Giới thiệu git-signoff, giao thức đảo ngược quy trình review code giữa người và [[AI Agent]].
 - Agent sẽ "phỏng vấn" lập trình viên qua 4 trục: cơ chế/ý định, đánh đổi/trường hợp biên, điều kiện biên/độ lớn lỗi, và quyền sở hữu.
 - Tạo ra chứng nhận Git Signoff Attestation (GSA) dạng commit rỗng ghi lại lịch sử phỏng vấn và các rủi ro người dùng chấp nhận.
-- Đảm bảo con người duy trì sự hiểu biết và chịu trách nhiệm pháp lý/kỹ thuật đối với mã nguồn do AI tạo ra.
+- Đảm bảo con người duy trì sự hiểu biết và chịu [[Radar — Tranh cãi pháp lý về trách nhiệm cảnh báo vi phạm an ninh của OpenAI|trách nhiệm pháp lý]]/kỹ thuật đối với mã nguồn do AI tạo ra.
 
 ## Chi tiết
 

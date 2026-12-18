@@ -18,7 +18,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-12-09'
+updated: '2026-12-18'
 ---
 
 # Agent và LLM y khoa — hỏi đáp, kỹ năng, an toàn và kiểm toán
@@ -39,7 +39,7 @@ updated: '2026-12-09'
 - DoctorGym: benchmark lâm sàng chạy được (19.297 ca, 3 giao diện bệnh án điện tử) kiểm tra cả việc chọn xét nghiệm và ghi y lệnh [[2026-12-03_radar_DoctorGym_Beyond_Complete-Char|nguồn]].
 - Agent theo cả quy trình: đọc cấy máu và tư vấn kháng sinh theo 24 bước (AMSAgent) [[2026-12-03_radar_AMSAgent_An_End-to-End_Framewo|nguồn]]; phân tích hồ sơ sức khoẻ theo thời gian (CareHarness) [[2026-12-03_radar_CareHarness_A_Biopsychosocial_|nguồn]].
 - Huấn luyện mô hình y khoa: thưởng quy trình 'bi quan' để chặn lỗi suy luận sớm [[2026-12-03_radar_Pessimistic_Process_Supervisio|nguồn]]; chưng cất VLM y khoa giảm lệch văn phong (AdaOPD) [[2026-12-03_radar_AdaOPD_Mitigating_Language-Sty|nguồn]].
-- 19 cấu hình mô hình ước tính 150 số liệu từ NHANES, MIMIC-IV, All of Us; Claude Fable 5.2 có sai số thấp nhất [[2026-12-03_radar_Language_models_as_blind_estim|nguồn]].
+- 19 cấu hình mô hình ước tính 150 số liệu từ NHANES, [[Radar — Khung Hiệu chỉnh Độ Tin cậy C2Align Cho LLM Agent Trong Dự đoán Lâm sàng|MIMIC-IV]], All of Us; Claude Fable 5.2 có sai số thấp nhất [[2026-12-03_radar_Language_models_as_blind_estim|nguồn]].
 
 ## Chi tiết
 
@@ -68,4 +68,5 @@ updated: '2026-12-09'
 - [[2026-11-21_radar_A_System_1_Decision_Model_for_|A System 1 Decision Model for Medical Multiple-Choice Questions Built on Frozen Language Models]] · [link](https://arxiv.org/abs/2611.23832) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Sự Bất ổn Phân loại Theo Dạng Diễn đạt Trong Phân luồng Y tế Bằng LLM]]
 - [[Radar — Ứng dụng Mô hình Ngôn ngữ và Đánh giá AI trong Y tế]]

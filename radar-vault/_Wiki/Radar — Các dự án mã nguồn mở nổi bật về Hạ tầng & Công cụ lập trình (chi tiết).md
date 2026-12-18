@@ -1,5 +1,4 @@
 ---
-type: note
 source_count: 15
 status: archived
 tags:
@@ -7,6 +6,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-12-09'
 ---
 
@@ -22,7 +22,7 @@ updated: '2026-12-09'
   - **devenv.sh**: Sử dụng Nix để xây dựng môi trường phát triển nhanh, có thể tái lập và đóng gói dễ dàng, hỗ trợ hơn 50 ngôn ngữ lập trình và 40 dịch vụ đi kèm.
 - **Công cụ lập trình & Thư viện**:
   - **SolidJS**: Thư viện JavaScript xây dựng giao diện người dùng bằng cách biên dịch trực tiếp template thành các node DOM thật và cập nhật thông qua các phản ứng hạt mịn (fine-grained reactions) thay vì dùng Virtual DOM.
-  - **GPUIX**: Mang lại khả năng xây dựng ứng dụng desktop tăng tốc bằng GPU cực kỳ tiết kiệm bộ nhớ bằng cách kết hợp React/TypeScript với GPUI (khung giao diện của trình soạn thảo Zed), loại bỏ hoàn toàn Electron hay Web View.
+  - **GPUIX**: Mang lại khả năng xây dựng ứng dụng desktop tăng tốc bằng GPU cực kỳ tiết kiệm bộ nhớ bằng cách kết hợp React/TypeScript với GPUI (khung giao diện của trình soạn thảo Zed), loại bỏ hoàn toàn [[Radar — Tối ưu hóa kiến trúc ứng dụng OpenCode với ngôn ngữ Rust|Electron]] hay Web View.
   - **Rustlings**: Tập hợp các bài tập nhỏ giúp người mới bắt đầu làm quen với việc đọc và viết mã nguồn Rust.
 - **Ứng dụng Desktop & Hệ điều hành**:
   - **Seelen UI**: Bộ thay thế môi trường desktop toàn diện cho Windows 10/11 (không phải skin hay theme pack), tích hợp trình quản lý cửa sổ dạng xếp gạch (tiling window manager), thanh dock, launcher và khả năng tùy biến sâu bằng CSS/JSON.

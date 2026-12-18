@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 2
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-09
+updated: '2026-12-18'
 ---
 
 # Triển Khai Trợ Lý AI Chính Phủ và Hạ Tầng Trung Tâm Dữ Liệu Tại UAE — Chi tiết
@@ -25,3 +25,6 @@ Song song với các ứng dụng phần mềm, hạ tầng điện năng cho AI
 ## Nguồn (2)
 - [[2026-12-09_radar_UAE_opens_Mira_Lab_for_public_|UAE opens Mira Lab for public tests of 27 federal entities’ services]] · [link](https://www.aiaffairs.com/government/uae-mira-lab-public-tests-27-federal-entities/) · 📅 Tue, 08 Dec 2026 17:05:58 +0000
 - [[2026-12-09_radar_Vertiv_opens_second_UAE_factor|Vertiv opens second UAE factory to make data-centre power systems]] · [link](https://www.aiaffairs.com/corporate/vertiv-second-uae-factory-data-centre-power-production/) · 📅 Tue, 08 Dec 2026 16:10:57 +0000
+
+## Liên quan
+- [[Radar — Hạ tầng trung tâm dữ liệu AI Khazna tại UAE]]

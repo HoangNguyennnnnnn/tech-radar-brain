@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Databricks", "Instructed-Retriever-2", "Genie", "RAG", "GPT-6 Luna", "Claude Sonnet 5"]
-updated: 2026-12-12
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Databricks
+- Instructed-Retriever-2
+- Genie
+- RAG
+- GPT-6 Luna
+- Claude Sonnet 5
+updated: '2026-12-18'
 status: draft
 source_count: 1
 ---
@@ -24,3 +34,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-12_radar_Databricks_gives_Genie_one_mod|Databricks gives Genie one model to search documents, workspaces and apps]] · [link](https://www.aiaffairs.com/technology/databricks-instructed-retriever-2-enterprise-search/) · 📅 Fri, 11 Dec 2026 18:40:59 +0000
+
+## Liên quan
+- [[Radar — Nền tảng quản trị Unity Ontology và dòng vốn đầu tư của Databricks]]

@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["LLM Findings", "Shelf Life", "Model Evolution", "Benchmark Degradation", "Empirical Research"]
-updated: 2026-12-12
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- LLM Findings
+- Shelf Life
+- Model Evolution
+- Benchmark Degradation
+- Empirical Research
+updated: '2026-12-18'
 status: draft
 source_count: 1
 ---
@@ -25,3 +34,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-10_radar_The_Shelf_Life_of_LLM_Findings|The Shelf Life of LLM Findings]] · [link](https://arxiv.org/abs/2612.14811) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái]]

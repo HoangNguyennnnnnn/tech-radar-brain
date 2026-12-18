@@ -3,7 +3,7 @@ type: note
 tags:
 - type/radar
 - domain/tech
-- radar-kind/thông-tin
+- radar-kind/nghiên-cứu
 - radar-summary
 aliases:
 - OpenAI
@@ -16,28 +16,29 @@ aliases:
 - toán học
 - Sam Altman
 - Persistent Reasoning
-updated: '2026-12-15'
+updated: '2026-12-18'
 status: draft
-source_count: 12
+source_count: 14
 ---
 
 # Mô hình đa phương thức GPT-6.3 Astra từ OpenAI
 
-> 📄 Thông tin · 12 nguồn · 🗓 🔄 Cập nhật 2026-12-15
+> 🔬 Nghiên cứu · 14 nguồn · 🗓 🔄 Cập nhật 2026-12-18
 
 ## Điểm chính
 
-- OpenAI ra mắt GPT-6.3 Astra với khả năng xử lý trực tiếp âm thanh và video không qua bản ghi chữ hay ảnh tĩnh.
-- Tích hợp chế độ "suy luận bền bỉ" (persistent reasoning) cho phép mô hình hoạt động độc lập lên tới 24 giờ.
-- Tạo video 2D/3D và mô hình hóa thông qua việc tự động sinh mã nguồn kết hợp công cụ tạo ảnh.
-- Lãnh đạo Epic Games đánh giá đây là bước ngoặt cho việc sáng tạo nội dung 3D.
-- CEO Sam Altman khẳng định mô hình không phải là hệ thống tự cải tiến đệ quy (RSI) và lấy an toàn làm lợi thế cạnh tranh.
+- Công cụ OpenAI Codex (chạy trên nền GPT-6.3 Astra) tạo ra bản thảo chứng minh toán học bảo vệ thuật toán Bitcoin trong dưới 6 giờ.
+- Một phát hiện toán học cốt lõi trong bản thảo đã được máy tính xác minh tính đúng đắn.
+- Đặt ra các tiền đề nghiên cứu mới về khả năng ứng dụng AI để phân tích và đánh giá độ an toàn của ví tiền mã hóa.
+- Đánh dấu bước tiến của mô hình AI trong việc xử lý các bài toán mã hóa lý thuyết phức tạp.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI (chi tiết)|Mô hình đa phương thức GPT-6.3 Astra từ OpenAI — chi tiết]]
 
-## Nguồn (12)
+## Nguồn (14)
+- [[2026-12-18_radar_GPT-63_Astra_Found_a_New_Way_t|GPT-6.3 Astra Found a New Way to Attack the Math Behind Bitcoin]] · [link](https://www.theneuron.ai/news/gpt-63-astra-found-a-new-way-to-attack-the-math-behind-bitcoin/) · 📅 2026-12-17T15:41:23.507Z
+- [[2026-12-16_radar_Opinion_OpenAI_GPT-63_Astra_us|Opinion: OpenAI GPT-6.3 Astra uses C++ code and image tools to build 2D and 3D video]] · [link](https://digestai.news/story/opinion-openai-gpt-6-3-astra-uses-c-code-and-image-tools-to-build-2d-a?utm_source=rss) · 📅 Sun, 13 Dec 2026 22:16:51 GMT
 - [[2026-12-15_radar_GPT-63_Astra_is_a_beast_at_vid|GPT-6.3 Astra is a beast at video creation and 3D modeling]] · [link](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) · 📅 Tue, 15 Dec 2026 00:41:50 +0000
 - [[2026-12-15_radar_OpenAIs_GPT-63_Astra_Can_Think|OpenAI's GPT-6.3 Astra Can Think for 24 Hours, But Is It Worth the Cost?]] · [link](https://www.theneuron.ai/news/gpt-6-3-astra-persistent-reasoning/) · 📅 2026-12-14T10:07:40.448Z
 - [[2026-12-15_radar_Everything_That_Happened_in_AI|Everything That Happened in AI Today (Monday, December 14, 2026)]] · [link](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/) · 📅 2026-12-14T04:55:35.479Z
@@ -52,7 +53,8 @@ source_count: 12
 - [[2026-12-12_radar_GPT-63_Astra_is_1_point_behind|GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task]] · [link](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) · 📅 Fri, 11 Dec 2026 21:12:51 +0000
 
 ## Liên quan
-- [[Radar — OpenAI hoãn lịch ra mắt thiết bị phần cứng tiêu dùng sang năm 2027]]
-- [[Radar — OpenAI hoãn lịch ra mắt thiết bị phần cứng tiêu dùng sang năm 2027 (chi tiết)]]
-- [[Radar — Bản tin Tổng hợp An ninh Mạng, Doanh thu và Nghiên cứu AI]]
-- [[Radar — Ứng dụng và tài nguyên phát triển AI từ OpenAI]]
+- [[Radar — Giải pháp toán học cho Giả thuyết Beal bằng mô hình AI của OpenAI]]
+- [[Radar — Giải pháp toán học cho Giả thuyết Beal bằng mô hình AI của OpenAI (chi tiết)]]
+- [[Radar — Lỗ hổng bảo mật PIN từ khả năng phân tích thị giác của GPT-6.3 Astra (chi tiết)]]
+- [[Radar — Lỗ hổng bảo mật PIN từ khả năng phân tích thị giác của GPT-6.3 Astra]]
+- [[Radar — Nghiên cứu và Benchmark]]

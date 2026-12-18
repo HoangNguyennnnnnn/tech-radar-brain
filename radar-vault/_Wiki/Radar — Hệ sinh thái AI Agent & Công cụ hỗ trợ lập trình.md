@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Claude Code
 - Cursor
@@ -16,27 +10,34 @@ aliases:
 - Git AI
 - Codex
 - Agentic CRM
-updated: '2026-10-27'
+source_count: 43
 status: draft
-source_count: 42
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-12-18'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình
 
-> 📄 Thông tin · 42 nguồn · 🗓 🔄 Cập nhật 2026-10-23
+> 📈 Xu hướng · 43 nguồn · 🗓 🔄 Cập nhật 2026-12-18
 
 ## Điểm chính
 
-- Xu hướng chuyển dịch sang các "Agentic-first" CRM và công cụ quản lý dự án (như Itsaplan, Comp AI CRM) nơi AI đóng vai trò thành viên nhóm thay vì chỉ là chatbot.
-- Sự bùng nổ của các trình quản lý agent (Codync, Ghostex, Rakazo, Cindy) giúp kết nối nhiều mô hình và công cụ vào một giao diện duy nhất.
-- Các công cụ tối ưu hóa (Headroom, billion-context) tập trung giảm thiểu token và nén ngữ cảnh để tăng hiệu suất cho agent.
-- Các bộ kỹ năng chuyên biệt (Agent Skills) cho phép agent thực hiện các tác vụ cụ thể như nghiên cứu mạng xã hội (ScrapeCreators), phát triển Supabase, hay lập trình SwiftUI.
+- HubSpot chuyển đổi mô hình kinh doanh sang quy trình ưu tiên agent (agent-first workflows).
+- Khách hàng có thể tương tác với CRM thông qua các agent như Claude, ChatGPT hoặc Microsoft Copilot thay vì giao diện web.
+- Nhiều doanh nghiệp vừa và nhỏ có giá trị cao kết nối với HubSpot qua API/máy chủ ngoài mà không cần mở app web.
+- Thay đổi diễn ra trong bối cảnh các khách hàng đạt hiệu quả cao nhất của HubSpot dần rời bỏ cách dùng bảng điều khiển ([[Radar — Hệ thống Giám sát, Quan sát và Phân tích Dữ liệu|dashboard]]) truyền thống.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình (chi tiết)|Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình — chi tiết]]
 
-## Nguồn (42)
+## Nguồn (43)
+- [[2026-12-18_radar_HubSpot_shifts_to_agent-first_|HubSpot shifts to agent-first workflows]] · [link](https://digestai.news/story/hubspot-shifts-to-agent-first-workflows?utm_source=rss) · 📅 Wed, 16 Dec 2026 15:35:32 GMT
 - [[2026-10-22_radar_JamailarBeav|Jamailar/Beav]] · [link](https://github.com/Jamailar/Beav)
 - [[2026-10-21_radar_trycompaicrm|trycompai/crm]] · [link](https://github.com/trycompai/crm)
 - [[2026-10-21_radar_croffasiaitsaplan|croffasia/itsaplan]] · [link](https://github.com/croffasia/itsaplan)
@@ -81,8 +82,4 @@ source_count: 42
 - [[2026-09-03_radar_vitali87code-graph-rag|vitali87/code-graph-rag]] · [link](https://github.com/vitali87/code-graph-rag)
 
 ## Liên quan
-- [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối]]
-- [[Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent]]
-- [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]
-- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]
-- [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]
+- [[Radar — Hệ sinh thái công cụ và ứng dụng AI]]

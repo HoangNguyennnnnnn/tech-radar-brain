@@ -9,7 +9,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-12-12'
+updated: '2026-12-18'
 ---
 
 # Cập nhật sản phẩm AI tiêu dùng & Sáng tạo nội dung
@@ -37,6 +37,7 @@ updated: '2026-12-12'
 - [[2026-07-17_radar_Google_continues_its_renaming_|Google continues its renaming streak by turning NotebookLM to Gemini Notebook]] · [link](https://techcrunch.com/2026/07/16/google-continues-its-renaming-streak-by-turning-notebooklm-to-gemini-notebook/) · 📅 Thu, 16 Jul 2026 16:00:00 +0000
 
 ## Liên quan
+- [[Radar — Hệ sinh thái công cụ sáng tạo nội dung AI của Google]]
 - [[Radar — Mở rộng hệ sinh thái ứng dụng kết nối trên Google Gemini]]
 - [[Radar — Mô Hình Quảng Cáo Trực Tiếp Trong Tìm Kiếm và Chatbot AI]]
 - [[Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI)]]

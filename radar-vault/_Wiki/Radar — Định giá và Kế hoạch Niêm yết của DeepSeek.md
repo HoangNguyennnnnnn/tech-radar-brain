@@ -1,8 +1,16 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["DeepSeek", "STAR Market", "Shanghai Listing", "$250B Valuation"]
-updated: 2026-12-10
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- DeepSeek
+- STAR Market
+- Shanghai Listing
+- $250B Valuation
+updated: '2026-12-18'
 status: draft
 source_count: 1
 ---
@@ -23,3 +31,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-10_radar_DeepSeek_considers_a_Shanghai_|DeepSeek considers a Shanghai listing at a $250 billion valuation]] · [link](https://www.aiaffairs.com/markets/deepseek-shanghai-ipo-250-billion-valuation/) · 📅 Thu, 10 Dec 2026 10:25:57 +0000
+
+## Liên quan
+- [[Radar — Mô hình máy tính và năng lực tự chủ chip của DeepSeek]]

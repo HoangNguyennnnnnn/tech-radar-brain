@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["DTLPAC", "Decision-Theoretic Logic Programming", "DTLP", "Knowledge Compilation", "Arithmetic Circuit"]
-updated: 2026-12-12
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- DTLPAC
+- Decision-Theoretic Logic Programming
+- DTLP
+- Knowledge Compilation
+- Arithmetic Circuit
+updated: '2026-12-18'
 status: draft
 source_count: 1
 ---
@@ -25,3 +34,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-10_radar_DTLPAC_Arithmetic_Circuit_for_|DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming]] · [link](https://arxiv.org/abs/2612.13959) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Thuật toán phân loại quy tắc giải thích được và tối ưu hóa hoạch định đa mục]]

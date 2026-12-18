@@ -12,7 +12,7 @@ aliases:
 - Central Pattern Generators
 - Skateboard Humanoid
 - Weight-Space Editing
-updated: '2026-12-12'
+updated: '2026-12-18'
 status: draft
 source_count: 5
 ---
@@ -42,6 +42,8 @@ source_count: 5
 - [[2026-12-10_radar_Large_Language_Models_Can_Edit|Large Language Models Can Edit Robot Policies in Weight Space]] · [link](https://arxiv.org/abs/2612.14417) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tương tác người - robot và giám sát thực thi mã điều khiển]]
+- [[Radar — Điều khiển chuyển động và thao tác toàn thân cho robot dạng người]]
 - [[Radar — Tương tác người - robot và tạo chính sách hành động liên tục]]
 - [[Radar — Điều khiển Robot và Mô phỏng chuyển động]]
 - [[Radar — Điều khiển chuyển động và lập kế hoạch cho Robot hình người]]

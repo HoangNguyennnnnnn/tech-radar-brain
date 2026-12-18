@@ -16,7 +16,7 @@ aliases:
 - CVE-2026-143532
 - Netfilter
 - Firewall Bypass
-updated: '2026-12-17'
+updated: '2026-12-18'
 status: draft
 source_count: 10
 ---
@@ -57,6 +57,7 @@ source_count: 10
 - [[2026-11-23_radar_GLiNet_Security_Notice_2026-11|GL.iNet Security Notice 2026-11-20]] · [link](https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20) · 📅 Sun, 22 Nov 2026 23:06:37 +0000
 
 ## Liên quan
+- [[Radar — Lỗ hổng thực thi lệnh từ xa nghiêm trọng CVE-2026-128988 trong PHP]]
 - [[Radar — Sự cố rò rỉ dữ liệu sao lưu tại Redis]]
 - [[Radar — Sự cố Bảo mật và Lỗ hổng Phần mềm Nghiêm trọng]]
 - [[Radar — Chuỗi lỗ hổng thực thi mã từ xa nguy cơ tối đa (CVSS 10.0) trên TeamViewer]]

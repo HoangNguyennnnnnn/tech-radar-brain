@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 4
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-09
+updated: '2026-12-18'
 ---
 
 # Đánh giá Độ tin cậy và Sự Căn chỉnh của Mô hình LLM — Chi tiết
@@ -25,3 +25,6 @@ updated: 2026-12-09
 - [[2026-12-09_radar_Trustworthy_LLMs_for_Healthcar|Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy]] · [link](https://arxiv.org/abs/2612.11759) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_ReCAT_Recalibrating_LLM_Confid|ReCAT: Recalibrating LLM Confidence on African-Language Tasks]] · [link](https://arxiv.org/abs/2612.12449) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_Overlap-Aware_Soft-InfoNCE_for|Overlap-Aware Soft-InfoNCE for Fine-Grained Emotion Classification]] · [link](https://arxiv.org/abs/2612.11754) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Độ Tin cậy Hạn chế của LLM-as-a-Judge Trong Đánh giá Chiến lược Hội thoại]]

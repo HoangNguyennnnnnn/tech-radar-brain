@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["PIKA", "Glacier Mass Balance", "Koopman Autoencoder", "Physics-Informed AI", "Climate Forecasting"]
-updated: 2026-12-10
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- PIKA
+- Glacier Mass Balance
+- Koopman Autoencoder
+- Physics-Informed AI
+- Climate Forecasting
+updated: '2026-12-18'
 status: draft
 source_count: 1
 ---
@@ -23,3 +32,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-10_radar_PIKA_A_Physics-Informed_Koopma|PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting]] · [link](https://arxiv.org/abs/2612.13758) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Suy giảm Độ Chính xác Dự báo Đại dương của AI Khi Xảy ra Thời tiết Cực đoan]]

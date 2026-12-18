@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-12-12'
+updated: '2026-12-18'
 ---
 
 # Nén bộ nhớ KV-Cache tự động cho mô hình ngôn ngữ lớn — Chi tiết
@@ -24,4 +24,5 @@ Khi độ dài ngữ cảnh và số lượng yêu cầu tăng cao, dung lượn
 - [[2026-12-04_radar_AutoCache_Agentic_Search_for_L|AutoCache: Agentic Search for LLM Prefix Cache Compression]] · [link](https://arxiv.org/abs/2612.03651) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tăng tốc suy luận và quản lý KV Cache cho mô hình ngôn ngữ lớn]]
 - [[Radar — Cơ chế Async Attention tăng tốc giải mã LLM ngữ cảnh dài]]

@@ -1,5 +1,15 @@
 ---
-aliases: ["Gemini 4 Hydrogen", "Perplexity Computer", "NVIDIA Nemotron", "Alpamayo 2 Edge", "NeurIPS 2026", "Nemotron 3.5 Decision", "Google", "Gemini Decision 2", "Decision Models"]
+type: note
+aliases:
+- Gemini 4 Hydrogen
+- Perplexity Computer
+- NVIDIA Nemotron
+- Alpamayo 2 Edge
+- NeurIPS 2026
+- Nemotron 3.5 Decision
+- Google
+- Gemini Decision 2
+- Decision Models
 source_count: 6
 status: draft
 tags:
@@ -7,8 +17,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-17'
+updated: '2026-12-18'
 ---
 
 # Mô Hình AI Doanh Nghiệp và Nghiên Cứu Robot Học Từ Google Và NVIDIA
@@ -35,6 +44,8 @@ updated: '2026-12-17'
 - [[2026-12-09_radar_NVIDIA_showcases_open_models_a|NVIDIA showcases open models and physical AI tools at NeurIPS]] · [link](https://digestai.news/story/nvidia-showcases-open-models-and-physical-ai-tools-at-neurips?utm_source=rss) · 📅 Mon, 07 Dec 2026 22:09:17 GMT
 
 ## Liên quan
+- [[Radar — Các thương vụ thâu tóm và công cụ đánh giá AI Agent mới]]
+- [[Radar — Phát triển & Tối ưu hóa mô hình AI]]
 - [[Radar — Công bố 72 Bộ Dữ liệu Huấn luyện Mở Nemotron của Nvidia]]
 - [[Radar — Khung tối ưu chi phí trợ lý bán lẻ NVIDIA Nemotron (chi tiết)]]
 - [[Radar — Kiến trúc Mô hình Quyết định Không Sinh văn bản (chi tiết)]]

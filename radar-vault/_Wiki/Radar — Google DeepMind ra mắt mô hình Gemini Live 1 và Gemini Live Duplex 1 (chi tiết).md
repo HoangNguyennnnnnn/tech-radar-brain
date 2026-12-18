@@ -16,7 +16,7 @@ updated: 2026-12-17
 
 ## Tổng hợp đầy đủ
 
-[[Radar — Google DeepMind ra mắt mô hình Gemini Live 1 và Gemini Live Duplex 1|Gemini Live Duplex 1]] mang lại trải nghiệm giao tiếp tự nhiên như người thật: AI có thể vừa quan sát video qua camera vừa lắng nghe và nói chuyện, tự điều chỉnh khi người dùng xen ngang hoặc thay đổi chủ đề mà không bị gián đoạn câu thoại. Cả hai mô hình đều đã có mặt trên Google AI Studio và Live Interactions API, trong đó Gemini Live 1 được cập nhật trực tiếp trên ứng dụng Gemini di động.
+[[Radar — Google DeepMind ra mắt mô hình Gemini Live 1 và Gemini Live Duplex 1|Gemini Live Duplex 1]] mang lại trải nghiệm giao tiếp tự nhiên như người thật: AI có thể vừa quan sát video qua camera vừa lắng nghe và nói chuyện, tự điều chỉnh khi người dùng xen ngang hoặc thay đổi chủ đề mà không bị gián đoạn câu thoại. Cả hai mô hình đều đã có mặt trên Google AI Studio và Live Interactions API, trong đó [[Radar — Google DeepMind ra mắt mô hình Gemini Live 1 và Gemini Live Duplex 1|Gemini Live 1]] được cập nhật trực tiếp trên ứng dụng Gemini di động.
 
 ---
 

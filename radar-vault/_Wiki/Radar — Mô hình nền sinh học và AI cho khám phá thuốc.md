@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-12'
+updated: '2026-12-18'
 ---
 
 # Mô hình nền sinh học và AI cho khám phá thuốc
@@ -40,4 +40,5 @@ updated: '2026-12-12'
 - [[2026-12-02_radar_CellGemma_Predicting_cell_resp|CellGemma: Predicting cell responses to help accelerate cancer research]] · [link](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/) · 📅 Tue, 01 Dec 2026 17:06:27 +0000
 
 ## Liên quan
+- [[Radar — Mô hình tìm kiếm dữ liệu y tế bảo mật của Google DeepMind]]
 - [[Radar — Ứng dụng trí tuệ nhân tạo trong y sinh, hóa học và chẩn đoán công nghiệp]]

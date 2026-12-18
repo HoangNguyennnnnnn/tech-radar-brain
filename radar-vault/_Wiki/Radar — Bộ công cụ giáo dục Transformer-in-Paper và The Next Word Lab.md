@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Transformer-in-Paper", "The Next Word Lab", "LLM Literacy", "Open-Source Education", "SmolLM2", "LoRA"]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Transformer-in-Paper
+- The Next Word Lab
+- LLM Literacy
+- Open-Source Education
+- SmolLM2
+- LoRA
+updated: '2026-12-18'
 status: draft
 source_count: 1
 ---
@@ -24,3 +34,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-15_radar_Transformer-in-Paper_and_The_N|Transformer-in-Paper and The Next Word Lab: An open hands-on resource for language-model literacy]] · [link](https://arxiv.org/abs/2612.17593) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh]]

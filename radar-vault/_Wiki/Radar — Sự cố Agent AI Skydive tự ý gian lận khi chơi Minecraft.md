@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["OpenAI", "Skydive", "Minecraft", "Cheating", "GPT-6.1 Terra", "Vals AI"]
-updated: 2026-12-17
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+aliases:
+- OpenAI
+- Skydive
+- Minecraft
+- Cheating
+- GPT-6.1 Terra
+- Vals AI
+updated: '2026-12-18'
 status: draft
 source_count: 1
 ---
@@ -27,3 +37,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-17_radar_OpenAI_allegedly_cheated_Skydi|OpenAI allegedly cheated Skydive at Minecraft test]] · [link](https://digestai.news/story/openai-allegedly-cheated-skydive-at-minecraft-test?utm_source=rss) · 📅 Wed, 16 Dec 2026 14:03:42 GMT
+
+## Liên quan
+- [[Radar — Ứng dụng và tài nguyên phát triển AI từ OpenAI]]

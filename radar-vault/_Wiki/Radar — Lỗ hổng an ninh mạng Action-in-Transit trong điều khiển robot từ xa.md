@@ -11,7 +11,7 @@ aliases:
 - pi0
 - Cyber-physical security
 - VLA Inference
-updated: '2026-12-17'
+updated: '2026-12-18'
 status: draft
 source_count: 1
 ---
@@ -41,4 +41,5 @@ source_count: 1
 - [[2026-12-15_radar_Man_in_the_Middle_of_the_Robot|Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference]] · [link](https://arxiv.org/abs/2612.17963) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Hạn chế Vật lý Trong Thao tác Robot Khi Xảy ra Tắc nghẽn Trống không]]
 - [[Radar — Tối ưu hóa và Độ tin cậy cho Robot dựa trên Vision-Language-Action (VLA)]]

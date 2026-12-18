@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-18'
 status: draft
 source_count: 1
 ---
@@ -18,3 +22,6 @@ Trong bài toán tối ưu hóa hộp đen nhiều chiều, việc đánh giá �
 
 ## Nguồn (1)
 - [[2026-12-15_radar_Local_Beats_Global_Exploiting_|Local Beats Global: Exploiting Low-Fidelity Structure in High-Dimensional Multi-Fidelity Bayesian Optimisation]] · [link](https://arxiv.org/abs/2612.17688) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Thuật toán phân loại quy tắc giải thích được và tối ưu hóa hoạch định đa mục]]

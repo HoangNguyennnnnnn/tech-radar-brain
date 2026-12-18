@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Google
 - Android XR
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-15'
+updated: '2026-12-18'
 ---
 
 # Kính thông minh Android XR tích hợp trợ lý Gemini
@@ -37,5 +37,6 @@ updated: '2026-12-15'
 - [[2026-12-12_radar_Google_launches_android_xr_gla|Google launches android xr glasses with Gemini assistant]] · [link](https://digestai.news/story/google-launches-android-xr-glasses-with-gemini-assistant?utm_source=rss) · 📅 Thu, 10 Dec 2026 14:00:00 GMT
 
 ## Liên quan
+- [[Radar — Quỹ hỗ trợ xác minh giả thuyết khoa học của Google.org]]
 - [[Radar — Bộ mô hình nhận dạng giọng nói Gemini Transcribe 1 và Live 1]]
 - [[Radar — Kính Thông minh Tích hợp Google Gemini]]

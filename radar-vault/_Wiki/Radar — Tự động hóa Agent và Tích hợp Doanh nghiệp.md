@@ -3,7 +3,7 @@ type: note
 tags:
 - type/radar
 - domain/tech
-- radar-kind/xu-hướng
+- radar-kind/thông-tin
 - radar-summary
 aliases:
 - Claude Explore
@@ -16,28 +16,41 @@ aliases:
 - AWS Bedrock
 - Agentic Enterprise
 - OpenAI
-updated: '2026-12-17'
+updated: '2026-12-18'
 status: draft
-source_count: 15
+source_count: 29
 ---
 
 # Tự động hóa Agent và Tích hợp Doanh nghiệp
 
-> 📈 Xu hướng · 15 nguồn · 🗓 🔄 Cập nhật 2026-12-17
+> 📄 Thông tin · 29 nguồn · 🗓 🔄 Cập nhật 2026-12-18
 
 ## Điểm chính
 
-- OpenAI báo cáo các AI agent tạo ra 76% số lượng token đầu ra của khách hàng doanh nghiệp trong tháng 11/2026.
-- Anthropic ghi nhận 43.000 agent hoạt động đồng thời tính đến tháng 10/2026, cao gấp 8 lần tổng số nhân viên công ty.
-- 70% khối lượng công việc của agent tại Anthropic hiện tập trung vào các tác vụ kéo dài từ một tuần trở lên.
-- Khái niệm "Team scaling factor" cho thấy đội nhóm 100 agent đạt 95% mục tiêu nhanh gấp 10 lần đội 10 agent nhưng chỉ tiêu tốn thêm 1,14 lần lượng token.
-- Sử dụng agent vận hành phần mềm và website ở nhóm 10% doanh nghiệp dẫn đầu cao gấp 7 lần so với nhóm trung bình.
+- Anthropic ra mắt tính năng "quick write" (đọc chính tả trực tiếp vào ứng dụng) và mở rộng voice mode cho Claude.
+- Perplexity giới thiệu agent lập trình hỗ trợ đa môi trường; JPMorgan triển khai hơn 25 AI agent cho 11.000 cố vấn tài chính.
+- BlinkAgent giúp tăng tốc độ suy luận VLM trên di động lên 2,2 lần; Meta mở API cho Muse (AI agent cá nhân).
+- NVIDIA giới thiệu các công cụ như Auto-Ontology và OpenShell để quản lý ngữ cảnh kinh doanh và bảo mật cho agent.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp (chi tiết)|Tự động hóa Agent và Tích hợp Doanh nghiệp — chi tiết]]
 
-## Nguồn (15)
+## Nguồn (29)
+- [[2026-12-18_radar_Anthropic_adds_quick_write_dic|Anthropic adds quick write dictation across desktop apps]] · [link](https://www.aiaffairs.com/technology/anthropic-quick-write-desktop-dictation-voice/) · 📅 Thu, 17 Dec 2026 21:05:55 +0000
+- [[2026-12-18_radar_Anthropic_adds_quick_write_and|Anthropic adds quick write and live translation features to Claude desktop and mobile]] · [link](https://digestai.news/story/anthropic-adds-quick-write-and-live-translation-features-to-claude-des?utm_source=rss) · 📅 Thu, 17 Dec 2026 19:25:02 GMT
+- [[2026-12-18_radar_Perplexity_releases_coding_age|Perplexity releases coding agent for local, remote and cloud use]] · [link](https://digestai.news/story/perplexity-releases-coding-agent-for-local-remote-and-cloud-use?utm_source=rss) · 📅 Thu, 17 Dec 2026 21:20:00 GMT
+- [[2026-12-18_radar_BlinkAgent_Rethinking_On-Devic|BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents]] · [link](https://arxiv.org/abs/2612.26032) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+- [[2026-12-18_radar_Controlling_and_Tracing_Durabl|Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay]] · [link](https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/) · 📅 2026-12-17T21:44:29Z
+- [[2026-12-18_radar_Ground_Agents_in_Business_Cont|Ground Agents in Business Context with NVIDIA Auto-Ontology]] · [link](https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/) · 📅 2026-12-16T22:54:13Z
+- [[2026-12-18_radar_Ramp_raises_3B_at_78B_valuatio|Ramp raises $3B at $78B valuation to build AI tools]] · [link](https://digestai.news/story/ramp-raises-3b-at-78b-valuation-to-build-ai-tools?utm_source=rss) · 📅 Wed, 16 Dec 2026 17:09:05 GMT
+- [[2026-12-18_radar_Execs_New_Playbook_AI_Agents_f|Execs' New Playbook: AI Agents for Digital Labor]] · [link](https://digestai.news/story/execs-new-playbook-ai-agents-for-digital-labor?utm_source=rss) · 📅 Wed, 16 Dec 2026 15:18:46 GMT
+- [[2026-12-18_radar_JPMorgan_rolls_out_more_than_2|JPMorgan rolls out more than 25 AI agents to nearly 11,000 advisers]] · [link](https://www.aiaffairs.com/corporate/jpmorgan-wealth-advisers-25-ai-agents/) · 📅 Thu, 17 Dec 2026 17:55:55 +0000
+- [[2026-12-18_radar_Nexosai_Survey_Finds_One_in_Si|Nexos.ai Survey Finds One in Six Workers Use Own AI Agents]] · [link](https://digestai.news/story/nexos-ai-survey-finds-one-in-six-workers-use-own-ai-agents?utm_source=rss) · 📅 Wed, 16 Dec 2026 15:46:44 GMT
+- [[2026-12-18_radar_Meta_opens_the_voice_model_beh|Meta opens the voice model behind Muse to outside app developers]] · [link](https://www.aiaffairs.com/technology/meta-muse-voice-model-developers-api/) · 📅 Thu, 17 Dec 2026 20:45:55 +0000
+- [[2026-12-18_radar_Meta_expands_Muse_personal_AI_|Meta expands Muse personal AI agent to Israel]] · [link](https://digestai.news/story/meta-expands-muse-personal-ai-agent-to-israel?utm_source=rss) · 📅 Thu, 17 Dec 2026 08:41:06 GMT
+- [[2026-12-18_radar_Anthropic_and_Arm_extend_AI_ag|Anthropic and Arm extend AI agent standard to chips and robots]] · [link](https://digestai.news/story/anthropic-expands-model-hardware-standard-with-arm?utm_source=rss) · 📅 Wed, 16 Dec 2026 00:00:00 GMT
+- [[2026-12-18_radar_ExtraHops_Kanaiya_Vasani_outli|ExtraHop’s Kanaiya Vasani outlines AI-driven SOC redesign for machine-speed threats]] · [link](https://digestai.news/story/extrahops-kanaiya-vasani-outlines-ai-driven-soc-redesign-for-machine-s?utm_source=rss) · 📅 Wed, 16 Dec 2026 16:24:01 GMT
 - [[2026-12-17_radar_OpenAI_says_agents_made_76_of_|OpenAI says agents made 76% of enterprise output tokens in November 2026]] · [link](https://www.aiaffairs.com/corporate/openai-agentic-tools-enterprise-output-november-2026/) · 📅 Wed, 16 Dec 2026 13:45:55 +0000
 - [[2026-12-17_radar_Anthropic_has_43000_AI_agents_|😺 Anthropic has 43,000 AI agents at work]] · [link](https://www.theneuron.ai/newsletter/anthropic-has-43-000-ai-agents-at-work/) · 📅 2026-12-16T09:30:16.909Z
 - [[2026-12-17_radar_Everything_That_Happened_in_AI|Everything That Happened in AI Today (Wednesday, December 16, 2026)]] · [link](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/) · 📅 2026-12-15T16:00:00.000Z
@@ -55,6 +68,6 @@ source_count: 15
 - [[2026-12-10_radar_Agents_That_Wake_Up_How_CUGA_L|Agents That Wake Up: How CUGA Listens, Acts and Reports Back]] · [link](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up) · 📅 Wed, 09 Dec 2026 17:04:49 GMT
 
 ## Liên quan
-- [[Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ]]
-- [[Radar — Cuộc chiến triển khai AI doanh nghiệp (Enterprise AI) và Dịch vụ tích hợp]]
-- [[Radar — Xu hướng Bùng nổ Lưu lượng Token và Sự Trỗi dậy của AI Agent]]
+- [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị]]
+- [[Radar — Sự mở rộng của các Agent AI cá nhân trên thiết bị di động Meta Muse và Google]]
+- [[Radar — Các thương vụ thâu tóm và công cụ đánh giá AI Agent mới]]

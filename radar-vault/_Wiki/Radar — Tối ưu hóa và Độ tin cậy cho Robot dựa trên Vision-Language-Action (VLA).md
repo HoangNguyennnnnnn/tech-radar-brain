@@ -12,7 +12,7 @@ aliases:
 - Semi-Privileged Critics
 - SGCR
 - FlashAttention
-updated: '2026-12-17'
+updated: '2026-12-18'
 status: draft
 source_count: 4
 ---
@@ -39,6 +39,7 @@ source_count: 4
 - [[2026-12-17_radar_Internalizing_Sensorimotor_For|Internalizing Sensorimotor Foresight Without Goal Images: Brain-Inspired Goal-Free Predictive JEPA Approaches Calibrated Visual Subgoal Ceilings]] · [link](https://arxiv.org/abs/2612.24257) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tiền huấn luyện Mô hình Vision-Language-Action Từ Video Internet]]
 - [[Radar — Điều hướng và lập bản đồ cho robot dựa trên thị giác - ngôn ngữ]]
 - [[Radar — Lỗ hổng an ninh mạng Action-in-Transit trong điều khiển robot từ xa]]
 - [[Radar — Khung điều khiển camera ViewLA cho mô hình Vision-Language-Action]]

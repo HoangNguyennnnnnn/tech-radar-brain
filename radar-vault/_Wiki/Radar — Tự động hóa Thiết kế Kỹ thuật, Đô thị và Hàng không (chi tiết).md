@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-04
+updated: '2026-12-18'
 ---
 
 # Tự động hóa Thiết kế Kỹ thuật, Đô thị và Hàng không — Chi tiết
@@ -28,3 +28,6 @@ updated: 2026-12-04
 - [[2026-12-04_radar_CoPlan_Interactive_Floorplan_C|CoPlan: Interactive Floorplan Co-Design with Structured Spatial Reasoning and Adaptive Memory]] · [link](https://arxiv.org/abs/2612.05197) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_COMICA_A_System_for_Collaborat|COMICA: A System for Collaborative Multimodal Iteration in Computer-Aided Design]] · [link](https://arxiv.org/abs/2612.05143) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_Agentic_Aerospace_Engineering_|Agentic Aerospace Engineering Design Case Study Using GenAI Workbench]] · [link](https://arxiv.org/abs/2612.04639) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — AI Agent trong thiết kế cơ khí, công nghiệp và hệ thống kỹ thuật]]

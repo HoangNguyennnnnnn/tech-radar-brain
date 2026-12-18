@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["KVBytePack", "Prompt-Cache Break", "KV-Cache Compression", "KVZ1", "Python SDK"]
-updated: 2026-12-12
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- KVBytePack
+- Prompt-Cache Break
+- KV-Cache Compression
+- KVZ1
+- Python SDK
+updated: '2026-12-18'
 status: draft
 source_count: 1
 ---
@@ -24,3 +33,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-10_radar_KVBytePack_Diagnosing_Byte-Lev|KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression]] · [link](https://arxiv.org/abs/2612.14019) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Bộ nhớ Agent và quản lý ngữ cảnh Prompt]]

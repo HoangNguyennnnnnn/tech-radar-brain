@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Trade Secrets
 - Mac Setup
@@ -10,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-07-20'
+updated: '2026-12-18'
 ---
 
 # Tranh chấp pháp lý, Bản quyền và Giám sát AI tại nơi làm việc
@@ -37,6 +37,7 @@ updated: '2026-07-20'
 - [[2026-07-17_radar_Patreon_stops_asking_AI_bots_n|Patreon stops asking AI bots not to scrape — and starts blocking them]] · [link](https://techcrunch.com/2026/07/17/patreon-stops-asking-ai-bots-not-to-scrape-and-starts-blocking-them/) · 📅 Fri, 17 Jul 2026 15:21:17 +0000
 
 ## Liên quan
+- [[Radar — Tranh cãi pháp lý về trách nhiệm cảnh báo vi phạm an ninh của OpenAI]]
 - [[Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude)]]
 - [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI (chi tiết)]]
 - [[Radar — Nhân sự phần cứng AI- Bước chuyển dịch từ Apple sang OpenAI]]

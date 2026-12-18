@@ -1,18 +1,14 @@
 ---
-source_count: 42
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-detail
 type: note
-updated: 2026-10-23
+tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
+updated: 2026-12-18
+status: draft
+source_count: 43
 ---
 
 # Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình]] · 42 nguồn · 🗓 2026-10-23
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình]] · 43 nguồn · 🗓 2026-12-18
 
 ## Tổng hợp đầy đủ
 
@@ -29,12 +25,15 @@ updated: 2026-10-23
   - *ArcBox* cung cấp môi trường sandbox cô lập (kernel, filesystem) với tốc độ khởi động cực nhanh (<100ms) bằng Rust. 
   - *SIE (Superlinked Inference Engine)* đóng vai trò là server suy luận tập trung cho các agent.
   - Giao thức MCP (Model Context Protocol) đang trở thành tiêu chuẩn để kết nối các agent với dữ liệu thực tế, từ cơ sở dữ liệu đến các công cụ điều khiển thiết bị.
-- **Tích hợp:** *Claudian* và *OpenKnowledge* biến các ứng dụng ghi chú (Obsidian, Markdown) thành nơi làm việc trực tiếp cho các agent, cho phép đọc/ghi file và thực thi workflow ngay trong vault của người dùng.
+- **Tích hợp & Hệ sinh thái:** 
+  - *Claudian* và *OpenKnowledge* biến các ứng dụng ghi chú (Obsidian, Markdown) thành nơi làm việc trực tiếp cho các agent, cho phép đọc/ghi file và thực thi workflow ngay trong vault của người dùng.
+  - HubSpot đã tái cấu trúc nền tảng CRM, cho phép khách hàng kết nối dữ liệu trực tiếp với các AI Agent độc lập (Anthropic Claude, ChatGPT, Microsoft Copilot). Các doanh nghiệp đang dịch chuyển thói quen từ việc thao tác trên dashboard web truyền thống sang tương tác hoàn toàn qua cổng API hoặc máy chủ trung gian, nơi các agent tự động thực hiện tác vụ và truy xuất dữ liệu.
 - **Công cụ Phát triển & Quy trình AI-native:** Xu hướng chuyển đổi AI từ chatbot đơn thuần thành các "công nhân kỹ thuật" có khả năng làm việc trong môi trường thực tế, nhấn mạnh vào sự kiểm soát, minh bạch và an toàn trong quy trình phát triển phần mềm với các công cụ:
   - `git-ai`: Hỗ trợ theo dõi và quản lý mã nguồn do AI tạo ra.
   - `OpenCodeReview`: Tối ưu hóa quy trình review code với chi phí token tiết kiệm và thấp hơn 9 lần so với các giải pháp chung.
 
-## Nguồn (42)
+## Nguồn (43)
+- [[2026-12-18_radar_HubSpot_shifts_to_agent-first_|HubSpot shifts to agent-first workflows]] · [link](https://digestai.news/story/hubspot-shifts-to-agent-first-workflows?utm_source=rss) · 📅 Wed, 16 Dec 2026 15:35:32 GMT
 - [[2026-10-22_radar_JamailarBeav|Jamailar/Beav]] · [link](https://github.com/Jamailar/Beav)
 - [[2026-10-21_radar_trycompaicrm|trycompai/crm]] · [link](https://github.com/trycompai/crm)
 - [[2026-10-21_radar_croffasiaitsaplan|croffasia/itsaplan]] · [link](https://github.com/croffasia/itsaplan)

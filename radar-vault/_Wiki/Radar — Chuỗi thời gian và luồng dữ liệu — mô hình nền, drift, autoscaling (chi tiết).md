@@ -33,7 +33,7 @@ updated: 2026-12-04
 
 - Kiểm tra lại 14 vòng phát triển hệ [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|cảnh báo sớm]] chuỗi thời gian: chia train-test theo thời gian chưa đủ, pipeline nhiều bảng vẫn rò thông tin tương lai và sinh [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|báo động ảo]] [[2026-12-03_radar_Automated_Machine_Learning_for|nguồn]]
 - SCOPE: mô hình khuếch tán có điều kiện dựa trên 'giàn giáo biên' để điền [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|dữ liệu giao thông]] khi cảm biến mất tín hiệu liên tục [[2026-12-03_radar_SCOPE_Decoupling_Condition_Sca|nguồn]]
-- Học chuyển giao từ dữ liệu tập thể dục để dự báo nhịp tim khi hành quân mang tải bằng thiết bị đeo, vì dữ liệu hành quân khó thu [[2026-12-03_radar_Cross-Activity_Transfer_Learni|nguồn]]
+- Học chuyển giao từ dữ liệu tập thể dục để dự báo [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|nhịp tim]] khi hành quân mang tải bằng thiết bị đeo, vì dữ liệu hành quân khó thu [[2026-12-03_radar_Cross-Activity_Transfer_Learni|nguồn]]
 
 ## Nguồn (12)
 - [[2026-12-03_radar_Automated_Machine_Learning_for|Automated Machine Learning for Time-Series Early Warning Systems: Separating Signal from Mirage Alarms]] · [link](https://arxiv.org/abs/2612.02739) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

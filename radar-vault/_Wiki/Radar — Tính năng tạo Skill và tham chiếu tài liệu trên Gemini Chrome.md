@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Gemini in Chrome", "Reference Files", "VirusTotal", "SKILL.md", "Prompt Injection"]
-updated: 2026-12-12
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Gemini in Chrome
+- Reference Files
+- VirusTotal
+- SKILL.md
+- Prompt Injection
+updated: '2026-12-18'
 status: draft
 source_count: 1
 ---
@@ -24,3 +33,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-12_radar_Gemini_in_Chrome_adds_referenc|Gemini in Chrome adds reference files and auto-skill application]] · [link](https://digestai.news/story/gemini-in-chrome-adds-reference-files-and-auto-skill-application?utm_source=rss) · 📅 Thu, 10 Dec 2026 18:00:00 GMT
+
+## Liên quan
+- [[Radar — Mô hình an ninh mạng Gemini Titanium của Google]]

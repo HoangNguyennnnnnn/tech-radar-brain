@@ -12,7 +12,7 @@ aliases:
 - CVSS 10.0
 - Remote Code Execution
 - Vulnerability Chain
-updated: '2026-12-08'
+updated: '2026-12-18'
 status: draft
 source_count: 1
 ---
@@ -41,5 +41,6 @@ source_count: 1
 - [[2026-12-08_radar_Critical_Vulnerability_Chain_i|Critical Vulnerability Chain in TeamViewer Clients]] · [link](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/) · 📅 Mon, 07 Dec 2026 11:35:17 +0000
 
 ## Liên quan
+- [[Radar — Lỗ hổng thực thi lệnh từ xa nghiêm trọng CVE-2026-128988 trong PHP]]
 - [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point]]
 - [[Radar — Lỗ hổng zero-day thực thi mã từ xa trên Zoom custom video codec]]

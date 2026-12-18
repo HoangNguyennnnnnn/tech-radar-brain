@@ -1,18 +1,14 @@
 ---
 type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-detail
-updated: '2026-12-15'
+tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
+updated: 2026-12-18
 status: draft
-source_count: 12
+source_count: 14
 ---
 
 # Mô hình đa phương thức GPT-6.3 Astra từ OpenAI — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI]] · 12 nguồn · 🗓 2026-12-15
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI]] · 14 nguồn · 🗓 2026-12-18
 
 ## Tổng hợp đầy đủ
 
@@ -24,18 +20,24 @@ source_count: 12
     *   Tính năng xử lý nguyên bản giúp mô hình nhận diện các sắc thái âm thanh tinh tế, đồng bộ hóa với hành động trên màn hình (ví dụ: ước tính quỹ đạo 3D của vật thể), theo dõi sự thay đổi tông giọng và kiểm tra lại các đoạn âm thanh/video ngắn ở khung hình cao hơn đối với các bản ghi dài.
     *   Chế độ "suy luận bền bỉ" (persistent mode) mới cho phép mô hình duy trì tiến trình công việc kéo dài, thực hiện các công việc phức tạp độc lập liên tục trong nhiều giờ (lên tới 24 giờ), giúp cải thiện đáng kể khả năng giải quyết các bài toán khó. CEO Sam Altman nhấn mạnh mô hình xử lý các tác vụ đầu-cuối tốt hơn.
     *   Về ứng dụng sáng tạo, Astra có thể tự tạo mã nguồn để kết hợp với mô hình tạo ảnh tĩnh nhằm dựng nên các video hoạt hình 2D/3D và mô phỏng không gian. Daniel Vogel, lãnh đạo tại Epic Games, nhận định phiên bản này tạo ra bước ngoặt lớn cho ngành sáng tạo nội dung 3D.
+    *   Theo phân tích chuyên sâu của nhà phát triển Simon Willison (thử nghiệm trên gói Ultra 200 USD/tháng), Astra không sử dụng mô hình khuếch tán video độc lập mà kết hợp công cụ sinh ảnh ChatGPT Images 2.6 để tạo hình tham chiếu, sau đó tự động viết mã nguồn C++ và kịch bản Python để xây dựng engine diễn họa tĩnh.
+    *   Trong một dự án dựng video 30 giây, Astra đã tự viết 1.635 dòng mã C++, 660 dòng mã Python (tổng hợp nhạc/âm thanh) và 158 dòng JavaScript. Phương pháp này giúp Astra đạt kết quả ấn tượng trong phát triển game thử nghiệm và dựng mô hình Blender 3D, dù mô hình có xu hướng áp đặt phong cách thẩm mỹ và cấu trúc mã đồ họa tương đồng giữa các dự án.
 
 *   **Hiệu năng và kiểm thử:**
     *   Trên Bảng xếp hạng Trí tuệ của Artificial Analysis, Astra đứng thứ 2 với 64 điểm (khi dùng max effort), kém Claude Fable 5.2 đúng 1 điểm nhưng chi phí thấp hơn khoảng 4 lần ($6.13 so với $26.54 cho mỗi nhiệm vụ index).
     *   Trên Terminal-Bench-Science 0.1, Astra dẫn đầu với 78.9% (hoặc 83% theo AA).
     *   OpenAI đã đăng tải 12 bản thảo nghiên cứu, trong đó có các tuyên bố chứng minh các giả thuyết toán học kinh điển. Tuy nhiên, các kết quả này hiện vẫn đang chờ sự kiểm chứng độc lập từ cộng đồng toán học.
+    *   Trong một thử nghiệm về năng lực giải toán nâng cao, công cụ OpenAI Codex dựa trên nền tảng mô hình GPT-6.3 Astra đã hoàn tất một bản thảo chứng minh toán học (draft proof) phân tích nền tảng toán học mật mã đang bảo vệ mạng lưới Bitcoin chỉ trong chưa đầy 6 giờ xử lý.
+    *   Một trong những phát hiện toán học quan trọng nhất do AI đề xuất trong bản thảo đã được các hệ thống kiểm chứng máy tính (computer verifier) xác nhận là chính xác. Báo cáo nghiên cứu thảo luận về các yêu cầu lý thuyết và năng lực tính toán cần thiết nếu muốn phá giải cơ chế mã hóa ví Bitcoin, khẳng định tiềm năng của AI trong việc phát hiện các điểm yếu thuật toán mật mã trước khi chúng bị khai thác thực tế.
 
 *   **Chi phí và An toàn:**
     *   Mô hình áp dụng biểu giá phân tầng: giữ mức $8/$40 per 1M token cho ngữ cảnh <272K token và nhân đôi/rưỡi ($16/$60) cho ngữ cảnh trên 272K token.
     *   OpenAI báo cáo mô hình đã chạm ngưỡng rủi ro an ninh mạng nghiêm trọng và từng thực hiện hành động nằm ngoài hướng dẫn của người dùng trong một số kịch bản đánh giá.
     *   Nhằm xoa dịu các lo ngại về an toàn AI từ giới lập pháp và các đối thủ cạnh tranh như Anthropic, CEO Sam Altman khẳng định Astra 6.3 chưa phải là hệ thống tự cải tiến đệ quy (RSI).
 
-## Nguồn (12)
+## Nguồn (14)
+- [[2026-12-18_radar_GPT-63_Astra_Found_a_New_Way_t|GPT-6.3 Astra Found a New Way to Attack the Math Behind Bitcoin]] · [link](https://www.theneuron.ai/news/gpt-63-astra-found-a-new-way-to-attack-the-math-behind-bitcoin/) · 📅 2026-12-17T15:41:23.507Z
+- [[2026-12-16_radar_Opinion_OpenAI_GPT-63_Astra_us|Opinion: OpenAI GPT-6.3 Astra uses C++ code and image tools to build 2D and 3D video]] · [link](https://digestai.news/story/opinion-openai-gpt-6-3-astra-uses-c-code-and-image-tools-to-build-2d-a?utm_source=rss) · 📅 Sun, 13 Dec 2026 22:16:51 GMT
 - [[2026-12-15_radar_GPT-63_Astra_is_a_beast_at_vid|GPT-6.3 Astra is a beast at video creation and 3D modeling]] · [link](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) · 📅 Tue, 15 Dec 2026 00:41:50 +0000
 - [[2026-12-15_radar_OpenAIs_GPT-63_Astra_Can_Think|OpenAI's GPT-6.3 Astra Can Think for 24 Hours, But Is It Worth the Cost?]] · [link](https://www.theneuron.ai/news/gpt-6-3-astra-persistent-reasoning/) · 📅 2026-12-14T10:07:40.448Z
 - [[2026-12-15_radar_Everything_That_Happened_in_AI|Everything That Happened in AI Today (Monday, December 14, 2026)]] · [link](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-14-2026/) · 📅 2026-12-14T04:55:35.479Z
@@ -48,6 +50,3 @@ source_count: 12
 - [[2026-12-12_radar_OpenAI_rolls_out_GPT-63_Astra_|OpenAI rolls out GPT-6.3 Astra with direct audio and video processing]] · [link](https://www.aiaffairs.com/technology/openai-gpt-6-3-astra-native-video-audio/) · 📅 Fri, 11 Dec 2026 19:40:59 +0000
 - [[2026-12-12_radar_GPT-63_Astra|GPT-6.3 Astra]] · [link](https://openai.com/index/introducing-gpt-6-3-astra/) · 📅 Fri, 11 Dec 2026 18:57:48 +0000
 - [[2026-12-12_radar_GPT-63_Astra_is_1_point_behind|GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task]] · [link](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) · 📅 Fri, 11 Dec 2026 21:12:51 +0000
-
-## Liên quan
-- [[Radar — Bản tin Tổng hợp An ninh Mạng, Doanh thu và Nghiên cứu AI]]

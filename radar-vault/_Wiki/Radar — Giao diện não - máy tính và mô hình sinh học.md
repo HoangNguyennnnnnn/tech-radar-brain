@@ -12,7 +12,7 @@ aliases:
 - Meta
 - Universal Brain Model
 - NeuralBench
-updated: '2026-12-10'
+updated: '2026-12-18'
 status: draft
 source_count: 2
 ---
@@ -37,5 +37,6 @@ source_count: 2
 - [[2026-12-10_radar_Metas_Universal_Brain_Model_on|Meta's Universal Brain Model: one encoder for five brain devices, 113k hours]] · [link](https://github.com/facebookresearch/universal-brain) · 📅 Thu, 10 Dec 2026 02:39:35 +0000
 
 ## Liên quan
+- [[Radar — Tương tác Người - AI- Nhận thức tâm lý, quản lý sự chú ý và đa phương thức]]
 - [[Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI]]
 - [[Radar — Xử lý tín hiệu sinh học và y tế bằng học máy]]

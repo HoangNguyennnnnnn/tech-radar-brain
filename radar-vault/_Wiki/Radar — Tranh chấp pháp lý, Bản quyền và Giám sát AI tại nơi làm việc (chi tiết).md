@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-type: note
-updated: 2026-07-20
+updated: '2026-12-18'
 ---
 
 # Tranh chấp pháp lý, Bản quyền và Giám sát AI tại nơi làm việc — Chi tiết
@@ -32,3 +32,6 @@ updated: 2026-07-20
 - [[2026-07-17_radar_Kaiser_nurses_say_AI_workplace|Kaiser nurses say AI, workplace surveillance are making their jobs, care worse]] · [link](https://localnewsmatters.org/2026/07/15/kaiser-nurses-say-ai-workplace-surveillance-are-making-their-jobs-and-patient-care-worse/) · 📅 Fri, 17 Jul 2026 22:26:30 +0000
 - [[2026-07-17_radar_How_Apples_big_lawsuit_could_d|How Apple’s big lawsuit could disrupt OpenAI’s IPO plans]] · [link](https://techcrunch.com/video/how-apples-big-lawsuit-could-disrupt-openais-ipo-plans/) · 📅 Fri, 17 Jul 2026 17:45:46 +0000
 - [[2026-07-17_radar_Patreon_stops_asking_AI_bots_n|Patreon stops asking AI bots not to scrape — and starts blocking them]] · [link](https://techcrunch.com/2026/07/17/patreon-stops-asking-ai-bots-not-to-scrape-and-starts-blocking-them/) · 📅 Fri, 17 Jul 2026 15:21:17 +0000
+
+## Liên quan
+- [[Radar — Tranh cãi pháp lý về trách nhiệm cảnh báo vi phạm an ninh của OpenAI]]

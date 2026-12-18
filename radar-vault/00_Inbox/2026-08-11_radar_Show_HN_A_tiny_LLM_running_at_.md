@@ -18,15 +18,24 @@ I was so impressed by the chatjimmy.ai demo by Taalas, I wanted to see what I co
 
 The headline, bit-exact and measured on silicon: 59,965 tokens per second on the fabric. The same model on this board’s own Arm cores manages 11 tok/s. My laptop’s RTX 3050 Ti manages 719. 
 Taalas managed to bake Llama 3.1 8B into their chip, and have a usable chat. I had ~3 MB of memory to work with, which means the most powerful model we can fit is a TinyStories: A synthetic corpus of about 2.1 million very simple children's stories, designed so that even tiny models can learn coherent English from it. The training data here. -class one: 3.16M parameters, ~1.5 MB at INT4. Initially, I wanted to shrink it further by lemmatising: Reduce each word to its dictionary root ('saying' to 'say', 'words' to 'word'). The Keviniser lemmatises the corpus down to content words, about 30% fewer characters for the same story. the training corpus and making it sound like Kevin Malone, ‘why use many word when few do trick’, but since this didn’t actually make the model any smaller, it just speeds it up by ~30%, I went back on myself and just allowed the hardware to flip-flop between both models. 
-First, talk to it. 
-The live demo 
-This widget is a real WebSocket: A persistent two-way connection between browser and server, unlike ordinary HTTP's request-then-hang-up. What lets the chat stream characters live. connection to the board. Your words go through a Cloudflare tunnel, to a serving box, to the Kria, into the fabric, and back. If the status dot is green, you are talking to a single FPGA in Wales. It’s a story generator, not an assistant. It doesn’t understand questions. Give it “once upon a time” and it finishes it. 
-kevin on kria connecting... 
+First, watch it. 
+The demo 
+This widget used to be a real WebSocket: A persistent two-way connection between browser and server, unlike ordinary HTTP's request-then-hang-up. What lets the chat stream characters live. connection to the board. Your words went through a Cloudflare tunnel, to a serving box, to the Kria, into the fabric, and back. The board has other jobs now, so what plays here is a recording: one minute of a single FPGA in Wales answering story prompts back to back, replayed at the speed it happened. It’s a story generator, not an assistant. It doesn’t understand questions. Give it “once upon a time” and it finishes it. 
+kevin on kria replay , real time 
+recorded from the board, 17 Dec 2026 
+… fabric tok/s 
+… wall-clock tok/s 
+… tokens processed 
+… stories 
+… into the recording 
 
-⚠️ there may be some downtime while I test a new engine 
-few word do trick. type something, kevin reply from inside the chip. 
+loading the recording… 
 
-A real conversation with a 3.16M-parameter model living entirely inside the on-chip memory of a $250 Kria KV260 FPGA. No GPU, no DDR in the token loop. Output is deliberately telegraphic: the compression is the speed. When two models are in rotation the badge shows which is live and counts down to the next swap; at zero, the whole chip is reprogrammed with the other model (~25 s). If the dot is red the board is asleep or under load. When the badge says Big Kev, the same board is running a prototype 8B instead: weights streamed from DDR, ~10 tok/s, one reply at a time. Open the full demo . I hope you didn’t get your hopes up, there’s only so much you can do with ~1.5 MB of weights. 
+one of them, held still so you can read it 
+
+the coloured words are the prompt, the rest is what the chip wrote 
+
+A recording, not a live connection: one minute of the board answering story prompts back to back on 17 December 2026, each reply shown at the moment it arrived. 4,597 replies and 526,523 tokens in 62 seconds, at 19,476 tok/s inside the fabric (forward passes over the chip's own cycle count at 200 MHz) and 8,486 tok/s at the wall, where a Python loop on the Arm core hands the FPGA one token at a time. Tokens are single characters. The live chat that used to sit here is retired, the board has other jobs now. I hope you didn’t get your hopes up, there’s only so much you can do with ~1.5 MB of weights. 
 Why I even had this board 
 This is all running on my AMD KV260 dev board, featuring the K26 SOM: System-on-Module: the plug-in compute module that the KV260 board is built around. . This is one of the latest SoCs in the Zynq line (specifically the Zynq UltraScale+ ZU5CG/ZU5EV, catchy eh?), the successor to the OG 7000s. God, how I wanted a dev board for one of those 10 years ago. 
 I bought the KV260 for a different side project, a deterministic vision pipeline. The board is sold as a “vision AI starter kit,” but the Vitis: AMD/Xilinx's application development stack for their boards. The KV260's 'vision AI' demos run on it, mostly on the Arm cores rather than the fabric. object detection runs on the quad core A53: The quad-core Arm Cortex-A53 CPU on the KV260 (~1.33 GHz). The baseline the fabric is compared against, and the orchestrator when the CPU is in the loop. s, and the A53 is a weak core with no hardware matmul. The Vitis libraries turned out to be basically OpenCV on Linux rather than anything that pushes the fabric. If I wanted probabilistic AI running on a CPU, I sure as heck wouldn’t choose a quad core A53. 
@@ -78,5 +87,5 @@ Implementing: me 20%, Claude Code 80%
 And despite saying it’s not that comfortable writing HDL: Hardware Description Language (Verilog, VHDL): code that describes circuits rather than instructions to execute. This project is Verilog throughout. , it flipping did it. Outside of the stereo vision project, the last time I touched an FPGA was either a Lattice iCE40 about 10 years ago, or an even older Altera Cyclone IV on a DE0-Nano. 
 I haven’t investigated OSS synthesis and bitstream generators, but my workflow didn’t involve opening Vivado: Xilinx's FPGA design suite: synthesis, place, route, and bitstream generation. once. It was all called via the CLI. On my 20-core i7 with 32 GB of RAM, a full run was around 30 minutes. Place and route slowed right down as I got closer to 100% memory usage, but it’s still amazing what can be done. 
 The receipt 
-59,965.5 tok/s at 200 MHz, measured, N=16, bit-exact, three runs of three. The deployed chat is the faithful build at 19,242 fabric tok/s by counted cycles, ~21,300 measured live under a 2,000-connection load test, live at chat.mikeayles.com and right here. Same thesis as the startup AMD just bought, on AMD’s own $250 board, reprogrammable in 25 seconds. 
+59,965.5 tok/s at 200 MHz, measured, N=16, bit-exact, three runs of three. The deployed chat is the faithful build at 19,242 fabric tok/s by counted cycles, ~21,300 measured live under a 2,000-connection load test, replayed from a recording at chat.mikeayles.com and right here. Same thesis as the startup AMD just bought, on AMD’s own $250 board, reprogrammable in 25 seconds. 
 The code is now public: github.com/MichaelAyles/kev-gpt , the Keviniser, the model, the RTL, and the serving stack, including the bit-exact gates you can run on your laptop without a board.

@@ -1,18 +1,14 @@
 ---
-source_count: 15
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-detail
 type: note
-updated: 2026-12-04
+tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
+updated: 2026-12-18
+status: draft
+source_count: 19
 ---
 
 # Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái]] · 15 nguồn · 🗓 2026-12-04
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái]] · 19 nguồn · 🗓 2026-12-18
 
 ## Tổng hợp đầy đủ
 
@@ -38,7 +34,16 @@ updated: 2026-12-04
 - Thu nhỏ bộ [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|từ vựng đầu ra]] làm [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|chuỗi suy luận]] (CoT) hỏng trong khi trả lời trực tiếp vẫn ổn; phép thử cắt từ vựng hiện chỉ đo trả lời trực tiếp [[2026-12-03_radar_Chain-of-Thought_Breaks_at_Sma|nguồn]]
 - Thử 180 phép tính với 3 mô hình (4.860 câu trả lời): 32,4–43,9% câu trả lời ghi thừa chữ số so với độ chính xác của số liệu đầu vào dù 1.619/1.620 đáp số đúng; nhắc quy tắc chữ số có nghĩa giảm lỗi ít nhất 32,2 điểm % [[2026-12-03_radar_Too_Many_Digits_A_Test_of_Fals|nguồn]]
 
-## Nguồn (15)
+**🔄 Bổ sung 2026-12-18:**
+Hiểu rõ cách LLM xử lý thông tin và suy luận giúp tối ưu hóa hiệu năng và chi phí tính toán. Kỹ thuật MPO giải quyết hiện tượng mô hình suy luận toán bị ám thị bởi các nháp bài giải sai trước đó, giúp giảm khoảng cách chênh lệch độ chính xác khi gặp bản nháp sai xuống còn 8,33 điểm trên MATH. Benchmark CE-Agree thử nghiệm cấu trúc câu lồng đôi (double center embedding) chứng minh các LLM từ 124M đến 72B đều giảm độ chính xác ở động từ giữa V2 khi danh từ NP1 bất đồng số với từ quản lý. Trong dự báo hành vi con người, việc phân rã Likelihood cho thấy bài huấn luyện hành vi chủ yếu dạy mô hình về định dạng câu trả lời và thiên kiến lặp lại lựa chọn được thưởng. Cuối cùng, SkipStop giải quyết lãng phí tính toán ở các mô hình suy luận lai (hybrid reasoning): bằng cách dùng một bản sao frozen làm giáo viên tự giám sát độ hội tụ của câu trả lời, SkipStop giúp mô hình giảm 40% số token suy nghĩ trên các bài toán dễ mà vẫn giữ nguyên độ chính xác.
+
+---
+
+## Nguồn (19)
+- [[2026-12-18_radar_When_a_Wrong_Draft_Lingers_Mar|When a Wrong Draft Lingers: Markov-Consistent Policy Optimization for Math Reasoning]] · [link](https://arxiv.org/abs/2612.26098) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+- [[2026-12-18_radar_When_Agreement_Breaks_How_LLMs|When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding]] · [link](https://arxiv.org/abs/2612.25450) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+- [[2026-12-18_radar_What_Is_in_a_Likelihood_Format|What Is in a Likelihood? Format, Confidence and Knowledge in Models of Human Behaviour]] · [link](https://arxiv.org/abs/2612.25787) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+- [[2026-12-18_radar_SkipStop_Self-Distilling_Wheth|SkipStop: Self-Distilling Whether and How Long to Think without a Verifier]] · [link](https://arxiv.org/abs/2612.25461) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 - [[2026-12-03_radar_Chain-of-Thought_Breaks_at_Sma|Chain-of-Thought Breaks at Small Output Vocabularies While Direct Answers Survive]] · [link](https://arxiv.org/abs/2612.03969) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-03_radar_Too_Many_Digits_A_Test_of_Fals|Too Many Digits? A Test of False Precision in Language-Model Calculations]] · [link](https://arxiv.org/abs/2612.02818) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-01_radar_Alphabet-Sequence_Analogical_R|Alphabet-Sequence Analogical Reasoning Across Large Language Models]] · [link](https://arxiv.org/abs/2611.35158) · 📅 Tue, 01 Dec 2026 00:00:00 -0500

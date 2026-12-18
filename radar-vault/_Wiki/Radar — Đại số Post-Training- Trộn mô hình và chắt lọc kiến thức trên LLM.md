@@ -12,7 +12,7 @@ aliases:
 - RLVR
 - Moving Recipient
 - Qwen3
-updated: '2026-12-15'
+updated: '2026-12-18'
 status: draft
 source_count: 1
 ---
@@ -36,6 +36,7 @@ source_count: 1
 - [[2026-12-15_radar_The_Arithmetic_of_LLM_Post-Tra|The Arithmetic of LLM Post-Training: Merging and Distillation on a Moving Recipient]] · [link](https://arxiv.org/abs/2612.17722) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Quy trình Huấn luyện và Chưng cất Hậu Huấn luyện cho LLM]]
 - [[Radar — Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn]]
 - [[Radar — Tối ưu hóa phối hợp dữ liệu suy luận ReaDMi cho hậu huấn luyện LLM]]
 - [[Radar — Gộp mô hình và fine-tune tiết kiệm tham số]]

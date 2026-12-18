@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-09'
+updated: '2026-12-18'
 ---
 
 # LLM và sức khoẻ tâm thần — lệ thuộc cảm xúc, an toàn trong hỗ trợ tâm lý
@@ -44,4 +44,5 @@ updated: '2026-12-09'
 - [[2026-11-21_radar_CoMPASS_A_Multi-Turn_Benchmark|CoMPASS: A Multi-Turn Benchmark for Measuring LLM Reinforcement of Parasocial Behavior]] · [link](https://arxiv.org/abs/2611.25109) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Độ Tin cậy Hạn chế của LLM-as-a-Judge Trong Đánh giá Chiến lược Hội thoại]]
 - [[Radar — Nhược điểm và hạn chế trong hành vi, lập luận của mô hình ngôn ngữ lớn]]

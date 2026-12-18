@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-17
+updated: '2026-12-18'
 ---
 
 # Hợp tác sản xuất bộ nhớ chip modem 5G giữa Apple và Micron — Chi tiết
@@ -22,3 +22,6 @@ updated: 2026-12-17
 
 ## Nguồn (1)
 - [[2026-12-17_radar_Apple_Micron_agree_85_billion_|Apple, Micron agree $8.5 billion in US-made modem memory purchases]] · [link](https://www.aiaffairs.com/corporate/apple-micron-8-5-billion-us-made-modem-memory/) · 📅 Wed, 16 Dec 2026 17:10:57 +0000
+
+## Liên quan
+- [[Radar — Hạ tầng, Phần cứng và Chuỗi cung ứng AI]]

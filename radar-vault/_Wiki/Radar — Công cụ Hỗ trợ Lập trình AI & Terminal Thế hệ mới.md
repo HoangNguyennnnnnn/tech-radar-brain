@@ -34,7 +34,7 @@ updated: 2026-12-03
 - SQLFluff tiếp tục là công cụ linter và tự động định dạng SQL linh hoạt, hỗ trợ hàng chục phương ngữ (dialect) và tích hợp dbt/Jinja.
 - **Kaku** là terminal macOS tối ưu cho lập trình AI, phát triển dựa trên WezTerm với cấu hình phông chữ, phím tắt Mac và tích hợp AI sẵn có.
 - **CodeGraph** cung cấp đồ thị tri thức mã nguồn cục bộ (100% local) bằng Rust, giúp giảm token và số lượt gọi công cụ cho các agent như Claude Code, Cursor.
-- **[[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|Agency Agents]]** và **pi-gui** mang đến giao diện native/Electron để quản lý, cài đặt các nhân vật agent (personas) và chạy song song các luồng lập trình.
+- **[[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|Agency Agents]]** và **pi-gui** mang đến giao diện native/[[Radar — Tối ưu hóa kiến trúc ứng dụng OpenCode với ngôn ngữ Rust|Electron]] để quản lý, cài đặt các nhân vật agent (personas) và chạy song song các luồng lập trình.
 - **[[Radar — Tối ưu hóa hiệu năng và Bộ nhớ cho AI Coding Agent|Obsidian Mind]]** và **[[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent|pstack-claude]]** tối ưu hóa quy trình làm việc của Claude Code và các agent khác thông qua bộ nhớ Obsidian tự sắp xếp và các kỹ năng chuẩn hóa.
 - **Prompt Optimizer** hỗ trợ tối ưu hóa, thử nghiệm và quản lý tài sản prompt AI dưới dạng ứng dụng web, desktop hoặc tiện ích mở rộng Chrome.
 - Xu hướng chuyển dịch từ giao diện dòng lệnh (CLI) sang giao diện đồ họa (GUI) trực quan cho các [[AI Agent]] hỗ trợ lập trình.

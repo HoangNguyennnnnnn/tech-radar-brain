@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-09'
+updated: '2026-12-18'
 ---
 
 # Phương pháp học tăng cường — an toàn khi triển khai, bất định, lý thuyết hội tụ
@@ -44,4 +44,5 @@ updated: '2026-12-09'
 - [[2026-11-21_radar_Almost_Sure_Convergence_Rates_|Almost Sure Convergence Rates and Concentration of Stochastic Approximation and Reinforcement Learning with Markovian Noise]] · [link](https://arxiv.org/abs/2411.13711) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — An toàn AI, gia cố chống tấn công và biểu diễn xã hội trong hệ thống đa Agent]]
 - [[Radar — An toàn AI, Khả năng Giám sát & Độ Tin cậy Lý giải]]

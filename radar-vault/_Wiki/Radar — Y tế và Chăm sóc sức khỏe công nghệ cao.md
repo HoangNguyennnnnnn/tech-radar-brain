@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Chăm sóc sức khỏe công nghệ cao
 source_count: 3
@@ -8,8 +9,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-07-16'
+updated: '2026-12-18'
 ---
 
 # Y tế và Chăm sóc sức khỏe công nghệ cao
@@ -33,6 +33,7 @@ updated: '2026-07-16'
 - [[2026-07-16_radar_Auditing_Data_Leakage_in_Whole|Auditing Data Leakage in Whole-Slide Image Multimodal Benchmarks]] · [link](https://arxiv.org/abs/2607.12278) · 📅 Wed, 15 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Thâu tóm cơ sở y tế để triển khai hạ tầng chăm sóc AI của DataMEDS]]
 - [[Radar — Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn (chi tiết)]]
 - [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe (chi tiết)]]
 - [[Radar — Ứng dụng AI và Khoa học- Y tế, Vật lý, Thiên văn, Game và IoT]]

@@ -74,7 +74,7 @@ Kiểu MoveBench:    "phân phối nơi nó có thể ở" → chấm bằng ENE
 | Baseline | "đứng yên"; correlated random walk (CRW — đi ngẫu nhiên có quán tính hướng) |
 | Thống kê | [[Step-selection function (SSF, iSSF)|iSSF]] ([[Step-selection function (SSF, iSSF)|integrated step-selection function]]) đầu tuyến tính |
 | Học máy | [[Step-selection function (SSF, iSSF)|iSSF]] đầu MLP |
-| Deep learning | deepSSF (CNN đọc raster); MoveFormer (transformer, train chung nhiều nghiên cứu) |
+| Deep learning | [[Step-selection function (SSF, iSSF)|deepSSF]] (CNN đọc raster); MoveFormer (transformer, train chung nhiều nghiên cứu) |
 
 ## Phát hiện chính
 

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - bộ nhớ agent
 - context management
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-18'
 ---
 
 # Bộ nhớ dài hạn và quản lý ngữ cảnh cho agent LLM
@@ -52,3 +52,6 @@ updated: 2026-12-04
 - [[2026-11-21_radar_MINTEval_Evaluating_Memory_und|MINTEval: Evaluating Memory under Multi-Target Interference in Long-Horizon Agent Systems]] · [link](https://arxiv.org/abs/2605.18565) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Forget_Freely_Grep_Later_Lossl|Forget Freely, Grep Later: Lossless, Index-Free Memory for Long-Horizon LLM Agents]] · [link](https://arxiv.org/abs/2611.25123) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_ARISE_Practical_Self-Evolving_|ARISE: Practical Self-Evolving Memory for Accurate and Cost-Efficient Enterprise Agents]] · [link](https://arxiv.org/abs/2611.23588) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Bộ nhớ Agent và quản lý ngữ cảnh Prompt]]

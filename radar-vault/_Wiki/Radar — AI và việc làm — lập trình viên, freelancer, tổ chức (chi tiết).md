@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 ## Tổng hợp đầy đủ
 
-Các bài viết và thảo luận về tác động của AI lên [[Radar — AI và việc làm — lập trình viên, freelancer, tổ chức|việc làm]], tổ chức và tâm lý xã hội:
+Các bài viết và thảo luận về tác động của AI lên [[Radar — AI và việc làm — lập trình viên, freelancer, tổ chức|việc làm]], tổ chức và [[Radar — Gia tăng mối quan ngại cộng đồng về rủi ro thảm họa AI|tâm lý xã hội]]:
 
 - Bài 'AI adoption is an org [[Radar — AI Tạo Nội dung và Thiết kế|design]] problem': triển khai AI là bài toán [[Radar — AI và việc làm — lập trình viên, freelancer, tổ chức|thiết kế tổ chức]]; dẫn vụ Proton bị phản ứng trong và ngoài công ty khi CEO trực tiếp xuống tuyến đầu (theo 404 Media). [[2026-12-03_radar_AI_adoption_is_an_org_design_p|nguồn]]
 - Một [[Radar — AI và việc làm — lập trình viên, freelancer, tổ chức|freelancer]] web 17 năm sắp đóng cửa dịch vụ vì khách tự dùng AI làm web cho kết quả tốt hơn — nghề freelance web 'thành quá khứ chỉ trong vài tháng'. [[2026-12-03_radar_The_end_of_freelance_web_devel|nguồn]]

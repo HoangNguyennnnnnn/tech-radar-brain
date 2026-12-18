@@ -18,7 +18,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-17'
+updated: '2026-12-18'
 ---
 
 # Viễn thám, nông nghiệp và hệ sinh thái — dữ liệu và mô hình
@@ -51,4 +51,5 @@ updated: '2026-12-17'
 - [[2026-11-21_radar_Beyond_Visual_Fidelity_Benchma|Beyond Visual Fidelity: Benchmarking Super-Resolution Models for Large-Scale Remote Sensing Imagery via Downstream Task Integration]] · [link](https://arxiv.org/abs/2605.00310) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Nền tảng WheatCruiser Phân tích Kiểu hình Bệnh Rỉ sắt Trên Lúa mì]]
 - [[Radar — Phân tích Tín hiệu Sinh học, Thị giác-Âm thanh và Nâng cao Chất lượng Ảnh]]

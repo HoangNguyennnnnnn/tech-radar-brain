@@ -24,7 +24,7 @@ updated: 2026-12-17
 ## Điểm chính
 
 - MANTA ra mắt mô hình ra quyết định y tế đa mô thức không cần tạo văn bản tự do, đạt độ chính xác 87,8% trên dữ liệu kiểm thử.
-- Khung RAD-TFM (IBM Research) thích ứng linh hoạt mô hình nền tảng dữ liệu bảng (Tabular Foundation Model) thông qua sinh [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|dữ liệu tổng hợp]].
+- Khung RAD-TFM (IBM Research) thích ứng linh hoạt [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|mô hình nền]] tảng dữ liệu bảng (Tabular Foundation Model) thông qua sinh [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|dữ liệu tổng hợp]].
 - NeMo Safe Synthesizer ([[NVIDIA]]) mở nguồn thư viện sinh dữ liệu chuỗi thời gian tổng hợp bảo mật an toàn cho doanh nghiệp.
 - NERVE giới thiệu mô hình nền tảng tín hiệu não EEG chống nhiễu và thích ứng với biến đổi vị trí điện cực BCI.
 - HazardX đưa ra khung tích hợp đa mô thức phục vụ giám sát và dự báo thiên tai (lũ lụt, sạt lở, cháy rừng).

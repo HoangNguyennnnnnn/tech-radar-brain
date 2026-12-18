@@ -1,10 +1,20 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["HeliosGen", "Jarvis", "Locally Uncensored", "Dyad", "Local AI", "Ollama"]
-updated: 2026-12-03
-status: draft
+aliases:
+- HeliosGen
+- Jarvis
+- Locally Uncensored
+- Dyad
+- Local AI
+- Ollama
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: 2026-12-03
 ---
 
 # AI Studio & Trợ lý Cá nhân Chạy Cục bộ (Local AI Desktop Applications)
@@ -20,7 +30,7 @@ source_count: 4
 - Xu hướng chuyển dịch sang các công cụ AI cá nhân chạy hoàn toàn local trên phần cứng người dùng, [[Radar — Rủi rủi vận hành, bảo mật dữ liệu và gánh nặng chi phí của các mô hình AI lớn|bảo mật dữ liệu]] tuyệt đối.
 - [[Radar — Nền tảng xây dựng & Chạy AI Agent cục bộ|Jarvis]] là trợ lý thoại/văn bản cục bộ có bộ nhớ cá nhân, khử thông tin nhạy cảm tự động.
 - Locally Uncensored kết hợp chat, sinh ảnh/video và coding agent trong một ứng dụng duy nhất không cần Docker/Terminal.
-- Dyad cung cấp nền tảng AI app builder chạy local, thay thế cho các dịch vụ đám mây như v0, Lovable hay Replit.
+- Dyad cung cấp nền tảng AI app builder chạy local, thay thế cho các dịch vụ đám mây như v0, Lovable hay [[Radar — Các thương vụ thâu tóm và công cụ đánh giá AI Agent mới|Replit]].
 
 ## Chi tiết
 

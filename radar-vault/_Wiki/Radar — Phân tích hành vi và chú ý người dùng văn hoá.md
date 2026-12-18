@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["Human-AI Tour", "Parasocial Interaction", "Caravaggio", "Kiosk Interaction Logs", "Attention Mapping"]
-updated: 2026-12-10
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- Human-AI Tour
+- Parasocial Interaction
+- Caravaggio
+- Kiosk Interaction Logs
+- Attention Mapping
+updated: '2026-12-18'
 status: draft
 source_count: 2
 ---
@@ -25,3 +34,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-12-10_radar_Visitor_Acceptance_of_a_Hybrid|Visitor Acceptance of a Hybrid Human-AI Walking Tour]] · [link](https://arxiv.org/abs/2612.14714) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 - [[2026-12-10_radar_Measuring_Visitor_Attention_th|Measuring Visitor Attention through Kiosk Interaction Logs]] · [link](https://arxiv.org/abs/2612.14695) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tương tác Người - AI- Nhận thức tâm lý, quản lý sự chú ý và đa phương thức]]

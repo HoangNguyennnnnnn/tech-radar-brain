@@ -20,7 +20,7 @@ Khi các doanh nghiệp tích hợp sâu AI vào quy trình vận hành, họ b�
 
 Nghiên cứu của [[Radar — Mô hình Instructed-Retriever-2 trên Databricks Genie|Databricks]] cũng chứng minh các mô hình trọng số mở như [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|GLM 5.2]] của [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face|Z.ai]] đạt mức năng lực tương đương với Opus 4.8 của Anthropic nhưng với chi phí thấp hơn khoảng 34% cho mỗi tác vụ.
 
-Trong khi đó, chương trình podcast "The Kettle" của The Register thảo luận về làn sóng phản ứng từ các giám đốc doanh nghiệp khi đối mặt với hóa đơn AI tăng vọt. Việc tính phí dựa trên mức độ sử dụng (usage-based billing) và sự phụ thuộc vào các mô hình lớn đang tạo ra một bong bóng chi phí, buộc các doanh nghiệp phải thực hiện lại các phân tích chi phí - lợi ích nghiêm túc trước khi tiếp tục đầu tư.
+Trong khi đó, chương trình [[Radar — Danh sách podcast AI đáng chú ý năm 2026|podcast]] "The Kettle" của The Register thảo luận về làn sóng phản ứng từ các giám đốc doanh nghiệp khi đối mặt với hóa đơn AI tăng vọt. Việc tính phí dựa trên mức độ sử dụng (usage-based billing) và sự phụ thuộc vào các mô hình lớn đang tạo ra một bong bóng chi phí, buộc các doanh nghiệp phải thực hiện lại các phân tích chi phí - lợi ích nghiêm túc trước khi tiếp tục đầu tư.
 
 ---
 

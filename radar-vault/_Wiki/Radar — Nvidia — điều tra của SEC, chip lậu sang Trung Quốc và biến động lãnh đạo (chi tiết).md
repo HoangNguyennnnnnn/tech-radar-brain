@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-17
+updated: 2026-12-18
 status: draft
-source_count: 23
+source_count: 28
 ---
 
 # Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo]] · 23 nguồn · 🗓 2026-12-17
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo]] · 28 nguồn · 🗓 2026-12-18
 
 ## Tổng hợp đầy đủ
 
@@ -38,6 +38,12 @@ Dưới đây là bản tổng hợp tin tức đã được CẬP NHẬT, tích
   - Các cuộc điều tra của Bộ Tư pháp Mỹ (DOJ) và Bộ Thương mại Mỹ đang tập trung vào các công ty trung gian (như [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Megaspeed]] hay đối tượng Shuwei "Sam" Shao bị truy tố) dùng giấy tờ giả để tuồn máy chủ trị giá hàng tỷ USD chứa chip Nvidia sang [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]]. Trong đó, công ty đám mây Megaspeed bị nghi ngờ là trạm trung chuyển nhận 800,000 chip AI để đưa về Trung Quốc. Buôn lậu Trung Quốc còn thu mua chip tại Châu Âu (Anh, Pháp, Đức, Đan Mạch).
 - **Cản trở điều tra & Can thiệp bộ ngành**:
   - Các điều tra viên thuộc Bộ Thương mại Mỹ (Cục An ninh và Công nghiệp - [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|BIS]]) đã phải liên hệ với [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|FBI]] để xử lý theo kênh hình sự đối với nhiều vụ nghi buôn lậu hàng tỷ USD phần cứng sang [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]]. Nguyên nhân do Bộ trưởng Thương mại Howard Lutnick và các quan chức cấp cao liên tục can thiệp, trì hoãn hoặc bỏ qua các yêu cầu điều tra những bên trung gian bán lại chip NVIDIA. Điển hình là cuộc điều tra liên quan đến Megaspeed (công ty đã mua 13 tỷ USD máy chủ [[NVIDIA]]) bị cản trở do mối quan hệ giữa CEO Alice Huang của Megaspeed và CEO Jensen Huang của [[NVIDIA]].
+- **Phiên điều trần Thượng viện & Megaspeed**:
+  - Ủy ban Ngân hàng Thượng viện Mỹ (do Thượng nghị sĩ Tim Scott chủ trì) đã mở phiên điều trần công khai về việc thi hành luật kiểm soát xuất khẩu AI. Bộ trưởng Thương mại Howard Lutnick phải ra điều trần sau khi bị đe dọa phát lệnh triệu tập (subpoena).
+  - Lutnick kỳ vọng Bộ Tư pháp sẽ sớm khởi tố hình sự Alice Huang và Kang Wei về hành vi buôn lậu chip, tuy nhiên Bộ trưởng Tư pháp Todd Blanche tuyên bố chưa từng ủy quyền thảo luận công khai về các cáo buộc này.
+  - Lutnick gây tranh cãi khi cho rằng việc Nvidia tự đưa Megaspeed vào danh sách cấm bán nội bộ (tháng 6/2025) có "tác dụng tương đương" với Entity List. Các thượng nghị sĩ phản bác vì danh sách của Nvidia chỉ áp dụng nội bộ, trong khi Entity List cấm toàn bộ doanh nghiệp Mỹ (Bộ Thương mại chính thức đưa Megaspeed vào Entity List từ tháng 11/2026).
+  - Ủy ban Ngân hàng Thượng viện yêu cầu Chủ tịch HĐQT Nvidia Harvey Jones, 3 giám sát viên an ninh quốc gia của hãng và các quan chức Bộ Thương mại tiếp tục điều trần.
+- **Vụ trộm chip tại Đài Loan**: Tập đoàn Hon Hai (Foxconn) sa thải toàn bộ nhân viên tại công ty con Ingrasys Technology sau khi TVBS phanh phui vụ trộm gần 100 chip Nvidia (trị giá khoảng 20 triệu Đô la Đài Loan) tại cơ sở Hsinchu. Điều tra cho thấy số chip này có thể đã được vận chuyển qua Megaspeed (Singapore) trước khi đến Hồng Kông và Trung Quốc đại lục.
 - **Tác động tài chính & Bị đe dọa xử phạt**:
   - Nvidia ghi nhận chi phí 0,4 tỷ USD cho số chip không thể bán và 2,4 tỷ USD doanh số chip H200 xuất sang Trung Quốc, đồng thời gánh 25% thuế quan Mỹ mà không thể chuyển chi phí này sang khách hàng Trung Quốc.
   - Nvidia cảnh báo nguy cơ chịu các khoản phạt tài chính lớn từ các cơ quan quản lý Mỹ liên quan đến việc giao chip bị kiểm soát cho một khách hàng tại Đài Loan.
@@ -51,7 +57,12 @@ Dưới đây là bản tổng hợp tin tức đã được CẬP NHẬT, tích
 - **Điều tra chống cạnh tranh với Meta**: Cơ quan Cạnh tranh và Thị trường Anh (CMA) tiến hành điều tra Meta do nghi vấn cản trở các trợ lý AI đối thủ tích hợp vào ứng dụng WhatsApp.
 - **Thắng lợi pháp lý của Stability AI**: Stability AI giành chiến thắng pháp lý quan trọng khi Tòa Phúc thẩm bác bỏ yêu cầu bồi thường bản quyền của Getty Images liên quan đến việc huấn luyện mô hình sinh ảnh Stable Diffusion.
 
-## Nguồn (23)
+## Nguồn (28)
+- [[2026-12-18_radar_Lutnick_expects_charges_agains|Lutnick expects charges against Alice Huang; Blanche denies clearing discussion]] · [link](https://www.aiaffairs.com/government/lutnick-nvidia-chip-exports-alice-huang-senate-hearing/) · 📅 Thu, 17 Dec 2026 20:05:56 +0000
+- [[2026-12-18_radar_Senators_reject_Lutnicks_claim|Senators reject Lutnick’s claim Nvidia ban matched US trade blacklist]] · [link](https://www.aiaffairs.com/government/lutnick-nvidia-no-sale-list-entity-list-senate/) · 📅 Thu, 17 Dec 2026 18:35:55 +0000
+- [[2026-12-18_radar_Senate_leaders_seek_Nvidia_boa|Senate leaders seek Nvidia board chair’s testimony on China chip exports]] · [link](https://www.aiaffairs.com/government/senate-nvidia-board-public-testimony-export-controls/) · 📅 Thu, 17 Dec 2026 15:25:56 +0000
+- [[2026-12-18_radar_Hon_Hai_dismisses_all_Ingrasys|Hon Hai dismisses all Ingrasys staff over alleged Nvidia chip sales to China]] · [link](https://www.aiaffairs.com/news/hon-hai-dismisses-ingrasys-staff-nvidia-chips/) · 📅 Thu, 17 Dec 2026 14:20:58 +0000
+- [[2026-12-18_radar_Senator_Tim_Scott_to_question_|Senator Tim Scott to question Howard Lutnick on Nvidia chip exports to China]] · [link](https://www.aiaffairs.com/government/tim-scott-lutnick-nvidia-chip-export-controls-hearing/) · 📅 Thu, 17 Dec 2026 13:10:55 +0000
 - [[2026-12-17_radar_Nvidia_Reportedly_Extends_AI_C|Nvidia Reportedly Extends AI Chip Payment Terms For Top Customers – Stops Sale Of Approved Chips To Chinese Customers]] · [link](https://digestai.news/story/nvidia-grants-amazon-and-meta-extended-payment-terms-for-ai-chips?utm_source=rss) · 📅 Tue, 15 Dec 2026 05:50:14 GMT
 - [[2026-12-17_radar_China_says_Trump_was_willing_t|China says Trump was willing to export more chips as US senators seek tighter controls]] · [link](https://www.aiaffairs.com/government/china-trump-xi-chip-exports-congress-controls/) · 📅 Wed, 16 Dec 2026 17:50:57 +0000
 - [[2026-12-15_radar_Four_senators_ask_Lutnick_to_h|Four senators ask Lutnick to halt Nvidia chip export licences]] · [link](https://www.aiaffairs.com/government/senators-lutnick-nvidia-chip-export-licences/) · 📅 Mon, 14 Dec 2026 22:20:55 +0000

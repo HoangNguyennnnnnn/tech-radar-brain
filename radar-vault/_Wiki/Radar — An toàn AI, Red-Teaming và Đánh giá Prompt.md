@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Red Teaming
 - Jailbreak
@@ -16,6 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-11-23'
 ---
 
@@ -29,7 +29,7 @@ updated: '2026-11-23'
 - Decepticon vận hành agent Red Team tự túc chuyên xâm nhập và đánh giá an ninh mạng.
 - G0DM0D3 cung cấp giao diện chat đa mô hình chuyên biệt cho nghiên cứu nhận thức AI và red teaming.
 - [[Radar — An ninh, Kiểm thử và Đánh giá AI|gpt-instruct]] phát hành bộ công cụ và prompt jailbreak dòng OpenAI Codex để đánh giá ranh giới an toàn.
-- REA (Reverse Engineer Anything) kết nối agent với các công cụ phân tích ngược binary, Electron và assembly.
+- REA (Reverse Engineer Anything) kết nối agent với các công cụ phân tích ngược binary, [[Radar — Tối ưu hóa kiến trúc ứng dụng OpenCode với ngôn ngữ Rust|Electron]] và assembly.
 
 ## Chi tiết
 

@@ -1,8 +1,16 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["SCALPEL", "Robot Code Policies", "LIBERO Benchmark", "Policy Patching"]
-updated: 2026-12-17
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- SCALPEL
+- Robot Code Policies
+- LIBERO Benchmark
+- Policy Patching
+updated: '2026-12-18'
 status: draft
 source_count: 1
 ---
@@ -25,3 +33,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-17_radar_SCALPEL_a_SCoped_Action-Level_|SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies]] · [link](https://arxiv.org/abs/2612.23648) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Suy luận đặc tả phần mềm ẩn bằng phương pháp Neuro-symbolic]]

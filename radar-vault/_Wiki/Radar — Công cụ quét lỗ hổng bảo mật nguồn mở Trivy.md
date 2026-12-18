@@ -23,8 +23,8 @@ updated: 2026-12-17
 ## Điểm chính
 
 - Trivy (phát triển bởi Aqua Security) là công cụ quét bảo mật toàn diện cho container, Kubernetes, kho mã nguồn và hạ tầng đám mây.
-- Hỗ trợ phát hiện các lỗ hổng đã biết ([[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point|CVE]]), sai cấu hình hạ tầng (IaC), thông tin nhạy cảm/khóa bí mật bị rò rỉ (secrets) và danh mục phần mềm (SBOM).
-- Hỗ trợ hầu hết các ngôn ngữ lập trình và hệ điều hành phổ biến.
+- Hỗ trợ phát hiện các [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point|lỗ hổng]] đã biết ([[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point|CVE]]), sai cấu hình hạ tầng (IaC), thông tin nhạy cảm/khóa bí mật bị rò rỉ (secrets) và danh mục phần mềm (SBOM).
+- Hỗ trợ hầu hết các [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|ngôn ngữ lập trình]] và hệ điều hành phổ biến.
 - Tích hợp linh hoạt vào quy trình CI/CD qua GitHub Actions, Kubernetes Operator hoặc [[Radar — Công cụ phân tích và Thuật ngữ AI Coding|VS Code]] plugin.
 
 ## Chi tiết

@@ -12,7 +12,7 @@ aliases:
 - Sydney
 - Data Center
 - Claude AI
-updated: '2026-12-17'
+updated: '2026-12-18'
 status: draft
 source_count: 1
 ---
@@ -35,5 +35,6 @@ source_count: 1
 - [[2026-12-17_radar_Macquarie_leases_Sydney_data_c|Macquarie leases Sydney data center to Anthropic for 15-year AI buildout]] · [link](https://digestai.news/story/macquarie-leases-sydney-data-center-to-anthropic-for-15-year-ai-buildo?utm_source=rss) · 📅 Tue, 15 Dec 2026 07:40:03 GMT
 
 ## Liên quan
+- [[Radar — Mở rộng mạng lưới đại lý phân phối Claude tại Đông Á]]
 - [[Radar — Thỏa thuận Trợ giá Trái phiếu Trung tâm Dữ liệu của Anthropic và TeraWulf (chi tiết)]]
 - [[Radar — Thỏa thuận Trợ giá Trái phiếu Trung tâm Dữ liệu của Anthropic và TeraWulf]]

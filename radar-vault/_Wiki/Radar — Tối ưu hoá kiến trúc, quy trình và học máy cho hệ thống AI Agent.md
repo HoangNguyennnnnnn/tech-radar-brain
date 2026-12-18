@@ -12,7 +12,7 @@ aliases:
 - IMPACT
 - RLVR
 - Kintsugi
-updated: '2026-12-09'
+updated: '2026-12-18'
 status: draft
 source_count: 12
 ---
@@ -48,5 +48,6 @@ source_count: 12
 - [[2026-12-09_radar_Kintsugi_Learning_Policies_by_|Kintsugi: Learning Policies by Repairing Executable Knowledge Bases]] · [link](https://arxiv.org/abs/2605.09487) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — An toàn AI, gia cố chống tấn công và biểu diễn xã hội trong hệ thống đa Agent]]
 - [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn]]
 - [[Radar — Nghiên cứu Hệ thống Đa đại lý & Môi trường Đánh giá (Multi-Agent Systems & Evalu]]

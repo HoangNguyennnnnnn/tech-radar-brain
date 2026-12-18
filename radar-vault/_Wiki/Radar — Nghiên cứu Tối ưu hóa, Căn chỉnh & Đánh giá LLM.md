@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - PsiLogic
 - Normalized Rewards
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-07-22'
+updated: '2026-12-18'
 ---
 
 # Nghiên cứu Tối ưu hóa, Căn chỉnh & Đánh giá LLM
@@ -47,6 +47,7 @@ updated: '2026-07-22'
 - [[2026-07-21_radar_Quantifying_Ranking_Uncertaint|Quantifying Ranking Uncertainty in LLM Benchmarks]] · [link](https://arxiv.org/abs/2607.16259) · 📅 Tue, 21 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái]]
 - [[Radar — Đánh giá, Benchmark và Đo lường Năng lực LLM-MLLM (chi tiết)]]
 - [[Radar — Nghiên cứu AI- Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving & (chi tiết)]]
 - [[Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới]]

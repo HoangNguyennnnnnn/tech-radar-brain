@@ -12,7 +12,7 @@ aliases:
 - NablaEngine
 - MuJoCo
 - Soft-Contact Dynamics
-updated: '2026-12-17'
+updated: '2026-12-18'
 status: draft
 source_count: 3
 ---
@@ -37,6 +37,7 @@ source_count: 3
 - [[2026-12-10_radar_NablaEngine_Efficient_Differen|NablaEngine: Efficient Differentiable Simulation with Exact Gradients of Convex Soft-Contact Dynamics for Robotics]] · [link](https://arxiv.org/abs/2612.14423) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khung Mô phỏng Narcissus Đảo ngược Real-to-Sim Cho Robot]]
 - [[Radar — Động lực học và điều khiển robot hình người]]
 - [[Radar — Phối hợp đa robot và lập kế hoạch di chuyển]]
 - [[Radar — Học máy tăng cường (RL) và mô phỏng robot học]]

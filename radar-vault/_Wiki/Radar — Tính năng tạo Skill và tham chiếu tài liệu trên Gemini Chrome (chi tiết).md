@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-12-12'
+updated: '2026-12-18'
 ---
 
 # Tính năng tạo Skill và tham chiếu tài liệu trên Gemini Chrome — Chi tiết
@@ -26,5 +26,6 @@ Google cập nhật tính năng Gemini trên trình duyệt Chrome, hỗ trợ n
 - [[2026-12-12_radar_Gemini_in_Chrome_adds_referenc|Gemini in Chrome adds reference files and auto-skill application]] · [link](https://digestai.news/story/gemini-in-chrome-adds-reference-files-and-auto-skill-application?utm_source=rss) · 📅 Thu, 10 Dec 2026 18:00:00 GMT
 
 ## Liên quan
+- [[Radar — Tính năng tự động hóa tác vụ định kỳ trên Google Gemini]]
 - [[Radar — Mở rộng hệ sinh thái ứng dụng kết nối trên Google Gemini]]
 - [[Radar — Bộ mô hình nhận dạng giọng nói Gemini Transcribe 1 và Live 1]]

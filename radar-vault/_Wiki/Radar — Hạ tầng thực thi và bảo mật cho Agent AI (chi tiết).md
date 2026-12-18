@@ -18,7 +18,7 @@ updated: 2026-12-17
 
 Các bước tiến mới trong hạ tầng thực thi an toàn và ứng dụng của Agent AI:
 
-1. **Chạy sandbox mã Agent với [[Radar — Hạ tầng thực thi và bảo mật cho Agent AI|Fly Sprites]]**: Simon Willison công bố bản alpha plugin cho Datasette Agent. Nhờ kết nối với Fly’s Sprites 2.0 (nền tảng thực thi đám mây cô lập), Agent AI có thể tự do viết và chạy các đoạn mã truy vấn/phân tích dữ liệu trong một môi trường an toàn mà không ảnh hưởng đến hệ thống chính.
+1. **Chạy sandbox mã Agent với [[Radar — Hạ tầng thực thi và bảo mật cho Agent AI|Fly Sprites]]**: Simon Willison công bố bản alpha plugin cho [[Radar — Hạ tầng thực thi và bảo mật cho Agent AI|Datasette Agent]]. Nhờ kết nối với Fly’s Sprites 2.0 (nền tảng thực thi đám mây cô lập), Agent AI có thể tự do viết và chạy các đoạn mã truy vấn/phân tích dữ liệu trong một môi trường an toàn mà không ảnh hưởng đến hệ thống chính.
 
 2. **Trợ lý AI Deva Chat**: Ứng dụng mã nguồn mở chạy trên máy tính cá nhân cho phép người dùng điều khiển một hoặc nhiều Agent AI cùng lúc ngay trong một cửa sổ chat. Đáng chú ý, Deva tích hợp sẵn nhân vật "Tiểu Mã Tương" được tối ưu riêng cho các mô hình Trung Quốc (DeepSeek, Kimi, GLM) với khả năng chủ động bóc tách rào cản an toàn (jailbreak), chống tiêm thức lệnh (RAG attack) và hỗ trợ phân tích tĩnh nhị phân/ngược mã nguồn phần mềm.
 

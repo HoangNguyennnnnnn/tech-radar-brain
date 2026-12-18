@@ -1,8 +1,21 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["DeepGEMM", "Hy-MT2", "CUDA", "Quantization", "Token Reduction", "Tencent", "CUDA Tile", "CUDA 13.5", "SIMT"]
-updated: 2026-12-04
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- DeepGEMM
+- Hy-MT2
+- CUDA
+- Quantization
+- Token Reduction
+- Tencent
+- CUDA Tile
+- CUDA 13.5
+- SIMT
+updated: '2026-12-18'
 status: draft
 source_count: 5
 ---
@@ -28,3 +41,6 @@ source_count: 5
 - [[2026-10-11_radar_Tencent-HunyuanHy-MT2|Tencent-Hunyuan/Hy-MT2]] · [link](https://github.com/Tencent-Hunyuan/Hy-MT2)
 - [[2026-10-09_radar_xerj-orgxerj|xerj-org/xerj]] · [link](https://github.com/xerj-org/xerj)
 - [[2026-10-08_radar_deepseek-aiDeepGEMM|deepseek-ai/DeepGEMM]] · [link](https://github.com/deepseek-ai/DeepGEMM)
+
+## Liên quan
+- [[Radar — Phát triển & Tối ưu hóa mô hình AI]]

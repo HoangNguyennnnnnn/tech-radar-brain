@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-12-12
+updated: '2026-12-18'
 ---
 
 # Chẩn đoán sự cố Prompt Cache và nén KV-Cache bằng KVBytePack — Chi tiết
@@ -22,3 +22,6 @@ Trong các vòng lặp multi-turn của agent AI, các thay đổi nhỏ ở c�
 
 ## Nguồn (1)
 - [[2026-12-10_radar_KVBytePack_Diagnosing_Byte-Lev|KVBytePack: Diagnosing Byte-Level Prompt-Cache Breaks and Modeling Byte-Exact KV-Cache Compression]] · [link](https://arxiv.org/abs/2612.14019) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Bộ nhớ Agent và quản lý ngữ cảnh Prompt]]

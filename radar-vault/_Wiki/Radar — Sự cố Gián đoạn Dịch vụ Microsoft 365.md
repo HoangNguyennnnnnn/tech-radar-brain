@@ -10,7 +10,7 @@ aliases:
 - Service Degradation
 - Cloud Outage
 - Infrastructure Glitch
-updated: '2026-12-15'
+updated: '2026-12-18'
 status: draft
 source_count: 1
 ---
@@ -38,5 +38,6 @@ source_count: 1
 - [[2026-12-15_radar_Service_Degradation_on_Microso|Service Degradation on Microsoft 365]] · [link](https://status.cloud.microsoft/#2026-12-14) · 📅 Mon, 14 Dec 2026 15:21:29 +0000
 
 ## Liên quan
+- [[Radar — Rủi ro tạm khóa tài khoản đám mây bất ngờ khi sử dụng AI API]]
 - [[Radar — Sự cố Gián đoạn Hạ tầng CI-CD và Dịch vụ Công nghệ (chi tiết)]]
 - [[Radar — Sự cố Gián đoạn Hạ tầng CI-CD và Dịch vụ Công nghệ]]

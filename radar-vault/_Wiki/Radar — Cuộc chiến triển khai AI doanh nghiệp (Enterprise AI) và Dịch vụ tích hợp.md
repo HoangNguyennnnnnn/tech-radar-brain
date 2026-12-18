@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Dịch vụ tích hợp
 source_count: 5
@@ -9,6 +8,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-12-17'
 ---
 
@@ -21,7 +21,7 @@ updated: '2026-12-17'
 - Microsoft đào tạo đội ngũ bán hàng hạ thấp uy tín của OpenAI, Google và Anthropic nhằm quảng bá hệ thống AI "đầu-cuối" tự phát triển có chi phí tối ưu hơn.
 - Khảo sát của VentureBeat trên 101 doanh nghiệp cho thấy Anthropic Claude dẫn đầu thị phần nền tảng điều phối tác nhân (agent orchestration) với 40%, vượt trội so với Microsoft (18%) và OpenAI (13%).
 - Khoảng cách lớn giữa kỳ vọng và thực tế: 71% doanh nghiệp thừa nhận chỉ có tối đa 25% "tác nhân" đã triển khai là quy trình tự động đa bước thực thụ, phần lớn vẫn là vỏ bọc chatbot (chatbot wrappers).
-- Nền tảng Agentforce của Salesforce gặp khó khăn trong việc thuyết phục khách hàng do dữ liệu doanh nghiệp chưa được chuẩn bị tốt và sản phẩm chưa hoàn thiện.
+- Nền tảng [[Radar — Thử nghiệm hỗ trợ khách hàng đa phương thức Glimpse của Salesforce và SharkNinja|Agentforce]] của Salesforce gặp khó khăn trong việc thuyết phục khách hàng do dữ liệu doanh nghiệp chưa được chuẩn bị tốt và sản phẩm chưa hoàn thiện.
 - Xuất hiện làn sóng dịch vụ triển khai AI trị giá hàng tỷ USD, nổi bật là liên doanh Ode với Anthropic (trị giá 1,5 tỷ USD, mua lại startup Fractional AI) nhằm đưa kỹ sư trực tiếp đến văn phòng khách hàng để tích hợp hệ thống.
 
 ## Chi tiết

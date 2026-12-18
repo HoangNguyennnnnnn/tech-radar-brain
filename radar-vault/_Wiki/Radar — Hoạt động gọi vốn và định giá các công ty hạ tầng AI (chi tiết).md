@@ -18,7 +18,7 @@ updated: 2026-12-17
 
 Lĩnh vực hạ tầng và an toàn AI ghi nhận các vòng gọi vốn quy mô lớn:
 - **[[Radar — Hoạt động gọi vốn và định giá các công ty hạ tầng AI|Fireworks AI]]**: Nền tảng chuyên cung cấp công cụ và hạ tầng cho nhà phát triển chạy/huấn luyện mô hình mã nguồn mở đang đàm phán định giá 32 tỷ USD.
-- **NetBox Labs**: Đóng vòng Series C trị giá 85 triệu USD do Lead Edge Capital dẫn dắt, cùng sự tham gia của Cisco Investments và Grafana Labs. Công ty chuyên tự động hóa trung tâm dữ liệu AI này ghi nhận doanh thu định kỳ hàng năm (ARR) tăng 400% từ tháng 7/2025.
+- **NetBox Labs**: Đóng vòng Series C trị giá 85 triệu USD do [[Radar — Hoạt động gọi vốn và định giá các công ty hạ tầng AI|Lead Edge Capital]] dẫn dắt, cùng sự tham gia của Cisco Investments và Grafana Labs. Công ty chuyên tự động hóa trung tâm dữ liệu AI này ghi nhận doanh thu định kỳ hàng năm (ARR) tăng 400% từ tháng 7/2025.
 - **Cyera**: Startup an ninh mạng AI đạt định giá 20 tỷ USD sau vòng Series H trị giá 1 tỷ USD do Cyberstarts dẫn dắt. Cyera phát triển nền tảng Omni và công cụ Agent Guardian giúp giám sát và kiểm soát hành vi của các Agent AI theo thời gian thực. Doanh thu hàng năm của Cyera ước đạt gần 400 triệu USD.
 
 ---

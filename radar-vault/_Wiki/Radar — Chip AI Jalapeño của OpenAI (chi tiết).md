@@ -16,7 +16,7 @@ updated: 2026-12-17
 
 ## Tổng hợp đầy đủ
 
-OpenAI đã thử nghiệm thành công chip suy luận tự phát triển đầu tiên mang tên [[Radar — Chip AI Jalapeño của OpenAI|Jalapeño]]. Trong bài kiểm tra hiệu năng độc lập do SemiAnalysis thực hiện, chip này đã chạy mô hình AI 816 tỷ tham số của Meta và đạt lưu lượng xử lý trên mỗi watt điện cao gấp 17 lần so với kiến trúc GPU Vera Rubin thế hệ mới của NVIDIA. Kết quả này đánh dấu bước tiến quan trọng của OpenAI trong nỗ lực tự chủ phần cứng, giúp tối ưu hóa chi phí vận hành hạ tầng cho các tác vụ Agent AI phức tạp trong tương lai.
+OpenAI đã thử nghiệm thành công chip suy luận tự phát triển đầu tiên mang tên [[Radar — Chip AI Jalapeño của OpenAI|Jalapeño]]. Trong bài kiểm tra hiệu năng độc lập do [[Radar — Chip AI Jalapeño của OpenAI|SemiAnalysis]] thực hiện, chip này đã chạy mô hình AI 816 tỷ tham số của Meta và đạt lưu lượng xử lý trên mỗi watt điện cao gấp 17 lần so với kiến trúc GPU Vera Rubin thế hệ mới của NVIDIA. Kết quả này đánh dấu bước tiến quan trọng của OpenAI trong nỗ lực tự chủ phần cứng, giúp tối ưu hóa chi phí vận hành hạ tầng cho các tác vụ Agent AI phức tạp trong tương lai.
 
 ---
 

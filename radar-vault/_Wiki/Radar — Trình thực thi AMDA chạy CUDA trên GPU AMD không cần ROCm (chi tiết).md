@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-17
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-18'
 status: draft
 source_count: 1
 ---
@@ -20,3 +24,6 @@ Công cụ này hoạt động bằng cách chèn thư viện tương thích qua
 
 ## Nguồn (1)
 - [[2026-12-17_radar_Show_HN_AMDA_Run_CUDA_Binaries|Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)]] · [link](https://github.com/cleett/amda) · 📅 Tue, 15 Dec 2026 15:21:50 +0000
+
+## Liên quan
+- [[Radar — Tối ưu hóa kiến trúc ứng dụng OpenCode với ngôn ngữ Rust]]

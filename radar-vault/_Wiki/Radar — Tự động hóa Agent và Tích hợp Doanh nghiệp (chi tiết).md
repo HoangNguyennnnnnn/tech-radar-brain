@@ -1,32 +1,58 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-12-17
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
+updated: 2026-12-18
 status: draft
-source_count: 15
+source_count: 29
 ---
 
 # Tự động hóa Agent và Tích hợp Doanh nghiệp — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]] · 15 nguồn · 🗓 2026-12-17
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]] · 29 nguồn · 🗓 2026-12-18
 
 ## Tổng hợp đầy đủ
 
 # TỔNG HỢP TIN CÔNG NGHỆ: SỰ PHÁT TRIỂN CỦA AI AGENT TRONG DOANH NGHIỆP
 
 *   **Xu hướng chung & Số liệu thực tế:** 
-    *   Các ứng dụng [[AI Agent]] trong môi trường doanh nghiệp đang dịch chuyển mạnh mẽ từ mô hình tương tác dạng chat đơn thuần / phản hồi thụ động sang sử dụng hệ thống AI agent tự điều hành, chủ động tương tác và chia sẻ quy trình.
+    *   Các ứng dụng [[AI Agent]] trong môi trường doanh nghiệp đang dịch chuyển mạnh mẽ từ mô hình tương tác dạng chat đơn thuần / phản hồi thụ động sang sử dụng hệ thống AI agent tự điều hành, chủ động tương tác, chia sẻ quy trình và thực hiện các tác vụ phức tạp.
     *   Năm 2026 đánh dấu sự chuyển dịch sang "Agentic Enterprise" (doanh nghiệp vận hành bằng [[AI Agent]]), nơi các agent không còn chỉ là chatbot mà đã có khả năng điều khiển giao diện phần mềm (như Skydive của OpenAI), tự động hóa quy trình làm việc phức tạp và phối hợp theo nhóm.
     *   Dữ liệu từ OpenAI cho thấy tỷ lệ token đầu ra được tạo bởi các agent ở khách hàng doanh nghiệp đã tăng từ 38% (tháng 5/2026) lên 76% (tháng 11/2026). Tất cả các ngành được theo dõi đều ghi nhận agent chiếm hơn một nửa lượng token đầu ra, dẫn đầu là ngành sản xuất (82%) và tài chính/bảo hiểm (62%).
+
 *   **Anthropic:** 
     *   Ra mắt trang "Explore" dành cho khách hàng Team và Enterprise, cho phép nhân viên tìm kiếm, sao chép và tùy biến các bảng điều khiển, máy tính hoặc ứng dụng nhỏ (Artifacts) do Claude tạo ra.
     *   Tính đến tháng 10/2026, ghi nhận có tới 43.000 agent hoạt động song song so với 5.300 nhân viên. Thời lượng và độ phức tạp của nhiệm vụ giao cho agent tăng mạnh: tỷ lệ sản lượng dành cho các tác vụ kéo dài trên một tuần làm việc của con người tăng từ 4% (tháng 3) lên 70% (tháng 10).
     *   Giới thiệu chỉ số "Team scaling factor" (từ 0,38 đến 0,91 qua 14 bài kiểm tra), chứng minh tính hiệu quả của mô hình phối hợp đa agent: đội 100 agent đạt 95% điểm số mục tiêu nhanh gấp 10 lần đội 10 agent nhưng chi phí token chỉ tăng 1,14 lần. Khả năng này đã được thử nghiệm thực tế trong thiết kế thuốc chống thể và điều khiển kính hiển vi quan sát sinh học.
-*   **Google:** Cho phép các trợ lý Gemini Team Minis sở hữu tài khoản Google Workspace độc lập. Điều này giúp AI có thể tham gia vào các tài liệu làm việc chung như một cộng sự mà vẫn duy trì ranh giới bảo mật, không tự động truy cập vào thông tin cá nhân riêng tư của nhân viên khác.
-*   **IBM:** Các nhà nghiên cứu ra mắt mô hình kiến trúc CUGA Agent với khả năng vận hành dựa trên tín hiệu sự kiện (event-driven). Ví dụ ứng dụng GitHub Watcher có thể tự động "thức dậy" định kỳ, quét các pull request/issue trên GitHub và chủ động gửi báo cáo tổng hợp vào kênh Discord của nhóm phát triển mà không cần bất kỳ ai nhập câu lệnh kích hoạt.
-*   **Hạ tầng và quản trị:** Các nhà cung cấp hạ tầng như AWS đang tập trung vào việc giải quyết vấn đề "chi phí không thể dự đoán" và "[[Radar — Quản trị và an toàn AI|rủi ro]] dữ liệu cũ" thông qua các công cụ quản trị tập trung.
+    *   Phối hợp cùng Arm phát triển giải pháp MHS (Model Hardware Standard), mở rộng khả năng cho phép các AI agent điều khiển trực tiếp các thiết bị vật lý.
 
-## Nguồn (15)
+*   **NVIDIA:**
+    *   Phát triển các khung làm việc (framework) như OpenShell và NeMo Relay, tập trung vào tính bền vững, khả năng kiểm toán và bảo mật cho các agent vận hành trong môi trường mô phỏng hoặc thực tế.
+
+*   **Google:** 
+    *   Cho phép các trợ lý Gemini Team Minis sở hữu tài khoản Google Workspace độc lập. Điều này giúp AI có thể tham gia vào các tài liệu làm việc chung như một cộng sự mà vẫn duy trì ranh giới bảo mật, không tự động truy cập vào thông tin cá nhân riêng tư của nhân viên khác.
+
+*   **IBM:** 
+    *   Các nhà nghiên cứu ra mắt mô hình kiến trúc CUGA Agent với khả năng vận hành dựa trên tín hiệu sự kiện (event-driven). Ví dụ ứng dụng GitHub Watcher có thể tự động "thức dậy" định kỳ, quét các pull request/issue trên GitHub và chủ động gửi báo cáo tổng hợp vào kênh Discord của nhóm phát triển mà không cần bất kỳ ai nhập câu lệnh kích hoạt.
+
+*   **Hạ tầng và quản trị:** 
+    *   Các nhà cung cấp hạ tầng như AWS đang tập trung vào việc giải quyết vấn đề "chi phí không thể dự đoán" và "[[Radar — Quản trị và an toàn AI|rủi ro]] dữ liệu cũ" thông qua các công cụ quản trị tập trung.
+    *   Tăng cường các giải pháp kỹ thuật (như OpenShell, NeMo Relay) nhằm đảm bảo tính bền vững, khả năng kiểm toán và bảo mật cho mô hình agent trong môi trường doanh nghiệp.
+
+## Nguồn (29)
+- [[2026-12-18_radar_Anthropic_adds_quick_write_dic|Anthropic adds quick write dictation across desktop apps]] · [link](https://www.aiaffairs.com/technology/anthropic-quick-write-desktop-dictation-voice/) · 📅 Thu, 17 Dec 2026 21:05:55 +0000
+- [[2026-12-18_radar_Anthropic_adds_quick_write_and|Anthropic adds quick write and live translation features to Claude desktop and mobile]] · [link](https://digestai.news/story/anthropic-adds-quick-write-and-live-translation-features-to-claude-des?utm_source=rss) · 📅 Thu, 17 Dec 2026 19:25:02 GMT
+- [[2026-12-18_radar_Perplexity_releases_coding_age|Perplexity releases coding agent for local, remote and cloud use]] · [link](https://digestai.news/story/perplexity-releases-coding-agent-for-local-remote-and-cloud-use?utm_source=rss) · 📅 Thu, 17 Dec 2026 21:20:00 GMT
+- [[2026-12-18_radar_BlinkAgent_Rethinking_On-Devic|BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents]] · [link](https://arxiv.org/abs/2612.26032) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+- [[2026-12-18_radar_Controlling_and_Tracing_Durabl|Controlling and Tracing Durable Simulation Agents with OpenShell and NVIDIA NeMo Relay]] · [link](https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/) · 📅 2026-12-17T21:44:29Z
+- [[2026-12-18_radar_Ground_Agents_in_Business_Cont|Ground Agents in Business Context with NVIDIA Auto-Ontology]] · [link](https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/) · 📅 2026-12-16T22:54:13Z
+- [[2026-12-18_radar_Ramp_raises_3B_at_78B_valuatio|Ramp raises $3B at $78B valuation to build AI tools]] · [link](https://digestai.news/story/ramp-raises-3b-at-78b-valuation-to-build-ai-tools?utm_source=rss) · 📅 Wed, 16 Dec 2026 17:09:05 GMT
+- [[2026-12-18_radar_Execs_New_Playbook_AI_Agents_f|Execs' New Playbook: AI Agents for Digital Labor]] · [link](https://digestai.news/story/execs-new-playbook-ai-agents-for-digital-labor?utm_source=rss) · 📅 Wed, 16 Dec 2026 15:18:46 GMT
+- [[2026-12-18_radar_JPMorgan_rolls_out_more_than_2|JPMorgan rolls out more than 25 AI agents to nearly 11,000 advisers]] · [link](https://www.aiaffairs.com/corporate/jpmorgan-wealth-advisers-25-ai-agents/) · 📅 Thu, 17 Dec 2026 17:55:55 +0000
+- [[2026-12-18_radar_Nexosai_Survey_Finds_One_in_Si|Nexos.ai Survey Finds One in Six Workers Use Own AI Agents]] · [link](https://digestai.news/story/nexos-ai-survey-finds-one-in-six-workers-use-own-ai-agents?utm_source=rss) · 📅 Wed, 16 Dec 2026 15:46:44 GMT
+- [[2026-12-18_radar_Meta_opens_the_voice_model_beh|Meta opens the voice model behind Muse to outside app developers]] · [link](https://www.aiaffairs.com/technology/meta-muse-voice-model-developers-api/) · 📅 Thu, 17 Dec 2026 20:45:55 +0000
+- [[2026-12-18_radar_Meta_expands_Muse_personal_AI_|Meta expands Muse personal AI agent to Israel]] · [link](https://digestai.news/story/meta-expands-muse-personal-ai-agent-to-israel?utm_source=rss) · 📅 Thu, 17 Dec 2026 08:41:06 GMT
+- [[2026-12-18_radar_Anthropic_and_Arm_extend_AI_ag|Anthropic and Arm extend AI agent standard to chips and robots]] · [link](https://digestai.news/story/anthropic-expands-model-hardware-standard-with-arm?utm_source=rss) · 📅 Wed, 16 Dec 2026 00:00:00 GMT
+- [[2026-12-18_radar_ExtraHops_Kanaiya_Vasani_outli|ExtraHop’s Kanaiya Vasani outlines AI-driven SOC redesign for machine-speed threats]] · [link](https://digestai.news/story/extrahops-kanaiya-vasani-outlines-ai-driven-soc-redesign-for-machine-s?utm_source=rss) · 📅 Wed, 16 Dec 2026 16:24:01 GMT
 - [[2026-12-17_radar_OpenAI_says_agents_made_76_of_|OpenAI says agents made 76% of enterprise output tokens in November 2026]] · [link](https://www.aiaffairs.com/corporate/openai-agentic-tools-enterprise-output-november-2026/) · 📅 Wed, 16 Dec 2026 13:45:55 +0000
 - [[2026-12-17_radar_Anthropic_has_43000_AI_agents_|😺 Anthropic has 43,000 AI agents at work]] · [link](https://www.theneuron.ai/newsletter/anthropic-has-43-000-ai-agents-at-work/) · 📅 2026-12-16T09:30:16.909Z
 - [[2026-12-17_radar_Everything_That_Happened_in_AI|Everything That Happened in AI Today (Wednesday, December 16, 2026)]] · [link](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/) · 📅 2026-12-15T16:00:00.000Z

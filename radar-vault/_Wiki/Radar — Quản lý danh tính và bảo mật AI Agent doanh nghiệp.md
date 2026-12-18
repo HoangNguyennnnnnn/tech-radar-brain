@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - NanoClaw
 - Saviynt
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-10'
+updated: '2026-12-18'
 ---
 
 # Quản lý danh tính và bảo mật AI Agent doanh nghiệp
@@ -40,5 +40,6 @@ updated: '2026-12-10'
 - [[2026-12-10_radar_Perplexity_uses_OpenAIs_Codex_|Perplexity uses OpenAI's Codex, Daybreak, and GPT-6 models for its platform]] · [link](https://digestai.news/story/perplexity-uses-openai-s-codex-daybreak-and-gpt-6-models-for-its-platf?utm_source=rss) · 📅 Fri, 04 Dec 2026 00:00:00 GMT
 
 ## Liên quan
+- [[Radar — Các thương vụ thâu tóm và công cụ đánh giá AI Agent mới]]
 - [[Radar — Mô Hình AI Doanh Nghiệp và Nghiên Cứu Robot Học Từ Google Và NVIDIA]]
 - [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]

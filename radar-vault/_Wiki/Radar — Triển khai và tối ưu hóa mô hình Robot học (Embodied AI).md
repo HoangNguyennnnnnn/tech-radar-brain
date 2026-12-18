@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - SCOUT
 - sigma-Shift
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-15
+updated: '2026-12-18'
 ---
 
 # Triển khai và tối ưu hóa mô hình Robot học (Embodied AI)
@@ -41,3 +41,6 @@ updated: 2026-12-15
 - [[2026-12-15_radar_Kin-Pi_Physics-Normalized_Poli|Kin-$\Pi$: Physics-Normalized Policies for Zero-Shot Humanoid Control]] · [link](https://arxiv.org/abs/2612.18220) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 - [[2026-12-15_radar_What_Does_GPT-6-Astra_Score_Wh|What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?]] · [link](https://arxiv.org/abs/2612.17522) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 - [[2026-12-15_radar_One_More_Look_and_Itll_Explode|One More Look and It'll Explode: LLM-Controlled Robots Lose Reachable Goals Before They Look Again]] · [link](https://arxiv.org/abs/2612.18240) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Khung Điều hướng Thị giác Hai Chế độ LARO]]

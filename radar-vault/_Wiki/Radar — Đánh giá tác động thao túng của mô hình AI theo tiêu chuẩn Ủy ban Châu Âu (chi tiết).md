@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 2
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-12
+updated: '2026-12-18'
 ---
 
 # Đánh giá tác động thao túng của mô hình AI theo tiêu chuẩn Ủy ban Châu Âu — Chi tiết
@@ -25,3 +25,6 @@ Cuộc kiểm tra thử nghiệm các mô hình hàng đầu như GPT-6 Luna, Cl
 ## Nguồn (2)
 - [[2026-12-12_radar_Open_Standardized_Reporting_fo|Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations]] · [link](https://huggingface.co/blog/evaleval-eu-ai-office) · 📅 Thu, 10 Dec 2026 00:00:00 GMT
 - [[2026-12-12_radar_European_Commission_publishes_|European Commission publishes report on AI manipulation evaluations]] · [link](https://digestai.news/story/european-commission-publishes-report-on-ai-manipulation-evaluations?utm_source=rss) · 📅 Thu, 10 Dec 2026 00:00:00 GMT
+
+## Liên quan
+- [[Radar — Danh mục Kiểm toán và Đánh giá AI Tự do Độc lập]]

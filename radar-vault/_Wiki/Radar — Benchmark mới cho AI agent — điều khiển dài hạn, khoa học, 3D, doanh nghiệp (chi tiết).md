@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 9
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: '2026-12-04'
+updated: '2026-12-18'
 ---
 
 # Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp — Chi tiết
@@ -44,5 +44,6 @@ updated: '2026-12-04'
 - [[2026-11-21_radar_A_Capability_Framework_for_Eva|A Capability Framework for Evaluating Agentic AI Platforms in Regulated Enterprises]] · [link](https://arxiv.org/abs/2611.24039) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Kiểm toán và Đánh giá Lập kế hoạch Chu kỳ Dài cho AI Agent]]
 - [[Radar — Hệ thống Benchmark Đánh giá AI Agent Chuyên biệt]]
 - [[Radar — Chuẩn hóa Bộ Đánh giá (Benchmark) cho AI Agent và Mô hình Chuyên biệt]]

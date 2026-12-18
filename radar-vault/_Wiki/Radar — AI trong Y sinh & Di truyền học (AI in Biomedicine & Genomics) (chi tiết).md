@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-09-14
+updated: '2026-12-18'
 ---
 
 # AI trong Y sinh & Di truyền học (AI in Biomedicine & Genomics) — Chi tiết
@@ -24,3 +24,6 @@ updated: 2026-09-14
 
 ## Nguồn (1)
 - [[2026-09-12_radar_google-deepmindalphagenome|google-deepmind/alphagenome]] · [link](https://github.com/google-deepmind/alphagenome)
+
+## Liên quan
+- [[Radar — Mô hình tìm kiếm dữ liệu y tế bảo mật của Google DeepMind]]

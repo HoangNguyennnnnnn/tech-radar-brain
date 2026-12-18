@@ -10,7 +10,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-04'
+updated: '2026-12-18'
 ---
 
 # Tối ưu hóa Hệ thống và Học tăng cường (Reinforcement Learning)
@@ -41,6 +41,7 @@ updated: '2026-12-04'
 - [[2026-06-24_radar_EMAgnet_Parameter-Space_EMA_Re|EMAgnet: Parameter-Space EMA Regularization for Policy Gradient Self-Play in Large Games]] · [link](https://arxiv.org/abs/2606.23995) · 📅 Wed, 24 Jun 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — An toàn AI, gia cố chống tấn công và biểu diễn xã hội trong hệ thống đa Agent]]
 - [[Radar — Học máy Nâng cao, Học Tăng cường và Điều độ Hệ thống]]
 - [[Radar — Robot học và Học tăng cường (Robotics & Reinforcement Learning)]]
 - [[Radar — Kỹ thuật Huấn luyện, Tinh chỉnh và Tối ưu hóa LLM]]

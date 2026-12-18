@@ -1,36 +1,54 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["BitNet", "DeepGEMM", "Hy-MT2", "ZLUDA", "Reinforcement Learning", "1-bit LLM", "Quantization", "ESP32", "MoE"]
-updated: 2026-12-03
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- BitNet
+- DeepGEMM
+- Hy-MT2
+- ZLUDA
+- Reinforcement Learning
+- 1-bit LLM
+- Quantization
+- ESP32
+- MoE
+- EmbeddingGemma
+updated: '2026-12-18'
 status: draft
-source_count: 6
+source_count: 18
 ---
 
 # Phát triển & Tối ưu hóa mô hình AI
 
-> 🔬 Nghiên cứu · 6 nguồn · 🗓 🔄 Cập nhật 2026-12-03
+> 📄 Thông tin · 18 nguồn · 🗓 🔄 Cập nhật 2026-12-18
 
 ## Điểm chính
 
-- BitNet (1-bit LLMs) tiếp tục phát triển với các mô hình nhúng (embedding) và tối ưu hóa suy luận trên CPU/GPU.
-- DeepGEMM cung cấp thư viện nhân tính toán hiệu năng cao cho các mô hình ngôn ngữ lớn (MoE, FP8/FP4).
-- Hy-MT2 của [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|Tencent]] giới thiệu mô hình dịch thuật "fast-thinking" với khả năng nén cực mạnh (1.25-bit).
-- ZLUDA tiếp tục là giải pháp quan trọng để chạy các tác vụ [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]] trên phần cứng không phải [[NVIDIA]].
-- Đẩy mạnh kỹ thuật lượng tử hóa ([[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|quantization]]) cực thấp (1-bit, 1.25-bit) để chạy mô hình trên thiết bị yếu.
-- BitNet (Microsoft) tiếp tục phát triển framework cho LLM 1-bit, hỗ trợ nhúng (embedding) và suy luận trên CPU.
-- DeepGEMM tối ưu hóa các nhân tính toán (kernel) cho GPU, hỗ trợ đa dạng định dạng (FP8, FP4, BF16).
-- Ứng dụng AI trên phần cứng siêu nhỏ: Chặn quảng cáo [[Radar — Tự động hóa & Trích xuất dữ liệu (OCR-Media)|DNS]] trên ESP32-C3 chỉ với 2 USD.
-- Các tối ưu hóa ở tầng toán tử (kernel) và kiến trúc mô hình giúp tăng tốc độ suy luận và giảm dung lượng phần cứng.
-- Microsoft cập nhật framework [[Radar — Hạ tầng & Gateway cho LLM|bitnet.cpp]] với dòng model nhúng 1-bit và engine VibeASR trên CPU.
-- [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|Tencent]] ra mắt dòng mô hình dịch thuật Hy-MT2 (1.8B đến 30B MoE) và bộ tiêu chí IFMTBench.
-- DeepSeek phát hành thư viện DeepGEMM tối ưu toán tử [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]] BLAS cho FP8, FP4, BF16 và MoE.
+- Google ra mắt EmbeddingGemma cho y sinh; Mistral giới thiệu dòng Nano và Flash (95B-422B tham số) tập trung vào hiệu suất và bảo mật.
+- Các phương pháp mới như Implicit Neural Tokenizers (INT) và Multi-Mask Training (MMT) giúp cải thiện hiệu quả huấn luyện và suy luận.
+- LARS (phương pháp của MIT) giảm 77% bộ nhớ GPU khi huấn luyện; K-Morph hỗ trợ phân tích hình thái tiếng Hàn.
+- NVIDIA Nemotron 3.5 Decision được tinh chỉnh bằng PyTorch để đạt độ chính xác >91% trong các tác vụ phân loại tài chính.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Phát triển & Tối ưu hóa mô hình AI (chi tiết)|Phát triển & Tối ưu hóa mô hình AI — chi tiết]]
 
-## Nguồn (6)
+## Nguồn (18)
+- [[2026-12-18_radar_Digital_World_Models_Foresight|Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure]] · [link](https://arxiv.org/abs/2612.26213) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+- [[2026-12-18_radar_Google_releases_EmbeddingGemma|Google releases EmbeddingGemma for Biomedicine open multimodal model]] · [link](https://digestai.news/story/google-releases-embeddinggemma-for-biomedicine-open-multimodal-model?utm_source=rss) · 📅 Thu, 17 Dec 2026 17:00:00 GMT
+- [[2026-12-18_radar_Implicit_Neural_Tokenizers|Implicit Neural Tokenizers]] · [link](https://arxiv.org/abs/2612.26601) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+- [[2026-12-18_radar_Fast_Block_Diffusion_Training_|Fast Block Diffusion Training via Multi-Mask Context Sharing]] · [link](https://arxiv.org/abs/2612.26899) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+- [[2026-12-18_radar_K-Morph_K-POS_K-Surf_Korean_mo|K-Morph = K-POS + K-Surf: Korean morphological analysis and generation]] · [link](https://arxiv.org/abs/2612.25711) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+- [[2026-12-18_radar_Dromedario_3_Localizing_the_Tu|Dromedario 3: Localizing the T\"ulu 3 Dataset into Italian]] · [link](https://arxiv.org/abs/2612.26382) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+- [[2026-12-18_radar_Fine-Tune_NVIDIA_Nemotron_35_D|Fine-Tune NVIDIA Nemotron 3.5 Decision with PyTorch]] · [link](https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/) · 📅 2026-12-17T17:15:10Z
+- [[2026-12-18_radar_Granite_Switch_412_Augmenting_|Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch]] · [link](https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2) · 📅 Thu, 17 Dec 2026 17:52:43 GMT
+- [[2026-12-18_radar_Mistral_releases_two_downloada|Mistral releases two downloadable AI models to challenge Chinese rivals]] · [link](https://www.aiaffairs.com/technology/mistral-nano-flash-5-open-weight-chinese-models/) · 📅 Thu, 17 Dec 2026 19:10:54 +0000
+- [[2026-12-18_radar_Mistral_5_Nano_and_Flash|Mistral 5 Nano and Flash]] · [link](https://mistral.ai/news/mistral-5/) · 📅 Thu, 17 Dec 2026 18:33:57 +0000
+- [[2026-12-18_radar_Mistral_AI_releases_Nano_and_F|Mistral AI releases Nano and Flash models with open weights and cyber defense focus]] · [link](https://digestai.news/story/mistral-ai-releases-nano-and-flash-models-with-open-weights-and-cyber?utm_source=rss) · 📅 Thu, 17 Dec 2026 12:00:06 GMT
+- [[2026-12-18_radar_MIT_researchers_introduce_LARS|MIT researchers introduce LARS method to cut AI model memory use]] · [link](https://digestai.news/story/mit-researchers-introduce-lars-method-to-cut-ai-model-memory-use?utm_source=rss) · 📅 Thu, 17 Dec 2026 21:00:00 GMT
 - [[2026-10-18_radar_pollen-roboticsmicroduck|pollen-robotics/microduck]] · [link](https://github.com/pollen-robotics/microduck)
 - [[2026-10-16_radar_vosenZLUDA|vosen/ZLUDA]] · [link](https://github.com/vosen/ZLUDA)
 - [[2026-10-14_radar_microsoftBitNet|microsoft/BitNet]] · [link](https://github.com/microsoft/BitNet)
@@ -39,9 +57,6 @@ source_count: 6
 - [[2026-10-07_radar_M-Abozaidesp32-c3-adblock|M-Abozaid/esp32-c3-adblock]] · [link](https://github.com/M-Abozaid/esp32-c3-adblock)
 
 ## Liên quan
-- [[Radar — Mô hình AI Nhẹ, Lượng hóa 1-bit & Dịch thuật Đa ngôn ngữ]]
-- [[Radar — Tối ưu hóa và Mô hình AI chuyên biệt]]
-- [[Radar — Hạ tầng phần cứng, chip AI và các vấn đề năng lượng, môi trường]]
-- [[Radar — Kỹ thuật & Phát triển phần cứng]]
-- [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU (chi tiết)]]
 - [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU]]
+- [[Radar — Mô hình tìm kiếm dữ liệu y tế bảo mật của Google DeepMind (chi tiết)]]
+- [[Radar — Mô Hình AI Doanh Nghiệp và Nghiên Cứu Robot Học Từ Google Và NVIDIA]]

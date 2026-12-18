@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Anthropic
 - OpenAI
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-15'
+updated: '2026-12-18'
 ---
 
 # Quản trị và an toàn AI
@@ -49,6 +49,7 @@ updated: '2026-12-15'
 - [[2026-12-13_radar_Anthropics_first_major_investo|Anthropic’s first major investor calls for halt to stronger AI training]] · [link](https://www.aiaffairs.com/markets/anthropic-investor-jaan-tallinn-halt-ai-model-training/) · 📅 Sat, 12 Dec 2026 16:40:56 +0000
 
 ## Liên quan
+- [[Radar — Vấn đề, Rủi ro và Quản trị AI]]
 - [[Radar — Rủi ro Tập trung trong Chuỗi Cung ứng Dữ liệu AI]]
 - [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người]]
 - [[Radar — An toàn AI, Khả năng Giám sát & Độ Tin cậy Lý giải]]

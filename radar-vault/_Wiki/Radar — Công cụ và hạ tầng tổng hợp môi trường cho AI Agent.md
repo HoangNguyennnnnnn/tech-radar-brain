@@ -1,10 +1,20 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["ToolVisor", "MetaEnv", "RefCompiler", "RPOS", "NVIDIA cuOpt", "DSA"]
-updated: 2026-12-15
-status: draft
+aliases:
+- ToolVisor
+- MetaEnv
+- RefCompiler
+- RPOS
+- NVIDIA cuOpt
+- DSA
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: 2026-12-15
 ---
 
 # Công cụ và hạ tầng tổng hợp môi trường cho AI Agent
@@ -19,7 +29,7 @@ source_count: 7
 - RefCompiler biên dịch đặc tả khai báo trên các tham chiếu dữ liệu ẩn (opaque data handles), đạt độ trung thực số liệu 97.9% và giảm đến 99.3% token ngữ cảnh.
 - RPOS trích xuất các kỹ năng thứ tự một phần (partial-order skills) từ vết hoạt động của agent, giảm 86.97% lượng token truy vấn trực tuyến trên $\tau$ 3-Retail.
 - Kỹ năng Discovery MIP trên NVIDIA cuOpt cho phép coding agent tự phát hiện và tối ưu thuật toán quy hoạch tuyến tính số nguyên tái sử dụng được.
-- Nghiên cứu từ Bài 31 chỉ ra rằng hiệu chỉnh truy xuất công cụ (retriever calibration) vượt qua được cổng đánh giá dữ liệu out-of-fold, trong khi hiệu chỉnh lắp ghép ngữ cảnh lại thất bại trên các LLM nhỏ.
+- Nghiên cứu từ Bài 31 chỉ ra rằng hiệu chỉnh truy xuất công cụ (retriever [[Radar — Khung Hiệu chỉnh Độ Tin cậy C2Align Cho LLM Agent Trong Dự đoán Lâm sàng|calibration]]) vượt qua được cổng đánh giá dữ liệu out-of-fold, trong khi hiệu chỉnh lắp ghép ngữ cảnh lại thất bại trên các LLM nhỏ.
 
 ## Chi tiết
 

@@ -11,7 +11,7 @@ aliases:
 - EgoExoWM
 - Latent Graph
 - Agent-Environment Factorization
-updated: '2026-12-12'
+updated: '2026-12-18'
 status: draft
 source_count: 2
 ---
@@ -36,6 +36,8 @@ source_count: 2
 - [[2026-12-10_radar_EgoExoWM_Agent-Environment_Fac|EgoExoWM: Agent-Environment Factorization for World Models]] · [link](https://arxiv.org/abs/2612.13857) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Sai lệch Khi Sử dụng Mô hình Thế giới Làm Đánh giá Viên Cho Robot]]
+- [[Radar — Nhận dạng Hệ thống Tự thích ứng Cho Robot Dựa Trên Mô hình Thế giới]]
 - [[Radar — Robot, AI Thể hóa & Bộ nhớ Mô hình Thế giới]]
 - [[Radar — 1. Hệ thống AI cho Robot & Điều khiển thực tế]]
 - [[Radar — Khung thế giới và mô hình hành động thế giới trong robot (chi tiết)]]

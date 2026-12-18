@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Thinking Models
 - On-Policy Self-Distillation
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-05'
+updated: '2026-12-18'
 ---
 
 # Đổi mới trong Tối ưu hóa Chuỗi Suy luận và Mô hình Diffusion LLM
@@ -39,4 +39,5 @@ updated: '2026-12-05'
 - [[2026-12-05_radar_Multi-Hop_Attention_Graph_Samp|Multi-Hop Attention Graph Sampling for Masked Diffusion LLMs]] · [link](https://arxiv.org/abs/2612.06029) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Quy trình Huấn luyện và Chưng cất Hậu Huấn luyện cho LLM]]
 - [[Radar — Tối ưu hoá Suy luận và Giải mã Dự đoán (Speculative Decoding)]]

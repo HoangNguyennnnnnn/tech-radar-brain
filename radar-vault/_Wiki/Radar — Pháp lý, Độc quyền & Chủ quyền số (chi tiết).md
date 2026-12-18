@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-07-22'
+updated: '2026-12-18'
 ---
 
 # Pháp lý, Độc quyền & Chủ quyền số — Chi tiết
@@ -28,4 +28,5 @@ updated: '2026-07-22'
 - [[2026-07-17_radar_Telegram_shortlinks_knocked_of|Telegram shortlinks knocked offline over sanctioned VPN connection]] · [link](https://www.theregister.com/security/2026/07/16/telegram-shortlinks-knocked-offline-over-sanctioned-vpn-connection/5271964) · 📅 Thu, 16 Jul 2026 12:07:00 +0200
 
 ## Liên quan
+- [[Radar — Thỏa thuận giữa Google và FTC về tính năng AI trong Tìm kiếm và Môi trường học]]
 - [[Radar — Pháp lý & Bản quyền số]]

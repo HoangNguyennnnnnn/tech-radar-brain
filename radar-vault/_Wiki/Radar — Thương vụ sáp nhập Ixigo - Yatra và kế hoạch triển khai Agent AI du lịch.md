@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["ixigo", "Yatra India", "Corporate Travel", "AI Agents", "M&A"]
-updated: 2026-12-17
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- ixigo
+- Yatra India
+- Corporate Travel
+- AI Agents
+- M&A
+updated: '2026-12-18'
 status: draft
 source_count: 1
 ---
@@ -23,3 +32,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-17_radar_Ixigo_buys_Yatra_India_for_108|Ixigo buys Yatra India for ₹1,081.49 crore to merge corporate Travel AI plans]] · [link](https://digestai.news/story/ixigo-buys-yatra-india-for-1-081-49-crore-to-merge-corporate-travel-ai?utm_source=rss) · 📅 Tue, 15 Dec 2026 07:58:03 GMT
+
+## Liên quan
+- [[Radar — Chiến lược tích hợp AI Agent vào kênh phân phối của Ingram Micro]]

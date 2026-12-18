@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - tự cải thiện đệ quy
 - harness
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-18'
 ---
 
 # Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động
@@ -41,3 +41,7 @@ updated: 2026-12-04
 - [[2026-11-21_radar_GUARD_Stabilizing_Recursive_Se|GUARD: Stabilizing Recursive Self-Improvement with Regret Guidance]] · [link](https://arxiv.org/abs/2611.23476) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_GRAFT_Execution-Guided_Genetic|GRAFT: Execution-Guided Genetic Recombination for Agent Design]] · [link](https://arxiv.org/abs/2611.23509) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_EVA-RSI_Recursive_Self-Improve|EVA-RSI: Recursive Self-Improvement of Video Evaluators for Judging Temporal Quality]] · [link](https://arxiv.org/abs/2611.23890) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tự cải tiến Khứ hồi cho Agent AI (Agent RSI)]]
+- [[Radar — Tự cải thiện, sửa lỗi mã nguồn và học từ thất bại của Agent]]

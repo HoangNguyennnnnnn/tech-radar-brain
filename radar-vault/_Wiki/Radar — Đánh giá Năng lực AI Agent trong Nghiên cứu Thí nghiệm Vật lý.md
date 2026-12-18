@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-17'
+updated: '2026-12-18'
 ---
 
 # Đánh giá Năng lực AI Agent trong Nghiên cứu Thí nghiệm Vật lý
@@ -35,5 +35,7 @@ updated: '2026-12-17'
 - [[2026-12-15_radar_Physics_First_Exam_Can_Frontie|Physics First Exam: Can Frontier Agents Complete Foundational Physics Experiments?]] · [link](https://arxiv.org/abs/2612.17605) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Nghiên cứu và Benchmark]]
+- [[Radar — Đánh giá năng lực thao tác vật lý của mô hình AI trên các benchmark thực tế]]
 - [[Radar — Hệ thống Benchmark Đánh giá AI Agent Chuyên biệt]]
 - [[Radar — Ứng dụng NVIDIA Omniverse và AI Agent trong Mô phỏng Vật lý]]

@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-19
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.28076
+published: "Fri, 18 Dec 2026 00:00:00 -0500"
+---
+
+# Text Judges Can't Hear: Prosodic Contrast Sets Expose Systematic Bias in Voice AI Evaluation
+
+> Nguồn: https://arxiv.org/abs/2612.28076 · 📅 Fri, 18 Dec 2026 00:00:00 -0500
+
+arXiv:2612.28076v1 Announce Type: new 
+Abstract: Text-based LLM judges have become a standard evaluation mechanism for voice AI, yet transcript-only evaluation cannot directly verify evidence carried by the waveform. We introduce Prosodic Contrast Sets (PCS), lexically matched audio variants whose pragmatic meaning changes with prosody, together with differentiation and direction-sensitive pragmatic accuracy. We expand PCS from 124 to 216 English items across 12 categories and evaluate Qwen3-Omni, GPT-4o-audio, Gemini Live, text-only systems, and ASR cascades with Qwen, Llama, and Mistral judges. On the expanded set, native differentiation is 0.664 versus 0.448 for text-only, a gap of 0.216 (95% CI [0.184, 0.248], Holm-adjusted p < 0.001, dz = 1.11). Across model families, audio-native systems average 0.641, compared with 0.456 for text-only and 0.471 for cascades. Pragmatic-label accuracy is 78.9% for native voice, 43.7% for text-only, and 46.1% for the cascade. The effect persists with two non-Qwen TTS engines, human speech, and a 30-item Mandarin pilot. A five-rater study over 60 items prefers audio-native responses in 271 of 296 non-tie judgments on marked variants (91.6%), and differentiation correlates with human appropriateness (rho = 0.72). Giving the judge audio raises native appropriateness from 39.6% to 81.3%. These results establish modality bias across sources, model families, prompts, and judges, motivating audio-aware evaluation for voice systems.

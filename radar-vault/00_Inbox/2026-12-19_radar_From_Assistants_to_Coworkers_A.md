@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-19
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.27320
+published: "Fri, 18 Dec 2026 00:00:00 -0500"
+---
+
+# From Assistants to Coworkers: AI Agents in the Enterprise
+
+> Nguồn: https://arxiv.org/abs/2612.27320 · 📅 Fri, 18 Dec 2026 00:00:00 -0500
+
+arXiv:2612.27320v1 Announce Type: new 
+Abstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three dimensions that are often conflated under the word "autonomy": what the agent can do (capability), what it may commit the organization to (authority), and how much work is assigned to it (delegation). Enterprise readiness then depends on whether the capability an agent has shown supports the authority it is granted and the work it is assigned. We propose a framework for analyzing how enterprise agents, including those in current commercial products, are built, connected to company systems, coordinated, evaluated, and governed. The evidence points to three limits on what can be concluded. Better task performance does not by itself ensure that an agent knows when not to act, exercises sound contextual judgment, or recovers safely from errors. Testing individual components does not validate the system built from them. Moreover, benchmark results do not show how an agent performs when work is delegated to it over time. We propose a checklist for reporting evaluations and set out open research problems concerning evaluation, authority, auditing, self-improvement, agents that expand their own authority, groups of agents, and effects on work. We close with Boundary, a reference agent framework that records each permission in a Connection between an Agent and an Enterprise Service, checks every action against the relevant permissions, and stores learned guidance at the Agent, Service type, or Connection level.

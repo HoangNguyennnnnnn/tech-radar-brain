@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-19
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.28253
+published: "Fri, 18 Dec 2026 00:00:00 -0500"
+---
+
+# Teach What the Student Can Execute: Executable Privileged Distillation for Multi-Turn Whole-Slide Agents
+
+> Nguồn: https://arxiv.org/abs/2612.28253 · 📅 Fri, 18 Dec 2026 00:00:00 -0500
+
+arXiv:2612.28253v1 Announce Type: new 
+Abstract: Whole-slide diagnosis is a long-horizon, partially observable decision process: the reader decides where to look and at which magnification, what each field shows, and what to report. On-policy distillation (OPD) from a privileged teacher that sees lesion annotations gives dense per-turn supervision, but many of its targets cannot be executed by the student: the teacher points to lesions that the student cannot yet recognize, answers from views that the student never observes, and reports labels absent from the student's input. We formalize this mismatch as the execution gap and show that it offsets the first-order improvement of OPD. Executable Privileged Distillation (EPD) replaces each teacher target, for navigation, field answers and the report, with the distribution inside a KL ball around the teacher that maximizes the advantage measured on the student's own continuations; a trajectory-level KL budget is split across turns in proportion to the squared advantage span. On CAMELYON16, a Qwen3-VL-8B agent trained with EPD reaches 0.888 test AUROC against 0.809--0.852 for eight OPD and RL baselines trained in the same environment, and it retains reading at 40x, with the highest recall of isolated tumor cells (0.525 vs. 0.198--0.447). On 500 CAMELYON17 slides from five centers it reaches 0.899 AUROC (baselines 0.846--0.866). Code: https://github.com/shipinboluo/EPD.

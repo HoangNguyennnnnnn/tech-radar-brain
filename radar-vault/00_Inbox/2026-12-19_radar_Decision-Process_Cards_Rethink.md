@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-19
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.27947
+published: "Fri, 18 Dec 2026 00:00:00 -0500"
+---
+
+# Decision-Process Cards: Rethinking How RL Claims Are Reported
+
+> Nguồn: https://arxiv.org/abs/2612.27947 · 📅 Fri, 18 Dec 2026 00:00:00 -0500
+
+arXiv:2612.27947v1 Announce Type: new 
+Abstract: Reinforcement learning (RL) is widely used in large language model (LLM) post- training, reasoning, and agent research. Yet reward gains alone do not identify the decision process being improved. The same terms can refer to fixed-data preference fitting, learned-reward optimization, verifiable-reward RL, inference-time search, tool-mediated control, or deployed policy adaptation, each supporting different scientific conclusions. We argue that papers applying RL to LLMs should include Decision-Process Cards (DPC), a tiered report attached to each claim. It records the state or belief, action granularity, reward and cost source, support assumptions, value or uncertainty object, model interface, and adaptation surface. The DPC is a claim-ceiling device, not a requirement that every paper address every RL challenge. Completion-only preference papers require different evidence than RLVR systems, tool-using agents, or deployed adaptive agents. Our qualitative review of representative work identifies technical progress across multiple settings, but finds limited standardization of their boundaries, assumptions, and evidence requirements. Explicit DPC fields would help reviewers and readers assess what was optimized, the supporting data, reward or verifier validity, constraints, and adaptation surface.

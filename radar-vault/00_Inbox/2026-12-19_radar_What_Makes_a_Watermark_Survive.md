@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-19
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.27927
+published: "Fri, 18 Dec 2026 00:00:00 -0500"
+---
+
+# What Makes a Watermark Survive? Understanding Robust Image Watermarking through Representation Margins
+
+> Nguồn: https://arxiv.org/abs/2612.27927 · 📅 Fri, 18 Dec 2026 00:00:00 -0500
+
+arXiv:2612.27927v1 Announce Type: new 
+Abstract: Advances in generative models have driven increasing industry adoption of post-hoc robust image watermarking. Existing methods typically learn robustness through end-to-end training with noise layers. Despite its effectiveness, this paradigm faces three challenges that constrain further progress: deficiency of generalization, lack of interpretability, and neglect of vulnerable bits. To address these challenges, we propose a margin-guided watermarking method. First, we formulate bit decoding as binary classification and selectively reinforce weak bits near decision boundaries, improving robustness to unseen attacks without relying on predefined noise layers. Second, we relate bit-wise margins to decoding stability and theoretically explain when reinforcement improves these margins, providing an interpretable account of watermark robustness. Third, we reinforce the least reliable bits to improve message recovery and prioritize message accuracy over average bit accuracy, emphasizing the practical need for exact identifier recovery. Experiments on three diverse datasets demonstrate strong message-level robustness with a 256-bit effective watermark length under unseen valuemetric and geometric attacks, highlighting generalization without noise-layer training. Moreover, our margin-guided principle improves seven widely used watermarking baselines without retraining their models, demonstrating its transferability. Beyond robustness, our training-free method requires neither pretrained checkpoints nor GPU acceleration, facilitating practical edge deployment. Code is available at https://github.com/charles335cs/WaterMargin

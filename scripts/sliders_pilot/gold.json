@@ -1,0 +1,483 @@
+{
+ "about": "Đáp án cho 83 paper chọn từ radar-vault (lọc 20.653 tóm tắt arXiv 6–12/2026). Gán nhãn bởi Claude ngày 2026-12-18 chỉ từ tiêu đề + tóm tắt: lọc bằng regex rồi đọc từng câu khớp. 'required' = phải có; 'optional' = ca lưng chừng, nêu hay không nêu đều không bị trừ.",
+ "papers": [
+  {
+   "arxiv": "2602.22647",
+   "title": "Vectorizing the Trie: Efficient Constrained Decoding for LLM-based Generative Retrieval on Accelerators"
+  },
+  {
+   "arxiv": "2610.00015",
+   "title": "From Proposal to Verified Effect: Praxa, an Evidence-Bound Harness for Governed AI Agent Execution"
+  },
+  {
+   "arxiv": "2607.26075",
+   "title": "IDP AutoOpt: Agent-Driven Optimization of Document Processing Pipeline Configurations"
+  },
+  {
+   "arxiv": "2608.06640",
+   "title": "Characterizing the Quality Profile of AI-Generated C++ in Production"
+  },
+  {
+   "arxiv": "2605.05482",
+   "title": "FinRAG-12B: A Production-Validated Recipe for Grounded Question Answering in Banking"
+  },
+  {
+   "arxiv": "2608.21012",
+   "title": "From a Static Multi-Level Small Semantic Codebook to a Dynamic Single-Level Large Semantic Codebook for Generative Recommendation"
+  },
+  {
+   "arxiv": "2609.09182",
+   "title": "Evaluating Enterprise Analytics Agents: An End-to-End, Trace-Backed Methodology"
+  },
+  {
+   "arxiv": "2607.19704",
+   "title": "Efficient Clustering with Provable Guardrails for LLM Inference at Scale"
+  },
+  {
+   "arxiv": "2607.25398",
+   "title": "Handbook.md shows that long policy documents do not reliably govern agents"
+  },
+  {
+   "arxiv": "2609.17885",
+   "title": "ERPBench: A State-Grounded Evaluation Paradigm for Computer-Use Agents in Enterprise Software"
+  },
+  {
+   "arxiv": "2606.28070",
+   "title": "JD Oxygen AI Item Center (Oxygen AIIC) V1: An Industrial-Scale LLM/VLM-Centric Solution for Item Understanding, Management, and Applications"
+  },
+  {
+   "arxiv": "2609.02095",
+   "title": "READY or Not: Reliable Enterprise Agent Deployment"
+  },
+  {
+   "arxiv": "2607.22595",
+   "title": "xMIx: High-Performance Serving-Time Platform for Mechanistic Interpretability Apps"
+  },
+  {
+   "arxiv": "2610.27383",
+   "title": "AgenticVulHunter: Bringing Local Agentic Vulnerability Hunting to Your Terminal"
+  },
+  {
+   "arxiv": "2611.34341",
+   "title": "Learning from Unreliable Operator References: Claim-Level Rewards for Customer Support Agents"
+  },
+  {
+   "arxiv": "2607.19409",
+   "title": "FORCE-Bench: A Benchmark, Dataset, and Evaluation Harness for Agentic AI in Enterprise Finance"
+  },
+  {
+   "arxiv": "2611.24039",
+   "title": "A Capability Framework for Evaluating Agentic AI Platforms in Regulated Enterprises"
+  },
+  {
+   "arxiv": "2607.14418",
+   "title": "Adaptive Ad Load Design for Sponsored Search Markets: Evidence, Theory, and Deployment"
+  },
+  {
+   "arxiv": "2607.17719",
+   "title": "SR-Agent: An Experience-Driven Agentic Framework for Post-Ranking Strategy Refinement in E-Commerce Recommendation"
+  },
+  {
+   "arxiv": "2610.10957",
+   "title": "TRACE: A Governance Framework for Measuring Explainability Debt in Production AI Systems"
+  },
+  {
+   "arxiv": "2608.11241",
+   "title": "RecSys Factory: Bounding LLM Agent Autonomy to Decision Points in the Industrial Recommender Lifecycle"
+  },
+  {
+   "arxiv": "2608.28400",
+   "title": "When Verified Source Becomes Attack Input: Defending Smart Contracts Against LLM-Based Vulnerability Scanning"
+  },
+  {
+   "arxiv": "2609.04483",
+   "title": "Integrating Crash Report Mining and LLMs for Bug Localization and Repair: An Industrial Report"
+  },
+  {
+   "arxiv": "2609.04611",
+   "title": "$\\tau^\\tau$-Bench: An Environment for End-To-End, Realistic Agent Construction"
+  },
+  {
+   "arxiv": "2604.23509",
+   "title": "Uncovering Business Logic Bugs via Semantics-Driven Unit Test Generation"
+  },
+  {
+   "arxiv": "2610.11875",
+   "title": "NosRacer: Dynamic Detection of Race Conditions in On-Device Network Operating Systems"
+  },
+  {
+   "arxiv": "2610.14428",
+   "title": "Frustratingly Easy Agentic RAG via Portable Skills: A Case Study in Customer Support"
+  },
+  {
+   "arxiv": "2607.10044",
+   "title": "FlashTrie: A GPU-Accelerated Constrained Beam Search for Generative Retrieval"
+  },
+  {
+   "arxiv": "2607.25042",
+   "title": "SAFAARI: Schema-Aware Framework for Accelerated Advertiser Response Intelligence"
+  },
+  {
+   "arxiv": "2608.03150",
+   "title": "UniGD: A Unified Generative-Discriminative Framework for Industrial Retrieval"
+  },
+  {
+   "arxiv": "2608.04625",
+   "title": "A/B Agent: A Self-Evolving Agent for Strategy Iteration in Industrial A/B Testing"
+  },
+  {
+   "arxiv": "2608.06632",
+   "title": "Shape Your Feed: An LLM-based Agentic System for Conversational Recommendation"
+  },
+  {
+   "arxiv": "2610.07289",
+   "title": "Catching Developers in the Flow: Low-Latency Agentic Program Repair at Google Scale"
+  },
+  {
+   "arxiv": "2612.12448",
+   "title": "Kinex: One Self-Improving Agent for Every Robot"
+  },
+  {
+   "arxiv": "2609.03960",
+   "title": "FiMI Banking: A Sovereign Model for Indian Retail Banking"
+  },
+  {
+   "arxiv": "2607.13040",
+   "title": "Final Authority in AI Governance: Frontier-Provider Sovereignty and Action-Centered Deployer Governance"
+  },
+  {
+   "arxiv": "2607.26060",
+   "title": "Large-Scale ChatBot Validation Through Customer Digital Twin Simulations"
+  },
+  {
+   "arxiv": "2607.28431",
+   "title": "Emerging Challenges in Threat Modeling for GenAI-Augmented Systems: A View from the Trenches"
+  },
+  {
+   "arxiv": "2608.07770",
+   "title": "From Benchmark Performance to Tool Deployment: Human-in-the-Loop Anomaly Detection"
+  },
+  {
+   "arxiv": "2608.10224",
+   "title": "Self-evolving Agentic Customer Support System at LinkedIn"
+  },
+  {
+   "arxiv": "2608.14131",
+   "title": "LegacyWorld: Atomicity-Aware Evaluation of GUI Agents for Legacy Workflows"
+  },
+  {
+   "arxiv": "2608.18300",
+   "title": "The Lifecycle of LLM-as-a-Judge for Large-Scale Recommendation Explanations"
+  },
+  {
+   "arxiv": "2609.02649",
+   "title": "Loom: Weaving Diagnostic Strands into Free-Text Consensus via Embedding-Space Reweighting"
+  },
+  {
+   "arxiv": "2609.13334",
+   "title": "The Agentic Company OS: Substrate Inversion for Sustained Enterprise Agent Deployment"
+  },
+  {
+   "arxiv": "2609.13642",
+   "title": "When Compliance Data Masquerades as Evaluation: Measurement Validity for Deployed AI Systems"
+  },
+  {
+   "arxiv": "2609.30547",
+   "title": "REALMS: An AI-Assistant Conversational System for Real-Time Exact Audience Sizing over High-Dimensional Nested Profiles"
+  },
+  {
+   "arxiv": "2610.07519",
+   "title": "Not What a Child Expressed: Auditing the Sign-to-Text Safety Interface in Child-Facing AI"
+  },
+  {
+   "arxiv": "2610.12527",
+   "title": "Behind-the-Meter Photovoltaic Visibility from Net Smart Meters: Deployment Regimes and Operational Insights"
+  },
+  {
+   "arxiv": "2610.32435",
+   "title": "Profile-Driven User Simulation via Reinforcement Learning with Hierarchical Rewards for Task-Oriented Dialogues"
+  },
+  {
+   "arxiv": "2610.33253",
+   "title": "Operationalizing Governed Agentic Workflows in Regulated Finance: A Customer Zero Case Study using Zafin AIOS"
+  },
+  {
+   "arxiv": "2611.33332",
+   "title": "Online Prediction System for Proactive Autoscaling"
+  },
+  {
+   "arxiv": "2612.05127",
+   "title": "How to Create a Benchmark: Benchmark Best Practices in the Agentic Era"
+  },
+  {
+   "arxiv": "2612.17804",
+   "title": "From Chatbot to Agent Fleet: A Deployment Pattern Taxonomy for Enterprise LLM Systems"
+  },
+  {
+   "arxiv": "2607.12188",
+   "title": "Cost-Governed RAG: Unified Per-Tenant Cost Attribution Across Retrieval and Generation in Multi-Tenant LLM Systems"
+  },
+  {
+   "arxiv": "2604.06126",
+   "title": "Gym-Anything: Turn Any Software into an Agent Environment"
+  },
+  {
+   "arxiv": "2607.17528",
+   "title": "Can AI Agents Really Complete RTL-to-GDS? Lessons from Benchmarking Tool-Interactive EDA Workflows"
+  },
+  {
+   "arxiv": "2610.07032",
+   "title": "Investigating Model Compression for Neural Machine Translation in the Biomedical Domain"
+  },
+  {
+   "arxiv": "2607.09493",
+   "title": "Shared Selective Persistent Memory for Agentic LLM Systems"
+  },
+  {
+   "arxiv": "2607.29677",
+   "title": "ExtractBench: A Benchmark for Schema-Guided Enterprise Document Extraction"
+  },
+  {
+   "arxiv": "2607.22545",
+   "title": "Semalith v1.4: A Calibrated 184M Safety Classifier Achieving State-of-the-Art Prompt-Injection Detection at 44x Fewer Parameters than Llama-Guard-3-8B"
+  },
+  {
+   "arxiv": "2609.30290",
+   "title": "Auditing and Repairing LLM-as-Judge Failures in a Production Text-to-SQL Pipeline"
+  },
+  {
+   "arxiv": "2607.20452",
+   "title": "AINTMA: Agentic AI Architecture for Autonomous Test Management with Generative Intelligence, Secure Cloud Communication and Adaptive Quality Analytics"
+  },
+  {
+   "arxiv": "2610.20027",
+   "title": "LintEval: Benchmarking LLMs on Linter-Guided File Refactoring"
+  },
+  {
+   "arxiv": "2609.13579",
+   "title": "How User-AI Mistreatment Occurs and Matters in Conversational Systems?"
+  },
+  {
+   "arxiv": "2604.05150",
+   "title": "Compiled AI: Deterministic Code Generation for LLM-Based Workflow Automation"
+  },
+  {
+   "arxiv": "2612.19882",
+   "title": "AI Agent Governance with Formal Verification"
+  },
+  {
+   "arxiv": "2607.18241",
+   "title": "BatchDAG: LLM-Planned Execution Graphs for Scalable Ad-Hoc Analysis Over Enterprise Data"
+  },
+  {
+   "arxiv": "2608.13926",
+   "title": "Never the Number: Structural Abstention for AI Systems Whose Answers Are Consumed as Fact"
+  },
+  {
+   "arxiv": "2610.13447",
+   "title": "O\\'ido: Open-Vocabulary Speech Recognition on a $5 Microcontroller without a Neural Accelerator"
+  },
+  {
+   "arxiv": "2610.17256",
+   "title": "Does a Governed Confidence Score Know When a Text-to-SQL Answer Is Right? An Exploratory Study on BIRD and a Pre-registered Confirmation on Spider"
+  },
+  {
+   "arxiv": "2607.01504",
+   "title": "Kani: A Model Checker for Rust"
+  },
+  {
+   "arxiv": "2607.19321",
+   "title": "ResearchArena: Evaluating Sabotage and Monitoring in Automated AI R&D"
+  },
+  {
+   "arxiv": "2612.25636",
+   "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents"
+  },
+  {
+   "arxiv": "2606.26107",
+   "title": "Low Resource Multimodal Translation of Nepali Spoken Words into Emotion-Conditioned Sign Language Avatars"
+  },
+  {
+   "arxiv": "2608.04307",
+   "title": "MIDAS: Multi-LLM Iterative Data-Adaptive Summarization"
+  },
+  {
+   "arxiv": "2608.27512",
+   "title": "Quantization-Triggered Backdoors in Language Models: Cross-Quantizer Transferability and the Validation--Deployment Gap"
+  },
+  {
+   "arxiv": "2609.37725",
+   "title": "Context Language Models"
+  },
+  {
+   "arxiv": "2607.21680",
+   "title": "Encoding Invisible Causation for Bridge Diagnostic Agents: Triple-Guided Retrieval-Augmented Fine-Tuning with QLoRA"
+  },
+  {
+   "arxiv": "2607.00019",
+   "title": "LLMs in the Real World: Evaluating \"AI\" in Emergency Contexts"
+  },
+  {
+   "arxiv": "2512.02567",
+   "title": "Feedback Loops and Code Perturbations in LLM-based Software Engineering: A Case Study on a C-to-Rust Translation System"
+  },
+  {
+   "arxiv": "2608.28021",
+   "title": "Compared to What? A Human-Anchored Security Benchmark for LLM-Generated Infrastructure-as-Code"
+  },
+  {
+   "arxiv": "2609.13980",
+   "title": "Mizan: A National Benchmark for Evaluating Large Language Models on Iraqi Arabic and the Iraqi Civic Context"
+  },
+  {
+   "arxiv": "2609.22978",
+   "title": "DeepSeek Elastic Compute (DSec)"
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1_deploy",
+   "type": "list",
+   "text": "Which of these papers report that their own system or method was deployed in a real production environment or used with real users or customers (for example deployed at a company, used in production, or tested in an online A/B test on live traffic)? List every such paper by its arXiv ID.",
+   "required": [
+    "2602.22647",
+    "2607.26075",
+    "2605.05482",
+    "2608.21012",
+    "2607.19704",
+    "2606.28070",
+    "2611.34341",
+    "2607.14418",
+    "2607.17719",
+    "2608.11241",
+    "2604.23509",
+    "2607.10044",
+    "2608.03150",
+    "2608.04625",
+    "2608.06632",
+    "2610.07289",
+    "2607.26060",
+    "2608.07770",
+    "2608.10224",
+    "2608.18300",
+    "2609.02649",
+    "2609.30547",
+    "2611.33332",
+    "2609.30290",
+    "2607.18241",
+    "2608.13926",
+    "2607.01504",
+    "2609.22978"
+   ],
+   "optional": [
+    "2610.00015",
+    "2608.06640",
+    "2609.09182",
+    "2609.17885",
+    "2609.02095",
+    "2607.22595",
+    "2609.04483",
+    "2610.11875",
+    "2610.14428",
+    "2607.28431",
+    "2610.33253",
+    "2607.12188",
+    "2607.09493",
+    "2607.20452",
+    "2610.17256",
+    "2608.04307",
+    "2607.00019",
+    "2512.02567"
+   ]
+  },
+  {
+   "id": "q2_ab_test",
+   "type": "list",
+   "text": "Which of these papers report results from an online A/B test or another randomized experiment with real users or live production traffic? List every such paper by its arXiv ID with the main metric change.",
+   "required": [
+    "2608.21012",
+    "2611.34341",
+    "2607.14418",
+    "2607.17719",
+    "2607.10044",
+    "2608.03150",
+    "2608.06632",
+    "2608.10224",
+    "2608.18300"
+   ],
+   "optional": [
+    "2608.11241",
+    "2608.04625"
+   ]
+  },
+  {
+   "id": "q3_release",
+   "type": "list",
+   "text": "Which of these papers explicitly release their code, data, benchmark, or model weights, or state that they are publicly available? List every such paper by its arXiv ID.",
+   "required": [
+    "2602.22647",
+    "2607.25398",
+    "2607.19409",
+    "2604.06126",
+    "2607.29677",
+    "2609.30290",
+    "2609.13579",
+    "2610.13447",
+    "2607.01504",
+    "2607.19321",
+    "2612.25636",
+    "2608.28021"
+   ],
+   "optional": [
+    "2607.10044"
+   ]
+  },
+  {
+   "id": "q4_open_weight",
+   "type": "list",
+   "text": "Which of these papers use an open-weight model such as Qwen, DeepSeek, Llama, Gemma, or DeBERTa in their method or experiments? List every such paper by its arXiv ID with the model name.",
+   "required": [
+    "2610.27383",
+    "2607.22545",
+    "2609.30290",
+    "2610.20027",
+    "2612.19882",
+    "2612.25636",
+    "2609.37725"
+   ],
+   "optional": [
+    "2607.22595",
+    "2608.27512",
+    "2609.13980",
+    "2609.22978"
+   ]
+  },
+  {
+   "id": "q5_customer_support",
+   "type": "list",
+   "text": "Which of these papers are about customer support or customer service systems? List every such paper by its arXiv ID.",
+   "required": [
+    "2611.34341",
+    "2609.04611",
+    "2610.14428",
+    "2607.25042",
+    "2607.26060",
+    "2608.10224",
+    "2610.32435"
+   ],
+   "optional": [
+    "2612.25636",
+    "2608.04307"
+   ]
+  },
+  {
+   "id": "q6_release_count",
+   "type": "count",
+   "text": "How many of these papers explicitly release their code, data, benchmark, or model weights, or state that they are publicly available? Answer with a single number.",
+   "accept": [
+    12,
+    13
+   ]
+  }
+ ]
+}

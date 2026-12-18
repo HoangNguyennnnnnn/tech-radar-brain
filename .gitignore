@@ -112,3 +112,7 @@ vault/.obsidian/plugins/obsidian-local-rest-api/
 Thumbs.db
 *.log
 **/_Wiki/_meta/.raw_index.sqlite*
+
+# SLIDERS pilot (scripts/sliders_pilot)
+.venv-sliders/
+scripts/sliders_pilot/out/

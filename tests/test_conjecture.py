@@ -226,3 +226,42 @@ def test_mcp_conjecture_tools(vault: Path, monkeypatch: pytest.MonkeyPatch):
                                  0.5, [], {}, 0.5))}
     saved = server._dispatch("conjecture_save", {"cards": [card]})
     assert saved["saved"] and saved["board"] == cj.BOARD_TITLE
+
+
+def test_radar_commands_pick_sibling_radar_vault(tmp_path: Path, monkeypatch):
+    # .env để SB_VAULT_PATH=vault → `sb radar …` phải tự sang radar-vault anh em, không chạy nhầm.
+    from types import SimpleNamespace
+
+    from secondbrain import cli
+
+    personal, radar = tmp_path / "vault", tmp_path / "radar-vault"
+    personal.mkdir()
+
+    def use(p: Path) -> None:
+        monkeypatch.setattr(cli, "get_settings", lambda: SimpleNamespace(vault_path=p))
+
+    use(personal)
+    assert cli._radar_vault() == personal                 # chưa có radar-vault → giữ nguyên
+    radar.mkdir()
+    assert cli._radar_vault() == radar                    # có anh em → dùng radar-vault
+    use(radar)
+    assert cli._radar_vault() == radar                    # đã trỏ đúng → giữ
+
+
+def test_cli_save_writes_external_cards(vault: Path, tmp_path: Path, monkeypatch):
+    # Thẻ viết ngoài (Claude/người) → `sb radar conjecture --save f.json` kiểm + ghi trang + bảng.
+    from types import SimpleNamespace
+
+    from secondbrain import cli
+
+    monkeypatch.setattr(cli, "get_settings", lambda: SimpleNamespace(vault_path=vault))
+    cands = cj.candidates(vault, n=10, use_embeddings=False, today=TODAY)
+    snow = next(c for c in cands if c.problem.title == P_SNOW)
+    f = tmp_path / "cards.json"
+    f.write_text(json.dumps({"cards": [_card(snow), {"id": "bad"}], "matches": []},
+                            ensure_ascii=False), encoding="utf-8")
+    cli.radar_conjecture(n=8, focus="", rounds=2, apply=False, mode="pairs", plan=False,
+                         weeks=4.0, mark="", status="", save=str(f))
+    page = vault / "_Wiki" / f"{cj.PAGE_PREFIX}Detector thích nghi tuyết cho camera giao thông.md"
+    assert page.exists() and "type/conjecture" in load_note(page).meta["tags"]
+    assert (vault / "_Wiki" / f"{cj.BOARD_TITLE}.md").exists()

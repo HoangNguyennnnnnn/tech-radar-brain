@@ -38,6 +38,17 @@ def _wl(title: str) -> str:
     return escape(f"[[{title}]]")
 
 
+def _radar_vault() -> Path:
+    """Vault cho lệnh `sb radar …`. `.env` thường để SB_VAULT_PATH=vault (vault cá nhân) → lệnh
+    radar lặng lẽ chạy nhầm vault (0 ứng viên, bảng rỗng). Quy tắc: SB_VAULT_PATH đã trỏ
+    radar-vault → dùng; không thì radar-vault anh em nếu có; không có (repo 1 vault, test) → giữ."""
+    v = Path(get_settings().vault_path)
+    if v.resolve().name == "radar-vault":
+        return v
+    sib = v.resolve().parent / "radar-vault"
+    return sib if sib.is_dir() else v
+
+
 def _save_report(text: str, out: str | Path) -> None:
     """Ghi báo cáo markdown (tự tạo thư mục) + in xác nhận."""
     p = Path(out)
@@ -345,7 +356,7 @@ def radar_crawl(
     """Hút tin AI/IT từ RSS feeds → 00_Inbox (tin MỚI, sát ngày, chỉ AI/IT, 0 LLM, chống lặp)."""
     from . import radar
 
-    vault = get_settings().vault_path
+    vault = _radar_vault()
     feeds = radar.load_feeds(feeds_file or None)
     with console.status(f"Đang quét {len(feeds)} feed..."):
         rep = radar.crawl(
@@ -372,7 +383,7 @@ def radar_enrich(
     """Bù nội dung: tin nào quá ngắn → fetch lại trang gốc lấy nội dung đầy đủ → ghi 00_Inbox."""
     from . import radar
 
-    vault = get_settings().vault_path
+    vault = _radar_vault()
     with console.status("Đang bù nội dung tin ngắn..."):
         res = radar.enrich_inbox(
             vault, min_len=min_len, limit=limit or None, force=force, sleep_sec=sleep,
@@ -393,7 +404,7 @@ def radar_notes(
     """Gom tin CHƯA tổng hợp (hàng đợi: không gom lại tin cũ, xen kẽ nguồn) → topic note."""
     from . import radar
 
-    vault = get_settings().vault_path
+    vault = _radar_vault()
     with console.status("Đang tổng hợp note..."):
         res = radar.synthesize_notes(
             vault, limit=limit, analyze=not no_analyze, max_age_days=max_age)
@@ -428,7 +439,7 @@ def radar_health_cmd(
     nhãn ⚠️ có vấn đề thật. In bảng; `--out` ghi file (nightly ghi đè mỗi đêm)."""
     from . import radar
 
-    vault = get_settings().vault_path
+    vault = _radar_vault()
     h = radar.radar_health(vault, window_days=window)
     md = radar.render_health(h)
     if out:
@@ -446,7 +457,7 @@ def radar_rekind(
     thật → chèn mục Vấn đề. Hội tụ dần theo ngân sách; chạy lại không hỏi trang đã xử lý."""
     from . import radar
 
-    vault = get_settings().vault_path
+    vault = _radar_vault()
     with console.status("LLM phán lại nhãn ⚠️…"):
         rows = radar.rekind_legacy(vault, limit=limit, apply=apply)
     for r in rows:
@@ -474,13 +485,32 @@ def radar_conjecture(
     weeks: float = typer.Option(4.0, "--weeks", help="Ngân sách (tuần) cho --plan"),
     mark: str = typer.Option("", "--mark", help="Giả thuyết cần đổi trạng thái (tên/đoạn tên)"),
     status: str = typer.Option("", "--status", help="đề-xuất | đang-thử | xác-nhận | bác-bỏ"),
+    save: str = typer.Option(
+        "", "--save", help="File JSON thẻ viết sẵn ({cards, matches} hoặc list thẻ) → kiểm, chấm, "
+        "ghi trang + bảng (0 LLM)"),
 ) -> None:
     """Giả thuyết ý tưởng: VẤN ĐỀ (⚠️ + _meta/problem-seeds.md) × NĂNG LỰC vault chưa nối (hoặc
     dịch kết quả từ lĩnh vực khác) → thẻ kiểm chứng được → điểm + Elo → 'Bảng giả thuyết'.
     --plan / --mark: chọn bộ ý nên thử theo xác suất qua bài thử, phủ vấn đề, thời gian."""
     from . import conjecture
 
-    vault = get_settings().vault_path
+    vault = _radar_vault()
+    if save:
+        import json
+
+        data = json.loads(Path(save).read_text(encoding="utf-8"))
+        cards = data if isinstance(data, list) else data.get("cards") or []
+        matches = [] if isinstance(data, list) else data.get("matches") or []
+        res = conjecture.save_cards(vault, cards, matches=matches)
+        for s in res["saved"]:
+            console.print(f"[green]✓[/] {_wl(s['page'])} · sàng lọc {s['triage']}")
+        for r in res["rejected"]:
+            errs = escape("; ".join(r["errors"]))
+            console.print(f"[red]✗ bỏ thẻ[/] {escape(str(r['id']))}: {errs}")
+        for i, r in enumerate(res["ranking"], 1):
+            console.print(f"{i:>2}. {_wl(r['page'])} · Elo {r['elo']} · sàng lọc {r['triage']}")
+        console.print(f"vault: {vault} → {_wl(conjecture.BOARD_TITLE)}")
+        return
     if mark or plan:
         if mark and not status:
             console.print("[red]--mark cần --status (đề-xuất | đang-thử | xác-nhận | bác-bỏ)[/]")
@@ -519,7 +549,8 @@ def radar_conjecture(
                           escape(", ".join(c.bridge)), f"{c.pre:.2f}")
     console.print(table)
     if not apply:
-        console.print(f"{len(cands)} ứng viên [dim](DRY-RUN — thêm --apply để LLM viết thẻ)[/]")
+        console.print(f"{len(cands)} ứng viên [dim](vault {escape(str(vault))} · DRY-RUN — "
+                      "thêm --apply để LLM viết thẻ)[/]")
         return
     with console.status("LLM viết thẻ + đấu cặp…"):
         out = conjecture.run_llm(vault, cands, rounds=rounds)
@@ -552,7 +583,7 @@ def radar_focus(
 
     from . import focus as F
 
-    vault = get_settings().vault_path
+    vault = _radar_vault()
     if mark:
         out = F.record_feedback(vault, mark, useful, target)
         console.print(out.get("error") or f"đã ghi phản hồi · tổng {out['n_feedback']} nhãn")
@@ -604,7 +635,7 @@ def radar_autolink(
     """
     from . import radar, wikilink
 
-    vault = get_settings().vault_path
+    vault = _radar_vault()
     filled = radar.backfill_aliases(vault)
     # vault bot: gray bỏ (không spam review) + CỔNG ngữ nghĩa bắt buộc (alias đa nghĩa)
     res = wikilink.run(vault, apply=apply, review=False, gate=radar._LINK_GATE)
@@ -625,7 +656,7 @@ def radar_terms(
     """Word-cloud bản chữ (0 LLM): thuật ngữ/cụm từ nổi bật trong tiêu đề tin gần đây."""
     from . import radar
 
-    vault = get_settings().vault_path
+    vault = _radar_vault()
     terms = radar.term_trends(vault, days=days, top=top)
     if not terms:
         console.print("[yellow]Chưa đủ tin để phân tích.[/]")
@@ -658,7 +689,7 @@ def radar_dedupe(
     """
     from . import radar
 
-    vault = get_settings().vault_path
+    vault = _radar_vault()
     if sources:
         with console.status("Gộp chủ đề chung nguồn…"):
             rows = radar.dedupe_by_sources(vault, apply=apply, limit=limit)
@@ -709,7 +740,7 @@ def radar_merge(
     """
     from . import radar
 
-    vault = get_settings().vault_path
+    vault = _radar_vault()
     res = radar.merge_topics(vault, keep, drop, apply=apply)
     if "error" in res:
         console.print(f"[red]✗ {res['error']}[/]")

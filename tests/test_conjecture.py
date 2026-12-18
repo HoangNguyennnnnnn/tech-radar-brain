@@ -265,3 +265,20 @@ def test_cli_save_writes_external_cards(vault: Path, tmp_path: Path, monkeypatch
     page = vault / "_Wiki" / f"{cj.PAGE_PREFIX}Detector thích nghi tuyết cho camera giao thông.md"
     assert page.exists() and "type/conjecture" in load_note(page).meta["tags"]
     assert (vault / "_Wiki" / f"{cj.BOARD_TITLE}.md").exists()
+
+
+def test_label_lines_are_not_problems(tmp_path: Path):
+    # Dòng nhãn ('ĐIỂM CHính:') hay mẩu quá ngắn lọt vào mục '## Vấn đề' không thành vấn đề.
+    v = tmp_path / "radar-vault"
+    _page(v, "Radar — Trang lỗi định dạng", _radar("vấn-đề"),
+          "## Vấn đề\n- ĐIỂM CHính:\n- Quá ngắn\n"
+          "- Robot gắp vật trong kệ chật thất bại gần như hoàn toàn · 🗓 2026-12-18")
+    problems, _ = cj.harvest(v)
+    page = next(p for p in problems if p.title == "Radar — Trang lỗi định dạng")
+    assert page.items == ["Robot gắp vật trong kệ chật thất bại gần như hoàn toàn"]
+
+
+def test_transfer_cache_is_gitignored():
+    # Cache embedding của chế độ dịch kết quả (vài MB) không được lọt vào commit.
+    gi = (Path(__file__).resolve().parents[1] / ".gitignore").read_text(encoding="utf-8")
+    assert "**/.transfer.embcache.*" in gi

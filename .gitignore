@@ -45,6 +45,7 @@ docs/nightly/            # báo cáo dreaming/lint tự-sinh theo ngày (đã đ
 **/.embcache.json
 **/.conjecture.embcache.*
 **/.focus.embcache.*
+**/.transfer.embcache.*
 **/.linkcache.json
 **/.embcache.sqlite*
 **/.linkcache.sqlite*

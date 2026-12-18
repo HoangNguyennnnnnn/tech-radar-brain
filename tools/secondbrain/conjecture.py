@@ -114,6 +114,12 @@ def _clean(line: str) -> str:
     return re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", t).strip()
 
 
+def _is_label(item: str) -> bool:
+    """Dòng chỉ là nhãn/tiêu đề lọt vào mục ('ĐIỂM CHính:', 'Chi tiết:') hoặc quá ngắn để là một
+    vấn đề/kết quả → bỏ, kẻo chế độ dịch kết quả ghép cặp trên rác."""
+    return item.rstrip().endswith(":") or len(item.split()) < 4
+
+
 def _section(body: str, header: str) -> list[str]:
     m = re.search(rf"^##\s+{re.escape(header)}\s*\n(.*?)(?=^##\s|\Z)", body, re.S | re.M)
     return [ln for ln in (m.group(1).splitlines() if m else []) if _BULLET.match(ln)]
@@ -152,7 +158,7 @@ def _signal(note: Note, kind: str) -> Signal:
     updated = str(note.meta.get("updated") or "")[:10]
     raw = set(_RAW_LINK.findall(body)) | {str(s) for s in (note.meta.get("sources") or [])}
     return Signal(
-        title=note.title, kind=kind, items=[i for i in items if i],
+        title=note.title, kind=kind, items=[i for i in items if i and not _is_label(i)],
         sources=raw, links={w.strip() for w in _WIKILINK.findall(body)},
         count=int(note.meta.get("source_count") or len(raw) or 0),
         date=max([*dates, updated]) if (dates or updated) else "",

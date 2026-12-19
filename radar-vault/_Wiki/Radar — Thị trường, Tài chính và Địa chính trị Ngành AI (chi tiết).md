@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 9
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-12-12
+updated: '2026-12-19'
 ---
 
 # Thị trường, Tài chính và Địa chính trị Ngành AI — Chi tiết
@@ -43,3 +43,6 @@ Dưới đây là bản ghi chú tổng hợp tin công nghệ đã được tí
 - [[2026-12-12_radar_Opinion_Agentic_AI_is_transfor|Opinion: Agentic AI is transforming ad agency buying and creative operations]] · [link](https://digestai.news/story/opinion-agentic-ai-is-transforming-ad-agency-buying-and-creative-opera?utm_source=rss) · 📅 Thu, 10 Dec 2026 15:56:53 GMT
 - [[2026-12-04_radar_OpenAI_Is_Struggling_to_Raise_|OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"]] · [link](https://futurism.com/artificial-intelligence/openai-financial-trouble) · 📅 Fri, 04 Dec 2026 04:14:12 +0000
 - [[2026-12-04_radar_Jensen_Huangs_defiant_approach|Jensen Huang’s defiant approach during appearance before Senate committee]] · [link](https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031) · 📅 Thu, 03 Dec 2026 23:09:47 +0000
+
+## Liên quan
+- [[Radar — Thị trường AI và Tài chính]]

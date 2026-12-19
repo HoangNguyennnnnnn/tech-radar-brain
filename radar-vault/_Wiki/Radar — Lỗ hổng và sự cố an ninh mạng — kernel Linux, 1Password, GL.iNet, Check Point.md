@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - lỗ hổng
 - kernel Linux
@@ -16,9 +10,15 @@ aliases:
 - CVE-2026-143532
 - Netfilter
 - Firewall Bypass
-updated: '2026-12-18'
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-18'
 ---
 
 # Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point
@@ -28,7 +28,7 @@ source_count: 10
 ## Vấn đề
 
 - Lỗ hổng kernel Linux nghiêm trọng: nfs2root cho phép ai với tới cổng NFS 2049 ghi vào bộ nhớ kernel trước xác thực, tồn tại từ 2014 (CVE-2026-99362, CVSS 9.8) [[2026-11-26_radar_Nfs2root_A_12-year-old_pre-aut|nguồn]]; usb2shell chiếm root chỉ bằng cắm thiết bị USB [[2026-12-01_radar_Usb2shell_Root_on_Linux_from_a|nguồn]]. · 🗓 2026-12-03
-- Tấn công chuỗi cung ứng qua tài khoản nhân viên: kẻ tấn công chiếm GitHub công ty của một nhân viên 1Password, đẩy [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]] vào backend và tải dữ liệu quản trị liên quan khách hàng [[2026-11-26_radar_1Password_Security_Incident|nguồn]]. · 🗓 2026-12-03
+- Tấn công chuỗi cung ứng qua tài khoản nhân viên: kẻ tấn công chiếm GitHub công ty của một nhân viên [[Radar — Lỗ hổng rò rỉ dữ liệu qua tính năng Tự động điền của 1Password|1Password]], đẩy [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]] vào backend và tải dữ liệu quản trị liên quan khách hàng [[2026-11-26_radar_1Password_Security_Incident|nguồn]]. · 🗓 2026-12-03
 - Thiết bị và dịch vụ đang bị khai thác: dịch vụ quản lý từ xa của GL.iNet bị khai thác để vào router, KVM của khách [[2026-11-23_radar_GLiNet_Security_Notice_2026-11|nguồn]]; chiến dịch xâm nhập đang diễn ra nhắm máy chủ quản lý Check Point [[2026-11-25_radar_Active_intrusion_campaign_agai|nguồn]]; gần 2 tỷ thông tin đăng nhập lộ trong CSDL công khai [[2026-11-30_radar_Nearly_2B_credentials_exposed_|nguồn]]. · 🗓 2026-12-03
 - Lỗ hổng 21 năm (CVE-2026-139281) trong IPv6 conntrack cho phép kẻ tấn công gửi gói tin tinh chỉnh để vượt qua tường lửa stateful (iptables/nftables) và truy cập các dịch vụ nội bộ bị chặn. · 🗓 2026-12-08
 - Lỗ hổng CVE-2026-143532 cho phép tiến trình hoặc người dùng không có đặc quyền (unprivileged) chiếm đoạt (hijack) cổng TCP đang lắng nghe trên địa chỉ `0.0.0.0` của người dùng khác và đánh cắp toàn bộ lưu lượng mạng. · 🗓 2026-12-08

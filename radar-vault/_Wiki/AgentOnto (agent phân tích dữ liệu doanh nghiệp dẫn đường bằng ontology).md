@@ -1,17 +1,18 @@
 ---
-type: concept
 aliases:
 - AgentOnto
 - Ontology-Guided LLM Agents for Enterprise Data Analytics
 - arXiv 2610.23317
-summary: "Agent LLM phân tích dữ liệu doanh nghiệp: dựng ontology, dùng nó kiểm kế hoạch trước khi chạy SQL, sửa ontology từ phản hồi có kiểm (arXiv 2610.23317)"
-tags:
-- type/concept
+source_count: 1
 sources:
 - 2026-12-18_arxiv_261023317_AgentOnto_Ontology-Guided_LLM_
-updated: '2026-12-18'
 status: draft
-source_count: 1
+summary: 'Agent LLM phân tích dữ liệu doanh nghiệp: dựng ontology, dùng nó kiểm kế
+  hoạch trước khi chạy SQL, sửa ontology từ phản hồi có kiểm (arXiv 2610.23317)'
+tags:
+- type/concept
+type: concept
+updated: '2026-12-18'
 ---
 
 # AgentOnto (agent phân tích dữ liệu doanh nghiệp dẫn đường bằng ontology)
@@ -107,7 +108,7 @@ Hơn baseline mạnh nhất mỗi miền 32,6 và 30,3 điểm.
 - Không có mục hạn chế riêng.
 - Chỉ 2 nguồn dữ liệu công khai; phần cập nhật chỉ 22 phản hồi, đều từ AQS.
 - Nối vào database còn yếu (69,0% trên AQS).
-- Cùng họ model GPT-5.6 vừa sinh, vừa dựng đáp án chuẩn, vừa kiểm duyệt → nguy cơ thiên lệch, bài không bàn.
+- Cùng họ model [[Radar — Kiểm toán độc lập cơ chế truy vấn web trên API của các LLM lớn|GPT-5.6]] vừa sinh, vừa dựng đáp án chuẩn, vừa kiểm duyệt → nguy cơ thiên lệch, bài không bàn.
 - Baseline phụ thuộc cách thay model.
 - [[OntologyBench (benchmark dựng, dùng và sửa ontology cho dữ liệu doanh nghiệp)]] chỉ ra AgentOnto **giả định đã có ontology chính xác**.
 

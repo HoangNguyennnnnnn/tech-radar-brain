@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - xác định tác giả
 - nhân văn số
@@ -16,8 +17,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-19'
 ---
 
 # Xử lý ngôn ngữ và dữ liệu văn bản — tác giả, văn bản cổ, tokenization
@@ -51,3 +51,6 @@ updated: 2026-12-04
 - [[2026-11-21_radar_ICARE_cross-domain_text_classi|ICARE: cross-domain text classification with incremental class-aware representation and distillation learning]] · [link](https://arxiv.org/abs/2611.24959) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_From_transcription_to_semantic|From transcription to semantic corpus analysis: unsupervised learning of sentence representations for ancient languages]] · [link](https://arxiv.org/abs/2607.24542) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Does_Merge_Form_a_Hopf_Algebra|Does Merge Form a Hopf Algebra? Coproducts, Traces, and the Prospects of Algebraic Minimalism]] · [link](https://arxiv.org/abs/2611.11502) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Đánh giá và huấn luyện mô hình ngôn ngữ]]

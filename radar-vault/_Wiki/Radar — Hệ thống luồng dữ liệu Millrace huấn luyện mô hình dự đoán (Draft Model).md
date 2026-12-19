@@ -24,7 +24,7 @@ updated: '2026-12-15'
 ## Điểm chính
 
 - Millrace là hệ thống phát luồng dữ liệu (streaming system) giúp tăng tốc độ huấn luyện mô hình dự đoán (draft model) cho giải mã suy đoán (speculative decoding).
-- Giải quyết chai nổ bộ nhớ và nghẽn I/O khi phải lưu trữ/chuẩn bị hàng triệu GB đặc trưng (features) từ mô hình lớn (ví dụ 92B tham số).
+- Giải quyết chai nổ bộ nhớ và nghẽn I/O khi phải lưu trữ/chuẩn bị hàng triệu GB [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] (features) từ mô hình lớn (ví dụ 92B tham số).
 - Dự đoán trước nhu cầu tái sử dụng [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] để giữ lại trong bộ nhớ nhanh ([[Radar — Hạ tầng dữ liệu và phần cứng AI|HBM]] Relay workers) hoặc tính toán lại khi cần.
 - Giảm từ 40.5% đến 57.6% thời gian chuẩn bị [[Radar — Sparse autoencoder và điều khiển mô hình qua đặc trưng nội bộ|đặc trưng]] và huấn luyện mô hình draft trên Qwen3-8B so với các hệ thống hiện đại nhất.
 

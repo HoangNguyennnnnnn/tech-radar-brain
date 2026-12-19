@@ -1,7 +1,19 @@
 ---
-type: note
-tags:
-- type/conjecture
+conjecture_id: cj-3c10b9
+conjecture_mode: pairs
+conjecture_pair: Radar — Bộ nhớ Agent và quản lý ngữ cảnh Prompt||Radar — Chẩn đoán
+  sự cố Prompt Cache và nén KV-Cache bằng KVBytePack
+conjecture_status: đề-xuất
+elo: 984.1
+matches: 3
+scores:
+  evidence: 0.518
+  feasibility: 1.0
+  impact: 0.5
+  momentum: 1.0
+  novelty: 0.25
+  testability: 1.0
+source_count: 6
 sources:
 - 2026-12-10_radar_KVBytePack_Diagnosing_Byte-Lev
 - 2026-12-18_radar_Frames_The_Prompt_Cache_as_a_T
@@ -9,18 +21,13 @@ sources:
 - 2026-12-18_radar_My_Mom_Is_Not_Your_Mom_Measuri
 - 2026-12-18_radar_RAMP_Risk-Aware_Memory-Guided_
 - 2026-12-18_radar_The_Duty_to_Remember_Memory_th
-updated: '2026-12-18'
 status: draft
-source_count: 6
-conjecture_id: "cj-3c10b9"
-conjecture_pair: "Radar — Bộ nhớ Agent và quản lý ngữ cảnh Prompt||Radar — Chẩn đoán sự cố Prompt Cache và nén KV-Cache bằng KVBytePack"
-conjecture_status: "đề-xuất"
-conjecture_mode: "pairs"
-triage: 0.753
-scores: {"feasibility": 1.0, "testability": 1.0, "impact": 0.5, "evidence": 0.518, "novelty": 0.25, "momentum": 1.0}
+tags:
+- type/conjecture
 test_weeks: 1.0
-elo: 984.1
-matches: 3
+triage: 0.753
+type: note
+updated: '2026-12-18'
 ---
 
 # Giả thuyết — Kiểm toán chi phí prompt cache cho đội chạy agent
@@ -30,7 +37,7 @@ matches: 3
 > 0.75; thứ hạng cuối theo đấu cặp ở [[Bảng giả thuyết]].
 
 ## Giả thuyết
-Nếu quét log gọi API của agent để tìm 7 kiểu phá cache theo byte (như KVBytePack) và tự sắp lại cấu trúc prompt, thì phần ghi cache trong ngân sách input giảm từ mức 54–68% xuống dưới 30%, tiết kiệm ít nhất 20% hoá đơn LLM so với để nguyên.
+Nếu quét log gọi API của agent để tìm 7 kiểu phá cache theo byte (như [[Radar — Chẩn đoán sự cố Prompt Cache và nén KV-Cache bằng KVBytePack|KVBytePack]]) và tự sắp lại cấu trúc prompt, thì phần ghi cache trong ngân sách input giảm từ mức 54–68% xuống dưới 30%, tiết kiệm ít nhất 20% hoá đơn LLM so với để nguyên.
 
 ## Vì sao có thể đúng
 KVBytePack đã tự sửa 5/6 sự cố phá cache phổ biến, đưa hit-rate từ 0% lên 75,81–86,88%. Vault ghi nhận ghi cache chiếm 54–68% ngân sách input dù hit-rate báo cáo cao, tức tiền mất ở chỗ ghi lại, không phải ở hit-rate.
@@ -75,7 +82,7 @@ Tiết kiệm dưới 10% hoá đơn, hoặc Datadog/nhà cung cấp LLM đã l�
 
 ## Bằng chứng
 - **Vấn đề** (vấn-đề): [[Radar — Bộ nhớ Agent và quản lý ngữ cảnh Prompt]]
-  - Bộ nhớ của AI Agent thường xuyên gặp lỗi gộp nhầm đại từ phụ thuộc ngữ cảnh (Context-Dependent Reference Merges), ví dụ gộp "mẹ của tôi" từ hai người nói khác nhau thành một nhân vật duy nhất (Graphiti bị lỗi ở 39/120 kịch bản).
+  - Bộ nhớ của AI Agent thường xuyên gặp lỗi gộp nhầm đại từ phụ thuộc ngữ cảnh ([[Radar — Bộ nhớ Agent và quản lý ngữ cảnh Prompt|Context-Dependent Reference]] Merges), ví dụ gộp "mẹ của tôi" từ hai người nói khác nhau thành một nhân vật duy nhất (Graphiti bị lỗi ở 39/120 kịch bản).
   - Chi phí ghi cache (cache writes) chiếm 54-68% ngân sách input prompt của agent dù tỷ lệ hit-rate báo cáo cao, do thiếu cơ chế quản lý cấu trúc prompt ổn định.
 - **Năng lực** (nghiên-cứu): [[Radar — Chẩn đoán sự cố Prompt Cache và nén KV-Cache bằng KVBytePack]]
   - Ra mắt công cụ KVBytePack (v0.5.0) phát hiện và khắc phục tự động các sự cố ngầm làm giảm tỷ lệ trúng Prompt-Cache về 0%.

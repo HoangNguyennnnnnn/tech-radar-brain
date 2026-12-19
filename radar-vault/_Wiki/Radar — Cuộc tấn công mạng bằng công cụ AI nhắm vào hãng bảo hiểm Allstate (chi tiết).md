@@ -16,7 +16,7 @@ updated: 2026-12-17
 
 ## Tổng hợp đầy đủ
 
-Chủ tịch kiêm CEO [[Radar — Cuộc tấn công mạng bằng công cụ AI nhắm vào hãng bảo hiểm Allstate|Tom Wilson]] của Tập đoàn Bảo hiểm [[Radar — Cuộc tấn công mạng bằng công cụ AI nhắm vào hãng bảo hiểm Allstate|Allstate]] xác nhận công ty đã trải qua nhiều tuần bị tấn công dồn dập bởi các công cụ AI tạo sinh. Allstate phải kích hoạt kế hoạch dự phòng vận hành thủ công để xử lý bồi thường và chăm sóc khách hàng. Công ty cam kết không để khách hàng chịu thiệt hại tài chính do gián đoạn dịch vụ và kêu gọi chính phủ tăng cường quản lý các công cụ AI nguy hiểm.
+Chủ tịch kiêm CEO [[Radar — Cuộc tấn công mạng bằng công cụ AI nhắm vào hãng bảo hiểm Allstate|Tom Wilson]] của Tập đoàn Bảo hiểm [[Radar — Cuộc tấn công mạng bằng công cụ AI nhắm vào hãng bảo hiểm Allstate|Allstate]] xác nhận công ty đã trải qua nhiều tuần bị tấn công dồn dập bởi các công cụ AI tạo sinh. [[Radar — Cuộc tấn công mạng bằng công cụ AI nhắm vào hãng bảo hiểm Allstate|Allstate]] phải kích hoạt kế hoạch dự phòng vận hành thủ công để xử lý bồi thường và chăm sóc khách hàng. Công ty cam kết không để khách hàng chịu thiệt hại tài chính do gián đoạn dịch vụ và kêu gọi chính phủ tăng cường quản lý các công cụ AI nguy hiểm.
 
 ---
 

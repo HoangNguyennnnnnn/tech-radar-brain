@@ -11,7 +11,7 @@ aliases:
 - Model Repair
 - Silent Miscompilation
 - Tracebit
-updated: '2026-12-16'
+updated: '2026-12-19'
 status: draft
 source_count: 11
 ---
@@ -51,4 +51,5 @@ source_count: 11
 - [[2026-12-16_radar_Verification_of_the_AlpögeAnon|Verification of the Alpöge–Anonymous–Claude Lean Proofs]] · [link](https://math.mit.edu/~drew/alpoge-anon-claude/index.html) · 📅 Tue, 15 Dec 2026 00:05:28 +0000
 
 ## Liên quan
+- [[Radar — Rủi ro và bảo mật trong AI]]
 - [[Radar — Rủi ro bảo mật và Đạo đức trong AI]]

@@ -23,7 +23,7 @@ updated: '2026-12-17'
 ## Điểm chính
 
 - Lãnh đạo Hạ viện Hakeem Jeffries công bố khung Đạo luật Quyền AI gồm 10 điểm cho Quốc hội khóa mới.
-- [[Radar — Quản trị và an toàn AI|Quy định]] người dân có quyền yêu cầu con người đưa ra quyết định khi AI ảnh hưởng đến việc làm, tín dụng hoặc chăm sóc sức khỏe.
+- [[Radar — Quản trị và an toàn AI|Quy định]] người dân có quyền yêu cầu con người đưa ra quyết định khi AI ảnh hưởng đến [[Radar — AI và việc làm — lập trình viên, freelancer, tổ chức|việc làm]], tín dụng hoặc chăm sóc sức khỏe.
 - Ưu tiên bảo vệ [[An toàn AI]], quyền công dân, an ninh mạng và bảo vệ người lao động.
 
 ## Chi tiết

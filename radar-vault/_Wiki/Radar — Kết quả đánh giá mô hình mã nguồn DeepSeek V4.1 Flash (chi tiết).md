@@ -16,7 +16,7 @@ updated: 2026-12-17
 
 ## Tổng hợp đầy đủ
 
-Đơn vị đánh giá Requesty công bố kết quả của mô hình [[Radar — Kết quả đánh giá mô hình mã nguồn DeepSeek V4.1 Flash|DeepSeek V4.1 Flash]] 1214 trên bộ kiểm thử lập trình Requesty Coding Benchmark. Phiên bản này đã giải quyết thành công 113 trên tổng số 129 tác vụ lập trình thực tế, vươn lên vị trí thứ 4 trên bảng xếp hạng, ngang bằng với hiệu năng của Claude Sonnet 5.5 và GPT-6 Astra.
+Đơn vị đánh giá Requesty công bố kết quả của mô hình [[Radar — Kết quả đánh giá mô hình mã nguồn DeepSeek V4.1 Flash|DeepSeek V4.1 Flash]] 1214 trên bộ kiểm thử lập trình [[Radar — Kết quả đánh giá mô hình mã nguồn DeepSeek V4.1 Flash|Requesty Coding Benchmark]]. Phiên bản này đã giải quyết thành công 113 trên tổng số 129 tác vụ lập trình thực tế, vươn lên vị trí thứ 4 trên bảng xếp hạng, ngang bằng với hiệu năng của Claude Sonnet 5.5 và GPT-6 Astra.
 
 Bên cạnh năng lực xử lý mã nguồn, DeepSeek V4.1 Flash nổi bật với chi phí vận hành siêu rẻ. Tổng chi phí thử nghiệm 129 tác vụ chỉ tiêu tốn 14,86 USD, tương đương 0,115 USD cho mỗi bài toán. Một phiên bản khác là DeepSeek V4.1 Flash 1017 tuy có độ chính xác thấp hơn bản 1214 nhưng lại có mức giá tối ưu hơn nữa, giúp dòng mô hình này cạnh tranh trực tiếp về hiệu quả kinh tế so với Claude Opus 5.5 hay Gemini 4 Carbon.
 

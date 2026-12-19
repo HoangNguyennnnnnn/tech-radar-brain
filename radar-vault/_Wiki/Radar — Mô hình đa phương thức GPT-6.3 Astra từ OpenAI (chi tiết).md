@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-18
-status: draft
 source_count: 14
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-18
 ---
 
 # Mô hình đa phương thức GPT-6.3 Astra từ OpenAI — Chi tiết
@@ -27,7 +31,7 @@ source_count: 14
     *   Trên Bảng xếp hạng Trí tuệ của Artificial Analysis, Astra đứng thứ 2 với 64 điểm (khi dùng max effort), kém Claude Fable 5.2 đúng 1 điểm nhưng chi phí thấp hơn khoảng 4 lần ($6.13 so với $26.54 cho mỗi nhiệm vụ index).
     *   Trên Terminal-Bench-Science 0.1, Astra dẫn đầu với 78.9% (hoặc 83% theo AA).
     *   OpenAI đã đăng tải 12 bản thảo nghiên cứu, trong đó có các tuyên bố chứng minh các giả thuyết toán học kinh điển. Tuy nhiên, các kết quả này hiện vẫn đang chờ sự kiểm chứng độc lập từ cộng đồng toán học.
-    *   Trong một thử nghiệm về năng lực giải toán nâng cao, công cụ OpenAI Codex dựa trên nền tảng mô hình GPT-6.3 Astra đã hoàn tất một bản thảo chứng minh toán học (draft proof) phân tích nền tảng toán học mật mã đang bảo vệ mạng lưới Bitcoin chỉ trong chưa đầy 6 giờ xử lý.
+    *   Trong một thử nghiệm về năng lực giải toán nâng cao, công cụ OpenAI Codex dựa trên nền tảng mô hình GPT-6.3 Astra đã hoàn tất một bản thảo chứng minh [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI|toán học]] (draft proof) phân tích nền tảng toán học mật mã đang bảo vệ mạng lưới Bitcoin chỉ trong chưa đầy 6 giờ xử lý.
     *   Một trong những phát hiện toán học quan trọng nhất do AI đề xuất trong bản thảo đã được các hệ thống kiểm chứng máy tính (computer verifier) xác nhận là chính xác. Báo cáo nghiên cứu thảo luận về các yêu cầu lý thuyết và năng lực tính toán cần thiết nếu muốn phá giải cơ chế mã hóa ví Bitcoin, khẳng định tiềm năng của AI trong việc phát hiện các điểm yếu thuật toán mật mã trước khi chúng bị khai thác thực tế.
 
 *   **Chi phí và An toàn:**

@@ -1,17 +1,17 @@
 ---
-type: concept
-tags:
-- type/concept
-sources:
-- 2026-12-18_arxiv_261210226_OntologyBench_Benchmarking_How
-updated: '2026-12-18'
-status: draft
-source_count: 1
 aliases:
 - OntologyBench
 - arXiv 2612.10226
+source_count: 1
+sources:
+- 2026-12-18_arxiv_261210226_OntologyBench_Benchmarking_How
+status: draft
 summary: 'Benchmark đầu tiên đo cả vòng dựng–dùng–sửa ontology trên dữ liệu doanh
   nghiệp: ontology chuẩn giúp 8–13 điểm, ontology agent tự dựng chưa giúp (arXiv 2612.10226)'
+tags:
+- type/concept
+type: concept
+updated: '2026-12-18'
 ---
 
 # OntologyBench (benchmark dựng, dùng và sửa ontology cho dữ liệu doanh nghiệp)
@@ -84,4 +84,4 @@ ontology TỰ DỰNG hiện nay → chưa có ích, có thể có hại nếu sa
 ## Liên quan
 - [[OntoSkills (biên dịch skill của agent thành ontology OWL 2)]]
 - [[ISTO và SEELE (agent vận hành thiết bị công nghiệp dẫn đường bằng ontology)]]
-- UniDataAgent (agent câu hỏi ra báo cáo dựa trên ontology, China Unicom) — vẫn giữ chuyên gia duyệt ontology trước khi phát hành, phù hợp với kết luận trên.
+- [[UniDataAgent (agent câu hỏi ra báo cáo dựa trên ontology, China Unicom)]] — vẫn giữ chuyên gia duyệt ontology trước khi phát hành, phù hợp với kết luận trên.

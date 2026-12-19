@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-18
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-18
 ---
 
 # Hệ thống SLAM Hợp tác Đa Robot Không Phụ thuộc Hạ tầng — Chi tiết
@@ -12,7 +16,7 @@ source_count: 1
 
 ## Tổng hợp đầy đủ
 
-Hệ thống SLAM hợp tác đa agent (C-SLAM) là nền tảng cho thực tế ảo AR/VR đồng đội và bầy robot. Tuy nhiên, các hệ thống phân tán trước đây thường bị tích tụ sai số khi tối ưu hóa đồ thị tư thế chung (PGO) và tốn quá nhiều băng thông mạng peer-to-peer (P2P). 
+Hệ thống [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera|SLAM]] hợp tác đa agent ([[Radar — Hệ thống SLAM Hợp tác Đa Robot Không Phụ thuộc Hạ tầng|C-SLAM]]) là nền tảng cho thực tế ảo AR/VR đồng đội và bầy robot. Tuy nhiên, các hệ thống phân tán trước đây thường bị tích tụ sai số khi tối ưu hóa đồ thị tư thế chung (PGO) và tốn quá nhiều băng thông mạng peer-to-peer (P2P). 
 **Coop3rSLAM** giải quyết rào cản này bằng cách tận dụng tri thức hình học 3D từ các mô hình nền tảng thị giác. Thay vì ép tất cả robot phải giải chung một đồ thị phức tạp, Coop3rSLAM cho phép từng robot định vị khung hình của đồng đội trực tiếp vào bản đồ của chính mình. Kết hợp với kỹ thuật nén dữ liệu chọn lọc, hệ thống không chỉ đạt độ chính xác bản đồ vượt trội hơn các hệ thống trung tâm mà còn tiết kiệm tối đa dung lượng truyền tải mạng không dây.
 
 ---

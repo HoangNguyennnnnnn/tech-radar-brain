@@ -1,14 +1,19 @@
 ---
-type: note
+aliases:
+- DeepSeek
+- Huawei
+- AI Coding
+- Tự chủ bán dẫn
+- Trung Quốc
+source_count: 1
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-aliases: ["DeepSeek", "Huawei", "AI Coding", "Tự chủ bán dẫn", "Trung Quốc"]
+type: note
 updated: '2026-12-18'
-status: draft
-source_count: 1
 ---
 
 # Mô hình máy tính và năng lực tự chủ chip của DeepSeek
@@ -19,8 +24,8 @@ source_count: 1
 
 - Startup Trung Quốc DeepSeek ra mắt mô hình AI mới cải thiện năng lực tự động điều khiển máy tính và lập trình mã nguồn.
 - Mức giá API giữ nguyên không đổi dù hiệu năng xử lý tác vụ phức tạp tăng lên.
-- Mô hình được huấn luyện dựa trên sự kết hợp giữa chip Nvidia và chip nội địa Huawei.
-- Cung cấp dữ liệu quan trọng về tiến trình tự chủ ngành bán dẫn AI của Trung Quốc.
+- Mô hình được huấn luyện dựa trên sự kết hợp giữa chip Nvidia và chip nội địa [[Radar — Tăng trưởng Sản lượng Chip AI Ascend và Doanh thu của Huawei|Huawei]].
+- Cung cấp dữ liệu quan trọng về tiến trình tự chủ ngành [[Radar — Kế hoạch Mở Nhà máy Đóng gói Chip SK Hynix tại Nhật Bản|bán dẫn]] AI của [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]].
 
 ## Chi tiết
 

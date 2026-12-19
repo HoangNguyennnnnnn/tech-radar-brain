@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["OpenAI", "ChatGPT", "Dotmail", "Proactive AI Agents", "Email Automation"]
-updated: 2026-12-17
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- OpenAI
+- ChatGPT
+- Dotmail
+- Proactive AI Agents
+- Email Automation
+updated: '2026-12-19'
 status: draft
 source_count: 1
 ---
@@ -25,3 +34,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-17_radar_OpenAI_lets_ChatGPT_Pro_and_Bu|OpenAI lets ChatGPT Pro and Business users claim Dot email addresses]] · [link](https://digestai.news/story/openai-lets-chatgpt-pro-and-business-users-claim-dot-email-addresses?utm_source=rss) · 📅 Mon, 14 Dec 2026 16:31:00 GMT
+
+## Liên quan
+- [[Radar — Tác nhân AI và Ứng dụng thực tế (AI Agents)]]

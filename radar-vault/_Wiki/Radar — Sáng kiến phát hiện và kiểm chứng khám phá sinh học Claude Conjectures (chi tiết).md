@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-18
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-19'
 status: draft
 source_count: 3
 ---
@@ -22,3 +26,6 @@ Các giả thuyết này mở ra nhiều hướng nghiên cứu mới, bao gồm
 - [[2026-12-18_radar_Anthropic_Is_Offering_100_Mill|Anthropic Is Offering $100 Million to Find Out If Claude Is Right About Biology]] · [link](https://www.theneuron.ai/news/anthropic-claude-conjectures-biology-grants/) · 📅 2026-12-17T20:09:01.028Z
 - [[2026-12-18_radar_Claude_Conjectures|Claude Conjectures]] · [link](https://www.anthropic.com/conjectures) · 📅 Thu, 17 Dec 2026 17:05:34 +0000
 - [[2026-12-18_radar_Anthropic_publishes_100s_of_AI|Anthropic publishes 100s of AI biology conjectures and offers $100M for testing]] · [link](https://digestai.news/story/anthropic-publishes-100s-of-ai-biology-conjectures-and-offers-100m-for?utm_source=rss) · 📅 Thu, 17 Dec 2026 00:00:00 GMT
+
+## Liên quan
+- [[Radar — Nghiên cứu và Đánh giá mô hình AI]]

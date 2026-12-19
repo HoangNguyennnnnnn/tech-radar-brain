@@ -1,21 +1,29 @@
 ---
-type: note
-tags:
-- type/conjecture
-sources:
-- 2026-12-18_arxiv_261218004_Ontology-Driven_Agents_for_Ind
-updated: '2026-12-18'
-status: draft
-source_count: 1
-conjecture_id: "cj-9e9d30"
-conjecture_pair: "Hạt giống: Vùng nông thôn già hoá: thiếu kỹ sư bảo trì hạ tầng (cầu, đường, ống nước), tay…||ISTO và SEELE (agent vận hành thiết bị công nghiệp dẫn đường bằng ontology)"
-conjecture_status: "đề-xuất"
-conjecture_mode: "pairs"
-triage: 0.481
-scores: {"feasibility": 0.2, "testability": 0.5, "impact": 0.75, "evidence": 0.289, "novelty": 0.375, "momentum": 1.0}
-test_weeks: 4.0
+conjecture_id: cj-9e9d30
+conjecture_mode: pairs
+conjecture_pair: 'Hạt giống: Vùng nông thôn già hoá: thiếu kỹ sư bảo trì hạ tầng (cầu,
+  đường, ống nước), tay…||ISTO và SEELE (agent vận hành thiết bị công nghiệp dẫn đường
+  bằng ontology)'
+conjecture_status: đề-xuất
 elo: 1000.6
 matches: 3
+scores:
+  evidence: 0.289
+  feasibility: 0.2
+  impact: 0.75
+  momentum: 1.0
+  novelty: 0.375
+  testability: 0.5
+source_count: 1
+sources:
+- 2026-12-18_arxiv_261218004_Ontology-Driven_Agents_for_Ind
+status: draft
+tags:
+- type/conjecture
+test_weeks: 4.0
+triage: 0.481
+type: note
+updated: '2026-12-18'
 ---
 
 # Giả thuyết — Trợ lý bảo trì ghi lại cách thợ lành nghề chẩn đoán, chạy tại chỗ
@@ -25,7 +33,7 @@ matches: 3
 > 0.48; thứ hạng cuối theo đấu cặp ở [[Bảng giả thuyết]].
 
 ## Giả thuyết
-Nếu ghi âm thợ lâu năm giải thích các ca sửa chữa rồi dựng thành đồ thị tri thức theo cây thiết bị – lỗi – cách xử lý (kiểu ontology của ISTO/SEELE), thì thợ mới tra trợ lý trả lời đúng ít nhất 70% câu hỏi chẩn đoán thật, tốt hơn tra sổ tay/RAG trên tài liệu thường.
+Nếu ghi âm thợ lâu năm giải thích các ca sửa chữa rồi dựng thành đồ thị tri thức theo cây thiết bị – lỗi – cách xử lý (kiểu ontology của ISTO/[[ISTO và SEELE (agent vận hành thiết bị công nghiệp dẫn đường bằng ontology)|SEELE]]), thì thợ mới tra trợ lý trả lời đúng ít nhất 70% câu hỏi chẩn đoán thật, tốt hơn tra sổ tay/RAG trên tài liệu thường.
 
 ## Vì sao có thể đúng
 ISTO/SEELE dẫn agent qua cây thiết bị, bảng FMEA và lịch sử bảo trì nên trả lời theo đúng thiết bị cụ thể; KG-Memory trong vault cũng chuyển tri thức truyền miệng của kỹ thuật viên thành đồ thị để không mất khi đổi người. Kinh nghiệm thợ nằm ở 'triệu chứng nào → kiểm gì trước', đúng dạng đồ thị.

@@ -11,7 +11,7 @@ aliases:
 - HeadFreeVLN
 - Quadrotor
 - Multi-agent
-updated: '2026-12-16'
+updated: '2026-12-19'
 status: draft
 source_count: 9
 ---
@@ -43,6 +43,7 @@ source_count: 9
 - [[2026-12-16_radar_ChassisHarness_Physics-Aware_S|ChassisHarness: Physics-Aware Safe Coordination of Autonomous Driving and Intelligent Chassis]] · [link](https://arxiv.org/abs/2612.19520) · 📅 Tue, 15 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Robot Learning & Generalist Policies]]
 - [[Radar — Tương tác người - robot và tạo chính sách hành động liên tục]]
 - [[Radar — Kỹ thuật điều khiển, thao tác an toàn và quản lý bộ nhớ cho robot (chi tiết)]]
 - [[Radar — Kỹ thuật điều khiển, thao tác an toàn và quản lý bộ nhớ cho robot]]

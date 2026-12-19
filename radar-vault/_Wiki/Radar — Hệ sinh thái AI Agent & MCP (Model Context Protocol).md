@@ -46,7 +46,7 @@ updated: '2026-10-28'
 - Microsoft và Google tích cực mở rộng hệ sinh thái agent thông qua các công cụ như `azure-devops-mcp` và `awesome-copilot`.
 - Model Context Protocol (MCP) chính thức phát hành đặc tả và SDK TypeScript v2 (2026-07-28) hỗ trợ Node.js, Bun và Deno.
 - Giao thức MCP Apps mới cho phép xây dựng giao diện tương tác (biểu đồ, biểu mẫu) hiển thị trực tiếp trong Claude hoặc ChatGPT.
-- Xuất hiện hàng loạt bộ kỹ năng (skills) chuyên biệt cho [[AI Agent]]: k-skill (dành riêng cho người [[Radar — Phong trào Phổ cập và Thi đấu AI Toàn dân tại Hàn Quốc|Hàn Quốc]]), Trail of Bits (bảo mật hợp đồng thông minh), và Figma MCP (đồng bộ thiết kế).
+- Xuất hiện hàng loạt bộ kỹ năng ([[Radar — Tùy chỉnh và Mở rộng Khả năng AI|skills]]) chuyên biệt cho [[AI Agent]]: [[Radar — Kỹ năng và Giao thức Kết nối cho AI Agent (MCP)|k-skill]] (dành riêng cho người [[Radar — Phong trào Phổ cập và Thi đấu AI Toàn dân tại Hàn Quốc|Hàn Quốc]]), Trail of Bits (bảo mật hợp đồng thông minh), và Figma MCP (đồng bộ thiết kế).
 - Các công cụ dòng lệnh (CLI) như [[Radar — Công cụ lập trình, Quản lý mã nguồn & Tự động hoá thế hệ mới|Google Workspace CLI]] (gws) và giải pháp bảo mật như HexStrike AI tích hợp sâu MCP để tự động hóa tác vụ.
 
 ## Chi tiết

@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["SW-F1", "SPAL-EU", "Problem2Graph", "Distributional Value Profiling", "Temporal Accuracy Drift"]
-updated: 2026-12-18
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+aliases:
+- SW-F1
+- SPAL-EU
+- Problem2Graph
+- Distributional Value Profiling
+- Temporal Accuracy Drift
+updated: '2026-12-19'
 status: draft
 source_count: 5
 ---
@@ -33,3 +42,6 @@ source_count: 5
 - [[2026-12-18_radar_Temporal_Accuracy_Changes_and_|Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers]] · [link](https://arxiv.org/abs/2612.25438) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 - [[2026-12-18_radar_Similarity_Weighted_F1_How_Sim|Similarity Weighted F1: How Similarity between Objects Affects Model Evaluation]] · [link](https://arxiv.org/abs/2612.26974) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 - [[2026-12-18_radar_SPAL-EU_Measuring_Multilingual|SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages]] · [link](https://arxiv.org/abs/2612.27083) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Quản trị và Đánh giá AI (AI Governance & Evaluation)]]

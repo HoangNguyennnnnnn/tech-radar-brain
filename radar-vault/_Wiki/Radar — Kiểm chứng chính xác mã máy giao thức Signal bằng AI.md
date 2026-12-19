@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - AlphaProof Code
 - Lean 4
@@ -12,9 +6,15 @@ aliases:
 - libsignal
 - Formal Verification
 - Machine-code
-updated: '2026-12-18'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-18'
 ---
 
 # Kiểm chứng chính xác mã máy giao thức Signal bằng AI
@@ -26,7 +26,7 @@ source_count: 1
 - Giới thiệu AlphaProof Code, khung hợp tác giữa con người và AI để viết chứng minh toán học trên ngôn ngữ Lean.
 - Xác minh thành công tính an toàn bảo mật ở cấp độ mã máy (machine-code) của thư viện `libsignal` (giao thức Signal).
 - Bộ chứng minh bao gồm 4,0 triệu dòng mã Lean dựa trên 15.000 dòng đặc tả do con người thẩm định.
-- Tích hợp 15.000 dòng hình thức hóa ngữ nghĩa mã máy kiến trúc Arm có thể tái sử dụng.
+- Tích hợp 15.000 dòng hình thức hóa ngữ nghĩa [[Radar — Năng lực mới của LLM — mã máy, code golf, FPGA, minh hoạ bằng code|mã máy]] kiến trúc Arm có thể tái sử dụng.
 
 ## Chi tiết
 

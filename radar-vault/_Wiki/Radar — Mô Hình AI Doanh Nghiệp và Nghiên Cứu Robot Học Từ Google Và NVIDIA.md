@@ -17,7 +17,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-12-18'
+updated: '2026-12-19'
 ---
 
 # Mô Hình AI Doanh Nghiệp và Nghiên Cứu Robot Học Từ Google Và NVIDIA
@@ -44,6 +44,7 @@ updated: '2026-12-18'
 - [[2026-12-09_radar_NVIDIA_showcases_open_models_a|NVIDIA showcases open models and physical AI tools at NeurIPS]] · [link](https://digestai.news/story/nvidia-showcases-open-models-and-physical-ai-tools-at-neurips?utm_source=rss) · 📅 Mon, 07 Dec 2026 22:09:17 GMT
 
 ## Liên quan
+- [[Radar — Mô hình AI và Tối ưu hóa hiệu năng]]
 - [[Radar — Các thương vụ thâu tóm và công cụ đánh giá AI Agent mới]]
 - [[Radar — Phát triển & Tối ưu hóa mô hình AI]]
 - [[Radar — Công bố 72 Bộ Dữ liệu Huấn luyện Mở Nemotron của Nvidia]]

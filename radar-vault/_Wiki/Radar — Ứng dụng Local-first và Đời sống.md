@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - EchoMuse
 - Rowboat
@@ -12,9 +6,15 @@ aliases:
 - Actual Budget
 - Stirling-PDF
 - py12306
-updated: '2026-10-19'
-status: draft
 source_count: 6
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-19'
 ---
 
 # Ứng dụng Local-first và Đời sống

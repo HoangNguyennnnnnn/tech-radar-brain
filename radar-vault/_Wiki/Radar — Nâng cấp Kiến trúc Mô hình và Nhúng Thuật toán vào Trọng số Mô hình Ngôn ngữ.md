@@ -12,7 +12,7 @@ aliases:
 - Mamba2
 - MoE Cold Experts
 - Working Memory
-updated: '2026-12-05'
+updated: '2026-12-19'
 status: draft
 source_count: 4
 ---
@@ -39,6 +39,7 @@ source_count: 4
 - [[2026-12-05_radar_Architectural_Limits_on_Workin|Architectural Limits on Working Memory Make LLMs More Human-Like]] · [link](https://arxiv.org/abs/2612.04579) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tối ưu hóa suy luận và Hiệu năng mô hình]]
 - [[Radar — Mô hình looped và recurrent-depth — lặp lớp để suy luận nhiều hơn mỗi token (chi tiết)]]
 - [[Radar — Kỹ thuật Tối ưu Thuật toán, Hợp nhất Mô hình và Giải mã Tri thức (LLM]]
 - [[Radar — Tối ưu hóa kiến trúc và tăng tốc suy luận cho mô hình lớn]]

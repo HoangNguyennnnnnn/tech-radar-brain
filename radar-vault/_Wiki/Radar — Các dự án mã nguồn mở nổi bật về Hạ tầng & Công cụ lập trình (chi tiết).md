@@ -23,7 +23,7 @@ updated: '2026-12-09'
 - **Công cụ lập trình & Thư viện**:
   - **SolidJS**: Thư viện JavaScript xây dựng giao diện người dùng bằng cách biên dịch trực tiếp template thành các node DOM thật và cập nhật thông qua các phản ứng hạt mịn (fine-grained reactions) thay vì dùng Virtual DOM.
   - **GPUIX**: Mang lại khả năng xây dựng ứng dụng desktop tăng tốc bằng GPU cực kỳ tiết kiệm bộ nhớ bằng cách kết hợp React/TypeScript với GPUI (khung giao diện của trình soạn thảo Zed), loại bỏ hoàn toàn [[Radar — Tối ưu hóa kiến trúc ứng dụng OpenCode với ngôn ngữ Rust|Electron]] hay Web View.
-  - **Rustlings**: Tập hợp các bài tập nhỏ giúp người mới bắt đầu làm quen với việc đọc và viết mã nguồn Rust.
+  - **[[Radar — Các dự án mã nguồn mở nổi bật về Hạ tầng & Công cụ lập trình|Rustlings]]**: Tập hợp các bài tập nhỏ giúp người mới bắt đầu làm quen với việc đọc và viết mã nguồn Rust.
 - **Ứng dụng Desktop & Hệ điều hành**:
   - **Seelen UI**: Bộ thay thế môi trường desktop toàn diện cho Windows 10/11 (không phải skin hay theme pack), tích hợp trình quản lý cửa sổ dạng xếp gạch (tiling window manager), thanh dock, launcher và khả năng tùy biến sâu bằng CSS/JSON.
   - **Open CAD Studio**: Ứng dụng thiết kế kỹ thuật 2D và dựng hình 3D đa nền tảng viết bằng Rust, hỗ trợ đọc/ghi trực tiếp file DWG/DXF và tăng tốc dựng hình qua GPU (wgpu).

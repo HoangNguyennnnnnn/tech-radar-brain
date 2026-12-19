@@ -11,27 +11,34 @@ aliases:
 - FitKV
 - Speculative Decoding
 - KV-cache
-updated: '2026-12-16'
+- ReBasis
+- SelfLoop-RL
+- Renoise Consistency
+- ODFuse
+- LEAP
+updated: '2026-12-19'
 status: draft
-source_count: 10
+source_count: 15
 ---
 
-# Tối ưu hóa suy luận và Hiệu năng mô hình
+# Tối ưu hóa suy luận và hiệu năng mô hình
 
-> 📄 Thông tin · 10 nguồn · 🗓 🆕 Mới 2026-12-16
+> 📄 Thông tin · 15 nguồn · 🗓 🔄 Cập nhật 2026-12-19
 
 ## Điểm chính
 
-- Portal giới thiệu hệ thống quản lý ngữ cảnh mới, giúp tăng tốc độ phục vụ bằng cách tách biệt việc tái sử dụng prefix khỏi nhận thức của tác nhân.
-- EfficientJev tối ưu hóa các quyết định dựa trên loại (typed decisions) với độ trễ thấp hơn 1.3–156 lần.
-- FitKV điều chỉnh ngân sách KV-cache linh hoạt theo từng đầu vào, giúp tiết kiệm bộ nhớ đáng kể.
-- Các nghiên cứu về suy luận suy đoán (speculative decoding) cho thấy việc hợp nhất các drafter chuyên biệt có thể tối ưu hóa tài nguyên phần cứng.
+- **ReBasis**: Phương pháp không cần huấn luyện giúp giảm 4-6x bộ nhớ trạng thái tái phát (recurrent state) trong các mô hình Hybrid LLM.
+- **SelfLoop-RL**: Kỹ thuật tối ưu hóa độ dài chuỗi suy luận, giúp tiết kiệm token đáng kể mà vẫn duy trì độ chính xác.
+- **Renoise Consistency**: Phương pháp hậu xử lý cho Diffusion LLM giúp giảm 25,85% bước tính toán.
+- **ODFuse**: Kỹ thuật gợi ý (prompt-only) giúp giảm 27-78% số bước thực thi cho các tác nhân (agent) sử dụng công cụ.
+- **LEAP**: Sử dụng MCTS để tối ưu hóa cấu trúc mô hình dự thảo (draft model) trong suy luận suy đoán (speculative decoding), tăng tốc 1,7-2x.
 
-## Chi tiết
-
-📖 Đọc bản đầy đủ: [[Radar — Tối ưu hóa suy luận và Hiệu năng mô hình (chi tiết)|Tối ưu hóa suy luận và Hiệu năng mô hình — chi tiết]]
-
-## Nguồn (10)
+## Nguồn (15)
+- [[2026-12-19_radar_Tracking_Evolving_Subspaces_On|Tracking Evolving Subspaces: Online Low-Rank Recurrent State Compression for Hybrid LLMs]] · [link](https://arxiv.org/abs/2612.27979) · 📅 Fri, 18 Dec 2026 00:00:00 -0500
+- [[2026-12-19_radar_SelfLoop-RL_Separating_Accurac|SelfLoop-RL: Separating Accuracy Gains from Token Savings in Looped Language Models]] · [link](https://arxiv.org/abs/2612.28220) · 📅 Fri, 18 Dec 2026 00:00:00 -0500
+- [[2026-12-19_radar_Renoise_Consistency_Unlocking_|Renoise Consistency: Unlocking Efficient Self-Correction for Diffusion Large Language Models]] · [link](https://arxiv.org/abs/2612.28231) · 📅 Fri, 18 Dec 2026 00:00:00 -0500
+- [[2026-12-19_radar_ODFuse_Observation-Dependency-|ODFuse: Observation-Dependency-Guided Step Fusion for Efficient Tool-Use Agents]] · [link](https://arxiv.org/abs/2612.28010) · 📅 Fri, 18 Dec 2026 00:00:00 -0500
+- [[2026-12-19_radar_LEAP_Zone-Aware_MCTS_for_LLM_S|LEAP: Zone-Aware MCTS for LLM Self-Speculative Decoding]] · [link](https://arxiv.org/abs/2612.28261) · 📅 Fri, 18 Dec 2026 00:00:00 -0500
 - [[2026-12-16_radar_The_Commitment_Tail_Do_In-Flig|The Commitment Tail: Do In-Flight LLM Requests Need Rescue When an Edge Digital Twin Goes Stale?]] · [link](https://arxiv.org/abs/2612.19471) · 📅 Tue, 15 Dec 2026 00:00:00 -0500
 - [[2026-12-16_radar_LLM_Memory_Calculator_estimate|LLM Memory Calculator estimates GPU usage]] · [link](https://digestai.news/story/llm-memory-calculator-estimates-gpu-usage?utm_source=rss) · 📅 Mon, 14 Dec 2026 16:01:18 GMT
 - [[2026-12-16_radar_LLM_Memory_Calculator|LLM Memory Calculator]] · [link](https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/) · 📅 Mon, 14 Dec 2026 16:01:18 +0000
@@ -44,6 +51,6 @@ source_count: 10
 - [[2026-12-15_radar_FitKV_Fitting_the_KV_Cache_Bud|FitKV: Fitting the KV Cache Budget to Each Inputfor Long Context Inference]] · [link](https://arxiv.org/abs/2612.17470) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
-- [[Radar — Đánh giá quyết định đa phương thức và phân tích kỹ năng đa góc nhìn]]
-- [[Radar — Tối ưu hoá Suy luận và Giải mã Dự đoán (Speculative Decoding) (chi tiết)]]
-- [[Radar — Tối ưu hoá Suy luận và Giải mã Dự đoán (Speculative Decoding)]]
+- [[Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM]]
+- [[Radar — Nâng cấp Kiến trúc Mô hình và Nhúng Thuật toán vào Trọng số Mô hình Ngôn ngữ]]
+- [[Radar — Tối ưu hóa và Mô hình AI chuyên biệt]]

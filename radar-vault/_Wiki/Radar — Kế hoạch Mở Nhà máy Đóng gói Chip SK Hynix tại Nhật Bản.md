@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - SK Hynix
 - Miyagi Japan
 - Đóng gói chip AI
 - Bán dẫn
-updated: '2026-12-15'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-15'
 ---
 
 # Kế hoạch Mở Nhà máy Đóng gói Chip SK Hynix tại Nhật Bản
@@ -23,7 +23,7 @@ source_count: 1
 
 - Tập đoàn SK Hynix cân nhắc xây dựng nhà máy đóng gói và kiểm thử chip đầu tiên tại tỉnh Miyagi, Nhật Bản.
 - Dự án xuất phát từ nhu cầu chip AI ngày càng tăng trên toàn cầu.
-- SK Hynix đang phối hợp với chính phủ Nhật Bản và Hàn Quốc để triển khai kế hoạch.
+- SK Hynix đang phối hợp với chính phủ Nhật Bản và [[Radar — Phong trào Phổ cập và Thi đấu AI Toàn dân tại Hàn Quốc|Hàn Quốc]] để triển khai kế hoạch.
 
 ## Chi tiết
 

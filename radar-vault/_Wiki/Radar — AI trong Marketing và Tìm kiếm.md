@@ -11,7 +11,7 @@ aliases:
 - Marketing ROI
 - Perplexity
 - Gemini 4
-updated: '2026-12-13'
+updated: '2026-12-19'
 status: draft
 source_count: 11
 ---
@@ -45,6 +45,7 @@ source_count: 11
 - [[2026-12-13_radar_Perplexity_adds_Chromium_brows|Perplexity adds Chromium browser control to its Agent API]] · [link](https://digestai.news/story/perplexity-adds-chromium-browser-control-to-its-agent-api?utm_source=rss) · 📅 Thu, 10 Dec 2026 19:10:02 GMT
 
 ## Liên quan
+- [[Radar — Mô hình AI và Tối ưu hóa hiệu năng]]
 - [[Radar — Phân tích SEO và quảng cáo dựa trên AI]]
 - [[Radar — Mô Hình AI Doanh Nghiệp và Nghiên Cứu Robot Học Từ Google Và NVIDIA]]
 - [[Radar — Cập nhật sản phẩm AI tiêu dùng & Sáng tạo nội dung (chi tiết)]]

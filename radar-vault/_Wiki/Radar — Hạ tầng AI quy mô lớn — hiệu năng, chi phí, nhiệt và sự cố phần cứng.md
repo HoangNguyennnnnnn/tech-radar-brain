@@ -16,7 +16,7 @@ aliases:
 - TensorRT LLM
 - Reinforcement Learning
 - GRPO Benchmark
-updated: '2026-12-15'
+updated: '2026-12-19'
 status: draft
 source_count: 8
 ---
@@ -47,6 +47,7 @@ source_count: 8
 - [[2026-11-21_radar_NVIDIA_Vera_Rubin_NVL72_Leads_|NVIDIA Vera Rubin NVL72 Leads Agentic Inference Performance on MLPerf Endpoints v1.0]] · [link](https://developer.nvidia.com/blog/nvidia-vera-rubin-nvl72-leads-agentic-inference-performance-on-mlperf-endpoints-v1-0/) · 📅 2026-11-16T15:23:36Z
 
 ## Liên quan
+- [[Radar — Hạ tầng, Phần cứng và Bảo mật]]
 - [[Radar — Hệ sinh thái Phần cứng & Tính toán hiệu năng cao của NVIDIA]]
 - [[Radar — Phần cứng và hạ tầng điện toán cho Physical AI (chi tiết)]]
 - [[Radar — Phần cứng & Kiến trúc hạ tầng tối ưu cho AI Agent]]

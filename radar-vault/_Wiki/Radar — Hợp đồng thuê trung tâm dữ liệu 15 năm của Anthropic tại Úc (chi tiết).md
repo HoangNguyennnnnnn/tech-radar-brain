@@ -16,7 +16,7 @@ updated: 2026-12-17
 
 ## Tổng hợp đầy đủ
 
-[[Radar — Hợp đồng thuê trung tâm dữ liệu 15 năm của Anthropic tại Úc|Anthropic]] cam kết mở rộng hạ tầng AI dài hạn bằng thỏa thuận thuê 15 năm trung tâm dữ liệu IC3 SuperWest công suất 55MW tại Sydney từ tập đoàn Macquarie. Macquarie đã huy động 950 triệu USD vay nợ để trang trải chi phí xây dựng 1,1 tỷ USD còn lại. Trung tâm dữ liệu này không yêu cầu bổ sung thêm hạ tầng điện/nước ngoài phạm vi đã bảo đảm, phục vụ cho việc vận hành và phát triển các mô hình AI Claude.
+[[Radar — Hợp đồng thuê trung tâm dữ liệu 15 năm của Anthropic tại Úc|Anthropic]] cam kết mở rộng hạ tầng AI dài hạn bằng [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization|thỏa thuận]] thuê 15 năm trung tâm dữ liệu [[Radar — Hợp đồng thuê trung tâm dữ liệu 15 năm của Anthropic tại Úc|IC3 SuperWest]] công suất 55MW tại Sydney từ tập đoàn Macquarie. Macquarie đã huy động 950 triệu USD vay nợ để trang trải chi phí xây dựng 1,1 tỷ USD còn lại. Trung tâm dữ liệu này không yêu cầu bổ sung thêm hạ tầng điện/nước ngoài phạm vi đã bảo đảm, phục vụ cho việc vận hành và phát triển các mô hình AI Claude.
 
 ---
 

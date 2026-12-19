@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - BIS
 - US Chip Licence
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-10'
+updated: '2026-12-19'
 ---
 
 # Giới hạn Kiểm soát Xuất khẩu Chip Mỹ đối với Trung tâm Dữ liệu Đông Nam Á
@@ -40,6 +40,7 @@ updated: '2026-12-10'
 - [[2026-12-10_radar_US_chip_licence_rule_stalls_da|US chip licence rule stalls data centre builds in Malaysia and Thailand]] · [link](https://www.aiaffairs.com/government/us-chip-curbs-data-centre-projects-malaysia-thailand/) · 📅 Thu, 10 Dec 2026 10:45:57 +0000
 
 ## Liên quan
+- [[Radar — Quản lý xuất khẩu và An ninh công nghệ]]
 - [[Radar — Trung Quốc áp đặt kiểm soát xuất khẩu công nghệ robot]]
 - [[Radar — Tranh Chấp Chuỗi Cung Ứng Chip AI, Kiểm Soát Xuất Khẩu và Thiếu Hụt Lao Động]]
 - [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo]]

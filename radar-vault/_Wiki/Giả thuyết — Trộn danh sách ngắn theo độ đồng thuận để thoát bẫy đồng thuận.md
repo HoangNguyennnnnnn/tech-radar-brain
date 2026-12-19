@@ -1,7 +1,18 @@
 ---
-type: note
-tags:
-- type/conjecture
+conjecture_id: cj-47ce08
+conjecture_pair: Radar — -Bẫy đồng thuận- trong hệ thống ra quyết định kết hợp Con
+  người - AI||Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt
+conjecture_status: đề-xuất
+elo: 1029.8
+matches: 4
+scores:
+  evidence: 0.663
+  feasibility: 1.0
+  impact: 0.75
+  momentum: 0.724
+  novelty: 0.625
+  testability: 1.0
+source_count: 9
 sources:
 - 2026-11-21_radar_The_ROI_of_Small_Examples_Opti
 - 2026-11-21_radar_Thinking_Fast_Anywhere_One_Sys
@@ -12,16 +23,12 @@ sources:
 - 2026-12-03_radar_DualBO_Diversity-Aware_Candida
 - 2026-12-15_radar_The_Agreement_Trap_in_Human-AI
 - 2026-12-17_radar_The_Agreement_Trap_in_Human-AI
-updated: '2026-12-18'
 status: draft
-source_count: 9
-conjecture_id: "cj-47ce08"
-conjecture_pair: "Radar — -Bẫy đồng thuận- trong hệ thống ra quyết định kết hợp Con người - AI||Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt"
-conjecture_status: "đề-xuất"
+tags:
+- type/conjecture
 triage: 0.834
-scores: {"feasibility": 1.0, "testability": 1.0, "impact": 0.75, "evidence": 0.663, "novelty": 0.625, "momentum": 0.724}
-elo: 1029.8
-matches: 4
+type: note
+updated: '2026-12-18'
 ---
 
 # Giả thuyết — Trộn danh sách ngắn theo độ đồng thuận để thoát bẫy đồng thuận
@@ -80,8 +87,8 @@ Không có k nào hơn max(thuần AI, ngẫu nhiên) quá 0,02 độ lệch chu
   - Việc tăng mức độ đồng thuận (agreement) giữa công cụ AI sơ tuyển và chuyên gia con người ở bước quyết định cuối cùng có thể vô tình làm giảm chất lượng tổng thể của danh sách được chọn.
 - **Năng lực** (nghiên-cứu): [[Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt]]
   - DoorDash giảm 98% chi phí tìm kiếm dùng LLM mà không mất độ chính xác nguồn.
-  - Không cần mô hình lớn cho mọi bước: uỷ thác từng phần tác vụ cho mô hình rẻ theo vết thực thi (partial routing) nguồn; một System-1 dùng chung cho các điểm quyết định của workflow agent nguồn; hợp nhất expert gating, cascade và điều phối agent nguồn.
+  - Không cần mô hình lớn cho mọi bước: uỷ thác từng phần tác vụ cho mô hình rẻ theo vết thực thi (partial routing) nguồn; một System-1 dùng chung cho các điểm quyết định của workflow agent nguồn; hợp nhất expert gating, [[Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt|cascade]] và [[Radar — Hệ đa agent — điều phối, quản trị, thông đồng và đánh giá|điều phối agent]] nguồn.
   - Tối ưu theo ngân sách: chọn ví dụ in-context dưới ngân sách token nguồn; tinh chỉnh pipeline LLM nhiều tầng theo ngữ cảnh và chi phí nguồn.
-  - DualBO tối ưu prompt hộp đen bằng sinh ứng viên đa dạng và tối ưu Bayes gắn ngữ nghĩa với hành vi nguồn.
+  - DualBO tối ưu prompt hộp đen bằng sinh ứng viên đa dạng và [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu Bayes]] gắn ngữ nghĩa với hành vi nguồn.
 - **Cầu nối**: ứng viên, quyết định
-- **Đã có người làm?** arXiv 2612.17588 The Agreement Trap (bài gốc: đề xuất kiểm toán bằng tỉ lệ hoà vốn, chưa đề xuất cách sửa), Learning to Defer, NeurIPS 2018 (Madras và cộng sự) — chuyển ca khó cho người, không nhắm bẫy đồng thuận
+- **Đã có người làm?** arXiv 2612.17588 The [[Radar — -Bẫy đồng thuận- trong hệ thống ra quyết định kết hợp Con người - AI|Agreement Trap]] (bài gốc: đề xuất kiểm toán bằng tỉ lệ hoà vốn, chưa đề xuất cách sửa), Learning to Defer, NeurIPS 2018 (Madras và cộng sự) — chuyển ca khó cho người, không nhắm bẫy đồng thuận

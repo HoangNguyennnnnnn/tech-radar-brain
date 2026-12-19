@@ -1,21 +1,21 @@
 ---
-type: entity
 aliases:
 - OntoSkills
 - mareasw/ontoskills
 - OntoCore
 - OntoMCP
 - OntoStore
+source_count: 1
+sources:
+- 2026-12-18_GitHub_-_mareaswontoskills_OWL_2_skill_c
+status: draft
 summary: Dự án MIT biên dịch SKILL.md thành ontology OWL 2 (kiểm SHACL) và thư mục
   tài liệu thành đồ thị claim có trích dẫn; agent truy vấn qua MCP, không gọi model
   lúc hỏi
 tags:
 - type/entity
-sources:
-- 2026-12-18_GitHub_-_mareaswontoskills_OWL_2_skill_c
+type: entity
 updated: '2026-12-18'
-status: draft
-source_count: 1
 ---
 
 # OntoSkills (biên dịch skill của agent thành ontology OWL 2)
@@ -44,7 +44,7 @@ Thư mục tài liệu ────┘                         └─► CLAIM G
 
 | Thành phần | Ngôn ngữ | Vai trò |
 |---|---|---|
-| OntoCore | Python | trình biên dịch neuro-symbolic: SKILL.md → OWL 2; tài liệu → claim graph |
+| OntoCore | Python | trình biên dịch neuro-symbolic: SKILL.md → [[Ontology (bản đồ khái niệm cho máy) và các biến thể|OWL]] 2; tài liệu → claim graph |
 | OntoMCP | Rust | MCP server: `skill`, `skill_query`, `graph`, `graph_query` cho skill; `documents_ask`, `documents_claim`, `documents_query` cho kho tài liệu |
 | OntoStore | GitHub | kho skill có phiên bản |
 | CLI | Node.js | `npx ontoskills install mcp --claude` |

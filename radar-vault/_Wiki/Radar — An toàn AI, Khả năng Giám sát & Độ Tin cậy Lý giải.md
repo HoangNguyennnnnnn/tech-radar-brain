@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - AI Safety
 - AI Monitorability
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-13'
+updated: '2026-12-19'
 ---
 
 # An toàn AI, Khả năng Giám sát & Độ Tin cậy Lý giải
@@ -53,6 +53,7 @@ updated: '2026-12-13'
 - [[2026-12-04_radar_Evidence_and_Trends_in_AI_Moni|Evidence and Trends in AI Monitorability]] · [link](https://arxiv.org/abs/2612.03862) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Kiểm chứng và độ tin cậy của AI]]
 - [[Radar — Quản trị và an toàn AI]]
 - [[Radar — Rủi ro mất kiểm soát và quản trị AI tự chủ]]
 - [[Radar — Lý thuyết An toàn AI, Triết học Quản trị và Bảo vệ Dữ liệu (chi tiết)]]

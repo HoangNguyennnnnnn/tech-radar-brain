@@ -1,19 +1,27 @@
 ---
-type: note
-tags:
-- type/conjecture
-sources:
-- 2026-12-14_REUNION_Contrastive_Hypergraph_Source-fr
-updated: '2026-12-18'
-status: draft
-source_count: 1
-conjecture_id: "cj-4f4aab"
-conjecture_pair: "Hạt giống: Hokkaido: dọn tuyết đường phố và mái nhà mùa đông thiếu người làm, người lái xe…||REUNION (phát hiện vật thể thời tiết xấu không cần dữ liệu nguồn)"
-conjecture_status: "đề-xuất"
-triage: 0.61
-scores: {"feasibility": 0.6, "testability": 1.0, "impact": 0.5, "evidence": 0.289, "novelty": 0.25, "momentum": 0.912}
+conjecture_id: cj-4f4aab
+conjecture_pair: 'Hạt giống: Hokkaido: dọn tuyết đường phố và mái nhà mùa đông thiếu
+  người làm, người lái xe…||REUNION (phát hiện vật thể thời tiết xấu không cần dữ
+  liệu nguồn)'
+conjecture_status: đề-xuất
 elo: 984.0
 matches: 3
+scores:
+  evidence: 0.289
+  feasibility: 0.6
+  impact: 0.5
+  momentum: 0.912
+  novelty: 0.25
+  testability: 1.0
+source_count: 1
+sources:
+- 2026-12-14_REUNION_Contrastive_Hypergraph_Source-fr
+status: draft
+tags:
+- type/conjecture
+triage: 0.61
+type: note
+updated: '2026-12-18'
 ---
 
 # Giả thuyết — Thích nghi không cần dữ liệu gốc cho nhận diện người và xe trong tuyết thật
@@ -23,13 +31,13 @@ matches: 3
 > 0.61; thứ hạng cuối theo đấu cặp ở [[Bảng giả thuyết]].
 
 ## Giả thuyết
-Nếu thích nghi detector kiểu REUNION (chỉ dùng ảnh tuyết chưa nhãn, không cần dữ liệu huấn luyện gốc) trên ảnh tuyết thật, thì mAP người/xe trên tập tuyết thật RSOD tăng ít nhất 3 điểm so với detector gốc và hơn cách 'làm sạch ảnh trước (PVRF) rồi mới nhận diện'.
+Nếu thích nghi detector kiểu [[REUNION (phát hiện vật thể thời tiết xấu không cần dữ liệu nguồn)|REUNION]] (chỉ dùng ảnh tuyết chưa nhãn, không cần dữ liệu huấn luyện gốc) trên ảnh tuyết thật, thì mAP người/xe trên tập tuyết thật RSOD tăng ít nhất 3 điểm so với detector gốc và hơn cách 'làm sạch ảnh trước (PVRF) rồi mới nhận diện'.
 
 ## Vì sao có thể đúng
 REUNION so khớp theo nhóm (hypergraph) nên giữ được ngữ cảnh khi hình dạng từng vật bị tuyết che; còn khôi phục ảnh tối ưu cho mắt người có thể làm detector bối rối. Thiếu người lái máy dọn tuyết → cần hỗ trợ hoặc tự động hoá, mà điều kiện tiên quyết là nhận diện người/xe trong tuyết dày.
 
 ## Ai quan tâm
-Đơn vị dọn tuyết, nhà sản xuất máy dọn tuyết và hệ hỗ trợ lái, giao thông đô thị vùng lạnh.
+Đơn vị dọn tuyết, nhà sản xuất máy dọn tuyết và hệ hỗ trợ lái, [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]] đô thị vùng lạnh.
 
 ## Bài thử nhỏ nhất
 RSOD (2.100 ảnh tuyết thật, nhãn COCO/YOLO, 4 mức khó): detector huấn luyện trời quang → (a) nguyên trạng, (b) PVRF rồi nhận diện, (c) thích nghi không nguồn (REUNION, hoặc một phương pháp SFDA có code mở nếu REUNION chưa công bố). So mAP theo mức khó.

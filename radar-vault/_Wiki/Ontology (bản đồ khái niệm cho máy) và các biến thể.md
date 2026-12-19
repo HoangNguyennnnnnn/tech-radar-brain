@@ -1,5 +1,4 @@
 ---
-type: concept
 aliases:
 - Ontology
 - ontology
@@ -9,14 +8,16 @@ aliases:
 - OWL
 - SKOS
 - Ontology cho agent
-summary: "Ontology là gì, khác taxonomy / knowledge graph / semantic layer / context layer ra sao, chuẩn OWL-RDF-SKOS-SHACL, và vì sao agent LLM cần nó"
-tags:
-- type/concept
+source_count: 1
 sources:
 - 2026-12-18_Ontology_và_các_biến_thể_ghi_chú_tổng_hợ
-updated: '2026-12-18'
 status: draft
-source_count: 1
+summary: Ontology là gì, khác taxonomy / knowledge graph / semantic layer / context
+  layer ra sao, chuẩn OWL-RDF-SKOS-SHACL, và vì sao agent LLM cần nó
+tags:
+- type/concept
+type: concept
+updated: '2026-12-18'
 ---
 
 # Ontology (bản đồ khái niệm cho máy) và các biến thể
@@ -94,7 +95,7 @@ Các điểm phân biệt quan trọng (theo ghi chú nguồn):
 | **SHACL** (W3C, 20/07/2017) | Không phải ontology mà là **luật kiểm tra** đồ thị RDF có thoả điều kiện không — "người gác cổng" |
 | **SKOS** | Nhẹ hơn, cho taxonomy/thesaurus |
 | **Property graph** (Neo4j…) | Linh hoạt hơn RDF, ontology thường ngầm trong schema, truy vấn bằng Cypher |
-| **Ontology "thực dụng" trong DB / YAML / JSON** | Không dùng chuẩn W3C; lưu thực thể, metric, ánh xạ bảng–cột thành cấu trúc riêng để agent tra (AgentOnto, UniDataAgent, ISTO đều theo hướng này — ISTO nói rõ tránh sinh SPARQL/Cypher lúc chạy) |
+| **Ontology "thực dụng" trong DB / YAML / JSON** | Không dùng chuẩn W3C; lưu thực thể, metric, ánh xạ bảng–cột thành cấu trúc riêng để agent tra ([[AgentOnto (agent phân tích dữ liệu doanh nghiệp dẫn đường bằng ontology)|AgentOnto]], [[UniDataAgent (agent câu hỏi ra báo cáo dựa trên ontology, China Unicom)|UniDataAgent]], ISTO đều theo hướng này — ISTO nói rõ tránh sinh SPARQL/Cypher lúc chạy) |
 
 ### 3c. Theo vai trò trong hệ agent LLM (2026)
 

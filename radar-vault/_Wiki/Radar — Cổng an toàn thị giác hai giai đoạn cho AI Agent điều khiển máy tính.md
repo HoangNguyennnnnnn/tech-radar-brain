@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Visual Safety Gate
 - Vision Language Agents
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-12
+updated: '2026-12-19'
 ---
 
 # Cổng an toàn thị giác hai giai đoạn cho AI Agent điều khiển máy tính
@@ -34,3 +34,6 @@ updated: 2026-12-12
 
 ## Nguồn (1)
 - [[2026-12-10_radar_Safety_Gates_for_Vision_Langua|Safety Gates for Vision Language Agents That Act on Screenshots]] · [link](https://arxiv.org/abs/2612.14401) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — AI Safety, Security & Guardrails]]

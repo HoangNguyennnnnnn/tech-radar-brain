@@ -22,7 +22,7 @@ updated: '2026-12-18'
 
 ## Điểm chính
 
-- Nghiên cứu triết học phân tích [[Radar — Tiến bộ trong Mô hình ngôn ngữ lớn (LLM) và AI tạo sinh|AI tạo sinh]] dựa trên ba nguồn bằng chứng: kỹ thuật huấn luyện, hành vi đầu ra và cấu trúc nguyên nhân nội tại (mechanistic evidence).
+- Nghiên cứu triết học phân tích [[Radar — Tiến bộ trong Mô hình ngôn ngữ lớn (LLM) và AI tạo sinh|AI tạo sinh]] dựa trên ba nguồn bằng chứng: [[Radar — Kỹ thuật Huấn luyện, Chưng cất và Tối ưu hóa Mô hình Lớn|kỹ thuật huấn luyện]], hành vi đầu ra và cấu trúc nguyên nhân nội tại (mechanistic evidence).
 - Đánh giá phân biệt rõ giữa học thuộc lòng (rote memorization) với khả năng tổng quát hóa cục bộ và tổng quát hóa diện rộng.
 - Phân tích đồ thị thuộc tính tính năng (attribution graphs) chứng minh rằng hai mô hình có cùng phân phối dự đoán vẫn có thể sở hữu các mức độ tương tác tính năng hoàn toàn khác nhau.
 - Việc kiểm thử cây khung độc lập (spanning trees) giúp xác nhận chính xác các nhóm tính năng tương tác với xác suất lên tới 99.99%.

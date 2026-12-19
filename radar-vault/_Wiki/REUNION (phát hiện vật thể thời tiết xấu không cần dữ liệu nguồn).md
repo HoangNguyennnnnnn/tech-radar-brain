@@ -15,15 +15,12 @@ tags:
 type: concept
 updated: '2026-12-14'
 ---
-
 # REUNION (phát hiện vật thể thời tiết xấu không cần dữ liệu nguồn)
 
 > 📄 *Contrastive Hypergraph Source-free Domain Adaptive Object Detection in Adverse Weathers* · NeurIPS 2026 poster · Jicheng Yuan, Tung Kieu, Duc Manh Nguyen, Manfred Hauswirth, Danh Le-Phuoc · [OpenReview](https://openreview.net/forum?id=TAXQQlBzoz) · [PDF](https://openreview.net/pdf/e7ea5033747a3fb50ae5d3e045fffd5420e2304f.pdf)
 > ⚠️ Trang này viết từ bản tóm lược (Lacuna [[Radar — Công cụ và Nền tảng Nghiên cứu & Phân tích|Research]]) — **chưa đọc toàn văn [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]]** (OpenReview chặn trình thu thập tự động).
 
 ## Vấn đề
-
-Detector (nhận diện người, xe…) huấn luyện ở **trời quang** thường "mù" khi gặp **mưa, tuyết, sương, đêm, bão cát** — giảm mạnh nhất ở nhóm dễ tổn thương như người đi bộ, xe đạp. Cách sửa thông thường (domain adaptation) cần **dữ liệu huấn luyện gốc** để căn chỉnh với dữ liệu thời tiết xấu, nhưng ngoài thực tế dữ liệu gốc thường không truy cập được (quyền riêng tư, giấy phép, quá lớn). Bài toán vì vậy là **Source-Free Domain Adaptation (SFDA)**: chỉ có mô hình đã train + video thời tiết xấu **không nhãn**.
 
 SFDA thường cho mô hình tự gán nhãn giả (pseudo-label) rồi học contrastive theo **cặp**. Khi thời tiết xấu, hai thất bại xảy ra:
 

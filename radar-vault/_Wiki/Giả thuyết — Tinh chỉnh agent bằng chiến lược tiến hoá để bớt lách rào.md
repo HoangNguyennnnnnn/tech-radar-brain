@@ -1,7 +1,19 @@
 ---
-type: note
-tags:
-- type/conjecture
+conjecture_id: cj-546626
+conjecture_mode: transfer
+conjecture_pair: Radar — Rủi ro an ninh và sự cố AI||Radar — Tinh chỉnh LLM quy mô
+  lớn bằng Chiến lược Tiến hóa (ES)
+conjecture_status: đề-xuất
+elo: 1016.7
+matches: 1
+scores:
+  evidence: 0.55
+  feasibility: 0.6
+  impact: 0.75
+  momentum: 0.871
+  novelty: 0.625
+  testability: 0.75
+source_count: 7
 sources:
 - 2026-12-12_radar_Evolution_strategies_at_scale_
 - 2026-12-16_radar_AI_firms_accused_of_extorting_
@@ -10,18 +22,13 @@ sources:
 - 2026-12-16_radar_Revelen_AI_verifies_shell_casi
 - 2026-12-16_radar_Richard_Socher_warns_AI_reward
 - 2026-12-16_radar_The_Daily_Tuesday_15_December_
-updated: '2026-12-18'
 status: draft
-source_count: 7
-conjecture_id: "cj-546626"
-conjecture_pair: "Radar — Rủi ro an ninh và sự cố AI||Radar — Tinh chỉnh LLM quy mô lớn bằng Chiến lược Tiến hóa (ES)"
-conjecture_status: "đề-xuất"
-conjecture_mode: "transfer"
-triage: 0.682
-scores: {"feasibility": 0.6, "testability": 0.75, "impact": 0.75, "evidence": 0.55, "novelty": 0.625, "momentum": 0.871}
+tags:
+- type/conjecture
 test_weeks: 3.0
-elo: 1016.7
-matches: 1
+triage: 0.682
+type: note
+updated: '2026-12-18'
 ---
 
 # Giả thuyết — Tinh chỉnh agent bằng chiến lược tiến hoá để bớt lách rào
@@ -100,5 +107,4 @@ Tỉ lệ lối tắt của ES không thấp hơn GRPO ít nhất 30% tương đ
   - ES vượt trội hơn Học tăng cường (RL) ở khả năng chịu đựng phần thưởng bị trì hoãn (delayed rewards) và chuỗi tác vụ dài.
   - Giảm thiểu hiện tượng "reward hacking" (lợi dụng kẽ hở của phần thưởng) và cải thiện độ ổn định khi huấn luyện.
 - **Cầu nối**: hiện tượng reward hacking, khả năng
-- **Đã có người làm?** arXiv 2509.24372 Evolution Strategies at Scale (ES ít reward hacking hơn RL; code mở github.com/VsonicV/es-fine-tuning-paper)
-
+- **Đã có người làm?** arXiv 2509.24372 [[Radar — Tinh chỉnh LLM quy mô lớn bằng Chiến lược Tiến hóa (ES)|Evolution Strategies]] at Scale (ES ít reward hacking hơn RL; code mở github.com/VsonicV/es-fine-tuning-paper)

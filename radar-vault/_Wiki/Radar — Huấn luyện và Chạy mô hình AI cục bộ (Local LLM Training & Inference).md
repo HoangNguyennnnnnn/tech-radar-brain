@@ -24,7 +24,7 @@ updated: '2026-09-03'
 ## Điểm chính
 
 - [[Radar — Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI|Unsloth]] giới thiệu [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ|Unsloth Studio]] (Beta), giao diện cục bộ hỗ trợ huấn luyện và chạy các mô hình AI lớn trên Windows, Linux và macOS.
-- Hỗ trợ các mô hình hàng đầu hiện nay bao gồm Kimi K3, Gemma 4, Qwen3.6, DeepSeek-V4 và GLM.
+- Hỗ trợ các mô hình hàng đầu hiện nay bao gồm Kimi K3, [[Radar — Mô hình AI và Tối ưu hóa hiệu năng|Gemma 4]], Qwen3.6, DeepSeek-V4 và GLM.
 - Cung cấp khả năng tìm kiếm, tải và chạy trực tiếp các định dạng mô hình GGUF, [[Radar — Huấn luyện, Định tuyến và Tối ưu hóa Mô hình AI|LoRA]] adapters và safetensors.
 - Tích hợp các tính năng nâng cao như gọi công cụ tự sửa lỗi (self-healing [[Radar — Mô hình AI siêu nhỏ cho thiết bị Edge|tool calling]]), thực thi mã trong môi trường sandbox và xuất mô hình.
 

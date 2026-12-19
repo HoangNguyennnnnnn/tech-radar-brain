@@ -35,7 +35,7 @@ updated: 2026-12-04
 
 - Tấn công trộn nhiều ngôn ngữ theo từng token có thể làm mô hình khó nhận ra ý đồ xấu; trên 17 nhóm trộn 4 ngôn ngữ và 3 mô hình ([[Radar — Định tuyến tối ưu hóa trong tinh chỉnh mô hình ngôn ngữ lớn|Qwen2.5]]-7B, Llama-3.1-8B, Aya-Expanse-8B), [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|hướng từ chối]] lấy từ tiếng Anh hay từ chính câu trộn đều tăng tỉ lệ từ chối 14–35 điểm % [[2026-12-03_radar_What_Gets_Lost_in_the_Mix_Revi|nguồn]]
 - Lặp hoặc bỏ một khối 1–4 lớp liên tiếp (không đổi trọng số) trên 3 mô hình tiếng Ba Lan [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|Bielik]] 4.5B, 7B, 11B để đo độ dư thừa của các lớp [[2026-12-03_radar_Layer_duplication_and_redundan|nguồn]]
-- VALIGN: nối câu trả lời về giá trị của LLM đa ngôn ngữ với lập trường trong dữ liệu tiền huấn luyện, thử trên 6 checkpoint BLOOM với kho ROOTS [[2026-12-03_radar_VALIGN_A_Corpus-to-Behavior_Fr|nguồn]]
+- [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|VALIGN]]: nối câu trả lời về giá trị của LLM đa ngôn ngữ với lập trường trong dữ liệu tiền huấn luyện, thử trên 6 checkpoint BLOOM với kho ROOTS [[2026-12-03_radar_VALIGN_A_Corpus-to-Behavior_Fr|nguồn]]
 - VLM nhỏ đọc văn bản trộn hai ngôn ngữ trong ảnh (ảnh chụp tweet Hinglish, ghi chú viết tay) bằng cùng cơ chế với văn bản thuần hay không [[2026-12-03_radar_Where_Language_Lives_Investiga|nguồn]]
 
 ## Nguồn (15)

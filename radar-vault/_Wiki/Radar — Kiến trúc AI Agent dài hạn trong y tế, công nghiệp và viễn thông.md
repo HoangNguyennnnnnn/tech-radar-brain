@@ -25,7 +25,7 @@ updated: 2026-12-15
 - VENOM là agent embodied vận hành liên tục với kiến trúc đa não (multi-brain), duy trì bộ nhớ phân tầng và quản lý tác vụ đa thời hạn (standing duties, missions, reminders, tasks).
 - Nghiên cứu quy trình EHR đa agent (Bài 35) cho thấy việc không chia sẻ lịch sử đơn thuốc của bệnh nhân khiến 100% các vụ thử nghiệm bỏ sót đơn trùng lặp, nhưng cấp quyền xem hồ sơ giúp ngăn chặn 100% lỗi này.
 - Khung quản trị tự chủ tiệm tiến (Bài 36) rút lại quyền tự động của agent thị giác khi phát hiện độ tin cậy suy giảm, giúp giảm 38% số lượng quyết định tự động lỗi trong thực nghiệm MVTec LOCO AD.
-- Kiến trúc ontology ISTO + SEELE (Bài 39) giúp agent quản lý tài sản công nghiệp đạt tỷ lệ truy xuất dữ liệu 98.72% và trả lời đúng 93.59% trên IBM AssetOpsBench.
+- Kiến trúc ontology [[ISTO và SEELE (agent vận hành thiết bị công nghiệp dẫn đường bằng ontology)|ISTO]] + SEELE (Bài 39) giúp agent quản lý tài sản công nghiệp đạt tỷ lệ truy xuất dữ liệu 98.72% và trả lời đúng 93.59% trên IBM AssetOpsBench.
 - LENS áp dụng tiếp cận Neuro-Symbolic và SQL trên [[Radar — Công cụ dữ liệu — Postgres serverless, DuckDB tăng tốc GPU, chuỗi thời gian|DuckDB]] để phân tích log 5G hàng triệu dòng, nâng độ chính xác hiểu ngôn ngữ tự nhiên từ 41.3% lên 87.7% và giảm 90% số token tiêu thụ.
 
 ## Chi tiết

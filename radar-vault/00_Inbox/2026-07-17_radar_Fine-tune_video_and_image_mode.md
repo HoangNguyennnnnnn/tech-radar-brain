@@ -218,15 +218,15 @@ Datasets mentioned in this article 3
 
 More from this author 
 
-NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs 
+Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters 
 
-50 
-December 15, 2026 
+10 
+December 18, 2026 
 
-The Open Data Behind Nemotron Models 
+Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents 
 
-52 
-December 10, 2026 
+15 
+December 17, 2026 
 
 Community 
 

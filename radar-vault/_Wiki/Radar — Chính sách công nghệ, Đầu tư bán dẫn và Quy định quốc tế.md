@@ -20,7 +20,7 @@ updated: '2026-12-18'
 
 ## Điểm chính
 
-- Ấn Độ công bố gói ưu đãi trị giá 6,5 tỷ USD cho sản xuất điện thoại thông minh và 13,3 tỷ USD cho ngành bán dẫn nhằm giảm sự phụ thuộc chuỗi cung ứng vào Trung Quốc.
+- Ấn Độ công bố gói ưu đãi trị giá 6,5 tỷ USD cho sản xuất điện thoại thông minh và 13,3 tỷ USD cho ngành [[Radar — Kế hoạch Mở Nhà máy Đóng gói Chip SK Hynix tại Nhật Bản|bán dẫn]] nhằm giảm sự phụ thuộc chuỗi cung ứng vào Trung Quốc.
 - [[Radar — Phong trào Phổ cập và Thi đấu AI Toàn dân tại Hàn Quốc|Hàn Quốc]] mở thầu xây dựng chatbot AI cơ bản quốc gia và tác nhân AI dịch vụ công, cung cấp tới 256 GPU [[NVIDIA]] B200 cho các đơn vị trúng thầu với yêu cầu bắt buộc dùng mô hình AI nội địa.
 - Ủy ban Châu Âu nới lỏng quy định về pin có thể thay thế, cho phép các thiết bị đeo nhỏ gọn (như Apple Watch, kính AI của Meta) được thay pin bởi chuyên gia thay vì bắt buộc người dùng tự thay.
 - Ủy ban Tài khoản Công (PAC) của Anh cảnh báo việc Bộ Tài chính nước này trì hoãn tham gia hệ thống dịch vụ chia sẻ Matrix (trị giá 1,15 tỷ bảng Anh sử dụng phần mềm Workday) có thể làm hỏng toàn bộ dự án.

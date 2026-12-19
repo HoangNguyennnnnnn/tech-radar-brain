@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - 1Password
 - Autofill
@@ -12,9 +6,15 @@ aliases:
 - Browser Extension
 - Oren Yomtov
 - Security Leak
-updated: '2026-12-18'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-18'
 ---
 
 # Lỗ hổng rò rỉ dữ liệu qua tính năng Tự động điền của 1Password
@@ -28,7 +28,7 @@ source_count: 1
 
 ## Điểm chính
 
-- Nghiên cứu bảo mật từ Oren Yomtov phát hiện tiện ích 1Password rò rỉ thông tin cá nhân cho bất kỳ trang web nào người dùng truy cập.
+- Nghiên cứu bảo mật từ Oren Yomtov phát hiện tiện ích [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point|1Password]] rò rỉ thông tin cá nhân cho bất kỳ trang web nào người dùng truy cập.
 - Cuộc tấn công diễn ra ngầm trong nền, không cần người dùng click hay tương tác với menu tự động điền.
 - Trang web độc hại ghi từng ký tự đoán vào ô nhập liệu ẩn và đo phản ứng thay đổi chiều cao menu của 1Password để dò tìm dữ liệu.
 - 1Password đã phát hành các bản vá 8.12.48.25 và 8.12.50.20 để khắc phục rò rỉ số thẻ và họ tên, nhưng email vẫn có nguy cơ rò rỉ ở cài đặt mặc định.

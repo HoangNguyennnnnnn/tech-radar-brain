@@ -30,7 +30,7 @@ updated: '2026-12-18'
 
 - Benchmark WatchYourSTEP chỉ ra AI Agent gặp khó khăn lớn ở các quy tắc thiết kế cơ khí chế tạo thực tế so với tạo hình 3D lý tưởng.
 - Framework Toposes as Bridges ứng dụng lý thuyết đại số và SMT solving để xác minh sự tương thích ngữ nghĩa giữa các góc nhìn BOM sản phẩm với thời gian dưới 1 giây.
-- Mô hình WAM siêu phổ rộng (UBS-[[World-Action Models|WAM]]) hỗ trợ định không thiết bị bay không người lái (UAV) tự phục hồi nhận thức khi cảm biến bị suy hao.
+- Mô hình [[World-Action Models|WAM]] siêu phổ rộng (UBS-[[World-Action Models|WAM]]) hỗ trợ định không thiết bị bay không người lái (UAV) tự phục hồi nhận thức khi cảm biến bị suy hao.
 - Agent LangChain tự động phân tích động học hệ thanh phẳng trong cơ học kết cấu; Agent mẫu TCAD tự động tối ưu hóa linh kiện [[Radar — Kế hoạch Mở Nhà máy Đóng gói Chip SK Hynix tại Nhật Bản|bán dẫn]] SiGe finFET không cần can thiệp thủ công.
 
 ## Chi tiết

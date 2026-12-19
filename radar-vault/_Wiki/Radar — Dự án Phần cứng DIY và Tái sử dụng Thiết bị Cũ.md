@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - ESP32 IR Receiver
 - Zinc OCaml FPGA
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-15'
+updated: '2026-12-19'
 ---
 
 # Dự án Phần cứng DIY và Tái sử dụng Thiết bị Cũ
@@ -36,6 +36,7 @@ updated: '2026-12-15'
 - [[2026-12-13_radar_Show_HN_Turning_an_old_iPad_in|Show HN: Turning an old iPad into an always-on wall dashboard]] · [link](https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html) · 📅 Sat, 12 Dec 2026 06:23:05 +0000
 
 ## Liên quan
+- [[Radar — Tài nguyên phát triển và Công cụ mã nguồn mở]]
 - [[Radar — Phát triển Phần mềm, Phần cứng truyền thống và An ninh mạng]]
 - [[Radar — Thiết bị thông minh và Dự án phần cứng cục bộ (chi tiết)]]
 - [[Radar — Phát triển Phần mềm, Phần cứng truyền thống và An ninh mạng (chi tiết)]]

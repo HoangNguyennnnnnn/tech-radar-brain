@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Huawei
 - Ascend AI Chips
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-15'
+updated: '2026-12-19'
 ---
 
 # Tăng trưởng Sản lượng Chip AI Ascend và Doanh thu của Huawei
@@ -35,4 +35,5 @@ updated: '2026-12-15'
 - [[2026-12-15_radar_Huawei_says_Ascend_AI_chip_shi|Huawei says Ascend AI chip shipments topped 1M in 2026]] · [link](https://digestai.news/story/huawei-says-ascend-ai-chip-shipments-topped-1m-in-2026?utm_source=rss) · 📅 Sat, 12 Dec 2026 06:20:01 GMT
 
 ## Liên quan
+- [[Radar — Hạ tầng, Phần cứng và Bảo mật]]
 - [[Radar — Tăng trưởng và Dự báo Thị trường Bán dẫn AI]]

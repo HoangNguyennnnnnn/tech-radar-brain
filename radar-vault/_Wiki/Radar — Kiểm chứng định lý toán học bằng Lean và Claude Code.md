@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Lean Proofs
 - Mathlib
@@ -13,6 +12,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-12-18'
 ---
 
@@ -25,7 +25,7 @@ updated: '2026-12-18'
 - Giáo sư Andrew Sutherland (MIT) sử dụng Claude Code xác minh thành công 62 định lý toán học bổ sung bằng ngôn ngữ Lean từ kho mã của nhóm Alpöge–Anon–Claude.
 - Tất cả 60/62 định lý đã vượt qua 8 bước kiểm tra xác minh nghiêm ngặt độc lập (bao gồm so sánh Lean kernel và đối chiếu mã hash SHA256).
 - Hai định lý còn lại về hàm Artin L-function yêu cầu tới 1.500 dòng định nghĩa toán học phức tạp.
-- Sử dụng hệ thống máy chủ chip AMD EPYC 9R45/9R14 để chạy biên dịch toán học với [[Radar — AI Agent Nghiên cứu Khoa học và Quản trị Tri thức|Mathlib]].
+- Sử dụng hệ thống máy chủ chip AMD EPYC 9R45/9R14 để chạy biên dịch [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI|toán học]] với [[Radar — AI Agent Nghiên cứu Khoa học và Quản trị Tri thức|Mathlib]].
 
 ## Chi tiết
 

@@ -1,5 +1,4 @@
 ---
-type: note
 source_count: 1
 status: draft
 tags:
@@ -7,6 +6,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-12-18'
 ---
 
@@ -16,7 +16,7 @@ updated: '2026-12-18'
 
 ## Tổng hợp đầy đủ
 
-[[Radar — Hợp tác sản xuất bộ nhớ chip modem 5G giữa Apple và Micron|Apple]] hợp tác với Micron để phát triển bộ nhớ điện năng thấp LPDDR5X sản xuất trên tiến trình 1α tại Mỹ, phục vụ modem 5G nội bộ của Apple. Thỏa thuận này nằm trong Chương trình Sản xuất tại Mỹ trị giá 600 tỷ USD của Apple. Thỏa thuận giúp nâng tổng chi phí đầu tư của Micron tại Manassas vượt 3,5 tỷ USD và tạo ra hơn 3.100 việc làm. Ngoài ra, Apple cũng được cho là đang tiến gần đến thỏa thuận cung ứng bộ nhớ kéo dài 4-5 năm với Samsung.
+[[Radar — Hợp tác sản xuất bộ nhớ chip modem 5G giữa Apple và Micron|Apple]] hợp tác với [[Radar — Hợp tác sản xuất bộ nhớ chip modem 5G giữa Apple và Micron|Micron]] để phát triển bộ nhớ điện năng thấp LPDDR5X sản xuất trên tiến trình 1α tại Mỹ, phục vụ modem 5G nội bộ của Apple. Thỏa thuận này nằm trong Chương trình Sản xuất tại Mỹ trị giá 600 tỷ USD của Apple. Thỏa thuận giúp nâng tổng chi phí đầu tư của Micron tại Manassas vượt 3,5 tỷ USD và tạo ra hơn 3.100 việc làm. Ngoài ra, Apple cũng được cho là đang tiến gần đến thỏa thuận cung ứng bộ nhớ kéo dài 4-5 năm với Samsung.
 
 ---
 

@@ -1,19 +1,27 @@
 ---
-type: note
-tags:
-- type/conjecture
-sources:
-- 2026-12-18_arxiv_261023317_AgentOnto_Ontology-Guided_LLM_
-updated: '2026-12-18'
-status: draft
-source_count: 1
-conjecture_id: "cj-56adbc"
-conjecture_pair: "Hạt giống: Doanh nghiệp vừa và nhỏ ở Nhật thiếu kỹ sư IT, hệ thống cũ khó bảo trì và khó…||AgentOnto (agent phân tích dữ liệu doanh nghiệp dẫn đường bằng ontology)"
-conjecture_status: "đề-xuất"
-triage: 0.693
-scores: {"feasibility": 0.8, "testability": 0.75, "impact": 0.75, "evidence": 0.289, "novelty": 0.5, "momentum": 1.0}
+conjecture_id: cj-56adbc
+conjecture_pair: 'Hạt giống: Doanh nghiệp vừa và nhỏ ở Nhật thiếu kỹ sư IT, hệ thống
+  cũ khó bảo trì và khó…||AgentOnto (agent phân tích dữ liệu doanh nghiệp dẫn đường
+  bằng ontology)'
+conjecture_status: đề-xuất
 elo: 1016.0
 matches: 3
+scores:
+  evidence: 0.289
+  feasibility: 0.8
+  impact: 0.75
+  momentum: 1.0
+  novelty: 0.5
+  testability: 0.75
+source_count: 1
+sources:
+- 2026-12-18_arxiv_261023317_AgentOnto_Ontology-Guided_LLM_
+status: draft
+tags:
+- type/conjecture
+triage: 0.693
+type: note
+updated: '2026-12-18'
 ---
 
 # Giả thuyết — Agent dẫn đường bằng ontology cho doanh nghiệp nhỏ tự hỏi dữ liệu
@@ -23,7 +31,7 @@ matches: 3
 > 0.69; thứ hạng cuối theo đấu cặp ở [[Bảng giả thuyết]].
 
 ## Giả thuyết
-Nếu doanh nghiệp nhỏ không có kỹ sư IT dựng một ontology nhỏ (thực thể, quan hệ nghiệp vụ, ánh xạ cột) từ file Excel/DB sẵn có — bản nháp do LLM tự sinh, người làm nghiệp vụ duyệt trong khoảng 1 giờ — thì agent kiểu AgentOnto trả lời đúng ít nhất 75% câu hỏi nghiệp vụ, so với khoảng 55% hoặc thấp hơn của text-to-SQL thường trên cùng dữ liệu.
+Nếu doanh nghiệp nhỏ không có kỹ sư IT dựng một ontology nhỏ (thực thể, quan hệ nghiệp vụ, ánh xạ cột) từ file Excel/DB sẵn có — bản nháp do LLM tự sinh, người làm nghiệp vụ duyệt trong khoảng 1 giờ — thì agent kiểu [[AgentOnto (agent phân tích dữ liệu doanh nghiệp dẫn đường bằng ontology)|AgentOnto]] trả lời đúng ít nhất 75% câu hỏi nghiệp vụ, so với khoảng 55% hoặc thấp hơn của text-to-SQL thường trên cùng dữ liệu.
 
 ## Vì sao có thể đúng
 AgentOnto cho thấy ontology làm 'bản đồ nghiệp vụ' giúp agent chọn đúng bảng/quan hệ và từ chối câu không nên chạy (87,5% so với ≤55% của baseline trên WDI/AQS; lỗi ngữ nghĩa âm thầm 5,5% so với 50,9% khi chỉ nhét ontology vào ngữ cảnh). Doanh nghiệp nhỏ thiếu tài liệu và người IT — đúng chỗ ontology bù vào; phần đắt nhất là dựng ontology, nên cần kiểm bản nháp tự sinh + duyệt nhanh có đủ không.
@@ -39,7 +47,7 @@ Lấy một bộ dữ liệu bán hàng/tồn kho công khai kiểu doanh nghi�
 
 ## Giả định
 - Dữ liệu doanh nghiệp nhỏ thật bừa bộn hơn dữ liệu công khai (tên cột tự đặt, nhiều sheet)
-- LLM chạy cục bộ đủ mạnh cho bước dựng ontology (bài gốc dùng GPT-5.6)
+- LLM chạy cục bộ đủ mạnh cho bước dựng ontology (bài gốc dùng [[Radar — Kiểm toán độc lập cơ chế truy vấn web trên API của các LLM lớn|GPT-5.6]])
 - Chưa rõ code AgentOnto có công bố — có thể phải dựng lại phần lõi
 
 ## Ba mặt (mục đích · cơ chế · cách đo)
@@ -67,7 +75,7 @@ Lấy một bộ dữ liệu bán hàng/tồn kho công khai kiểu doanh nghi�
 ## Bằng chứng
 - **Vấn đề** (seed): Hạt giống: Doanh nghiệp vừa và nhỏ ở Nhật thiếu kỹ sư IT, hệ thống cũ khó bảo trì và khó…
   - Doanh nghiệp vừa và nhỏ ở Nhật thiếu kỹ sư IT, hệ thống cũ khó bảo trì và khó thay ("vách đá 2025")
-- **Năng lực** (concept): [[AgentOnto (agent phân tích dữ liệu doanh nghiệp dẫn đường bằng ontology)]]
+- **Năng lực** ([[Radar — Sự Phát triển của AI Agent trong Tài chính và Doanh nghiệp|concept]]): [[AgentOnto (agent phân tích dữ liệu doanh nghiệp dẫn đường bằng ontology)]]
   - Dashboard và quy trình cố định không theo kịp nhu cầu phân tích doanh nghiệp ngày càng rộng. Agent LLM (ví dụ hệ BI SiriusBI, CoeusBI) linh hoạt hơn, nhưng muốn đúng thì phải nhận ra **thực thể, quan hệ nghiệp vụ** liên quan và áp đúng vào dữ liệu.
 - **Cầu nối**: doanh nghiệp
-- **Đã có người làm?** arXiv 2610.23317 AgentOnto (dữ liệu WDI/AQS; giả định đã có ontology đúng), arXiv 2612.10226 OntologyBench
+- **Đã có người làm?** arXiv 2610.23317 AgentOnto (dữ liệu WDI/AQS; giả định đã có ontology đúng), [[OntologyBench (benchmark dựng, dùng và sửa ontology cho dữ liệu doanh nghiệp)|arXiv 2612.10226]] OntologyBench

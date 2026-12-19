@@ -11,7 +11,7 @@ aliases:
 - Google Gemini iOS
 - Spotify Integration
 - Project Vellum
-updated: '2026-12-18'
+updated: '2026-12-19'
 status: draft
 source_count: 3
 ---
@@ -37,6 +37,7 @@ source_count: 3
 - [[2026-12-17_radar_Claude_outperforms_Gemini_in_S|Claude outperforms Gemini in Spotify playlist creation, hands-on test shows]] · [link](https://digestai.news/story/claude-outperforms-gemini-in-spotify-playlist-creation-hands-on-test-s?utm_source=rss) · 📅 Tue, 15 Dec 2026 16:00:00 GMT
 
 ## Liên quan
+- [[Radar — Tác nhân AI và Ứng dụng thực tế (AI Agents)]]
 - [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]
 - [[Radar — Chính sách nền tảng với AI agent và quyền lựa chọn — Google, Apple, Signal]]
 - [[Radar — Hệ sinh thái Gemini Agent và Tích hợp Doanh nghiệp của Google]]

@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Physical Foundation Models
 - XR-Harness
@@ -12,9 +6,15 @@ aliases:
 - AI World Engine
 - EffectVLA
 - VLA Models
-updated: '2026-12-18'
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-18'
 ---
 
 # Mô hình nền tảng vật lý và giao thức hợp nhất cho robot
@@ -24,7 +24,7 @@ source_count: 3
 ## Điểm chính
 
 - XR-Harness ra mắt giao thức Robot Agent Protocol (RAP), giúp các mô hình nền tảng vật lý tự phát hiện bối cảnh cấu trúc robot (embodiment) tại runtime.
-- TARSBOT hợp tác cùng Aptiv triển khai 100 robot AI vật lý sử dụng nền tảng AI World Engine (AWE) trên các dây chuyền sản xuất thực tế.
+- TARSBOT hợp tác cùng Aptiv triển khai 100 robot [[Radar — AI vật lý, Robot học và Mô hình Thế giới (World-Action Models)|AI vật lý]] sử dụng nền tảng AI World Engine (AWE) trên các dây chuyền sản xuất thực tế.
 - EffectVLA tăng cường mô hình Vision-Language-Action (VLA) bằng cách dự đoán trực tiếp các thay đổi môi trường do hành động gây ra trong không gian biểu diễn ẩn.
 
 ## Chi tiết

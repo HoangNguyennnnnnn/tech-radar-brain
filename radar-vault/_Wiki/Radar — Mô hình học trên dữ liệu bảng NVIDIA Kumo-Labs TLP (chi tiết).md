@@ -16,7 +16,7 @@ updated: 2026-12-17
 
 ## Tổng hợp đầy đủ
 
-Các nghiên cứu sinh tại NVIDIA công bố mô hình [[Radar — Mô hình học trên dữ liệu bảng NVIDIA Kumo-Labs TLP|Kumo-Labs]] Tabular Language Prediction (TLP), thuộc bộ sưu tập mô hình cấu trúc NVIDIA Kumo. Mô hình multimodal này tiếp nhận bảng dữ liệu kèm văn bản mô tả cột và nhiệm vụ dự đoán. Việc kết hợp ngữ cảnh văn bản giúp giảm số lượng dòng ví dụ cần thiết để đạt độ chính xác cao. Toàn bộ mã nguồn và trọng số mô hình đã được công bố công khai trên GitHub và Hugging Face cho mục đích thương mại.
+Các nghiên cứu sinh tại NVIDIA công bố mô hình [[Radar — Mô hình học trên dữ liệu bảng NVIDIA Kumo-Labs TLP|Kumo-Labs]] Tabular Language Prediction ([[Radar — Mô hình học trên dữ liệu bảng NVIDIA Kumo-Labs TLP|TLP]]), thuộc bộ sưu tập mô hình cấu trúc NVIDIA Kumo. Mô hình multimodal này tiếp nhận bảng dữ liệu kèm văn bản mô tả cột và nhiệm vụ dự đoán. Việc kết hợp ngữ cảnh văn bản giúp giảm số lượng dòng ví dụ cần thiết để đạt độ chính xác cao. Toàn bộ mã nguồn và trọng số mô hình đã được công bố công khai trên GitHub và [[Hugging Face]] cho mục đích thương mại.
 
 ---
 

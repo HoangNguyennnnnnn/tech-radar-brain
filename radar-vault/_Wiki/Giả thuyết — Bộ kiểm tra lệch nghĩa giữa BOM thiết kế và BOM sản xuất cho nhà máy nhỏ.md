@@ -1,7 +1,19 @@
 ---
-type: note
-tags:
-- type/conjecture
+conjecture_id: cj-af8dd4
+conjecture_mode: pairs
+conjecture_pair: Radar — AI Agent trong thiết kế cơ khí, công nghiệp và hệ thống kỹ
+  thuật||Radar — Kiểm chứng hình thức và bảo đảm có chứng minh cho hệ AI
+conjecture_status: đề-xuất
+elo: 1045.8
+matches: 3
+scores:
+  evidence: 0.906
+  feasibility: 0.6
+  impact: 0.75
+  momentum: 0.977
+  novelty: 0.5
+  testability: 0.75
+source_count: 16
 sources:
 - 2026-11-21_radar_Formalizing_Formal_Semantics_T
 - 2026-11-21_radar_Formally_Verified_Semidefinite
@@ -19,20 +31,14 @@ sources:
 - 2026-12-18_radar_Toposes_as_Bridges_for_Verifyi
 - 2026-12-18_radar_Toward_Low-Altitude_Electromag
 - 2026-12-18_radar_Towards_LLM-Driven_Automated_T
-updated: '2026-12-18'
 status: draft
-source_count: 16
-conjecture_id: "cj-af8dd4"
-conjecture_pair: "Radar — AI Agent trong thiết kế cơ khí, công nghiệp và hệ thống kỹ thuật||Radar — Kiểm chứng hình thức và bảo đảm có chứng minh cho hệ AI"
-conjecture_status: "đề-xuất"
-conjecture_mode: "pairs"
-triage: 0.734
-scores: {"feasibility": 0.6, "testability": 0.75, "impact": 0.75, "evidence": 0.906, "novelty": 0.5, "momentum": 0.977}
+tags:
+- type/conjecture
 test_weeks: 2.0
-elo: 1045.8
-matches: 3
+triage: 0.734
+type: note
+updated: '2026-12-18'
 ---
-
 # Giả thuyết — Bộ kiểm tra lệch nghĩa giữa BOM thiết kế và BOM sản xuất cho nhà máy nhỏ
 
 > [!note] Giả thuyết CHƯA kiểm chứng — gợi ý để người duyệt, không phải kết luận
@@ -85,12 +91,7 @@ Recall dưới 60% trên lỗi gieo, hoặc ít nhất 3/5 kỹ sư nói lỗi l
 
 ## Bằng chứng
 - **Vấn đề** (vấn-đề): [[Radar — AI Agent trong thiết kế cơ khí, công nghiệp và hệ thống kỹ thuật]]
-  - Các AI Agent hiện tại có thể tạo ra thiết kế 3D máy móc hoạt động trên lý thuyết ảo nhưng bỏ qua các quy chuẩn kỹ thuật thực tế (dung sai chế tạo, thứ tự lắp ráp), dẫn đến tỷ lệ vượt qua kiểm tra quy chuẩn chỉ đạt 23-41%.
+  - Các [[AI Agent]] hiện tại có thể tạo ra thiết kế 3D máy móc hoạt động trên lý thuyết ảo nhưng bỏ qua các quy chuẩn kỹ thuật thực tế (dung sai chế tạo, thứ tự lắp ráp), dẫn đến tỷ lệ vượt qua kiểm tra quy chuẩn chỉ đạt 23-41%.
   - Dữ liệu trao đổi giữa các nền tảng quản lý vòng đời sản phẩm (eBOM, mBOM, sBOM) dễ gặp lỗi sai lệch ngữ nghĩa (semantically wrong) dù cấu trúc dữ liệu hợp lệ.
-- **Năng lực** (nghiên-cứu): [[Radar — Kiểm chứng hình thức và bảo đảm có chứng minh cho hệ AI]]
-  - LLM viết phần chứng minh: tác giả viết tay solver SDP bằng Rust rồi để Claude sinh toàn bộ chứng minh trong Verus nguồn; agentic model checking cho phần mềm lớn không có đặc tả nguồn.
-  - Kiểm chứng đầu ra của LLM: suy luận không gian dạng đồ thị có kiểu (DATUM) nguồn; hình thức hoá có kiểm điều kiện đủ và cần nguồn; chứng minh tương tác làm khung đánh giá nguồn.
-  - Bảo đảm cho hệ nơ-ron và agent: diễn giải trừu tượng nhanh cho DNN nguồn; lớp neurosymbolic bảo đảm thoả ràng buộc mà vẫn mở rộng được (Casper) nguồn; kiểm định phép dịch tool ẩn của agent (RefinementGuard) nguồn; tổng hợp GR(1) với mục tiêu LTL nguồn.
-  - Ngữ nghĩa học hình thức trên trợ lý chứng minh (Formal Atlas) nguồn.
 - **Cầu nối**: ngữ nghĩa
 - **Đã có người làm?** https://support.ptc.com/help/windchill/plus/r12.0.2.0/en/Windchill_Help_Center/ExpMPM_RsolveDiscrepancies.html (PTC Windchill: phát hiện sai lệch trong BOM Transformer), https://blogs.sw.siemens.com/teamcenter-manufacturing/2026/08/24/mbom-management-keeping-manufacturing-aligned-with-product-changes/ (Siemens Teamcenter: so EBOM–MBOM), https://www.getleo.ai/blog/ebom-vs-mbom (Leo AI), https://datagrid.com/blog/bill-of-materials-bom-management-ai (Datagrid agent BOM)

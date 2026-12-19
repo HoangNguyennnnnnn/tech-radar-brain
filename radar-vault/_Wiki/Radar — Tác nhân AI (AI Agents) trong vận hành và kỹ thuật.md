@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["DEC-MEM", "ATLAS", "A2SI", "FORMA", "RTL Optimization", "Nanoindentation"]
-updated: 2026-12-13
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- DEC-MEM
+- ATLAS
+- A2SI
+- FORMA
+- RTL Optimization
+- Nanoindentation
+updated: '2026-12-19'
 status: draft
 source_count: 8
 ---
@@ -30,3 +40,6 @@ source_count: 8
 - [[2026-12-09_radar_Architectural_Verifiability_in|Architectural Verifiability in Agent-to-Agent Systems: Design and Evaluation of FORMA]] · [link](https://arxiv.org/abs/2612.11837) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_Agent-Driven_RTL_Optimization_|Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes]] · [link](https://arxiv.org/abs/2612.11765) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_Governed_Autonomous_Nanoindent|Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents]] · [link](https://arxiv.org/abs/2612.11787) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tác nhân AI (AI Agents) và khả năng lập kế hoạch]]

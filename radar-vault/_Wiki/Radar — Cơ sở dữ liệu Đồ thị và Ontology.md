@@ -1,17 +1,17 @@
 ---
-type: note
+aliases:
+- Graph Database
+- Ontology
+- Data Retrieval
+source_count: 1
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-aliases:
-- Graph Database
-- Ontology
-- Data Retrieval
+type: note
 updated: '2026-11-01'
-status: draft
-source_count: 1
 ---
 
 # Cơ sở dữ liệu Đồ thị và Ontology
@@ -20,7 +20,7 @@ source_count: 1
 
 ## Điểm chính
 
-- Các cơ sở dữ liệu đồ thị mới đang được phát triển với các tính năng như phân nhánh và ontology được gõ kiểu, phù hợp cho các ứng dụng AI phức tạp.
+- Các cơ sở dữ liệu đồ thị mới đang được phát triển với các tính năng như phân nhánh và [[Ontology (bản đồ khái niệm cho máy) và các biến thể|ontology]] được gõ kiểu, phù hợp cho các ứng dụng AI phức tạp.
 
 ## Chi tiết
 

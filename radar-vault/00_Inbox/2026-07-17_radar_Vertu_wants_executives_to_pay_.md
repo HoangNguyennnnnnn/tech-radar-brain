@@ -79,6 +79,10 @@ Register Now
 
 Most Popular 
 
+A new kind of cyberattack is targeting coding agents 
+
+Russell Brandom 
+
 Oracle said it immediately sold Microsoft’s abandoned GPUs 
 
 Julie Bort 
@@ -101,8 +105,4 @@ Sarah Perez
 
 The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’ 
 
-Connie Loizos 
-
-AI agent Instinct rolls out its own app ahead of WhatsApp removal 
-
-Ivan Mehta
+Connie Loizos

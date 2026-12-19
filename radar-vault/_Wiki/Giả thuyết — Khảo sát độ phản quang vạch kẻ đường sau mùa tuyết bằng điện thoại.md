@@ -1,20 +1,28 @@
 ---
-type: note
-tags:
-- type/conjecture
+conjecture_id: cj-80d182
+conjecture_pair: 'Hạt giống: Vùng nông thôn già hoá: thiếu kỹ sư bảo trì hạ tầng (cầu,
+  đường, ống nước), tay…||Radar — AI kiểm tra hạ tầng và thiết bị — vạch kẻ đường,
+  hỏng ổ lăn'
+conjecture_status: đề-xuất
+elo: 952.0
+matches: 3
+scores:
+  evidence: 0.374
+  feasibility: 0.2
+  impact: 0.5
+  momentum: 0.724
+  novelty: 0.25
+  testability: 0.75
+source_count: 2
 sources:
 - 2026-12-03_radar_Deep_Learning-Based_Quantifica
 - 2026-12-03_radar_Dual_Deconvolution_Filtering-a
-updated: '2026-12-18'
 status: draft
-source_count: 2
-conjecture_id: "cj-80d182"
-conjecture_pair: "Hạt giống: Vùng nông thôn già hoá: thiếu kỹ sư bảo trì hạ tầng (cầu, đường, ống nước), tay…||Radar — AI kiểm tra hạ tầng và thiết bị — vạch kẻ đường, hỏng ổ lăn"
-conjecture_status: "đề-xuất"
+tags:
+- type/conjecture
 triage: 0.453
-scores: {"feasibility": 0.2, "testability": 0.75, "impact": 0.5, "evidence": 0.374, "novelty": 0.25, "momentum": 0.724}
-elo: 952.0
-matches: 3
+type: note
+updated: '2026-12-18'
 ---
 
 # Giả thuyết — Khảo sát độ phản quang vạch kẻ đường sau mùa tuyết bằng điện thoại
@@ -68,6 +76,6 @@ Spearman dưới 0,6, hoặc lệch mạnh khi vạch còn ướt/bẩn sau tuy�
 - **Vấn đề** (seed): Hạt giống: Vùng nông thôn già hoá: thiếu kỹ sư bảo trì hạ tầng (cầu, đường, ống nước), tay…
   - Vùng nông thôn già hoá: thiếu kỹ sư bảo trì hạ tầng (cầu, đường, ống nước), tay nghề của người lớn tuổi sắp mất
 - **Năng lực** (nghiên-cứu): [[Radar — AI kiểm tra hạ tầng và thiết bị — vạch kẻ đường, hỏng ổ lăn]]
-  - Đo hạt thuỷ tinh phản quang trên vạch kẻ đường từ ảnh điện thoại, cho cơ quan không có máy đo độ phản quang ban đêm nguồn.
+  - Đo hạt thuỷ tinh phản quang trên [[Radar — AI kiểm tra hạ tầng và thiết bị — vạch kẻ đường, hỏng ổ lăn|vạch kẻ đường]] từ ảnh điện thoại, cho cơ quan không có máy đo độ phản quang ban đêm nguồn.
   - Chẩn đoán định lượng hỏng ổ lăn, theo dõi hư hại tiến triển và giải thích được nguồn.
 - **Cầu nối**: hạ tầng

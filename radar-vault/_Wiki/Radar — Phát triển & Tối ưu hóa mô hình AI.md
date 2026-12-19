@@ -16,7 +16,7 @@ aliases:
 - ESP32
 - MoE
 - EmbeddingGemma
-updated: '2026-12-18'
+updated: '2026-12-19'
 status: draft
 source_count: 18
 ---
@@ -57,6 +57,7 @@ source_count: 18
 - [[2026-10-07_radar_M-Abozaidesp32-c3-adblock|M-Abozaid/esp32-c3-adblock]] · [link](https://github.com/M-Abozaid/esp32-c3-adblock)
 
 ## Liên quan
+- [[Radar — Mô hình AI và Tối ưu hóa hiệu năng]]
 - [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU]]
 - [[Radar — Mô hình tìm kiếm dữ liệu y tế bảo mật của Google DeepMind (chi tiết)]]
 - [[Radar — Mô Hình AI Doanh Nghiệp và Nghiên Cứu Robot Học Từ Google Và NVIDIA]]

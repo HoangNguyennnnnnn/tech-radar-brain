@@ -27,7 +27,7 @@ updated: '2026-12-15'
 
 - Google Gemini công bố khóa học miễn phí "5-Day AI Evaluation Intensive" từ ngày 25 đến 29/01/2027.
 - Chương trình tập trung hướng dẫn lập trình viên đánh giá hệ thống [[AI Agent]] một cách bài bản.
-- Học liệu gồm tài liệu chuyên môn, podcast và bài thực hành dựa trên dữ liệu thực tế từ Kaggle.
+- Học liệu gồm tài liệu chuyên môn, [[Radar — Danh sách podcast AI đáng chú ý năm 2026|podcast]] và bài thực hành dựa trên dữ liệu thực tế từ Kaggle.
 
 ## Chi tiết
 

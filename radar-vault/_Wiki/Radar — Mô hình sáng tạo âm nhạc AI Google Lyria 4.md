@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Google DeepMind
 - Lyria 4
 - SynthID
 - Music AI
 - Google Flow Music
-updated: '2026-12-17'
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-17'
 ---
 
 # Mô hình sáng tạo âm nhạc AI Google Lyria 4
@@ -24,7 +24,7 @@ source_count: 3
 
 - Google DeepMind ra mắt Lyria 4, mô hình AI tạo nhạc cho phép chỉnh sửa từng phần bài hát mà không cần tạo lại toàn bộ.
 - Tự động lập bản kế hoạch bài hát (BPM, nhạc cụ, lời) trước khi tạo âm thanh chất lượng 48kHz (tối đa 5 phút).
-- Tích hợp công nghệ đóng dấu bản quyền SynthID và hỗ trợ dịch lời sang nhiều ngôn ngữ.
+- Tích hợp công nghệ đóng dấu [[Radar — Tranh chấp bản quyền và đạo đức AI|bản quyền]] [[Radar — Google nâng cấp công cụ kiểm định SynthID và phát hành dịch vụ Verify AI|SynthID]] và hỗ trợ dịch lời sang nhiều ngôn ngữ.
 
 ## Chi tiết
 

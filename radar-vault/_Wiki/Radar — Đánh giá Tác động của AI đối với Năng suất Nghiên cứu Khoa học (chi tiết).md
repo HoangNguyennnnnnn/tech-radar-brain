@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-10
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-19'
 status: draft
 source_count: 2
 ---
@@ -21,3 +25,6 @@ Các nghiên cứu thực nghiệm mới mang lại cái nhìn hai chiều về 
 ## Nguồn (2)
 - [[2026-12-10_radar_Claude_Helped_Find_a_Possible_|Claude Helped Find a Possible Dwarf Planet in Old NASA Images]] · [link](https://www.theneuron.ai/news/claude-dwarf-planet-candidate-nasa-telescope-images/) · 📅 2026-12-09T07:30:00.000Z
 - [[2026-12-10_radar_Anthropic_study_finds_free_Cla|Anthropic study finds free Claude access raises project starts 14% but no detectable paper gain]] · [link](https://digestai.news/story/anthropic-study-finds-free-claude-access-raises-project-starts-14-but?utm_source=rss) · 📅 Mon, 07 Dec 2026 20:28:04 GMT
+
+## Liên quan
+- [[Radar — Nghiên cứu và Đánh giá mô hình AI]]

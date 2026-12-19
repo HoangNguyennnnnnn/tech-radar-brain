@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Ứng dụng AI thực tế
 - Giải trí
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-07-09'
+updated: '2026-12-19'
 ---
 
 # Ứng dụng AI thực tế, Giải trí và Đời sống
@@ -38,6 +38,7 @@ updated: '2026-07-09'
 - [[2026-07-03_radar_AI_Native_Games_A_Survey_and_R|AI Native Games: A Survey and Roadmap]] · [link](https://arxiv.org/abs/2607.00527) · 📅 Thu, 02 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Công cụ AI và Ứng dụng thực tế]]
 - [[Radar — Trí tuệ Bầy đàn và Đời sống Nhân tạo trong Không gian Mở (chi tiết)]]
 - [[Radar — Ứng dụng AI trong Sáng tạo Nội dung, Âm nhạc & Truyền thông]]
 - [[Radar — Xử lý Ngôn ngữ Tự nhiên và Biểu diễn Tri thức (chi tiết)]]

@@ -1,7 +1,19 @@
 ---
-type: note
-tags:
-- type/conjecture
+conjecture_id: cj-54493e
+conjecture_mode: transfer
+conjecture_pair: Radar — Bẫy hoàn thành sớm ở các mô hình ngôn ngữ gọi công cụ||Radar
+  — Khung thế giới và mô hình hành động thế giới trong robot
+conjecture_status: đề-xuất
+elo: 1018.2
+matches: 1
+scores:
+  evidence: 0.55
+  feasibility: 1.0
+  impact: 0.75
+  momentum: 0.812
+  novelty: 0.5
+  testability: 0.75
+source_count: 7
 sources:
 - 2026-12-09_radar_RoT-WAM_Refinement_of_Transiti
 - 2026-12-09_radar_Scaling_Quadruped_World_Models
@@ -10,18 +22,13 @@ sources:
 - 2026-12-09_radar_Watching_the_Demo_or_Ignoring_
 - 2026-12-09_radar_WorldTruth_Benchmarking_Failur
 - 2026-12-15_radar_When_Local_Progress_Misleads_R
-updated: '2026-12-18'
 status: draft
-source_count: 7
-conjecture_id: "cj-54493e"
-conjecture_pair: "Radar — Bẫy hoàn thành sớm ở các mô hình ngôn ngữ gọi công cụ||Radar — Khung thế giới và mô hình hành động thế giới trong robot"
-conjecture_status: "đề-xuất"
-conjecture_mode: "transfer"
-triage: 0.764
-scores: {"feasibility": 1.0, "testability": 0.75, "impact": 0.75, "evidence": 0.55, "novelty": 0.5, "momentum": 0.812}
+tags:
+- type/conjecture
 test_weeks: 2.0
-elo: 1018.2
-matches: 1
+triage: 0.764
+type: note
+updated: '2026-12-18'
 ---
 
 # Giả thuyết — Bộ kịch bản lỗi âm thầm bắt agent báo xong khi việc chưa xong
@@ -93,10 +100,9 @@ Bước kiểm không giảm được ít nhất 30% số lần báo xong sai, h
   - LLM khi gọi công cụ external rất dễ bị đánh lừa bởi tiến trình cục bộ (local progress), dẫn đến việc vội vã tuyên bố đã hoàn thành nhiệm vụ dù mục tiêu chính chưa đạt được hoặc thiếu công cụ bắt buộc.
   - Một hành động thực thi thành công nhưng sai kết quả cũng khiến mô hình ngộ nhận là đã xong công việc.
 - **Năng lực** (nghiên-cứu): [[Radar — Khung thế giới và mô hình hành động thế giới trong robot]]
-  - Khung đánh giá WorldTruth thiết lập 506 kịch bản lỗi nhằm kiểm tra tính trung thực của mô hình thế giới (World Models), khắc phục hiện tượng mô phỏng sai hành động thất bại thành thành công.
+  - Khung đánh giá [[Radar — Khung thế giới và mô hình hành động thế giới trong robot|WorldTruth]] thiết lập 506 kịch bản lỗi nhằm kiểm tra tính trung thực của mô hình thế giới (World Models), khắc phục hiện tượng mô phỏng sai hành động thất bại thành thành công.
   - StateWAM duy trì trạng thái thế giới 3D lâu dài thông qua lưới voxel và cơ chế gợi nhớ trạng thái lịch sử, giúp tăng tỷ lệ thành công trên tác vụ chuỗi dài lên 68.5%.
   - RoT-WAM kết hợp dự đoán chuyển giao không gian trực tiếp vào cơ chế chú ý của agent, giúp cải thiện hiệu suất từ 4.3 đến 5.4 điểm trên các benchmark LIBERO-Plus và RoboTwin 2.0.
   - RoboKata giới thiệu cơ chế Demo Cross-Attention giúp hành động của robot bám sát chuyển động mẫu thay vì chỉ quan sát hình ảnh tĩnh.
 - **Cầu nối**: hành động, thành công
 - **Đã có người làm?** arXiv 2612.17897 (bài gốc: 'hướng hoàn thành' trong LLM gọi công cụ), ToolFailBench, arXiv 2607.04686 (đo bỏ qua / không dùng kết quả công cụ), Terminal-Bench, arXiv 2601.11868 (có nhãn P1 'báo xong sớm'), Fail-TaLMs, arXiv 2503.14227 (lỗi khi công cụ hỏng)
-

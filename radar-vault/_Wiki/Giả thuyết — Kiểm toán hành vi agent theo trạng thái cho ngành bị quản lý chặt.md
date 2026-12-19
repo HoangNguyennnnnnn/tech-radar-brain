@@ -1,7 +1,19 @@
 ---
-type: note
-tags:
-- type/conjecture
+conjecture_id: cj-e40700
+conjecture_mode: pairs
+conjecture_pair: Radar — Kiểm toán và Đánh giá Lập kế hoạch Chu kỳ Dài cho AI Agent||Radar
+  — Kiểm chứng hình thức và bảo đảm có chứng minh cho hệ AI
+conjecture_status: đề-xuất
+elo: 969.5
+matches: 3
+scores:
+  evidence: 0.789
+  feasibility: 0.8
+  impact: 0.5
+  momentum: 0.977
+  novelty: 0.375
+  testability: 0.75
+source_count: 13
 sources:
 - 2026-11-21_radar_Formalizing_Formal_Semantics_T
 - 2026-11-21_radar_Formally_Verified_Semidefinite
@@ -16,18 +28,13 @@ sources:
 - 2026-12-18_radar_C-Bench_State-Conditional_Rubr
 - 2026-12-18_radar_LifeArcBench_Benchmarking_Pers
 - 2026-12-18_radar_PACE_Planning-aware_curvature_
-updated: '2026-12-18'
 status: draft
-source_count: 13
-conjecture_id: "cj-e40700"
-conjecture_pair: "Radar — Kiểm toán và Đánh giá Lập kế hoạch Chu kỳ Dài cho AI Agent||Radar — Kiểm chứng hình thức và bảo đảm có chứng minh cho hệ AI"
-conjecture_status: "đề-xuất"
-conjecture_mode: "pairs"
-triage: 0.704
-scores: {"feasibility": 0.8, "testability": 0.75, "impact": 0.5, "evidence": 0.789, "novelty": 0.375, "momentum": 0.977}
+tags:
+- type/conjecture
 test_weeks: 2.0
-elo: 969.5
-matches: 3
+triage: 0.704
+type: note
+updated: '2026-12-18'
 ---
 
 # Giả thuyết — Kiểm toán hành vi agent theo trạng thái cho ngành bị quản lý chặt
@@ -60,7 +67,7 @@ Chạy trên C-Bench: viết luật cho 3 loại trạng thái phổ biến, so 
 ## Ba mặt (mục đích · cơ chế · cách đo)
 - Mục đích: chấm đúng hành vi agent phụ thuộc trạng thái
 - Cơ chế: LLM trích sự kiện + luật hình thức quyết định
-- Cách đo: pair-exact agreement trên C-Bench
+- Cách đo: pair-exact agreement trên [[Radar — Kiểm toán và Đánh giá Lập kế hoạch Chu kỳ Dài cho AI Agent|C-Bench]]
 
 ## Khả thi
 - ✅ Có dữ liệu/benchmark công khai để thử ngay
@@ -81,13 +88,13 @@ Chạy trên C-Bench: viết luật cho 3 loại trạng thái phổ biến, so 
 
 ## Bằng chứng
 - **Vấn đề** (vấn-đề): [[Radar — Kiểm toán và Đánh giá Lập kế hoạch Chu kỳ Dài cho AI Agent]]
-  - Các bộ thẩm định LLM Judge hiện tại áp dụng tiêu chí đánh giá tĩnh (static rubrics), thất bại trong việc nhận biết trạng thái động của hệ thống (ví dụ: quyền hạn hết hạn, đơn hàng đã giao), dẫn đến việc đánh giá sai lệch hành vi an toàn của agent.
+  - Các bộ thẩm định [[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|LLM Judge]] hiện tại áp dụng tiêu chí đánh giá tĩnh (static rubrics), thất bại trong việc nhận biết trạng thái động của hệ thống (ví dụ: quyền hạn hết hạn, đơn hàng đã giao), dẫn đến việc đánh giá sai lệch hành vi an toàn của agent.
   - Các agent xử lý tác vụ cá nhân chu kỳ dài (hàng tháng/năm) gặp khó khăn lớn trong việc tự chủ lập kế hoạch truy vấn chéo miền và kế toán đa ràng buộc, đạt tỷ lệ thành công rất thấp khi không có sự can thiệp từ người dùng.
   - Kỹ thuật dự đoán token tiếp theo (next-token prediction) không tối ưu cho việc lập kế hoạch dài hạn, dễ làm đứt gãy tính nhất quán của chuỗi hành động khi mô hình phải liên tục thay đổi kế hoạch.
 - **Năng lực** (nghiên-cứu): [[Radar — Kiểm chứng hình thức và bảo đảm có chứng minh cho hệ AI]]
-  - LLM viết phần chứng minh: tác giả viết tay solver SDP bằng Rust rồi để Claude sinh toàn bộ chứng minh trong Verus nguồn; agentic model checking cho phần mềm lớn không có đặc tả nguồn.
+  - LLM viết phần chứng minh: tác giả viết tay solver SDP bằng Rust rồi để Claude sinh toàn bộ chứng minh trong Verus nguồn; agentic [[Radar — Kiểm chứng hình thức và bảo đảm có chứng minh cho hệ AI|model checking]] cho phần mềm lớn không có đặc tả nguồn.
   - Kiểm chứng đầu ra của LLM: suy luận không gian dạng đồ thị có kiểu (DATUM) nguồn; hình thức hoá có kiểm điều kiện đủ và cần nguồn; chứng minh tương tác làm khung đánh giá nguồn.
   - Bảo đảm cho hệ nơ-ron và agent: diễn giải trừu tượng nhanh cho DNN nguồn; lớp neurosymbolic bảo đảm thoả ràng buộc mà vẫn mở rộng được (Casper) nguồn; kiểm định phép dịch tool ẩn của agent (RefinementGuard) nguồn; tổng hợp GR(1) với mục tiêu LTL nguồn.
   - Ngữ nghĩa học hình thức trên trợ lý chứng minh (Formal Atlas) nguồn.
 - **Cầu nối**: ràng buộc, đánh giá
-- **Đã có người làm?** https://arxiv.org/abs/2602.11136 (FormalJudge, +16,6% so với LLM-as-a-Judge), https://deloitte.com/us/en/industries/government-public/articles/ai-observability-and-monitoring.html (Deloitte AAEL)
+- **Đã có người làm?** https://arxiv.org/abs/2602.11136 (FormalJudge, +16,6% so với [[Radar — Độ Tin cậy Hạn chế của LLM-as-a-Judge Trong Đánh giá Chiến lược Hội thoại|LLM-as-a-Judge]]), https://deloitte.com/us/en/industries/government-public/articles/ai-observability-and-monitoring.html (Deloitte AAEL)

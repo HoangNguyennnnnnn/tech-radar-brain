@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-18
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-18
 ---
 
 # Mô đun Quyết định Vượt xe Cao tốc MOBIL+ Cho Hệ thống Autoware — Chi tiết
@@ -13,7 +17,7 @@ source_count: 1
 ## Tổng hợp đầy đủ
 
 Việc quyết định vượt xe trên cao tốc đa làn đòi hỏi xe tự hành phải đánh giá liên tục chuỗi hành động: khi nào nên chuyển làn, có nên tiếp tục vượt khi khoảng cách tốc độ thu hẹp, và khi nào nhập lại làn cũ. Các phương pháp FSM (máy trạng thái) thường quá cứng nhắc, trong khi mô hình MOBIL tiêu chuẩn chỉ đánh giá từng chuyển làn đơn lẻ mà thiếu góc nhìn tổng thể chuỗi thao tác. 
-Nghiên cứu giới thiệu mô đun **Highway Overtaking Module** trang bị thuật toán **MOBIL+** cho mã nguồn mở Autoware. MOBIL+ bổ sung các điều kiện biên thông minh như duy trì mục tiêu vượt, tính toán độ chênh lệch tốc độ và xử lý tình huống xe bị vượt đột ngột tăng tốc. Thử nghiệm thực tế trên đường cao tốc công cộng chứng minh xe tự hành chạy Autoware có thể tự tin tăng tốc vượt xe tải lớn một cách mượt mà và an toàn tuyệt đối.
+Nghiên cứu giới thiệu mô đun **[[Radar — Mô đun Quyết định Vượt xe Cao tốc MOBIL+ Cho Hệ thống Autoware|Highway Overtaking]] Module** trang bị thuật toán **MOBIL+** cho mã nguồn mở Autoware. MOBIL+ bổ sung các điều kiện biên thông minh như duy trì mục tiêu vượt, tính toán độ chênh lệch tốc độ và xử lý tình huống xe bị vượt đột ngột tăng tốc. Thử nghiệm thực tế trên đường cao tốc công cộng chứng minh xe tự hành chạy Autoware có thể tự tin tăng tốc vượt xe tải lớn một cách mượt mà và an toàn tuyệt đối.
 
 ---
 

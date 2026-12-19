@@ -12,7 +12,7 @@ aliases:
 - Locomotion
 - Trust-Aware Fusion
 - Point Cloud
-updated: '2026-12-17'
+updated: '2026-12-19'
 status: draft
 source_count: 2
 ---
@@ -37,4 +37,5 @@ source_count: 2
 - [[2026-12-17_radar_TrustLoco_Robust_Quadrupedal_P|TrustLoco: Robust Quadrupedal Parkour via Trust-Aware Vision-Proprioception Fusion]] · [link](https://arxiv.org/abs/2612.23745) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tương tác đa phương thức và Robot học]]
 - [[Radar — Động lực học và điều khiển robot hình người]]

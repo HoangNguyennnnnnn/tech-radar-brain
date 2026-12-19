@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Google Vids
 - Google Flow
@@ -12,9 +6,15 @@ aliases:
 - Gemini Omni
 - Lyria 4
 - Genie 4
-updated: '2026-12-18'
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-18'
 ---
 
 # Hệ sinh thái công cụ sáng tạo nội dung AI của Google
@@ -26,7 +26,7 @@ source_count: 2
 - Google Vids nâng giới hạn tạo video AI miễn phí từ 4 video/tháng lên tới 25 video cho đến hết tháng 1/2027.
 - Google điểm lại các hợp tác nghệ thuật trong năm 2026 sử dụng công cụ Veo, Gemini, Google Flow và Lyria 4.
 - Mở rộng sáng kiến giáo dục AI Sundance Institute trị giá 2 triệu USD để đào tạo 100.000 nhà làm phim.
-- Hé lộ các phiên bản công cụ thế hệ tiếp theo gồm Nano Banana 3, Lyria 4, Genie 4 và Gemini Omni.
+- Hé lộ các phiên bản công cụ thế hệ tiếp theo gồm [[Radar — Cập Nhật Trợ Lý Sáng Tạo và Tính Năng AI Doanh Nghiệp|Nano Banana 3]], [[Radar — Mô hình sáng tạo âm nhạc AI Google Lyria 4|Lyria 4]], Genie 4 và Gemini Omni.
 
 ## Chi tiết
 

@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-15'
+updated: '2026-12-19'
 ---
 
 # 3. Đánh giá, Kiểm định & Rủi ro AI
@@ -48,6 +48,7 @@ updated: '2026-12-15'
 - [[2026-12-04_radar_SLMJury_Can_Small_Language_Mod|SLMJury: Can Small Language Models Judge as Well as Large Ones?]] · [link](https://arxiv.org/abs/2606.07810) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Quản trị và Đánh giá AI (AI Governance & Evaluation)]]
 - [[Radar — Anthropic hoãn huấn luyện mô hình mới và nâng mức rủi ro tự động hóa R&D AI]]
 - [[Radar — Rủi ro bảo mật và Đạo đức trong AI]]
 - [[Radar — Thảo luận, Triết lý & Góc nhìn về Trí tuệ Nhân tạo]]

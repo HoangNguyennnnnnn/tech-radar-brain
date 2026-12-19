@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - HBM4
 - Nvidia B300
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-15'
+updated: '2026-12-19'
 ---
 
 # Tranh Chấp Chuỗi Cung Ứng Chip AI, Kiểm Soát Xuất Khẩu và Thiếu Hụt Lao Động
@@ -44,6 +44,7 @@ updated: '2026-12-15'
 - [[2026-12-09_radar_Nvidia_suppliers_say_US_manufa|Nvidia suppliers say US manufacturing needs skilled workers]] · [link](https://digestai.news/story/nvidia-suppliers-say-us-manufacturing-needs-skilled-workers?utm_source=rss) · 📅 Mon, 07 Dec 2026 23:05:46 GMT
 
 ## Liên quan
+- [[Radar — Quản lý xuất khẩu và An ninh công nghệ]]
 - [[Radar — Tranh chấp Dữ liệu AI và Kiểm soát Chuyển giao Công nghệ Mỹ - Trung]]
 - [[Radar — Giới hạn Kiểm soát Xuất khẩu Chip Mỹ đối với Trung tâm Dữ liệu Đông Nam Á]]
 - [[Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu]]

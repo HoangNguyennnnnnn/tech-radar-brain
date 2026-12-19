@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Diffusers.js
 - WebGPU
 - Local AI
 - Browser AI
-updated: '2026-12-18'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-18'
 ---
 
 # Khung chạy mô hình khuếch tán trên trình duyệt Diffusers.js
@@ -21,7 +21,7 @@ source_count: 1
 
 ## Điểm chính
 
-- Hugging Face ra mắt Diffusers.js, thư viện JavaScript hỗ trợ chạy mô hình khuếch tán trực tiếp trong trình duyệt.
+- [[Hugging Face]] ra mắt Diffusers.js, thư viện JavaScript hỗ trợ chạy mô hình khuếch tán trực tiếp trong trình duyệt.
 - Sử dụng WebGPU kernel tối ưu giúp tạo hình ảnh, video ngắn và nhạc ở tốc độ gốc.
 - Không phụ thuộc máy chủ hay API key, bảo mật tuyệt đối dữ liệu đầu vào.
 - Hỗ trợ 8 họ mô hình bao gồm Qwen-Image 2.1, FLUX.3 Klein, Wan 2.1 (video) và ACE-Step 1.5 (âm nhạc).

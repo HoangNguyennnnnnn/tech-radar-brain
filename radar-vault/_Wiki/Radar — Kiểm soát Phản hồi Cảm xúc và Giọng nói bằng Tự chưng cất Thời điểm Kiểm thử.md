@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["SOFT", "Speech Language Models", "Test-Time Self-Distillation", "Fast-weights", "Implicit Response Control"]
-updated: 2026-12-18
-status: draft
+aliases:
+- SOFT
+- Speech Language Models
+- Test-Time Self-Distillation
+- Fast-weights
+- Implicit Response Control
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: 2026-12-18
 ---
 
 # Kiểm soát Phản hồi Cảm xúc và Giọng nói bằng Tự chưng cất Thời điểm Kiểm thử
@@ -16,7 +25,7 @@ source_count: 1
 - Phương pháp SOFT duy trì trạng thái cảm xúc và ngữ cảnh ngầm trong cuộc trò chuyện bằng giọng nói dài thông qua một tập trọng số nhanh (fast weights).
 - Mô hình "học sinh" (student) nhỏ chỉ từ 0.08M đến 0.13M trọng số nhanh tự học theo mô hình "giáo viên" (teacher) frozen mà không cần nhãn.
 - Cải thiện vượt trội khả năng kiểm soát cảm xúc, ngữ điệu (prosody) và sở thích dài hạn so với phương pháp giải mã toàn bộ ngữ cảnh truyền thống.
-- Tăng tỷ lệ truy xuất chính xác bộ nhớ thực tế (exact-memory hits) từ 0.41 lên 0.60 khi tích hợp trạng thái SOFT vào giải mã lịch sử đầy đủ.
+- Tăng tỷ lệ truy xuất chính xác bộ nhớ thực tế (exact-[[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|memory]] hits) từ 0.41 lên 0.60 khi tích hợp trạng thái SOFT vào giải mã lịch sử đầy đủ.
 
 ## Chi tiết
 

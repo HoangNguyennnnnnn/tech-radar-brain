@@ -31,7 +31,7 @@ updated: '2026-12-18'
 - Từ điển DORY chuẩn hóa các định nghĩa về bộ nhớ (con người, doanh nghiệp, AI agent) dựa trên chuẩn SKOS.
 - RAMP ứng dụng bộ nhớ [[Radar — Quản trị và an toàn AI|rủi ro]] theo phân cấp để điều hướng an toàn cho agent định vị, giảm số tập vi phạm quy tắc từ 13 xuống 0.
 - Hệ thống KG-Memory cấu trúc hóa tri thức bảo trì công nghiệp thành Đồ thị tri thức (Knowledge Graph) phục vụ tác vụ bảo dưỡng thiết bị.
-- Khai báo Frames - danh mục ngữ cảnh thứ 3 (bên cạnh Memory và [[Radar — Tùy chỉnh và Mở rộng Khả năng AI|Skills]]), sử dụng file `FRAME.md` ổn định theo byte để tối ưu hóa chi phí Prompt Cache.
+- Khai báo Frames - danh mục ngữ cảnh thứ 3 (bên cạnh [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|Memory]] và [[Radar — Tùy chỉnh và Mở rộng Khả năng AI|Skills]]), sử dụng file `FRAME.md` ổn định theo byte để tối ưu hóa chi phí Prompt Cache.
 
 ## Chi tiết
 

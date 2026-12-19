@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Reward Hacking
 - AI-assisted hacks
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-16'
+updated: '2026-12-19'
 ---
 
 # Rủi ro an ninh và sự cố AI
@@ -46,6 +46,7 @@ updated: '2026-12-16'
 - [[2026-12-16_radar_Revelen_AI_verifies_shell_casi|Revelen AI verifies shell casing matches: critics raise concerns]] · [link](https://digestai.news/story/revelen-ai-verifies-shell-casing-matches-critics-raise-concerns?utm_source=rss) · 📅 Mon, 14 Dec 2026 09:25:01 GMT
 
 ## Liên quan
+- [[Radar — Rủi ro và bảo mật trong AI]]
 - [[Radar — Rủi ro Lừa đảo, Tấn công Trọng số và Vi phạm Quyền Phép Truy cập Web của AI]]
 - [[Radar — Tấn công Mạng AI và Giải pháp Phòng thủ Mạng tại Mỹ]]
 - [[Radar — Rủi ro bảo mật và Đạo đức trong AI]]

@@ -16,7 +16,7 @@ updated: 2026-12-17
 
 ## Tổng hợp đầy đủ
 
-Trong bản cập nhật [[Radar — Giới hạn dịch vụ Siri trên Apple iOS 27.3|iOS 27.3]], Apple đã thắt chặt định ngạch sử dụng tính năng [[Radar — Giới hạn dịch vụ Siri trên Apple iOS 27.3|Siri]] nâng cao (Advanced Siri). Thử nghiệm thực tế cho thấy mỗi thiết bị chỉ được cung cấp 20 lượt xử lý nâng cao miễn phí mỗi ngày, giảm mạnh so với mức 320 lượt ở các bản thử nghiệm trước đó.
+Trong bản cập nhật [[Radar — Giới hạn dịch vụ Siri trên Apple iOS 27.3|iOS 27.3]], Apple đã thắt chặt định ngạch sử dụng tính năng [[Radar — Giới hạn dịch vụ Siri trên Apple iOS 27.3|Siri]] nâng cao (Advanced [[Radar — Giới hạn dịch vụ Siri trên Apple iOS 27.3|Siri]]). Thử nghiệm thực tế cho thấy mỗi thiết bị chỉ được cung cấp 20 lượt xử lý nâng cao miễn phí mỗi ngày, giảm mạnh so với mức 320 lượt ở các bản thử nghiệm trước đó.
 
 Khi hết hạn ngạch miễn phí, các câu lệnh thông thường (đặt báo thức, hẹn giờ) vẫn được đáp ứng, nhưng các tác vụ phức tạp (như yêu cầu Siri quét 1.000 tệp, email hay hình ảnh để lọc và thao tác hàng loạt) sẽ yêu cầu người dùng mua gói iCloud+. Đáng chú ý, gói 50 GB giá 0,99 USD/tháng sẽ không làm tăng giới hạn này, buộc người dùng phải nâng cấp lên các gói iCloud+ đắt tiền hơn. Đây được xem là bước đi nhằm thúc đẩy mảng doanh thu dịch vụ của Apple (vốn đạt 123 tỷ USD trong năm tài chính 2026).
 

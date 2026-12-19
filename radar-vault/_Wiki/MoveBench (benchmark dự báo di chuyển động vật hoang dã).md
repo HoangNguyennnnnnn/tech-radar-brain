@@ -79,7 +79,7 @@ Kiểu MoveBench:    "phân phối nơi nó có thể ở" → chấm bằng ENE
 ## Phát hiện chính
 
 1. **Cá thể đã quen thì dễ, cá thể mới thì khó**: đa số phương pháp thắng CRW trên temporal test nhưng **không** thắng trên individual test.
-2. **deepSSF học thuộc từng con**: tốt nhất trên temporal test nhưng **kém hơn cả CRW** trên individual test → dấu hiệu overfit theo cá thể.
+2. **[[Step-selection function (SSF, iSSF)|deepSSF]] học thuộc từng con**: tốt nhất trên temporal test nhưng **kém hơn cả CRW** trên individual test → dấu hiệu overfit theo cá thể.
 3. **MoveFormer cân bằng nhất**: trung bình tốt nhất trên cả hai tập, nhì sát nút ở temporal.
 4. **Deep learning không chắc thắng mô hình tuyến tính**: không vượt iSSF tuyến tính một cách ổn định.
 5. **Embedding AlphaEarth > biến môi trường truyền thống** trung bình; gộp cả hai không giúp đa số phương pháp (trừ iSSF-MLP).

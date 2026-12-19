@@ -22,7 +22,7 @@ updated: '2026-12-18'
 
 ## Điểm chính
 
-- Ra mắt Thư mục "Third-Party AI Evaluator Rolodex" lưu trữ thông tin của 72 tổ chức kiểm toán và [[Radar — Khóa Học Đánh Giá Hệ Thống AI Do Google và Kaggle Tổ Chức|đánh giá AI]] độc lập.
+- Ra mắt Thư mục "Third-Party AI Evaluator Rolodex" lưu trữ thông tin của 72 tổ chức [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|kiểm toán]] và [[Radar — Khóa Học Đánh Giá Hệ Thống AI Do Google và Kaggle Tổ Chức|đánh giá AI]] độc lập.
 - Được xây dựng bởi Liên minh EvalEval nhằm minh bạch hóa năng lực chuyên môn, các cam kết công khai và công cụ benchmark.
 - Phân tích sự phân bổ quyền truy cập vào các mô hình hàng đầu (frontier models) giữa các nhóm nghiên cứu cộng đồng và doanh nghiệp.
 - Thúc đẩy hạ tầng [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|kiểm toán]] mở để hỗ trợ công chúng và các nhà quản lý giám sát [[An toàn AI]] trước và sau khi triển khai.

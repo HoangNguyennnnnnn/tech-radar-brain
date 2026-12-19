@@ -18,7 +18,7 @@ updated: 2026-12-17
 
 [[Radar — Hệ tính năng và tính năng đăng nhập mới của Anthropic Claude|Anthropic]] liên tục mở rộng hệ sinh thái trải nghiệm cho người dùng Claude với hai cập nhật lớn:
 
-1. **Đăng nhập "Sign in with Claude"**: Tính năng beta giúp người dùng đăng ký/đăng nhập nhanh vào các dịch vụ bên thứ ba mà không cần tạo thêm tài khoản mới. Cơ chế xác thực dựa trên OpenID Connect và PKCE gửi identity token đã ký đến ứng dụng đối tác. Các nhà phát triển cần tạo ứng dụng trên Claude Console và được Anthropic phê duyệt trước khi phát hành rộng rãi. Cả tài khoản Claude Free, Pro, Max, Ultra và Team đều được hỗ trợ.
+1. **Đăng nhập "[[Radar — Hệ tính năng và tính năng đăng nhập mới của Anthropic Claude|Sign in with Claude]]"**: Tính năng beta giúp người dùng đăng ký/đăng nhập nhanh vào các dịch vụ bên thứ ba mà không cần tạo thêm tài khoản mới. Cơ chế xác thực dựa trên OpenID Connect và PKCE gửi identity token đã ký đến ứng dụng đối tác. Các nhà phát triển cần tạo ứng dụng trên Claude Console và được Anthropic phê duyệt trước khi phát hành rộng rãi. Cả tài khoản Claude Free, Pro, Max, Ultra và Team đều được hỗ trợ.
 
 2. **Tiện ích màn hình chính Claude Widgets**: Người dùng di động có thể yêu cầu Claude tự thiết kế các widget hiển thị thông tin theo nhu cầu (ví dụ: hiển thị lịch họp tiếp theo, thông tin cần ghi nhớ và nút nhấn tham gia). Widget có thể kết nối với một ứng dụng hoặc trang web được duyệt, cập nhật dữ liệu ngầm tự động. Mỗi widget được thực hiện tối đa 30 truy vấn/ngày đến Claude và các yêu cầu này sẽ tính vào giới hạn sử dụng của gói đăng ký.
 

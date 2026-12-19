@@ -1,7 +1,19 @@
 ---
-type: note
-tags:
-- type/conjecture
+conjecture_id: cj-ddf604
+conjecture_pair: Radar — Nhược điểm và hạn chế trong hành vi, lập luận của mô hình
+  ngôn ngữ lớn||Radar — Nghiên cứu Tối ưu hóa Kỹ thuật Reasoning và Distillation cho
+  LLM và RAG
+conjecture_status: đề-xuất
+elo: 999.3
+matches: 4
+scores:
+  evidence: 0.779
+  feasibility: 1.0
+  impact: 0.5
+  momentum: 0.812
+  novelty: 0.25
+  testability: 1.0
+source_count: 11
 sources:
 - 2026-12-09_radar_How_Compression_Breaks_Long_Ch
 - 2026-12-09_radar_Improving_Reproducibility_in_E
@@ -14,16 +26,12 @@ sources:
 - 2026-12-09_radar_OpenAI_model_weighed_how_train
 - 2026-12-09_radar_RADI_Reasoning_Anchor_Guided_I
 - 2026-12-09_radar_Seeing_Is_Not_Using_Revisiting
-updated: '2026-12-18'
 status: draft
-source_count: 11
-conjecture_id: "cj-ddf604"
-conjecture_pair: "Radar — Nhược điểm và hạn chế trong hành vi, lập luận của mô hình ngôn ngữ lớn||Radar — Nghiên cứu Tối ưu hóa Kỹ thuật Reasoning và Distillation cho LLM và RAG"
-conjecture_status: "đề-xuất"
+tags:
+- type/conjecture
 triage: 0.773
-scores: {"feasibility": 1.0, "testability": 1.0, "impact": 0.5, "evidence": 0.779, "novelty": 0.25, "momentum": 0.812}
-elo: 999.3
-matches: 4
+type: note
+updated: '2026-12-18'
 ---
 
 # Giả thuyết — Chưng cất on-policy chữa vòng lặp vô hạn của mô hình lập luận bị prune
@@ -79,9 +87,9 @@ Tỉ lệ lặp giảm dưới 30% tương đối, hoặc độ chính xác tụ
   - Hiện tượng "nịnh bợ" (sycophancy) khiến LLM dễ dàng từ bỏ câu trả lời đúng chỉ vì người dùng đưa ra câu khẳng định chắc chắn ("Tôi biết"), mặc dù mô hình có khả năng đánh giá người dùng đó không hề có tri thức.
   - Việc bắt mô hình ghi tọa độ vùng ảnh (visually grounded reasoning) trong chuỗi lập luận đa thức không giúp cải thiện độ chính xác thực tế so với lập luận bằng văn bản thuần túy.
 - **Năng lực** (nghiên-cứu): [[Radar — Nghiên cứu Tối ưu hóa Kỹ thuật Reasoning và Distillation cho LLM và RAG]]
-  - Các nghiên cứu tập trung giải quyết tình trạng thu hồi nguồn tin trong RAG, trôi dạt chỉ dẫn đa ngôn ngữ và chi phí tính toán khi suy luận đa bước.
+  - Các nghiên cứu tập trung giải quyết tình trạng thu hồi nguồn tin trong RAG, trôi dạt chỉ dẫn [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] và chi phí tính toán khi suy luận đa bước.
   - Thuật toán SGOR cải thiện độ tuân thủ chỉ dẫn đa ngôn ngữ thông qua tinh chỉnh đầu ra bằng mô phỏng Sequential Monte Carlo.
-  - Phương pháp RADI giúp chắt lọc chuỗi suy luận (CoT) ẩn vào các lớp của mô hình học sinh, loại bỏ chi phí sinh văn bản giải thích lúc suy luận.
+  - Phương pháp RADI giúp chắt lọc [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|chuỗi suy luận]] (CoT) ẩn vào các lớp của mô hình học sinh, loại bỏ chi phí sinh văn bản giải thích lúc suy luận.
   - Khung LoopDistill cung cấp mục tiêu giám sát theo từng độ sâu lặp cho các mô hình ngôn ngữ dạng vòng (Looped LMs), cải thiện điểm số toán và lập trình.
 - **Cầu nối**: chi phí tính toán, mô hình ngôn ngữ, cải thiện độ, luận đa
-- **Đã có người làm?** arXiv 2609.26708 On-Policy Distillation cho low-bit reasoning — đã chữa vòng lặp ở dưới 3-bit (bản lượng tử hoá của chính ý này), arXiv 2606.25519 Quantization Inflates Reasoning (lượng tử hoá làm chuỗi suy luận dài ra)
+- **Đã có người làm?** arXiv 2609.26708 [[Radar — Đại số Post-Training- Trộn mô hình và chắt lọc kiến thức trên LLM|On-Policy Distillation]] cho low-bit reasoning — đã chữa vòng lặp ở dưới 3-bit (bản lượng tử hoá của chính ý này), arXiv 2606.25519 Quantization Inflates Reasoning (lượng tử hoá làm chuỗi suy luận dài ra)

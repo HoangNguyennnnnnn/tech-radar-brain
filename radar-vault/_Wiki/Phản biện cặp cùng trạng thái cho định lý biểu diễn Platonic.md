@@ -1,17 +1,18 @@
 ---
-type: concept
-tags:
-- type/concept
-sources:
-- 2026-12-18_arxiv_261116182_Same-State_Pairs_Make_One_JEPA
-updated: '2026-12-18'
-status: draft
-source_count: 1
 aliases:
 - Same-State Pairs Make One JEPA Proof of the Platonic Representation Hypothesis Vacuous
 - arXiv 2611.16182
 - gauge ledger
-summary: "Xin Li (arXiv 2611.16182): với cặp dương cùng trạng thái, kernel thành ma trận đơn vị nên định lý Platonic của Balestriero–LeCun rỗng; phép xoay chỉ là gauge"
+source_count: 1
+sources:
+- 2026-12-18_arxiv_261116182_Same-State_Pairs_Make_One_JEPA
+status: draft
+summary: 'Xin Li (arXiv 2611.16182): với cặp dương cùng trạng thái, kernel thành ma
+  trận đơn vị nên định lý Platonic của Balestriero–LeCun rỗng; phép xoay chỉ là gauge'
+tags:
+- type/concept
+type: concept
+updated: '2026-12-18'
 ---
 
 # Phản biện cặp cùng trạng thái cho định lý biểu diễn Platonic
@@ -42,5 +43,5 @@ Bài *"Same-State Pairs Make One JEPA Proof of the Platonic Representation Hypot
 Định lý không áp dụng được cho thí nghiệm không có nghĩa thí nghiệm sai: thí nghiệm vẫn là bằng chứng cho **thứ tự chất lượng view** có kiểm soát (good > bad > next-token), nhưng không chứng minh hội tụ tới một phép xoay. Một con số căn chỉnh cao qua phép xoay fit được có thể chỉ phản ánh hai encoder chung một không gian con.
 
 ## Liên quan
-- [[Định lý biểu diễn Platonic (Balestriero & LeCun)]] · [[Good-view và bad-view JEPA]] · Giả thuyết biểu diễn Platonic (PRH)
+- [[Định lý biểu diễn Platonic (Balestriero & LeCun)]] · [[Good-view và bad-view JEPA]] · [[Giả thuyết biểu diễn Platonic (PRH)]]
 - Nguồn: [arXiv 2611.16182](https://arxiv.org/abs/2611.16182)

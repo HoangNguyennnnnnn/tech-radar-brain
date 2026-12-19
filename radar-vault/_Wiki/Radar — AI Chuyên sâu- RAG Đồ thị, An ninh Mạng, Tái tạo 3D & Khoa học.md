@@ -6,7 +6,7 @@ aliases:
 - LingBot-Map
 - V3R1T4S
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

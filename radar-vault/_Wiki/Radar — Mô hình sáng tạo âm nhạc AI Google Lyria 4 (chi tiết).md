@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 3
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-12-18'
-status: draft
-source_count: 3
 ---
 
 # Mô hình sáng tạo âm nhạc AI Google Lyria 4 — Chi tiết
@@ -16,7 +16,7 @@ source_count: 3
 
 ## Tổng hợp đầy đủ
 
-Lyria 4 đánh dấu bước tiến trong công cụ sản xuất âm nhạc AI. Người dùng có thể tải lên các bản thu âm tham chiếu (tiếng trống, giọng hát) để làm mốc, thay đổi nhạc cụ, đổi thể loại nhạc hoặc chỉnh sửa lời bài hát ở từng mốc thời gian cụ thể. Mô hình hiện đã có mặt trên Google Flow Music, Gemini API, Google AI Studio và thử nghiệm trên ứng dụng Gemini cho gói Ultra.
+[[Radar — Mô hình sáng tạo âm nhạc AI Google Lyria 4|Lyria 4]] đánh dấu bước tiến trong công cụ sản xuất âm nhạc AI. Người dùng có thể tải lên các bản thu âm tham chiếu (tiếng trống, giọng hát) để làm mốc, thay đổi nhạc cụ, đổi thể loại nhạc hoặc chỉnh sửa lời bài hát ở từng mốc thời gian cụ thể. Mô hình hiện đã có mặt trên Google Flow Music, Gemini API, Google AI Studio và thử nghiệm trên ứng dụng Gemini cho gói Ultra.
 
 ---
 

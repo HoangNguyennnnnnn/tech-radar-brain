@@ -12,7 +12,7 @@ aliases:
 - Vision-Language Model
 - Off-Road Environments
 - LiDAR
-updated: '2026-12-15'
+updated: '2026-12-19'
 status: draft
 source_count: 1
 ---
@@ -36,4 +36,5 @@ source_count: 1
 - [[2026-12-15_radar_ZETA-NAV_Zero-Shot_Traversabil|ZETA-NAV: Zero-Shot Traversability-Aware Navigation for Uncertain Off-Road Environments]] · [link](https://arxiv.org/abs/2612.18174) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Autonomous Driving & Navigation]]
 - [[Radar — Điều hướng và lập bản đồ cho robot dựa trên thị giác - ngôn ngữ]]

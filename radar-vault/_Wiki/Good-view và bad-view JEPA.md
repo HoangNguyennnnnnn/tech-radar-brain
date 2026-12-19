@@ -1,24 +1,26 @@
 ---
-type: concept
-tags:
-- type/concept
-sources:
-- 2026-12-18_arxiv_261039302_Proving_and_Improving_the_Plat
-updated: '2026-12-18'
-status: draft
-source_count: 1
 aliases:
 - good views
 - bad views
 - good-view JEPA
 - bad-view JEPA
 - next-token prediction là JEPA
-summary: "Phân loại cặp dương của JEPA: hai quan sát của cùng một cảnh (good view) vs hai bản làm hỏng của một quan sát (bad view); next-token prediction là bad-view JEPA"
+source_count: 1
+sources:
+- 2026-12-18_arxiv_261039302_Proving_and_Improving_the_Plat
+status: draft
+summary: 'Phân loại cặp dương của JEPA: hai quan sát của cùng một cảnh (good view)
+  vs hai bản làm hỏng của một quan sát (bad view); next-token prediction là bad-view
+  JEPA'
+tags:
+- type/concept
+type: concept
+updated: '2026-12-18'
 ---
 
 # Good-view và bad-view JEPA
 
-Phân loại do Balestriero & LeCun (arXiv 2610.39302, 2026-10) đưa ra để giải thích khi nào các JEPA của những modality khác nhau học cùng một biểu diễn (xem Định lý biểu diễn Platonic (Balestriero & LeCun)). Điểm mấu chốt không phải kiến trúc hay quy mô mà là **cặp dương** (positive pair) — cặp đầu vào mà JEPA được bảo là "hai view của cùng một thứ".
+Phân loại do Balestriero & LeCun ([[Định lý biểu diễn Platonic (Balestriero & LeCun)|arXiv 2610.39302]], 2026-10) đưa ra để giải thích khi nào các JEPA của những modality khác nhau học cùng một biểu diễn (xem Định lý biểu diễn Platonic (Balestriero & LeCun)). Điểm mấu chốt không phải kiến trúc hay quy mô mà là **cặp dương** (positive pair) — cặp đầu vào mà JEPA được bảo là "hai view của cùng một thứ".
 
 ## Định nghĩa
 - **Good view**: hai *quan sát khác nhau* của cùng một trạng thái thế giới — hai ảnh của một cảnh, hai câu mô tả của cùng một ảnh, hai khung hình của một clip.
@@ -42,8 +44,8 @@ Lấy view từ **các quan sát khác nhau** của cùng một trạng thái, *
 
 ## Giới hạn
 - Phân tích chỉ cho JEPA có predictor là hàm đồng nhất; JEPA dùng làm world model (predictor học được, có điều kiện hành động) không nằm trong phân tích.
-- Lý thuyết giả định mỗi quan sát xác định trạng thái, trong khi một caption chỉ thấy một phần ảnh — điểm bị phản biện, xem Phản biện cặp cùng trạng thái cho định lý biểu diễn Platonic.
+- Lý thuyết giả định mỗi quan sát xác định trạng thái, trong khi một caption chỉ thấy một phần ảnh — điểm bị phản biện, xem [[Phản biện cặp cùng trạng thái cho định lý biểu diễn Platonic]].
 
 ## Liên quan
 - Định lý biểu diễn Platonic (Balestriero & LeCun)
-- Giả thuyết biểu diễn Platonic (PRH)
+- [[Giả thuyết biểu diễn Platonic (PRH)]]

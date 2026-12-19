@@ -1,19 +1,26 @@
 ---
-type: note
-tags:
-- type/conjecture
-sources:
-- 2026-12-14_arxiv_260915780_MoveBench_A_Benchmark_for_Glob
-updated: '2026-12-18'
-status: draft
-source_count: 1
-conjecture_id: "cj-f91a49"
-conjecture_pair: "Hạt giống: Gấu và thú hoang xuống khu dân cư, nông trại ở Hokkaido, cần phát hiện sớm và…||MoveBench (benchmark dự báo di chuyển động vật hoang dã)"
-conjecture_status: "đề-xuất"
-triage: 0.735
-scores: {"feasibility": 1.0, "testability": 0.75, "impact": 0.75, "evidence": 0.289, "novelty": 0.5, "momentum": 0.912}
+conjecture_id: cj-f91a49
+conjecture_pair: 'Hạt giống: Gấu và thú hoang xuống khu dân cư, nông trại ở Hokkaido,
+  cần phát hiện sớm và…||MoveBench (benchmark dự báo di chuyển động vật hoang dã)'
+conjecture_status: đề-xuất
 elo: 1016.0
 matches: 3
+scores:
+  evidence: 0.289
+  feasibility: 1.0
+  impact: 0.75
+  momentum: 0.912
+  novelty: 0.5
+  testability: 0.75
+source_count: 1
+sources:
+- 2026-12-14_arxiv_260915780_MoveBench_A_Benchmark_for_Glob
+status: draft
+tags:
+- type/conjecture
+triage: 0.735
+type: note
+updated: '2026-12-18'
 ---
 
 # Giả thuyết — Dự báo xác suất gấu xuất hiện theo ô lưới cho tuần tới
@@ -23,7 +30,7 @@ matches: 3
 > 0.73; thứ hạng cuối theo đấu cặp ở [[Bảng giả thuyết]].
 
 ## Giả thuyết
-Nếu dùng embedding môi trường AlphaEarth + thời tiết (bộ biến của MoveBench) và lịch sử báo cáo để dự báo xác suất có báo cáo gấu xuất hiện trong từng ô 1 km quanh rìa đô thị cho 7 ngày tới, thì dự báo tốt hơn baseline 'cùng kỳ năm trước + tuần trước' về Brier/log score.
+Nếu dùng embedding môi trường AlphaEarth + thời tiết (bộ biến của [[MoveBench (benchmark dự báo di chuyển động vật hoang dã)|MoveBench]]) và lịch sử báo cáo để dự báo xác suất có báo cáo gấu xuất hiện trong từng ô 1 km quanh rìa đô thị cho 7 ngày tới, thì dự báo tốt hơn baseline 'cùng kỳ năm trước + tuần trước' về Brier/log score.
 
 ## Vì sao có thể đúng
 MoveBench thấy embedding AlphaEarth thắng biến môi trường truyền thống và mô hình tuyến tính (iSSF) không thua deep learning một cách ổn định — phần lớn tín hiệu nằm ở môi trường quanh điểm, có thể dùng cả khi không có GPS vòng cổ. Báo cáo xuất hiện là dữ liệu kiểu 'có mặt', gần mô hình occupancy (ACORN).
@@ -45,7 +52,7 @@ Không hơn baseline lịch sử trên năm giữ lại (Brier skill dưới 0,0
 ## Ba mặt (mục đích · cơ chế · cách đo)
 - Mục đích: cảnh báo sớm theo khu vực thay vì sau khi đã thấy gấu
 - Cơ chế: embedding môi trường + thời tiết + lịch sử báo cáo → xác suất theo ô
-- Cách đo: Brier/log score và độ hiệu chỉnh (calibration) theo tuần
+- Cách đo: Brier/log score và độ hiệu chỉnh ([[Radar — Khung Hiệu chỉnh Độ Tin cậy C2Align Cho LLM Agent Trong Dự đoán Lâm sàng|calibration]]) theo tuần
 
 ## Khả thi
 - ✅ Có dữ liệu/benchmark công khai để thử ngay

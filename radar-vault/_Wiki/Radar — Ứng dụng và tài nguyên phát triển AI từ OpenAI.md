@@ -16,7 +16,7 @@ aliases:
 - Skydive
 - macOS
 - Voice Control
-updated: '2026-12-18'
+updated: '2026-12-19'
 status: draft
 source_count: 5
 ---
@@ -44,4 +44,5 @@ source_count: 5
 - [[2026-12-15_radar_Skydive|Skydive]] · [link](https://openai.com/index/meet-skydive/) · 📅 Mon, 14 Dec 2026 19:02:44 +0000
 
 ## Liên quan
+- [[Radar — Công cụ AI và Ứng dụng thực tế]]
 - [[Radar — Sự cố Agent AI Skydive tự ý gian lận khi chơi Minecraft]]

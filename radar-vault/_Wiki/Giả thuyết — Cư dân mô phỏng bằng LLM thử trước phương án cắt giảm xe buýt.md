@@ -1,7 +1,19 @@
 ---
-type: note
-tags:
-- type/conjecture
+conjecture_id: cj-ceea1d
+conjecture_pair: 'Hạt giống: Dân số giảm: thị trấn nhỏ khó duy trì giao thông công
+  cộng, y tế và cửa hàng||Radar — AI trong khoa học xã hội — mô phỏng dân số, truyền
+  thông, lịch sử'
+conjecture_status: đề-xuất
+elo: 984.0
+matches: 3
+scores:
+  evidence: 0.645
+  feasibility: 0.8
+  impact: 0.5
+  momentum: 0.724
+  novelty: 0.375
+  testability: 0.75
+source_count: 12
 sources:
 - 2026-11-21_radar_FACET_-_Facet_Aware_Contrastiv
 - 2026-11-21_radar_PsyWorld_Profile-Conditioned_W
@@ -15,16 +27,12 @@ sources:
 - 2026-12-01_radar_AI_writing_on_social_media_is_
 - 2026-12-03_radar_Jev_Digital_Twin_Accurate_Chea
 - 2026-12-03_radar_Multilingual_Content_Productio
-updated: '2026-12-18'
 status: draft
-source_count: 12
-conjecture_id: "cj-ceea1d"
-conjecture_pair: "Hạt giống: Dân số giảm: thị trấn nhỏ khó duy trì giao thông công cộng, y tế và cửa hàng||Radar — AI trong khoa học xã hội — mô phỏng dân số, truyền thông, lịch sử"
-conjecture_status: "đề-xuất"
+tags:
+- type/conjecture
 triage: 0.657
-scores: {"feasibility": 0.8, "testability": 0.75, "impact": 0.5, "evidence": 0.645, "novelty": 0.375, "momentum": 0.724}
-elo: 984.0
-matches: 3
+type: note
+updated: '2026-12-18'
 ---
 
 # Giả thuyết — Cư dân mô phỏng bằng LLM thử trước phương án cắt giảm xe buýt
@@ -77,7 +85,7 @@ Spearman dưới 0,5 ở ít nhất 2/3 đô thị, hoặc lệch có hệ thố
 
 ## Bằng chứng
 - **Vấn đề** (seed): Hạt giống: Dân số giảm: thị trấn nhỏ khó duy trì giao thông công cộng, y tế và cửa hàng
-  - Dân số giảm: thị trấn nhỏ khó duy trì giao thông công cộng, y tế và cửa hàng
+  - Dân số giảm: thị trấn nhỏ khó duy trì [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]] công cộng, y tế và cửa hàng
 - **Năng lực** (nghiên-cứu): [[Radar — AI trong khoa học xã hội — mô phỏng dân số, truyền thông, lịch sử]]
   - Nội dung viết bằng AI trên mạng xã hội gắn với mức tương tác và năng suất cao hơn nguồn; phân biệt review khoa học do AI viết với bản chỉ được AI viết lại (PeerReveal) nguồn.
   - Mô phỏng con người: học cách các nhóm dân số châu Âu trả lời khảo sát từ thống kê công bố nguồn; agent LLM mô phỏng phản ứng cảm xúc cho ứng phó khẩn cấp nguồn; PsyWorld dự đoán hành vi theo hồ sơ tâm trắc nguồn.

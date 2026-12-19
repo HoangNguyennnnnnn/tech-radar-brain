@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - backdoor
 - watermark
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-19'
 ---
 
 # Backdoor, watermark và truy nguồn nội dung do AI tạo
@@ -46,3 +46,6 @@ updated: 2026-12-04
 - [[2026-11-27_radar_Temporal_Exposure_to_Byzantine|Temporal Exposure to Byzantine Vulnerability Under Intermittent Participation in Federated Learning]] · [link](https://arxiv.org/abs/2611.33168) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_MOZAIC_An_Audio-Video_Deepfake|MOZAIC: An Audio-Video Deepfake Benchmark for Telling What Is Fake]] · [link](https://arxiv.org/abs/2611.31301) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Reject_and_Report_Forgery-Evid|Reject and Report: Forgery-Evident Undetectable Watermarks for Generative Image Models]] · [link](https://arxiv.org/abs/2611.25226) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Rủi ro và bảo mật trong AI]]

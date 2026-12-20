@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Phân tích An toàn
 source_count: 12
@@ -8,8 +9,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-04'
+updated: '2026-12-20'
 ---
 
 # Ứng dụng AI trong Y tế, Dự báo và Phân tích An toàn
@@ -43,6 +43,7 @@ updated: '2026-12-04'
 - [[2026-07-04_radar_Itextsuperscript2RiMA_Spectral|I\textsuperscript{2}RiMA: Spectral Riemannian Representation with Temporal Attention for Mental Stress Detection based on EEG Signals]] · [link](https://arxiv.org/abs/2607.01279) · 📅 Fri, 03 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Nghiên cứu AI trong Y tế và Khoa học]]
 - [[Radar — Ứng dụng AI trong Y tế, Tín hiệu Sinh học & Tâm thần học]]
 - [[Radar — Ứng dụng AI trong Y tế và Chăm sóc sức khỏe]]
 - [[Radar — Ứng dụng AI trong Y tế và Chăm sóc Sức khỏe]]

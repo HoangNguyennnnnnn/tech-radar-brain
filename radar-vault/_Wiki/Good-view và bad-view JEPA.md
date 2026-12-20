@@ -20,7 +20,7 @@ updated: '2026-12-18'
 
 # Good-view và bad-view JEPA
 
-Phân loại do Balestriero & LeCun ([[Định lý biểu diễn Platonic (Balestriero & LeCun)|arXiv 2610.39302]], 2026-10) đưa ra để giải thích khi nào các JEPA của những modality khác nhau học cùng một biểu diễn (xem Định lý biểu diễn Platonic (Balestriero & LeCun)). Điểm mấu chốt không phải kiến trúc hay quy mô mà là **cặp dương** (positive pair) — cặp đầu vào mà JEPA được bảo là "hai view của cùng một thứ".
+Phân loại do Balestriero & LeCun ([[Định lý biểu diễn Platonic (Balestriero & LeCun)|arXiv 2610.39302]], 2026-10) đưa ra để giải thích khi nào các JEPA của những modality khác nhau học cùng một biểu diễn (xem [[Định lý biểu diễn Platonic (Balestriero & LeCun)]]). Điểm mấu chốt không phải kiến trúc hay quy mô mà là **cặp dương** (positive pair) — cặp đầu vào mà JEPA được bảo là "hai view của cùng một thứ".
 
 ## Định nghĩa
 - **Good view**: hai *quan sát khác nhau* của cùng một trạng thái thế giới — hai ảnh của một cảnh, hai câu mô tả của cùng một ảnh, hai khung hình của một clip.

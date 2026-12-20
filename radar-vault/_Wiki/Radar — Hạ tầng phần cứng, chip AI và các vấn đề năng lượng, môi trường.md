@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-12-09'
+updated: '2026-12-20'
 ---
 
 # Hạ tầng phần cứng, chip AI và các vấn đề năng lượng, môi trường
@@ -39,6 +39,7 @@ updated: '2026-12-09'
 - [[2026-07-21_radar_Watching_the_world_burn_as_all|Watching the world burn as all the money flows into a multitrillion-dollar Magic 8 Ball]] · [link](https://www.theregister.com/ai-and-ml/2026/07/20/watching-the-world-burn-as-all-the-money-flows-into-a-multitrillion-dollar-magic-8-ball/5274553) · 📅 Mon, 20 Jul 2026 14:44:00 +0200
 
 ## Liên quan
+- [[Radar — Mô hình AI và Tối ưu hóa hiệu năng]]
 - [[Radar — Mô Hình AI Doanh Nghiệp và Nghiên Cứu Robot Học Từ Google Và NVIDIA]]
 - [[Radar — Phát triển & Tối ưu hóa mô hình AI]]
 - [[Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI]]

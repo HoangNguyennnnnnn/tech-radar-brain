@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-18
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-20'
 status: draft
 source_count: 3
 ---
@@ -22,3 +26,6 @@ Databricks thông báo chính thức mã nguồn mở hóa và đổi tên hệ 
 - [[2026-12-18_radar_Databricks_open-sources_Unity_|Databricks open-sources Unity Ontology to share knowledge across AI assistants]] · [link](https://www.aiaffairs.com/corporate/databricks-unity-ontology-open-source-genie/) · 📅 Thu, 17 Dec 2026 21:45:57 +0000
 - [[2026-12-18_radar_Databricks_raises_4_billion_at|Databricks raises $4 billion at a $236 billion valuation]] · [link](https://digestai.news/story/databricks-raises-4-billion-at-a-236-billion-valuation?utm_source=rss) · 📅 Wed, 16 Dec 2026 15:39:48 GMT
 - [[2026-12-18_radar_Databricks_Opens_Business_Onto|Databricks Opens Business Ontology to Agents]] · [link](https://digestai.news/story/databricks-opens-business-ontology-to-agents?utm_source=rss) · 📅 Wed, 16 Dec 2026 14:07:03 GMT
+
+## Liên quan
+- [[Radar — Quản trị và Hạ tầng Dữ liệu AI]]

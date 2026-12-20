@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-12-10'
+updated: '2026-12-20'
 status: draft
 source_count: 2
 ---
@@ -29,4 +29,5 @@ source_count: 2
 - [[2026-12-09_radar_Google_builds_BugFixAgent_to_a|Google builds BugFixAgent to auto-patch code with bi-directional tests]] · [link](https://digestai.news/story/google-builds-bugfixagent-to-auto-patch-code-with-bi-directional-tests?utm_source=rss) · 📅 Tue, 08 Dec 2026 17:00:00 GMT
 
 ## Liên quan
+- [[Radar — Phát triển và Tối ưu hóa AI Coding Agent]]
 - [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]

@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-09'
+updated: '2026-12-20'
 ---
 
 # RAG thế hệ mới và quản lý tri thức bằng đồ thị
@@ -42,6 +42,7 @@ updated: '2026-12-09'
 - [[2026-08-31_radar_yifanfeng97Hyper-Extract|yifanfeng97/Hyper-Extract]] · [link](https://github.com/yifanfeng97/Hyper-Extract)
 
 ## Liên quan
+- [[Radar — Đồ thị tri thức, RAG và kỹ thuật truy xuất dữ liệu nâng cao]]
 - [[Radar — Nghiên cứu Tối ưu hóa Kỹ thuật Reasoning và Distillation cho LLM và RAG]]
 - [[Radar — Hạ tầng Gateway, Analytics & RAG Doanh nghiệp]]
 - [[Radar — Hệ thống RAG và Cơ sở dữ liệu đồ thị tri thức cho AI]]

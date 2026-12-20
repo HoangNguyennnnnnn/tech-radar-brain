@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - PivotDraft
 - Mid-Reasoning Revision
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-15'
+updated: '2026-12-20'
 ---
 
 # Tối ưu suy luận, tự điều chỉnh và quản lý độ bất định của LLM
@@ -35,6 +35,7 @@ updated: '2026-12-15'
 - [[2026-12-15_radar_PMI-OE_Propagating_Decision_Un|PMI-OE: Propagating Decision Uncertainty to Final Outcomes in Multi-Step LLM Systems]] · [link](https://arxiv.org/abs/2612.17799) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Nâng cấp Kiến trúc Mô hình và Nhúng Thuật toán vào Trọng số Mô hình Ngôn ngữ]]
 - [[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn]]
 - [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention (chi tiết)]]
 - [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention]]

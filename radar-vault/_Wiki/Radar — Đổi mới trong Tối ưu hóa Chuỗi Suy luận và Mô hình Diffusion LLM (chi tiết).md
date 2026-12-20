@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 4
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-12-05
+updated: '2026-12-20'
 ---
 
 # Đổi mới trong Tối ưu hóa Chuỗi Suy luận và Mô hình Diffusion LLM — Chi tiết
@@ -30,3 +30,6 @@ Nghiên cứu về kiến trúc LLM đang đạt nhiều bước tiến mới tr
 - [[2026-12-05_radar_Shifted_in_Training_Recovered_|Shifted in Training, Recovered at Inference: Recentering Thinking Models in Privileged On-Policy Self-Distillation]] · [link](https://arxiv.org/abs/2612.04920) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 - [[2026-12-05_radar_Semantic_irreversibility_how_l|Semantic irreversibility: how language models learn the arrow of time from syntax to reasoning]] · [link](https://arxiv.org/abs/2612.05007) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 - [[2026-12-05_radar_Multi-Hop_Attention_Graph_Samp|Multi-Hop Attention Graph Sampling for Masked Diffusion LLMs]] · [link](https://arxiv.org/abs/2612.06029) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Nâng cấp Kiến trúc Mô hình và Nhúng Thuật toán vào Trọng số Mô hình Ngôn ngữ]]

@@ -18,7 +18,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-15'
+updated: '2026-12-20'
 ---
 
 # Bất cập Bảo mật và Sai lệch Ngôn ngữ/Chữ viết trên các Mô hình AI
@@ -64,5 +64,6 @@ updated: '2026-12-15'
 - [[2026-12-05_radar_Romanized_Hindi_Reveals_a_Mode|Romanized Hindi Reveals a Model-Dependent Safety Asymmetry in Open-Weight Language Models]] · [link](https://arxiv.org/abs/2612.05046) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Vấn đề an toàn, pháp lý và đạo đức AI]]
 - [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent]]
 - [[Radar — Rủi ro Lừa đảo, Tấn công Trọng số và Vi phạm Quyền Phép Truy cập Web của AI]]

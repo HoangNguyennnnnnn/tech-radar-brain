@@ -34,7 +34,7 @@ updated: '2026-12-18'
 Nếu thích nghi detector kiểu [[REUNION (phát hiện vật thể thời tiết xấu không cần dữ liệu nguồn)|REUNION]] (chỉ dùng ảnh tuyết chưa nhãn, không cần dữ liệu huấn luyện gốc) trên ảnh tuyết thật, thì mAP người/xe trên tập tuyết thật RSOD tăng ít nhất 3 điểm so với detector gốc và hơn cách 'làm sạch ảnh trước (PVRF) rồi mới nhận diện'.
 
 ## Vì sao có thể đúng
-REUNION so khớp theo nhóm (hypergraph) nên giữ được ngữ cảnh khi hình dạng từng vật bị tuyết che; còn khôi phục ảnh tối ưu cho mắt người có thể làm detector bối rối. Thiếu người lái máy dọn tuyết → cần hỗ trợ hoặc tự động hoá, mà điều kiện tiên quyết là nhận diện người/xe trong tuyết dày.
+[[REUNION (phát hiện vật thể thời tiết xấu không cần dữ liệu nguồn)|REUNION]] so khớp theo nhóm (hypergraph) nên giữ được ngữ cảnh khi hình dạng từng vật bị tuyết che; còn khôi phục ảnh tối ưu cho mắt người có thể làm detector bối rối. Thiếu người lái máy dọn tuyết → cần hỗ trợ hoặc tự động hoá, mà điều kiện tiên quyết là nhận diện người/xe trong tuyết dày.
 
 ## Ai quan tâm
 Đơn vị dọn tuyết, nhà sản xuất máy dọn tuyết và hệ hỗ trợ lái, [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]] đô thị vùng lạnh.

@@ -11,7 +11,7 @@ aliases:
 - Representational Geometry
 - Open-Weight LLMs
 - Safety Risks
-updated: '2026-12-18'
+updated: '2026-12-20'
 status: draft
 source_count: 1
 ---
@@ -40,6 +40,7 @@ source_count: 1
 - [[2026-12-18_radar_Characterizing_Paraphrase_Inco|Characterizing Paraphrase Inconsistency through Representational Geometry in LLM-Based Clinical Triage]] · [link](https://arxiv.org/abs/2612.27016) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Ứng dụng Mô hình Ngôn ngữ và Đánh giá AI trong Y tế]]
 - [[Radar — Đánh giá Độ tin cậy và Sự Căn chỉnh của Mô hình LLM]]
 - [[Radar — Khung Hiệu chỉnh Độ Tin cậy C2Align Cho LLM Agent Trong Dự đoán Lâm sàng]]
 - [[Radar — Agent và LLM y khoa — hỏi đáp, kỹ năng, an toàn và kiểm toán]]

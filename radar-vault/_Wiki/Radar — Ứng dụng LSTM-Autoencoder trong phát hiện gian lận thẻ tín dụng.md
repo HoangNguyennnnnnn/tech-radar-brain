@@ -1,8 +1,16 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["Fraud Detection", "LSTM Autoencoder", "Credit Card Fraud", "Unsupervised Learning"]
-updated: 2026-12-17
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- Fraud Detection
+- LSTM Autoencoder
+- Credit Card Fraud
+- Unsupervised Learning
+updated: '2026-12-20'
 status: draft
 source_count: 1
 ---
@@ -25,3 +33,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-17_radar_Unsupervised_LSTM-Autoencoder_|Unsupervised LSTM-Autoencoder for Credit Card Fraud Screening under a Fixed Review Budget]] · [link](https://arxiv.org/abs/2612.23676) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Phát hiện gian lận và xác thực thông tin sai lệch đa phương thức]]

@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-12-18
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+updated: '2026-12-20'
 status: draft
 source_count: 3
 ---
@@ -23,3 +27,6 @@ Lĩnh vực nghiên cứu robot Vision-Language-Action (VLA) đang chứng kiế
 - [[2026-12-18_radar_Web-VLA_Pretraining_Generalist|Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos]] · [link](https://arxiv.org/abs/2612.25745) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 - [[2026-12-18_radar_Rethinking_High-Fidelity_View_|Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs]] · [link](https://arxiv.org/abs/2612.25825) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 - [[2026-12-18_radar_Kernel-Guided_Optimal_Transpor|Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies]] · [link](https://arxiv.org/abs/2612.26459) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Mô hình Vision-Language-Action và chiến lược thao tác robot]]

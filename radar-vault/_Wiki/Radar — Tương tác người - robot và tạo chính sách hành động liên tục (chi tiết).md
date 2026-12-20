@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-12
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-20'
 status: draft
 source_count: 4
 ---
@@ -25,3 +29,6 @@ Cải thiện giao tiếp người - máy và tính liên tục trong biểu di�
 - [[2026-12-10_radar_Improving_Obstacle_Avoidance_i|Improving Obstacle Avoidance in NoMaD: Training-Free and Expert-Guided Fine-Tuning]] · [link](https://arxiv.org/abs/2612.14329) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 - [[2026-12-10_radar_Dynamism_of_a_Trajectory_Encod|Dynamism of a Trajectory: Encoding Coarse Intent into the Source of Flow-Matching Policies]] · [link](https://arxiv.org/abs/2612.13884) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 - [[2026-12-10_radar_Dynamics-Supervised_Continuous|Dynamics-Supervised Continuous Action Learning]] · [link](https://arxiv.org/abs/2612.14443) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Robot điều khiển và Điều hướng tự hành]]

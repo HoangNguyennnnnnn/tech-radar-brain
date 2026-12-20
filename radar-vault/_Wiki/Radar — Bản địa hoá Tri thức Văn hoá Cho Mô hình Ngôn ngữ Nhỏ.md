@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - CulTURLU
 - Turkish Culture
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: 2026-12-18
+updated: '2026-12-20'
 ---
 
 # Bản địa hoá Tri thức Văn hoá Cho Mô hình Ngôn ngữ Nhỏ
@@ -34,3 +34,6 @@ updated: 2026-12-18
 
 ## Nguồn (1)
 - [[2026-12-18_radar_CulTURLU_Learning_Turkish_Cult|CulTURLU: Learning Turkish Culture, Keeping General Skills]] · [link](https://arxiv.org/abs/2612.25428) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Đánh giá LLM trên ngôn ngữ ít tài nguyên và ứng dụng chuyên biệt]]

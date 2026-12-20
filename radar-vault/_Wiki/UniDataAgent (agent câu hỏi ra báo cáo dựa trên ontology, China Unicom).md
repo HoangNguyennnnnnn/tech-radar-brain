@@ -4,7 +4,7 @@ tags:
 - type/concept
 sources:
 - 2026-09-25_radar_UniDataAgent_An_Ontology-Groun
-updated: '2026-12-18'
+updated: '2026-12-20'
 status: draft
 source_count: 1
 aliases:
@@ -82,5 +82,6 @@ RAG tài liệu phải tự suy định nghĩa metric, luật gộp và ánh x�
 - Việc giữ chuyên gia duyệt khớp với kết luận của [[OntologyBench (benchmark dựng, dùng và sửa ontology cho dữ liệu doanh nghiệp)]] rằng ontology tự dựng hoàn toàn hiện chưa đủ tin cậy.
 
 ## Liên quan
+- [[Radar — Quản trị và Hạ tầng Dữ liệu AI]]
 - [[OntoSkills (biên dịch skill của agent thành ontology OWL 2)]]
 - [[ISTO và SEELE (agent vận hành thiết bị công nghiệp dẫn đường bằng ontology)]]

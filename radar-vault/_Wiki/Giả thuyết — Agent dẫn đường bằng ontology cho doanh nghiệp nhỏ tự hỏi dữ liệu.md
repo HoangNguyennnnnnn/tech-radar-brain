@@ -34,7 +34,7 @@ updated: '2026-12-18'
 Nếu doanh nghiệp nhỏ không có kỹ sư IT dựng một ontology nhỏ (thực thể, quan hệ nghiệp vụ, ánh xạ cột) từ file Excel/DB sẵn có — bản nháp do LLM tự sinh, người làm nghiệp vụ duyệt trong khoảng 1 giờ — thì agent kiểu [[AgentOnto (agent phân tích dữ liệu doanh nghiệp dẫn đường bằng ontology)|AgentOnto]] trả lời đúng ít nhất 75% câu hỏi nghiệp vụ, so với khoảng 55% hoặc thấp hơn của text-to-SQL thường trên cùng dữ liệu.
 
 ## Vì sao có thể đúng
-AgentOnto cho thấy ontology làm 'bản đồ nghiệp vụ' giúp agent chọn đúng bảng/quan hệ và từ chối câu không nên chạy (87,5% so với ≤55% của baseline trên WDI/AQS; lỗi ngữ nghĩa âm thầm 5,5% so với 50,9% khi chỉ nhét ontology vào ngữ cảnh). Doanh nghiệp nhỏ thiếu tài liệu và người IT — đúng chỗ ontology bù vào; phần đắt nhất là dựng ontology, nên cần kiểm bản nháp tự sinh + duyệt nhanh có đủ không.
+[[AgentOnto (agent phân tích dữ liệu doanh nghiệp dẫn đường bằng ontology)|AgentOnto]] cho thấy ontology làm 'bản đồ nghiệp vụ' giúp agent chọn đúng bảng/quan hệ và từ chối câu không nên chạy (87,5% so với ≤55% của baseline trên WDI/AQS; lỗi ngữ nghĩa âm thầm 5,5% so với 50,9% khi chỉ nhét ontology vào ngữ cảnh). Doanh nghiệp nhỏ thiếu tài liệu và người IT — đúng chỗ ontology bù vào; phần đắt nhất là dựng ontology, nên cần kiểm bản nháp tự sinh + duyệt nhanh có đủ không.
 
 ## Ai quan tâm
 Doanh nghiệp vừa và nhỏ không có phòng IT; công ty tích hợp hệ thống bán giải pháp cho họ.
@@ -46,7 +46,7 @@ Lấy một bộ dữ liệu bán hàng/tồn kho công khai kiểu doanh nghi�
 (c) không hơn (a) ít nhất 15 điểm, hoặc (b) không hơn (a) — tức phải dựng ontology tay kỹ mới có lợi — thì bỏ hướng 'tự phục vụ cho doanh nghiệp nhỏ'.
 
 ## Giả định
-- Dữ liệu doanh nghiệp nhỏ thật bừa bộn hơn dữ liệu công khai (tên cột tự đặt, nhiều sheet)
+- Dữ liệu doanh nghiệp nhỏ thật bừa bộn hơn [[Radar — AI cho cộng đồng — sơ tán cháy rừng và hỗ trợ an ninh lương thực|dữ liệu công]] khai (tên cột tự đặt, nhiều sheet)
 - LLM chạy cục bộ đủ mạnh cho bước dựng ontology (bài gốc dùng [[Radar — Kiểm toán độc lập cơ chế truy vấn web trên API của các LLM lớn|GPT-5.6]])
 - Chưa rõ code AgentOnto có công bố — có thể phải dựng lại phần lõi
 
@@ -78,4 +78,4 @@ Lấy một bộ dữ liệu bán hàng/tồn kho công khai kiểu doanh nghi�
 - **Năng lực** ([[Radar — Sự Phát triển của AI Agent trong Tài chính và Doanh nghiệp|concept]]): [[AgentOnto (agent phân tích dữ liệu doanh nghiệp dẫn đường bằng ontology)]]
   - Dashboard và quy trình cố định không theo kịp nhu cầu phân tích doanh nghiệp ngày càng rộng. Agent LLM (ví dụ hệ BI SiriusBI, CoeusBI) linh hoạt hơn, nhưng muốn đúng thì phải nhận ra **thực thể, quan hệ nghiệp vụ** liên quan và áp đúng vào dữ liệu.
 - **Cầu nối**: doanh nghiệp
-- **Đã có người làm?** arXiv 2610.23317 AgentOnto (dữ liệu WDI/AQS; giả định đã có ontology đúng), [[OntologyBench (benchmark dựng, dùng và sửa ontology cho dữ liệu doanh nghiệp)|arXiv 2612.10226]] OntologyBench
+- **Đã có người làm?** arXiv 2610.23317 AgentOnto (dữ liệu WDI/AQS; giả định đã có ontology đúng), [[OntologyBench (benchmark dựng, dùng và sửa ontology cho dữ liệu doanh nghiệp)|arXiv 2612.10226]] [[OntologyBench (benchmark dựng, dùng và sửa ontology cho dữ liệu doanh nghiệp)|OntologyBench]]

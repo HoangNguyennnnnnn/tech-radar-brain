@@ -108,7 +108,7 @@ Preventing misuse: We've further strengthened safeguards against severe misuse, 
 Respecting limits without taking shortcuts: In internal evaluations, Helium tried to work around restrictions on impossible tasks half as often as Hydrogen, took coding shortcuts on 1.2% of tasks (vs. 3.2% for Hydrogen), and took a misaligned action in fewer than 1 in 1,000 multi-step agent runs. 
 Monitoring for misaligned actions: Live monitoring adds an extra layer of oversight across agent runs, helping us measure real-world misbehavior and step in when needed. In our internal coding deployments, Helium’s per-call confirmed-alert rate was comparable to Gemini Hydrogen and Gemini Neon. In all reviewed cases where the monitor blocked an action before execution, Helium appropriately stopped instead of retrying. 
 Protecting against prompt injection: On Gray Swan's updated Indirect Prompt Injection Benchmark 2.0 , which uses stronger, more varied attacks than the previous version of this evaluation, Helium is the most secure in its class. Over the course of 15 prompt injection attempts, only 1.3% of attacks succeeded (vs 3.7% with Hydrogen and 3.1%-9.0% with competing models in its class). 
-For more model safety information, see the Gemini Helium model card . 
+For more model safety information, see the Gemini Helium model card and Safety and Security Report . 
 
 Gemini Helium, available to everyone today 
 Starting today, Helium is rolling out globally across our developer, enterprise, and consumer surfaces: 

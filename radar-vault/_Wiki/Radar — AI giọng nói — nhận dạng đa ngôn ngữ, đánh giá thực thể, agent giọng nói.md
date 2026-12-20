@@ -14,7 +14,7 @@ aliases:
 - Whisper
 - phương ngữ Hy Lạp
 - SpeechLLM
-updated: '2026-12-05'
+updated: '2026-12-20'
 status: draft
 source_count: 9
 ---
@@ -46,5 +46,6 @@ source_count: 9
 - [[2026-11-21_radar_Show_HN_An_API_for_word_timest|Show HN: An API for word timestamps from speech, 75% within 20ms]] · [link](https://quebec.yarn.so) · 📅 Tue, 17 Nov 2026 15:16:45 +0000
 
 ## Liên quan
+- [[Radar — Đánh giá mô hình AI xử lý âm thanh và tiếng nói theo phương ngữ]]
 - [[Radar — Mô hình Hoá Giọng nói, Xử lý Âm thanh và Hiệu chỉnh Chuỗi Văn bản Trực tiếp]]
 - [[Radar — Xử lý Ngôn ngữ Tự nhiên, Xử lý Giọng nói và Retrieval cho Ngôn ngữ Ít tài nguyên]]

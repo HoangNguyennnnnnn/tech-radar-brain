@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 14
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-12-18
+updated: '2026-12-20'
 ---
 
 # Mô hình đa phương thức GPT-6.3 Astra từ OpenAI — Chi tiết
@@ -54,3 +54,6 @@ updated: 2026-12-18
 - [[2026-12-12_radar_OpenAI_rolls_out_GPT-63_Astra_|OpenAI rolls out GPT-6.3 Astra with direct audio and video processing]] · [link](https://www.aiaffairs.com/technology/openai-gpt-6-3-astra-native-video-audio/) · 📅 Fri, 11 Dec 2026 19:40:59 +0000
 - [[2026-12-12_radar_GPT-63_Astra|GPT-6.3 Astra]] · [link](https://openai.com/index/introducing-gpt-6-3-astra/) · 📅 Fri, 11 Dec 2026 18:57:48 +0000
 - [[2026-12-12_radar_GPT-63_Astra_is_1_point_behind|GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task]] · [link](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) · 📅 Fri, 11 Dec 2026 21:12:51 +0000
+
+## Liên quan
+- [[Radar — Phát triển và Kiểm soát Mô hình AI]]

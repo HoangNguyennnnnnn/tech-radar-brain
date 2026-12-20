@@ -79,9 +79,9 @@ Register Now
 
 Most Popular 
 
-A new kind of cyberattack is targeting coding agents 
+Thinking Machines launches its real-time AI model in limited preview 
 
-Russell Brandom 
+Connie Loizos 
 
 Oracle said it immediately sold Microsoft’s abandoned GPUs 
 

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - ViRAN
 - Video Delivery
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: 2026-12-15
+updated: '2026-12-20'
 ---
 
 # Hệ thống truyền video ViRAN tối ưu hóa dung lượng mạng 5G
@@ -34,3 +34,6 @@ updated: 2026-12-15
 
 ## Nguồn (1)
 - [[2026-12-15_radar_ViRAN_Coordinating_Task-Aware_|ViRAN: Coordinating Task-Aware Video Delivery and RAN Capacity Control]] · [link](https://arxiv.org/abs/2612.18067) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Kỹ thuật nén và xử lý thị giác-video trong học máy]]

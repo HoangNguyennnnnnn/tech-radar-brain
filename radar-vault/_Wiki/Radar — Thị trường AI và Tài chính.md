@@ -5,8 +5,12 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-aliases: ["OpenAI", "Duolingo", "Stripe Atlas", "Data Center"]
-updated: '2026-12-19'
+aliases:
+- OpenAI
+- Duolingo
+- Stripe Atlas
+- Data Center
+updated: '2026-12-20'
 status: draft
 source_count: 10
 ---
@@ -39,6 +43,7 @@ source_count: 10
 - [[2026-12-19_radar_Growth_Verse_raises_9625M_in_T|Growth Verse raises ¥962.5M in Tokyo IPO to fund AI hiring and acquisitions]] · [link](https://digestai.news/story/growth-verse-raises-962-5m-in-tokyo-ipo-to-fund-ai-hiring-and-acquisit?utm_source=rss) · 📅 Fri, 18 Dec 2026 10:57:06 GMT
 
 ## Liên quan
+- [[Radar — Tác động Kinh tế và Việc làm]]
 - [[Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI (chi tiết)]]
 - [[Radar — Thị trường, Tài chính và Địa chính trị Ngành AI (chi tiết)]]
 - [[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính]]

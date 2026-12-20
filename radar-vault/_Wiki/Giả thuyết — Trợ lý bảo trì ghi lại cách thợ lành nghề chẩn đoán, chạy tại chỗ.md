@@ -36,7 +36,7 @@ updated: '2026-12-18'
 Nếu ghi âm thợ lâu năm giải thích các ca sửa chữa rồi dựng thành đồ thị tri thức theo cây thiết bị – lỗi – cách xử lý (kiểu ontology của ISTO/[[ISTO và SEELE (agent vận hành thiết bị công nghiệp dẫn đường bằng ontology)|SEELE]]), thì thợ mới tra trợ lý trả lời đúng ít nhất 70% câu hỏi chẩn đoán thật, tốt hơn tra sổ tay/RAG trên tài liệu thường.
 
 ## Vì sao có thể đúng
-ISTO/SEELE dẫn agent qua cây thiết bị, bảng FMEA và lịch sử bảo trì nên trả lời theo đúng thiết bị cụ thể; KG-Memory trong vault cũng chuyển tri thức truyền miệng của kỹ thuật viên thành đồ thị để không mất khi đổi người. Kinh nghiệm thợ nằm ở 'triệu chứng nào → kiểm gì trước', đúng dạng đồ thị.
+ISTO/[[ISTO và SEELE (agent vận hành thiết bị công nghiệp dẫn đường bằng ontology)|SEELE]] dẫn agent qua cây thiết bị, bảng FMEA và lịch sử bảo trì nên trả lời theo đúng thiết bị cụ thể; KG-Memory trong vault cũng chuyển tri thức truyền miệng của kỹ thuật viên thành đồ thị để không mất khi đổi người. Kinh nghiệm thợ nằm ở 'triệu chứng nào → kiểm gì trước', đúng dạng đồ thị.
 
 ## Ai quan tâm
 Đơn vị bảo trì hạ tầng và nhà máy có thợ sắp nghỉ hưu; chính quyền địa phương vùng nông thôn già hoá.

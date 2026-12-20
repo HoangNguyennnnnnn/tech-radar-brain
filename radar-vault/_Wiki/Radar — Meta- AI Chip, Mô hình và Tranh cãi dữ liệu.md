@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - AI Chip
 - Tranh cãi dữ liệu
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-07-13'
+updated: '2026-12-20'
 ---
 
 # Meta: AI Chip, Mô hình và Tranh cãi dữ liệu
@@ -35,6 +35,7 @@ updated: '2026-07-13'
 - [[2026-07-10_radar_Muse_Spark_11|Muse Spark 1.1]] · [link](https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/) · 📅 Thu, 09 Jul 2026 14:10:22 +0000
 
 ## Liên quan
+- [[Radar — Mô hình đa phương thức nguồn mở Muse Glimmer 1.5 của Meta]]
 - [[Radar — Kiểm soát Pháp lý & Phản ứng của Dư luận đối với Meta]]
 - [[Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng]]
 - [[Radar — Tác nhân AI tự trị & Khả năng Tương tác Máy tính (Computer Use & Agentic AI) (chi tiết)]]

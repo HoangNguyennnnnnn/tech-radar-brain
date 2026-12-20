@@ -15,6 +15,7 @@ tags:
 type: concept
 updated: '2026-12-14'
 ---
+
 # REUNION (phát hiện vật thể thời tiết xấu không cần dữ liệu nguồn)
 
 > 📄 *Contrastive Hypergraph Source-free Domain Adaptive Object Detection in Adverse Weathers* · NeurIPS 2026 poster · Jicheng Yuan, Tung Kieu, Duc Manh Nguyen, Manfred Hauswirth, Danh Le-Phuoc · [OpenReview](https://openreview.net/forum?id=TAXQQlBzoz) · [PDF](https://openreview.net/pdf/e7ea5033747a3fb50ae5d3e045fffd5420e2304f.pdf)
@@ -22,7 +23,7 @@ updated: '2026-12-14'
 
 ## Vấn đề
 
-SFDA thường cho mô hình tự gán nhãn giả (pseudo-label) rồi học contrastive theo **cặp**. Khi thời tiết xấu, hai thất bại xảy ra:
+SFDA thường cho mô hình tự [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|gán nhãn]] giả (pseudo-label) rồi học contrastive theo **cặp**. Khi thời tiết xấu, hai thất bại xảy ra:
 
 ```
 ① Over-pruning:      người đi bộ trong sương → điểm tin cậy thấp → BỊ LOẠI → mô hình đói đúng loại ví dụ cần học

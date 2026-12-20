@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-18'
+updated: '2026-12-20'
 ---
 
 # Nghiên cứu Tối ưu hóa, Căn chỉnh & Đánh giá LLM
@@ -47,6 +47,7 @@ updated: '2026-12-18'
 - [[2026-07-21_radar_Quantifying_Ranking_Uncertaint|Quantifying Ranking Uncertainty in LLM Benchmarks]] · [link](https://arxiv.org/abs/2607.16259) · 📅 Tue, 21 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Tiêu chuẩn hóa đánh giá và cải tiến quy trình tinh chỉnh học tăng cường cho LLM]]
 - [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái]]
 - [[Radar — Đánh giá, Benchmark và Đo lường Năng lực LLM-MLLM (chi tiết)]]
 - [[Radar — Nghiên cứu AI- Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving & (chi tiết)]]

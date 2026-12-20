@@ -11,7 +11,7 @@ aliases:
 - Contextual Biasing
 - GeLDA
 - Atypical Speech
-updated: '2026-12-15'
+updated: '2026-12-20'
 status: draft
 source_count: 5
 ---
@@ -40,4 +40,5 @@ source_count: 5
 - [[2026-12-09_radar_Cohere_launches_Transcribe_2_a|Cohere launches Transcribe 2 and nano version with lower error rate]] · [link](https://digestai.news/story/cohere-launches-transcribe-2-and-nano-version-with-lower-error-rate?utm_source=rss) · 📅 Mon, 07 Dec 2026 14:00:00 GMT
 
 ## Liên quan
+- [[Radar — Đánh giá mô hình AI xử lý âm thanh và tiếng nói theo phương ngữ]]
 - [[Radar — Tinh chỉnh Whisper trên thiết bị di động cho giọng tiếng Anh Đông Phi]]

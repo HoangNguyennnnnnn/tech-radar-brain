@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - chẩn đoán hình ảnh
 - chụp CT
@@ -17,7 +16,8 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-17'
+type: note
+updated: '2026-12-20'
 ---
 
 # AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh
@@ -27,7 +27,7 @@ updated: '2026-12-17'
 ## Điểm chính
 
 - Tổn thương nhỏ dễ bị bỏ sót: ở 384 px, di căn não 0,1 mL chiếm chưa tới 1/4 token thị giác [[2026-11-28_radar_Can_Its_Own_Misses_Teach_an_ML|nguồn]]; mô hình đạt Dice cao vẫn bỏ sót nhiều tổn thương nhỏ trên MRI não [[2026-11-21_radar_Component-Adaptive_and_Lesion-|nguồn]]; tiên nghiệm sinh khi tái tạo ảnh có thể 'chữa lành' chính tổn thương cần tìm [[2026-11-27_radar_Do_Not_Let_the_Prior_Heal_the_|nguồn]].
-- VLM đọc ca thật: 6 VLM đọc 100 ca CT/MRI cấp cứu — đo độ chính xác và cách điều hướng ảnh [[2026-11-21_radar_Diagnostic_Accuracy_and_Naviga|nguồn]]; khám tương tác bệnh tim bẩm sinh (CHD-Bench) [[2026-11-28_radar_CHD-Bench_Diagnosing_Congenita|nguồn]]; nhận diện ảnh chụp mạch vành (CAG-VLM) [[2026-11-21_radar_CAG-VLM_Fine-Tuning_of_a_Large|nguồn]].
+- VLM đọc ca thật: 6 VLM đọc 100 ca CT/[[Radar — Nghiên cứu AI trong Y tế và Khoa học|MRI]] cấp cứu — đo độ chính xác và cách điều hướng ảnh [[2026-11-21_radar_Diagnostic_Accuracy_and_Naviga|nguồn]]; khám tương tác bệnh tim bẩm sinh (CHD-Bench) [[2026-11-28_radar_CHD-Bench_Diagnosing_Congenita|nguồn]]; nhận diện ảnh chụp mạch vành (CAG-VLM) [[2026-11-21_radar_CAG-VLM_Fine-Tuning_of_a_Large|nguồn]].
 - Tái tạo và đo đạc: CT 4D theo pha thở [[2026-11-27_radar_BreathSplat_Grounding_One_Smoo|nguồn]]; hiệu chuẩn kênh siêu âm [[2026-11-27_radar_CROSS-Calib_Selective_Channel_|nguồn]]; số đo siêu âm cơ lệch vì hình học khung và overfit bảng xếp hạng [[2026-11-27_radar_Frame_geometry_fascicle_extrap|nguồn]].
 - [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|Mô hình nền]] phân đoạn chuyển từ CT/MRI sang PET [[2026-11-21_radar_How_Well_Do_Segmentation_Found|nguồn]]; mô phỏng khớp thái dương hàm [[2026-11-21_radar_Simulation_of_temporomandibula|nguồn]].
 - MRI não: mô hình thế giới dựa trên vật lý cho vi cấu trúc mô não [[2026-12-03_radar_A_Physics-Grounded_World_Model|nguồn]]; nội suy lần chụp bị thiếu khi theo dõi Alzheimer (VoxLQ) [[2026-12-03_radar_VoxLQ_Longitudinal_Brain_MRI_I|nguồn]].
@@ -55,4 +55,5 @@ updated: '2026-12-17'
 - [[2026-11-21_radar_CAG-VLM_Fine-Tuning_of_a_Large|CAG-VLM: Fine-Tuning of a Large-Scale Model to Recognize Angiographic Images for Next-Generation Diagnostic Systems]] · [link](https://arxiv.org/abs/2505.04964) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Nghiên cứu AI trong Y tế và Khoa học]]
 - [[Radar — AI trong Chẩn đoán Hình ảnh Y tế và Phẫu thuật]]

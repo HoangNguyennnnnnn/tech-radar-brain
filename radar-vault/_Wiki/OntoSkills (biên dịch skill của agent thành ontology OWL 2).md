@@ -68,7 +68,7 @@ Dự án trẻ: ≈24 sao, 2 fork, 489 commit. Biên dịch skill riêng cần A
 
 ## Đặt cạnh các hệ khác
 - [[AgentOnto (agent phân tích dữ liệu doanh nghiệp dẫn đường bằng ontology)]], [[ISTO và SEELE (agent vận hành thiết bị công nghiệp dẫn đường bằng ontology)]]: ontology mô tả **dữ liệu / thiết bị**; OntoSkills mô tả **kỹ năng của agent** và **mệnh đề trong tài liệu**.
-- OntoSkills theo chuẩn W3C đầy đủ (OWL 2, SHACL, SPARQL), còn ISTO cố ý tránh sinh SPARQL lúc chạy.
+- OntoSkills theo chuẩn W3C đầy đủ ([[Ontology (bản đồ khái niệm cho máy) và các biến thể|OWL]] 2, SHACL, SPARQL), còn ISTO cố ý tránh sinh SPARQL lúc chạy.
 
 ## Liên quan
 - [[UniDataAgent (agent câu hỏi ra báo cáo dựa trên ontology, China Unicom)]]

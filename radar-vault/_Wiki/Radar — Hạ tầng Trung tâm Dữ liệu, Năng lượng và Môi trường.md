@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Hạ tầng Trung tâm Dữ liệu
 source_count: 4
@@ -8,8 +9,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-07-07'
+updated: '2026-12-20'
 ---
 
 # Hạ tầng Trung tâm Dữ liệu, Năng lượng và Môi trường
@@ -33,6 +33,7 @@ updated: '2026-07-07'
 - [[2026-07-05_radar_EU_appears_to_find_datacenter_|EU appears to find datacenter emissions easier to offset than lobbyists]] · [link](https://www.theregister.com/on-prem/2026/07/03/eu-appears-to-find-datacenter-emissions-easier-to-offset-than-lobbyists/5265814) · 📅 Fri, 03 Jul 2026 11:15:00 +0200
 
 ## Liên quan
+- [[Radar — Hạ tầng Năng lượng và Trung tâm Dữ liệu]]
 - [[Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu]]
 - [[Radar — Hạ tầng bán dẫn, Làm mát & Trung tâm dữ liệu (Semiconductor, Cooling & Data Cent (chi tiết)]]
 - [[Radar — Hạ tầng bán dẫn, Làm mát & Trung tâm dữ liệu (Semiconductor, Cooling & Data Cent]]

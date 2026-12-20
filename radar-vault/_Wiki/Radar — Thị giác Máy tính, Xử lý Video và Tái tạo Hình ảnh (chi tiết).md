@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-04
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-20'
 status: draft
 source_count: 11
 ---
@@ -34,3 +38,6 @@ Trong sinh video nói (talking avatar), KFCAvatar cung cấp khung điều khi�
 - [[2026-12-04_radar_LoopT3_Looped_Test-Time_Traini|LoopT$^3$: Looped Test-Time Training as a Neural Optimizer for Feed-forward 3DGS Reconstruction]] · [link](https://arxiv.org/abs/2612.03196) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_LongSTVG_A_Large-Scale_Benchma|LongSTVG: A Large-Scale Benchmark for Long-Form Spatio-Temporal Video Grounding]] · [link](https://arxiv.org/abs/2612.03197) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_KFCAvatar_Training-Free_Keyfra|KFCAvatar: Training-Free Keyframe Control for Talking Avatar Generation]] · [link](https://arxiv.org/abs/2612.03219) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Kỹ thuật nén và xử lý thị giác-video trong học máy]]

@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-16
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-12-20'
 status: draft
 source_count: 9
 ---
@@ -24,3 +28,6 @@ Các tin tức phản ánh những hạn chế thực tế khi đưa AI vào ứ
 - [[2026-12-16_radar_Wait_till_AI_turns_its_attenti|Wait till AI turns its attention to papers in the humanities and social sciences]] · [link](https://twitter.com/paulg/status/2132515722815316160) · 📅 Mon, 14 Dec 2026 18:25:33 +0000
 - [[2026-12-16_radar_Google_Cloud_advises_slow_AI_a|Google Cloud advises slow AI adoption]] · [link](https://digestai.news/story/google-cloud-advises-slow-ai-adoption?utm_source=rss) · 📅 Mon, 14 Dec 2026 14:30:01 GMT
 - [[2026-12-16_radar_Mining_AI_in_2027_will_focus_o|Mining AI in 2027 will focus on real-time ore decisions over classification accuracy]] · [link](https://digestai.news/story/mining-ai-in-2027-will-focus-on-real-time-ore-decisions-over-classific?utm_source=rss) · 📅 Sun, 13 Dec 2026 14:00:00 GMT
+
+## Liên quan
+- [[Radar — Ứng dụng Mô hình Ngôn ngữ và Đánh giá AI trong Y tế]]

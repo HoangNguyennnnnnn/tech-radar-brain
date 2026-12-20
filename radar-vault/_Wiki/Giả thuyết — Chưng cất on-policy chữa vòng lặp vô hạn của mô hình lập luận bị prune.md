@@ -88,7 +88,7 @@ Tỉ lệ lặp giảm dưới 30% tương đối, hoặc độ chính xác tụ
   - Việc bắt mô hình ghi tọa độ vùng ảnh (visually grounded reasoning) trong chuỗi lập luận đa thức không giúp cải thiện độ chính xác thực tế so với lập luận bằng văn bản thuần túy.
 - **Năng lực** (nghiên-cứu): [[Radar — Nghiên cứu Tối ưu hóa Kỹ thuật Reasoning và Distillation cho LLM và RAG]]
   - Các nghiên cứu tập trung giải quyết tình trạng thu hồi nguồn tin trong RAG, trôi dạt chỉ dẫn [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] và chi phí tính toán khi suy luận đa bước.
-  - Thuật toán SGOR cải thiện độ tuân thủ chỉ dẫn đa ngôn ngữ thông qua tinh chỉnh đầu ra bằng mô phỏng Sequential Monte Carlo.
+  - Thuật toán SGOR cải thiện độ tuân thủ chỉ dẫn [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] thông qua tinh chỉnh đầu ra bằng mô phỏng Sequential Monte Carlo.
   - Phương pháp RADI giúp chắt lọc [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|chuỗi suy luận]] (CoT) ẩn vào các lớp của mô hình học sinh, loại bỏ chi phí sinh văn bản giải thích lúc suy luận.
   - Khung LoopDistill cung cấp mục tiêu giám sát theo từng độ sâu lặp cho các mô hình ngôn ngữ dạng vòng (Looped LMs), cải thiện điểm số toán và lập trình.
 - **Cầu nối**: chi phí tính toán, mô hình ngôn ngữ, cải thiện độ, luận đa

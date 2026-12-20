@@ -11,7 +11,7 @@ aliases:
 - FragBART
 - ChemVerse
 - RFdiffusion
-updated: '2026-12-17'
+updated: '2026-12-20'
 status: draft
 source_count: 9
 ---
@@ -43,5 +43,6 @@ source_count: 9
 - [[2026-12-15_radar_Geometry-Agnostic_Atom_Segment|Geometry-Agnostic Atom Segmentation with Blob-Net]] · [link](https://arxiv.org/abs/2612.17515) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Ứng dụng AI và đồ thị tri thức trong tự động hóa khoa học và hóa học]]
 - [[Radar — Mô hình AI cho Hệ thống Vật lý, Hóa học và Sinh học Máy tính]]
 - [[Radar — Học máy áp dụng cho Khoa học Tự nhiên và Kỹ thuật]]

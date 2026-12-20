@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Stremio
 - SmartTube
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-17'
+updated: '2026-12-20'
 ---
 
 # Công cụ và Nền tảng Đa phương tiện & Truyền thông
@@ -38,6 +38,7 @@ updated: '2026-09-17'
 - [[2026-09-14_radar_multimodal-art-projectionYuE|multimodal-art-projection/YuE]] · [link](https://github.com/multimodal-art-projection/YuE)
 
 ## Liên quan
+- [[Radar — Công cụ và Ứng dụng AI đa phương tiện]]
 - [[Radar — Công cụ Truyền thông, Giải trí & Giả lập]]
 - [[Radar — Công cụ mã nguồn mở thay thế ứng dụng phổ biến]]
 - [[Radar — Ứng dụng Tiện ích & Đa phương tiện cho Người dùng (Consumer Utilities & Media]]

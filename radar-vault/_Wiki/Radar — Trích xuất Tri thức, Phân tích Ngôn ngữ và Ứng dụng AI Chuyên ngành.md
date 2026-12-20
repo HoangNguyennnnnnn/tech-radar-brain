@@ -12,7 +12,7 @@ aliases:
 - Knowledge Graph
 - RACI Matrix
 - Neural Extraction Framework
-updated: '2026-12-05'
+updated: '2026-12-20'
 status: draft
 source_count: 7
 ---
@@ -43,6 +43,7 @@ source_count: 7
 - [[2026-12-05_radar_A_Neuro-Symbolic_Framework_for|A Neuro-Symbolic Framework for Knowledge Graph Construction from Text]] · [link](https://arxiv.org/abs/2612.04731) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Phương pháp trích xuất chứng cứ và tối ưu hóa LLM trong phân tích dữ liệu y tế]]
 - [[Radar — Biểu diễn Đồ thị Không chắc chắn]]
 - [[Radar — Xây dựng ngữ liệu tiền huấn luyện đa phương thức y sinh từ PubMed Central]]
 - [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker]]

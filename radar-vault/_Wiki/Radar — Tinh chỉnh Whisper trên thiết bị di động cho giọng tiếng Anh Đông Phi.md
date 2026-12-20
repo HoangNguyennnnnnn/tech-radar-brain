@@ -12,7 +12,7 @@ aliases:
 - LoRA
 - Mobile Assistant
 - Offline Speech Recognition
-updated: '2026-12-15'
+updated: '2026-12-20'
 status: draft
 source_count: 1
 ---
@@ -36,5 +36,6 @@ source_count: 1
 - [[2026-12-15_radar_On-Device_Adaptation_of_Whispe|On-Device Adaptation of Whisper to East African Accented English for an Offline Personal Assistant]] · [link](https://arxiv.org/abs/2612.17480) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Đánh giá mô hình AI xử lý âm thanh và tiếng nói theo phương ngữ]]
 - [[Radar — Tách chiết và Nhận dạng Giọng nói Đa ngôn ngữ]]
 - [[Radar — Công nghệ Giọng nói, Hình ảnh và Video AI]]

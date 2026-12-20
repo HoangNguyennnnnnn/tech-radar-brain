@@ -12,7 +12,7 @@ aliases:
 - LangChain
 - GPT-6.3 Astra
 - Nghiên cứu Alzheimer
-updated: '2026-12-18'
+updated: '2026-12-20'
 status: draft
 source_count: 1
 ---
@@ -38,6 +38,7 @@ source_count: 1
 - [[2026-12-15_radar_The_Daily_Monday_14_December_2|The Daily · Monday 14 December 2026 — Texas man arrested after Anthropic reports alleged synagogue threat]] · [link](https://ai.info/daily/2026-12-14) · 📅 Mon, 14 Dec 2026 05:00:38 GMT
 
 ## Liên quan
+- [[Radar — Phát triển và Kiểm soát Mô hình AI]]
 - [[Radar — Lỗ hổng bảo mật PIN từ khả năng phân tích thị giác của GPT-6.3 Astra]]
 - [[Radar — Kinh tế AI và Tăng trưởng doanh nghiệp]]
 - [[Radar — Mạng Di Động Cho Robot Công Nghiệp và Nhân Sự Lãnh Đạo OpenAI Tại Hàn Quốc]]

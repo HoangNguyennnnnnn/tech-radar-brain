@@ -16,7 +16,7 @@ aliases:
 - toán học
 - Sam Altman
 - Persistent Reasoning
-updated: '2026-12-18'
+updated: '2026-12-20'
 status: draft
 source_count: 14
 ---
@@ -53,6 +53,7 @@ source_count: 14
 - [[2026-12-12_radar_GPT-63_Astra_is_1_point_behind|GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task]] · [link](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) · 📅 Fri, 11 Dec 2026 21:12:51 +0000
 
 ## Liên quan
+- [[Radar — Phát triển và Kiểm soát Mô hình AI]]
 - [[Radar — Giải pháp toán học cho Giả thuyết Beal bằng mô hình AI của OpenAI]]
 - [[Radar — Giải pháp toán học cho Giả thuyết Beal bằng mô hình AI của OpenAI (chi tiết)]]
 - [[Radar — Lỗ hổng bảo mật PIN từ khả năng phân tích thị giác của GPT-6.3 Astra (chi tiết)]]

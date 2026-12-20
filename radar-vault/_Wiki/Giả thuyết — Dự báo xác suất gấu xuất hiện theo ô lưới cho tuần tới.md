@@ -33,7 +33,7 @@ updated: '2026-12-18'
 Nếu dùng embedding môi trường AlphaEarth + thời tiết (bộ biến của [[MoveBench (benchmark dự báo di chuyển động vật hoang dã)|MoveBench]]) và lịch sử báo cáo để dự báo xác suất có báo cáo gấu xuất hiện trong từng ô 1 km quanh rìa đô thị cho 7 ngày tới, thì dự báo tốt hơn baseline 'cùng kỳ năm trước + tuần trước' về Brier/log score.
 
 ## Vì sao có thể đúng
-MoveBench thấy embedding AlphaEarth thắng biến môi trường truyền thống và mô hình tuyến tính (iSSF) không thua deep learning một cách ổn định — phần lớn tín hiệu nằm ở môi trường quanh điểm, có thể dùng cả khi không có GPS vòng cổ. Báo cáo xuất hiện là dữ liệu kiểu 'có mặt', gần mô hình occupancy (ACORN).
+[[MoveBench (benchmark dự báo di chuyển động vật hoang dã)|MoveBench]] thấy embedding AlphaEarth thắng biến môi trường truyền thống và mô hình tuyến tính (iSSF) không thua deep learning một cách ổn định — phần lớn tín hiệu nằm ở môi trường quanh điểm, có thể dùng cả khi không có GPS vòng cổ. Báo cáo xuất hiện là dữ liệu kiểu 'có mặt', gần mô hình occupancy (ACORN).
 
 ## Ai quan tâm
 Phòng môi trường/động vật hoang dã của đô thị; trường học, nông trại, người đi núi; đơn vị điều phối tuần tra.
@@ -51,8 +51,8 @@ Không hơn baseline lịch sử trên năm giữ lại (Brier skill dưới 0,0
 
 ## Ba mặt (mục đích · cơ chế · cách đo)
 - Mục đích: cảnh báo sớm theo khu vực thay vì sau khi đã thấy gấu
-- Cơ chế: embedding môi trường + thời tiết + lịch sử báo cáo → xác suất theo ô
-- Cách đo: Brier/log score và độ hiệu chỉnh ([[Radar — Khung Hiệu chỉnh Độ Tin cậy C2Align Cho LLM Agent Trong Dự đoán Lâm sàng|calibration]]) theo tuần
+- Cơ chế: [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|embedding]] môi trường + thời tiết + lịch sử báo cáo → xác suất theo ô
+- Cách đo: Brier/log [[Radar — Các giải pháp bảo vệ LLM trước nguy cơ chắt lọc dữ liệu và đầu độc dữ liệu|score]] và độ hiệu chỉnh ([[Radar — Khung Hiệu chỉnh Độ Tin cậy C2Align Cho LLM Agent Trong Dự đoán Lâm sàng|calibration]]) theo tuần
 
 ## Khả thi
 - ✅ Có dữ liệu/benchmark công khai để thử ngay

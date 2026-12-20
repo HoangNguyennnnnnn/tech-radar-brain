@@ -17,7 +17,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-12'
+updated: '2026-12-20'
 ---
 
 # Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker
@@ -60,5 +60,6 @@ updated: '2026-12-12'
 - [[2026-11-21_radar_Asking_but_Missing_Decision_Co|Asking but Missing: Decision Coverage in Natural-Language Data Querying]] · [link](https://arxiv.org/abs/2611.23864) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Đồ thị tri thức, RAG và kỹ thuật truy xuất dữ liệu nâng cao]]
 - [[Radar — Khung GMM-RAG truy xuất đa phương thức kết hợp Đồ thị tri thức]]
 - [[Radar — Trích xuất Tri thức, Phân tích Ngôn ngữ và Ứng dụng AI Chuyên ngành]]

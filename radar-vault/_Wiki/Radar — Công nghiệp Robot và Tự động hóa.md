@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Hai Robotics
 - Black Forest Labs
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-15'
+updated: '2026-12-20'
 ---
 
 # Công nghiệp Robot và Tự động hóa
@@ -41,5 +41,6 @@ updated: '2026-12-15'
 - [[2026-12-13_radar_Agencies_retake_programmatic_c|Agencies retake programmatic control, hand it to AI agents?]] · [link](https://digestai.news/story/agencies-retake-programmatic-control-hand-it-to-ai-agents?utm_source=rss) · 📅 Fri, 11 Dec 2026 05:01:00 GMT
 
 ## Liên quan
+- [[Radar — Phát triển Robot và Tự động hóa công nghiệp]]
 - [[Radar — Trợ lý AI Instinct mở rộng trên Ứng dụng Nhắn tin]]
 - [[Radar — Ứng dụng AI trong Công nghiệp và Robot]]

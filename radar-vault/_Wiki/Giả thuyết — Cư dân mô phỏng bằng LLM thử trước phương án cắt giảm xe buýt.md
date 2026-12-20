@@ -84,7 +84,7 @@ Spearman dưới 0,5 ở ít nhất 2/3 đô thị, hoặc lệch có hệ thố
 | Độ nóng | 0.72 | code: ngày cập nhật |
 
 ## Bằng chứng
-- **Vấn đề** (seed): Hạt giống: Dân số giảm: thị trấn nhỏ khó duy trì giao thông công cộng, y tế và cửa hàng
+- **Vấn đề** (seed): Hạt giống: Dân số giảm: thị trấn nhỏ khó duy trì [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]] công cộng, y tế và cửa hàng
   - Dân số giảm: thị trấn nhỏ khó duy trì [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]] công cộng, y tế và cửa hàng
 - **Năng lực** (nghiên-cứu): [[Radar — AI trong khoa học xã hội — mô phỏng dân số, truyền thông, lịch sử]]
   - Nội dung viết bằng AI trên mạng xã hội gắn với mức tương tác và năng suất cao hơn nguồn; phân biệt review khoa học do AI viết với bản chỉ được AI viết lại (PeerReveal) nguồn.

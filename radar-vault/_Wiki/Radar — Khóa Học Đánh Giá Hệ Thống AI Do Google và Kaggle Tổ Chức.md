@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Google
 - Kaggle
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-15'
+updated: '2026-12-20'
 ---
 
 # Khóa Học Đánh Giá Hệ Thống AI Do Google và Kaggle Tổ Chức
@@ -38,4 +38,5 @@ updated: '2026-12-15'
 - [[2026-12-09_radar_Google_and_Kaggle_launch_the_5|Google and Kaggle launch the 5-Day AI Evaluation Intensive course]] · [link](https://digestai.news/story/google-and-kaggle-launch-the-5-day-ai-evaluation-intensive-course?utm_source=rss) · 📅 Mon, 07 Dec 2026 18:00:00 GMT
 
 ## Liên quan
+- [[Radar — Đánh giá và Thử nghiệm AI]]
 - [[Radar — Hợp tác Scale AI và Google Cloud triển khai AI Agent doanh nghiệp]]

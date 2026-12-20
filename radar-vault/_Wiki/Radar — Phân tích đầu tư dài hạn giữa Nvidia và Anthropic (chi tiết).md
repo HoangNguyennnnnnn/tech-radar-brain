@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-12-17'
+updated: '2026-12-20'
 status: draft
 source_count: 1
 ---
@@ -24,4 +24,5 @@ Giới phân tích tài chính đưa ra nhận định so sánh giữa Nvidia v�
 - [[2026-12-17_radar_Opinion_Nvidia_is_a_better_lon|Opinion: Nvidia is a better long-term investment than Anthropic, analyst says]] · [link](https://digestai.news/story/opinion-nvidia-is-a-better-long-term-investment-than-anthropic-analyst?utm_source=rss) · 📅 Tue, 15 Dec 2026 01:00:00 GMT
 
 ## Liên quan
+- [[Radar — Kinh tế AI và Tăng trưởng doanh nghiệp]]
 - [[Radar — Thương lượng tài chính mua chip AI của Anthropic]]

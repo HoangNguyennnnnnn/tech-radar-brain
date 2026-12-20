@@ -55,6 +55,6 @@ Which of those happens probably depends on whether the open source community sho
 
 A single line in a technical specification is turning into one of the messiest fights in the EU’s push for digital identity. […] 
 
-Remember when California tried to force every operating system to become Big Brother? Turns out they might have accidentally given Linux a […] 
+For the better part of a year, Linux developers had a deadline hanging over their heads: January 1, 2027, the date California’s […] 
 
-For the better part of a year, Linux developers had a deadline hanging over their heads: January 1, 2027, the date California’s […]
+Remember when California tried to force every operating system to become Big Brother? Turns out they might have accidentally given Linux a […]

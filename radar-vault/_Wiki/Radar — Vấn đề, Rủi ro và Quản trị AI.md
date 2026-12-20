@@ -11,7 +11,7 @@ aliases:
 - Mercor
 - OpenAI
 - White House Accord
-updated: '2026-12-18'
+updated: '2026-12-20'
 status: draft
 source_count: 8
 ---
@@ -49,6 +49,7 @@ source_count: 8
 - [[2026-12-16_radar_Anthropics_Dario_Amodei_denies|Anthropic’s Dario Amodei denies holding any models too risky to release]] · [link](https://digestai.news/story/anthropic-ceo-amodei-warns-ai-technology-is-unpredictable?utm_source=rss) · 📅 Sun, 13 Dec 2026 15:46:31 GMT
 
 ## Liên quan
+- [[Radar — Vấn đề an toàn, pháp lý và đạo đức AI]]
 - [[Radar — Rủi ro mất kiểm soát và quản trị AI tự chủ]]
 - [[Radar — Tấn công Mạng AI và Giải pháp Phòng thủ Mạng tại Mỹ]]
 - [[Radar — Quản trị và an toàn AI]]

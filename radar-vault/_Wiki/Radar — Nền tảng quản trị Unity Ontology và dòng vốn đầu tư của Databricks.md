@@ -5,8 +5,13 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-aliases: ["Databricks", "Unity Ontology", "Unity Catalog", "Genie", "TPG"]
-updated: '2026-12-18'
+aliases:
+- Databricks
+- Unity Ontology
+- Unity Catalog
+- Genie
+- TPG
+updated: '2026-12-20'
 status: draft
 source_count: 3
 ---
@@ -32,4 +37,5 @@ source_count: 3
 - [[2026-12-18_radar_Databricks_Opens_Business_Onto|Databricks Opens Business Ontology to Agents]] · [link](https://digestai.news/story/databricks-opens-business-ontology-to-agents?utm_source=rss) · 📅 Wed, 16 Dec 2026 14:07:03 GMT
 
 ## Liên quan
+- [[Radar — Quản trị và Hạ tầng Dữ liệu AI]]
 - [[Radar — Mô hình Instructed-Retriever-2 trên Databricks Genie]]

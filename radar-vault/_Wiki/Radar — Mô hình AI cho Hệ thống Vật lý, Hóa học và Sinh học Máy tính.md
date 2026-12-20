@@ -13,7 +13,7 @@ aliases:
 - R2E-Flow
 - Mass Spectrometry
 - Enzyme Co-design
-updated: '2026-12-17'
+updated: '2026-12-20'
 status: draft
 source_count: 4
 ---
@@ -40,6 +40,7 @@ source_count: 4
 - [[2026-12-17_radar_R2E_Reaction-Grounded_Catalyti|R2E: Reaction-Grounded Catalytic Specifications for All-Atom Enzyme Co-Design]] · [link](https://arxiv.org/abs/2612.23698) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Ứng dụng AI và đồ thị tri thức trong tự động hóa khoa học và hóa học]]
 - [[Radar — Khoa học vật liệu và Khám phá khoa học]]
 - [[Radar — Tự động hóa quy trình thí nghiệm và thiết bị khoa học bằng AI]]
 - [[Radar — Ứng dụng trí tuệ nhân tạo trong y sinh, hóa học và chẩn đoán công nghiệp]]

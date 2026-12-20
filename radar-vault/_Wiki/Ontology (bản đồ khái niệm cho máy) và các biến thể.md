@@ -135,7 +135,7 @@ tự bịa công thức, join sai            → bảng/cột/join G → kiểm 
 | Hệ thống | Bài toán | Điểm nổi bật |
 |---|---|---|
 | [[AgentOnto (agent phân tích dữ liệu doanh nghiệp dẫn đường bằng ontology)]] | Hỏi–đáp phân tích dữ liệu doanh nghiệp | Ontology = luật kiểm kế hoạch; sửa theo phản hồi có kiểm |
-| [[UniDataAgent (agent câu hỏi ra báo cáo dựa trên ontology, China Unicom)]] | Từ câu hỏi ra báo cáo quản trị | Tách dựng ontology offline / chạy online qua "ontology contract" |
+| [[UniDataAgent (agent câu hỏi ra báo cáo dựa trên ontology, China Unicom)]] | Từ câu hỏi ra báo cáo quản trị | Tách dựng ontology offline / chạy online qua "[[UniDataAgent (agent câu hỏi ra báo cáo dựa trên ontology, China Unicom)|ontology contract]]" |
 | [[ISTO và SEELE (agent vận hành thiết bị công nghiệp dẫn đường bằng ontology)]] | Chẩn đoán thiết bị nhà máy | Ontology không gian–thời gian, giữ đúng thiết bị + khoảng thời gian |
 | [[OntologyBench (benchmark dựng, dùng và sửa ontology cho dữ liệu doanh nghiệp)]] | Đo cả vòng dựng–dùng–sửa | Ontology tốt giúp 8–13 điểm; tự dựng chưa giúp |
 | [[OntoSkills (biên dịch skill của agent thành ontology OWL 2)]] | Skill và tài liệu của agent | SKILL.md → OWL 2; tài liệu → claim graph có trích dẫn |

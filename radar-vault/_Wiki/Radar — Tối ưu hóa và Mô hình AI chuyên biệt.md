@@ -14,7 +14,7 @@ aliases:
 - LingBot-Map
 - Prompt Optimizer
 - OptMem
-updated: '2026-12-19'
+updated: '2026-12-20'
 status: draft
 source_count: 11
 ---
@@ -48,6 +48,7 @@ source_count: 11
 - [[2026-10-07_radar_VictorTaelinOptMem|VictorTaelin/OptMem]] · [link](https://github.com/VictorTaelin/OptMem)
 
 ## Liên quan
+- [[Radar — Nâng cấp Kiến trúc Mô hình và Nhúng Thuật toán vào Trọng số Mô hình Ngôn ngữ]]
 - [[Radar — Tối ưu hóa suy luận và Hiệu năng mô hình]]
 - [[Radar — AI tạo sinh & Công cụ nội dung cục bộ]]
 - [[Radar — Phát triển & Tối ưu hóa mô hình AI]]

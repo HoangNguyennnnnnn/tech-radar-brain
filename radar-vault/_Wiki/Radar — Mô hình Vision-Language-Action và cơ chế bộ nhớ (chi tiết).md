@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: '2026-12-12'
+updated: '2026-12-20'
 ---
 
 # Mô hình Vision-Language-Action và cơ chế bộ nhớ — Chi tiết
@@ -33,5 +33,6 @@ Các mô hình [[Radar — AI trong Robot Tự chủ (Physical AI) và Giao di�
 - [[2026-12-10_radar_RoboMemo_Semantic-Guided_Onlin|RoboMemo: Semantic-Guided Online Memory for Long-Horizon Vision-Language-Action Policies]] · [link](https://arxiv.org/abs/2612.14388) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình Vision-Language-Action và chiến lược thao tác robot]]
 - [[Radar — Khung GeoAct giải mã hành động hình học cho mô hình VLA]]
 - [[Radar — Khung điều khiển camera ViewLA cho mô hình Vision-Language-Action]]

@@ -5,33 +5,40 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-aliases:
-- Anthropic
-- OpenAI
-- Perplexity
-- LiteLLM
-- Tapstitch
-updated: '2026-12-16'
+aliases: ["Anthropic", "OpenAI", "Perplexity", "LiteLLM", "Tapstitch", "Sam Altman", "Meta", "Alibaba"]
+updated: '2026-12-20'
 status: draft
-source_count: 7
+source_count: 18
 ---
 
 # Kinh tế AI và Tăng trưởng doanh nghiệp
 
-> 📄 Thông tin · 7 nguồn · 🗓 🆕 Mới 2026-12-16
+> 📄 Thông tin · 18 nguồn · 🗓 🔄 Cập nhật 2026-12-20
 
 ## Điểm chính
 
-- Doanh thu của OpenAI tăng trưởng chậm lại, thấp hơn 20% so với mục tiêu Q4.
-- Anthropic ghi nhận doanh thu Q3 đạt 17 tỷ USD, tăng trưởng 1.114% so với cùng kỳ.
-- LiteLLM huy động 24,7 triệu USD, đạt 25 triệu USD doanh thu định kỳ hàng năm (ARR).
-- AI giúp tăng năng suất lao động trong các ngành tiếp xúc với AI nhanh hơn 6 lần so với các ngành khác.
+- Anthropic đạt vốn hóa 2,1 nghìn tỷ USD, vượt qua OpenAI trong mắt các nhà đầu tư.
+- Tin đồn Sam Altman có thể bị thay thế tại OpenAI và IPO năm 2027 có nguy cơ bị hủy.
+- CMA (Anh) điều tra Meta về việc hạn chế các AI đối thủ trên WhatsApp.
+- Alibaba đạt doanh thu định kỳ hàng năm (ARR) từ MaaS là 30 tỷ RMB, sớm hơn dự kiến.
+- Nvidia cung cấp thông tin cho Quốc hội Mỹ về các cuộc tiếp xúc với quan chức chính phủ trong thời gian CEO Jensen Huang vắng mặt.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Kinh tế AI và Tăng trưởng doanh nghiệp (chi tiết)|Kinh tế AI và Tăng trưởng doanh nghiệp — chi tiết]]
 
-## Nguồn (7)
+## Nguồn (18)
+- [[2026-12-20_radar_Anthropic_hits_21tn_as_investo|Anthropic hits $2.1tn as investors favour it over OpenAI]] · [link](https://www.aiaffairs.com/markets/anthropic-tops-2-trillion-nasdaq-100-entry/) · 📅 Sat, 19 Dec 2026 01:50:55 +0000
+- [[2026-12-20_radar_Gary_Marcus_says_rumors_Sam_Al|Gary Marcus says rumors Sam Altman may be replaced at OpenAI]] · [link](https://digestai.news/story/gary-marcus-says-rumors-sam-altman-may-be-replaced-at-openai?utm_source=rss) · 📅 Sat, 19 Dec 2026 11:21:00 GMT
+- [[2026-12-20_radar_OpenAI_reportedly_puts_safety_|OpenAI reportedly puts safety teams back under Mark Chen]] · [link](https://www.aiaffairs.com/news/openai-mark-chen-safety-oversight/) · 📅 Sat, 19 Dec 2026 00:05:56 +0000
+- [[2026-12-19_radar_xAI_and_St_Clair_near_private_|xAI and St. Clair near private deal in Grok images case]] · [link](https://www.aiaffairs.com/government/xai-ashley-st-clair-grok-images-lawsuit-pause/) · 📅 Fri, 18 Dec 2026 21:55:55 +0000
+- [[2026-12-20_radar_Wang_Yi_calls_for_AI_safeguard|Wang Yi calls for AI safeguards through Shanghai group]] · [link](https://www.aiaffairs.com/government/wang-yi-ai-safeguards-shanghai-group/) · 📅 Sat, 19 Dec 2026 13:40:59 +0000
+- [[2026-12-20_radar_Taiwan_to_probe_US-blacklisted|Taiwan to probe US-blacklisted AI chip firms]] · [link](https://www.aiaffairs.com/government/taiwan-probe-us-blacklisted-ai-chip-firms/) · 📅 Sat, 19 Dec 2026 11:20:55 +0000
+- [[2026-12-20_radar_Alibabas_AI_model_ARR_clears_R|Alibaba’s AI model ARR clears RMB 30 billion early]] · [link](https://www.aiaffairs.com/markets/alibaba-ai-model-arr-rmb-30-billion-target/) · 📅 Sat, 19 Dec 2026 08:50:57 +0000
+- [[2026-12-20_radar_Nvidia_board_details_US_contac|Nvidia board details US contacts before Huang’s return]] · [link](https://www.aiaffairs.com/news/nvidia-board-bessent-clayton-sims-huang-return/) · 📅 Sat, 19 Dec 2026 08:10:55 +0000
+- [[2026-12-20_radar_UK_CMA_opens_probe_into_Metas_|UK CMA opens probe into Meta's WhatsApp access for rival AI agents]] · [link](https://digestai.news/story/uk-cma-opens-probe-into-meta-s-whatsapp-access-for-rival-ai-agents?utm_source=rss) · 📅 Sat, 19 Dec 2026 08:07:00 GMT
+- [[2026-12-20_radar_Wells_Fargo_makes_AMD_its_top_|Wells Fargo makes AMD its top 2027 AI chip pick at $650]] · [link](https://www.aiaffairs.com/markets/wells-fargo-amd-top-ai-chip-pick-2027/) · 📅 Sat, 19 Dec 2026 07:05:58 +0000
+- [[2026-12-20_radar_Marsh_received_141_US_cyber_in|Marsh received 141 US cyber insurance claims last week amid AI attack surge]] · [link](https://digestai.news/story/marsh-received-141-us-cyber-insurance-claims-last-week-amid-ai-attack?utm_source=rss) · 📅 Sat, 19 Dec 2026 05:50:00 GMT
 - [[2026-12-16_radar_Anthropic_releases_monthly_Eco|Anthropic releases monthly Economic Index data through October 2026]] · [link](https://digestai.news/story/anthropic-releases-monthly-economic-index-data-through-october-2026?utm_source=rss) · 📅 Tue, 15 Dec 2026 00:00:00 GMT
 - [[2026-12-16_radar_Anthropic_finds_AI_boosts_prod|Anthropic finds AI boosts productivity but not wages or jobs yet]] · [link](https://digestai.news/story/anthropic-finds-ai-boosts-productivity-but-not-wages-or-jobs-yet?utm_source=rss) · 📅 Tue, 15 Dec 2026 00:00:00 GMT
 - [[2026-12-16_radar_Amazon_Alphabet_benefit_from_A|Amazon, Alphabet benefit from Anthropic’s growing revenue]] · [link](https://digestai.news/story/amazon-alphabet-benefit-from-anthropics-growing-revenue?utm_source=rss) · 📅 Sun, 13 Dec 2026 07:48:00 GMT
@@ -41,6 +48,6 @@ source_count: 7
 - [[2026-12-16_radar_Tapstitch_raises_42M_Series_A_|Tapstitch raises $42M Series A to scale AI-powered fashion-on-demand platform]] · [link](https://digestai.news/story/tapstitch-raises-42m-series-a-to-scale-ai-powered-fashion-on-demand-pl?utm_source=rss) · 📅 Thu, 10 Dec 2026 02:41:17 GMT
 
 ## Liên quan
-- [[Radar — Giải mã Huyền thoại và Thực tế Vận hành của Ngành AI]]
-- [[Radar — Bản tin Tổng hợp An ninh Mạng, Doanh thu và Nghiên cứu AI]]
-- [[Radar — Bản tin Tổng hợp An ninh Mạng, Doanh thu và Nghiên cứu AI (chi tiết)]]
+- [[Radar — Phân tích đầu tư dài hạn giữa Nvidia và Anthropic (chi tiết)]]
+- [[Radar — Phân tích đầu tư dài hạn giữa Nvidia và Anthropic]]
+- [[Radar — Thị trường, Tài chính và Địa chính trị Ngành AI]]

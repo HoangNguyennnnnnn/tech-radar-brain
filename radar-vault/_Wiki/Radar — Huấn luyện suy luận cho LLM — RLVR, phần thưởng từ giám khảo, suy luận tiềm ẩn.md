@@ -17,7 +17,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-15'
+updated: '2026-12-20'
 ---
 
 # Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn
@@ -56,5 +56,6 @@ updated: '2026-12-15'
 - [[2026-11-21_radar_Blind_Spots_Travel_Knowledge_S|Blind Spots Travel, Knowledge Stays Home: What RL Inherits from an LLM Judge]] · [link](https://arxiv.org/abs/2611.25191) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tiêu chuẩn hóa đánh giá và cải tiến quy trình tinh chỉnh học tăng cường cho LLM]]
 - [[Radar — Tối ưu suy luận, tự điều chỉnh và quản lý độ bất định của LLM]]
 - [[Radar — Hạn chế và sai số tồn tại trong đánh giá và thực thi của LLM]]

@@ -16,7 +16,7 @@ aliases:
 - Search Console
 - AI Overviews
 - AI Mode
-updated: '2026-12-17'
+updated: '2026-12-20'
 status: draft
 source_count: 5
 ---
@@ -43,6 +43,7 @@ source_count: 5
 - [[2026-12-10_radar_OpenAI_lets_ChatGPT_Ads_users_|OpenAI lets ChatGPT Ads users import GA4 data in new beta]] · [link](https://digestai.news/story/openai-lets-chatgpt-ads-users-import-ga4-data-in-new-beta?utm_source=rss) · 📅 Mon, 07 Dec 2026 11:00:27 GMT
 
 ## Liên quan
+- [[Radar — Đánh giá và Thử nghiệm AI]]
 - [[Radar — Chiến Lược Tối Ưu Hóa Hiển Thị Brand và SEO Trong Kỷ Nguyên Tìm Kiếm AI]]
 - [[Radar — Tính năng tự động tạo tiêu đề ngắn trên Google Merchant Center]]
 - [[Radar — Cập nhật Thuật toán Tìm kiếm Google và Tỉ lệ Nhấp chuột của AI Overview (chi tiết)]]

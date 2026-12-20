@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-12-15
+updated: '2026-12-20'
 ---
 
 # Tác động của AI tới Năng suất và Cấu trúc Thu nhập Lao động — Chi tiết
@@ -22,3 +22,6 @@ Trong bài phát biểu trước hơn 250 CEO tại sự kiện [[Radar — Tác
 
 ## Nguồn (1)
 - [[2026-12-13_radar_Vance_to_warn_CEOs_of_revoluti|Vance to warn CEOs of revolution if AI raises output but not wages]] · [link](https://www.aiaffairs.com/government/vance-ceos-share-ai-gains-workers-revolution/) · 📅 Sat, 12 Dec 2026 16:00:55 +0000
+
+## Liên quan
+- [[Radar — Tác động Kinh tế và Việc làm]]

@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Local AI
 - OCR
@@ -12,9 +6,15 @@ aliases:
 - Debugger
 - Automation
 - RAG
-updated: '2026-10-20'
-status: draft
 source_count: 15
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-20'
 ---
 
 # Công cụ tự động hóa & Tiện ích Desktop

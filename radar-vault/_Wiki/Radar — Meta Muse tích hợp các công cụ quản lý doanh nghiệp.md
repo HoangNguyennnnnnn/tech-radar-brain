@@ -13,7 +13,7 @@ aliases:
 - Adobe
 - Zendesk
 - Xero
-updated: '2026-12-12'
+updated: '2026-12-20'
 status: draft
 source_count: 1
 ---
@@ -37,4 +37,5 @@ source_count: 1
 - [[2026-12-12_radar_Meta_adds_Muse_integrations_fo|Meta adds Muse integrations for Adobe, HubSpot, and other business tools]] · [link](https://digestai.news/story/meta-adds-muse-integrations-for-adobe-hubspot-and-other-business-tools?utm_source=rss) · 📅 Thu, 10 Dec 2026 16:00:00 GMT
 
 ## Liên quan
+- [[Radar — Mô hình đa phương thức nguồn mở Muse Glimmer 1.5 của Meta]]
 - [[Radar — Meta- AI Chip, Mô hình và Tranh cãi dữ liệu (chi tiết)]]

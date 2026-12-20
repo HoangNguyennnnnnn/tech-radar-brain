@@ -12,7 +12,7 @@ aliases:
 - AI46
 - Robot Brain
 - Physical AI
-updated: '2026-12-18'
+updated: '2026-12-20'
 status: draft
 source_count: 4
 ---
@@ -39,6 +39,7 @@ source_count: 4
 - [[2026-12-16_radar_Video_Friday_Kangaroo_Hit_the_|Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun]] · [link](https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo) · 📅 Fri, 11 Dec 2026 17:30:02 +0000
 
 ## Liên quan
+- [[Radar — Phát triển Robot và Tự động hóa công nghiệp]]
 - [[Radar — Thương mại hóa và đầu tư robot trong kho vận logistics]]
 - [[Radar — Ứng dụng robot nhân dạng Digit trong quốc phòng và sản xuất]]
 - [[Radar — Robot nhân hình và làn sóng đổ vốn từ thị trường tài chính]]

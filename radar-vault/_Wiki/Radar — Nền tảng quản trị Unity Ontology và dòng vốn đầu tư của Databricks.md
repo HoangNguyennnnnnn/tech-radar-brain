@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Databricks
 - Unity Ontology
 - Unity Catalog
 - Genie
 - TPG
-updated: '2026-12-20'
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-20'
 ---
 
 # Nền tảng quản trị Unity Ontology và dòng vốn đầu tư của Databricks
@@ -25,7 +25,7 @@ source_count: 3
 - Databricks đổi tên Genie Ontology thành Unity Ontology và mã nguồn mở hóa công cụ này.
 - Huy động thành công 4 tỷ USD ở mức định giá 236 tỷ USD trong vòng gọi vốn do TPG dẫn đầu.
 - Tốc độ doanh thu (revenue run rate) quý 3 vượt mốc 8 tỷ USD, tăng trưởng hơn 70% so với cùng kỳ.
-- Unity Ontology cho phép các AI Agent (như ChatGPT, Claude) truy xuất và đóng góp định nghĩa kinh doanh dưới sự phê duyệt của con người.
+- Unity Ontology cho phép các AI Agent (như ChatGPT, Claude) truy xuất và đóng góp định nghĩa [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] dưới sự phê duyệt của con người.
 
 ## Chi tiết
 

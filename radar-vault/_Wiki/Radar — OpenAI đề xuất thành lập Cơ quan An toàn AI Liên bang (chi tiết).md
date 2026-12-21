@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-17
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-17
 ---
 
 # OpenAI đề xuất thành lập Cơ quan An toàn AI Liên bang — Chi tiết
@@ -12,7 +16,7 @@ source_count: 1
 
 ## Tổng hợp đầy đủ
 
-Trong đợt làm việc với Quốc hội Mỹ, lãnh đạo OpenAI tiếp tục vận động cho mô hình quản lý AI tập trung. OpenAI đề xuất chính phủ thành lập cơ quan an toàn AI chuyên trách trong nước để cấp phép và giám sát các mô hình tiên tiến, đồng thời thiết lập một thể chế quốc tế để điều phối tiêu chuẩn an toàn giữa các quốc gia.
+Trong đợt làm việc với Quốc hội Mỹ, lãnh đạo OpenAI tiếp tục vận động cho mô hình quản lý AI tập trung. OpenAI đề xuất chính phủ thành lập cơ quan [[An toàn AI]] chuyên trách trong nước để cấp phép và giám sát các mô hình tiên tiến, đồng thời thiết lập một thể chế quốc tế để điều phối tiêu chuẩn an toàn giữa các quốc gia.
 
 ---
 

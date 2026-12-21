@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-18'
+updated: '2026-12-21'
 ---
 
 # Rô-bốt xã hội và tương tác vật lý
@@ -45,6 +45,7 @@ updated: '2026-12-18'
 - [[2026-12-10_radar_Beyond_Physiological_Feedback_|Beyond Physiological Feedback: A Closed-Loop Heart-Rate-Adaptive Humanoid Robot Pacer for Exercise Regulation]] · [link](https://arxiv.org/abs/2612.14487) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Đánh giá khả năng hợp tác người - robot của mô hình Visuomotor]]
 - [[Radar — Hạn chế Kiến trúc Xử lý Tách rời trên Robot Xã hội]]
 - [[Radar — Tương tác người - robot và giám sát thực thi mã điều khiển]]
 - [[Radar — Tương tác người - máy và mô hình hóa nhận thức nhóm trong thực tế mở rộng]]

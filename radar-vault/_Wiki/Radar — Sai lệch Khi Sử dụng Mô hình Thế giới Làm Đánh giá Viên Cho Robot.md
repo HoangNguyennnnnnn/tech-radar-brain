@@ -12,7 +12,7 @@ aliases:
 - Robot Policy Evaluation
 - False Failures
 - Offline Evaluation
-updated: '2026-12-18'
+updated: '2026-12-21'
 status: draft
 source_count: 1
 ---
@@ -41,5 +41,6 @@ source_count: 1
 - [[2026-12-18_radar_Correlation_Is_Not_Agreement_R|Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators]] · [link](https://arxiv.org/abs/2612.26425) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tối ưu hoá chính sách chuyển hướng robot bằng Test-Time Training]]
 - [[Radar — Khung thế giới và mô hình hành động thế giới trong robot]]
 - [[Radar — Mô hình thế giới trong dự đoán động lực học robot]]

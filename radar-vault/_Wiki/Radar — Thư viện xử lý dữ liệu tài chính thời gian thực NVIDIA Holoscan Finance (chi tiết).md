@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-17
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-17
 ---
 
 # Thư viện xử lý dữ liệu tài chính thời gian thực NVIDIA Holoscan Finance — Chi tiết
@@ -12,7 +16,7 @@ source_count: 1
 
 ## Tổng hợp đầy đủ
 
-NVIDIA Holoscan Finance cung cấp các toán tử Python tái sử dụng được thiết kế riêng cho ngành tài chính. Hệ thống đảm bảo tính toán nhất quán chính xác so với CPU (độ lệch dưới 1e-8) và áp dụng chính sách ưu tiên hàng đợi (DROP_OLDEST) để việc tính toán phân tích không gây áp lực ngược lên tiến trình thu nhận dữ liệu giao dịch trực tiếp.
+NVIDIA [[Radar — Thư viện xử lý dữ liệu tài chính thời gian thực NVIDIA Holoscan Finance|Holoscan Finance]] cung cấp các toán tử Python tái sử dụng được thiết kế riêng cho ngành tài chính. Hệ thống đảm bảo tính toán nhất quán chính xác so với CPU (độ lệch dưới 1e-8) và áp dụng chính sách ưu tiên hàng đợi (DROP_OLDEST) để việc tính toán phân tích không gây áp lực ngược lên tiến trình thu nhận dữ liệu giao dịch trực tiếp.
 
 ---
 

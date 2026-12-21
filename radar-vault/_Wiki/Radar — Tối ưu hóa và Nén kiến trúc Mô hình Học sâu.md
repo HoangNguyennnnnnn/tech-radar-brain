@@ -11,7 +11,7 @@ aliases:
 - VoxNexus-MT
 - Projected Compression
 - Quantization
-updated: '2026-12-17'
+updated: '2026-12-21'
 status: draft
 source_count: 4
 ---
@@ -38,4 +38,5 @@ source_count: 4
 - [[2026-12-09_radar_Projected_Compression_Trainabl|Projected Compression: Trainable Projection for Efficient Transformer Compression]] · [link](https://arxiv.org/abs/2506.22255) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Kỹ thuật Định lượng và Nén Trọng số Mô hình AI]]
 - [[Radar — Kỹ thuật Nén Mô hình và Tối ưu hóa Huấn luyện LLM]]

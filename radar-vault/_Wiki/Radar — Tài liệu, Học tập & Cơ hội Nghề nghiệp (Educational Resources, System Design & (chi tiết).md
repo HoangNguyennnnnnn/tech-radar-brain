@@ -21,7 +21,7 @@ updated: 2026-09-14
 - **Cơ hội thực tập công nghệ**: Danh sách `Summer2027-Internships` cập nhật hàng ngày các vị trí thực tập công nghệ tại Mỹ và toàn cầu. Danh sách phân loại rõ các vai trò (530 vị trí SWE, 604 vị trí Data Science/AI, 115 vị trí Quant) kèm theo các nhãn cảnh báo về yêu cầu quốc tịch Mỹ hoặc không hỗ trợ bảo lãnh visa (sponsorship).
 - **Thiết kế hệ thống và Bản đồ tri thức**:
   - `liquidslr/system-design-notes`: Ghi chép tóm tắt theo từng chương của bộ sách "[[Radar — Tài liệu, Học tập & Cơ hội Nghề nghiệp (Educational Resources, System Design &|System Design Interview]]" (Tập 1 và 2) của tác giả Alex Xu, bao gồm các chủ đề thiết kế Rate Limiter, Consistent Hashing, Unique ID Generator, Web Crawler, YouTube, Google Drive, v.v.
-  - `microsoft/Ontology-Playground`: Ứng dụng web tĩnh không cần backend giúp người dùng tìm hiểu về bản thể học (ontologies) và Microsoft Fabric IQ thông qua sơ đồ tương tác Cytoscape.js và thư viện bản thể học mẫu thuộc 6 lĩnh vực.
+  - `microsoft/Ontology-Playground`: Ứng dụng web tĩnh không cần backend giúp người dùng tìm hiểu về [[Ontology (bản đồ khái niệm cho máy) và các biến thể|bản thể học]] (ontologies) và Microsoft Fabric IQ thông qua sơ đồ tương tác Cytoscape.js và thư viện bản thể học mẫu thuộc 6 lĩnh vực.
   - `bobeff/open-source-games`: Danh sách tổng hợp các trò chơi mã nguồn mở và các dự án dịch ngược (reverse engineering) mã nguồn của các tựa game thương mại kinh điển như Zelda 3, The Legend of Zelda: Twilight Princess.
 
 ---

@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Google Merchant Center
 - AI Short Titles
 - YouTube
 - Discover
 - CTR
-updated: '2026-12-17'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-17'
 ---
 
 # Tính năng tự động tạo tiêu đề ngắn trên Google Merchant Center
@@ -23,7 +23,7 @@ source_count: 1
 ## Điểm chính
 
 - Google Merchant Center bổ sung tính năng tự tạo tiêu đề sản phẩm ngắn bằng AI cho các định dạng hiển thị hình ảnh (YouTube, Discover).
-- Tăng tỷ lệ nhấp chuột (CTR) trung bình 5,5%.
+- Tăng tỷ lệ nhấp chuột ([[Radar — Cập nhật Thuật toán Tìm kiếm Google và Tỉ lệ Nhấp chuột của AI Overview|CTR]]) trung bình 5,5%.
 - Không ảnh hưởng đến tiêu đề chuẩn trên giao diện Tìm kiếm hoặc Quảng cáo danh mục sản phẩm (PLA).
 
 ## Chi tiết

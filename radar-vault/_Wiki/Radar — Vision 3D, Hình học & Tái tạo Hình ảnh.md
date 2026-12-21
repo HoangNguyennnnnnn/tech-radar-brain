@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - 3D Gaussian Splatting
 - CalibGS
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-04'
+updated: '2026-12-21'
 ---
 
 # Vision 3D, Hình học & Tái tạo Hình ảnh
@@ -41,6 +41,7 @@ updated: '2026-12-04'
 - [[2026-12-04_radar_C2F-GCR_A_Coarse-to-Fine_Two-S|C2F-GCR: A "Coarse-to-Fine" Two-Stage Generative Method for Craniofacial Reconstruction]] · [link](https://arxiv.org/abs/2612.03283) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Thị giác Máy tính, Mô hình Người 3D và Tái tạo Cảnh 3D]]
 - [[Radar — Công nghệ Tái tạo 3D-4D, Đồ họa Máy tính và Thị giác Máy tính]]
 - [[Radar — Công nghệ Tạo và Tái dựng Hình ảnh 3D]]
 - [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera]]

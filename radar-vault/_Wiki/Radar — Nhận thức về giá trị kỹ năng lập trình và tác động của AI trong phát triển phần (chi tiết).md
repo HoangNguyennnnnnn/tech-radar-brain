@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-updated: '2026-12-10'
+updated: '2026-12-21'
 status: draft
 source_count: 4
 ---
@@ -34,4 +34,5 @@ Trên các cộng đồng công nghệ như Hacker News, một xu hướng thả
 - [[2026-12-08_radar_So_all_software_is_free_as_in_|So all software is free as in money now?]] · [link](https://matduggan.com/so-all-software-is-free-as-in-money-now/) · 📅 Mon, 07 Dec 2026 08:43:46 +0000
 
 ## Liên quan
+- [[Radar — Thảo luận cộng đồng về tương lai nghề nghiệp trong kỷ nguyên AI]]
 - [[Radar — Phương pháp Viết Kỹ thuật trong Thời đại AI]]

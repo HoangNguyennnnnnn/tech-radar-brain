@@ -12,7 +12,7 @@ aliases:
 - Manassas
 - US Manufacturing
 - 5G Modem
-updated: '2026-12-17'
+updated: '2026-12-21'
 status: draft
 source_count: 1
 ---
@@ -35,4 +35,5 @@ source_count: 1
 - [[2026-12-17_radar_Apple_Micron_agree_85_billion_|Apple, Micron agree $8.5 billion in US-made modem memory purchases]] · [link](https://www.aiaffairs.com/corporate/apple-micron-8-5-billion-us-made-modem-memory/) · 📅 Wed, 16 Dec 2026 17:10:57 +0000
 
 ## Liên quan
+- [[Radar — Chip AI Inference Crescent Island của Intel]]
 - [[Radar — Kế hoạch Mở Nhà máy Đóng gói Chip SK Hynix tại Nhật Bản (chi tiết)]]

@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - Lawsuit
 - OpenAI
@@ -14,9 +8,15 @@ aliases:
 - SpaceX
 - Peter Neronha
 - High-Risk AI
-updated: '2026-12-17'
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-17'
 ---
 
 # Vụ kiện từ 4 bang Mỹ chống lại các tập đoàn AI về rủi ro nguy hiểm cực độ
@@ -30,8 +30,8 @@ source_count: 2
 ## Điểm chính
 
 - Bốn Tổng chưởng lý bang Mỹ (Rhode Island, New Mexico, Kentucky, New Hampshire) nộp đơn kiện OpenAI, Anthropic, Google, Meta, SpaceX và 4 công ty AI Trung Quốc.
-- Đề nghị tòa án ra lệnh dừng ngay việc huấn luyện và phát hành các mô hình AI rủi ro cao cho đến khi có sự kiểm định an toàn từ bên thứ ba.
-- Yêu cầu các công ty dành ít nhất 10% năng lực tính toán cho nghiên cứu an toàn AI.
+- Đề nghị tòa án ra lệnh dừng ngay việc huấn luyện và phát hành các mô hình AI [[Radar — Quản trị và an toàn AI|rủi ro]] cao cho đến khi có sự kiểm định an toàn từ bên thứ ba.
+- Yêu cầu các công ty dành ít nhất 10% năng lực tính toán cho [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn|nghiên cứu an toàn]] AI.
 
 ## Chi tiết
 

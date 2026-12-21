@@ -11,7 +11,7 @@ aliases:
 - Late Activation
 - Diversity Trade-off
 - Preference Alignment
-updated: '2026-12-15'
+updated: '2026-12-21'
 status: draft
 source_count: 1
 ---
@@ -35,6 +35,7 @@ source_count: 1
 - [[2026-12-09_radar_Late_Activation_A_Better_Rewar|Late Activation: A Better Reward-Diversity Trade-off for RL-Tuned Flow Models]] · [link](https://arxiv.org/abs/2612.02142) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình Sinh Khuếch tán và Tối ưu hoá Sampling]]
 - [[Radar — Đánh giá tính đa dạng và độ chính xác của kỹ thuật Multi-Candidate Verbalization]]
 - [[Radar — Sinh ảnh — RL post-training, chuyển phong cách, xoá khái niệm]]
 - [[Radar — Cơ chế Bộ nhớ và Chuyển giao Đa ngôn ngữ trong Mô hình Ngôn ngữ]]

@@ -1,17 +1,18 @@
 ---
-type: entity
-tags:
-- type/entity
-sources:
-- 2026-12-07_arxiv_260701204_TiRex-2_Generalizing_TiRex_to_
-updated: '2026-12-07'
-status: draft
-source_count: 1
 aliases:
 - TiRex-2
 - TiRex 2
 - Generalizing TiRex to Multivariate Data and Streaming
-summary: "Mô hình nền dự báo chuỗi thời gian đa biến dựa trên xLSTM, zero-shot, nhận covariate quá khứ và biết trước, streaming chi phí cố định (NeurIPS 2026 oral)"
+source_count: 1
+sources:
+- 2026-12-07_arxiv_260701204_TiRex-2_Generalizing_TiRex_to_
+status: draft
+summary: Mô hình nền dự báo chuỗi thời gian đa biến dựa trên xLSTM, zero-shot, nhận
+  covariate quá khứ và biết trước, streaming chi phí cố định (NeurIPS 2026 oral)
+tags:
+- type/entity
+type: entity
+updated: '2026-12-07'
 ---
 
 # TiRex-2 (mô hình nền chuỗi thời gian xLSTM)
@@ -20,7 +21,7 @@ summary: "Mô hình nền dự báo chuỗi thời gian đa biến dựa trên x
 
 ## Vấn đề
 - Dự báo thực tế là tuần tự: dữ liệu đến liên tục, các biến biến đổi cùng nhau, một phần covariate biết trước (lịch, dự báo thời tiết).
-- Mô hình nền dạng Transformer nắm được quan hệ giữa các biến nhưng chi phí nạp mỗi quan sát mới tăng ít nhất tuyến tính theo độ dài ngữ cảnh, kể cả có KV cache.
+- [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|Mô hình nền]] dạng Transformer nắm được quan hệ giữa các biến nhưng chi phí nạp mỗi quan sát mới tăng ít nhất tuyến tính theo độ dài ngữ cảnh, kể cả có KV cache.
 
 ## Phương pháp
 - Thiết kế hồi quy lấy bộ nhớ làm trung tâm (xLSTM).

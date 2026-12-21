@@ -11,7 +11,7 @@ aliases:
 - Autonomous Racing
 - NavDATA
 - LiDAR
-updated: '2026-12-19'
+updated: '2026-12-21'
 status: draft
 source_count: 4
 ---
@@ -38,6 +38,8 @@ source_count: 4
 - [[2026-12-17_radar_NavDATA_Dynamic-Aware_Trajecto|NavDATA: Dynamic-Aware Trajectory Augmentation from Action-Free RGB Videos for Navigation Learning]] · [link](https://arxiv.org/abs/2612.24029) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình AI Tự lái và Lập bản đồ Xe tự hành]]
+- [[Radar — Giả lập môi trường và đánh giá an toàn xe tự hành]]
 - [[Radar — Autonomous Driving & Navigation]]
 - [[Radar — Định vị xe tự hành và mô phỏng lái xe]]
 - [[Radar — Định vị xe tự hành và mô phỏng lái xe (chi tiết)]]

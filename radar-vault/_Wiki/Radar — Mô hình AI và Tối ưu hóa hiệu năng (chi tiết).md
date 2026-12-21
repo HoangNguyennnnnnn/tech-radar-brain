@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-20
-status: draft
 source_count: 23
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-20
 ---
 
 # Mô hình AI và Tối ưu hóa hiệu năng — Chi tiết
@@ -16,9 +20,9 @@ Dưới đây là bản tổng hợp tin công nghệ đã được cập nhật
 
 # TỔNG HỢP TIN CÔNG NGHỆ
 
-*   **Xu hướng tối ưu hóa mô hình:** Cuộc đua đang tập trung vào việc giảm chi phí tính toán và tăng tốc độ suy luận (inference). Thị trường AI chứng kiến sự cạnh tranh gay gắt về hiệu suất và chi phí, với các mô hình lớn như Qwen4-Max và dòng Gemini của Google đang tích hợp sâu vào các nền tảng doanh nghiệp.
+*   **[[Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI|Xu hướng tối ưu hóa]] mô hình:** Cuộc đua đang tập trung vào việc giảm chi phí tính toán và tăng tốc độ suy luận (inference). Thị trường AI chứng kiến sự cạnh tranh gay gắt về hiệu suất và chi phí, với các mô hình lớn như Qwen4-Max và dòng Gemini của Google đang tích hợp sâu vào các nền tảng doanh nghiệp.
 *   **Chiến lược của các ông lớn:**
-    *   Google: Đẩy mạnh dòng Helium để tối ưu hiệu quả chi phí cho các tác vụ lặp lại. Về hạ tầng, Google đã từ bỏ cách tiếp cận "một chip cho mọi tác vụ" để chuyển sang các dòng TPU chuyên biệt (TPU 8t cho huấn luyện, 8i cho suy luận).
+    *   Google: Đẩy mạnh dòng Helium để tối ưu hiệu quả chi phí cho các tác vụ lặp lại. Về hạ tầng, Google đã từ bỏ cách tiếp cận "một chip cho mọi tác vụ" để chuyển sang các dòng [[Radar — Huấn luyện mô hình Olmo thế hệ mới trên hạ tầng Google Cloud TPU|TPU]] chuyên biệt (TPU 8t cho huấn luyện, 8i cho suy luận).
     *   OpenAI: Tập trung vào khả năng đa phương thức với Astra.
 *   **Nghiên cứu và kỹ thuật tối ưu:** Các nghiên cứu mới như MICA (cho video generation) và StreamDelta (cho streaming video LLM) cho thấy xu hướng xử lý thông minh hơn bằng cách chỉ tính toán những phần thay đổi thay vì toàn bộ dữ liệu, giúp tiết kiệm tài nguyên phần cứng đáng kể.
 *   **Tiến bộ của mô hình Open-weight:** Các mô hình này đang có những bước tiến lớn về tốc độ, điển hình như Mistral 5 Nano chạy trên RTX 3090 đạt hơn 100 token/s, cho thấy sự tối ưu hóa mạnh mẽ trong việc triển khai mô hình quy mô lớn trên phần cứng phổ thông.

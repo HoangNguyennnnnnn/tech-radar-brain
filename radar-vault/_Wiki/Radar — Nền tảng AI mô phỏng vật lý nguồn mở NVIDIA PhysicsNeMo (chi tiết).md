@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-20
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-20
 ---
 
 # Nền tảng AI mô phỏng vật lý nguồn mở NVIDIA PhysicsNeMo — Chi tiết
@@ -12,7 +16,7 @@ source_count: 1
 
 ## Tổng hợp đầy đủ
 
-NVIDIA phát hành PhysicsNeMo, một framework mã nguồn mở xây dựng trên nền PyTorch phục vụ cộng đồng nghiên cứu AI trong khoa học (AI for Science) và kỹ thuật (SciML). Nền tảng này giúp chuẩn hóa quy trình xây dựng, huấn luyện và quy mô hóa các mô hình AI mô phỏng vật lý.
+[[NVIDIA]] phát hành [[Radar — Nền tảng AI mô phỏng vật lý nguồn mở NVIDIA PhysicsNeMo|PhysicsNeMo]], một framework mã nguồn mở xây dựng trên nền PyTorch phục vụ cộng đồng nghiên cứu AI trong khoa học (AI for Science) và kỹ thuật (SciML). Nền tảng này giúp chuẩn hóa quy trình xây dựng, huấn luyện và quy mô hóa các mô hình AI mô phỏng vật lý.
 
 PhysicsNeMo tích hợp sẵn các tài nguyên huấn luyện end-to-end cùng các module mã nguồn mở cho nhiều bài toán thực tế bao gồm:
 - Khí động học: Mô hình hóa bề mặt và thể tích khí động học tổng hợp.

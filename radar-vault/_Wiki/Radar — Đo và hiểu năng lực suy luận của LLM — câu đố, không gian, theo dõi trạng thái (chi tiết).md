@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-18
-status: draft
 source_count: 19
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-18
 ---
 
 # Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái — Chi tiết
@@ -35,7 +39,7 @@ source_count: 19
 - Thử 180 phép tính với 3 mô hình (4.860 câu trả lời): 32,4–43,9% câu trả lời ghi thừa chữ số so với độ chính xác của số liệu đầu vào dù 1.619/1.620 đáp số đúng; nhắc quy tắc chữ số có nghĩa giảm lỗi ít nhất 32,2 điểm % [[2026-12-03_radar_Too_Many_Digits_A_Test_of_Fals|nguồn]]
 
 **🔄 Bổ sung 2026-12-18:**
-Hiểu rõ cách LLM xử lý thông tin và suy luận giúp tối ưu hóa hiệu năng và chi phí tính toán. Kỹ thuật MPO giải quyết hiện tượng mô hình suy luận toán bị ám thị bởi các nháp bài giải sai trước đó, giúp giảm khoảng cách chênh lệch độ chính xác khi gặp bản nháp sai xuống còn 8,33 điểm trên MATH. Benchmark CE-Agree thử nghiệm cấu trúc câu lồng đôi (double center embedding) chứng minh các LLM từ 124M đến 72B đều giảm độ chính xác ở động từ giữa V2 khi danh từ NP1 bất đồng số với từ quản lý. Trong dự báo hành vi con người, việc phân rã Likelihood cho thấy bài huấn luyện hành vi chủ yếu dạy mô hình về định dạng câu trả lời và thiên kiến lặp lại lựa chọn được thưởng. Cuối cùng, SkipStop giải quyết lãng phí tính toán ở các mô hình suy luận lai (hybrid reasoning): bằng cách dùng một bản sao frozen làm giáo viên tự giám sát độ hội tụ của câu trả lời, SkipStop giúp mô hình giảm 40% số token suy nghĩ trên các bài toán dễ mà vẫn giữ nguyên độ chính xác.
+Hiểu rõ cách LLM xử lý thông tin và suy luận giúp tối ưu hóa hiệu năng và chi phí tính toán. Kỹ thuật [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|MPO]] giải quyết hiện tượng mô hình suy luận toán bị ám thị bởi các nháp bài giải sai trước đó, giúp giảm khoảng cách chênh lệch độ chính xác khi gặp bản nháp sai xuống còn 8,33 điểm trên MATH. Benchmark CE-Agree thử nghiệm cấu trúc câu lồng đôi (double center embedding) chứng minh các LLM từ 124M đến 72B đều giảm độ chính xác ở động từ giữa V2 khi danh từ NP1 bất đồng số với từ quản lý. Trong dự báo hành vi con người, việc phân rã Likelihood cho thấy bài huấn luyện hành vi chủ yếu dạy mô hình về định dạng câu trả lời và thiên kiến lặp lại lựa chọn được thưởng. Cuối cùng, SkipStop giải quyết lãng phí tính toán ở các mô hình suy luận lai (hybrid reasoning): bằng cách dùng một bản sao frozen làm giáo viên tự giám sát độ hội tụ của câu trả lời, SkipStop giúp mô hình giảm 40% số token suy nghĩ trên các bài toán dễ mà vẫn giữ nguyên độ chính xác.
 
 ---
 

@@ -3,7 +3,7 @@ type: note
 tags:
 - type/radar
 - domain/tech
-- radar-kind/nghiên-cứu
+- radar-kind/xu-hướng
 - radar-summary
 aliases:
 - DAWN
@@ -16,27 +16,36 @@ aliases:
 - SceneFields
 - JEPA
 - Qwen
-updated: '2026-12-20'
+updated: '2026-12-21'
 status: draft
-source_count: 27
+source_count: 34
 ---
 
 # Mô hình Vision-Language-Action và chiến lược thao tác robot
 
-> 🔬 Nghiên cứu · 27 nguồn · 🗓 🔄 Cập nhật 2026-12-20
+> 📈 Xu hướng · 34 nguồn · 🗓 🔄 Cập nhật 2026-12-21
 
 ## Điểm chính
 
-- Các mô hình VLA (Vision-Language-Action) đang được tối ưu hóa để giảm chi phí tính toán và tăng tốc độ suy luận (ví dụ: VLA-DPS).
-- Nghiên cứu mới về "lập luận từng bước" (step-level reasoning) và "tự sửa lỗi" giúp cải thiện khả năng giải quyết các bài toán phức tạp.
-- Các khung làm việc như AOE (Act, Observe, Evolve) giúp robot học từ dữ liệu thực tế và mô phỏng một cách hiệu quả hơn.
-- Phát triển các phương pháp đánh giá chất lượng hình ảnh tài liệu (DIQA) và đám mây điểm (PCQA) dựa trên trạng thái nội tại của VLM.
+- Khai thác không gian biểu diễn thị giác mạnh (DINO-v3, PE-Spatial) làm không gian chính cho VLA giúp đạt 96.95% thành công trên LIBERO mà không cần tiền huấn luyện hành động robot quy mô lớn.
+- Khắc phục lỗi "học tắt memorization" vị trí của VLA bằng cách kết hợp từ chỉ hướng tương đối (từ SAM 2/độ sâu) và dữ liệu di chuyển không gắp (18 phút dữ liệu script).
+- Phương pháp Reshaping Action Flow giúp điều chỉnh hành vi VLA cục bộ khi gặp chướng ngại vật mới mà không làm mất kỹ năng cũ.
+- POGD và Active Perception cấp khả năng chủ động điều chỉnh góc nhìn camera cổ tay/đầu robot để tìm kiếm đối tượng bị che khuất, tăng tỷ lệ thành công tác vụ từ 22.4% lên 56.5%.
+- Ego-MINT hợp nhất 11,128 giờ dữ liệu video góc nhìn thứ nhất của người và robot thành từ vựng hành vi chung (coarse-to-fine behavior vocabulary).
+- EASE đánh giá mức độ nhạy cảm thi hành (execution sensitivity) để lượng hóa hỗn hợp (mixed-precision quantization) hiệu quả cho mô hình VLA.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Mô hình Vision-Language-Action và chiến lược thao tác robot (chi tiết)|Mô hình Vision-Language-Action và chiến lược thao tác robot — chi tiết]]
 
-## Nguồn (27)
+## Nguồn (34)
+- [[2026-12-17_radar_From_Visual_Priors_to_Actions_|From Visual Priors to Actions: Vision-First Language-Conditioned Manipulation]] · [link](https://arxiv.org/abs/2612.24082) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+- [[2026-12-17_radar_A_Few_Minutes_of_Robot_Motion_|A Few Minutes of Robot Motion Make Location Words Usable for a VLA]] · [link](https://arxiv.org/abs/2612.23524) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+- [[2026-12-16_radar_Reshaping_Action_Flow_Behavior|Reshaping Action Flow: Behavior Correction for Flow-Matching Vision-Language-Action Policies]] · [link](https://arxiv.org/abs/2612.19798) · 📅 Tue, 15 Dec 2026 00:00:00 -0500
+- [[2026-12-16_radar_Learning_Where_to_Look_Privile|Learning Where to Look: Privileged Observation-Goal Distillation for Active VLA Manipulation]] · [link](https://arxiv.org/abs/2612.19612) · 📅 Tue, 15 Dec 2026 00:00:00 -0500
+- [[2026-12-16_radar_Ego-MINT_Learning_Generalist_M|Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data]] · [link](https://arxiv.org/abs/2612.19892) · 📅 Tue, 15 Dec 2026 00:00:00 -0500
+- [[2026-12-16_radar_EASE_Guiding_Vision-Language-A|EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity]] · [link](https://arxiv.org/abs/2612.19715) · 📅 Tue, 15 Dec 2026 00:00:00 -0500
+- [[2026-12-16_radar_Understanding_Active_Perceptio|Understanding Active Perception in MLLM-Based Robot Policies]] · [link](https://arxiv.org/abs/2612.20083) · 📅 Tue, 15 Dec 2026 00:00:00 -0500
 - [[2026-12-19_radar_COOK-E_Beyond_Solo_Tasks_Towar|COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks]] · [link](https://arxiv.org/abs/2612.27404) · 📅 Fri, 18 Dec 2026 00:00:00 -0500
 - [[2026-12-19_radar_Forging_Obstacles_into_Reasoni|Forging Obstacles into Reasoning via Guided Exploration]] · [link](https://arxiv.org/abs/2612.27975) · 📅 Fri, 18 Dec 2026 00:00:00 -0500
 - [[2026-12-19_radar_CoWM_Budget-Adaptive_Latent_Pl|CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model]] · [link](https://arxiv.org/abs/2612.28519) · 📅 Fri, 18 Dec 2026 00:00:00 -0500
@@ -66,6 +75,6 @@ source_count: 27
 - [[2026-12-17_radar_Strike_and_Release_Proximity-G|Strike and Release: Proximity-Guided Transient-Contact Control for Robotic Percussion]] · [link](https://arxiv.org/abs/2612.24042) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
-- [[Radar — Mô hình Vision-Language-Action và cơ chế bộ nhớ (chi tiết)]]
-- [[Radar — Tiền huấn luyện Mô hình Vision-Language-Action Từ Video Internet (chi tiết)]]
-- [[Radar — Robot thao tác và lập kế hoạch vật lý dựa trên mô hình VLA (chi tiết)]]
+- [[Radar — Tối ưu hóa và Độ tin cậy cho Robot dựa trên Vision-Language-Action (VLA) (chi tiết)]]
+- [[Radar — Bộ thích ứng RayWrist khôi phục góc nhìn cổ tay cho mô hình VLA]]
+- [[Radar — Trí tuệ Nhân tạo Tương tác, Robot và Hệ thống Multi-Agent]]

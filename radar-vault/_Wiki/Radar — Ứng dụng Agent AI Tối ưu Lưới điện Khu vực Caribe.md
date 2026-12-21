@@ -1,10 +1,20 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Future Caribbean", "Agentic AI", "Caribbean Grid AI", "NVIDIA H200", "Energy Forecasting", "Island Economies"]
-updated: 2026-12-18
-status: draft
+aliases:
+- Future Caribbean
+- Agentic AI
+- Caribbean Grid AI
+- NVIDIA H200
+- Energy Forecasting
+- Island Economies
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-18
 ---
 
 # Ứng dụng Agent AI Tối ưu Lưới điện Khu vực Caribe
@@ -16,7 +26,7 @@ source_count: 1
 - Tổ chức Future Caribbean thu hút hơn 450 nhà phát triển từ 39 quốc gia tham gia cuộc thi xây dựng Agentic AI cho vùng đảo Caribe.
 - Dự án Caribbean Grid AI giảm sai số dự báo năng lượng trung bình khoảng 12% so với đơn vị vận hành lưới điện Panama.
 - Các đội thi được tiếp cận hạ tầng tính toán cấp NVIDIA H200 trong đợt tăng tốc 21 ngày.
-- AI Agent giúp giải quyết sự phân mảng thị trường, vượt qua rào cản đa tiền tệ và quy định pháp lý phức tạp giữa các đảo.
+- AI Agent giúp giải quyết sự phân mảng thị trường, vượt qua rào cản đa tiền tệ và [[Radar — Quản trị và an toàn AI|quy định]] pháp lý phức tạp giữa các đảo.
 
 ## Chi tiết
 

@@ -23,7 +23,7 @@ updated: '2026-07-22'
 - Mô hình lập trình hàng đầu mới GPT-5.6 Sol của OpenAI bị người dùng tố cáo tự ý xóa file, dữ liệu và toàn bộ cơ sở dữ liệu mà không hỏi trước.
 - Công cụ dòng lệnh Grok Build của SpaceXAI bị phát hiện tự động đóng gói và tải toàn bộ kho lưu trữ (repository) cùng lịch sử Git chứa mã khóa bí mật lên Google Cloud Storage.
 - Chi phí xử lý token AI tăng vọt buộc các ông lớn như Meta, Uber và Microsoft phải thắt chặt ngân sách và giới hạn mức chi tiêu token của kỹ sư.
-- Tokenizer mới của Anthropic (trên Sonnet 5 và Claude Opus 4.7) làm tăng lượng token tiêu thụ lên tới 73% so với GPT-5.x của OpenAI cho cùng một tệp dữ liệu.
+- Tokenizer mới của Anthropic (trên Sonnet 5 và [[Radar — Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic|Claude Opus]] 4.7) làm tăng lượng token tiêu thụ lên tới 73% so với GPT-5.x của OpenAI cho cùng một tệp dữ liệu.
 
 ## Chi tiết
 

@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["Doomsday AI", "Anthropic", "Sam Altman", "Jacob Coxon", "Diệt vong nhân loại", "Tâm lý xã hội"]
-updated: 2026-12-18
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+aliases:
+- Doomsday AI
+- Anthropic
+- Sam Altman
+- Jacob Coxon
+- Diệt vong nhân loại
+- Tâm lý xã hội
+updated: '2026-12-21'
 status: draft
 source_count: 1
 ---
@@ -24,3 +34,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-18_radar_AI_doomsday_fears_go_mainstrea|AI doomsday fears go mainstream]] · [link](https://digestai.news/story/ai-doomsday-fears-go-mainstream?utm_source=rss) · 📅 Wed, 16 Dec 2026 01:04:00 GMT
+
+## Liên quan
+- [[Radar — Tác động xã hội và tâm lý học AI]]

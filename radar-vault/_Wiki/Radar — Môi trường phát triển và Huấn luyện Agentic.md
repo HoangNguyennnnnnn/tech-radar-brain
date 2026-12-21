@@ -27,7 +27,7 @@ updated: '2026-10-03'
 - Microsoft phát hành [[Radar — Khung phát triển & SDK cho AI Agent|Agent Lightning]] v1.0, framework RL siêu nhẹ (~3.500 dòng code) giúp cải thiện điểm SWE-bench Verified từ 41.8% lên 56.4%.
 - WebCodex cho phép các agent đám mây như ChatGPT và Claude truy cập trực tiếp vào môi trường phát triển local của người dùng thông qua Secure Tunnel.
 - Coder cung cấp nền tảng tự lưu trữ (self-hosted) để quản lý môi trường phát triển đám mây và [[AI Agent]] bảo mật qua Terraform và Wireguard.
-- Freebuff mang đến 5 sản phẩm AI lập trình miễn phí (Desktop, CLI, Web, Cloud, Chat) hỗ trợ các mô hình như GLM 5.3 và DeepSeek V4.1.
+- Freebuff mang đến 5 sản phẩm AI lập trình miễn phí (Desktop, CLI, Web, Cloud, Chat) hỗ trợ các mô hình như GLM 5.3 và [[Radar — Tối ưu hóa mô hình và so sánh hiệu năng lập trình AI|DeepSeek V4.1]].
 
 ## Chi tiết
 

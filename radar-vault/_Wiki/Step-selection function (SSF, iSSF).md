@@ -1,19 +1,20 @@
 ---
-type: concept
-tags:
-- type/concept
-sources:
-- 2026-12-14_arxiv_260915780_MoveBench_A_Benchmark_for_Glob
-updated: '2026-12-14'
-status: draft
-source_count: 1
 aliases:
 - SSF
 - iSSF
 - integrated step-selection function
 - deepSSF
 - step-selection function
-summary: "Họ mô hình thống kê kinh điển trong sinh thái di chuyển: động vật chọn bước đi tiếp theo theo môi trường; bản tích hợp iSSF và biến thể deep (deepSSF)"
+source_count: 1
+sources:
+- 2026-12-14_arxiv_260915780_MoveBench_A_Benchmark_for_Glob
+status: draft
+summary: 'Họ mô hình thống kê kinh điển trong sinh thái di chuyển: động vật chọn bước
+  đi tiếp theo theo môi trường; bản tích hợp iSSF và biến thể deep (deepSSF)'
+tags:
+- type/concept
+type: concept
+updated: '2026-12-14'
 ---
 
 # Step-selection function (SSF, iSSF)
@@ -55,7 +56,7 @@ Kết quả trên [[MoveBench (benchmark dự báo di chuyển động vật hoa
 ## So với baseline
 
 - **Correlated random walk (CRW)**: đi ngẫu nhiên nhưng giữ quán tính hướng, không dùng môi trường — baseline khó bị đánh bại hơn người ta tưởng, nhất là với cá thể chưa từng thấy.
-- **Transformer (MoveFormer)**: học chung nhiều loài/nghiên cứu, trung bình tốt nhất trên MoveBench nhưng khó giải thích hơn SSF.
+- **Transformer (MoveFormer)**: học chung nhiều loài/nghiên cứu, trung bình tốt nhất trên [[MoveBench (benchmark dự báo di chuyển động vật hoang dã)|MoveBench]] nhưng khó giải thích hơn SSF.
 
 ## Liên quan
-- [[MoveBench (benchmark dự báo di chuyển động vật hoang dã)]] · Energy score (thước đo dự báo xác suất)
+- [[MoveBench (benchmark dự báo di chuyển động vật hoang dã)]] · [[Energy score (thước đo dự báo xác suất)]]

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-18
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-18
 ---
 
 # Thư viện FormalTraffic kiểm chứng lý thuyết dòng giao thông — Chi tiết
@@ -12,9 +16,9 @@ source_count: 1
 
 ## Tổng hợp đầy đủ
 
-Công trình nghiên cứu (arXiv:2612.25641v1) giới thiệu FormalTraffic — thư viện mã nguồn mở đầu tiên được xây dựng trên môi trường Lean 4 nhằm chuẩn hóa toàn bộ nền tảng lý thuyết dòng giao thông (Traffic Flow Theory).
+Công trình nghiên cứu (arXiv:2612.25641v1) giới thiệu [[Radar — Thư viện FormalTraffic kiểm chứng lý thuyết dòng giao thông|FormalTraffic]] — thư viện mã nguồn mở đầu tiên được xây dựng trên môi trường Lean 4 nhằm chuẩn hóa toàn bộ nền tảng lý thuyết dòng giao thông (Traffic Flow Theory).
 
-Dự án thực hiện chuyển đổi các định nghĩa, điều kiện biên và định lý trong tài liệu khoa học giao thông truyền thống thành các cấu trúc toán học hình thức mà máy tính có thể tự động kiểm tra tính đúng đắn. Việc máy tính hóa lý thuyết giao thông tạo tiền đề cho các AI Agent sử dụng công cụ kiểm chứng toán học để tự động rà soát, phát hiện tri thức mới và mở rộng các mô hình lý thuyết giao thông hiện đại một cách chính xác.
+Dự án thực hiện chuyển đổi các định nghĩa, điều kiện biên và định lý trong tài liệu khoa học giao thông truyền thống thành các cấu trúc toán học hình thức mà máy tính có thể tự động kiểm tra tính đúng đắn. Việc máy tính hóa lý thuyết giao thông tạo tiền đề cho các [[AI Agent]] sử dụng công cụ kiểm chứng toán học để tự động rà soát, phát hiện tri thức mới và mở rộng các mô hình lý thuyết [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]] hiện đại một cách chính xác.
 
 ---
 

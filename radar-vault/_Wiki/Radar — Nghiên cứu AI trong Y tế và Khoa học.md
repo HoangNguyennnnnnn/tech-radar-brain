@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - FetalRep
 - MRI
 - Alzheimer
 - AIDE
 - Genetic Signals
-updated: '2026-12-20'
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-20'
 ---
 
 # Nghiên cứu AI trong Y tế và Khoa học
@@ -22,7 +22,7 @@ source_count: 5
 
 ## Điểm chính
 
-- FetalRep: Framework tự động tạo báo cáo từ MRI não thai nhi, đạt độ chính xác cao trong kiểm định lâm sàng.
+- FetalRep: Framework tự động tạo báo cáo từ [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI não]] thai nhi, đạt độ chính xác cao trong kiểm định lâm sàng.
 - Nghiên cứu cho thấy các mô hình AI không giám sát có thể xác định các tín hiệu di truyền não bộ đặc thù ở các giai đoạn huấn luyện khác nhau.
 - AIDE: Framework đa tác nhân giúp thiết kế ngược các cấu trúc điện tử co giãn, nhanh hơn 93 lần so với con người.
 - Vấn đề: Các mô hình y tế có xu hướng bị bias bởi dữ liệu của cohort (nhóm bệnh nhân) cụ thể, gây khó khăn cho việc tổng quát hóa.

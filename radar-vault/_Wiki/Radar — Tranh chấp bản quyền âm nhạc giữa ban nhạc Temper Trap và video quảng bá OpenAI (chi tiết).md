@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-17
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-12-17
 ---
 
 # Tranh chấp bản quyền âm nhạc giữa ban nhạc Temper Trap và video quảng bá OpenAI — Chi tiết
@@ -12,7 +16,7 @@ source_count: 1
 
 ## Tổng hợp đầy đủ
 
-Ban nhạc rock Temper Trap phản đối gay gắt việc chính phủ Úc sử dụng tác phẩm của họ để làm nền cho video thúc đẩy chương trình nghị sự AI. Dù Thủ tướng Albanese biện hộ rằng video nhằm nhấn mạnh tầm quan trọng của phát triển AI an toàn, ban nhạc và chiến dịch "Not AI's to Take" đánh giá đây là hành động thiếu tôn trọng quyền sở hữu trí tuệ của các nghệ sĩ sáng tạo.
+Ban nhạc rock [[Radar — Tranh chấp bản quyền âm nhạc giữa ban nhạc Temper Trap và video quảng bá OpenAI|Temper Trap]] phản đối gay gắt việc chính phủ Úc sử dụng tác phẩm của họ để làm nền cho video thúc đẩy chương trình nghị sự AI. Dù Thủ tướng Albanese biện hộ rằng video nhằm nhấn mạnh tầm quan trọng của phát triển AI an toàn, ban nhạc và chiến dịch "Not AI's to Take" đánh giá đây là hành động thiếu tôn trọng quyền sở hữu trí tuệ của các nghệ sĩ sáng tạo.
 
 ---
 

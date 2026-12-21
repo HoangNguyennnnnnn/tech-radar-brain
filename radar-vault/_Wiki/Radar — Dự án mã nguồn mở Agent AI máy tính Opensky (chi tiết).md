@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-17
+updated: '2026-12-21'
 ---
 
 # Dự án mã nguồn mở Agent AI máy tính Opensky — Chi tiết
@@ -22,3 +22,6 @@ updated: 2026-12-17
 
 ## Nguồn (1)
 - [[2026-12-17_radar_Opensky_Open-source_alternativ|Opensky – Open-source alternative to OpenAI Skydive]] · [link](https://github.com/saadkamal/opensky) · 📅 Wed, 16 Dec 2026 15:19:06 +0000
+
+## Liên quan
+- [[Radar — Ứng dụng và tài nguyên phát triển AI từ OpenAI]]

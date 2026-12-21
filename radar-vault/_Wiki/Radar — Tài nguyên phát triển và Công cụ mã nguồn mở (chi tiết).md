@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-19
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-19
 ---
 
 # Tài nguyên phát triển và Công cụ mã nguồn mở — Chi tiết
@@ -12,7 +16,7 @@ source_count: 9
 
 ## Tổng hợp đầy đủ
 
-Cộng đồng phát triển đang đẩy mạnh các công cụ mã nguồn mở hiệu năng cao, đặc biệt là các ứng dụng viết bằng Rust để tối ưu hóa tốc độ và bảo mật. Các dự án như PdfCraft hay Prism cung cấp giải pháp thay thế miễn phí cho các phần mềm thương mại, trong khi các dự án phần cứng như NoModem thể hiện khả năng sáng tạo trong việc tận dụng phần cứng giá rẻ để thực hiện các chức năng phức tạp.
+Cộng đồng phát triển đang đẩy mạnh các [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất|công cụ mã nguồn mở]] hiệu năng cao, đặc biệt là các ứng dụng viết bằng Rust để tối ưu hóa tốc độ và bảo mật. Các dự án như PdfCraft hay Prism cung cấp giải pháp thay thế miễn phí cho các phần mềm thương mại, trong khi các dự án phần cứng như NoModem thể hiện khả năng sáng tạo trong việc tận dụng phần cứng giá rẻ để thực hiện các chức năng phức tạp.
 
 ## Nguồn (9)
 - [[2026-12-19_radar_degenviewdegenview|degenview/degenview]] · [link](https://github.com/degenview/degenview)

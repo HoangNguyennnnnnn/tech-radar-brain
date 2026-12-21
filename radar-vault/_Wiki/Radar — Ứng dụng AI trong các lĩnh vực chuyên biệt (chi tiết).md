@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-13
-status: draft
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-13
 ---
 
 # Ứng dụng AI trong các lĩnh vực chuyên biệt — Chi tiết
@@ -12,7 +16,7 @@ source_count: 11
 
 ## Tổng hợp đầy đủ
 
-AI đang thâm nhập sâu vào các nghiệp vụ cụ thể: từ bán lẻ (GUESS), giáo dục (tối ưu hóa mô hình gia sư), đến các tác vụ phức tạp như điều khiển UAV (AeroLab) và số hóa tài liệu lịch sử (Mabillon). Các giải pháp này thường kết hợp giữa khả năng suy luận của LLM với các cơ chế kiểm soát chặt chẽ (như CLIF cho ràng buộc hội thoại hoặc GuardMem cho bộ nhớ IoT) để đảm bảo tính chính xác và an toàn trong môi trường thực tế.
+AI đang thâm nhập sâu vào các nghiệp vụ cụ thể: từ bán lẻ ([[Radar — Ứng dụng AI trong các lĩnh vực chuyên biệt|GUESS]]), giáo dục (tối ưu hóa mô hình gia sư), đến các tác vụ phức tạp như điều khiển UAV (AeroLab) và số hóa tài liệu lịch sử (Mabillon). Các giải pháp này thường kết hợp giữa khả năng suy luận của LLM với các cơ chế kiểm soát chặt chẽ (như CLIF cho ràng buộc hội thoại hoặc GuardMem cho bộ nhớ [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|IoT]]) để đảm bảo tính chính xác và an toàn trong môi trường thực tế.
 
 ## Nguồn (11)
 - [[2026-12-12_radar_GUESS_builds_virtual_styling_a|GUESS builds virtual styling assistant with Amazon Bedrock for shoppable looks]] · [link](https://digestai.news/story/guess-builds-virtual-styling-assistant-with-amazon-bedrock-for-shoppab?utm_source=rss) · 📅 Thu, 10 Dec 2026 16:52:43 GMT

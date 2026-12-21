@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Claude Code
 - SpannerCG
@@ -12,9 +6,15 @@ aliases:
 - Agentic AI
 - MCP
 - 0xClaw
-updated: '2026-12-20'
-status: draft
 source_count: 13
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-20'
 ---
 
 # Phát triển và Tối ưu hóa AI Coding Agent
@@ -25,8 +25,8 @@ source_count: 13
 
 - Google ra mắt SpannerCG giúp giảm 50% lượng token và 65% số lần gọi công cụ cho các coding agent.
 - Các nền tảng như Kilo Code, Claude Code, và các công cụ như CC Desk Tunnel đang định hình lại cách quản lý phiên làm việc và đa nhiệm cho lập trình viên.
-- Xu hướng sử dụng AI agent trong kỹ thuật phần mềm tăng mạnh (từ 5% lên 12,5% tin tuyển dụng tại Mỹ/Anh).
-- Các nghiên cứu mới tập trung vào quản lý bộ nhớ vòng đời agent (lifecycle-level memory) và phân bổ ngân sách token theo giai đoạn (0xClaw).
+- Xu hướng sử dụng [[AI Agent]] trong kỹ thuật phần mềm tăng mạnh (từ 5% lên 12,5% tin tuyển dụng tại Mỹ/Anh).
+- Các nghiên cứu mới tập trung vào quản lý bộ nhớ vòng đời agent (lifecycle-level [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|memory]]) và phân bổ ngân sách token theo giai đoạn (0xClaw).
 
 ## Chi tiết
 

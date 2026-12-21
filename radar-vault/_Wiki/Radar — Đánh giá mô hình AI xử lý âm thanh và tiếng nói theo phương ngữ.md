@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - DECIDE Benchmark
 - Voice AI
 - Audio Decision Models
 - Sri Lankan Tamil ASR
 - Whisper
-updated: '2026-12-20'
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-20'
 ---
 
 # Đánh giá mô hình AI xử lý âm thanh và tiếng nói theo phương ngữ
@@ -23,7 +23,7 @@ source_count: 2
 ## Điểm chính
 
 - Ra mắt DECIDE, bộ dữ liệu benchmark gồm 4,867 câu hỏi từ 570 cuộc gọi AI thực tế để đánh giá các mô hình quyết định âm thanh trực tiếp (Audio decision models).
-- Xây dựng benchmark ASR đa phương ngữ đầu tiên cho tiếng Tamil tại Sri Lanka với 2,800 bản ghi từ 140 người nói thuộc 4 vùng ngữ âm.
+- Xây dựng benchmark [[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói|ASR]] đa phương ngữ đầu tiên cho tiếng Tamil tại Sri Lanka với 2,800 bản ghi từ 140 người nói thuộc 4 vùng ngữ âm.
 - Whisper-Medium đạt chỉ số CER thấp nhất trong thử nghiệm tinh chỉnh nhận dạng tiếng Tamil Sri Lanka.
 - Việc xử lý âm thanh trực tiếp giúp giữ lại chỉ dấu ngữ âm/sắc thái (prosodic cues) mà các hệ thống nối tầng ASR-sang-văn bản truyền thống vô tình làm mất.
 

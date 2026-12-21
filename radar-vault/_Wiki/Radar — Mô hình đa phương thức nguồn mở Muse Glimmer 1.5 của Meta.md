@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Meta
 - Muse Glimmer 1.5
 - Open-source LLM
 - Apache 2.0
 - Local AI
-updated: '2026-12-20'
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-20'
 ---
 
 # Mô hình đa phương thức nguồn mở Muse Glimmer 1.5 của Meta
@@ -25,7 +25,7 @@ source_count: 2
 - Meta ra mắt mô hình đa phương thức nguồn mở Muse Glimmer 1.5 với 30 tỷ tham số dưới giấy phép Apache 2.0.
 - Mô hình có khả năng chạy cục bộ trên một GPU thương mại 24GB VRAM hoặc máy Mac có RAM 32GB (bản lượng hóa 4-bit).
 - Giảm tỷ lệ ảo giác (hallucination) từ 84% xuống 34% bằng cách chủ động từ chối trả lời 51% các câu hỏi quá khó.
-- Tăng cường khả năng xử lý agent, lập trình, phân tích màn hình/tài liệu và gọi công cụ (tool calling) với chuỗi suy luận ngắn hơn.
+- Tăng cường khả năng xử lý agent, lập trình, phân tích màn hình/tài liệu và gọi công cụ ([[Radar — Mô hình AI siêu nhỏ cho thiết bị Edge|tool calling]]) với [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|chuỗi suy luận]] ngắn hơn.
 
 ## Chi tiết
 

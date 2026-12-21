@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - TrueForge
 - Inkling
@@ -12,9 +6,15 @@ aliases:
 - ViceVox
 - Dots
 - Google Chat Agents
-updated: '2026-12-19'
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-19'
 ---
 
 # Tác nhân AI và Ứng dụng thực tế (AI Agents)
@@ -26,7 +26,7 @@ source_count: 9
 - OpenAI ra mắt GPT-Live-1.2 với khả năng full-duplex (nghe-nói-nhìn đồng thời) và tích hợp Dots lên Apple Watch.
 - TrueForge cung cấp bộ khung (harness) mã nguồn mở để quản lý vòng đời tác nhân AI (agent execution loop).
 - ViceVox cho phép AI quản lý mạng xã hội, phản hồi bình luận và tin nhắn theo giọng điệu thương hiệu.
-- Google tích hợp sâu các tác nhân AI vào Google Chat và Workspace Business.
+- Google tích hợp sâu các tác nhân AI vào Google Chat và [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp|Workspace]] Business.
 
 ## Chi tiết
 

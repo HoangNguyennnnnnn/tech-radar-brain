@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Claude Explore
 - Gemini Team Minis
@@ -16,9 +10,15 @@ aliases:
 - AWS Bedrock
 - Agentic Enterprise
 - OpenAI
-updated: '2026-12-18'
-status: draft
 source_count: 29
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-18'
 ---
 
 # Tự động hóa Agent và Tích hợp Doanh nghiệp
@@ -30,7 +30,7 @@ source_count: 29
 - Anthropic ra mắt tính năng "quick write" (đọc chính tả trực tiếp vào ứng dụng) và mở rộng voice mode cho Claude.
 - Perplexity giới thiệu agent lập trình hỗ trợ đa môi trường; JPMorgan triển khai hơn 25 AI agent cho 11.000 cố vấn tài chính.
 - BlinkAgent giúp tăng tốc độ suy luận VLM trên di động lên 2,2 lần; Meta mở API cho Muse (AI agent cá nhân).
-- NVIDIA giới thiệu các công cụ như Auto-Ontology và OpenShell để quản lý ngữ cảnh kinh doanh và bảo mật cho agent.
+- NVIDIA giới thiệu các công cụ như Auto-Ontology và OpenShell để quản lý ngữ cảnh [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] và bảo mật cho agent.
 
 ## Chi tiết
 

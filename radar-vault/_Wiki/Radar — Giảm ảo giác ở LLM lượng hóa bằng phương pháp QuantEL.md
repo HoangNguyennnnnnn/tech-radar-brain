@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["QuantEL", "Quantization", "Hallucination Mitigation", "Activation Editing", "DHS", "QDC"]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- QuantEL
+- Quantization
+- Hallucination Mitigation
+- Activation Editing
+- DHS
+- QDC
+updated: '2026-12-21'
 status: draft
 source_count: 1
 ---
@@ -24,3 +34,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-15_radar_QuantEL_Quantization-Informed_|QuantEL: Quantization-Informed Activation Editing Localization for Hallucination Mitigation in Quantized LLMs]] · [link](https://arxiv.org/abs/2612.17917) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Kỹ thuật Định lượng và Nén Trọng số Mô hình AI]]

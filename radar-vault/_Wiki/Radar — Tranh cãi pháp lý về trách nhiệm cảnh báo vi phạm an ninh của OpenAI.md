@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - OpenAI
 - Tòa án California
@@ -12,9 +6,15 @@ aliases:
 - Tumbler Ridge
 - Báo cáo tội phạm
 - Trách nhiệm pháp lý
-updated: '2026-12-18'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-18'
 ---
 
 # Tranh cãi pháp lý về trách nhiệm cảnh báo vi phạm an ninh của OpenAI
@@ -28,7 +28,7 @@ source_count: 1
 
 ## Điểm chính
 
-- OpenAI nộp đơn yêu cầu Tòa án Liên bang San Francisco bác bỏ các vụ kiện liên quan đến vụ xả súng tại Tumbler Ridge (Canada).
+- OpenAI nộp đơn yêu cầu Tòa án Liên bang San Francisco bác bỏ các vụ kiện liên quan đến vụ xả súng tại Tumbler Ridge ([[Radar — Vụ kiện OpenAI liên quan đến vụ xả súng học đường tại Canada|Canada]]).
 - Thân nhân nạn nhân và chính quyền bang British Columbia kiện OpenAI vì không cảnh báo cảnh sát về các hội thoại bạo lực của thủ phạm trên ChatGPT.
 - OpenAI từng khóa tài khoản ChatGPT đầu tiên của hung thủ Jesse Van Rootselaar vào tháng 6/2025 do thảo luận kịch bản bạo lực.
 - OpenAI lập luận công ty không có nghĩa vụ pháp lý phải báo cáo các cuộc trò chuyện cho cảnh sát và vụ kiện nên thuộc thẩm quyền tòa án Canada.

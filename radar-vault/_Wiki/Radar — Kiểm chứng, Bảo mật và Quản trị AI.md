@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - TAP
 - Fool’s Gold
 - Model Repair
 - Silent Miscompilation
 - Tracebit
-updated: '2026-12-19'
-status: draft
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-21'
 ---
 
 # Kiểm chứng, Bảo mật và Quản trị AI
@@ -22,7 +22,7 @@ source_count: 11
 
 ## Vấn đề
 
-- Các cơ chế kiểm chứng (verifier) hiện tại thường bị "qua mặt" hoặc đưa ra phê duyệt sai lệch (silent miscompilation). · 🗓 2026-12-16
+- Các cơ chế kiểm chứng ([[Radar — Kiểm chứng, đánh giá và an toàn AI|verifier]]) hiện tại thường bị "qua mặt" hoặc đưa ra phê duyệt sai lệch (silent miscompilation). · 🗓 2026-12-16
 - Việc loại bỏ hành vi từ chối (refusal) của mô hình không đồng nghĩa với việc loại bỏ được các lỗ hổng bảo mật tiềm ẩn. · 🗓 2026-12-16
 - Các tác nhân AI dễ bị đánh lạc bừa bởi các "bẫy" (như trò chơi) hoặc bị thao túng bởi các hướng dẫn ẩn (prompt injection). · 🗓 2026-12-16
 
@@ -51,5 +51,6 @@ source_count: 11
 - [[2026-12-16_radar_Verification_of_the_AlpögeAnon|Verification of the Alpöge–Anonymous–Claude Lean Proofs]] · [link](https://math.mit.edu/~drew/alpoge-anon-claude/index.html) · 📅 Tue, 15 Dec 2026 00:05:28 +0000
 
 ## Liên quan
+- [[Radar — Kiểm chứng, đánh giá và an toàn AI]]
 - [[Radar — Rủi ro và bảo mật trong AI]]
 - [[Radar — Rủi ro bảo mật và Đạo đức trong AI]]

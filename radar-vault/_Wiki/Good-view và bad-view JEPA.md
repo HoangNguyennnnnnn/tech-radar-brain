@@ -47,5 +47,5 @@ Lấy view từ **các quan sát khác nhau** của cùng một trạng thái, *
 - Lý thuyết giả định mỗi quan sát xác định trạng thái, trong khi một caption chỉ thấy một phần ảnh — điểm bị phản biện, xem [[Phản biện cặp cùng trạng thái cho định lý biểu diễn Platonic]].
 
 ## Liên quan
-- Định lý biểu diễn Platonic (Balestriero & LeCun)
+- [[Định lý biểu diễn Platonic (Balestriero & LeCun)]]
 - [[Giả thuyết biểu diễn Platonic (PRH)]]

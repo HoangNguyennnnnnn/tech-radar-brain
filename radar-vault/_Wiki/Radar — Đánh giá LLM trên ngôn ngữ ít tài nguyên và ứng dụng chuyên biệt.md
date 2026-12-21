@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - BaLeQA
 - Bilge
@@ -12,9 +6,15 @@ aliases:
 - AINewsFacets
 - MARSAD
 - Persian Poetry
-updated: '2026-12-20'
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-20'
 ---
 
 # Đánh giá LLM trên ngôn ngữ ít tài nguyên và ứng dụng chuyên biệt
@@ -24,9 +24,9 @@ source_count: 6
 ## Điểm chính
 
 - BaLeQA cung cấp bộ benchmark 3,717 MCQ và 342 câu hỏi tự luận luật pháp Bangladesh; GPT-6-Luna và Gemini-3.1-Flash-Lite dẫn đầu.
-- Đánh giá độc lập bộ mô hình tiếng Thổ Nhĩ Kỳ Bilge (9B base, 27B translation, 1.3B embedding) cho thấy lợi thế vượt trội về hiệu quả nén token tiếng Thổ Nhĩ Kỳ.
+- Đánh giá độc lập bộ mô hình tiếng Thổ Nhĩ Kỳ Bilge (9B base, 27B translation, 1.3B embedding) cho thấy lợi thế vượt trội về hiệu quả [[Radar — Nghiên cứu AI- Tối ưu hóa hiệu năng, nén token và phục vụ mô hình (LLM Serving &|nén token]] tiếng Thổ Nhĩ Kỳ.
 - Kiểm thử RCRT phát hiện sai lệch nhìn trước (look-ahead bias) trong LLM khi dự báo lợi suất trái phiếu chính phủ.
-- Nền tảng MARSAD hỗ trợ xử lý NLP đa ngôn ngữ (tiếng Ả Rập, Anh, Pháp, Hindi) có khả năng truy xuất vết và tái lập thí nghiệm.
+- Nền tảng MARSAD hỗ trợ xử lý NLP [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] (tiếng Ả Rập, Anh, Pháp, Hindi) có khả năng truy xuất vết và tái lập thí nghiệm.
 - Đánh giá khả năng sinh thơ tiếng Ba Tư cho thấy bài thơ từ LLM có tính dễ đoán cao và thiếu tính bất ngờ so với thơ do con người sáng tác.
 - Tập dữ liệu AINewsFacets (2,000 bài báo) dùng để phân tích cách báo chí định hình góc nhìn (framing) về chủ đề AI.
 

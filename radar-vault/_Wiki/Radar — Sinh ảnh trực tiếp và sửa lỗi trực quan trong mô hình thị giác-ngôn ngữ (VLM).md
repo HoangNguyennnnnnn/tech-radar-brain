@@ -11,7 +11,7 @@ aliases:
 - Unified Multimodal Model
 - VLM
 - Error Cascades
-updated: '2026-12-04'
+updated: '2026-12-21'
 status: draft
 source_count: 2
 ---
@@ -36,4 +36,5 @@ source_count: 2
 - [[2026-12-04_radar_Additive_write-time_verificati|Additive write-time verification corrects early-committed visual errors]] · [link](https://arxiv.org/abs/2612.04227) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình Thị giác-Ngôn ngữ (VLM) và Nhận thức Đa thức]]
 - [[Radar — Mô hình Đa phương thức (MLLM) & Đọc hiểu Hình ảnh Chuyên sâu]]

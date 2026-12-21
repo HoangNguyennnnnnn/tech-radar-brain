@@ -24,7 +24,7 @@ updated: '2026-12-15'
 ## Vấn đề
 
 - Mối lo ngại rò rỉ tài sản chiến lược và tri thức của các mô hình AI hàng đầu Mỹ cho các phòng thí nghiệm Trung Quốc. · 🗓 2026-12-15
-- Thiếu các [[Radar — Quản trị và an toàn AI|quy định]] thống nhất và cơ chế giám sát nguồn gốc dữ liệu gán nhãn/post-training bán xuyên biên giới. · 🗓 2026-12-15
+- Thiếu các [[Radar — Quản trị và an toàn AI|quy định]] thống nhất và cơ chế giám sát nguồn gốc dữ liệu [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|gán nhãn]]/post-training bán xuyên biên giới. · 🗓 2026-12-15
 - Nguy cơ các bên trung gian thương mại hóa dấu vết suy luận (reasoning traces) làm suy yếu lợi thế công nghệ của Mỹ. · 🗓 2026-12-15
 
 ## Điểm chính

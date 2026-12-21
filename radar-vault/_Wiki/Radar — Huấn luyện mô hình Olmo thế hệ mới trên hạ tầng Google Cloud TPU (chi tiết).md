@@ -23,7 +23,7 @@ updated: 2026-12-12
 * **Thành tựu mới – Mô hình [[Radar — Huấn luyện mô hình Olmo thế hệ mới trên hạ tầng Google Cloud TPU|Olmo 72.6B]]:** 
   * Hai bên công bố tiền huấn luyện thành công mô hình nguồn mở thế hệ tiếp theo [[Radar — Huấn luyện mô hình Olmo thế hệ mới trên hạ tầng Google Cloud TPU|Olmo 72.6B]] với kiến trúc hỗn hợp chuyên gia (Mixture-of-Experts - MoE).
   * Mô hình sở hữu tổng cộng 72.6 tỷ tham số, nhưng chỉ kích hoạt 4.1 tỷ tham số cho mỗi token xử lý.
-  * Toàn bộ quy trình được thực hiện trên một cụm duy nhất gồm 3,072 chip Cloud TPU v4 trong thời gian 17.8 ngày, xử lý tiêu tốn 14 nghìn tỷ token dữ liệu.
+  * Toàn bộ quy trình được thực hiện trên một cụm duy nhất gồm 3,072 chip Cloud [[Radar — Huấn luyện mô hình Olmo thế hệ mới trên hạ tầng Google Cloud TPU|TPU v4]] trong thời gian 17.8 ngày, xử lý tiêu tốn 14 nghìn tỷ token dữ liệu.
 * **Tối ưu hóa & Phân công vai trò:**
   * Dự án áp dụng công nghệ huấn luyện mới dựa trên phần mềm MaxText của Google kết hợp tối ưu phần cứng (như tỷ lệ chú ý hỗn hợp 7:1), giúp cắt giảm tới 70% lượng tài nguyên tính toán so với mô hình Olmo 3 32B cũ mà vẫn đạt hiệu năng tương đương hoặc vượt trội.
   * **Ai2:** Chịu trách nhiệm cung cấp kiến trúc, tập dữ liệu Dolma và mã nguồn.

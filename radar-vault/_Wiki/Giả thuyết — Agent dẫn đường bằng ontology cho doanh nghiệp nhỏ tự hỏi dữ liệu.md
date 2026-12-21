@@ -48,7 +48,7 @@ Lấy một bộ dữ liệu bán hàng/tồn kho công khai kiểu doanh nghi�
 ## Giả định
 - Dữ liệu doanh nghiệp nhỏ thật bừa bộn hơn [[Radar — AI cho cộng đồng — sơ tán cháy rừng và hỗ trợ an ninh lương thực|dữ liệu công]] khai (tên cột tự đặt, nhiều sheet)
 - LLM chạy cục bộ đủ mạnh cho bước dựng ontology (bài gốc dùng [[Radar — Kiểm toán độc lập cơ chế truy vấn web trên API của các LLM lớn|GPT-5.6]])
-- Chưa rõ code AgentOnto có công bố — có thể phải dựng lại phần lõi
+- Chưa rõ code [[AgentOnto (agent phân tích dữ liệu doanh nghiệp dẫn đường bằng ontology)|AgentOnto]] có công bố — có thể phải dựng lại phần lõi
 
 ## Ba mặt (mục đích · cơ chế · cách đo)
 - Mục đích: nhân viên không biết SQL tự lấy số liệu đúng

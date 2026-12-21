@@ -24,7 +24,7 @@ updated: 2026-07-13
   * *Red Hat giới thiệu gói dịch vụ hỗ trợ mới mang tên "The Long-Life Add-On" (RHEL forever)*, cung cấp các bản vá bảo mật và sửa lỗi khẩn cấp 24/7 cho các phiên bản hệ điều hành Red Hat Enterprise Linux cũ mà không có ngày kết thúc định sẵn, giúp các doanh nghiệp vận hành hệ thống di sản (legacy) không bị buộc phải nâng cấp theo chu kỳ phần cứng.
 - **Hệ sinh thái Ant JS và Nền tảng học lập trình**: 
   * *Tác giả dự án "Ant"* giới thiệu một hệ sinh thái JavaScript mới bao gồm runtime riêng, trình quản lý gói, kho lưu trữ ants.land, nền tảng triển khai ứng dụng và công cụ Ant Desktop (tương tự Electron) để xây dựng ứng dụng desktop bằng công nghệ web.
-  * *Nền tảng "Learn by rebuilding"* cung cấp hơn 80 khóa học thực hành miễn phí bằng 9 ngôn ngữ lập trình khác nhau, giúp người học tự xây dựng lại các hệ thống thực tế từ con số không như Redis, Git, cơ sở dữ liệu, nhân hệ điều hành (OS Kernel), trình duyệt 3D, v.v.
+  * *Nền tảng "Learn by rebuilding"* cung cấp hơn 80 khóa học thực hành miễn phí bằng 9 ngôn ngữ lập trình khác nhau, giúp người học tự xây dựng lại các hệ thống thực tế từ con số không như [[Radar — Sự cố rò rỉ dữ liệu sao lưu tại Redis|Redis]], Git, cơ sở dữ liệu, nhân hệ điều hành (OS Kernel), trình duyệt 3D, v.v.
 
 ---
 

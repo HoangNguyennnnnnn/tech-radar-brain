@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-12'
+updated: '2026-12-21'
 ---
 
 # Sai số trong Chuẩn đoán Y tế, Mã hóa và Kiểm toán An toàn AI
@@ -43,4 +43,5 @@ updated: '2026-12-12'
 - [[2026-12-05_radar_Beyond_Refusal_Auditing_Intern|Beyond Refusal: Auditing Internal Representations After Safety Fine-Tuning in Romanized Hindi]] · [link](https://arxiv.org/abs/2612.05012) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Kiểm toán tự động và giám sát an toàn hệ thống AI]]
 - [[Radar — Hạn chế của AI Agent khi chỉnh sửa mô hình thế giới y tế]]

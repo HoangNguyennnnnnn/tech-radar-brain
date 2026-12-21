@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - tấn công đối kháng
 - VLM
@@ -16,8 +17,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-21'
 ---
 
 # Tấn công đối kháng lên mô hình thị giác và sinh trắc khuôn mặt
@@ -49,3 +49,6 @@ updated: 2026-12-04
 - [[2026-11-21_radar_Long-Range_Video_Presentation_|Long-Range Video Presentation Attack Detection: A Three-Class Benchmark Across 1-100 m and Two Sensor Types]] · [link](https://arxiv.org/abs/2611.25108) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Learning_to_Verify_Signature-G|Learning to Verify: Signature-Guided Training for Adaptive Adversarial Detection]] · [link](https://arxiv.org/abs/2611.25271) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Density_Feedback_Control_for_T|Density Feedback Control for Transferability of Generative Sparse Adversarial Attacks]] · [link](https://arxiv.org/abs/2611.25001) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Hạn chế và Rủi ro Nhận thức trong Mô hình AI]]

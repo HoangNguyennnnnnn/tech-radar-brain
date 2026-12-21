@@ -1,10 +1,20 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["Temper Trap", "Anthony Albanese", "Sam Altman", "Sweet Disposition", "Copyright", "OpenAI"]
-updated: 2026-12-17
-status: draft
+aliases:
+- Temper Trap
+- Anthony Albanese
+- Sam Altman
+- Sweet Disposition
+- Copyright
+- OpenAI
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: 2026-12-17
 ---
 
 # Tranh chấp bản quyền âm nhạc giữa ban nhạc Temper Trap và video quảng bá OpenAI
@@ -19,7 +29,7 @@ source_count: 1
 
 - Ban nhạc Temper Trap chỉ trích Thủ tướng Úc Anthony Albanese vì dùng bài hát "Sweet Disposition" trong video quảng bá có mặt CEO Sam Altman của OpenAI.
 - Video sử dụng bản cover của Feeling Blew mà không ghi nhận tác giả gốc Temper Trap.
-- Động thái bị lên án là thiếu tôn trọng nghệ sĩ và đi ngược lại chiến dịch bảo vệ bản quyền "Not AI’s to Take".
+- Động thái bị lên án là thiếu tôn trọng nghệ sĩ và đi ngược lại chiến dịch bảo vệ [[Radar — Tranh chấp bản quyền và đạo đức AI|bản quyền]] "Not AI’s to Take".
 
 ## Chi tiết
 

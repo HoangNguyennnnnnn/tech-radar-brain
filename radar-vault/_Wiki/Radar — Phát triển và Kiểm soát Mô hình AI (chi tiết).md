@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-20
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-20
 ---
 
 # Phát triển và Kiểm soát Mô hình AI — Chi tiết
@@ -12,7 +16,7 @@ source_count: 9
 
 ## Tổng hợp đầy đủ
 
-Các công ty AI đang có những bước đi trái ngược: một mặt tối ưu hóa hiệu suất (OpenAI với GPT-6.3 Astra), mặt khác chủ động "phanh" lại khả năng của mô hình (Anthropic với Claude Fable 5.2). Việc sử dụng AI để tự viết mã cho phần cứng (chip Etched) đánh dấu bước tiến mới trong tự động hóa phát triển hạ tầng. Tuy nhiên, các nghiên cứu về "ảo giác" và khả năng tấn công mã hóa (như trường hợp của Kaiyi Zhang) cho thấy các mô hình vẫn tiềm ẩn rủi ro lớn nếu không được kiểm soát chặt chẽ.
+Các công ty AI đang có những bước đi trái ngược: một mặt tối ưu hóa hiệu suất (OpenAI với GPT-6.3 Astra), mặt khác chủ động "phanh" lại khả năng của mô hình (Anthropic với Claude Fable 5.2). Việc sử dụng AI để tự viết mã cho phần cứng (chip Etched) đánh dấu bước tiến mới trong tự động hóa phát triển hạ tầng. Tuy nhiên, các nghiên cứu về "ảo giác" và khả năng tấn công mã hóa (như trường hợp của Kaiyi Zhang) cho thấy các mô hình vẫn tiềm ẩn [[Radar — Quản trị và an toàn AI|rủi ro]] lớn nếu không được kiểm soát chặt chẽ.
 
 ## Nguồn (9)
 - [[2026-12-20_radar_Study_finds_10x_more_data_cuts|Study finds 10x more data cuts simulated AI hallucination floor by 34% to 54%]] · [link](https://digestai.news/story/study-finds-10x-more-data-cuts-simulated-ai-hallucination-floor-by-34?utm_source=rss) · 📅 Sat, 19 Dec 2026 13:00:00 GMT

@@ -21,7 +21,7 @@ updated: '2026-07-10'
 
 ## Điểm chính
 
-- Broadcom (thông qua các đơn vị CA và VMware) kiện hãng bảo hiểm Allstate vì từ chối kiểm toán bản quyền phần mềm sau khi Allstate quyết định ngừng gia hạn hợp đồng.
+- Broadcom (thông qua các đơn vị CA và VMware) kiện hãng bảo hiểm Allstate vì từ chối kiểm toán bản quyền phần mềm sau khi [[Radar — Cuộc tấn công mạng bằng công cụ AI nhắm vào hãng bảo hiểm Allstate|Allstate]] quyết định ngừng gia hạn hợp đồng.
 - Lỗi hệ thống trên Windows 11 khiến tệp nhật ký tạm thời `CapabilityAccessManager.db-wal` tự động phình to lên tới 500 GB, làm cạn kiệt dung lượng ổ cứng.
 - Sự cố sập mạng kéo dài 12 giờ của nhà mạng Telstra (Úc) do lỗi phần mềm máy chủ thời gian, làm gián đoạn cuộc gọi khẩn cấp Triple Zero và hệ thống giao thông công cộng.
 - Chuỗi siêu thị Asda (Anh) tiêu tốn £1.22 tỷ cho dự án "Project Future" nhằm tách biệt hệ thống CNTT và chuyển đổi ERP khỏi tập đoàn mẹ Walmart.

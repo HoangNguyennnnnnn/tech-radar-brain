@@ -1,14 +1,19 @@
 ---
-type: note
+aliases:
+- Torch-TensorRT-RTX
+- TensorRT RTX
+- FLUX.2 Klein
+- Diffusers
+- FP8
+source_count: 1
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-aliases: ["Torch-TensorRT-RTX", "TensorRT RTX", "FLUX.2 Klein", "Diffusers", "FP8"]
+type: note
 updated: '2026-12-18'
-status: draft
-source_count: 1
 ---
 
 # Tối ưu hóa suy luận mô hình Diffusion trên GPU RTX
@@ -17,10 +22,10 @@ source_count: 1
 
 ## Điểm chính
 
-- NVIDIA hợp nhất TensorRT RTX và torch.export để đẩy nhanh tốc độ suy luận FP8 cho các mô hình Diffusion trên GPU RTX.
+- [[NVIDIA]] hợp nhất TensorRT RTX và torch.export để đẩy nhanh tốc độ suy luận FP8 cho các mô hình Diffusion trên GPU RTX.
 - Quy trình xuất denoising transformer và biên dịch trước thành engine TensorRT RTX tích hợp trực tiếp vào Hugging Face Diffusers.
 - Tăng tốc độ tạo ảnh lên tới 3,30 lần so với PyTorch eager trên các mô hình FLUX.2 Klein 4B và FLUX 3 Image Klein.
-- Giảm khoảng 25% bộ nhớ GPU đỉnh (peak GPU memory) trên NVIDIA RTX PRO 6000 Blackwell Workstation Edition.
+- Giảm khoảng 25% bộ nhớ GPU đỉnh (peak GPU [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|memory]]) trên [[Radar — Game — DLSS 5, demo đồ hoạ cũ và game tự làm cùng AI|NVIDIA RTX]] PRO 6000 Blackwell Workstation Edition.
 
 ## Chi tiết
 

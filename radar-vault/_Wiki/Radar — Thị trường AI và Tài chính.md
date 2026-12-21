@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - OpenAI
 - Duolingo
 - Stripe Atlas
 - Data Center
-updated: '2026-12-20'
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-21'
 ---
 
 # Thị trường AI và Tài chính
@@ -24,7 +24,7 @@ source_count: 10
 - Cổ phiếu Nvidia giảm mạnh, rơi xuống dưới mốc 120 USD.
 - 39% nhà sáng lập startup năm 2026 khẳng định không thể khởi nghiệp nếu thiếu AI.
 - Microsoft ngừng công bố số lượng người dùng trả phí Copilot khi tốc độ tăng trưởng chậm lại.
-- Hàn Quốc đầu tư 7,6 tỷ USD vào nhà máy điện tại Texas để phục vụ trung tâm dữ liệu AI.
+- [[Radar — Phong trào Phổ cập và Thi đấu AI Toàn dân tại Hàn Quốc|Hàn Quốc]] đầu tư 7,6 tỷ USD vào nhà máy điện tại [[Radar — Phát thải từ các nhà máy điện khí phục vụ trung tâm dữ liệu AI tại Mỹ|Texas]] để phục vụ [[Radar — Tình hình tài chính và nguy cơ gián đoạn hạ tầng trung tâm dữ liệu AI|trung tâm dữ liệu AI]].
 
 ## Chi tiết
 
@@ -43,6 +43,7 @@ source_count: 10
 - [[2026-12-19_radar_Growth_Verse_raises_9625M_in_T|Growth Verse raises ¥962.5M in Tokyo IPO to fund AI hiring and acquisitions]] · [link](https://digestai.news/story/growth-verse-raises-962-5m-in-tokyo-ipo-to-fund-ai-hiring-and-acquisit?utm_source=rss) · 📅 Fri, 18 Dec 2026 10:57:06 GMT
 
 ## Liên quan
+- [[Radar — Kinh tế AI và Tăng trưởng doanh nghiệp]]
 - [[Radar — Tác động Kinh tế và Việc làm]]
 - [[Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI (chi tiết)]]
 - [[Radar — Thị trường, Tài chính và Địa chính trị Ngành AI (chi tiết)]]

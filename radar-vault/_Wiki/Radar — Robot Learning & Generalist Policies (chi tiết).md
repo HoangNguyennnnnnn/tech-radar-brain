@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-19
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-19
 ---
 
 # Robot Learning & Generalist Policies — Chi tiết
@@ -12,7 +16,7 @@ source_count: 7
 
 ## Tổng hợp đầy đủ
 
-Việc huấn luyện các chính sách robot tổng quát đang chuyển hướng sang việc tận dụng dữ liệu mô phỏng quy mô lớn (như ToyBlocks) và các kỹ thuật thích nghi nhanh. ST-ICL và PeaceVLA chứng minh rằng việc cho phép robot "học" từ các ví dụ (demonstrations) ngay trong lúc thực thi giúp tăng đáng kể tỷ lệ thành công. Các kỹ thuật như ContrastFlow hay PVD (Path-wise Velocity Distillation) tập trung vào việc tinh chỉnh cách mô hình VLA đưa ra quyết định, giúp giảm sai số và tăng tính ổn định khi đối mặt với các tình huống chưa từng gặp (out-of-distribution).
+Việc huấn luyện các chính sách robot tổng quát đang chuyển hướng sang việc tận dụng dữ liệu mô phỏng quy mô lớn (như [[Radar — Robot Learning & Generalist Policies|ToyBlocks]]) và các kỹ thuật thích nghi nhanh. ST-ICL và PeaceVLA chứng minh rằng việc cho phép robot "học" từ các ví dụ (demonstrations) ngay trong lúc thực thi giúp tăng đáng kể tỷ lệ thành công. Các kỹ thuật như ContrastFlow hay PVD (Path-wise Velocity Distillation) tập trung vào việc tinh chỉnh cách mô hình VLA đưa ra quyết định, giúp giảm sai số và tăng tính ổn định khi đối mặt với các tình huống chưa từng gặp (out-of-distribution).
 
 ## Nguồn (7)
 - [[2026-12-19_radar_ToyBlocks_A_Simulation_Framewo|ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation]] · [link](https://arxiv.org/abs/2612.27334) · 📅 Fri, 18 Dec 2026 00:00:00 -0500

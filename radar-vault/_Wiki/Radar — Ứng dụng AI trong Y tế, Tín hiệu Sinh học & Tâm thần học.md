@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Gait Analysis
 - G2AN
@@ -12,9 +6,15 @@ aliases:
 - CARE
 - Parkinson's Disease
 - Mental Health AI
-updated: '2026-12-04'
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-04'
 ---
 
 # Ứng dụng AI trong Y tế, Tín hiệu Sinh học & Tâm thần học
@@ -25,7 +25,7 @@ source_count: 2
 
 - Mạng G2AN (Wasserstein GAN đa điều kiện) tăng độ chính xác phát hiện bệnh Parkinson từ dữ liệu dáng đi thưa thớt từ 65% lên 85%.
 - Độ chính xác phân loại 4 giai đoạn mức độ nghiêm trọng bệnh Parkinson tăng từ 32% lên 76% nhờ dữ liệu dáng đi tổng hợp từ G2AN.
-- Mô hình CARE kết hợp Đồ thị Hội thoại và t-LSTM thích ứng để phát hiện sớm rủi ro trầm cảm từ chuỗi bài đăng trên mạng xã hội.
+- Mô hình CARE kết hợp Đồ thị Hội thoại và t-LSTM thích ứng để phát hiện sớm [[Radar — Quản trị và an toàn AI|rủi ro]] trầm cảm từ chuỗi bài đăng trên mạng xã hội.
 
 ## Chi tiết
 

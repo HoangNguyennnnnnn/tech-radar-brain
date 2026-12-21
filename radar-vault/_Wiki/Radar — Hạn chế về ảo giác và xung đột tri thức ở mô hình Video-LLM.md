@@ -11,7 +11,7 @@ aliases:
 - Visual Hallucination
 - Knowledge Conflict
 - Video Understanding
-updated: '2026-12-04'
+updated: '2026-12-21'
 status: draft
 source_count: 1
 ---
@@ -40,4 +40,5 @@ source_count: 1
 - [[2026-12-04_radar_Beyond_Visual_Hallucinations_B|Beyond Visual Hallucinations: Benchmarking Video Understanding via Knowledge Conflicts]] · [link](https://arxiv.org/abs/2612.03202) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Nghiên cứu mô hình thị giác và biểu diễn dữ liệu]]
 - [[Radar — Độ tin cậy của VLM — ảo giác thị giác, biết từ chối, cảm nhận số (chi tiết)]]

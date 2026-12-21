@@ -13,7 +13,7 @@ aliases:
 - NyaTerm
 - Ardia
 - BleachBit
-updated: '2026-12-02'
+updated: '2026-12-21'
 status: draft
 source_count: 15
 ---
@@ -52,6 +52,7 @@ source_count: 15
 - [[2026-11-01_radar_daeuniversehonk|daeuniverse/honk]] · [link](https://github.com/daeuniverse/honk)
 
 ## Liên quan
+- [[Radar — Bộ công cụ và dự án hạ tầng mã nguồn mở]]
 - [[Radar — Tiện ích hệ thống, công cụ mạng và bảo mật tuân thủ ứng dụng]]
 - [[Radar — Giải pháp mã nguồn mở thay thế các dịch vụ SaaS thương mại]]
 - [[Radar — Công Cụ Lập Trình, Tự Động Hóa Vận Hành & Trình Duyệt Desktop]]

@@ -16,7 +16,7 @@ aliases:
 - ExRaGS
 - phát hiện bất thường 3D
 - 3D Gaussian Splatting
-updated: '2026-12-17'
+updated: '2026-12-21'
 status: draft
 source_count: 22
 ---
@@ -62,6 +62,7 @@ source_count: 22
 - [[2026-11-21_radar_Accord_Universal_Online_Metric|Accord: Universal Online Metric Localization and Dense Mapping from one Camera and an IMU]] · [link](https://arxiv.org/abs/2611.25279) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Thị giác Máy tính, Mô hình Người 3D và Tái tạo Cảnh 3D]]
 - [[Gaussian Splatting]]
 - [[Radar — Nghiên cứu AI- Thị giác máy tính, Gaussian Splatting và định vị không gian (chi tiết)]]
 - [[Radar — Công nghệ Tái tạo 3D-4D, Đồ họa Máy tính và Thị giác Máy tính]]

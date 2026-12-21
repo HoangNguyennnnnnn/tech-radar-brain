@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - EchoMuse
 - Fugleramme
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-24'
+updated: '2026-12-21'
 ---
 
 # Thiết bị thông minh và Dự án phần cứng cục bộ
@@ -35,6 +35,7 @@ updated: '2026-09-24'
 - [[2026-09-19_radar_arnegiacomofugleramme|arnegiacomo/fugleramme]] · [link](https://github.com/arnegiacomo/fugleramme)
 
 ## Liên quan
+- [[Radar — Dự án phần cứng và mạng kết nối mã nguồn mở]]
 - [[Radar — Ứng dụng Local-first và Đời sống (chi tiết)]]
 - [[Radar — Ứng dụng Tiện ích & Tự động hóa Mã nguồn mở (chi tiết)]]
 - [[Radar — Ứng dụng Local-first và Đời sống]]

@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - LLM-as-a-Judge
 - Response-Strategy Alignment
 - Chatbot Arena
 - Non-direct Responses
 - Human Agreement
-updated: '2026-12-18'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-18'
 ---
 
 # Độ Tin cậy Hạn chế của LLM-as-a-Judge Trong Đánh giá Chiến lược Hội thoại
@@ -30,7 +30,7 @@ source_count: 1
 
 - Khảo sát trên 536 cuộc hội thoại Chatbot Arena được dán nhãn bởi nhiều LLM Judge và 112 cuộc hội thoại được dán nhãn đối chiếu bởi con người.
 - Các trợ lý LLM thường xuyên đưa ra câu trả lời trực tiếp ngay cả khi yêu cầu của người dùng bị mơ hồ hoặc thiếu thông tin quan trọng.
-- Việc sử dụng LLM Judge để kiểm toán khả năng thích ứng chiến lược của trợ lý hội thoại hiện chưa đủ độ tin cậy.
+- Việc sử dụng LLM Judge để [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|kiểm toán]] khả năng thích ứng chiến lược của trợ lý hội thoại hiện chưa đủ độ tin cậy.
 
 ## Chi tiết
 

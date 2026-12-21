@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Meta Muse
 - WhatsApp Integration
 - Google Gemini iOS
 - Spotify Integration
 - Project Vellum
-updated: '2026-12-19'
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-19'
 ---
 
 # Sự mở rộng của các Agent AI cá nhân trên thiết bị di động Meta Muse và Google
@@ -24,7 +24,7 @@ source_count: 3
 
 - **Meta Muse (Bài 52)**: Ra mắt Agent AI cá nhân Muse tại Ấn Độ trên iOS, tích hợp trực tiếp vào ứng dụng WhatsApp.
 - Kết nối với gần 20 đối tác thương hiệu lớn như Zomato, Swiggy, MakeMyTrip, Uber Parcel để đặt lịch, đặt xe, mua sắm.
-- **Google Gemini trên iOS 27.3 (Bài 53)**: Google phát hành Agent Gemini cho iOS; song song đó xuất hiện tin đồn Meta phát triển Project Vellum (số hóa/tiêu hủy sách để huấn luyện AI).
+- **Google Gemini trên [[Radar — Giới hạn dịch vụ Siri trên Apple iOS 27.3|iOS 27.3]] (Bài 53)**: Google phát hành Agent Gemini cho iOS; song song đó xuất hiện tin đồn Meta phát triển Project Vellum (số hóa/tiêu hủy sách để huấn luyện AI).
 - **So sánh thử nghiệm Spotify (Bài 55)**: Claude vượt trội hơn Gemini trong việc tạo playlist Spotify tùy chỉnh theo tâm trạng và lịch sử nghe nhạc.
 
 ## Chi tiết

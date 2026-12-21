@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - AI Cyberattacks
 - CISA
@@ -13,6 +12,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
+type: note
 updated: '2026-12-18'
 ---
 
@@ -22,7 +22,7 @@ updated: '2026-12-18'
 
 ## Vấn đề
 
-- Sự bùng nổ của các cuộc tấn công mạng tự động do AI điều khiển nhắm vào hạ tầng dịch vụ công ích và bảo hiểm thất nghiệp. · 🗓 2026-12-15
+- Sự bùng nổ của các cuộc tấn công mạng tự động do AI điều khiển nhắm vào hạ tầng dịch vụ công ích và bảo hiểm [[Radar — AI và việc làm — lập trình viên, freelancer, tổ chức|thất nghiệp]]. · 🗓 2026-12-15
 - AI có [[Radar — Quản trị và an toàn AI|rủi ro]] phá vỡ các chuẩn mã hóa bảo mật hiện hành trong vòng 6 đến 12 tháng tới. · 🗓 2026-12-15
 - Thiếu hụt nhân sự lãnh đạo được Thượng viện phê chuẩn tại cơ quan CISA và sự chậm trễ trong hiện đại hóa hạ tầng mạng quốc gia. · 🗓 2026-12-15
 

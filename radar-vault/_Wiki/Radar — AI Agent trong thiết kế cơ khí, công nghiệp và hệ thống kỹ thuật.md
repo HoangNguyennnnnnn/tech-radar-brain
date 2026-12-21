@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - WatchYourSTEP
 - Low-Altitude WAM
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-18'
+updated: '2026-12-21'
 ---
 
 # AI Agent trong thiết kế cơ khí, công nghiệp và hệ thống kỹ thuật
@@ -46,6 +46,8 @@ updated: '2026-12-18'
 - [[2026-12-18_radar_Template-Guided_General-Purpos|Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization]] · [link](https://arxiv.org/abs/2612.25247) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khung kiểm toán thiết kế cơ khí đa agent (Auditable Mechanical Design)]]
+- [[Radar — Đồng thiết kế phần cứng kẹp và bộ điều khiển bằng Agent AI]]
 - [[Radar — AI Agent Mô phỏng Đánh đổi Trong Thiết kế Kiến trúc (chi tiết)]]
 - [[Radar — AI cho thiết kế kỹ thuật — điện tử công suất, máy thuỷ lực, vật liệu in]]
 - [[Radar — Tự động hóa Thiết kế Kỹ thuật, Đô thị và Hàng không (chi tiết)]]

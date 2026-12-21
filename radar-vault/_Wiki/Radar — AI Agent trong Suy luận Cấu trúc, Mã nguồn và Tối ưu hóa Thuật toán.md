@@ -28,7 +28,7 @@ updated: '2026-12-17'
 - TRACER biến LLM thành bộ giải toán đồ thị bằng cơ chế Topology-aware Residual Attention và mã hóa bất biến hoán vị.
 - VeriMA ứng dụng kiến trúc đa đại lý kèm bộ nhớ phân tầng để tự động tạo và sửa lỗi mã Verilog/[[Radar — LLM và agent trong thiết kế, kiểm chứng phần cứng|RTL]] đạt tỷ lệ qua bài test 97.4%.
 - POGB kết hợp LLM và bộ giải ký hiệu (symbolic solver), dùng LLM đánh giá các cầu nối ngữ nghĩa khi bộ giải gặp bế tắc logic.
-- PhysAgentGym dùng các định luật vật lý làm bộ xác thực (verifier) tự động để tinh chỉnh các agent viết mã mô phỏng.
+- PhysAgentGym dùng các định luật vật lý làm bộ xác thực ([[Radar — Kiểm chứng, đánh giá và an toàn AI|verifier]]) tự động để tinh chỉnh các agent viết mã mô phỏng.
 
 ## Chi tiết
 

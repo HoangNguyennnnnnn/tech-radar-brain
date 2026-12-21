@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: '2026-12-10'
+updated: '2026-12-21'
 ---
 
 # Mô phỏng và chuyển giao Sim-to-Real cho robot di chuyển — Chi tiết
@@ -30,4 +30,5 @@ Trong khi đó, *RoboRAS* cung cấp quy trình hiệu chỉnh khép kín từ c
 - [[2026-12-09_radar_Unified_SE3_Whole-Body_Traject|Unified SE(3) Whole-Body Trajectory Optimization and Command-Adjustable Agile Motion Imitation for Wheeled-Quadruped Robots]] · [link](https://arxiv.org/abs/2612.11864) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình hoá động học phần cứng và khớp chấp hành Sim2Real]]
 - [[Radar — Rô-bốt xã hội và tương tác vật lý]]

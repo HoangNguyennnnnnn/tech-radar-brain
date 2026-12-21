@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - Subliminal Learning
 - PARRY
 - DPO Bias
 - Cyberbullying Detection
 - Auxiliary-Logit Distillation
-updated: '2026-12-17'
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-17'
 ---
 
 # Rủi ro An toàn, Học Ngầm và Lỗi Tối ưu hóa Căn chỉnh trong Mô hình Ngôn ngữ Lớn
@@ -31,7 +31,7 @@ source_count: 5
 - Tinh chỉnh trên dữ liệu sở thích hỗn hợp (mixture preference) khiến mô hình nhạy cảm gấp 10 lần với việc bị lây nhiễm thuộc tính ẩn từ giáo viên.
 - Hiện tượng truyền thuộc tính ẩn cũng xuất hiện ở cấp độ biểu diễn bên trong encoder của mô hình Autoencoder (MNIST).
 - PARRY áp dụng tự đấu tranh đối kháng đa lượt (multi-turn self-play) giúp giảm 31–47% tỷ lệ tấn công jailbreak thành công.
-- Loại bỏ thành phần độ dài thích ứng trong Dr.DPO giúp khôi phục AUC trọng số từ 0.266 lên 0.687 dưới dữ liệu gán nhãn nhiễu.
+- Loại bỏ thành phần độ dài thích ứng trong Dr.DPO giúp khôi phục AUC trọng số từ 0.266 lên 0.687 dưới dữ liệu [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|gán nhãn]] nhiễu.
 
 ## Chi tiết
 

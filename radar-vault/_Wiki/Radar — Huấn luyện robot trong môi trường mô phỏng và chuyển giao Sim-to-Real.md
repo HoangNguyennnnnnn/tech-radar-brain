@@ -14,7 +14,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-summary
 type: note
-updated: '2026-12-15'
+updated: '2026-12-21'
 ---
 
 # Huấn luyện robot trong môi trường mô phỏng và chuyển giao Sim-to-Real
@@ -28,7 +28,7 @@ updated: '2026-12-15'
 - RISC-3D chuyển đổi cảnh quét 3D Gaussian Splatting (3DGS) thành [[Radar — Agent tìm kiếm và deep research — huấn luyện, đánh giá, đa phương thức|môi trường mô phỏng]] vật lý tương tác, đạt tỷ lệ tái tạo 83% vật thể và 98.1% ổn định dưới trọng lực.
 - RePract tạo vòng lặp tự cải thiện kỹ năng phục hồi lắp ráp (assembly recovery) từ thực tế sang mô phỏng, tăng tỷ lệ thành công từ 52.3% lên 71.7%.
 - ReCaP kết hợp giữa Code-as-Policy (chạy nhanh, chi phí bằng 0) với sự hỗ trợ của LLM khi xảy ra sự cố khẩn cấp, giúp tối ưu [[Radar — Hạ tầng AI quy mô lớn — hiệu năng, chi phí, nhiệt và sự cố phần cứng|chi phí suy luận]] theo tần suất lỗi.
-- Thuật toán đệ quy tính tích vector-tensor cho đạo hàm động lực học vật thể rắn cấp 2 (Bài 3) giúp tăng tốc 16-60 lần trên robot Talos 50-DoF; mô hình Koopman song tuyến (Bài 13) cho phép phân tích độ nhạy biến đầu ra trực tiếp từ trọng số.
+- Thuật toán đệ quy tính tích vector-tensor cho đạo hàm động lực học vật thể rắn cấp 2 (Bài 3) giúp tăng tốc 16-60 lần trên robot Talos 50-DoF; mô hình [[Radar — Robot điều khiển và Điều hướng tự hành|Koopman]] song tuyến (Bài 13) cho phép phân tích độ nhạy biến đầu ra trực tiếp từ trọng số.
 
 ## Chi tiết
 
@@ -44,6 +44,7 @@ updated: '2026-12-15'
 - [[2026-12-15_radar_ReCaP_Resumable_Code_as_Policy|ReCaP: Resumable Code as Policy with On-Demand LLM Recovery]] · [link](https://arxiv.org/abs/2612.17848) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình thế giới và học chính sách ẩn cho robot]]
 - [[Radar — Mô phỏng và chuyển giao Sim-to-Real cho robot di chuyển]]
 - [[Radar — Học máy tăng cường (RL) và mô phỏng robot học]]
 - [[Radar — Trí tuệ Nhân tạo Tương tác, Robot và Hệ thống Multi-Agent]]

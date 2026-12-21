@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - Spatial Temporal Reasoning
 - Moving Regions
 - Qualitative Reasoning
 - Multi-algebra Framework
-updated: '2026-12-17'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-17'
 ---
 
 # Nghiên cứu lý thuyết chuỗi thời gian không gian định hình vùng chuyển động
@@ -24,7 +24,7 @@ source_count: 1
 - Nghiên cứu tập trung vào chuỗi thời gian định tính của thông tin địa hình/thái không gian đối với các vùng chuyển động có kích thước không đổi.
 - Sử dụng khung làm việc đa đại số (multi-algebra framework) để định hình diễn biến tại các điểm thời gian liên tiếp.
 - Chứng minh rằng khác với các vùng có kích thước thay đổi, không gian các vùng chuyển động kích thước cố định tồn tại các phân đoạn đại số xử lý được (tractable fragments) chứa toàn bộ các quan hệ cơ bản.
-- Đóng góp cơ sở lý thuyết cho các bài toán suy luận không gian-thời gian trong trí tuệ nhân tạo và hệ thống địa lý.
+- Đóng góp cơ sở lý thuyết cho các bài toán [[Radar — VLM cho video và suy luận không gian|suy luận không gian]]-thời gian trong trí tuệ nhân tạo và hệ thống địa lý.
 
 ## Chi tiết
 

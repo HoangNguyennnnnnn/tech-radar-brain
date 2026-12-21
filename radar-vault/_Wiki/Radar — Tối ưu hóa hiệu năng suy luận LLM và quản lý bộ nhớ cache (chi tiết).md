@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-20
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-20
 ---
 
 # Tối ưu hóa hiệu năng suy luận LLM và quản lý bộ nhớ cache — Chi tiết
@@ -12,9 +16,9 @@ source_count: 4
 
 ## Tổng hợp đầy đủ
 
-Tối ưu hiệu năng vận hành và suy luận LLM trên thực địa:
+Tối ưu hiệu năng vận hành và [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|suy luận LLM]] trên thực địa:
 
-- **Closed-Book Thinking cho suy luận ngữ cảnh dài:** Với tài liệu dài, việc đọc KV cache ở mỗi token decode gây tốn kém chi phí. Giao thức Closed-book thinking yêu cầu mô hình gọi công cụ ghi lại các dữ liệu cần thiết, sau đó ẩn hoàn toàn tài liệu và bỏ qua KV cache của nó trong các bước suy luận còn lại. Kỹ thuật này giúp giữ nguyên độ chính xác nhưng giảm thời gian giải mã tính toán xuống hơn 5 lần.
+- **[[Radar — Tối ưu hóa hiệu năng suy luận LLM và quản lý bộ nhớ cache|Closed-Book Thinking]] cho suy luận ngữ cảnh dài:** Với tài liệu dài, việc đọc KV cache ở mỗi token decode gây tốn kém chi phí. Giao thức Closed-book thinking yêu cầu mô hình gọi công cụ ghi lại các dữ liệu cần thiết, sau đó ẩn hoàn toàn tài liệu và bỏ qua KV cache của nó trong các bước suy luận còn lại. Kỹ thuật này giúp giữ nguyên độ chính xác nhưng giảm thời gian giải mã tính toán xuống hơn 5 lần.
 - **Cache ngữ nghĩa AstralCache:** Các hệ thống cache ngữ nghĩa hiện tại thường bỏ qua thông tin tương trợ hoặc xung đột giữa các phản hồi gần giống nhau. AstralCache sử dụng Shapley values để tính toán mức độ đóng góp bằng chứng của từng phản hồi trong cache và học từ phản hồi xác minh, đạt tỷ lệ tái sử dụng phản hồi chính xác vượt trội so với các baseline.
 - **Điều hướng theo độ khó DA-ITS:** Thay vì áp dụng vector điều hướng (steering vector) cố định, DA-ITS xác định các mẫu dữ liệu khó thông qua chỉ số pointwise v-usable information (PVI) trong ngữ cảnh, từ đó xây dựng vector điều hướng tập trung vào các mẫu khó, giúp tăng điểm Macro-F1 trên các bài toán sinh y tế và lâm sàng.
 - **Giảm tranh chấp tài nguyên trên thiết bị (On-Device Contention):** Khi chạy LLM (Qwen2.5-1.5B) song song với ứng dụng nặng (game 3D) trên điện thoại như Samsung Galaxy S25, FPS của game bị sụt giảm từ 90 xuống 28 và dễ bị tràn bộ nhớ (OOM). Khung giải pháp mới tự động điều chỉnh bộ nhớ GPU, nén KV cache dựa trên hàm dự đoán chất lượng (Quality Cost Function - QCF) và từ chối nén khi chất lượng bị đe dọa, giúp duy trì FPS game trên 95.6% và triệt tiêu lỗi sụt OOM.

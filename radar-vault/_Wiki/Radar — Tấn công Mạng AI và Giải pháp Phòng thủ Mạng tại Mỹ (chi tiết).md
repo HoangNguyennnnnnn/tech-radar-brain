@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-updated: '2026-12-17'
+updated: '2026-12-21'
 status: draft
 source_count: 4
 ---
@@ -27,4 +27,5 @@ Tình hình an ninh mạng tại Mỹ đang diễn biến phức tạp do sự x
 - [[2026-12-15_radar_Maryland_declares_state_of_eme|Maryland declares state of emergency over AI-driven cyber-attacks]] · [link](https://digestai.news/story/maryland-declares-state-of-emergency-over-ai-driven-cyber-attacks?utm_source=rss) · 📅 Fri, 11 Dec 2026 21:17:05 GMT
 
 ## Liên quan
+- [[Radar — Gia tăng nguy cơ tấn công mạng hỗ trợ bởi AI và phản ứng của Chính phủ Mỹ]]
 - [[Radar — Cuộc tấn công mạng bằng công cụ AI nhắm vào hãng bảo hiểm Allstate]]

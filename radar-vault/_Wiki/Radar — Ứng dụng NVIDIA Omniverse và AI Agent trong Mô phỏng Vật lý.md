@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - NVIDIA Omniverse
 - GPT-6 Astra
 - NVIDIA Brev
 - Sparsha Srinath
 - SimReady Assets
-updated: '2026-12-15'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-15'
 ---
 
 # Ứng dụng NVIDIA Omniverse và AI Agent trong Mô phỏng Vật lý
@@ -22,7 +22,7 @@ source_count: 1
 
 ## Điểm chính
 
-- Các nhà phát triển kết hợp AI Agent với thư viện NVIDIA Omniverse để tự động hóa việc xây dựng ứng dụng mô phỏng.
+- Các nhà phát triển kết hợp [[AI Agent]] với thư viện NVIDIA Omniverse để tự động hóa việc xây dựng ứng dụng mô phỏng.
 - Lập trình viên Sparsha Srinath phát triển dự án "Quack Café" mô phỏng phản ứng dây chuyền vật lý trong bếp ảo.
 - Sử dụng GPT-6 Astra thông qua Codex và GPU đám mây trên NVIDIA Brev để tạo mã mô phỏng và kiểm thử tương tác.
 - Định hướng mô hình AI tận dụng tài sản có sẵn (SimReady assets) thay vì tự tạo linh kiện tùy chỉnh bất hợp lý.

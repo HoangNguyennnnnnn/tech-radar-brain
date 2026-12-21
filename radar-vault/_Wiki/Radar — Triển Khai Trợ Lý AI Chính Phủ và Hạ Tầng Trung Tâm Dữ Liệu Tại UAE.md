@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - UAE Mira Lab
 - Trợ lý chính phủ AI
 - Vertiv
 - Hạ tầng trung tâm dữ liệu
 - PowerBar
-updated: '2026-12-18'
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-18'
 ---
 
 # Triển Khai Trợ Lý AI Chính Phủ và Hạ Tầng Trung Tâm Dữ Liệu Tại UAE
@@ -22,7 +22,7 @@ source_count: 2
 
 ## Điểm chính
 
-- UAE mở phòng thử nghiệm Mira Lab cho phép công chúng trải nghiệm và góp ý dịch vụ công AI từ 27 cơ quan liên bang trước khi phát hành chính thức vào tháng 3/2027.
+- [[Radar — Hạ tầng trung tâm dữ liệu AI Khazna tại UAE|UAE]] mở phòng thử nghiệm Mira Lab cho phép công chúng trải nghiệm và góp ý dịch vụ công AI từ 27 cơ quan liên bang trước khi phát hành chính thức vào tháng 3/2027.
 - Người dân có thể thử nghiệm đổi hộ chiếu, gia hạn căn cước, trả tiền phạt giao thông và đặt lịch khám bệnh thông qua trợ lý AI Mira.
 - Tập đoàn Vertiv khai trương nhà máy thứ hai tại Ras Al Khaimah (UAE) chuyên sản xuất hệ thống phân phối điện PowerBar cho trung tâm dữ liệu AI.
 - Nhà máy mới giúp Vertiv tăng 120% năng lực sản xuất hệ thống PowerBar tại khu vực Trung Đông.

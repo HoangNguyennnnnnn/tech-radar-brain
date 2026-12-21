@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Samsung
 - Mạng di động Robot
 - OpenAI South Korea
 - Jung Ki-hyun
 - HD Hyundai
-updated: '2026-12-18'
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-18'
 ---
 
 # Mạng Di Động Cho Robot Công Nghiệp và Nhân Sự Lãnh Đạo OpenAI Tại Hàn Quốc
@@ -24,7 +24,7 @@ source_count: 2
 
 - Samsung triển khai thành công thiết bị mạng di động chuyên dụng kết nối robot tại hai cơ sở công nghiệp của HD Hyundai và SK Incheon Petrochem.
 - Mạng di động hỗ trợ kết nối robot hàn 4 chân trong xưởng đóng tàu và robot tuần tra phát hiện sự cố cháy nổ theo thời gian thực.
-- OpenAI bổ nhiệm Jung Ki-hyun (cựu Phó Chủ tịch LG Electronics, cựu Giám đốc Meta Korea) làm Tổng Giám đốc chi nhánh Hàn Quốc phụ trách mảng người tiêu dùng.
+- OpenAI bổ nhiệm Jung Ki-hyun (cựu Phó Chủ tịch LG Electronics, cựu Giám đốc Meta Korea) làm Tổng Giám đốc chi nhánh [[Radar — Phong trào Phổ cập và Thi đấu AI Toàn dân tại Hàn Quốc|Hàn Quốc]] phụ trách mảng người tiêu dùng.
 
 ## Chi tiết
 

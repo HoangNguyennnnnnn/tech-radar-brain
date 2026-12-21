@@ -1,5 +1,4 @@
 ---
-type: note
 source_count: 2
 status: draft
 tags:
@@ -7,6 +6,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-12-18'
 ---
 
@@ -16,7 +16,7 @@ updated: '2026-12-18'
 
 ## Tổng hợp đầy đủ
 
-Tại [[Radar — Quản lý Pháp lý và Giám sát AI Chatbot tại Anh và Châu Âu|Châu Âu]] (bài 46), AWS và Azure trở thành những dịch vụ điện toán đám mây đầu tiên bị gán nhãn "gatekeeper" theo Đạo luật Thị trường Kỹ thuật số (DMA), buộc hai công ty phải tuân thủ các quy định chống độc quyền trong 6 tháng. 
+Tại [[Radar — Quản lý Pháp lý và Giám sát AI Chatbot tại Anh và Châu Âu|Châu Âu]] (bài 46), AWS và [[Radar — Rủi ro tạm khóa tài khoản đám mây bất ngờ khi sử dụng AI API|Azure]] trở thành những dịch vụ điện toán đám mây đầu tiên bị gán nhãn "gatekeeper" theo Đạo luật Thị trường Kỹ thuật số (DMA), buộc hai công ty phải tuân thủ các quy định chống độc quyền trong 6 tháng. 
 
 Tại Anh (bài 59), chính phủ đề xuất bổ sung mảng "dịch vụ AI" vào Đạo luật An toàn Trực tuyến nhằm lấp khoảng trống pháp lý đối với các chatbot sinh nội dung trực tiếp như Grok. Theo đó, Ofcom sẽ kiểm soát rủi ro liên quan đến nội dung giả mạo, lừa đảo, lăng mạ hoặc xâm phạm quyền riêng tư, áp đặt hình phạt tài chính nặng với các nền tảng không đáp ứng yêu cầu bảo vệ người dùng.
 

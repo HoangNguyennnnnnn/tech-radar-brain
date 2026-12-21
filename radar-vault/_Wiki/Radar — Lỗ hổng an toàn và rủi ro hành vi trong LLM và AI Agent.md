@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Opus 5.5
 - Alignment Failure
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-15'
+updated: '2026-12-21'
 ---
 
 # Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent
@@ -54,6 +54,7 @@ updated: '2026-12-15'
 - [[2026-12-04_radar_I_Know_Better_Than_You_Evaluat|"I Know Better Than You" : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows]] · [link](https://arxiv.org/abs/2612.03914) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Kiểm toán tự động và giám sát an toàn hệ thống AI]]
 - [[Radar — Rủi ro rò rỉ thông tin định danh cá nhân trên các mô hình AI đa thức (chi tiết)]]
 - [[Radar — Đánh giá năng lực, độ tin cậy và các lỗ hổng của LLM-Agent]]
 - [[Radar — Bất cập Bảo mật và Sai lệch Ngôn ngữ-Chữ viết trên các Mô hình AI]]

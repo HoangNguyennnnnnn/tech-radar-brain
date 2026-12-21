@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - MinervaE
 - Layer Pruning
 - Weight-space programming
 - D\'ej\`a Vu
 - IMPACT
-updated: '2026-12-19'
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-19'
 ---
 
 # Đánh giá và huấn luyện mô hình ngôn ngữ
@@ -22,7 +22,7 @@ source_count: 15
 
 ## Điểm chính
 
-- **MinervaE**: Mô hình MoE 20B đa ngôn ngữ sử dụng hai ngôn ngữ trục (Anh và Ý) để tối ưu hóa hiệu quả huấn luyện.
+- **MinervaE**: Mô hình MoE 20B [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] sử dụng hai ngôn ngữ trục (Anh và Ý) để tối ưu hóa hiệu quả huấn luyện.
 - **D\'ej\`a Vu**: Phương pháp đo lường tỷ lệ văn bản do AI tạo ra trong dữ liệu huấn luyện bằng cách sử dụng chính mô hình đó.
 - **Layer Pruning**: Việc cắt tỉa lớp mô hình làm mất khả năng định dạng câu trả lời (letter format) hơn là mất kiến thức thực tế.
 - **Weight-space programming (WSP)**: Khả năng đọc/ghi trọng số mạng thần kinh của LLM được cải thiện đáng kể khi kết hợp với công cụ bên ngoài và huấn luyện suy luận (reasoning).

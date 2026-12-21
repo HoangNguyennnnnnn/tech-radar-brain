@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 14
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-16
+updated: '2026-12-21'
 ---
 
 # Hạ tầng AI và Cuộc đua chip bán dẫn — Chi tiết
@@ -33,3 +33,7 @@ Cuộc đua hạ tầng AI đang tiêu tốn nguồn lực khổng lồ. Các c�
 - [[2026-12-16_radar_Alibaba_partners_firm_rented_s|Alibaba partner’s firm rented servers from executive charged in US Nvidia case]] · [link](https://www.aiaffairs.com/government/alibaba-executive-shanghai-firm-nvidia-chip-investigation/) · 📅 Tue, 15 Dec 2026 09:15:56 +0000
 - [[2026-12-16_radar_Nvidia_pauses_China_AI_chip_sh|Nvidia pauses China AI chip shipments, cancels December RTX Pro 5500 deliveries]] · [link](https://www.aiaffairs.com/government/nvidia-suspends-china-chip-shipments-december-deliveries/) · 📅 Tue, 15 Dec 2026 06:30:56 +0000
 - [[2026-12-16_radar_Baidu_reportedly_trained_an_AI|Baidu reportedly trained an AI model on 6,144 banned Nvidia B300 GPUs]] · [link](https://digestai.news/story/baidu-reportedly-trained-an-ai-model-on-6-144-banned-nvidia-b300-gpus?utm_source=rss) · 📅 Sun, 13 Dec 2026 12:05:00 GMT
+
+## Liên quan
+- [[Radar — Chuỗi cung ứng chip AI toàn cầu và thế giằng co công nghệ]]
+- [[Radar — Tranh Chấp Chuỗi Cung Ứng Chip AI, Kiểm Soát Xuất Khẩu và Thiếu Hụt Lao Động]]

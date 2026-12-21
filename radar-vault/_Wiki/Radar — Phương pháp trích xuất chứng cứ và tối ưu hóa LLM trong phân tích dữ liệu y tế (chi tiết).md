@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-20
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-20
 ---
 
 # Phương pháp trích xuất chứng cứ và tối ưu hóa LLM trong phân tích dữ liệu y tế — Chi tiết
@@ -12,7 +16,7 @@ source_count: 6
 
 ## Tổng hợp đầy đủ
 
-Nhóm các nghiên cứu tập trung tối ưu hóa và nâng cấp năng lực của LLM/SLM trong ứng dụng y tế lâm sàng:
+Nhóm các nghiên cứu tập trung tối ưu hóa và nâng cấp năng lực của LLM/[[Radar — Phương pháp trích xuất chứng cứ và tối ưu hóa LLM trong phân tích dữ liệu y tế|SLM]] trong ứng dụng y tế lâm sàng:
 
 - **Tối ưu hóa ghi chú lâm sàng cho SLM:** Phương pháp chọn lọc chứng cứ theo bài toán giúp cắt giảm 63–91% độ dài ngữ cảnh ghi chú y khoa. Khi thử nghiệm trên các mô hình 4B SLM để dự báo tỷ lệ tử vong và tái nhập viện, việc thu gọn ngữ cảnh giúp giảm đáng kể bộ nhớ đỉnh (peak memory) và độ trễ tính toán.
 - **Tận dụng hồ sơ bệnh nhân tương tự (Longitudinal EHRs):** Sử dụng các mô hình nền tảng tạo embedding truy xuất các bệnh nhân có nét tương đồng trong cơ sở dữ liệu MIMIC-IV v2.2. Khi cung cấp dữ liệu này cho Gemma-4 26B và Nemotron-3-Super 120B, chỉ số AUROC dự đoán việc nằm viện kéo dài (LongLOS) và chuyển khoa hồi sức (ICUTransfer) tăng vượt trội so với chỉ dùng dữ liệu của chính bệnh nhân đó.

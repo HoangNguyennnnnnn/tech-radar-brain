@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Pydantic AI
 - Agno
@@ -9,33 +8,39 @@ aliases:
 - iFixAi
 - Agency Agents
 - pstack-claude
-source_count: 11
+- Enmacc
+- Knolo
+source_count: 15
 status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/xu-hướng
+- radar-kind/thông-tin
 - radar-summary
-updated: '2026-12-09'
+type: note
+updated: '2026-12-21'
 ---
 
 # Khung phát triển (Framework) & Nền tảng Quản lý AI Agent
 
-> 📈 Xu hướng · 11 nguồn · 🗓 🔄 Cập nhật 2026-10-09
+> 📄 Thông tin · 15 nguồn · 🗓 🔄 Cập nhật 2026-12-21
 
 ## Điểm chính
 
-- Xu hướng chuyển dịch mạnh mẽ sang các framework xây dựng [[AI Agent]] có tính định hình kiểu dữ liệu (typed) và quản lý tập trung.
-- Pydantic AI cung cấp SDK hướng đối tượng, hỗ trợ định kiểu đầu cuối (end-to-end typed) cho toàn bộ vòng lặp agent trong Python.
-- Agno (Agno SDK & AgentOS) hỗ trợ xây dựng, vận hành và quản lý các nền tảng agent tự chủ với giao diện web UI.
-- VoltAgent mang đến giải pháp toàn diện cho TypeScript với framework mã nguồn mở và bảng điều khiển VoltOps Console để giám sát.
-- Các công cụ như Agency Agents và pstack-claude giúp chuẩn hóa, cài đặt và tối ưu hóa quy trình làm việc của agent trên nhiều môi trường khác nhau.
+- Enmacc gọi vốn thành công 75 triệu EUR để phát triển các AI agent giao dịch hàng hóa năng lượng.
+- MarkTechPost công bố xếp hạng các agent framework hàng đầu: LangGraph, OpenAI Agents SDK, Mastra và Pydantic AI.
+- Dự án mã nguồn mở Knolo 6.2.0 ra mắt khung chia sẻ tri thức xác minh được giữa các AI agent mà không cần cơ sở dữ liệu vector.
+- Moli phát hành trình duyệt headless viết bằng Rust dành riêng cho các tác vụ tự động hóa của [[AI Agent]].
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent (chi tiết)|Khung phát triển (Framework) & Nền tảng Quản lý AI Agent — chi tiết]]
 
-## Nguồn (11)
+## Nguồn (15)
+- [[2026-12-21_radar_Enmacc_raises_75_million_led_b|Enmacc raises €75 million led by Sixth Street for commodity trading AI agents]] · [link](https://digestai.news/story/enmacc-raises-75-million-led-by-sixth-street-for-commodity-trading-ai?utm_source=rss) · 📅 Sun, 20 Dec 2026 06:40:00 GMT
+- [[2026-12-21_radar_HiveForensics-AIknolo-core|HiveForensics-AI/knolo-core]] · [link](https://github.com/HiveForensics-AI/knolo-core)
+- [[2026-12-21_radar_MarkTechPost_ranks_top_AI_agen|MarkTechPost ranks top AI agent frameworks for 2026]] · [link](https://digestai.news/story/marktechpost-ranks-top-ai-agent-frameworks-for-2026?utm_source=rss) · 📅 Sun, 20 Dec 2026 15:20:41 GMT
+- [[2026-12-20_radar_lexmountmoli|lexmount/moli]] · [link](https://github.com/lexmount/moli)
 - [[2026-10-08_radar_msitarzewskiagency-agents-app|msitarzewski/agency-agents-app]] · [link](https://github.com/msitarzewski/agency-agents-app)
 - [[2026-10-06_radar_michael-denyerpstack-claude|michael-denyer/pstack-claude]] · [link](https://github.com/michael-denyer/pstack-claude)
 - [[2026-10-05_radar_agno-agiagno|agno-agi/agno]] · [link](https://github.com/agno-agi/agno)
@@ -49,8 +54,4 @@ updated: '2026-12-09'
 - [[2026-10-02_radar_colbymchenrycodegraph|colbymchenry/codegraph]] · [link](https://github.com/colbymchenry/codegraph)
 
 ## Liên quan
-- [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)]]
-- [[Radar — Nền tảng và Công cụ Phát triển AI Agent]]
-- [[Radar — Khung phát triển và Cổng kết nối Agent (Agent Frameworks & Gateways)]]
-- [[Radar — Hệ sinh thái AI Agent & Khung phát triển (Agent Ecosystem & Frameworks)]]
-- [[Radar — Khung phát triển và Môi trường chạy AI Agent]]
+- [[Radar — Khung phát triển (Framework) & Nền tảng triển khai AI Agent]]

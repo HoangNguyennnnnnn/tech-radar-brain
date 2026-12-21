@@ -12,7 +12,7 @@ aliases:
 - Physics Dogma
 - ABB OmniCore
 - Jetson Orin Nano Super
-updated: '2026-12-17'
+updated: '2026-12-21'
 status: draft
 source_count: 6
 ---
@@ -42,6 +42,7 @@ source_count: 6
 - [[2026-12-17_radar_Ash_drives_a_real_robot_arm_fr|Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation]] · [link](https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm) · 📅 Tue, 15 Dec 2026 15:47:52 GMT
 
 ## Liên quan
+- [[Radar — Điều hướng và điều khiển robot tự hành]]
 - [[Radar — Mạng Di Động Cho Robot Công Nghiệp và Nhân Sự Lãnh Đạo OpenAI Tại Hàn Quốc]]
 - [[Radar — Các ứng dụng và thiết bị robot trong thương mại và y tế]]
 - [[Radar — Cảm biến và phương pháp nhận thức cho robot di động và humanoid]]

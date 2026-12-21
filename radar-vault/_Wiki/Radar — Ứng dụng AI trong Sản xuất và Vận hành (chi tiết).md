@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-20
-status: draft
 source_count: 12
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-12-20
 ---
 
 # Ứng dụng AI trong Sản xuất và Vận hành — Chi tiết
@@ -12,7 +16,7 @@ source_count: 12
 
 ## Tổng hợp đầy đủ
 
-AI đang thâm nhập sâu vào các ngành công nghiệp truyền thống từ sản xuất may mặc đến quản lý không lưu. Trong khi các công cụ như robot của LionsBot hay dây chuyền của CreateMe giúp tối ưu hóa sản xuất, thì việc áp dụng AI vào các lĩnh vực nhạy cảm như hàng không (FAA) đang gặp phải sự phản kháng mạnh mẽ do thiếu quy trình kiểm soát và đào tạo. Ngoài ra, việc sử dụng AI trong thương mại (người mẫu ảo) đang tạo ra các vấn đề về tính minh bạch và đạo đức kinh doanh.
+AI đang thâm nhập sâu vào các ngành công nghiệp truyền thống từ sản xuất may mặc đến quản lý không lưu. Trong khi các công cụ như robot của [[Radar — Ứng dụng AI trong Sản xuất và Vận hành|LionsBot]] hay dây chuyền của CreateMe giúp tối ưu hóa sản xuất, thì việc áp dụng AI vào các lĩnh vực nhạy cảm như hàng không (FAA) đang gặp phải sự phản kháng mạnh mẽ do thiếu quy trình kiểm soát và đào tạo. Ngoài ra, việc sử dụng AI trong thương mại (người mẫu ảo) đang tạo ra các vấn đề về tính minh bạch và đạo đức [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]].
 
 ## Nguồn (12)
 - [[2026-12-18_radar_Autonomy_Levels_of_AI_in_Busin|Autonomy Levels of AI in Business Operations]] · [link](https://arxiv.org/abs/2612.25861) · 📅 Thu, 17 Dec 2026 00:00:00 -0500

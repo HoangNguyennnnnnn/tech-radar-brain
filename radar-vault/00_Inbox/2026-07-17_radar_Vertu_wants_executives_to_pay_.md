@@ -83,6 +83,10 @@ Thinking Machines launches its real-time AI model in limited preview
 
 Connie Loizos 
 
+UC Berkeley professor launches platform to help academics protect and publish their work in the AI age 
+
+Julie Bort 
+
 Oracle said it immediately sold Microsoft’s abandoned GPUs 
 
 Julie Bort 
@@ -101,8 +105,4 @@ Sarah Perez
 
 This iPhone app re-creates the iPod — and turns the Duo into an iTunes library 
 
-Sarah Perez 
-
-The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’ 
-
-Connie Loizos
+Sarah Perez

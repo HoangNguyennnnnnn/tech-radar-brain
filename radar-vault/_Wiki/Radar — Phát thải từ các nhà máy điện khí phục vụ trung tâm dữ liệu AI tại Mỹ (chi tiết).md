@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-17
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-12-17
 ---
 
 # Phát thải từ các nhà máy điện khí phục vụ trung tâm dữ liệu AI tại Mỹ — Chi tiết
@@ -12,7 +16,7 @@ source_count: 1
 
 ## Tổng hợp đầy đủ
 
-Báo cáo từ tổ chức Environmental Integrity Project cảnh báo về làn sóng xây dựng các nhà máy điện khí độc lập không đấu nối lưới điện chung để cấp nguồn cho trung tâm dữ liệu AI. Các nhà máy này phát thải lượng lớn oxit nitơ và hợp chất hữu cơ dễ bay hơi, gây ảnh hưởng nghiêm trọng đến chất lượng không khí tại các bang như Texas (53 nhà máy), Utah (13) và Ohio (12).
+Báo cáo từ tổ chức [[Radar — Phát thải từ các nhà máy điện khí phục vụ trung tâm dữ liệu AI tại Mỹ|Environmental Integrity Project]] cảnh báo về làn sóng xây dựng các nhà máy điện khí độc lập không đấu nối lưới điện chung để cấp nguồn cho trung tâm dữ liệu AI. Các nhà máy này phát thải lượng lớn oxit nitơ và hợp chất hữu cơ dễ bay hơi, gây ảnh hưởng nghiêm trọng đến chất lượng không khí tại các bang như Texas (53 nhà máy), Utah (13) và Ohio (12).
 
 ---
 

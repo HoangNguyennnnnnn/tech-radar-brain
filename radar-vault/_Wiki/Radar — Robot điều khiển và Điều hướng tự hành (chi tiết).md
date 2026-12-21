@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-20
-status: draft
 source_count: 24
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-20
 ---
 
 # Robot điều khiển và Điều hướng tự hành — Chi tiết
@@ -16,9 +20,9 @@ source_count: 24
 
 Các nghiên cứu này giải quyết các thách thức về độ tin cậy trong môi trường thực tế. Nhóm nghiên cứu về điều khiển (1, 4) tập trung vào việc đảm bảo tính ổn định của hệ thống khi có nhiễu hoặc thay đổi cấu hình (như [[Radar — Robot điều khiển và Điều hướng tự hành|quadrotor]] gắn thêm cánh tay robot). Trong lĩnh vực điều khiển robot, xu hướng hiện nay là kết hợp mô hình vật lý truyền thống với học máy hiện đại; các nghiên cứu như DA-PHNO hay mô hình dự đoán tiêu thụ năng lượng (EC) cho thấy xu hướng tích hợp kiến thức vật lý vào mạng thần kinh để tăng độ chính xác.
 
-Trong lĩnh vực điều hướng, các giải pháp như HeadFreeVLN (3) và DCTM-RRT (14) cho thấy xu hướng tách biệt giữa chính sách điều hướng và cơ chế vận hành vật lý để giảm thiểu sai số do nhiễu truyền động. Bên cạnh đó, các giải pháp như AnchorNav hay ATHENA cho thấy khả năng sử dụng mô hình ngôn ngữ lớn (VLM) để lập kế hoạch hành động mà không cần thiết kế riêng cho từng tác vụ.
+Trong lĩnh vực điều hướng, các giải pháp như [[Radar — Robot điều khiển và Điều hướng tự hành|HeadFreeVLN]] (3) và DCTM-RRT (14) cho thấy xu hướng tách biệt giữa chính sách điều hướng và cơ chế vận hành vật lý để giảm thiểu sai số do nhiễu truyền động. Bên cạnh đó, các giải pháp như AnchorNav hay ATHENA cho thấy khả năng sử dụng mô hình ngôn ngữ lớn (VLM) để lập kế hoạch hành động mà không cần thiết kế riêng cho từng tác vụ.
 
-Đặc biệt, các hệ thống đa robot đang được tối ưu hóa để phối hợp đẩy vật thể (11, 15) thông qua việc lựa chọn điểm tiếp xúc và phân bổ lực thay vì chỉ dựa vào các thuật toán học máy thuần túy. Ngoài ra, việc sử dụng tín hiệu âm thanh để nhận diện tiếp xúc (Acoustic Video) đang mở ra hướng đi mới cho các tác vụ lắp ráp hoặc cầm nắm mà thị giác máy tính thông thường bị hạn chế.
+Đặc biệt, các hệ thống đa robot đang được tối ưu hóa để phối hợp đẩy vật thể (11, 15) thông qua việc lựa chọn điểm tiếp xúc và phân bổ lực thay vì chỉ dựa vào các thuật toán học máy thuần túy. Ngoài ra, việc sử dụng tín hiệu âm thanh để nhận diện tiếp xúc (Acoustic Video) đang mở ra hướng đi mới cho các tác vụ lắp ráp hoặc cầm nắm mà [[Thị giác Máy tính]] thông thường bị hạn chế.
 
 ## Nguồn (24)
 - [[2026-12-19_radar_Real-Time_Residual-Stabilized_|Real-Time Residual-Stabilized Cartesian Backbone Dynamics for Planar Tendon-Driven Continuum Robots]] · [link](https://arxiv.org/abs/2612.28708) · 📅 Fri, 18 Dec 2026 00:00:00 -0500

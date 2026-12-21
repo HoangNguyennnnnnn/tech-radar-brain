@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Portal
 - EfficientJev
@@ -16,9 +10,15 @@ aliases:
 - Renoise Consistency
 - ODFuse
 - LEAP
-updated: '2026-12-19'
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-19'
 ---
 
 # Tối ưu hóa suy luận và hiệu năng mô hình
@@ -28,7 +28,7 @@ source_count: 15
 ## Điểm chính
 
 - **ReBasis**: Phương pháp không cần huấn luyện giúp giảm 4-6x bộ nhớ trạng thái tái phát (recurrent state) trong các mô hình Hybrid LLM.
-- **SelfLoop-RL**: Kỹ thuật tối ưu hóa độ dài chuỗi suy luận, giúp tiết kiệm token đáng kể mà vẫn duy trì độ chính xác.
+- **SelfLoop-RL**: [[Radar — Kỹ thuật Tối ưu hóa, Huấn luyện và Tinh chỉnh Mô hình AI|Kỹ thuật tối ưu hóa]] độ dài chuỗi suy luận, giúp tiết kiệm token đáng kể mà vẫn duy trì độ chính xác.
 - **Renoise Consistency**: Phương pháp hậu xử lý cho Diffusion LLM giúp giảm 25,85% bước tính toán.
 - **ODFuse**: Kỹ thuật gợi ý (prompt-only) giúp giảm 27-78% số bước thực thi cho các tác nhân (agent) sử dụng công cụ.
 - **LEAP**: Sử dụng MCTS để tối ưu hóa cấu trúc mô hình dự thảo (draft model) trong suy luận suy đoán (speculative decoding), tăng tốc 1,7-2x.

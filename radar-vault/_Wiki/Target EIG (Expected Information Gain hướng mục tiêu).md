@@ -1,19 +1,20 @@
 ---
-type: concept
-tags:
-- type/concept
-sources:
-- 2026-09-24_radar_Targeted_Review_for_AI-Assiste
-updated: '2026-12-14'
-status: draft
-source_count: 1
 aliases:
 - Target EIG
 - Expected Information Gain
 - EIG
 - Bayesian experimental design
 - BALD
-summary: "Tiêu chí chọn dữ liệu cần gán nhãn theo mức giảm bất định của đại lượng mục tiêu (Bayesian experimental design); so sánh với BALD, PPU, max-score"
+source_count: 1
+sources:
+- 2026-09-24_radar_Targeted_Review_for_AI-Assiste
+status: draft
+summary: Tiêu chí chọn dữ liệu cần gán nhãn theo mức giảm bất định của đại lượng mục
+  tiêu (Bayesian experimental design); so sánh với BALD, PPU, max-score
+tags:
+- type/concept
+type: concept
+updated: '2026-12-14'
 ---
 
 # Target EIG (Expected Information Gain hướng mục tiêu)
@@ -54,7 +55,7 @@ Kết quả cụ thể: để đạt cả 4 ngưỡng đồng thuận, Target EI
 
 ## Khác "active learning" thông thường
 
-Active learning chọn nhãn để **mô hình phân loại** học tốt hơn. Target EIG chọn nhãn để **câu trả lời cuối cùng** (ở đây là kết luận sinh thái) bớt bất định — nhãn được lấy **cố ý không đại diện**. Ý tưởng tổng quát áp dụng được cho mọi quy trình "AI gán nhãn → thống kê → kết luận", không riêng sinh thái.
+Active learning chọn nhãn để **mô hình phân loại** học tốt hơn. Target EIG chọn nhãn để **câu trả lời cuối cùng** (ở đây là kết luận sinh thái) bớt bất định — nhãn được lấy **cố ý không đại diện**. Ý tưởng tổng quát áp dụng được cho mọi quy trình "AI [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|gán nhãn]] → thống kê → kết luận", không riêng sinh thái.
 
 ## Liên quan
-- [[ACORN (Active Continuous-Score Occupancy Modeling)]] · Suy luận khoa học có ML trợ giúp (ML-assisted inference)
+- [[ACORN (Active Continuous-Score Occupancy Modeling)]] · [[Suy luận khoa học có ML trợ giúp (ML-assisted inference)]]

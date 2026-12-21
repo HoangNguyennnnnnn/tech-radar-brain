@@ -1,22 +1,23 @@
 ---
-type: concept
-tags:
-- type/concept
-sources:
-- 2026-12-18_arxiv_261039302_Proving_and_Improving_the_Plat
-updated: '2026-12-18'
-status: draft
-source_count: 1
 aliases:
 - Platonic Representation Theorem
 - Proving and Improving the Platonic Representation Hypothesis with JEPAs
 - arXiv 2610.39302
-summary: "Bài arXiv 2610.39302: JEPA huấn luyện riêng trên nhiều modality với good views học cùng biểu diễn tới một phép xoay; 109M text JEPA vượt LLM 72B về căn chỉnh"
+source_count: 1
+sources:
+- 2026-12-18_arxiv_261039302_Proving_and_Improving_the_Plat
+status: draft
+summary: 'Bài arXiv 2610.39302: JEPA huấn luyện riêng trên nhiều modality với good
+  views học cùng biểu diễn tới một phép xoay; 109M text JEPA vượt LLM 72B về căn chỉnh'
+tags:
+- type/concept
+type: concept
+updated: '2026-12-18'
 ---
 
 # Định lý biểu diễn Platonic (Balestriero & LeCun)
 
-Bài *"Proving and Improving the Platonic Representation Hypothesis with JEPAs"* — Randall Balestriero (Brown, AMI Labs), Yann LeCun (NYU, AMI Labs), arXiv 2610.39302, 2026-10-29. Mục tiêu: biến Giả thuyết biểu diễn Platonic (PRH) từ quan sát thành định lý cho JEPA, rồi dùng định lý để *cải thiện* độ căn chỉnh.
+Bài *"Proving and Improving the Platonic Representation Hypothesis with JEPAs"* — Randall Balestriero (Brown, AMI Labs), Yann LeCun (NYU, AMI Labs), arXiv 2610.39302, 2026-10-29. Mục tiêu: biến [[Giả thuyết biểu diễn Platonic (PRH)]] từ quan sát thành định lý cho JEPA, rồi dùng định lý để *cải thiện* độ căn chỉnh.
 
 ## Mô hình lý tưởng
 - Thế giới là tập hữu hạn trạng thái z với xác suất p(z) > 0; mỗi modality m quan sát qua phép hiển thị **đơn ánh** x = g_m(z) (pixel của ảnh, token của caption).
@@ -27,7 +28,7 @@ Bài *"Proving and Improving the Platonic Representation Hypothesis with JEPAs"*
 1. **Định lý biểu diễn Platonic**: nếu các modality cùng hiển thị một thế giới và cặp dương của chúng nối *cùng những trạng thái thế giới*, bài toán huấn luyện của chúng là một bài toán viết trong các hệ toạ độ khác nhau → nghiệm trùng nhau tới **một phép xoay** mỗi modality, với bất kỳ số modality nào. Giả định then chốt: nghiệm duy nhất tới phép xoay (có với JEPA làm trắng dưới spectral gap; với SIGReg của LeJEPA thì để là giả định).
 2. **Khi cặp dương khác nhau**: sai lệch sau phép xoay tốt nhất bị chặn bởi độ khác nhau giữa hai đồ thị cặp dương và độ rộng khe phổ. Hướng nằm sau khe lớn được bảo vệ; hướng gần cuối phổ không nhất thiết khớp. Kiểm trên 300 thế giới hữu hạn ngẫu nhiên (8–39 trạng thái, k = 1–5): sai số luôn dưới cận.
 3. **Cần bao nhiêu cặp**: hai momen đầu của dữ liệu không ghép cặp không tìm ra phép xoay; **k cặp** ở vị trí tổng quát là đủ xác định nó.
-4. **Nhiễu tốn chiều**: cặp dương chỉ làm hỏng một quan sát khiến encoder dành chiều cho nhiễu của modality → xem [[Good-view và bad-view JEPA]]; next-token prediction là một bad-view JEPA.
+4. **Nhiễu tốn chiều**: cặp dương chỉ làm hỏng một quan sát khiến encoder dành chiều cho nhiễu của modality → xem [[Good-view và bad-view JEPA]]; next-token prediction là một [[Good-view và bad-view JEPA|bad-view JEPA]].
 
 ## Kết quả thực nghiệm chính
 - Flickr30k (ViT-S từ đầu, BERT-S 33M, LeJEPA λ = 0.02, không encoder nào thấy modality kia): good-view JEPA truy hồi đúng caption đầu tiên cho 4,4% ảnh test qua một phép xoay (44 lần ngẫu nhiên). Với DINOv2 ViT-B/14 đóng băng: R@1 .246 (gấp đôi bad-view .133, next-token .118, Qwen2.5-0.5B .135); fit phép xoay trên 30k cặp → .346.
@@ -40,7 +41,7 @@ Bài *"Proving and Improving the Platonic Representation Hypothesis with JEPAs"*
 - Một seed thứ tư (trọng số SIGReg gấp đôi) chỉ đạt .121 trên WIT; trung bình 4 seed .168 — vẫn trên mọi LLM đã đo.
 - Recaptioner viết phần lớn chữ huấn luyện nhìn ảnh qua CLIP ViT-L/14.
 - Ít nhất 43/1.024 caption của WIT có trong alt-text Recap-DataComp (bỏ đi thay đổi ≤ .002).
-- Định lý chỉ cho mô hình lý tưởng (tối ưu quần thể, hiển thị đơn ánh, nghiệm duy nhất tới phép xoay); không thí nghiệm nào thoả đúng các giả thiết. Phản biện: Phản biện cặp cùng trạng thái cho định lý biểu diễn Platonic.
+- Định lý chỉ cho mô hình lý tưởng (tối ưu quần thể, hiển thị đơn ánh, nghiệm duy nhất tới phép xoay); không thí nghiệm nào thoả đúng các giả thiết. Phản biện: [[Phản biện cặp cùng trạng thái cho định lý biểu diễn Platonic]].
 
 ## Liên quan
 - Giả thuyết biểu diễn Platonic (PRH) · [[Good-view và bad-view JEPA]]

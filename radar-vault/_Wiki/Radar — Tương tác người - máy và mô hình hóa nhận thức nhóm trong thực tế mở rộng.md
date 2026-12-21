@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - Human-as-a-Sensor
 - Latent Group State Model
 - HRX Theatre
 - Motion-Agent
 - Extended Reality
-updated: '2026-12-17'
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-17'
 ---
 
 # Tương tác người - máy và mô hình hóa nhận thức nhóm trong thực tế mở rộng
@@ -25,7 +25,7 @@ source_count: 3
 - Phương pháp "Human-as-a-Sensor" cho phép suy luận trạng thái cá nhân (độ tập trung, năng lực lãnh đạo) chỉ thông qua quan sát đồng đội xung quanh.
 - Mô hình Latent Group State Model (LGSM) giải bài toán ước tính trạng thái khi cá nhân bị che khuất, hỏng cảm biến hoặc giới hạn riêng tư.
 - Phương pháp thiết kế HRX Theatre sử dụng trang phục cảm biến chuyển động giúp con người và robot định hình ngôn ngữ giao tiếp phi ngôn ngữ.
-- Kiến trúc Motion-Agent kết hợp mô hình ngôn ngữ lý luận với sinh chuyển động 3D dành cho môi trường thực tế mở rộng (XR).
+- Kiến trúc Motion-Agent kết hợp mô hình ngôn ngữ lý luận với [[Radar — AI cho ngôn ngữ ký hiệu — sinh chuyển động và avatar ký hiệu|sinh chuyển động]] 3D dành cho môi trường thực tế mở rộng (XR).
 
 ## Chi tiết
 

@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 15
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-07-21
+updated: '2026-12-21'
 ---
 
 # Các nghiên cứu khoa học nổi bật về AI (arXiv) — Chi tiết
@@ -44,3 +44,6 @@ updated: 2026-07-21
 - [[2026-07-21_radar_StructGen_Disambiguating_Multi|StructGen: Disambiguating Multi-Reference Image Generation via Structured Context Modeling]] · [link](https://arxiv.org/abs/2607.15619) · 📅 Mon, 20 Jul 2026 00:00:00 -0400
 - [[2026-07-21_radar_A_Formally_Grounded_ODRL_Evalu|A Formally Grounded ODRL Evaluator: Implementation and Comparison]] · [link](https://arxiv.org/abs/2607.15987) · 📅 Mon, 20 Jul 2026 00:00:00 -0400
 - [[2026-07-21_radar_From_Feasibility_to_Desirabili|From Feasibility to Desirability: Plan, Learn, Adapt (PLA) Framework for Personalized On-Device Itinerary Generation]] · [link](https://arxiv.org/abs/2607.15552) · 📅 Mon, 20 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Định hướng khám phá cơ hội khoa học cho AI]]

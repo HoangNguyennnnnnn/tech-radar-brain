@@ -48,7 +48,7 @@ Dưới đây là bản cập nhật tổng hợp tin công nghệ đã được
   - **Ứng dụng bảo mật**:
     - **Trail of Bits** (bài 30): Phát hành các kỹ năng kiểm thử hợp đồng thông minh và kiểm tra an toàn GitHub Actions. Đây đồng thời là chợ ứng dụng kỹ năng dành cho Claude Code tập trung vào nghiên cứu bảo mật, phát hiện lỗ hổng và kiểm toán mã nguồn (đặc biệt là bảo mật hợp đồng thông minh trên 6 blockchain khác nhau).
     - **`reverse-skill`** (bài 35): Cung cấp bộ công cụ tự động hóa pentest và dịch ngược mã nguồn dành riêng cho [[AI Agent]].
-    - **`HexStrike AI`** (bài 25): Cung cấp máy chủ MCP bảo mật nâng cao (HexStrike AI MCP Agents) tích hợp hơn 150 công cụ an ninh mạng và 12 agent tự trị phục vụ [[Radar — Công cụ OSINT & Kiểm thử Bảo mật Tự động|pentest]], săn lỗi nhận thưởng (bug bounty) và giải CTF.
+    - **`HexStrike AI`** (bài 25): Cung cấp máy chủ MCP bảo mật nâng cao (HexStrike AI MCP Agents) tích hợp hơn 150 công cụ an ninh mạng và 12 agent tự trị phục vụ [[Radar — Công cụ OSINT & Kiểm thử Bảo mật Tự động|pentest]], săn lỗi nhận thưởng ([[Radar — Gia tăng nguy cơ tấn công mạng hỗ trợ bởi AI và phản ứng của Chính phủ Mỹ|bug bounty]]) và giải CTF.
 
 ## Nguồn (58)
 - [[2026-09-10_radar_advaitpaliwalfeynman|advaitpaliwal/feynman]] · [link](https://github.com/advaitpaliwal/feynman)

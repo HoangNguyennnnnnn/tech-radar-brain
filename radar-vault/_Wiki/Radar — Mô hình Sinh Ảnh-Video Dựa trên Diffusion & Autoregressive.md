@@ -12,7 +12,7 @@ aliases:
 - Hilbert Order
 - Inpainting
 - Generative AI
-updated: '2026-12-04'
+updated: '2026-12-21'
 status: draft
 source_count: 4
 ---
@@ -39,6 +39,7 @@ source_count: 4
 - [[2026-12-04_radar_CHARM_Compressible_Hilbert_Ord|CHARM: Compressible Hilbert Order Autoregressive Model for Image Generation]] · [link](https://arxiv.org/abs/2612.03308) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình Sinh Khuếch tán và Tối ưu hoá Sampling]]
 - [[Radar — Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng]]
 - [[Radar — Nhận diện Ảnh Sinh bởi AI (chi tiết)]]
 - [[Radar — Nhận diện Ảnh Sinh bởi AI]]

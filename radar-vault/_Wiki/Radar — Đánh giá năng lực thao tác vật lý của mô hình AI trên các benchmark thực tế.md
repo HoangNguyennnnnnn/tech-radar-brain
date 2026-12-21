@@ -12,7 +12,7 @@ aliases:
 - RUABench
 - LIBERO-Belt
 - Vision-Language-Action
-updated: '2026-12-18'
+updated: '2026-12-21'
 status: draft
 source_count: 5
 ---
@@ -45,6 +45,7 @@ source_count: 5
 - [[2026-12-18_radar_LIBERO-Belt_Benchmarking_Visio|LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving]] · [link](https://arxiv.org/abs/2612.25945) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Đánh giá khả năng suy luận vật lý của mô hình ngôn ngữ lớn]]
 - [[Radar — Hạn chế Vật lý Trong Thao tác Robot Khi Xảy ra Tắc nghẽn Trống không]]
 - [[Radar — Robot thao tác và lập kế hoạch vật lý dựa trên mô hình VLA]]
 - [[Radar — Đánh giá Năng lực AI Agent trong Nghiên cứu Thí nghiệm Vật lý]]

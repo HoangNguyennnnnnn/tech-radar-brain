@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Dịch thuật Đa ngôn ngữ
 - OCR
@@ -7,12 +6,13 @@ aliases:
 - AI Sáng tạo
 - GPU Kernel
 source_count: 9
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-10-21'
 ---
 

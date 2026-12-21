@@ -3,31 +3,35 @@ type: note
 tags:
 - type/radar
 - domain/tech
-- radar-kind/thông-tin
+- radar-kind/xu-hướng
 - radar-summary
-aliases: ["Anthropic", "OpenAI", "Perplexity", "LiteLLM", "Tapstitch", "Sam Altman", "Meta", "Alibaba"]
-updated: '2026-12-20'
+aliases: ["Anthropic", "OpenAI", "Perplexity", "LiteLLM", "Tapstitch", "Sam Altman", "Meta", "Alibaba", "Oracle"]
+updated: '2026-12-21'
 status: draft
-source_count: 18
+source_count: 22
 ---
 
 # Kinh tế AI và Tăng trưởng doanh nghiệp
 
-> 📄 Thông tin · 18 nguồn · 🗓 🔄 Cập nhật 2026-12-20
+> 📈 Xu hướng · 22 nguồn · 🗓 🔄 Cập nhật 2026-12-21
 
 ## Điểm chính
 
-- Anthropic đạt vốn hóa 2,1 nghìn tỷ USD, vượt qua OpenAI trong mắt các nhà đầu tư.
-- Tin đồn Sam Altman có thể bị thay thế tại OpenAI và IPO năm 2027 có nguy cơ bị hủy.
-- CMA (Anh) điều tra Meta về việc hạn chế các AI đối thủ trên WhatsApp.
-- Alibaba đạt doanh thu định kỳ hàng năm (ARR) từ MaaS là 30 tỷ RMB, sớm hơn dự kiến.
-- Nvidia cung cấp thông tin cho Quốc hội Mỹ về các cuộc tiếp xúc với quan chức chính phủ trong thời gian CEO Jensen Huang vắng mặt.
+- Chi tiêu vốn (capex) AI của Big Tech dự kiến vượt 1.000 tỷ USD vào năm 2027, gây lo ngại chi phí vượt xa doanh thu ngắn hạn.
+- Chỉ số S&P 500 bốc hơi hơn 4.500 tỷ USD từ đỉnh tháng 10/2026, các cổ phiếu Nvidia, Alphabet, Microsoft sụt giảm.
+- Anthropic vượt mốc định giá 2.000 tỷ USD sau khi cổ phiếu tăng 12,78% và chuẩn bị gia nhập Nasdaq-100.
+- Oracle ghi nhận 42 tỷ USD hợp đồng đám mây mới trong quý 2/2027 nhờ nhu cầu GPU kỷ lục.
+- Tỷ phú Stanley Druckenmiller bán toàn bộ cổ phiếu Nvidia để mua cổ phần SpaceX, đơn vị có mảng AI tăng trưởng doanh thu 800%.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Kinh tế AI và Tăng trưởng doanh nghiệp (chi tiết)|Kinh tế AI và Tăng trưởng doanh nghiệp — chi tiết]]
 
-## Nguồn (18)
+## Nguồn (22)
+- [[2026-12-21_radar_Opinion_Oracles_42_billion_in_|Opinion: Oracle's $42 billion in cloud bookings signals strong GPU demand for Nvidia]] · [link](https://digestai.news/story/opinion-oracle-s-42-billion-in-cloud-bookings-signals-strong-gpu-deman?utm_source=rss) · 📅 Sun, 20 Dec 2026 03:36:00 GMT
+- [[2026-12-21_radar_Stanley_Druckenmiller_buys_Spa|Stanley Druckenmiller buys SpaceX shares after selling Nvidia stake]] · [link](https://digestai.news/story/stanley-druckenmiller-buys-spacex-shares-after-selling-nvidia-stake?utm_source=rss) · 📅 Sun, 20 Dec 2026 02:45:00 GMT
+- [[2026-12-21_radar_Nvidia_Microsoft_Alphabet_stoc|Nvidia, Microsoft, Alphabet stocks stumble in 2026 as AI spending outpaces returns: What lies ahead in 2027?]] · [link](https://digestai.news/story/nvidia-microsoft-alphabet-stocks-stumble-in-2026-as-ai-spending-outpac?utm_source=rss) · 📅 Sat, 19 Dec 2026 19:22:00 GMT
+- [[2026-12-21_radar_Anthropic_stock_closes_up_1278|Anthropic stock closes up 12.78%, lifting the company's market cap above $2T for the first time, as investors' confidence in the AI trade appears to rebound]] · [link](https://digestai.news/story/anthropic-stock-closes-up-12-78-lifting-the-company-s-market-cap-above?utm_source=rss) · 📅 Fri, 18 Dec 2026 21:51:08 GMT
 - [[2026-12-20_radar_Anthropic_hits_21tn_as_investo|Anthropic hits $2.1tn as investors favour it over OpenAI]] · [link](https://www.aiaffairs.com/markets/anthropic-tops-2-trillion-nasdaq-100-entry/) · 📅 Sat, 19 Dec 2026 01:50:55 +0000
 - [[2026-12-20_radar_Gary_Marcus_says_rumors_Sam_Al|Gary Marcus says rumors Sam Altman may be replaced at OpenAI]] · [link](https://digestai.news/story/gary-marcus-says-rumors-sam-altman-may-be-replaced-at-openai?utm_source=rss) · 📅 Sat, 19 Dec 2026 11:21:00 GMT
 - [[2026-12-20_radar_OpenAI_reportedly_puts_safety_|OpenAI reportedly puts safety teams back under Mark Chen]] · [link](https://www.aiaffairs.com/news/openai-mark-chen-safety-oversight/) · 📅 Sat, 19 Dec 2026 00:05:56 +0000
@@ -48,6 +52,6 @@ source_count: 18
 - [[2026-12-16_radar_Tapstitch_raises_42M_Series_A_|Tapstitch raises $42M Series A to scale AI-powered fashion-on-demand platform]] · [link](https://digestai.news/story/tapstitch-raises-42m-series-a-to-scale-ai-powered-fashion-on-demand-pl?utm_source=rss) · 📅 Thu, 10 Dec 2026 02:41:17 GMT
 
 ## Liên quan
-- [[Radar — Phân tích đầu tư dài hạn giữa Nvidia và Anthropic (chi tiết)]]
-- [[Radar — Phân tích đầu tư dài hạn giữa Nvidia và Anthropic]]
-- [[Radar — Thị trường, Tài chính và Địa chính trị Ngành AI]]
+- [[Radar — Thị trường AI và Tài chính]]
+- [[Radar — Tăng trưởng Doanh thu Cloud AI và Các Hợp đồng Hạ tầng Đỉnh cao (chi tiết)]]
+- [[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính]]

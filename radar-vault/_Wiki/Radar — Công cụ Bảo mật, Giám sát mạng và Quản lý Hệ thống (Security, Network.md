@@ -23,7 +23,7 @@ updated: '2026-08-08'
 ## Điểm chính
 
 - Kudu cung cấp giải pháp dọn dẹp hệ thống và quét bảo mật mã nguồn mở, không quảng cáo cho Windows, macOS và Linux.
-- Rayhunter là công cụ viết bằng Rust của EFF giúp phát hiện các thiết bị giả lập trạm thu phát sóng di động (IMSI catchers/stingrays).
+- Rayhunter là công cụ viết bằng Rust của [[Radar — Tiện ích mở rộng và trải nghiệm duyệt web thế hệ mới|EFF]] giúp phát hiện các thiết bị giả lập trạm thu phát sóng di động (IMSI catchers/stingrays).
 - [[Radar — Làn sóng Viết lại Công cụ Hệ thống và Hạ tầng bằng Ngôn ngữ Rust|Warpgate]] hoạt động như một cổng bastion/PAM trong suốt bằng Rust cho SSH, HTTPS, Kubernetes và cơ sở dữ liệu mà không cần phần mềm phía khách.
 - VulnClaw là công cụ CLI kiểm thử xâm nhập tự động dựa trên AI Agent và chuỗi công cụ MCP để thực hiện từ thu thập thông tin đến khai thác lỗ hổng.
 - Authentik là nhà cung cấp danh tính (IdP) mã nguồn mở hỗ trợ SSO hiện đại cho các giao thức SAML, OAuth2/OIDC, LDAP.

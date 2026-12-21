@@ -12,7 +12,7 @@ aliases:
 - Epoch AI
 - Terminal-Bench
 - SWE-bench
-updated: '2026-12-19'
+updated: '2026-12-21'
 status: draft
 source_count: 8
 ---
@@ -49,6 +49,7 @@ source_count: 8
 - [[2026-12-19_radar_Lies_Damned_Lies_and_AI_Benchm|Lies, Damned Lies, and AI Benchmarks]] · [link](https://hamel.dev/blog/posts/benchmarks/) · 📅 Fri, 18 Dec 2026 08:44:07 +0000
 
 ## Liên quan
+- [[Radar — Kiểm toán tự động và giám sát an toàn hệ thống AI]]
 - [[Radar — Thước đo đánh giá, căn chỉnh giá trị và benchmark đa ngôn ngữ]]
 - [[Radar — Vấn đề và Thách thức trong triển khai AI]]
 - [[Radar — 3. Đánh giá, Kiểm định & Rủi ro AI]]

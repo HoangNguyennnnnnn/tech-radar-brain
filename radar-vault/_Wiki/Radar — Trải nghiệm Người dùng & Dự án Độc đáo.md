@@ -21,7 +21,7 @@ updated: '2026-11-01'
 
 - Trải nghiệm thực tế về việc sử dụng LLM (Claude) thay thế cho việc tham vấn ý kiến từ các chuyên gia kỳ cựu trong giải quyết vấn đề phức tạp.
 - ScrollPods - ứng dụng macOS độc đáo cho phép người dùng cuộn trang web hoặc tài liệu bằng cách nghiêng đầu thông qua tai nghe tương thích.
-- LisaFPGA - dự án mã nguồn mở tái tạo hoàn chỉnh máy tính cổ điển Apple Lisa trên bo mạch lập trình FPGA.
+- LisaFPGA - dự án mã nguồn mở tái tạo hoàn chỉnh máy tính cổ điển Apple Lisa trên bo mạch lập trình [[Radar — Năng lực mới của LLM — mã máy, code golf, FPGA, minh hoạ bằng code|FPGA]].
 - Phương pháp chuyển đổi chiến lược thương hiệu thành định hướng thị giác trong giai đoạn "tiền ý tưởng" (pre-[[Radar — Sự Phát triển của AI Agent trong Tài chính và Doanh nghiệp|concept]]) của thiết kế [[Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)|đồ họa]].
 
 ## Chi tiết

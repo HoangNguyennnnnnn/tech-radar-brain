@@ -28,7 +28,7 @@ updated: '2026-10-14'
 - Xu hướng chuyển đổi tài liệu tĩnh thành kỹ năng thực thi trực tiếp qua `book-to-skill` (giảm 24x-51x lượng token tiêu thụ).
 - Các bộ khung hướng dẫn thiết kế giao diện và phương pháp luận lập trình chuyên biệt cho Agent như `Impeccable` và `Superpowers`.
 - Hệ thống vận hành đa nền tảng `ECC` giúp tối ưu hóa bản năng, bộ nhớ và bảo mật cho các [[Radar — Harness và công cụ quanh coding agent (Show HN, Hugging Face)|Agent harness]] phổ biến.
-- `buildwithclaude` đóng vai trò là trung tâm khám phá kỹ năng và plugin cho hệ sinh thái Claude Code với hơn 20.000 plugin cộng đồng.
+- `buildwithclaude` đóng vai trò là trung tâm khám phá kỹ năng và plugin cho hệ sinh thái [[Radar — Hệ sinh thái Tiện ích, Kỹ năng và Chợ Plugin cho Claude Code & AI Agents|Claude Code]] với hơn 20.000 plugin cộng đồng.
 
 ## Chi tiết
 

@@ -24,7 +24,7 @@ updated: '2026-09-24'
 
 ## Điểm chính
 
-- Xu hướng chuyển dịch sang các không gian làm việc cục bộ (local-first) và bảo mật cho các [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)|công cụ lập trình AI]] như Claude Code và OpenAI Codex.
+- Xu hướng chuyển dịch sang các không gian làm việc cục bộ (local-first) và bảo mật cho các [[Radar — Công cụ lập trình AI & Đại lý tự động (AI Coding & Agents)|công cụ lập trình AI]] như Claude Code và [[Radar — Nền tảng lập trình tương tác nhóm Fredrin.com|OpenAI Codex]].
 - NanmiCoder phát triển [[Radar — Hệ sinh thái Công cụ và Tiện ích cho Claude Code & Codex|cc-haha]], không gian làm việc máy tính đa nền tảng cho Claude Code hỗ trợ duyệt web tích hợp, quản lý MCP và SubAgent.
 - tty7 giới thiệu terminal workbench viết bằng Rust, kết xuất đồ họa bằng GPU, hỗ trợ phiên làm việc bền bỉ và tích hợp sâu với các coding agent.
 - WebCodex và Coder cung cấp môi trường phát triển thực tế trên máy cục bộ hoặc hạ tầng tự lưu trữ cho các cloud agent (ChatGPT, Claude) mà không cần chuyển mã nguồn lên đám mây.

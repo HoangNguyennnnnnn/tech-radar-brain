@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - GoWAM
 - Gae-WAM
@@ -13,9 +7,15 @@ aliases:
 - GrimoDex
 - PALM
 - SRS
-updated: '2026-12-19'
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-19'
 ---
 
 # Robot Manipulation & World Models
@@ -27,7 +27,7 @@ source_count: 9
 - Các mô hình thế giới (World Models) mới tập trung vào việc kết hợp thông tin hình học (geometry) và dự báo subgoal để cải thiện khả năng thao tác robot dài hạn.
 - GrimoDex đạt 80.3% tỷ lệ thành công trong các tác vụ thao tác khéo léo (dexterous manipulation) bằng cách kết hợp kiến thức vật lý và phản hồi xúc giác.
 - PALM giới thiệu phương pháp tối ưu hóa đa điểm (multiple shooting) giúp lập kế hoạch trong không gian tiềm ẩn hiệu quả hơn.
-- SuperServo cải thiện độ chính xác điều khiển (500 Hz) giúp các mô hình nền tảng (System 2) thực hiện chuỗi hành động dài mà không bị sai lệch.
+- SuperServo cải thiện độ chính xác điều khiển (500 Hz) giúp các [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|mô hình nền]] tảng (System 2) thực hiện chuỗi hành động dài mà không bị sai lệch.
 
 ## Chi tiết
 

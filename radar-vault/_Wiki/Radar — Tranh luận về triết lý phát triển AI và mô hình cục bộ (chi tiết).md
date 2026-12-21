@@ -16,7 +16,7 @@ updated: '2026-07-16'
 
 ## Tổng hợp đầy đủ
 
-Cuộc tranh luận về an toàn và định hướng phát triển AI tiếp tục chia rẽ giới công nghệ Thung lũng Silicon. Phản hồi lại tài liệu chính sách "AI 2040: Plan A" của Dự án Tương lai AI - vốn kêu gọi các nhà nghiên cứu toàn cầu đồng lòng làm chậm tiến trình phát triển AI trong 14 năm để bảo vệ nhân loại - George Hotz đã bày tỏ sự phản đối mạnh mẽ.
+Cuộc tranh luận về an toàn và định hướng phát triển AI tiếp tục chia rẽ giới công nghệ Thung lũng Silicon. Phản hồi lại tài liệu chính sách "AI 2040: Plan A" của Dự án [[Radar — Thảo luận cộng đồng về tương lai nghề nghiệp trong kỷ nguyên AI|Tương lai AI]] - vốn kêu gọi các nhà nghiên cứu toàn cầu đồng lòng làm chậm tiến trình phát triển AI trong 14 năm để bảo vệ nhân loại - George Hotz đã bày tỏ sự phản đối mạnh mẽ.
 
 Hotz lập luận rằng việc quản lý tiến trình AI vì "lợi ích tập thể" là một tiền đề sai lầm. Thay vào đó, ông ủng hộ việc phát triển các mô hình AI chạy cục bộ, hoàn toàn tuân thủ và phục vụ lợi ích của người sở hữu chúng. Quan điểm cực đoan này dẫn đến câu hỏi gây tranh cãi: Liệu AI có nên được huấn luyện tốt đến mức có thể giúp người dùng lên kế hoạch hoàn hảo cho một vụ án mạng nếu họ yêu cầu?
 

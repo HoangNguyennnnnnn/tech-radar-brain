@@ -27,7 +27,7 @@ updated: '2026-07-27'
   - *nMAS (Nimblemind [[Radar — Hệ thống cộng tác đa Agent và Không gian làm việc tích hợp AI|Multi-Agent]] System)*: Hệ thống đa tác vụ dựa trên bằng chứng giúp trích xuất thông tin nhiễm khuẩn Helicobacter pylori từ các báo cáo sinh thiết dạ dày với độ chính xác 98.61%.
   - *SCISE*: Khung phân cụm đồ thị không giám sát quy mô lớn giúp bảo toàn tính toàn vẹn cấu trúc thông qua lấy mẫu nhận diện cộng đồng và tối ưu hóa entropy cấu trúc.
   - *PRPC*: Khung suy luận lũy tiến kết hợp sửa lỗi nguyên mẫu cho bài toán học không mẫu kết hợp (CZSL), ứng dụng [[Học tăng cường]] dựa trên mục tiêu [[Radar — Kỹ thuật Huấn luyện, Tinh chỉnh và Tối ưu hóa LLM|GRPO]] để tăng tính nhất quán logic.
-  - *UAV Fog Tracking*: Khung đánh giá liên kết giữa tạo sương mù nhân tạo dựa trên độ sâu, khôi phục hình ảnh và phát hiện/theo dõi thiết bị bay không người lái (UAV) tầm xa.
+  - *[[Radar — Điều hướng và điều khiển robot tự hành|UAV]] Fog Tracking*: Khung đánh giá liên kết giữa tạo sương mù nhân tạo dựa trên độ sâu, khôi phục hình ảnh và phát hiện/theo dõi thiết bị bay không người lái (UAV) tầm xa.
   - *Battery Management RL*: Hệ thống điều khiển tối ưu hóa đa mục tiêu dựa trên học tăng cường sâu đa tác vụ ([[Radar — Hệ thống cộng tác đa Agent và Không gian làm việc tích hợp AI|Multi-Agent]] DRL) để quản lý pin lưu trữ tại các trang trại bò sữa ở Ireland, giúp tăng lợi nhuận [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] chênh lệch giá điện lên tới 18%.
 
 ## Nguồn (15)

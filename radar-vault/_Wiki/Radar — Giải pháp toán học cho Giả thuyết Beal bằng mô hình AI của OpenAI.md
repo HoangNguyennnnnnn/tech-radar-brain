@@ -11,7 +11,7 @@ aliases:
 - Mathematics
 - Formal Proof
 - MIT
-updated: '2026-12-18'
+updated: '2026-12-21'
 status: draft
 source_count: 1
 ---
@@ -34,6 +34,7 @@ source_count: 1
 - [[2026-12-17_radar_Did_OpenAI_Really_Solve_a_Mill|Did OpenAI Really Solve a Million-Dollar Math Problem?]] · [link](https://www.theneuron.ai/news/openai-beal-conjecture-million-dollar-math-problem/) · 📅 2026-12-16T06:55:28.118Z
 
 ## Liên quan
+- [[Radar — Tin tức doanh nghiệp và chính sách AI]]
 - [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI]]
 - [[Radar — Nghiên cứu toán học thuần túy về giả thuyết abc]]
 - [[Radar — AI Tự chủ Khám phá Tri thức Khoa học ngoài Yêu cầu]]

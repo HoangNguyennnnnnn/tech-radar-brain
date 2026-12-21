@@ -22,7 +22,7 @@ updated: '2026-09-24'
 
 ## Điểm chính
 
-- [[Radar — Ứng dụng AI trong Tài chính & Đầu tư|AI Hedge Fund]] là dự án thử nghiệm (proof of concept) xây dựng một quỹ đầu cơ vận hành hoàn toàn bằng các agent AI đóng vai trò là các mô hình alpha.
+- [[Radar — Ứng dụng AI trong Tài chính & Đầu tư|AI Hedge Fund]] là dự án thử nghiệm (proof of [[Radar — Sự Phát triển của AI Agent trong Tài chính và Doanh nghiệp|concept]]) xây dựng một quỹ đầu cơ vận hành hoàn toàn bằng các agent AI đóng vai trò là các mô hình alpha.
 - OpenStock là nền tảng theo dõi thị trường chứng khoán mã nguồn mở thay thế cho các dịch vụ trả phí đắt đỏ.
 - Cả hai dự án đều được phát triển công khai và nhấn mạnh mục đích giáo dục, nghiên cứu, không cung cấp lời khuyên tài chính trực tiếp.
 

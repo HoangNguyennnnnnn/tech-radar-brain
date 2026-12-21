@@ -22,10 +22,10 @@ Ba tin của NVIDIA và 7 bài arXiv về lái tự động và physical AI.
 - CriticalScenes: sinh kịch bản lái nguy hiểm chân thực quy mô lớn để thích ứng bộ lập kế hoạch lái vòng kín — tình huống nguy hiểm hiếm trong dữ liệu ghi. [[2026-11-27_radar_CriticalScenes_Scalable_Photor|nguồn]]
 - Agent AI sinh tạo mô phỏng xe do người lái có tương tác để kiểm thử an toàn lái tự động trong đô thị, tái hiện các tương tác nguy cơ va chạm cao. [[2026-11-27_radar_A_Generative_AI_Agent_to_Emula|nguồn]]
 - Khảo sát an ninh của học tăng cường sâu cho lái tự động — RL trong ứng dụng an toàn tới hạn dễ bị tấn công. [[2026-11-21_radar_Security_of_Deep_Reinforcement|nguồn]]
-- Từ RL tự chơi tới điều khiển có ràng buộc: chưng cất học trò DiffMPC bằng DAgger cho lái xe — chính sách RL mạnh nhưng khó kiểm chứng và diễn giải. [[2026-11-21_radar_From_Self-Play_RL_to_Constrain|nguồn]]
+- Từ RL tự chơi tới điều khiển có ràng buộc: chưng cất học trò DiffMPC bằng [[Radar — Tối ưu hoá chính sách chuyển hướng robot bằng Test-Time Training|DAgger]] cho lái xe — chính sách RL mạnh nhưng khó kiểm chứng và diễn giải. [[2026-11-21_radar_From_Self-Play_RL_to_Constrain|nguồn]]
 - BEVPredFormer: attention không–thời gian cho dự đoán thực thể dạng bird's-eye-view trong lái tự động. [[2026-11-21_radar_BEVPredFormer_Spatio-temporal_|nguồn]]
 - 'Attention không phải là mức liên quan': thách thức việc dùng attention để giải thích quyết định của xe tự hành, vì nó không nắm tác động nhân quả của từng đầu vào. [[2026-11-21_radar_Attention_Is_Not_Relevance_Cha|nguồn]]
-- NVIDIA hướng dẫn chạy Cosmos 3 Nano — world foundation model sinh video cho physical AI — trên thiết bị cục bộ bằng Hugging Face Diffusers khi VRAM không đủ. [[2026-11-25_radar_How_to_Run_NVIDIA_Cosmos_3_on_|nguồn]]
+- NVIDIA hướng dẫn chạy [[Radar — Giải pháp AI biên trên nền tảng phần cứng NVIDIA Jetson|Cosmos 3]] Nano — world foundation model sinh video cho physical AI — trên thiết bị cục bộ bằng Hugging Face Diffusers khi VRAM không đủ. [[2026-11-25_radar_How_to_Run_NVIDIA_Cosmos_3_on_|nguồn]]
 - NVIDIA Cosmos: tạo bộ dữ liệu physical AI sẵn sàng huấn luyện chỉ với hai prompt, gồm cả cảnh hiếm (lỗi, sự cố ban đêm) vốn tốn kém để thu thập. [[2026-11-21_radar_Build_Training-Ready_Physical_|nguồn]]
 - [[NVIDIA]] [[Radar — Xe tự hành và physical AI — dữ liệu tổng hợp, cảnh nguy hiểm, mô hình trên xe|Alpamayo 2]]: đưa mô hình suy luận cho xe tự hành vào giới hạn tính toán và độ trễ trên xe — thu nhỏ, giữ khả năng suy luận, kiểm chứng trên phần cứng đích. [[2026-11-21_radar_Running_AV_Reasoning_Models_Wi|nguồn]]
 

@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - TRIDENT
 - Codar-Bio-Bench
 - Cassie-Juris-400M
 - LIVoice-Simul
 - Arena 3D
-updated: '2026-12-18'
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-18'
 ---
 
 # Nghiên cứu và Benchmark
@@ -22,7 +22,7 @@ source_count: 10
 
 ## Điểm chính
 
-- Các nghiên cứu mới giới thiệu phương pháp đánh giá AI trong các lĩnh vực chuyên biệt: luật (Cassie-Juris-400M), sinh học (Codar-Bio-Bench), và tài chính (TR-FinReg).
+- Các nghiên cứu mới giới thiệu phương pháp [[Radar — Khóa Học Đánh Giá Hệ Thống AI Do Google và Kaggle Tổ Chức|đánh giá AI]] trong các lĩnh vực chuyên biệt: luật (Cassie-Juris-400M), sinh học (Codar-Bio-Bench), và tài chính (TR-FinReg).
 - TRIDENT cải thiện tính trách nhiệm trong RAG; LIVoice-Simul đạt hiệu suất cao trong dịch thuật giọng nói thời gian thực.
 - GPT-6.3 Astra dẫn đầu bảng xếp hạng Arena 3D với 2.070 điểm.
 

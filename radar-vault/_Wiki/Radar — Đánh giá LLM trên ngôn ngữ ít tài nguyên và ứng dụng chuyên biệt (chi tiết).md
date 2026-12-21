@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-20
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-20
 ---
 
 # Đánh giá LLM trên ngôn ngữ ít tài nguyên và ứng dụng chuyên biệt — Chi tiết
@@ -14,7 +18,7 @@ source_count: 6
 
 Tập hợp các nghiên cứu về đánh giá năng lực LLM trên các ngôn ngữ ít tài nguyên và tập dữ liệu chuyên ngành:
 
-- **Bộ dữ liệu Pháp lý Bangladesh (BaLeQA):** Thử nghiệm trên 3,717 câu trắc nghiệm và 342 câu tự luận từ kỳ thi Luật sư Bangladesh cho thấy các mô hình lớn như GPT-6-Luna và Gemini-3.1-Flash-Lite đạt kết quả cao nhất, trong khi các mô hình tinh chỉnh chuyên sâu về luật tiếng Bangla lại có kết quả kém hơn các hệ thống tổng quát mạnh.
+- **Bộ dữ liệu Pháp lý Bangladesh ([[Radar — Đánh giá LLM trên ngôn ngữ ít tài nguyên và ứng dụng chuyên biệt|BaLeQA]]):** Thử nghiệm trên 3,717 câu trắc nghiệm và 342 câu tự luận từ kỳ thi Luật sư Bangladesh cho thấy các mô hình lớn như GPT-6-Luna và Gemini-3.1-Flash-Lite đạt kết quả cao nhất, trong khi các mô hình tinh chỉnh chuyên sâu về luật tiếng Bangla lại có kết quả kém hơn các hệ thống tổng quát mạnh.
 - **Đánh giá dòng mô hình Bilge (Thổ Nhĩ Kỳ):** Bộ mô hình Bilge-9B-base đạt 95.4% độ chính xác trên các cặp câu tối thiểu về ngữ pháp tiếng Thổ Nhĩ Kỳ và chỉ tốn 1.41 token cho mỗi từ tiếng Thổ Nhĩ Kỳ (so với 2.15–2.54 token/từ của các mô hình đối chứng).
 - **Kiểm tra rò rỉ dữ liệu tài chính (RCRT Test):** Để phát hiện việc LLM nhớ trước kết quả lịch sử khi dự báo tài chính, phương pháp RCRT loại bỏ biến thiên chu kỳ tuần/tháng/năm trên dữ liệu lợi suất trái phiếu 10 năm. Claude Opus 4.5 dù đạt sai số tuyệt đối MAE chỉ 1.0 bp nhưng có độ dốc phần dư sau tuần bằng -0.03 ở Nhật Bản so với 0.65 ở Mỹ, bộc lộ sự khác biệt rõ rệt về độ phân giải ghi nhớ dữ liệu.
 - **Nền tảng nghiên cứu NLP MARSAD:** Workbench tích hợp 170 công cụ phân tích trình duyệt, hỗ trợ dán nhãn hợp tác, đánh giá benchmark mô hình và quản lý lịch sử nhãn bằng mã hash giúp bắt trọn 14 lỗi cài đặt cố ý trong thử nghiệm kiểm chứng độ tái lập.

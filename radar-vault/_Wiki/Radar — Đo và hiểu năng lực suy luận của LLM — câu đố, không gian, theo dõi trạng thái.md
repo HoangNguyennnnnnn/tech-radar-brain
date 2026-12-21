@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - suy luận LLM
 - Puzzling-Bench
@@ -16,9 +10,15 @@ aliases:
 - chữ số có nghĩa
 - Math Reasoning
 - MPO
-updated: '2026-12-18'
-status: draft
 source_count: 19
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-21'
 ---
 
 # Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái
@@ -30,7 +30,7 @@ source_count: 19
 - Markov-Consistent Policy Optimization (MPO) giúp mô hình suy luận toán học giảm bớt sự ảnh hưởng từ các bản nháp sai (discarded drafts) nằm lại trong ngữ cảnh.
 - Benchmark CE-Agree phát hiện các LLM gặp lỗi hòa hợp ngữ pháp (agreement) nghiêm trọng tại vị trí danh từ nhúng lồng nhau ngay cả khi tăng kích thước mô hình.
 - Phân rã Likelihood cho thấy điểm xác suất của LLM pha trộn giữa định dạng (format), độ tự tin (confidence) và tri thức (knowledge) về hành vi con người.
-- SkipStop cho phép mô hình tự chưng cất (self-distill) để tự quyết định có nên suy nghĩ hay không và dừng suy nghĩ đúng lúc mà không cần bộ kiểm chứng external verifier.
+- SkipStop cho phép mô hình tự chưng cất (self-distill) để tự quyết định có nên suy nghĩ hay không và dừng suy nghĩ đúng lúc mà không cần bộ kiểm chứng external [[Radar — Kiểm chứng, đánh giá và an toàn AI|verifier]].
 
 ## Chi tiết
 
@@ -58,6 +58,7 @@ source_count: 19
 - [[2026-11-21_radar_A_minimal_probe_of_task_modeli|A minimal probe of task modeling in language models]] · [link](https://arxiv.org/abs/2605.02028) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Đánh giá khả năng suy luận vật lý của mô hình ngôn ngữ lớn]]
 - [[Radar — Bộ Tiêu chí Đánh giá Trích dẫn ViOMuRe cho Tiếng Việt]]
 - [[Radar — Nghiên cứu Tối ưu hóa, Căn chỉnh & Đánh giá LLM]]
 - [[Radar — Thời hạn hiệu lực của các phát hiện thực nghiệm trên LLM]]

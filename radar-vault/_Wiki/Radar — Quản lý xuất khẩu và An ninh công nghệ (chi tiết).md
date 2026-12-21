@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-19
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-12-21'
 status: draft
 source_count: 8
 ---
@@ -23,3 +27,6 @@ Chính phủ Mỹ đang siết chặt kiểm soát xuất khẩu chip AI. Bộ t
 - [[2026-12-19_radar_Chipmakers_face_location-check|Chipmakers face location-check rule in weeks, Lutnick says]] · [link](https://www.aiaffairs.com/government/lutnick-chip-location-verification-rule/) · 📅 Fri, 18 Dec 2026 12:05:55 +0000
 - [[2026-12-19_radar_Trump_trade_team_kept_DeepSeek|Trump trade team kept DeepSeek, CXMT off Entity List]] · [link](https://www.aiaffairs.com/government/trade-team-blocked-deepseek-cxmt-entity-list/) · 📅 Fri, 18 Dec 2026 06:45:56 +0000
 - [[2026-12-19_radar_Lutnick_testifies_on_Nvidia_ch|Lutnick testifies on Nvidia chip diversion, blames interagency trade team]] · [link](https://digestai.news/story/us-reports-detail-1-2-billion-taiwan-pipeline-smuggling-banned-nvidia?utm_source=rss) · 📅 Thu, 17 Dec 2026 10:27:01 GMT
+
+## Liên quan
+- [[Radar — Tranh Chấp Chuỗi Cung Ứng Chip AI, Kiểm Soát Xuất Khẩu và Thiếu Hụt Lao Động]]

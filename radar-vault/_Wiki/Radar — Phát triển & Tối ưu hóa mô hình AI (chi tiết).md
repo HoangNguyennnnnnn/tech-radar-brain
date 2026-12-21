@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-18
-status: draft
 source_count: 18
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-18
 ---
 
 # Phát triển & Tối ưu hóa mô hình AI — Chi tiết
@@ -23,7 +27,7 @@ Các dòng mô hình mới như Mistral 5 Nano và Flash được thiết kế c
 - **Microsoft BitNet (Bài 19):** Framework suy luận chính thức cho LLM 1-bit. Phát hành VibeASR.cpp đạt RTF < 1 trên CPU x86/ARM; ra mắt các mô hình nhúng BitNet-embedding-0.6B và 270M (2-bit mỗi weight), tăng tốc từ 1.32x đến 2.28x so với FP16.
 - **Tencent Hy-MT2 (Bài 33):** Dòng mô hình dịch thuật tư duy nhanh hỗ trợ 33 ngôn ngữ với các kích thước 1.8B, 7B và 30B-A3B (MoE). Bản 1.8B qua lượng tử hóa AngelSlim 1.25-bit thu gọn còn 440 MB, chạy mượt trên thiết bị di động. Đi kèm bộ benchmark IFMTBench đánh giá khả năng tuân thủ lệnh dịch.
 - **DeepSeek DeepGEMM (Bài 57):** Thư viện [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]] BLAS kernel hiệu năng cao hội tụ các phép tính nguyên thủy của LLM hiện đại: GEMM (FP8, FP4, BF16), fused MoE với cờ truyền thông đè phủ (Mega MoE), MQA scoring. Biên dịch tại thời điểm chạy (runtime) thông qua DeepJIT, không cần biên dịch [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]] khi cài đặt.
-- **Mistral 5 Nano & Flash:** Dòng mô hình tối ưu cho phần cứng hạn chế (Nano hoạt động được trên 1 GPU Hopper), tích hợp bộ lọc an toàn với khả năng từ chối tác vụ độc hại cao.
+- **[[Radar — Tối ưu hóa mô hình và so sánh hiệu năng lập trình AI|Mistral 5]] Nano & Flash:** Dòng [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|mô hình tối ưu]] cho phần cứng hạn chế (Nano hoạt động được trên 1 GPU Hopper), tích hợp bộ lọc an toàn với khả năng từ chối tác vụ độc hại cao.
 - **Kỹ thuật LARS & MMT:** Các phương pháp giải quyết nghẽn cổ chai bộ nhớ và tăng hiệu suất tính toán, hỗ trợ đưa AI lên thiết bị biên (Raspberry Pi) và giảm chi phí vận hành doanh nghiệp.
 
 ## Nguồn (18)

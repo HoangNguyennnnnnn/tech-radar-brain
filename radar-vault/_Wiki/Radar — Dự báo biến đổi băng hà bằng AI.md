@@ -11,7 +11,7 @@ aliases:
 - Koopman Autoencoder
 - Physics-Informed AI
 - Climate Forecasting
-updated: '2026-12-18'
+updated: '2026-12-21'
 status: draft
 source_count: 1
 ---
@@ -34,4 +34,5 @@ source_count: 1
 - [[2026-12-10_radar_PIKA_A_Physics-Informed_Koopma|PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting]] · [link](https://arxiv.org/abs/2612.13758) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — AI trong Chuỗi Thời gian, Tài chính và Dự báo Thời tiết - Địa lý]]
 - [[Radar — Suy giảm Độ Chính xác Dự báo Đại dương của AI Khi Xảy ra Thời tiết Cực đoan]]

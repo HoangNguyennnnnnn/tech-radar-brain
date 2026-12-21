@@ -1,14 +1,18 @@
 ---
-type: note
+aliases:
+- Unity Catalog
+- Apache Iceberg
+- Governance
+- Ontology
+source_count: 1
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-aliases: ["Unity Catalog", "Apache Iceberg", "Governance", "Ontology"]
+type: note
 updated: '2026-12-20'
-status: draft
-source_count: 1
 ---
 
 # Quản trị và Hạ tầng Dữ liệu AI
@@ -17,10 +21,10 @@ source_count: 1
 
 ## Điểm chính
 
-- Unity Catalog ra mắt nền tảng quản trị và ontology phổ quát cho dữ liệu, AI và các tác nhân (agents).
+- [[Radar — Nền tảng quản trị Unity Ontology và dòng vốn đầu tư của Databricks|Unity Catalog]] ra mắt nền tảng quản trị và ontology phổ quát cho dữ liệu, AI và các tác nhân (agents).
 - Hỗ trợ đa phương thức (tabular data, tài sản phi cấu trúc, AI models, MCPs).
 - Mã nguồn mở (Apache 2.0), tương thích với API của Apache Hive và Apache Iceberg.
-- Cung cấp giao diện thống nhất để kiểm soát, kiểm toán và bảo mật tài sản AI.
+- Cung cấp giao diện thống nhất để kiểm soát, [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|kiểm toán]] và bảo mật tài sản AI.
 
 ## Chi tiết
 

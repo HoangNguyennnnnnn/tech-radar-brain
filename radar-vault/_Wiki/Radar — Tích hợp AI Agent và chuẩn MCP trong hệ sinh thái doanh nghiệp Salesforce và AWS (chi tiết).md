@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-17
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-17
 ---
 
 # Tích hợp AI Agent và chuẩn MCP trong hệ sinh thái doanh nghiệp Salesforce và AWS — Chi tiết
@@ -14,7 +18,7 @@ source_count: 3
 
 Sự bùng nổ của giao thức kết nối dữ liệu Model Context Protocol (MCP) và các Agent AI chuyên biệt trong các nền tảng doanh nghiệp lớn:
 
-1. **AWS Quick + Listen Labs**: Kết nối cho phép các nhà nghiên cứu phác thảo hướng dẫn phỏng vấn, thực hiện phỏng vấn tự động với khách hàng và phân tích bản ghi ngay trong không gian làm việc AWS Quick. Quy trình này có thể đóng gói thành các "Skills" để tái sử dụng giữa các phòng ban.
+1. **[[Radar — Tích hợp AI Agent và chuẩn MCP trong hệ sinh thái doanh nghiệp Salesforce và AWS|AWS Quick]] + Listen Labs**: Kết nối cho phép các nhà nghiên cứu phác thảo hướng dẫn phỏng vấn, thực hiện phỏng vấn tự động với khách hàng và phân tích bản ghi ngay trong không gian làm việc AWS Quick. Quy trình này có thể đóng gói thành các "Skills" để tái sử dụng giữa các phòng ban.
 
 2. **Bộ công cụ Salesforce Marketing Cloud**: Salesforce công bố loạt tính năng AI mới bao gồm Palmata (giám sát cách các mô hình AI search đề xuất thương hiệu), Listen Labs (phỏng vấn khách hàng quy mô lớn) và Campaign Agent (tự động xây dựng chiến dịch theo mục tiêu đặt trước). Salesforce cũng hỗ trợ chuẩn MCP trên Marketing Cloud Next/Contentful và phát hành 15 kỹ năng trên ChatGPT.
 

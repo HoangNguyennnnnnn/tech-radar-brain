@@ -23,7 +23,7 @@ updated: '2026-07-13'
 - Startup máy tính lượng tử Oratomic gọi vốn thành công 300 triệu USD vòng Series A để phát triển máy tính lượng tử thương mại chỉ cần 20.000 qubit nhờ công nghệ sửa lỗi bằng laser.
 - Mô hình tài chính tuần hoàn (circular financing) giữa [[NVIDIA]] và các nhà cung cấp đám mây chuyên dụng ([[Radar — Hạ tầng đám mây- Đầu tư tỷ đô tại Ấn Độ, Neoclouds và Siết chặt quản lý tại Châu|Neoclouds]]) như CoreWeave và Nebius đang thu hút sự chú ý lớn khi các bên gánh khoản nợ khổng lồ để gom GPU.
 - Quỹ đầu tư Yosemite của Reed Jobs (con trai Steve Jobs) mở rộng quy mô lên 17 nhân sự, tập trung mạnh mẽ vào việc ứng dụng AI trong công nghệ sinh học và tìm kiếm phương pháp chữa trị ung thư.
-- Gã khổng lồ chip nhớ Hàn Quốc [[Radar — Kế hoạch Mở Nhà máy Đóng gói Chip SK Hynix tại Nhật Bản|SK Hynix]] huy động thành công 26,5 tỷ USD (40 nghìn tỷ KRW) trong đợt IPO tại Mỹ.
+- Gã khổng lồ chip nhớ [[Radar — Phong trào Phổ cập và Thi đấu AI Toàn dân tại Hàn Quốc|Hàn Quốc]] [[Radar — Kế hoạch Mở Nhà máy Đóng gói Chip SK Hynix tại Nhật Bản|SK Hynix]] huy động thành công 26,5 tỷ USD (40 nghìn tỷ KRW) trong đợt IPO tại Mỹ.
 - Đây là thương vụ IPO của công ty nước ngoài lớn nhất trong lịch sử thị trường chứng khoán Mỹ, vượt qua kỷ lục 25 tỷ USD của Alibaba năm 2014.
 - SK Hynix bán 177,9 triệu cổ phiếu lưu ký Mỹ (ADR) với giá 149 USD/cổ phiếu, niêm yết trên sàn Nasdaq dưới mã tạm thời SKHYV (chính thức là SKHY từ ngày 13/7).
 - Nhu cầu mua cổ phiếu cao gấp 7 lần lượng chào bán, giúp cổ phiếu tăng 14% ngay khi mở cửa phiên giao dịch đầu tiên.

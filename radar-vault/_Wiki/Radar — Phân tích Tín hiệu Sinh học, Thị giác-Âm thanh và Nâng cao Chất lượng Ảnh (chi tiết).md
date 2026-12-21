@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-17
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-17
 ---
 
 # Phân tích Tín hiệu Sinh học, Thị giác-Âm thanh và Nâng cao Chất lượng Ảnh — Chi tiết
@@ -14,7 +18,7 @@ source_count: 9
 
 Nhiều kỹ thuật xử lý tín hiệu đa phương thức và hình ảnh phức tạp đã được công bố. Trong mảng tín hiệu sinh học, STAR-EEG giải quyết bài toán tái tạo scalp-signal từ các cực EEG thưa thớt bằng khungPrior-Residual kết hợp đồ thị thời gian, đạt thời gian suy luận cực nhanh 4.91–7.81 ms trên GPU RTX 4090. Bài báo 49 giới thiệu QIFSXAI-CGM chọn lọc đặc trưng dựa trên cảm hứng lượng tử nhằm nâng cao độ chính xác dự đoán mức đường huyết từ thiết bị đeo thông minh ở các dải chỉ số nguy hiểm. Trong khi đó, benchmark SECI/NeuroSECI (Bài 21) đánh giá độ trung thực của các sự kiện xã hội khi tái tạo video từ tín hiệu não (EEG/fMRI).
 
-Đối với xử lý hình ảnh và đa phương thức: VI-DFER (Bài 13) cung cấp tập dữ liệu đầu tiên cho tiếng Việt gồm 11.0 giờ video nói tự nhiên được gán nhãn mềm (soft labels) từ nhiều mô hình đa phương thức và đánh giá người thật. Bài 19 ra mắt VISTA-CLIP giải quyết điểm yếu của các mô hình embedding khi không phân biệt được chi tiết chữ viết nhỏ với thay đổi thị giác lớn. Kỹ thuật MetaVSR (Bài 23) cải thiện siêu phân giải video bằng cách gửi kèm dữ liệu biên Canny có kiểm soát dung lượng bitrate. Về ảnh vệ tinh, TerraZoom-RAE tận dụng tiền tố thị giác của DINOv2 và Flow-Matching để siêu phân giải ảnh Sentinel-2 với hệ số phóng to tùy chỉnh lên đến 29.5x, đạt điểm FID ấn tượng 10.7. Cuối cùng, SCFT (Bài 16) tối ưu hóa truy vấn đối tượng thị giác qua phép Tam giác hóa Delaunay, và PaRD-Act (Bài 24) chắt lọc persona để mô phỏng chuỗi hoạt động di chuyển đô thị từ dữ liệu khảo sát.
+Đối với xử lý hình ảnh và đa phương thức: VI-DFER (Bài 13) cung cấp tập dữ liệu đầu tiên cho tiếng Việt gồm 11.0 giờ video nói tự nhiên được gán nhãn mềm (soft labels) từ nhiều mô hình đa phương thức và đánh giá người thật. Bài 19 ra mắt VISTA-CLIP giải quyết điểm yếu của các mô hình embedding khi không phân biệt được chi tiết chữ viết nhỏ với thay đổi thị giác lớn. Kỹ thuật MetaVSR (Bài 23) cải thiện siêu phân giải video bằng cách gửi kèm dữ liệu biên Canny có kiểm soát dung lượng bitrate. Về ảnh vệ tinh, TerraZoom-RAE tận dụng tiền tố thị giác của DINOv2 và Flow-Matching để siêu phân giải ảnh Sentinel-2 với hệ số phóng to tùy chỉnh lên đến 29.5x, đạt điểm FID ấn tượng 10.7. Cuối cùng, SCFT (Bài 16) tối ưu hóa truy vấn đối tượng thị giác qua phép Tam giác hóa Delaunay, và PaRD-Act (Bài 24) chắt lọc [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|persona]] để mô phỏng chuỗi hoạt động di chuyển đô thị từ dữ liệu khảo sát.
 
 ---
 

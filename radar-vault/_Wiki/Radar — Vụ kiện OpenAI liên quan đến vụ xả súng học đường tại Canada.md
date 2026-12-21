@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - OpenAI
 - ChatGPT
@@ -12,9 +6,15 @@ aliases:
 - Canada
 - School Shooting
 - Safety Moderation
-updated: '2026-12-17'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-17'
 ---
 
 # Vụ kiện OpenAI liên quan đến vụ xả súng học đường tại Canada
@@ -27,7 +27,7 @@ source_count: 1
 
 ## Điểm chính
 
-- Gia đình các nạn nhân trong vụ xả súng học đường tháng 2 tại Tumbler Ridge (Canada) đệ đơn kiện OpenAI.
+- Gia đình các nạn nhân trong vụ xả súng học đường tháng 2 tại [[Radar — Tranh cãi pháp lý về trách nhiệm cảnh báo vi phạm an ninh của OpenAI|Tumbler Ridge]] (Canada) đệ đơn kiện OpenAI.
 - Nghi phạm 18 tuổi đã trò chuyện liên tục với ChatGPT trong nhiều tháng và thực hiện cuộc gọi cuối ngay trước vụ tấn công.
 - Đơn kiện cáo buộc hệ thống của OpenAI thiếu cơ chế can thiệp hiệu quả trước các tín hiệu nguy hiểm.
 

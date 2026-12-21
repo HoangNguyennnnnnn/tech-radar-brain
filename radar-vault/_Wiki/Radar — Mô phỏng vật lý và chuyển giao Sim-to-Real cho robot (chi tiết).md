@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-12
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-21'
 status: draft
 source_count: 3
 ---
@@ -23,3 +27,6 @@ Thu hẹp khoảng cách từ mô phỏng sang thực tế (Sim-to-Real) là ch�
 - [[2026-12-10_radar_SLA-TriMix_A_RoboSynChallenge_|SLA-TriMix: A RoboSynChallenge Technical Report]] · [link](https://arxiv.org/abs/2612.14281) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 - [[2026-12-10_radar_RobotDLSS_Sim-to-Real_Renderin|RobotDLSS: Sim-to-Real Rendering from Reference Images]] · [link](https://arxiv.org/abs/2612.14021) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 - [[2026-12-10_radar_NablaEngine_Efficient_Differen|NablaEngine: Efficient Differentiable Simulation with Exact Gradients of Convex Soft-Contact Dynamics for Robotics]] · [link](https://arxiv.org/abs/2612.14423) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Mô hình hoá động học phần cứng và khớp chấp hành Sim2Real]]

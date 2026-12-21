@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-20
-status: draft
 source_count: 13
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-20
 ---
 
 # Phát triển và Tối ưu hóa AI Coding Agent — Chi tiết
@@ -12,7 +16,7 @@ source_count: 13
 
 ## Tổng hợp đầy đủ
 
-Hệ sinh thái AI coding agent đang chuyển dịch từ các công cụ đơn lẻ sang các nền tảng quản lý phức tạp. Google giới thiệu SpannerCG (dựa trên MCP) để tối ưu hóa việc truy vấn codebase, giúp giảm đáng kể chi phí token. Các giải pháp như CC Desk Tunnel cho phép chạy agent tập trung trên server, giúp đồng bộ hóa phiên làm việc trên nhiều thiết bị. Về mặt kỹ thuật, các nghiên cứu như 0xClaw và các framework quản lý bộ nhớ vòng đời đang giải quyết bài toán hiệu quả sử dụng tài nguyên cho các tác vụ dài hơi. Ngoài ra, các công cụ như Whiteboard hay Agent Video Toolkit cho thấy xu hướng mở rộng khả năng của agent từ viết code sang thiết kế hệ thống và sản xuất nội dung đa phương tiện.
+Hệ sinh thái [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI coding agent]] đang chuyển dịch từ các công cụ đơn lẻ sang các nền tảng quản lý phức tạp. Google giới thiệu [[Radar — Phát triển và Tối ưu hóa AI Coding Agent|SpannerCG]] (dựa trên MCP) để tối ưu hóa việc truy vấn codebase, giúp giảm đáng kể chi phí token. Các giải pháp như CC Desk Tunnel cho phép chạy agent tập trung trên server, giúp đồng bộ hóa phiên làm việc trên nhiều thiết bị. Về mặt kỹ thuật, các nghiên cứu như 0xClaw và các framework quản lý bộ nhớ vòng đời đang giải quyết bài toán hiệu quả sử dụng tài nguyên cho các tác vụ dài hơi. Ngoài ra, các công cụ như Whiteboard hay Agent Video Toolkit cho thấy xu hướng mở rộng khả năng của agent từ viết code sang thiết kế hệ thống và sản xuất nội dung đa phương tiện.
 
 ## Nguồn (13)
 - [[2026-12-20_radar_DeepSeek_opens_3FS_vnext_stora|DeepSeek opens 3FS vnext storage code under MIT licence]] · [link](https://www.aiaffairs.com/technology/deepseek-3fs-vnext-open-source-storage/) · 📅 Sat, 19 Dec 2026 04:30:57 +0000

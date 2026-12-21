@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Mastra
 - OpenClaw
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-27'
+updated: '2026-12-21'
 ---
 
 # Khung phát triển (Framework) & Nền tảng triển khai AI Agent
@@ -43,6 +43,7 @@ updated: '2026-08-27'
 - [[2026-08-25_radar_ComposioHQcomposio|ComposioHQ/composio]] · [link](https://github.com/ComposioHQ/composio)
 
 ## Liên quan
+- [[Radar — Khung phát triển (Framework) & Nền tảng Quản lý AI Agent]]
 - [[Radar — Kiến trúc và Khung phát triển AI Agent (Agent Frameworks) (chi tiết)]]
 - [[Radar — Nền tảng và Framework Phát triển AI Agent]]
 - [[Radar — Nền tảng và Framework Phát triển AI Agent]]

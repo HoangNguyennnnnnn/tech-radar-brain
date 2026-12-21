@@ -1,5 +1,4 @@
 ---
-type: note
 source_count: 3
 status: archived
 tags:
@@ -7,6 +6,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-12-13'
 ---
 
@@ -16,7 +16,7 @@ updated: '2026-12-13'
 
 ## Tổng hợp đầy đủ
 
-- **Siri AI trên iOS 27**: Đây là đợt nâng cấp lớn nhất từ trước đến nay của Siri, chuyển đổi trợ lý giọng nói cũ kỹ của Apple thành một công cụ AI có khả năng truy cập thông tin trên thiết bị (email, ảnh, tin nhắn), phản hồi nội dung trên màn hình và tích hợp sâu vào Spotlight. Siri mới cũng lần đầu tiên có ứng dụng độc lập và có thể truy cập nhanh bằng cách vuốt xuống từ Dynamic Island.
+- **[[Radar — Giới hạn dịch vụ Siri trên Apple iOS 27.3|Siri]] AI trên iOS 27**: Đây là đợt nâng cấp lớn nhất từ trước đến nay của Siri, chuyển đổi trợ lý giọng nói cũ kỹ của Apple thành một công cụ AI có khả năng truy cập thông tin trên thiết bị (email, ảnh, tin nhắn), phản hồi nội dung trên màn hình và tích hợp sâu vào Spotlight. Siri mới cũng lần đầu tiên có ứng dụng độc lập và có thể truy cập nhanh bằng cách vuốt xuống từ Dynamic Island.
 - **Dịch vụ hẹn hò Overtone**: Justin McLeod (cựu CEO Hinge) đã rời vị trí cũ để thành lập Overtone với sự tài trợ từ Match Group, FirstMark Capital và Pace Capital. Khác với các ứng dụng hẹn hò truyền thống vốn gây kiệt sức cho người dùng (78% người dùng ứng dụng hẹn hò bị kiệt sức theo khảo sát của Forbes Health năm 2024), Overtone sử dụng AI để đưa ra các lời giới thiệu được chọn lọc kỹ lưỡng thông qua giao tiếp bằng giọng nói và âm thanh, loại bỏ cơ chế quẹt thẻ và bảng tin thuật toán.
 - **Trợ lý trò chuyện của Spotify**: Tính năng mới cho phép người dùng Premium từ 18 tuổi trở lên trò chuyện trực tiếp (bằng văn bản hoặc giọng nói) với ứng dụng để chọn nhạc hoặc nội dung âm thanh phù hợp. Spotify xác nhận tính năng này sử dụng kết hợp công nghệ AI tự phát triển và các mô hình từ nhiều nhà cung cấp bên thứ ba tùy thuộc vào tác vụ.
 

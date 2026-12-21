@@ -17,7 +17,7 @@ updated: 2026-12-18
 ## Tổng hợp đầy đủ
 
 Trong các cuộc trò chuyện bằng giọng nói kéo dài, trạng thái cảm xúc hay ngữ điệu của người dùng thường thay đổi hoặc bộc lộ ngầm mà không được nhắc lại bằng lời. Các mô hình ngôn ngữ thoại (Speech LLM) truyền thống phải đọc lại toàn bộ lịch sử hội thoại ở mỗi lượt, làm suy giảm các tín hiệu giọng nói mỏng manh khi đoạn hội thoại dài ra. 
-Nghiên cứu đề xuất phương pháp **SOFT (Self-distillation Of [[Radar — Kiểm soát Phản hồi Cảm xúc và Giọng nói bằng Tự chưng cất Thời điểm Kiểm thử|Fast-weights]] at Test-time)**. Ở mỗi lượt tương tác, mô hình gốc (teacher) đọc toàn bộ lịch sử và huấn luyện một mô hình student cực nhẹ (chỉ 0.08M–0.13M trọng số) trong một cửa sổ ngắn. Student sẽ cập nhật các phản hồi tốt hơn vào lịch sử cho các lượt tiếp theo. Đánh giá từ cả con người và LLM Judge trên hai mô hình nền tảng chứng minh SOFT duy trì sự nhất quán về cảm xúc và phong cách giao tiếp tốt hơn hẳn so với việc đọc lại toàn bộ lịch sử thô.
+Nghiên cứu đề xuất phương pháp **SOFT (Self-distillation Of [[Radar — Kiểm soát Phản hồi Cảm xúc và Giọng nói bằng Tự chưng cất Thời điểm Kiểm thử|Fast-weights]] at [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|Test-time]])**. Ở mỗi lượt tương tác, mô hình gốc (teacher) đọc toàn bộ lịch sử và huấn luyện một mô hình student cực nhẹ (chỉ 0.08M–0.13M trọng số) trong một cửa sổ ngắn. Student sẽ cập nhật các phản hồi tốt hơn vào lịch sử cho các lượt tiếp theo. Đánh giá từ cả con người và LLM Judge trên hai mô hình nền tảng chứng minh SOFT duy trì sự nhất quán về cảm xúc và phong cách giao tiếp tốt hơn hẳn so với việc đọc lại toàn bộ lịch sử thô.
 
 ---
 

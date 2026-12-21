@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - STAR-EEG
 - VI-DFER
@@ -13,9 +7,15 @@ aliases:
 - MetaVSR
 - QIFSXAI-CGM
 - VISTA-CLIP
-updated: '2026-12-17'
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-21'
 ---
 
 # Phân tích Tín hiệu Sinh học, Thị giác-Âm thanh và Nâng cao Chất lượng Ảnh
@@ -28,7 +28,7 @@ source_count: 9
 - Bộ dữ liệu VI-DFER đóng góp 13,532 clip nói tiếng Việt được gán nhãn mềm phục vụ nhận diện biểu cảm khuôn mặt động.
 - TerraZoom-RAE phóng to ảnh vệ tinh Sentinel-2 với tỷ lệ tùy biến liên tục lên đến 29.5x bằng mô hình Flow-Matching.
 - MetaVSR truyền dữ liệu biên cấu trúc dạng bitrate-constrained giúp tăng 1.03 dB PSNR trong siêu phân giải video.
-- VISTA-CLIP cải thiện khả năng đánh giá độ tương đồng thị giác giữa các đoạn văn bản mà không làm giảm năng lực thị giác-ngữ nghĩa của CLIP.
+- VISTA-CLIP cải thiện khả năng đánh giá độ tương đồng thị giác giữa các đoạn văn bản mà không làm giảm năng lực thị giác-ngữ nghĩa của [[Radar — Ứng dụng AI trong Y tế và Sức khỏe Tâm thần|CLIP]].
 
 ## Chi tiết
 
@@ -46,6 +46,7 @@ source_count: 9
 - [[2026-12-17_radar_TerraZoom-RAE_Arbitrary-Scale_|TerraZoom-RAE: Arbitrary-Scale Super-Resolution of Sentinel-2 Imagery with Representation Autoencoders]] · [link](https://arxiv.org/abs/2612.23633) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình Thị giác-Ngôn ngữ (VLM) và Nhận thức Đa thức]]
 - [[Radar — Viễn thám, nông nghiệp và hệ sinh thái — dữ liệu và mô hình]]
 - [[Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI (chi tiết)]]
 - [[Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI]]

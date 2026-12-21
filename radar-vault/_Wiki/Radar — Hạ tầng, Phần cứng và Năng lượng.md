@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Năng lượng
 source_count: 25
@@ -9,6 +8,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-10-21'
 ---
 
@@ -21,7 +21,7 @@ updated: '2026-10-21'
 - AEGIS đạt chỉ số AUC ấn tượng 0,949 trong việc sàng lọc ung thư vú và phân loại mật độ mô vú trên ảnh X-quang.
 - FLYNN phát triển mạng thần kinh hồi quy cho robot điều hướng dựa trên sơ đồ kết nối não bộ của ruồi giấm, thể hiện khả năng chống chịu mất tín hiệu thị giác vượt trội.
 - DigitalCoach giới thiệu bộ dữ liệu tương tác người-máy gồm 72 phiên hướng dẫn sử dụng phần mềm giữa chuyên gia và người mới để đánh giá khả năng dạy học của AI.
-- Đề xuất khung MuSix giúp các tác nhân thể hiện (embodied agents) thích ứng tri thức đa quy mô trong môi trường thực tế luôn biến đổi.
+- Đề xuất khung MuSix giúp các tác nhân thể hiện ([[Radar — Đánh giá agent robot định vị và thao tác đa dạng|embodied agents]]) thích ứng tri thức đa quy mô trong môi trường thực tế luôn biến đổi.
 
 ## Chi tiết
 

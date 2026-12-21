@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-17
+updated: '2026-12-21'
 ---
 
 # Kết quả đánh giá mô hình mã nguồn DeepSeek V4.1 Flash — Chi tiết
@@ -24,3 +24,6 @@ Bên cạnh năng lực xử lý mã nguồn, DeepSeek V4.1 Flash nổi bật v�
 
 ## Nguồn (1)
 - [[2026-12-17_radar_New_DeepSeek_Flash_beats_Sonne|New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark]] · [link](https://digestai.news/story/new-deepseek-flash-beats-sonnet-5-5-and-gpt-6-astra-on-our-coding-benc?utm_source=rss) · 📅 Wed, 16 Dec 2026 16:53:55 GMT
+
+## Liên quan
+- [[Radar — Tối ưu hóa mô hình và so sánh hiệu năng lập trình AI]]

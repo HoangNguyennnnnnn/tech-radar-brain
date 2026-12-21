@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-21'
 status: draft
 source_count: 3
 ---
@@ -20,3 +24,6 @@ Lĩnh vực hạ tầng đám mây cho AI đang chứng kiến sự bùng nổ t
 - [[2026-12-15_radar_Oracle_cloud_infrastructure_re|Oracle cloud infrastructure revenue hits $10 billion, more than doubles]] · [link](https://www.aiaffairs.com/markets/oracle-cloud-infrastructure-revenue-10-billion-fiscal-second-quarter/) · 📅 Tue, 15 Dec 2026 00:00:56 +0000
 - [[2026-12-15_radar_Cloudflare_signs_seven-year_AI|Cloudflare signs seven-year AI computing deal worth over $8.6 billion]] · [link](https://www.aiaffairs.com/corporate/cloudflare-seven-year-ai-computing-deal-8-6-billion/) · 📅 Mon, 14 Dec 2026 22:01:02 +0000
 - [[2026-12-15_radar_CoreWeave_closes_43_billion_lo|CoreWeave closes $4.3 billion loan secured by chips used for Meta]] · [link](https://www.aiaffairs.com/markets/coreweave-closes-4-3-billion-loan-meta-contract/) · 📅 Mon, 14 Dec 2026 14:55:55 +0000
+
+## Liên quan
+- [[Radar — Kinh tế AI và Tăng trưởng doanh nghiệp]]

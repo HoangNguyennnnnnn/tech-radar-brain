@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-18
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-12-21'
 status: draft
 source_count: 28
 ---
@@ -86,3 +90,6 @@ Dưới đây là bản tổng hợp tin tức đã được CẬP NHẬT, tích
 - [[2026-11-24_radar_Nvidia_Reinstates_Jensen_Huang|Nvidia Reinstates Jensen Huang as CEO]] · [link](https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html) · 📅 Mon, 23 Nov 2026 14:00:18 +0000
 - [[2026-11-23_radar_What_Happened_to_Silicon_Valle|What Happened to Silicon Valley?]] · [link](https://www.oreilly.com/radar/what-happened-to-silicon-valley/) · 📅 Sun, 22 Nov 2026 19:20:15 +0000
 - [[2026-11-21_radar_US_SECs_Nvidia_probe_is_examin|US SEC's Nvidia probe is examining potential accounting issues – sources]] · [link](https://www.marketscreener.com/news/us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say-ce785ed3dd8ff627) · 📅 Fri, 20 Nov 2026 20:22:41 +0000
+
+## Liên quan
+- [[Radar — Tranh Chấp Chuỗi Cung Ứng Chip AI, Kiểm Soát Xuất Khẩu và Thiếu Hụt Lao Động]]

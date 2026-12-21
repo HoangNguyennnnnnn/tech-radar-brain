@@ -30,7 +30,7 @@ updated: '2026-12-15'
 - Thư ngỏ đề xuất framework thử nghiệm an toàn 4 giai đoạn cho AI trước khi triển khai, mô phỏng theo ngành dược phẩm.
 - Khảo sát hội đồng công dân UK cho thấy 81% ủng hộ thành lập cơ quan quản lý có quyền ngắt hoạt động phần mềm AI vi phạm.
 - Chuyên gia so sánh các tính năng AI trong ô tô hiện đang thiếu [[Radar — Quản trị và an toàn AI|quy định]] kiểm định an toàn tương đương với ngành sản xuất xe.
-- Kêu gọi thay thế các tuyên bố về quyền năng AI bằng trách nhiệm giải trình và thẩm định rủi ro xã hội thực tế.
+- Kêu gọi thay thế các tuyên bố về quyền năng AI bằng trách nhiệm giải trình và thẩm định [[Radar — Quản trị và an toàn AI|rủi ro]] xã hội thực tế.
 
 ## Chi tiết
 

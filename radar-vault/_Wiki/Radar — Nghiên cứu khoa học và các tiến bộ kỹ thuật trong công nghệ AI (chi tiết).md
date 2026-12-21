@@ -30,7 +30,7 @@ updated: 2026-07-14
     - *SMETA-ZSL (Bài 56)*: Khung phân loại mối đe dọa an ninh mạng zero-shot giúp chuyển đổi các báo cáo CTI phi cấu trúc thành các nguyên mẫu ngữ nghĩa.
     - *EMBRACE (Bài 57)*: Khung học sâu đa nhiệm hỗ trợ đánh giá chất lượng phôi giai đoạn phân cắt trong thụ tinh nhân tạo (IVF).
     - *Nghiên cứu truyền tin Agent (Bài 58)*: Khảo sát ảnh hưởng của định dạng thông điệp (JSON, NL, triples, v.v.) qua nhiều bước truyền tin (multi-hop) giữa các tác nhân AI, chỉ ra rằng định dạng JSON giúp chống sai lệch thông tin tốt nhất ở các tác nhân yếu.
-    - *Định tuyến đa phương thức trong y tế (Bài 60)*: Khung định tuyến tường minh giúp giải thích, kiểm toán và tăng độ bền vững cho các dự đoán lâm sàng từ dữ liệu bệnh án điện tử (EHR) đa phương thức.
+    - *Định tuyến đa phương thức trong y tế (Bài 60)*: Khung định tuyến tường minh giúp giải thích, kiểm toán và tăng độ bền vững cho các dự đoán lâm sàng từ dữ liệu bệnh án điện tử ([[Radar — Phương pháp trích xuất chứng cứ và tối ưu hóa LLM trong phân tích dữ liệu y tế|EHR]]) đa phương thức.
 
 ---
 

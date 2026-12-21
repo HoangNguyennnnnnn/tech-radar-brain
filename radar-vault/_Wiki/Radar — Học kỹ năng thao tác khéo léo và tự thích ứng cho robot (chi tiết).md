@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-18
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-21'
 status: draft
 source_count: 4
 ---
@@ -21,3 +25,7 @@ Học thao tác khéo léo (dexterous manipulation) đòi hỏi sự kết hợp
 - [[2026-12-18_radar_DextraVerse_A_Unified_Platform|DextraVerse: A Unified Platform for Tactile-Rich Bimanual Dexterous Manipulation]] · [link](https://arxiv.org/abs/2612.25982) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 - [[2026-12-18_radar_Demonstration-Free_VLA_Adaptat|Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing]] · [link](https://arxiv.org/abs/2612.25949) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 - [[2026-12-18_radar_SkillGEM_Agentic_Skill_Discove|SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation]] · [link](https://arxiv.org/abs/2612.25417) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Phân rã tác vụ thao tác hai tay theo độ kết nối thời gian]]
+- [[Radar — Thao tác khéo léo với sự hỗ trợ từ tiếp xúc môi trường]]

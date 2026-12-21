@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Trình duyệt Thế hệ Mới
 - Trình duyệt web thế hệ mới
@@ -11,6 +10,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-12-09'
 ---
 
@@ -27,7 +27,7 @@ updated: '2026-12-09'
 - Xu hướng "Quiet AI" (AI thầm lặng) được đánh giá cao hơn các công cụ "AI-first" ồn ào nhờ khả năng tích hợp mượt mà vào quy trình làm việc sẵn có.
 - Cuộc chiến trình duyệt chuyển dịch từ tìm kiếm thông thường sang việc tích hợp AI làm trợ lý hành động thay cho người dùng.
 - Perplexity ra mắt trình duyệt AI "Comet", hoạt động như một công cụ tìm kiếm dạng chatbot, hiện giới hạn cho người dùng gói Max trị giá 200 USD/tháng.
-- Các trình duyệt mới tập trung vào ba nhóm chính: trình duyệt tích hợp AI, trình duyệt mã nguồn mở bảo vệ quyền riêng tư, và trình duyệt "mindful" tối ưu hóa trải nghiệm tinh thần của người dùng.
+- Các trình duyệt mới tập trung vào ba nhóm chính: trình duyệt tích hợp AI, trình duyệt mã nguồn mở bảo vệ [[Radar — Cập nhật Siri và Rủi ro Trì hoãn Tính năng Ghi âm trên Apple|quyền riêng tư]], và trình duyệt "mindful" tối ưu hóa trải nghiệm tinh thần của người dùng.
 
 ## Chi tiết
 

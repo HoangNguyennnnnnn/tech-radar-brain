@@ -10,7 +10,7 @@ aliases:
 - LLM-Judge
 - Provenance
 - Revocation Errors
-updated: '2026-12-19'
+updated: '2026-12-21'
 status: draft
 source_count: 6
 ---
@@ -40,6 +40,7 @@ source_count: 6
 - [[2026-12-19_radar_From_Claims_to_Context_Holisti|From Claims to Context: Holistic Information Verification Requires Contextual Signals]] · [link](https://arxiv.org/abs/2612.27575) · 📅 Fri, 18 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Kiểm chứng, đánh giá và an toàn AI]]
 - [[Radar — An toàn AI, Khả năng Giám sát & Độ Tin cậy Lý giải]]
 - [[Radar — Độ tin cậy của AI agent — lỗi lan truyền, chẩn đoán, tự tin sai]]
 - [[Radar — Lỗi Nhận thức và Sự Cố Đáng Tin Cậy của AI Agent]]

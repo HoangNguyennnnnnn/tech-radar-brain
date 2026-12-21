@@ -24,7 +24,7 @@ updated: 2026-12-03
 - Show HN: bản sao thu nhỏ sân bay SFO chạy trong trình duyệt — máy bay trực tiếp, liên lạc ATC thật, AirTrain, BART. [[2026-11-29_radar_Show_HN_I_made_a_tiny_live_rep|nguồn]]
 - bouncemarket (Show HN): game thị trường dự đoán nơi quả bóng rơi, mô phỏng tất định phía server, phát qua server-sent events. [[2026-11-28_radar_Show_HN_bouncemarket_a_live_pr|nguồn]]
 - Show HN: khôi phục thiết bị cuối cùng của Palm và đưa hệ điều hành webOS lên các nền tảng khác. [[2026-11-28_radar_Show_HN_I_restored_Palms_last_|nguồn]]
-- Show HN: ba máy ảo Linux trong một tab trình duyệt, mỗi máy chạy một trình duyệt khác. [[2026-11-27_radar_Show_HN_Three_Linux_VMs_in_a_b|nguồn]]
+- Show HN: ba máy ảo [[Radar — Phát hành máy chủ đồ họa X.Org Server 26.1.0|Linux]] trong một tab trình duyệt, mỗi máy chạy một trình duyệt khác. [[2026-11-27_radar_Show_HN_Three_Linux_VMs_in_a_b|nguồn]]
 - Rchive (Show HN): app desktop lập danh mục và tìm kiếm mọi ổ đĩa từng dùng (USB, thẻ SD, CD, đĩa mềm, Zip…) trong một cửa sổ. [[2026-11-27_radar_Show_HN_Rchive_Every_drive_Ive|nguồn]]
 - Winedroid: chạy ứng dụng Android mà không cần Android (demo [[Radar — Ứng dụng mã nguồn mở thú vị trên Show HN — desktop, bản đồ, giả lập|WASM]], 113 điểm HN). [[2026-11-21_radar_Winedroid_run_Android_apps_wit|nguồn]]
 - HippoMaps (Show HN): app bản đồ trên [[Radar — Ứng dụng mã nguồn mở thú vị trên Show HN — desktop, bản đồ, giả lập|OpenStreetMap]] với engine Overpass tự viết, tìm kiếm ngôn ngữ tự nhiên tất định và nhanh, nhắm thay Google Maps. [[2026-11-21_radar_Show_HN_Fast_deterministic_nat|nguồn]]

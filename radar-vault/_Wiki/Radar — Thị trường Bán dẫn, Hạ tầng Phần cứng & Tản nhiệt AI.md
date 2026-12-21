@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Thị trường Bán dẫn
 - Hạ tầng Phần cứng
@@ -11,6 +10,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-12-16'
 ---
 
@@ -20,7 +20,7 @@ updated: '2026-12-16'
 
 ## Điểm chính
 
-- OpenAI hợp tác với Broadcom phát triển chip xử lý suy luận tùy chỉnh đầu tiên mang tên "Jalapeño".
+- OpenAI hợp tác với Broadcom phát triển chip xử lý suy luận tùy chỉnh đầu tiên mang tên "[[Radar — Chip AI Jalapeño của OpenAI|Jalapeño]]".
 - Micron ghi nhận doanh thu tăng gấp 4 lần lên 41,45 tỷ USD nhờ cơn sốt chip nhớ AI (RAMageddon).
 - Qualcomm chính thức gia nhập thị trường trung tâm dữ liệu với nền tảng tính toán Dragonfly và CPU C1000.
 - [[NVIDIA]] giới thiệu thiết kế tản nhiệt chất lỏng 100% cho thế hệ Rubin, cho phép chạy chất lỏng làm mát lên tới 45°C.

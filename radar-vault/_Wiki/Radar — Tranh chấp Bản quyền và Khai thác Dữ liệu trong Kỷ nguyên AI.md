@@ -19,7 +19,7 @@ updated: '2026-12-10'
 ## Điểm chính
 
 - Midjourney yêu cầu tòa án buộc các hãng phim Hollywood (Disney, Universal, Warner Bros) tiết lộ cách họ tự sử dụng AI trong nội bộ.
-- Vụ kiện [[Radar — Tranh chấp bản quyền và đạo đức AI|bản quyền]] bắt nguồn từ việc mô hình của Midjourney có khả năng tạo ra các nhân vật có bản quyền như Bart Simpson hay Darth Vader.
+- Vụ kiện [[Radar — Tranh chấp bản quyền và đạo đức AI|bản quyền]] bắt nguồn từ việc mô hình của Midjourney có khả năng tạo ra các nhân vật có [[Radar — Tranh chấp bản quyền và đạo đức AI|bản quyền]] như Bart Simpson hay Darth Vader.
 - Thư viện số Anna's Archive treo thưởng 200.000 USD cho bất kỳ ai tìm ra phương pháp trích xuất quy mô lớn toàn bộ bản quét sách từ Google Books.
 
 ## Chi tiết

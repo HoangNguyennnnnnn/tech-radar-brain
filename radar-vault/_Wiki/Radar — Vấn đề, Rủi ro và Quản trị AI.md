@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - Privacy
 - Cyberattack
 - Mercor
 - OpenAI
 - White House Accord
-updated: '2026-12-20'
-status: draft
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-21'
 ---
 
 # Vấn đề, Rủi ro và Quản trị AI
@@ -22,8 +22,8 @@ source_count: 8
 
 ## Vấn đề
 
-- Rủi ro quyền riêng tư và an toàn khi người dùng chia sẻ thông tin nhạy cảm (y tế, tâm lý) với chatbot. · 🗓 2026-12-18
-- Lỗ hổng bảo mật tại các bên cung cấp dữ liệu huấn luyện (ví dụ: Mercor bị tấn công mạng). · 🗓 2026-12-18
+- [[Radar — Quản trị và an toàn AI|Rủi ro]] quyền riêng tư và an toàn khi người dùng chia sẻ thông tin nhạy cảm (y tế, tâm lý) với chatbot. · 🗓 2026-12-18
+- Lỗ hổng bảo mật tại các bên cung cấp dữ liệu huấn luyện (ví dụ: [[Radar — Tranh chấp Dữ liệu AI và Kiểm soát Chuyển giao Công nghệ Mỹ - Trung|Mercor]] bị tấn công mạng). · 🗓 2026-12-18
 - Sự thiếu hụt quy định pháp lý toàn diện về xử lý dữ liệu AI tại Mỹ. · 🗓 2026-12-18
 - Khả năng AI (như GPT-6.3 Astra) có thể tái tạo tài liệu từ máy hủy giấy, đe dọa an ninh thông tin. · 🗓 2026-12-18
 
@@ -32,7 +32,7 @@ source_count: 8
 - Lưu lượng truy cập ChatGPT tăng đột biến do xu hướng tạo ảnh biếm họa cá nhân, làm dấy lên lo ngại về dữ liệu người dùng.
 - Amazon mất thị phần đáng kể trong các trích dẫn mua sắm trên ChatGPT vào tay Walmart do hạn chế truy cập dữ liệu.
 - Anthropic tạm dừng hợp tác với Mercor sau khi công ty này bị tấn công mạng.
-- Các công ty lớn (Amazon, Microsoft) có thể tham gia hiệp ước an toàn AI của Nhà Trắng, dù đây là thỏa thuận tự nguyện không có cơ chế thực thi.
+- Các công ty lớn (Amazon, Microsoft) có thể tham gia hiệp ước an toàn AI của [[Radar — Đề xuất thành lập Viện An toàn AI độc lập do doanh nghiệp tài trợ tại Mỹ|Nhà Trắng]], dù đây là [[Radar — Chính sách, Thỏa thuận & Thương mại hóa AI (AI Policy, Deals & Commercialization|thỏa thuận]] tự nguyện không có cơ chế thực thi.
 
 ## Chi tiết
 
@@ -49,6 +49,7 @@ source_count: 8
 - [[2026-12-16_radar_Anthropics_Dario_Amodei_denies|Anthropic’s Dario Amodei denies holding any models too risky to release]] · [link](https://digestai.news/story/anthropic-ceo-amodei-warns-ai-technology-is-unpredictable?utm_source=rss) · 📅 Sun, 13 Dec 2026 15:46:31 GMT
 
 ## Liên quan
+- [[Radar — Gia tăng nguy cơ tấn công mạng hỗ trợ bởi AI và phản ứng của Chính phủ Mỹ]]
 - [[Radar — Vấn đề an toàn, pháp lý và đạo đức AI]]
 - [[Radar — Rủi ro mất kiểm soát và quản trị AI tự chủ]]
 - [[Radar — Tấn công Mạng AI và Giải pháp Phòng thủ Mạng tại Mỹ]]

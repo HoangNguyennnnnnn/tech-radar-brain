@@ -59,35 +59,35 @@ Recent Comments
 
 | | Anonymous on More posts, repositories,… |
 |---|---|
+| | Anonymous on More posts, repositories,… |
 | | Anonymous on A motivated explanation of the… |
-| | jmdpark on A motivated explanation of the… |
-| | Anonymous on A motivated explanation of the… |
-| | ethio on A motivated explanation of the… |
-| | twinheterodox on More posts, repositories,… |
-| | dazzling6dd26cdf6b on A motivated explanation of the… |
-| | Celeste on A motivated explanation of the… |
+| | old-bielefelder on Lean kernel challenge –… |
+| | Lean kernel challeng… on SAIR competition – Lean… |
 | | Anonymous on More posts, repositories,… |
+| | twinheterodox on A motivated explanation of the… |
+| | Xiangyu Guo on A motivated explanation of the… |
 | | Anonymous on More posts, repositories,… |
+| | Anonymous on More posts, letters, talks, pe… |
+| | jmdpark on New exponent pairs, zero densi… |
 | | Anonymous on More posts, repositories,… |
-| | Daniel M Gessel on Anonymath.ai |
-| | duabitsp on A motivated explanation of the… |
-| | talithin on A motivated explanation of the… |
-| | twinheterodox on More posts, repositories,… | 
+| | Terence Tao on A motivated explanation of the… |
+| | Anonymous on More posts, letters, talks, pe… |
+| | Xiangyu Guo on A motivated explanation of the… | 
 
 Top Posts 
 A motivated explanation of the negative solution to the invariant subspace problem 
-More posts, repositories, interviews 
+Lean kernel challenge - stage 1 report 
 A Severe Misalignment of AI in Mathematics 
-Unforced Euler singularity, unforced Navier-Stokes singularity, and the Generalized Riemann Hypothesis 
-G.R.H. Polymath 
-Career advice 
-What mathematicians should know about the Lean Theorem Prover: questions of reliability and AI 
-Why are we even doing all this? 
 New SAIR competition: the Understanding challenge 
+More posts, repositories, interviews 
+G.R.H. Polymath 
+What mathematicians should know about the Lean Theorem Prover: questions of reliability and AI 
+Unforced Euler singularity, unforced Navier-Stokes singularity, and the Generalized Riemann Hypothesis 
+Career advice 
 Anonymath.ai 
 
 Archives 
-December 2026 (7) 
+December 2026 (8) 
 November 2026 (19) 
 October 2026 (43) 
 September 2026 (39) 
@@ -353,8 +353,8 @@ math.SG (4)
 math.SP (48) 
 math.ST (11) 
 
-non-technical (254) admin (49) 
-advertising (111) 
+non-technical (255) admin (49) 
+advertising (112) 
 diversions (8) 
 media (27) journals (5) 
 

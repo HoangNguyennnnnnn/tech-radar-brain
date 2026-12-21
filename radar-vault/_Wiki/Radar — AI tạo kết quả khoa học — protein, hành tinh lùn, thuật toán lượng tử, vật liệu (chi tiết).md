@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 7
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-12-03
+updated: '2026-12-21'
 ---
 
 # AI tạo kết quả khoa học — protein, hành tinh lùn, thuật toán lượng tử, vật liệu — Chi tiết
@@ -34,3 +34,6 @@ Bốn tin và 3 bài arXiv về các kết quả khoa học có AI tham gia tr�
 - [[2026-11-30_radar_Claude_and_I_found_a_dwarf_pla|Claude and I found a dwarf planet candidate]] · [link](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) · 📅 Sun, 29 Nov 2026 23:39:37 +0000
 - [[2026-11-28_radar_GPT_62_Astra_Solves_a_Historic|GPT 6.2 Astra Solves a Historical Mystery]] · [link](https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical) · 📅 Wed, 25 Nov 2026 15:16:53 +0000
 - [[2026-11-25_radar_GPT-6_models_demonstrate_intri|GPT-6 models demonstrate intrinsic protein-design capabilities]] · [link](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/) · 📅 Tue, 24 Nov 2026 21:02:22 +0000
+
+## Liên quan
+- [[Radar — Định hướng khám phá cơ hội khoa học cho AI]]

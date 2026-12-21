@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 ## Tổng hợp đầy đủ
 
-[[Radar — Tăng trưởng Sản lượng Chip AI Ascend và Doanh thu của Huawei|Huawei]] Technologies báo cáo hoạt động kinh doanh năm 2026 thành công rực rỡ với tổng doanh thu dự kiến vượt mốc kỷ lục 150 tỷ USD. Đáng chú ý, lượng chip xử lý AI thuộc dòng Ascend của hãng đã vượt mốc 1 triệu đơn vị bán ra trong năm, vượt xa các kỳ vọng nội bộ ban đầu. Data point này cho thấy nhu cầu xây dựng hạ tầng AI tự chủ tại Trung Quốc đang rất lớn và Huawei đang thành công trong việc mở rộng quy mô sản xuất, phân phối để lấp khoảng trống mà Nvidia để lại do các rào cản thương mại.
+[[Radar — Tăng trưởng Sản lượng Chip AI Ascend và Doanh thu của Huawei|Huawei]] Technologies báo cáo hoạt động [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] năm 2026 thành công rực rỡ với tổng doanh thu dự kiến vượt mốc kỷ lục 150 tỷ USD. Đáng chú ý, lượng chip xử lý AI thuộc dòng Ascend của hãng đã vượt mốc 1 triệu đơn vị bán ra trong năm, vượt xa các kỳ vọng nội bộ ban đầu. Data point này cho thấy nhu cầu xây dựng hạ tầng AI tự chủ tại Trung Quốc đang rất lớn và Huawei đang thành công trong việc mở rộng quy mô sản xuất, phân phối để lấp khoảng trống mà Nvidia để lại do các rào cản thương mại.
 
 ---
 

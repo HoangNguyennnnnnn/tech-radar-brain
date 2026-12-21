@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-updated: '2026-12-09'
+updated: '2026-12-21'
 ---
 
 # Chi phí vận hành AI & Xu hướng Quản lý Ngân sách Token — Chi tiết
@@ -35,4 +35,5 @@ updated: '2026-12-09'
 - [[2026-07-16_radar_Cost-Governed_RAG_Unified_Per-|Cost-Governed RAG: Unified Per-Tenant Cost Attribution Across Retrieval and Generation in Multi-Tenant LLM Systems]] · [link](https://arxiv.org/abs/2607.12188) · 📅 Wed, 15 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Quản lý chi phí token AI và giải pháp tự động hóa của Ramp]]
 - [[Radar — Xu hướng Bùng nổ Lưu lượng Token và Sự Trỗi dậy của AI Agent]]

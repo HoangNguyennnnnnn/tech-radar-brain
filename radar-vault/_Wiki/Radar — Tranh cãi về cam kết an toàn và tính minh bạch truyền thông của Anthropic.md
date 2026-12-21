@@ -5,7 +5,12 @@ aliases:
 - AI Safety
 - Superintelligence
 - AI Governance
-source_count: 1
+- Claude Opus
+- Sam McCandlish
+- George Hotz
+- Timothée Chalamet
+- Chặn crawler
+source_count: 6
 status: draft
 tags:
 - type/radar
@@ -13,35 +18,41 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-12-13'
+updated: '2026-12-21'
 ---
 
 # Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic
 
-> ⚠️ Vấn đề · 1 nguồn · 🗓 🆕 Mới 2026-12-06
+> ⚠️ Vấn đề · 6 nguồn · 🗓 🔄 Cập nhật 2026-12-21
 
 ## Vấn đề
 
 - Sự mâu thuẫn giữa tuyên bố cảnh báo nguy cơ thảm họa sinh tồn do AI gây ra và hành động thực tế của ban lãnh đạo trong việc đẩy nhanh cuộc đua phát triển AI. · 🗓 2026-12-06
 - Chiến lược truyền thông của Anthropic bị chỉ trích là thiếu thẳng thắn và né tránh các câu hỏi trực diện liên quan đến rủi ro tiêu diệt nhân loại. · 🗓 2026-12-06
+- Anthropic áp đặt giới hạn tính năng nghiên cứu pretraining đối với người dùng bên ngoài trên bản Claude Opus tiếp theo, nhưng vẫn giữ quyền truy cập không giới hạn cho nghiên cứu nội bộ, gây tranh cãi về tính công bằng. · 🗓 2026-12-21
+- Tranh cãi cho rằng các rào cản [[An toàn AI]] của Anthropic chỉ là chiêu trò marketing để bảo vệ "hào sâu" sở hữu trí tuệ (IP) trước làn sóng nguồn mở. · 🗓 2026-12-21
+- Sự phản đối của cộng đồng quản trị web đối với việc bot/crawler của Anthropic thu thập dữ liệu trái phép. · 🗓 2026-12-21
 
 ## Điểm chính
 
-- Bài phân tích của tác giả So8res trên Substack cho rằng Anthropic đang không hoạt động đúng với các lý tưởng [[An toàn AI]] mà ban lãnh đạo công ty thường tuyên bố.
-- Lãnh đạo các công ty AI thường bào chữa cho việc phát triển trí tuệ siêu thông minh nguy hiểm bằng lý do "đua phát triển an toàn hơn đối thủ".
-- Giám đốc điều hành Dario Amodei bị dẫn chứng về việc chủ động chuyển hướng câu trả lời khi được hỏi trực tiếp trên truyền hình về nguy cơ AI có thể diệt vong con người.
-- Bài viết đặt câu hỏi về trách nhiệm đạo đức của các đơn vị tiên phong khi thu về hàng tỷ USD nhưng không nỗ lực thay đổi bối cảnh cạnh tranh [[Radar — Quản trị và an toàn AI|rủi ro]] hiện tại.
+- Anthropic tuyên bố bản Claude Opus tiếp theo sẽ chặn người dùng dùng mô hình để nghiên cứu pretraining AI, tự động chuyển về bản Claude cũ hơn.
+- Lập trình viên George Hotz (Geohot) chỉ trích chính sách an toàn của Anthropic là chiến dịch PR đẩy định giá công ty.
+- Diễn viên Timothée Chalamet kêu gọi công khai trên chương trình SNL về việc cần thiết phải có rào cản an toàn cho AI.
+- Dự án mã nguồn mở `robotic` trên GitHub thu hút hàng trăm star nhằm chia sẻ danh sách IP chặn lưu lượng truy cập từ Anthropic.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic (chi tiết)|Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic — chi tiết]]
 
-## Nguồn (1)
+## Nguồn (6)
+- [[2026-12-21_radar_Timothée_Chalamet_urges_AI_gua|Timothée Chalamet urges AI guardrails in final SNL monologue]] · [link](https://digestai.news/story/timothee-chalamet-urges-ai-guardrails-in-final-snl-monologue?utm_source=rss) · 📅 Sun, 20 Dec 2026 17:26:34 GMT
+- [[2026-12-21_radar_Opinion_Geohot_argues_AI_safet|Opinion: Geohot argues AI safety warnings are marketing to defend dying IP moats]] · [link](https://digestai.news/story/opinion-geohot-argues-ai-safety-warnings-are-marketing-to-defend-dying?utm_source=rss) · 📅 Sun, 20 Dec 2026 16:41:00 GMT
+- [[2026-12-21_radar_Block_Anthropic_traffic_from_y|Block Anthropic traffic from your websites]] · [link](https://github.com/LEXUGE/robotic) · 📅 Sun, 20 Dec 2026 12:37:23 +0000
+- [[2026-12-21_radar_Anthropic_curbs_Opus_pretraini|Anthropic curbs Opus pretraining but not its own research]] · [link](https://www.aiaffairs.com/technology/anthropic-opus-pretraining-research-restrictions/) · 📅 Sun, 20 Dec 2026 15:45:53 +0000
+- [[2026-12-21_radar_GitHub_project_robotic_publish|GitHub project robotic publishes lists to block known Anthropic web traffic]] · [link](https://digestai.news/story/github-project-robotic-publishes-lists-to-block-known-anthropic-web-tr?utm_source=rss) · 📅 Sun, 20 Dec 2026 12:37:23 GMT
 - [[2026-12-06_radar_Anthropic_is_not_living_up_to_|Anthropic is not living up to its ideals]] · [link](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals) · 📅 Sat, 05 Dec 2026 20:43:01 +0000
 
 ## Liên quan
-- [[Radar — Tranh chấp bản quyền và đạo đức AI]]
+- [[Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude)]]
 - [[Radar — Anthropic hoãn huấn luyện mô hình mới và nâng mức rủi ro tự động hóa R&D AI]]
-- [[Radar — Tranh cãi Tài chính Chính trị liên quan đến Anthropic]]
-- [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic (chi tiết)]]
-- [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người]]
+- [[Radar — Quản trị và an toàn AI]]

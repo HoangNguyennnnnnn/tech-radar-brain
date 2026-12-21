@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Ứng dụng AI trong dịch vụ tiêu dùng
 - trải nghiệm người dùng
@@ -10,6 +9,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-12-19'
 ---
 
@@ -19,7 +19,7 @@ updated: '2026-12-19'
 
 ## Điểm chính
 
-- Apple chính thức phát hành bản thử nghiệm công khai (public beta) của iOS 27, đưa trợ lý Siri tích hợp AI thế hệ mới đến với hàng triệu người dùng toàn cầu.
+- Apple chính thức phát hành bản thử nghiệm công khai (public beta) của iOS 27, đưa trợ lý [[Radar — Giới hạn dịch vụ Siri trên Apple iOS 27.3|Siri]] tích hợp AI thế hệ mới đến với hàng triệu người dùng toàn cầu.
 - Người sáng lập Hinge, Justin McLeod, huy động được 18 triệu USD để xây dựng Overtone - một dịch vụ hẹn hò tập trung vào âm thanh và giọng nói được hỗ trợ bởi AI.
 - Spotify ra mắt tính năng trợ lý âm nhạc tương tác giống ChatGPT (bản beta) cho người dùng Premium tại Mỹ, Ireland và Thụy Điển.
 

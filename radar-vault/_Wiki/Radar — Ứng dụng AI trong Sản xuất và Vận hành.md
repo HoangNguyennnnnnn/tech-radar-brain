@@ -1,10 +1,20 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["Autonomous Agents", "FAA", "SMART", "Paradox Interactive", "CreateMe", "LionsBot"]
-updated: 2026-12-20
-status: draft
+aliases:
+- Autonomous Agents
+- FAA
+- SMART
+- Paradox Interactive
+- CreateMe
+- LionsBot
 source_count: 12
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: 2026-12-20
 ---
 
 # Ứng dụng AI trong Sản xuất và Vận hành
@@ -13,7 +23,7 @@ source_count: 12
 
 ## Vấn đề
 
-- Rủi ro vận hành: Hệ thống định tuyến bay SMART của FAA gây nhầm lẫn cho kiểm soát viên và tiềm ẩn rủi ro an toàn. · 🗓 2026-12-20
+- [[Radar — Quản trị và an toàn AI|Rủi ro]] vận hành: Hệ thống định tuyến bay SMART của FAA gây nhầm lẫn cho kiểm soát viên và tiềm ẩn rủi ro an toàn. · 🗓 2026-12-20
 - Lạm dụng AI trong an ninh mạng: Các công cụ như Artex cho phép tấn công tự động, gây quá tải cho các đội phản ứng sự cố. · 🗓 2026-12-20
 - Ép buộc sử dụng AI: Nhân viên tại Paradox Interactive lo ngại về đánh giá hiệu suất khi công ty bắt buộc sử dụng AI. · 🗓 2026-12-20
 

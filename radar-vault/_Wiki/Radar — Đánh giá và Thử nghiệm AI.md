@@ -1,17 +1,17 @@
 ---
-type: note
+aliases:
+- Agent Arena
+- Ageval
+- Core Update
+source_count: 4
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-aliases:
-- Agent Arena
-- Ageval
-- Core Update
+type: note
 updated: '2026-12-20'
-status: draft
-source_count: 4
 ---
 
 # Đánh giá và Thử nghiệm AI
@@ -20,7 +20,7 @@ source_count: 4
 
 ## Điểm chính
 
-- Agent Arena: Thử nghiệm ngẫu nhiên quy mô lớn trên 1,5 triệu người dùng cho thấy AI agent đang dần thương mại hóa các tác vụ tri thức.
+- Agent Arena: Thử nghiệm ngẫu nhiên quy mô lớn trên 1,5 triệu người dùng cho thấy [[AI Agent]] đang dần thương mại hóa các tác vụ tri thức.
 - Ageval: Framework đánh giá các agent chạy dài hạn, hỗ trợ lưu trữ trạng thái để phục hồi sau gián đoạn.
 - Google Core Update (tháng 12/2026): Hoàn tất, tập trung vào AI Overview và dữ liệu xếp hạng.
 

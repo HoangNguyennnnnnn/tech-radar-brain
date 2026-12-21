@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - OpenAI
 - Sam Altman
@@ -13,6 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-12-17'
 ---
 
@@ -23,9 +23,9 @@ updated: '2026-12-17'
 ## Điểm chính
 
 - OpenAI đề xuất thành lập cơ quan AI liên bang tại Mỹ và một tổ chức quốc tế để thiết lập tiêu chuẩn an toàn.
-- Thủ tướng Anh Andy Burnham thúc đẩy "Manchester Compact" tại G20 để quản lý [[Radar — Quản trị và an toàn AI|rủi ro]] AI.
+- Thủ tướng Anh Andy Burnham thúc đẩy "[[Radar — Thỏa thuận an toàn AI toàn cầu (Manchester Compact) do Anh khởi xướng|Manchester Compact]]" tại G20 để quản lý [[Radar — Quản trị và an toàn AI|rủi ro]] AI.
 - Các cựu nhân viên an toàn từ OpenAI và Anthropic gia nhập tổ chức phi lợi nhuận Encode để thúc đẩy luật pháp về AI.
-- Nghị viện châu Âu thông qua luật hình sự hóa việc [[Radar — Cập Nhật Trợ Lý Sáng Tạo và Tính Năng AI Doanh Nghiệp|thiết kế AI]] tạo nội dung lạm dụng tình dục trẻ em.
+- Nghị viện [[Radar — Quản lý Pháp lý và Giám sát AI Chatbot tại Anh và Châu Âu|châu Âu]] thông qua luật hình sự hóa việc [[Radar — Cập Nhật Trợ Lý Sáng Tạo và Tính Năng AI Doanh Nghiệp|thiết kế AI]] tạo nội dung lạm dụng tình dục trẻ em.
 
 ## Chi tiết
 

@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-17
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-17
 ---
 
 # Thỏa thuận hợp tác Geminiforce giữa Salesforce và Google Cloud — Chi tiết
@@ -12,7 +16,7 @@ source_count: 1
 
 ## Tổng hợp đầy đủ
 
-Việc ra mắt Geminiforce định vị Salesforce như một "hệ thống ống dẫn dữ liệu" cho các Agent AI của Google. Mặc dù giá cổ phiếu chạm đáy 3 năm, giới phân tích cho rằng thị trường đang định giá thấp Salesforce so với giá trị thực (~294,93 USD), dù vẫn còn những băn khoăn về khả năng thương mại hóa dòng sản phẩm Agentforce.
+Việc ra mắt [[Radar — Thỏa thuận hợp tác Geminiforce giữa Salesforce và Google Cloud|Geminiforce]] định vị Salesforce như một "hệ thống ống dẫn dữ liệu" cho các Agent AI của Google. Mặc dù giá cổ phiếu chạm đáy 3 năm, giới phân tích cho rằng thị trường đang định giá thấp Salesforce so với giá trị thực (~294,93 USD), dù vẫn còn những băn khoăn về khả năng thương mại hóa dòng sản phẩm Agentforce.
 
 ---
 

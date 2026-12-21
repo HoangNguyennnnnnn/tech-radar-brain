@@ -21,7 +21,7 @@ updated: 2026-09-22
   - *Actual Budget*: Ứng dụng tài chính mã nguồn mở hỗ trợ phương pháp ngân sách phong bì (Envelope budgeting), có thể triển khai qua Docker, Fly.io, PikaPods hoặc chạy ứng dụng cục bộ trên Windows/Mac/Linux.
   - *EchoMuse*: Thay thế firmware Alexa bằng máy chủ Go siêu nhẹ và bộ điều khiển Python chạy mô hình openwakeword, hỗ trợ tính năng ngắt lời (barge-in) bằng bộ khử tiếng vang speexdsp và điều khiển đa phòng thông minh.
   - *Fugleramme*: Chạy trên Raspberry Pi 5, thu âm qua micro, phân loại bằng BirdNET-Go và hiển thị hình minh họa chim phong cách thế kỷ 18 lên màn hình e-ink Inky Impression hoặc giao diện web.
-  - *py12306*: Công cụ viết bằng Python 3.6+, hỗ trợ tự động giải mã captcha (free mode), thông báo qua email/WeChat/cuộc gọi thoại, và chạy cụm phân tán (cluster) dựa trên Redis để tự động chuyển đổi nút chính-phụ khi có sự cố.
+  - *py12306*: Công cụ viết bằng Python 3.6+, hỗ trợ tự động giải mã captcha (free mode), thông báo qua email/WeChat/cuộc gọi thoại, và chạy cụm phân tán (cluster) dựa trên [[Radar — Sự cố rò rỉ dữ liệu sao lưu tại Redis|Redis]] để tự động chuyển đổi nút chính-phụ khi có sự cố.
   - *Ruanyf Weekly*: Bản tin công nghệ tiếng Trung phát hành thứ Sáu hàng tuần, thảo luận các chủ đề như "Tạm biệt React Native" (Số 413), "Cấm issue, chỉ dùng PR" (Số 412), và các kiến thức về bộ nhớ/bộ đệm AI.
 
 ## Nguồn (8)

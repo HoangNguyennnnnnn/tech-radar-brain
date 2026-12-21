@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-20
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-20
 ---
 
 # Mô hình ParaTTT của Liquid AI nâng cao hiệu năng huấn luyện — Chi tiết
@@ -12,7 +16,7 @@ source_count: 1
 
 ## Tổng hợp đầy đủ
 
-Liquid AI công bố ParaTTT, một kiến trúc cải tiến nhằm tăng tốc độ xử lý cho các mô hình dạng Test-Time Training (TTT). Thử nghiệm trên hệ thống 8 GPU AMD MI325X cho thấy phiên bản ParaTTT 340M đạt tốc độ huấn luyện 56,900 token/giây, cao gấp 7.3 lần so với mô hình TTT-MLP trước đó (7,800 token/giây).
+[[Radar — Mô hình ParaTTT của Liquid AI nâng cao hiệu năng huấn luyện|Liquid AI]] công bố ParaTTT, một kiến trúc cải tiến nhằm tăng tốc độ xử lý cho các mô hình dạng Test-Time Training (TTT). Thử nghiệm trên hệ thống 8 GPU AMD MI325X cho thấy phiên bản ParaTTT 340M đạt tốc độ huấn luyện 56,900 token/giây, cao gấp 7.3 lần so với mô hình TTT-MLP trước đó (7,800 token/giây).
 
 Về chất lượng, phiên bản ParaTTT 1.3B (huấn luyện trên 100 tỷ token) đạt 62.8% độ chính xác trên tập benchmark trích xuất dữ liệu web SWDE, vượt qua các mô hình dạng tuyến tính như Gated DeltaNet (59.0%) và Mamba-2 (56.7%), dù vẫn kém mô hình Transformer cùng kích thước (75.3%). Trong bài toán trích xuất tài liệu FDA, ParaTTT đạt 28.1%.
 

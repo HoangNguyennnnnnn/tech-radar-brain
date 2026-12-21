@@ -12,7 +12,7 @@ aliases:
 - asFinger
 - Dexterous Manipulation
 - Zero-Shot Adaptation
-updated: '2026-12-18'
+updated: '2026-12-21'
 status: draft
 source_count: 4
 ---
@@ -39,6 +39,8 @@ source_count: 4
 - [[2026-12-18_radar_SkillGEM_Agentic_Skill_Discove|SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation]] · [link](https://arxiv.org/abs/2612.25417) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Thao tác khéo léo với sự hỗ trợ từ tiếp xúc môi trường]]
+- [[Radar — Tự học và tiến hoá kỹ năng robot qua ngữ cảnh]]
 - [[Radar — Ứng dụng robot nhân dạng Digit trong quốc phòng và sản xuất]]
 - [[Radar — Điều khiển bàn tay robot khéo léo và tương tác vật thể (chi tiết)]]
 - [[Radar — Điều khiển bàn tay robot khéo léo và tương tác vật thể]]

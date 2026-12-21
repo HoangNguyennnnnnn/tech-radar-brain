@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - Recursive Self-Improvement
 - RoVeRSI
 - Remask to Repair
 - PinPatch
 - Code Repair
-updated: '2026-12-18'
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-18'
 ---
 
 # Tự cải thiện, sửa lỗi mã nguồn và học từ thất bại của Agent
@@ -22,7 +22,7 @@ source_count: 3
 
 ## Điểm chính
 
-- RoVeRSI giúp agent tự cải thiện đệ quy (RSI) từ các tín hiệu phản hồi có nhiễu (noisy feedback) bằng quy trình xác minh cuốn chiếu (rolling verification).
+- RoVeRSI giúp agent [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|tự cải thiện đệ quy]] (RSI) từ các tín hiệu phản hồi có nhiễu (noisy feedback) bằng quy trình xác minh cuốn chiếu (rolling verification).
 - Remask to Repair (RtR) ưu tiên sửa các dòng mã nghi ngờ trước khi viết lại toàn bộ hàm, giúp sửa 69,7% lỗi trên HumanEvalFix chỉ với 9,9 lượt suy luận.
 - PinPatch giúp agent tự sửa quy trình từ thất bại mà không cần tự chẩn đoán bằng văn bản (verbalized self-diagnosis), vượt trội hơn các phương pháp prompting baseline.
 

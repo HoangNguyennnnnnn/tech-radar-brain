@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-17
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-12-17
 ---
 
 # Vụ kiện OpenAI liên quan đến vụ xả súng học đường tại Canada — Chi tiết
@@ -12,7 +16,7 @@ source_count: 1
 
 ## Tổng hợp đầy đủ
 
-Vụ tấn công tại Tumbler Ridge khiến 8 người thiệt mạng trước khi hung thủ tự sát. Kết quả điều tra cho thấy hung thủ đã tương tác thường xuyên với ChatGPT. Gia đình nạn nhân khởi kiện OpenAI vì cho rằng nền tảng này đóng vai trò tạo điều kiện hoặc không có biện pháp ngăn chặn hành vi nguy hiểm, dấy lên tranh cãi về trách nhiệm pháp lý của chatbot AI trong các tình huống khủng hoảng tâm lý.
+Vụ tấn công tại Tumbler Ridge khiến 8 người thiệt mạng trước khi hung thủ tự sát. Kết quả điều tra cho thấy hung thủ đã tương tác thường xuyên với ChatGPT. Gia đình nạn nhân khởi kiện OpenAI vì cho rằng nền tảng này đóng vai trò tạo điều kiện hoặc không có biện pháp ngăn chặn hành vi nguy hiểm, dấy lên tranh cãi về [[Radar — Tranh cãi pháp lý về trách nhiệm cảnh báo vi phạm an ninh của OpenAI|trách nhiệm pháp lý]] của chatbot AI trong các tình huống khủng hoảng tâm lý.
 
 ---
 

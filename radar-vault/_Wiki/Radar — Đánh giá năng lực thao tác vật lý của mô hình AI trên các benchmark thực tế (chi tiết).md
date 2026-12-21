@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-18
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-12-18
 ---
 
 # Đánh giá năng lực thao tác vật lý của mô hình AI trên các benchmark thực tế — Chi tiết
@@ -12,7 +16,7 @@ source_count: 5
 
 ## Tổng hợp đầy đủ
 
-Đánh giá năng lực tương tác vật lý thực tế của AI là thách thức lớn khi đa số benchmark hiện nay đơn giản hóa môi trường. Toy Challenge kiểm thử 10 mô hình tiên tiến qua 107 trò chơi trí tuệ trẻ em: hiệu năng giảm thảm hại từ mức 100% (nhận dạng tĩnh L1) xuống dưới 15% đối với 6/10 mô hình ở mức độ suy luận quy luật qua phản hồi (L4). RoboRookie tập trung vào bài toán thao tác bàn đôi tìm kiếm vật thể bị che khuất với số lượng không xác định (K ≥ 0); kết quả cho thấy các mô hình multimodal gặp bế tắc lớn ở khả năng định vị 3D và tự kiểm chứng. Để phản ánh chính xác thực tế, RUABench (73 kịch bản động) và LIBERO-Belt (thao tác trên băng chuyền chuyển động) gắn thời gian mô phỏng vật lý với độ trễ suy luận thực tế (wall-clock latency). Kết quả từ LIBERO-Belt chỉ ra rằng việc bổ sung khung hình thứ hai ($2$-frame) cùng kỹ thuật vi phân kênh ảnh ($\pi_{\Delta}$) giúp mô hình vượt 13,7 điểm so với các baseline VLA, đồng thời khẳng định chưa có mô hình nào tổng quát hóa tốt vượt xa phạm vi tốc độ băng chuyền đã huấn luyện. Ngoài ra, RoboQuiz 1.0 xác nhận việc phán đoán đúng tác vụ không đảm bảo robot sẽ thi công thành công trên phần cứng thực tế.
+Đánh giá năng lực tương tác vật lý thực tế của AI là thách thức lớn khi đa số benchmark hiện nay đơn giản hóa môi trường. [[Radar — Đánh giá năng lực thao tác vật lý của mô hình AI trên các benchmark thực tế|Toy Challenge]] kiểm thử 10 mô hình tiên tiến qua 107 trò chơi trí tuệ trẻ em: hiệu năng giảm thảm hại từ mức 100% (nhận dạng tĩnh L1) xuống dưới 15% đối với 6/10 mô hình ở mức độ suy luận quy luật qua phản hồi (L4). RoboRookie tập trung vào bài toán thao tác bàn đôi tìm kiếm vật thể bị che khuất với số lượng không xác định (K ≥ 0); kết quả cho thấy các mô hình multimodal gặp bế tắc lớn ở khả năng định vị 3D và tự kiểm chứng. Để phản ánh chính xác thực tế, RUABench (73 kịch bản động) và LIBERO-Belt (thao tác trên băng chuyền chuyển động) gắn thời gian mô phỏng vật lý với độ trễ suy luận thực tế (wall-clock latency). Kết quả từ LIBERO-Belt chỉ ra rằng việc bổ sung khung hình thứ hai ($2$-frame) cùng kỹ thuật vi phân kênh ảnh ($\pi_{\Delta}$) giúp mô hình vượt 13,7 điểm so với các baseline VLA, đồng thời khẳng định chưa có mô hình nào tổng quát hóa tốt vượt xa phạm vi tốc độ băng chuyền đã huấn luyện. Ngoài ra, RoboQuiz 1.0 xác nhận việc phán đoán đúng tác vụ không đảm bảo robot sẽ thi công thành công trên phần cứng thực tế.
 
 ---
 

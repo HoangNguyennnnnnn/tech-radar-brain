@@ -12,7 +12,7 @@ aliases:
 - Dataset as Policy
 - Tactile Sensing
 - Unified Grasp Planning
-updated: '2026-12-19'
+updated: '2026-12-21'
 status: draft
 source_count: 7
 ---
@@ -45,6 +45,8 @@ source_count: 7
 - [[2026-12-10_radar_Unified_Grasp_Planning_Feasibi|Unified Grasp Planning: Feasibility-Aware Refinement for Dexterous Grasping]] · [link](https://arxiv.org/abs/2612.14616) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Phân rã tác vụ thao tác hai tay theo độ kết nối thời gian]]
+- [[Radar — Thao tác khéo léo với sự hỗ trợ từ tiếp xúc môi trường]]
 - [[Radar — Robot Manipulation & World Models]]
 - [[Radar — Học kỹ năng thao tác khéo léo và tự thích ứng cho robot]]
 - [[Radar — Thiết bị và giải pháp điều khiển robot chuyên dụng]]

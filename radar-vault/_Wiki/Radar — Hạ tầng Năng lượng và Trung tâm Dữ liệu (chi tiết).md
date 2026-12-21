@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-20
-status: draft
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-20
 ---
 
 # Hạ tầng Năng lượng và Trung tâm Dữ liệu — Chi tiết
@@ -12,7 +16,7 @@ source_count: 5
 
 ## Tổng hợp đầy đủ
 
-Nhu cầu năng lượng khổng lồ của AI đang thúc đẩy các tập đoàn công nghệ lớn (Big Tech) trực tiếp can thiệp vào hạ tầng năng lượng quốc gia. Việc chuyển đổi các tòa nhà cũ thành trung tâm dữ liệu và đầu tư vào năng lượng hạt nhân (SMR) cho thấy AI đang định hình lại quy hoạch năng lượng. Tuy nhiên, sự mở rộng này đang vấp phải sự phản đối từ cộng đồng địa phương về vấn đề môi trường và quy hoạch đô thị.
+Nhu cầu [[Radar — Hạ tầng, Phần cứng và Năng lượng|năng lượng]] khổng lồ của AI đang thúc đẩy các tập đoàn công nghệ lớn (Big Tech) trực tiếp can thiệp vào hạ tầng năng lượng quốc gia. Việc chuyển đổi các tòa nhà cũ thành trung tâm dữ liệu và đầu tư vào năng lượng hạt nhân (SMR) cho thấy AI đang định hình lại quy hoạch năng lượng. Tuy nhiên, sự mở rộng này đang vấp phải sự phản đối từ cộng đồng địa phương về vấn đề môi trường và quy hoạch đô thị.
 
 ## Nguồn (5)
 - [[2026-12-20_radar_Oracle_reports_38_revenue_rise|Oracle reports 38% revenue rise, 80% cloud growth and new AI datacenter]] · [link](https://digestai.news/story/oracle-reports-38-revenue-rise-80-cloud-growth-and-new-ai-datacenter?utm_source=rss) · 📅 Sat, 19 Dec 2026 19:23:00 GMT

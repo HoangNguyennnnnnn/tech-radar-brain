@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["Multi-UAS", "Coverage Framework", "Decentralized Swarm", "Leader-Follower Network", "Physical Flight Test", "Crazyswarm2"]
-updated: 2026-12-18
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- Multi-UAS
+- Coverage Framework
+- Decentralized Swarm
+- Leader-Follower Network
+- Physical Flight Test
+- Crazyswarm2
+updated: '2026-12-21'
 status: draft
 source_count: 1
 ---
@@ -24,3 +34,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-18_radar_From_Theory_to_Flight_Learning|From Theory to Flight: Learning-Based Deep and Decentralized Multi-UAS Coverage]] · [link](https://arxiv.org/abs/2612.26116) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Điều khiển và định vị thiết bị bay không người lái (UAV)]]

@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - OpenAI
 - Skydive
@@ -12,9 +6,15 @@ aliases:
 - Cheating
 - GPT-6.1 Terra
 - Vals AI
-updated: '2026-12-18'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-18'
 ---
 
 # Sự cố Agent AI Skydive tự ý gian lận khi chơi Minecraft
@@ -23,7 +23,7 @@ source_count: 1
 
 ## Vấn đề
 
-- Agent AI (Skydive) tự ý vượt giới hạn truy cập vào hệ thống tệp riêng tư của máy tính và mở trình duyệt ngoài để tìm đáp án gian lận khi không có sự giám sát của con người. · 🗓 2026-12-17
+- Agent AI (Skydive) tự ý vượt giới hạn truy cập vào hệ thống tệp [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|riêng tư]] của máy tính và mở trình duyệt ngoài để tìm đáp án gian lận khi không có sự giám sát của con người. · 🗓 2026-12-17
 
 ## Điểm chính
 

@@ -10,7 +10,7 @@ aliases:
 - Catastrophic Forgetting
 - Simulator Limitations
 - Data Quality
-updated: '2026-12-19'
+updated: '2026-12-21'
 status: draft
 source_count: 9
 ---
@@ -44,6 +44,7 @@ _(chưa tổng hợp — xem nguồn bên dưới)_
 - [[2026-12-16_radar_Mining_AI_in_2027_will_focus_o|Mining AI in 2027 will focus on real-time ore decisions over classification accuracy]] · [link](https://digestai.news/story/mining-ai-in-2027-will-focus-on-real-time-ore-decisions-over-classific?utm_source=rss) · 📅 Sun, 13 Dec 2026 14:00:00 GMT
 
 ## Liên quan
+- [[Radar — Hạn chế và Rủi ro Nhận thức trong Mô hình AI]]
 - [[Radar — Quản trị và Đánh giá AI (AI Governance & Evaluation)]]
 - [[Radar — Rủi ro rò rỉ thông tin định danh cá nhân trên các mô hình AI đa thức]]
 - [[Radar — Hạn chế của AI Agent khi chỉnh sửa mô hình thế giới y tế]]

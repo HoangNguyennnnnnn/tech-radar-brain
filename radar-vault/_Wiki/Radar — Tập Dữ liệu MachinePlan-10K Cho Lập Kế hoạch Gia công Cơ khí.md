@@ -12,7 +12,7 @@ aliases:
 - CNC 2.5-axis
 - CAD/CAM Dataset
 - Siemens NX
-updated: '2026-12-18'
+updated: '2026-12-21'
 status: draft
 source_count: 1
 ---
@@ -36,4 +36,5 @@ source_count: 1
 - [[2026-12-18_radar_MachinePlan-10K_A_BRep-Based_S|MachinePlan-10K: A BRep-Based Synthetic Dataset for Machining Process Planning with Tool-Aware Feature Sampling]] · [link](https://arxiv.org/abs/2612.25209) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khung kiểm toán thiết kế cơ khí đa agent (Auditable Mechanical Design)]]
 - [[Radar — Thuật toán phân loại quy tắc giải thích được và tối ưu hóa hoạch định đa mục]]

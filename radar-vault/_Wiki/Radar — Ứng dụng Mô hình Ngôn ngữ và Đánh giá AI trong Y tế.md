@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - Ứng dụng Mô hình Ngôn ngữ
 - Đánh giá AI trong Y tế
@@ -13,9 +7,15 @@ aliases:
 - DIALOG-DeID
 - vigiTwin
 - Medical AI
-updated: '2026-12-20'
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-20'
 ---
 
 # Ứng dụng Mô hình Ngôn ngữ và Đánh giá AI trong Y tế
@@ -25,7 +25,7 @@ source_count: 7
 ## Vấn đề
 
 - Hệ thống RAG y tế có tỷ lệ đưa ra câu trả lời sai (false-answer rate) tăng vọt từ 12.4% lên 32.8% khi sử dụng các bộ truy xuất dày đặc (dense retriever) trong điều kiện tài liệu gốc bị ẩn. · 🗓 2026-12-20
-- Khung đánh giá tự động "LLM-as-a-Judge" có độ tương đồng thấp với các đánh giá từ chuyên gia y tế thực tế (chỉ số Cohen's kappa đạt từ 0.25 - 0.52). · 🗓 2026-12-20
+- Khung đánh giá tự động "[[Radar — Độ Tin cậy Hạn chế của LLM-as-a-Judge Trong Đánh giá Chiến lược Hội thoại|LLM-as-a-Judge]]" có độ tương đồng thấp với các đánh giá từ chuyên gia y tế thực tế (chỉ số Cohen's kappa đạt từ 0.25 - 0.52). · 🗓 2026-12-20
 - Các công cụ nhận dạng tiếng nói (ASR) lâm sàng bỏ sót 20–24% các chỉ dấu ngữ nghĩa (thời gian, mức độ hoài nghi) và làm đảo ngược nghĩa phủ định trong 2–4% trường hợp. · 🗓 2026-12-20
 - Báo cáo biến cố bất lợi bị trùng lặp trong cơ sở dữ liệu cảnh giác dược làm sai lệch phân tích thống kê y khoa. · 🗓 2026-12-20
 

@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - Gaze-Aware VLM
 - DSAL
@@ -12,9 +6,15 @@ aliases:
 - Dynamic Trajectory
 - Continuous Action Learning
 - Flow-Matching
-updated: '2026-12-16'
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-16'
 ---
 
 # Tương tác người - robot và tạo chính sách hành động liên tục
@@ -26,7 +26,7 @@ source_count: 4
 - Gaze-Aware VLMs nhúng ánh mắt người dùng vào VLM giúp robot xác định đúng vật thể được đề cập trong các chỉ dẫn mơ hồ ("dọn cái đó đi").
 - DSAL (Dynamics-Supervised Continuous Action Learning) đưa tính liên tục vào cấp độ giám sát thông qua nghiệm giải tích ODE, tăng tốc độ inference của action head từ 8.93 lần đến 12.56 lần.
 - Phương pháp mã hóa ý định thô vào nhiễu nguồn của Flow-Matching giúp tách biệt hướng di chuyển tổng thể với chi tiết hành động, tăng tỷ lệ thành công khi bay qua cổng của drone từ 58% lên 92%.
-- Tinh chỉnh encoder thị giác và up-weight token ngữ cảnh giúp chính sách điều hướng NoMaD tăng tỷ lệ tránh chướng ngại vật trong CARLA từ 15% lên 58.3%.
+- Tinh chỉnh encoder thị giác và up-weight token ngữ cảnh giúp chính sách điều hướng NoMaD tăng tỷ lệ tránh chướng ngại vật trong [[Radar — Mô hình AI Tự lái và Lập bản đồ Xe tự hành|CARLA]] từ 15% lên 58.3%.
 
 ## Chi tiết
 

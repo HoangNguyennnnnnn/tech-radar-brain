@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 3
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
+type: note
 updated: '2026-12-18'
-status: draft
-source_count: 3
 ---
 
 # Tự cải tiến Khứ hồi cho Agent AI (Agent RSI) — Chi tiết
@@ -16,8 +16,8 @@ source_count: 3
 
 ## Tổng hợp đầy đủ
 
-Các nghiên cứu mới tập trung giải quyết bài toán Tự cải tiến khứ hồi (Recursive Self-Improvement - RSI) cho hệ thống agent mà không làm tăng chi phí cập nhật trọng số mô hình gốc. 
-- Khung **NavRSI** giới thiệu phương pháp tìm kiếm dựa trên đường biên Pareto động, kết hợp bộ kỹ năng **NavSkill** để đúc kết kinh nghiệm thành công/thất bại từ các lần chạy trước. Kỹ thuật này giúp điều chỉnh linh hoạt các điểm can thiệp (hooks) của agent, giúp cân bằng giữa độ chính xác bài toán, mức tiêu thụ token và chi phí gọi công cụ.
+Các nghiên cứu mới tập trung giải quyết bài toán Tự cải tiến khứ hồi (Recursive Self-Improvement - RSI) cho [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|hệ thống agent]] mà không làm tăng chi phí cập nhật trọng số mô hình gốc. 
+- Khung **[[Radar — Tự cải tiến Khứ hồi cho Agent AI (Agent RSI)|NavRSI]]** giới thiệu phương pháp tìm kiếm dựa trên đường biên Pareto động, kết hợp bộ kỹ năng **NavSkill** để đúc kết kinh nghiệm thành công/thất bại từ các lần chạy trước. Kỹ thuật này giúp điều chỉnh linh hoạt các điểm can thiệp (hooks) của agent, giúp cân bằng giữa độ chính xác bài toán, mức tiêu thụ token và chi phí gọi công cụ.
 - Hệ thống **RSIGraph** giải quyết rào cản lý luận đồ thị quy mô lớn bằng cách áp dụng chiến lược chia để trị. Trình lập kế hoạch tự cải tiến sẽ học cách phân hoạch đồ thị theo ngữ cảnh bài toán, tạo câu hỏi con cho các agent chuyên biệt và hợp nhất kết quả qua master agent.
 - Trong mô hình AI-train-AI, khung **EDL** kết hợp cùng chính sách **Operation-aware Evidence Control (OEC)** giúp agent phân tích mã lỗi, tài nguyên tiêu tốn và hướng thuật toán đã thử. Từ đó, agent đưa ra quyết định thông minh hơn về việc khi nào nên kết hợp mã nguồn hoặc chuyển hướng thử nghiệm, tránh lãng phí ngân sách tính toán.
 

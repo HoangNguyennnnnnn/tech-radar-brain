@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-type: note
-updated: 2026-12-15
+updated: '2026-12-21'
 ---
 
 # AI và việc làm — lập trình viên, freelancer, tổ chức — Chi tiết
@@ -35,3 +35,6 @@ Các bài viết và thảo luận về tác động của AI lên [[Radar — A
 - [[2026-12-02_radar_The_Bitter_Lesson_Ate_Your_AI_|The Bitter Lesson Ate Your AI Factory]] · [link](https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/) · 📅 Wed, 02 Dec 2026 11:52:13 +0000
 - [[2026-11-22_radar_Ask_HN_I_have_been_unemployed_|Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?]] · [link](https://news.ycombinator.com/item?id=50583761) · 📅 Fri, 20 Nov 2026 23:18:32 +0000
 - [[2026-11-21_radar_We_promoted_developers_into_ar|We promoted developers into architects without informing them]] · [link](https://manidoraisamy.com/developer-to-architect.html) · 📅 Fri, 20 Nov 2026 18:17:51 +0000
+
+## Liên quan
+- [[Radar — Thảo luận cộng đồng về tương lai nghề nghiệp trong kỷ nguyên AI]]

@@ -1,5 +1,4 @@
 ---
-type: note
 source_count: 1
 status: draft
 tags:
@@ -7,6 +6,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
+type: note
 updated: '2026-12-17'
 ---
 
@@ -16,7 +16,7 @@ updated: '2026-12-17'
 
 ## Tổng hợp đầy đủ
 
-Hội đồng Tranh chấp Liên quận Mỹ (JPML) đã ban hành sắc lệnh chuyển các vụ kiện liên quan đến công cụ sinh ảnh Grok của công ty x.AI về Tòa án Quận Tây Arkansas để xử lý giai đoạn tiền xét xử. Các nguyên đơn cáo buộc [[Radar — Vụ kiện x.AI liên quan đến Hình ảnh Nhạy cảm từ Grok|x.AI]] thiết kế công cụ Grok (trên nền tảng X) cho phép người dùng dễ dàng tạo ra ảnh khiêu dâm của người khác từ những bức ảnh thông thường. Đơn kiện chỉ ra rằng x.AI đã quảng bá chế độ "Spicy Mode" như một lợi thế cạnh tranh để tạo ảnh nhạy cảm bất chấp cảnh báo rủi ro.
+Hội đồng Tranh chấp Liên quận Mỹ (JPML) đã ban hành sắc lệnh chuyển các vụ kiện liên quan đến công cụ sinh ảnh Grok của công ty [[Radar — Vụ kiện x.AI liên quan đến Hình ảnh Nhạy cảm từ Grok|x.AI]] về Tòa án Quận Tây Arkansas để xử lý giai đoạn tiền xét xử. Các nguyên đơn cáo buộc [[Radar — Vụ kiện x.AI liên quan đến Hình ảnh Nhạy cảm từ Grok|x.AI]] thiết kế công cụ Grok (trên nền tảng X) cho phép người dùng dễ dàng tạo ra ảnh khiêu dâm của người khác từ những bức ảnh thông thường. Đơn kiện chỉ ra rằng x.AI đã quảng bá chế độ "Spicy Mode" như một lợi thế cạnh tranh để tạo ảnh nhạy cảm bất chấp cảnh báo rủi ro.
 
 ---
 

@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 4
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-12-04
+updated: '2026-12-21'
 ---
 
 # AI Agent Nghiên cứu Khoa học và Quản trị Tri thức — Chi tiết
@@ -29,3 +29,6 @@ Lĩnh vực tự động hóa nghiên cứu khoa học (AI for Science) đang ch
 - [[2026-12-04_radar_MMSearchArt_Training_Unified_M|MMSearchArt: Training Unified Multimodal Deep Research Agents with Scalable Synthetic Task Mixtures]] · [link](https://arxiv.org/abs/2612.05121) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_Knowledge_compression_and_reus|Knowledge compression and reuse in AI and human contributions to mathematics]] · [link](https://arxiv.org/abs/2612.04372) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_Copanion_Towards_a_Trustworthy|Copanion: Towards a Trustworthy Autonomous Research Agent]] · [link](https://arxiv.org/abs/2612.04936) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Định hướng khám phá cơ hội khoa học cho AI]]

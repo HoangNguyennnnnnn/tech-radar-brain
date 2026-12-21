@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["G2GTS", "Toto 2.0", "Crop Price Forecasting", "ARES Edge-Cloud", "RMFS Optimization", "Semantic Communication"]
-updated: 2026-12-05
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- G2GTS
+- Toto 2.0
+- Crop Price Forecasting
+- ARES Edge-Cloud
+- RMFS Optimization
+- Semantic Communication
+updated: '2026-12-21'
 status: draft
 source_count: 5
 ---
@@ -29,3 +39,6 @@ source_count: 5
 - [[2026-12-05_radar_Agentic_AI_over_Edge-Cloud_Net|Agentic AI over Edge-Cloud Networks: Task-Centric Microservice Orchestration under Communication Constraints]] · [link](https://arxiv.org/abs/2612.05769) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 - [[2026-12-05_radar_A_Two-Stage_LLM-Driven_General|A Two-Stage LLM-Driven Generalized Framework for Joint Order-Rack Optimization in RMFS]] · [link](https://arxiv.org/abs/2612.06025) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 - [[2026-12-05_radar_A_Knowledge-Base-Grounded_Fram|A Knowledge-Base-Grounded Framework for Task-Agnostic Semantic Communication via In-Context LLM Decoding]] · [link](https://arxiv.org/abs/2612.04878) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — AI trong Chuỗi Thời gian, Tài chính và Dự báo Thời tiết - Địa lý]]

@@ -21,7 +21,7 @@ updated: '2026-07-08'
 
 - Reddit sử dụng các mô hình ngôn ngữ lớn (LLM) để phát hiện và ngăn chặn các hành vi spam tinh vi do chính LLM tạo ra, chặn khoảng 23 triệu lượt xem spam mỗi ngày.
 - Apple khôi phục phương thức thanh toán bằng thẻ tín dụng và thẻ ghi nợ (Visa/Mastercard) cho các dịch vụ tại Ấn Độ sau 4 năm tạm dừng do các quy định quản lý thanh toán định kỳ của nước này.
-- Apple ra mắt bản thử nghiệm iOS 27 beta 3 cho phép người dùng tùy chỉnh tốc độ nói (Pace) và độ biểu cảm (Expressivity) của trợ lý ảo Siri.
+- Apple ra mắt bản thử nghiệm iOS 27 beta 3 cho phép người dùng tùy chỉnh tốc độ nói (Pace) và độ biểu cảm (Expressivity) của trợ lý ảo [[Radar — Giới hạn dịch vụ Siri trên Apple iOS 27.3|Siri]].
 - Quỹ lưu trữ Anna's Archive treo thưởng 200.000 USD cho bất kỳ ai trích xuất thành công toàn bộ dữ liệu sách quét từ Google Books hoặc các bộ sưu tập sách hiếm của các công ty AI.
 
 ## Chi tiết

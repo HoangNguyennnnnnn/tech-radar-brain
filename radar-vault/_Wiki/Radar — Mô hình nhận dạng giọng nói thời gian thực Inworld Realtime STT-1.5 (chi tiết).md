@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-20
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-20
 ---
 
 # Mô hình nhận dạng giọng nói thời gian thực Inworld Realtime STT-1.5 — Chi tiết
@@ -12,7 +16,7 @@ source_count: 1
 
 ## Tổng hợp đầy đủ
 
-Inworld AI ra mắt Realtime STT-1.5, mô hình nhận dạng giọng nói chuyển đổi thành văn bản (speech-to-text) dạng luồng (streaming) thiết kế cho các agent voice AI thời gian thực như tổng đài tự động, trợ lý gia sư và ứng dụng đồng hành. Mô hình kết hợp công cụ nhận dạng nâng cấp cùng bộ phát hiện lượt nói SAVA (25.5M tham số, phát hành mã nguồn mở theo giấy phép Apache 2.0).
+[[Radar — Mô hình nhận dạng giọng nói thời gian thực Inworld Realtime STT-1.5|Inworld AI]] ra mắt Realtime STT-1.5, mô hình nhận dạng giọng nói chuyển đổi thành văn bản (speech-to-text) dạng luồng (streaming) thiết kế cho các agent voice AI thời gian thực như tổng đài tự động, trợ lý gia sư và ứng dụng đồng hành. Mô hình kết hợp công cụ nhận dạng nâng cấp cùng bộ phát hiện lượt nói SAVA (25.5M tham số, phát hành mã nguồn mở theo giấy phép Apache 2.0).
 
 Trong các thử nghiệm độc lập của Coval, độ trễ trả về văn bản hoàn chỉnh của mô hình đạt xấp xỉ 58 ms. Tỷ lệ lỗi từ (WER) đối với tiếng Anh đàm thoại được giảm đáng kể xuống còn 2.53%. Bộ phát hiện SAVA giúp xác định điểm kết thúc lượt nói dưới 500 ms trong 48% trường hợp, cho phép các nhà phát triển điều chỉnh ngưỡng phản hồi hoặc thiết lập cơ chế push-to-talk.
 

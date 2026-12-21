@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - AI Jobs
 - Senior Hiring
 - Academic Exodus
 - Retail AI
-updated: '2026-12-20'
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-12-21'
 ---
 
 # Tác động Kinh tế và Việc làm
@@ -24,7 +24,7 @@ source_count: 7
 - Hơn 200 học giả hàng đầu rời đại học để gia nhập các công ty AI từ năm 2022.
 - Các doanh nghiệp lớn (Target, Yum!, Kering) tăng tuyển dụng lãnh đạo AI cấp cao (+6.7%) trong khi giảm tuyển dụng nhân sự cấp thấp (-2.5%).
 - Dự báo về mất việc làm do AI gây tranh cãi; dữ liệu thực tế cho thấy tăng trưởng việc làm trong một số ngành sản xuất.
-- 34% danh mục đầu tư của nhà đầu tư cá nhân tại Mỹ tập trung vào cổ phiếu AI, gây lo ngại về rủi ro hệ thống.
+- 34% danh mục đầu tư của nhà đầu tư cá nhân tại Mỹ tập trung vào cổ phiếu AI, gây lo ngại về [[Radar — Quản trị và an toàn AI|rủi ro]] hệ thống.
 
 ## Chi tiết
 
@@ -40,6 +40,7 @@ source_count: 7
 - [[2026-12-20_radar_AI-related_stocks_make_up_34_o|AI-related stocks make up 34% of average US retail portfolios, research shows]] · [link](https://digestai.news/story/ai-related-stocks-make-up-34-of-average-us-retail-portfolios-research?utm_source=rss) · 📅 Sat, 19 Dec 2026 06:05:02 GMT
 
 ## Liên quan
+- [[Radar — Tác động xã hội và tâm lý học AI]]
 - [[Radar — Tác động của AI tới Năng suất và Cấu trúc Thu nhập Lao động (chi tiết)]]
 - [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp]]
 - [[Radar — Thị trường AI và Tài chính]]

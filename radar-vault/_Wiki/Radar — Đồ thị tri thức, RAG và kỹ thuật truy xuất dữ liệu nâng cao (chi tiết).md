@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-20
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-20
 ---
 
 # Đồ thị tri thức, RAG và kỹ thuật truy xuất dữ liệu nâng cao — Chi tiết
@@ -18,7 +22,7 @@ Tổng hợp các nghiên cứu nâng cấp khả năng truy xuất, lập luậ
 - **CWAGraph trong Graph-RAG:** Các Graph-RAG thông thường tuân theo Giả định thế giới mở (OWA), dẫn đến thất bại khi xử lý các quy định hoặc tài liệu kỹ thuật chứa phát biểu quy định phạm vi (LCS - "tất cả X, ngoại trừ Y"). CWAGraph thêm lớp CWA giúp biểu diễn chính xác ranh giới quy tắc, đạt hiệu năng vượt trội trên tập benchmark SetQA (493 câu hỏi).
 - **Hỏi đáp đa bước GraphWrite-RL:** Agent sử dụng học tăng cường để tự ghi dựng đồ thị tri thức tạm thời trong quá trình đọc văn bản. Để tránh việc agent tự "gian lận" dựa trên đồ thị mình tạo ra, cơ chế Evidence Ledger bắt buộc câu trả lời phải dẫn chứng từ văn bản gốc thu thập trước đó, giúp tăng đáng kể tỷ lệ câu trả lời được chứng minh đầy đủ.
 - **Tính trung thực chuỗi hóa (Serialization Faithfulness):** Nghiên cứu chỉ ra rằng việc chuyển đổi đồ thị thành chuỗi văn bản (serialization) nhập vào LLM làm mất tính trung thực cấu trúc. Ngay cả mô hình mạnh như DeepSeek-V4-Flash (đạt 98.9% độ chính xác bài toán đồ thị) cũng bị rơi rớt mất 26.8% kết quả đúng khi đổi tên các nhãn đỉnh/cạnh, cho thấy mô hình phụ thuộc vào ngữ nghĩa tên gọi hơn là cấu trúc đồ thị thực sự.
-- Các ứng dụng xử lý ngôn ngữ tự nhiên khác gồm phân tích cấu trúc cú pháp Text2SPARQL 2026 dùng LangGraph và mô hình BERT đa tác vụ phân loại quan hệ nguyên nhân-kết quả trên PDTB-3.0.
+- Các ứng dụng [[Radar — Xử lý Ngôn ngữ Tự nhiên và Biểu diễn Tri thức|xử lý ngôn ngữ tự nhiên]] khác gồm phân tích cấu trúc cú pháp Text2SPARQL 2026 dùng LangGraph và mô hình BERT đa tác vụ phân loại quan hệ nguyên nhân-kết quả trên PDTB-3.0.
 
 ---
 

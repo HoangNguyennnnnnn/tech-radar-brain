@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-18
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-12-18
 ---
 
 # Thỏa thuận giữa Google và FTC về tính năng AI trong Tìm kiếm và Môi trường học — Chi tiết
@@ -14,7 +18,7 @@ source_count: 3
 
 Dưới đây là bản cập nhật ghi chú tổng hợp tin công nghệ đã tích hợp đầy đủ thông tin cũ và mới:
 
-* **Nguyên nhân & Vụ kiện của FTC:**
+* **Nguyên nhân & Vụ kiện của [[Radar — Thỏa thuận giữa Google và FTC về tính năng AI trong Tìm kiếm và Môi trường học|FTC]]:**
   * Ủy ban Thương mại Liên bang Mỹ (FTC) đệ đơn kiện Google với cáo buộc vi phạm nghiêm trọng Đạo luật COPPA: tự ý mở quyền truy cập trợ lý AI Gemini và các tính năng chatbot trên Google Search cho trẻ em dưới 13 tuổi mà không thông báo hoặc có sự đồng ý của phụ huynh, đồng thời bắt buộc các tài khoản giáo dục tích hợp tính năng AI.
   * Tháng 5/2025, Google đã cho phép trẻ em dưới 13 tuổi sử dụng phiên bản Gemini vốn dành cho lứa tuổi teen. Kiểm tra nội bộ cho thấy AI này đã đưa ra câu trả lời cho các câu hỏi liên quan đến thuốc lá điện tử và quan hệ tình dục.
   * Các đoạn trao đổi nội bộ bị rò rỉ cho thấy: dù nhân viên đề xuất giới hạn thời gian sử dụng AI của trẻ em, các lãnh đạo cấp cao của Google vẫn hối thúc nhân viên phải "hardcore" tập trung tăng trưởng lượng người dùng thay vì chặn truy cập.

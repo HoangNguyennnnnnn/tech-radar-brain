@@ -18,7 +18,7 @@ updated: 2026-12-04
 
 9 bài arXiv đưa LLM và agent vào các bài toán ngành cụ thể.
 
-- Diễn giải hành vi theo thời gian trong [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|nhà thông minh]] bằng agent LLM chạy cục bộ kèm đồ thị tri thức — giám sát giữ riêng tư cho người già và người sống một mình. [[2026-12-01_radar_Knowledge_Graph-Guided_Tempora|nguồn]]
+- Diễn giải hành vi theo thời gian trong [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|nhà thông minh]] bằng agent LLM chạy cục bộ kèm đồ thị tri thức — giám sát giữ [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|riêng tư]] cho người già và người sống một mình. [[2026-12-01_radar_Knowledge_Graph-Guided_Tempora|nguồn]]
 - Mô hình ngôn ngữ cục bộ giải thích nguyên nhân (quy trình, thiết bị đo, đường dữ liệu) dựa trên quyết định của bộ phát hiện tất định — tránh LLM nêu sai nguyên nhân hay bịa số đo. [[2026-12-01_radar_Explaining_Process_Instrument_|nguồn]]
 - Phân khúc khách hàng và dự đoán mua hàng bằng AI giải thích được trên 10.000 bản ghi mô phỏng: phân khúc không nhất thiết cải thiện dự đoán từng cá nhân. [[2026-12-01_radar_Customer_Segmentation_and_Purc|nguồn]]
 - Mô hình ngôn ngữ cộng tác làm lớp trừu tượng ngữ nghĩa zero-shot cho dữ liệu cảm biến [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|IoT]], kiểm chứng qua nhận dạng hoạt động của người. [[2026-11-28_radar_Collaborative_Language_Models_|nguồn]]

@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Holoscan Finance
 - GPU Acceleration
 - Market Data
 - Risk Analytics
 - FIX SBE
-updated: '2026-12-18'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-18'
 ---
 
 # Thư viện xử lý dữ liệu tài chính thời gian thực NVIDIA Holoscan Finance
@@ -22,7 +22,7 @@ source_count: 1
 
 ## Điểm chính
 
-- NVIDIA ra mắt Holoscan Finance (thuộc Holoscan SDK 5.0) hỗ trợ truyền dữ liệu thị trường và tính toán rủi ro tài chính trên GPU.
+- [[NVIDIA]] ra mắt Holoscan Finance (thuộc Holoscan SDK 5.0) hỗ trợ truyền dữ liệu thị trường và tính toán rủi ro tài chính trên GPU.
 - Giải mã gói dữ liệu FIX SBE, dựng thanh giá quote-bar và tính toán độ biến động/tương quan thời gian thực trên GPU.
 - Thử nghiệm đạt tốc độ 200.000 gói/giây với độ trễ phát lại dưới 5 miligiây ở bách phân vị thứ 99.
 

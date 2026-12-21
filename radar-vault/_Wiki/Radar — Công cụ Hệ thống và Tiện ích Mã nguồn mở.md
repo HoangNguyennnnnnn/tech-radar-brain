@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Jujutsu
 - Zellij
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-22'
+updated: '2026-12-21'
 ---
 
 # Công cụ Hệ thống và Tiện ích Mã nguồn mở
@@ -51,6 +51,7 @@ updated: '2026-08-22'
 - [[2026-08-20_radar_ruvnetRuView|ruvnet/RuView]] · [link](https://github.com/ruvnet/RuView)
 
 ## Liên quan
+- [[Radar — Bộ công cụ và dự án hạ tầng mã nguồn mở]]
 - [[Radar — Ứng dụng người dùng & Tiện ích nguồn mở (chi tiết)]]
 - [[Radar — Công cụ phát triển phần mềm và Nền tảng Web nguồn mở]]
 - [[Radar — Công cụ phát triển & Quản lý hệ thống]]

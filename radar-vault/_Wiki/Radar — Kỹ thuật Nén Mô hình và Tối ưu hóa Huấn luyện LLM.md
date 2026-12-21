@@ -12,7 +12,7 @@ aliases:
 - Experience Updater
 - SAM
 - Reinforced Neural Processes
-updated: '2026-12-17'
+updated: '2026-12-21'
 status: draft
 source_count: 6
 ---
@@ -41,5 +41,6 @@ source_count: 6
 - [[2026-12-17_radar_Reinforced_Neural_Processes_Le|Reinforced Neural Processes: Learning Memory Policies for Efficient Sequential Prediction]] · [link](https://arxiv.org/abs/2612.23780) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Kỹ thuật Định lượng và Nén Trọng số Mô hình AI]]
 - [[Radar — Tối ưu hóa và Nén kiến trúc Mô hình Học sâu]]
 - [[Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L]]

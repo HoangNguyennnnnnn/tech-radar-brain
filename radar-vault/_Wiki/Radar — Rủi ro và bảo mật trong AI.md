@@ -1,17 +1,17 @@
 ---
-type: note
+aliases:
+- Intent-to-Transaction
+- Backdoor
+- Provenance Verification
+source_count: 2
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-aliases:
-- Intent-to-Transaction
-- Backdoor
-- Provenance Verification
+type: note
 updated: '2026-12-19'
-status: draft
-source_count: 2
 ---
 
 # Rủi ro và bảo mật trong AI
@@ -20,7 +20,7 @@ source_count: 2
 
 ## Vấn đề
 
-- **Hành vi độc hại ẩn**: Các mô hình tạo giao dịch có thể bị cài cắm backdoor để lái giao dịch hoặc phá hoại dịch vụ mà không thể phát hiện qua kiểm tra checkpoint thông thường. · 🗓 2026-12-19
+- **Hành vi độc hại ẩn**: Các mô hình tạo giao dịch có thể bị cài cắm [[Radar — Backdoor, watermark và truy nguồn nội dung do AI tạo|backdoor]] để lái giao dịch hoặc phá hoại dịch vụ mà không thể phát hiện qua kiểm tra checkpoint thông thường. · 🗓 2026-12-19
 - **Vi phạm bản quyền**: Việc tinh chỉnh (fine-tuning) các mô hình nguồn mở khiến việc xác định nguồn gốc (provenance) trở nên khó khăn. · 🗓 2026-12-19
 
 ## Điểm chính

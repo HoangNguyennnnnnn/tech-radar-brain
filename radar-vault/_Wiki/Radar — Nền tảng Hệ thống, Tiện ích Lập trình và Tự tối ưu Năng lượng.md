@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - iDroid
 - Dossier
@@ -13,9 +7,15 @@ aliases:
 - Cisco CVE
 - .NET RCE
 - Linux Memory
-updated: '2026-12-10'
-status: draft
 source_count: 8
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-10'
 ---
 
 # Nền tảng Hệ thống, Tiện ích Lập trình và Tự tối ưu Năng lượng
@@ -27,7 +27,7 @@ source_count: 8
 - Dự án iDroid cho phép chạy hệ điều hành iOS nguyên bản như một ứng dụng trên Android (chip arm64) mà không cần root hay giả lập CPU.
 - Công bố lỗ hổng RCE nghiêm trọng trên Cisco Secure Email Gateway (đang bị khai thác thực tế) và .NET Framework.
 - Dossier ra mắt ứng dụng tự host giúp tạo CV và thư xin việc tùy chỉnh theo hồ sơ cá nhân bảo mật.
-- Nghiên cứu kỹ thuật về tối ưu hóa bộ nhớ Linux (swap, zram, zswap) để đối phó với tình trạng khan hiếm RAM.
+- Nghiên cứu kỹ thuật về tối ưu hóa bộ nhớ [[Radar — Phát hành máy chủ đồ họa X.Org Server 26.1.0|Linux]] (swap, zram, zswap) để đối phó với tình trạng khan hiếm RAM.
 
 ## Chi tiết
 

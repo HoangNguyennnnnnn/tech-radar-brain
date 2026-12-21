@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - Anthropic
 - MITNC-1.0
 - Stripe Vault
 - Data Privacy
 - Safety Guard
-updated: '2026-12-20'
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-20'
 ---
 
 # Vấn đề an toàn, pháp lý và đạo đức AI
@@ -25,7 +25,7 @@ source_count: 10
 - Kiểm duyệt quá mức: Claude Opus 5.5 từ chối xử lý code liên quan đến sinh học dù là dữ liệu lành tính. · 🗓 2026-12-20
 - Tranh chấp sở hữu: Wix khóa tài khoản và tuyên bố sở hữu tên miền sau khi hoàn tiền giao dịch. · 🗓 2026-12-20
 - Rủi ro bảo mật: Các cuộc tấn công giả danh nhà tuyển dụng (như vụ 1Password) gây rò rỉ mã nguồn và dữ liệu khách hàng. · 🗓 2026-12-20
-- Tranh cãi bản quyền: Sự phản đối việc các lab AI sử dụng dữ liệu công khai để huấn luyện mà không tôn trọng giấy phép (dẫn đến sự ra đời của giấy phép MITNC-1.0). · 🗓 2026-12-20
+- Tranh cãi [[Radar — Tranh chấp bản quyền và đạo đức AI|bản quyền]]: Sự phản đối việc các lab AI sử dụng dữ liệu công khai để huấn luyện mà không tôn trọng giấy phép (dẫn đến sự ra đời của giấy phép MITNC-1.0). · 🗓 2026-12-20
 
 _(chưa tổng hợp — xem nguồn bên dưới)_
 

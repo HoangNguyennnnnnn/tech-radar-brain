@@ -1,8 +1,19 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["InvenTree", "Sellbird", "Donut Browser", "Bitcoin Core", "Ladybird", "Infisical", "DevTrack"]
-updated: 2026-12-07
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- InvenTree
+- Sellbird
+- Donut Browser
+- Bitcoin Core
+- Ladybird
+- Infisical
+- DevTrack
+updated: '2026-12-21'
 status: draft
 source_count: 7
 ---
@@ -31,3 +42,6 @@ source_count: 7
 - [[2026-12-07_radar_LadybirdBrowserladybird|LadybirdBrowser/ladybird]] · [link](https://github.com/LadybirdBrowser/ladybird)
 - [[2026-12-07_radar_Infisicalinfisical|Infisical/infisical]] · [link](https://github.com/Infisical/infisical)
 - [[2026-12-07_radar_Priyanshu-byte-coderdevtrack|Priyanshu-byte-coder/devtrack]] · [link](https://github.com/Priyanshu-byte-coder/devtrack)
+
+## Liên quan
+- [[Radar — Bộ công cụ và dự án hạ tầng mã nguồn mở]]

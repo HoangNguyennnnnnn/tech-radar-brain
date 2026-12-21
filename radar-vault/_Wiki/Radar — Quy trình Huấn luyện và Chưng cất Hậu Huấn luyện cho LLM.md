@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - LLM Training Pipeline
 - Direction-Stratified Distillation
 - Weight-Space Programming
 - PDDL Planning
 - Post-Training
-updated: '2026-12-18'
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-12-21'
 ---
 
 # Quy trình Huấn luyện và Chưng cất Hậu Huấn luyện cho LLM
@@ -24,7 +24,7 @@ source_count: 4
 
 - Quy trình huấn luyện LLM hiện đại phân tách rõ 7 giai đoạn, ưu tiên chất lượng dữ liệu (như FineWeb 15T tokens) hơn số lượng thô.
 - Phương pháp Direction-Stratified Distillation (DSD) giữ tỷ lệ 40% token cải thiện nhiễu tín hiệu tốt nhất, giải quyết sự mất cân bằng hướng trong chưng cất trực tuyến (on-policy distillation).
-- Weight-Space Programming (WSP) đóng vai trò sửa lỗi định dạng và điểm dừng câu phản hồi chứ không thể thay thế thuật toán học tăng cường GRPO.
+- Weight-Space Programming ([[Radar — Chỉnh sửa trọng số trực tiếp (WSP) bằng AI Agent để khắc phục lỗi biểu diễn|WSP]]) đóng vai trò sửa lỗi định dạng và điểm dừng câu phản hồi chứ không thể thay thế thuật toán học tăng cường GRPO.
 - Mô hình suy luận 7B đạt tỷ lệ giải toán lập kế hoạch PDDL 21.9% sau hậu huấn luyện chung (CoT/RL) mà không cần tiếp xúc với dữ liệu PDDL chuyên biệt.
 
 ## Chi tiết
@@ -38,6 +38,7 @@ source_count: 4
 - [[2026-12-18_radar_Can_LLMs_Plan_Without_PDDL_Pos|Can LLMs Plan Without PDDL Post-Training?]] · [link](https://arxiv.org/abs/2612.25471) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Học Liên tục, Tinh chỉnh và Alignment cho LLM]]
 - [[Radar — Đổi mới trong Tối ưu hóa Chuỗi Suy luận và Mô hình Diffusion LLM]]
 - [[Radar — Tinh chỉnh LLM quy mô lớn bằng Chiến lược Tiến hóa (ES)]]
 - [[Radar — Đại số Post-Training- Trộn mô hình và chắt lọc kiến thức trên LLM]]

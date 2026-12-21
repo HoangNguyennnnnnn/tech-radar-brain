@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Flung 8B", "Diffusion Language Model", "GlanceDrive", "GemNav", "Decentralized Generation"]
-updated: 2026-12-13
-status: draft
+aliases:
+- Flung 8B
+- Diffusion Language Model
+- GlanceDrive
+- GemNav
+- Decentralized Generation
 source_count: 5
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-13
 ---
 
 # Tối ưu hóa suy luận và Kiến trúc mô hình mới
@@ -14,7 +23,7 @@ source_count: 5
 ## Điểm chính
 
 - Black Forest Labs ra mắt Flung 8B, mô hình ngôn ngữ sử dụng kỹ thuật khuếch tán (diffusion) thay vì tự hồi quy (autoregressive).
-- GlanceDrive và GemNav tối ưu hóa các mô hình VLA (Vision-Language-Action) để chạy thời gian thực trên phần cứng nhúng (NVIDIA Jetson).
+- GlanceDrive và GemNav tối ưu hóa các mô hình VLA (Vision-Language-Action) để chạy thời gian thực trên phần cứng nhúng (NVIDIA [[Radar — Giải pháp AI biên trên nền tảng phần cứng NVIDIA Jetson|Jetson]]).
 - Decentralized Autoregressive Generation chứng minh tính tương đương lý thuyết giữa huấn luyện tập trung và phân tán.
 
 ## Chi tiết

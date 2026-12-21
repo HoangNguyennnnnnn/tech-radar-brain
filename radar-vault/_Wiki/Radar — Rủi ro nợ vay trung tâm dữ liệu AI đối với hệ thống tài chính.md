@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - Federal Reserve
 - Michelle Bowman
 - Data Center Debt
 - AI Financing
 - Financial Stability
-updated: '2026-12-17'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-17'
 ---
 
 # Rủi ro nợ vay trung tâm dữ liệu AI đối với hệ thống tài chính
@@ -22,7 +22,7 @@ source_count: 1
 
 ## Vấn đề
 
-- Các nghĩa vụ nợ phục vụ trung tâm dữ liệu AI tăng nhanh (từ 130 tỷ USD năm 2023 lên 680 tỷ USD vào tháng 10/2026, tiềm năng vượt 3.000 tỷ USD) với cấu trúc tài chính phức tạp, ngoại bảng, gây khó khăn cho việc xác định bên chịu rủi ro nếu hiệu quả AI không đạt kỳ vọng. · 🗓 2026-12-17
+- Các nghĩa vụ nợ phục vụ [[Radar — Tình hình tài chính và nguy cơ gián đoạn hạ tầng trung tâm dữ liệu AI|trung tâm dữ liệu AI]] tăng nhanh (từ 130 tỷ USD năm 2023 lên 680 tỷ USD vào tháng 10/2026, tiềm năng vượt 3.000 tỷ USD) với cấu trúc tài chính phức tạp, ngoại bảng, gây khó khăn cho việc xác định bên chịu rủi ro nếu hiệu quả AI không đạt kỳ vọng. · 🗓 2026-12-17
 
 ## Điểm chính
 

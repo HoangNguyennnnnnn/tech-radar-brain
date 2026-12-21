@@ -11,7 +11,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-12-19'
+updated: '2026-12-21'
 ---
 
 # Hạ tầng dữ liệu và phần cứng AI
@@ -38,6 +38,7 @@ updated: '2026-12-19'
 - [[2026-12-10_radar_Solve_NCCL_Communication_Issue|Solve NCCL Communication Issues Faster with Runtime Diagnostics]] · [link](https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/) · 📅 2026-12-10T02:37:41Z
 
 ## Liên quan
+- [[Radar — Chuỗi cung ứng chip AI toàn cầu và thế giằng co công nghệ]]
 - [[Radar — Hạ tầng, Phần cứng và Bảo mật]]
 - [[Radar — Mô hình sở hữu và kiểm soát máy chủ AI tại nước ngoài của Nvidia]]
 - [[Radar — Hạ tầng AI và Cuộc đua chip bán dẫn]]

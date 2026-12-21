@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-18
-status: draft
 source_count: 29
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-18
 ---
 
 # Tự động hóa Agent và Tích hợp Doanh nghiệp — Chi tiết
@@ -15,7 +19,7 @@ source_count: 29
 # TỔNG HỢP TIN CÔNG NGHỆ: SỰ PHÁT TRIỂN CỦA AI AGENT TRONG DOANH NGHIỆP
 
 *   **Xu hướng chung & Số liệu thực tế:** 
-    *   Các ứng dụng [[AI Agent]] trong môi trường doanh nghiệp đang dịch chuyển mạnh mẽ từ mô hình tương tác dạng chat đơn thuần / phản hồi thụ động sang sử dụng hệ thống AI agent tự điều hành, chủ động tương tác, chia sẻ quy trình và thực hiện các tác vụ phức tạp.
+    *   Các ứng dụng [[AI Agent]] trong môi trường doanh nghiệp đang dịch chuyển mạnh mẽ từ mô hình tương tác dạng chat đơn thuần / phản hồi thụ động sang sử dụng hệ thống [[AI Agent]] tự điều hành, chủ động tương tác, chia sẻ quy trình và thực hiện các tác vụ phức tạp.
     *   Năm 2026 đánh dấu sự chuyển dịch sang "Agentic Enterprise" (doanh nghiệp vận hành bằng [[AI Agent]]), nơi các agent không còn chỉ là chatbot mà đã có khả năng điều khiển giao diện phần mềm (như Skydive của OpenAI), tự động hóa quy trình làm việc phức tạp và phối hợp theo nhóm.
     *   Dữ liệu từ OpenAI cho thấy tỷ lệ token đầu ra được tạo bởi các agent ở khách hàng doanh nghiệp đã tăng từ 38% (tháng 5/2026) lên 76% (tháng 11/2026). Tất cả các ngành được theo dõi đều ghi nhận agent chiếm hơn một nửa lượng token đầu ra, dẫn đầu là ngành sản xuất (82%) và tài chính/bảo hiểm (62%).
 
@@ -25,7 +29,7 @@ source_count: 29
     *   Giới thiệu chỉ số "Team scaling factor" (từ 0,38 đến 0,91 qua 14 bài kiểm tra), chứng minh tính hiệu quả của mô hình phối hợp đa agent: đội 100 agent đạt 95% điểm số mục tiêu nhanh gấp 10 lần đội 10 agent nhưng chi phí token chỉ tăng 1,14 lần. Khả năng này đã được thử nghiệm thực tế trong thiết kế thuốc chống thể và điều khiển kính hiển vi quan sát sinh học.
     *   Phối hợp cùng Arm phát triển giải pháp MHS (Model Hardware Standard), mở rộng khả năng cho phép các AI agent điều khiển trực tiếp các thiết bị vật lý.
 
-*   **NVIDIA:**
+*   **[[NVIDIA]]:**
     *   Phát triển các khung làm việc (framework) như OpenShell và NeMo Relay, tập trung vào tính bền vững, khả năng kiểm toán và bảo mật cho các agent vận hành trong môi trường mô phỏng hoặc thực tế.
 
 *   **Google:** 

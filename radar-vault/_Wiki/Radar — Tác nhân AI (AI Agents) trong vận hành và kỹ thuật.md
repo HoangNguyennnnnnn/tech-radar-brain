@@ -12,7 +12,7 @@ aliases:
 - FORMA
 - RTL Optimization
 - Nanoindentation
-updated: '2026-12-19'
+updated: '2026-12-21'
 status: draft
 source_count: 8
 ---
@@ -42,4 +42,5 @@ source_count: 8
 - [[2026-12-09_radar_Governed_Autonomous_Nanoindent|Governed Autonomous Nanoindentation on a Commercial Instrument with Large Language Model Agents]] · [link](https://arxiv.org/abs/2612.11787) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tác nhân AI (AI Agents) và Tối ưu hóa hiệu suất]]
 - [[Radar — Tác nhân AI (AI Agents) và khả năng lập kế hoạch]]

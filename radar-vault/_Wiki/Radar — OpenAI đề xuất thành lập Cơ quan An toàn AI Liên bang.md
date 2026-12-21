@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - OpenAI
 - Sam Altman
 - Greg Brockman
 - US Congress
 - AI Safety Agency
-updated: '2026-12-17'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-17'
 ---
 
 # OpenAI đề xuất thành lập Cơ quan An toàn AI Liên bang
@@ -23,7 +23,7 @@ source_count: 1
 ## Điểm chính
 
 - Các lãnh đạo OpenAI (Sam Altman, Greg Brockman) gặp gỡ các nhà lập pháp Mỹ tại Washington.
-- Đề xuất thành lập một cơ quan liên bang chuyên trách về an toàn AI tại Mỹ.
+- Đề xuất thành lập một cơ quan liên bang chuyên trách về [[An toàn AI]] tại Mỹ.
 - Kiến nghị kiến tạo một tổ chức giám sát AI quốc tế tương tự.
 
 ## Chi tiết

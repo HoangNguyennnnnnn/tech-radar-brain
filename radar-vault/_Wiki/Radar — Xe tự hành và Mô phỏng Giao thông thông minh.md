@@ -10,7 +10,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-19'
+updated: '2026-12-21'
 ---
 
 # Xe tự hành và Mô phỏng Giao thông thông minh
@@ -34,6 +34,8 @@ updated: '2026-12-19'
 - [[2026-07-02_radar_TrafficAlign_Aligning_Large_La|TrafficAlign: Aligning Large Language Models for Traffic Scenario Generation]] · [link](https://arxiv.org/abs/2606.29097) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Mô hình AI Tự lái và Lập bản đồ Xe tự hành]]
+- [[Radar — Giả lập môi trường và đánh giá an toàn xe tự hành]]
 - [[Radar — Multi-Agent Path Finding (MAPF) & Logistics]]
 - [[Radar — Autonomous Driving & Navigation]]
 - [[Radar — Mô hình dự báo và điều khiển xe tự hành]]

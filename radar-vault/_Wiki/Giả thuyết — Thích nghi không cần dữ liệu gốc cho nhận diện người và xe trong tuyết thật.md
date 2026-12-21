@@ -47,7 +47,7 @@ RSOD (2.100 ảnh tuyết thật, nhãn COCO/YOLO, 4 mức khó): detector huấ
 
 ## Giả định
 - Ảnh RSOD gần điều kiện tuyết Hokkaido (chưa chắc)
-- Chưa rõ code REUNION/PVRF có công bố
+- Chưa rõ code [[REUNION (phát hiện vật thể thời tiết xấu không cần dữ liệu nguồn)|REUNION]]/PVRF có công bố
 
 ## Ba mặt (mục đích · cơ chế · cách đo)
 - Mục đích: nhận diện người/xe đáng tin trong tuyết dày

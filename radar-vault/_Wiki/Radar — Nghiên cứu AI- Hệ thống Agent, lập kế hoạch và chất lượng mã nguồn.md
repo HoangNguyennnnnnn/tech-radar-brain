@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Hệ thống Agent
 - lập kế hoạch
@@ -11,6 +10,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-12-09'
 ---
 
@@ -23,7 +23,7 @@ updated: '2026-12-09'
 - Khảo sát cho thấy 73% chuyên gia SRE chưa sử dụng AIOps trong sản xuất do thiếu lòng tin (60%); NeuBird AI giới thiệu Production Ops Agent để giải quyết vấn đề này.
 - Khung lập kế hoạch GATS kết hợp tìm kiếm cây UCB1 với mô hình thế giới phân lớp, đạt tỷ lệ thành công 100% trong các tác vụ lập kế hoạch phức tạp mà không cần gọi LLM khi suy luận.
 - Nghiên cứu chỉ ra "vấn đề chắp vá" (The Patchwork Problem) trong mã nguồn do LLM tạo ra, nơi các đoạn mã riêng lẻ vượt qua kiểm thử nhưng phá vỡ tính nhất quán cấu trúc toàn cục của kho lưu trữ.
-- LongMedBench giới thiệu bộ [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] dựa trên dữ liệu bệnh án điện tử (EHR) thực tế để đánh giá các agent y tế trong việc ra quyết định lâm sàng dài hạn.
+- LongMedBench giới thiệu bộ [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] dựa trên dữ liệu bệnh án điện tử ([[Radar — Phương pháp trích xuất chứng cứ và tối ưu hóa LLM trong phân tích dữ liệu y tế|EHR]]) thực tế để đánh giá các agent y tế trong việc ra quyết định lâm sàng dài hạn.
 
 ## Chi tiết
 

@@ -1,5 +1,4 @@
 ---
-type: note
 source_count: 1
 status: draft
 tags:
@@ -7,6 +6,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-12-17'
 ---
 
@@ -16,7 +16,7 @@ updated: '2026-12-17'
 
 ## Tổng hợp đầy đủ
 
-Chính phủ Mỹ đang xem xét đề xuất xây dựng một [[Radar — Đề xuất thành lập Viện An toàn AI độc lập do doanh nghiệp tài trợ tại Mỹ|Viện An toàn AI]] phi lợi nhuận hoạt động độc lập, được tài trợ trực tiếp bởi các công ty công nghệ hàng đầu với ngân sách cam kết tối thiểu 200 triệu USD trong năm đầu tiên. Kế hoạch này dựa trên báo cáo đề xuất của chuyên gia Philip Zelikow thuộc Viện Hoover.
+Chính phủ Mỹ đang xem xét đề xuất xây dựng một [[Radar — Đề xuất thành lập Viện An toàn AI độc lập do doanh nghiệp tài trợ tại Mỹ|Viện An toàn AI]] phi lợi nhuận hoạt động độc lập, được tài trợ trực tiếp bởi các công ty công nghệ hàng đầu với ngân sách cam kết tối thiểu 200 triệu USD trong năm đầu tiên. Kế hoạch này dựa trên báo cáo đề xuất của chuyên gia [[Radar — Đề xuất thành lập Viện An toàn AI độc lập do doanh nghiệp tài trợ tại Mỹ|Philip Zelikow]] thuộc Viện Hoover.
 
 Theo thiết kế, tổ chức này sẽ thiết lập các tiêu chuẩn kỹ thuật cho việc phát triển hệ thống AI an toàn. Đội ngũ kỹ sư của viện sẽ trực tiếp đánh giá quy trình thử nghiệm các mô hình tiên phong của các tập đoàn, sau đó gửi báo cáo bảo mật độc lập tới HĐQT (vốn gồm đa số các thành viên độc lập). Tiêu chí vận hành trọng tâm là buộc các phòng thí nghiệm AI tuân thủ nguyên tắc: chỉ được phép đưa ra thị trường các tính năng AI mới khi đã đảm bảo đủ năng lực kiểm soát và phòng ngừa [[Radar — Quản trị và an toàn AI|rủi ro]] tương ứng.
 

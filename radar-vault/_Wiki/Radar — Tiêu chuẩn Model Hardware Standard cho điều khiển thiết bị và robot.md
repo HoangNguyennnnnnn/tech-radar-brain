@@ -1,10 +1,20 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Anthropic", "Arm", "Model Hardware Standard", "Device Connect", "AWS", "Universal Robots"]
-updated: 2026-12-17
-status: draft
+aliases:
+- Anthropic
+- Arm
+- Model Hardware Standard
+- Device Connect
+- AWS
+- Universal Robots
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-17
 ---
 
 # Tiêu chuẩn Model Hardware Standard cho điều khiển thiết bị và robot
@@ -16,7 +26,7 @@ source_count: 1
 - Anthropic hợp tác với Arm công bố mở rộng chuẩn Model Hardware Standard (MHS) dùng cho AI điều khiển phần cứng.
 - Arm đóng góp khung mở Device Connect giúp AI phát hiện thiết bị và điều khiển thiết bị qua mạng nhà máy mà vẫn tuân thủ giới hạn an toàn.
 - MHS được tối ưu hóa để chạy trực tiếp trên các vi xử lý giới hạn điện năng như cảm biến nhiệt độ.
-- Amazon Web Services (AWS) tích hợp MHS vào Strands Agents; Universal Robots áp dụng để AI lập trình máy móc an toàn.
+- Amazon Web Services (AWS) tích hợp MHS vào Strands Agents; [[Radar — Cảm biến và phương pháp nhận thức cho robot di động và humanoid|Universal Robots]] áp dụng để AI lập trình máy móc an toàn.
 
 ## Chi tiết
 

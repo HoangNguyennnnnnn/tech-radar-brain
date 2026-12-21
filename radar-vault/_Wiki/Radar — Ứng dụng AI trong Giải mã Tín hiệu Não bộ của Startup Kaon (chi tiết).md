@@ -16,7 +16,7 @@ updated: 2026-12-15
 
 ## Tổng hợp đầy đủ
 
-Startup [[Radar — Ứng dụng AI trong Giải mã Tín hiệu Não bộ của Startup Kaon|Kaon]] vừa công bố khoản tài trợ 265 triệu USD do quỹ đầu tư mạo hiểm Andreessen Horowitz chủ trì. Nằm ở điểm giao giữa công nghệ thần kinh (neurotechnology) và học máy, Kaon tập trung phát triển các mô hình AI tiên tiến có khả năng đọc và giải mã các tín hiệu sóng não phức tạp của con người. Nguồn vốn mới sẽ giúp công ty mở rộng nền tảng nghiên cứu, tăng cường chiêu mộ các chuyên gia hàng đầu thuộc lĩnh vực khoa học thần kinh và học sâu nhằm biến các dữ liệu não bộ thành các lệnh điều khiển kỹ thuật số.
+Startup [[Radar — Ứng dụng AI trong Giải mã Tín hiệu Não bộ của Startup Kaon|Kaon]] vừa công bố khoản tài trợ 265 triệu USD do quỹ đầu tư mạo hiểm [[Radar — Ứng dụng AI trong Giải mã Tín hiệu Não bộ của Startup Kaon|Andreessen Horowitz]] chủ trì. Nằm ở điểm giao giữa công nghệ thần kinh (neurotechnology) và học máy, Kaon tập trung phát triển các mô hình AI tiên tiến có khả năng đọc và giải mã các tín hiệu sóng não phức tạp của con người. Nguồn vốn mới sẽ giúp công ty mở rộng nền tảng nghiên cứu, tăng cường chiêu mộ các chuyên gia hàng đầu thuộc lĩnh vực khoa học thần kinh và học sâu nhằm biến các dữ liệu não bộ thành các lệnh điều khiển kỹ thuật số.
 
 ---
 

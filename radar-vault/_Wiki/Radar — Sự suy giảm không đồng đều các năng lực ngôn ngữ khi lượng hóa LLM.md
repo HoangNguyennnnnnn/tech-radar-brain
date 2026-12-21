@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - Quantization Degradation
 - Capability-Specific Impact
 - NLG Evaluation
 - AlignScore
 - Grammar Error Rate
-updated: '2026-12-15'
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-15'
 ---
 
 # Sự suy giảm không đồng đều các năng lực ngôn ngữ khi lượng hóa LLM
@@ -23,7 +23,7 @@ source_count: 1
 ## Điểm chính
 
 - Lượng hóa LLM xuống thấp bit (4-bit, 2-bit) không làm suy giảm đều tất cả các kỹ năng ngôn ngữ mà tác động rất khác nhau tùy theo năng lực.
-- Đánh giá 4 mô hình (Qwen 2.5-7B, Mistral 7B, Llama 3.1-8B, Gemma-2-9B) trên 4 bài toán sinh ngôn ngữ tự nhiên (NLG) qua 92 điều kiện thử nghiệm.
+- Đánh giá 4 mô hình (Qwen 2.5-7B, Mistral 7B, Llama 3.1-8B, [[Radar — Ảnh hưởng của Độ Phổ biến Thực thể Đến Hành vi Từ chối Trả lời của LLM|Gemma-2]]-9B) trên 4 bài toán sinh ngôn ngữ tự nhiên (NLG) qua 92 điều kiện thử nghiệm.
 - Tính nhất quán về sự thật (factual consistency) bền bỉ hơn cấu trúc ngữ pháp ở mức nén 4-bit (chỉ giảm trung bình 1.8%).
 - Tác động lên ngữ pháp phụ thuộc vào kiến trúc: Qwen bị suy giảm ngữ pháp (+19% lỗi) trong khi Llama lại giảm lỗi ngữ pháp (-12.8%).
 

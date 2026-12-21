@@ -21,7 +21,7 @@ updated: '2026-12-15'
 
 ## Vấn đề
 
-- Cáo buộc Anthropic sử dụng dữ liệu vi phạm bản quyền (sách từ [[Radar — Thỏa thuận Bản quyền và Tranh cãi Pháp lý Tài chính của Anthropic|LibGen]]) để huấn luyện mô hình. · 🗓 2026-12-13
+- [[Radar — Tranh chấp Pháp lý, Cáo buộc & Đạo đức Kinh doanh Công nghệ|Cáo buộc]] Anthropic sử dụng dữ liệu vi phạm bản quyền (sách từ [[Radar — Thỏa thuận Bản quyền và Tranh cãi Pháp lý Tài chính của Anthropic|LibGen]]) để huấn luyện mô hình. · 🗓 2026-12-13
 - Rủi ro bảo mật khi các khóa API của bên thứ ba bị đánh cắp (sự cố tại PostHog). · 🗓 2026-12-13
 - Tranh cãi về việc liệu [[Radar — Anthropic hoãn huấn luyện mô hình mới và nâng mức rủi ro tự động hóa R&D AI|trọng số mô hình]] (model weights) có phải là bản sao vi phạm bản quyền hay không. · 🗓 2026-12-13
 

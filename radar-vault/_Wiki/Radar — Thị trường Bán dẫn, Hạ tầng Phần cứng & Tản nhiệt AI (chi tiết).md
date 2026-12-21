@@ -1,5 +1,4 @@
 ---
-type: note
 source_count: 7
 status: archived
 tags:
@@ -7,6 +6,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
+type: note
 updated: '2026-12-17'
 ---
 
@@ -16,7 +16,7 @@ updated: '2026-12-17'
 
 ## Tổng hợp đầy đủ
 
-- **OpenAI tự thiết kế chip**: OpenAI công bố chip suy luận tùy chỉnh đầu tiên mang tên Jalapeño, được đồng phát triển với Broadcom trong vòng 9 tháng nhờ sự hỗ trợ của chính các mô hình AI của OpenAI. Chip này hứa hẹn hiệu suất trên mỗi watt vượt trội so với các giải pháp hiện nay và giúp giảm sự phụ thuộc vào GPU của [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|Nvidia]].
+- **OpenAI tự thiết kế chip**: OpenAI công bố chip suy luận tùy chỉnh đầu tiên mang tên [[Radar — Chip AI Jalapeño của OpenAI|Jalapeño]], được đồng phát triển với Broadcom trong vòng 9 tháng nhờ sự hỗ trợ của chính các mô hình AI của OpenAI. Chip này hứa hẹn hiệu suất trên mỗi watt vượt trội so với các giải pháp hiện nay và giúp giảm sự phụ thuộc vào GPU của [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|Nvidia]].
 - **Micron bứt phá**: Cơn sốt chip nhớ AI đã đẩy vốn hóa của Micron lên 1,2 nghìn tỷ USD (cổ phiếu tăng từ $83 đầu năm 2024 lên $1.048,51). Doanh thu quý 3 đạt 41,45 tỷ USD, lợi nhuận ròng tăng vọt từ 1,88 tỷ USD lên 28,2 tỷ USD so với cùng kỳ năm ngoái. Apple cũng đã cảnh báo việc tăng giá sản phẩm là không thể tránh khỏi do chi phí chip nhớ tăng.
 - **Qualcomm lấn sân**: Qualcomm ra mắt nền tảng Dragonfly sử dụng kiến trúc tùy chỉnh Oryon với CPU C1000 (>250 nhân, tốc độ >5 GHz), tuyên bố mang lại hiệu suất trên mỗi watt tốt gấp 2 lần và tốc độ nhanh hơn 30% so với đối thủ.
 - **Giải pháp tản nhiệt của [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI|NVIDIA]]**: Thế hệ máy chủ Rubin đạt tỷ lệ tản nhiệt chất lỏng 100% khép kín không dùng quạt, giúp các trung tâm dữ liệu giảm lượng nước tiêu thụ xuống gần như bằng không nhờ thiết kế tham chiếu [[NVIDIA]] DSX.

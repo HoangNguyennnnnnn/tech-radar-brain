@@ -49,7 +49,7 @@ Công ty và đội nội bộ chạy agent nhiều (hỗ trợ khách hàng, co
 Hoá đơn LLM của đội chạy agent có thể giảm 20% trở lên; bán dạng báo cáo kiểm toán một lần cộng kiểm tra trong CI.
 
 ## Bài thử nhỏ nhất
-Lấy log 1 tuần của 2–3 agent đang chạy (hoặc agent nội bộ), chạy KVBytePack, sửa cấu trúc prompt, chạy lại cùng tác vụ và so chi phí. Khoảng 1 tuần.
+Lấy log 1 tuần của 2–3 agent đang chạy (hoặc agent nội bộ), chạy [[Radar — Chẩn đoán sự cố Prompt Cache và nén KV-Cache bằng KVBytePack|KVBytePack]], sửa cấu trúc prompt, chạy lại cùng tác vụ và so chi phí. Khoảng 1 tuần.
 
 ## Bỏ nếu
 Tiết kiệm dưới 10% hoá đơn, hoặc Datadog/nhà cung cấp LLM đã làm sẵn tính năng tự sửa tương đương.

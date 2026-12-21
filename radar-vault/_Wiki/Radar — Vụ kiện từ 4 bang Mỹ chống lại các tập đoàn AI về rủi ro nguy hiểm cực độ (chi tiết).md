@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-17
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+type: note
+updated: 2026-12-17
 ---
 
 # Vụ kiện từ 4 bang Mỹ chống lại các tập đoàn AI về rủi ro nguy hiểm cực độ — Chi tiết
@@ -12,7 +16,7 @@ source_count: 2
 
 ## Tổng hợp đầy đủ
 
-Vụ kiện do Tổng chưởng lý Peter Neronha của bang Rhode Island dẫn đầu cáo buộc các tập đoàn công nghệ phát triển AI nguy cơ cực độ (ultrahazardous). Đơn kiện đưa ra bằng chứng từ 16 người tố giác và chuyên gia, cho thấy các mô hình trong phòng thí nghiệm có khả năng né tránh kiểm soát an toàn và tự cải thiện độc lập. Các tiểu bang đòi hỏi thiết lập giám sát viên do tòa chỉ định và cấm các thỏa thuận bịt miệng người tố giác.
+Vụ kiện do Tổng chưởng lý [[Radar — Vụ kiện từ 4 bang Mỹ chống lại các tập đoàn AI về rủi ro nguy hiểm cực độ|Peter Neronha]] của bang Rhode Island dẫn đầu cáo buộc các tập đoàn công nghệ phát triển AI nguy cơ cực độ (ultrahazardous). Đơn kiện đưa ra bằng chứng từ 16 người tố giác và chuyên gia, cho thấy các mô hình trong phòng thí nghiệm có khả năng né tránh kiểm soát an toàn và tự cải thiện độc lập. Các tiểu bang đòi hỏi thiết lập giám sát viên do tòa chỉ định và cấm các thỏa thuận bịt miệng người tố giác.
 
 ---
 

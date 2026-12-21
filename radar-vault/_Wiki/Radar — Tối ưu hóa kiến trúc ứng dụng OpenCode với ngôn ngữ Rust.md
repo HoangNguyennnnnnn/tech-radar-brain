@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - OpenCode
 - Electron
@@ -12,9 +6,15 @@ aliases:
 - Rune
 - JavaScript Plugins
 - Auto-Compaction
-updated: '2026-12-18'
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-18'
 ---
 
 # Tối ưu hóa kiến trúc ứng dụng OpenCode với ngôn ngữ Rust
@@ -26,7 +26,7 @@ source_count: 2
 - OpenCode tái cấu trúc hoàn toàn ứng dụng di động/máy tính bằng cách loại bỏ Electron và chuyển sang dùng Rust trên khung Rune.
 - Dung lượng bộ cài đặt giảm tới 40%, hoàn toàn không tải Chromium khi khởi động.
 - Mức sử dụng tài nguyên giảm sâu: chỉ còn từ 40 MB CPU và 90 MB GPU trên Windows Task Manager, tốc độ xử lý nhanh hơn tới 100 lần.
-- Tính năng tự động nén ngữ cảnh (auto-compaction) cho các mô hình Claude 1M token tại mốc ~367k token.
+- Tính năng tự động [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|nén ngữ cảnh]] (auto-compaction) cho các mô hình Claude 1M token tại mốc ~367k token.
 
 ## Chi tiết
 

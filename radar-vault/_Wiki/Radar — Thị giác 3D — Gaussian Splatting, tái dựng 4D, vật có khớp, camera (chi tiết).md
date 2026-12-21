@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-17
-status: draft
 source_count: 22
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-17
 ---
 
 # Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera — Chi tiết
@@ -40,7 +44,7 @@ source_count: 22
 - TV-GS: biểu diễn không gian 3DGS dưới dạng các mặt phẳng 2D (triplane video), tận dụng các bộ mã hóa video 2D tiêu chuẩn để truyền tải dữ liệu thể tích động hiệu quả.
 - PivotSplat: tận dụng mô hình thị giác nền tảng (VFM) bị đóng băng để dự đoán tham số camera và độ sâu, gộp các token 3D dư thừa theo độ tương đồng và giải mã thuộc tính Gaussian, giảm thời gian huấn luyện xuống 60 giờ GPU.
 - RigidPE: xem mỗi token như một vật thể cứng với tư thế SE(3) trong Multi-View Transformers, bảo toàn chính xác quan hệ không gian tương đối với chi phí tính toán tuyến tính.
-- Bản đồ đối tượng 3D từ nhiều góc nhìn: chuyển đổi việc liên kết danh tính đối tượng thành bài toán tối ưu tổ hợp Minimum Cost Multicut, vượt trội hơn các phương pháp heuristic truyền thống trên môi trường chưa từng thấy.
+- Bản đồ đối tượng 3D từ nhiều góc nhìn: chuyển đổi việc liên kết danh tính đối tượng thành bài toán [[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|tối ưu tổ hợp]] Minimum Cost Multicut, vượt trội hơn các phương pháp heuristic truyền thống trên môi trường chưa từng thấy.
 - Semantics from Structure: chắt lọc tri thức hai chiều giữa trường bức xạ (radiance field) và bộ mã hóa ảnh để học biểu diễn ngữ cảnh đa góc nhìn đồng nhất mà không cần data augmentation hay tập dữ liệu siêu lớn.
 
 ## Nguồn (22)

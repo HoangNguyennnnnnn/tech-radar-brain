@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-12-20'
+updated: '2026-12-21'
 ---
 
 # Dự án Phần cứng DIY và Tái sử dụng Thiết bị Cũ
@@ -36,6 +36,7 @@ updated: '2026-12-20'
 - [[2026-12-13_radar_Show_HN_Turning_an_old_iPad_in|Show HN: Turning an old iPad into an always-on wall dashboard]] · [link](https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html) · 📅 Sat, 12 Dec 2026 06:23:05 +0000
 
 ## Liên quan
+- [[Radar — Dự án phần cứng và mạng kết nối mã nguồn mở]]
 - [[Radar — Công cụ và Kỹ thuật phần mềm]]
 - [[Radar — Tài nguyên phát triển và Công cụ mã nguồn mở]]
 - [[Radar — Phát triển Phần mềm, Phần cứng truyền thống và An ninh mạng]]

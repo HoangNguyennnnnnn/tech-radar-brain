@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Gemini Helium
 - Qwen4
@@ -16,9 +10,15 @@ aliases:
 - Gemini
 - DeepSeek
 - Mistral
-updated: '2026-12-20'
-status: draft
 source_count: 23
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-20'
 ---
 
 # Mô hình AI và Tối ưu hóa hiệu năng
@@ -30,7 +30,7 @@ source_count: 23
 - Alibaba đạt doanh thu AI hàng năm ~4,47 tỷ USD; ByteDance đạt hơn 50 tỷ nhân dân tệ.
 - Google ra mắt các dòng Gemini mới (Titanium, Helium) và thế hệ TPU thứ 8 chuyên biệt cho huấn luyện và suy luận.
 - Xu hướng kiến trúc mô hình chuyển dịch sang "hybrid attention" (kết hợp chú ý toàn phần và cục bộ).
-- Các mô hình mới như Mistral 5 Nano/Flash và Apriel Agent (dựa trên Gemma 4) tiếp tục đẩy mạnh hiệu suất trên tài nguyên hạn chế.
+- Các mô hình mới như Mistral 5 Nano/Flash và Apriel Agent (dựa trên [[Radar — Huấn luyện và Chạy mô hình AI cục bộ (Local LLM Training & Inference)|Gemma 4]]) tiếp tục đẩy mạnh hiệu suất trên tài nguyên hạn chế.
 
 ## Chi tiết
 

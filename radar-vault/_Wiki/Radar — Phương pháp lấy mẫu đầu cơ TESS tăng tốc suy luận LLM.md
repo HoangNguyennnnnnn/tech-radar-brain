@@ -26,7 +26,7 @@ updated: 2026-12-12
 - Đề xuất TESS (Template-Enhanced Speculative Sampling) tăng tốc giải mã LLM mà không cần huấn luyện mô hình phụ (draft model) hay tốn thêm RAM GPU.
 - Tận dụng đặc điểm văn bản có cấu trúc/mẫu cố định (template) trong ngành tài chính, y tế để làm draft token.
 - Xác minh toàn bộ đoạn mẫu cố định trong một lượt lan truyền tiến (forward pass) duy nhất trên mô hình gốc.
-- Tích hợp trực tiếp vào vLLM, đạt tốc độ tăng từ 1.1x đến 4.6x trên Llama-3.1, [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI|DeepSeek R1]] và Qwen3.
+- Tích hợp trực tiếp vào vLLM, đạt tốc độ tăng từ 1.1x đến 4.6x trên [[Radar — Ảnh hưởng của Độ Phổ biến Thực thể Đến Hành vi Từ chối Trả lời của LLM|Llama-3.1]], [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI|DeepSeek R1]] và Qwen3.
 
 ## Chi tiết
 

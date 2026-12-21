@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Anthropic
 - Model 7
@@ -16,8 +17,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-15'
+updated: '2026-12-21'
 ---
 
 # Anthropic hoãn huấn luyện mô hình mới và nâng mức rủi ro tự động hóa R&D AI
@@ -51,6 +51,7 @@ updated: '2026-12-15'
 - [[2026-12-12_radar_Anthropic_raises_AI_RD_risk_to|Anthropic raises AI R&D risk to uncertain, delays next model]] · [link](https://digestai.news/story/anthropic-raises-ai-r-d-risk-to-uncertain-delays-next-model?utm_source=rss) · 📅 Thu, 10 Dec 2026 00:00:00 GMT
 
 ## Liên quan
+- [[Radar — Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic]]
 - [[Radar — Tranh chấp bản quyền và đạo đức AI]]
 - [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người]]
 - [[Radar — 3. Đánh giá, Kiểm định & Rủi ro AI]]

@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - CLOiD
 - CreateMe
 - Intel
 - Chef Robotics
 - Physical AI
-updated: '2026-12-20'
-status: draft
 source_count: 7
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-20'
 ---
 
 # Phát triển Robot và Tự động hóa công nghiệp
@@ -25,7 +25,7 @@ source_count: 7
 - LG và Đại học Quốc gia Seoul (SNU) hợp tác thành lập phòng thí nghiệm Physical AI vào năm 2027 để nghiên cứu robot tương tác với môi trường thực tế.
 - CreateMe ra mắt dây chuyền sản xuất robot MeRA, sử dụng keo dán thay vì chỉ khâu để sản xuất áo thun, giải quyết vấn đề thiếu hụt lao động ngành may.
 - Intel nhấn mạnh việc chuyển dịch từ demo phòng thí nghiệm sang triển khai thực tế đòi hỏi độ tin cậy cao và tối ưu hóa chi phí thông qua việc chọn đúng hình thái robot (không nhất thiết phải là humanoid).
-- Chef Robotics chia sẻ chiến lược tiếp cận khách hàng: tập trung vào các công ty quy mô vừa, xác định đúng "nút thắt" sản xuất và sử dụng thử nghiệm tại chỗ (SAT) để giảm rủi ro cho khách hàng.
+- Chef Robotics chia sẻ chiến lược tiếp cận khách hàng: tập trung vào các công ty quy mô vừa, xác định đúng "nút thắt" sản xuất và sử dụng thử nghiệm tại chỗ ([[Radar — Tối ưu hoá và lập kế hoạch — tổ hợp, Bayes, LLM sinh heuristic|SAT]]) để giảm [[Radar — Quản trị và an toàn AI|rủi ro]] cho khách hàng.
 
 ## Chi tiết
 

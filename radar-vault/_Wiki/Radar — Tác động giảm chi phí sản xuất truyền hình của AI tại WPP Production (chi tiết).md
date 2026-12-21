@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-12-17
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-12-17
 ---
 
 # Tác động giảm chi phí sản xuất truyền hình của AI tại WPP Production — Chi tiết
@@ -12,7 +16,7 @@ source_count: 1
 
 ## Tổng hợp đầy đủ
 
-Ứng dụng AI trong ngành sản xuất nội dung truyền hình và quảng cáo đang mang lại hiệu quả kinh tế rõ rệt. Theo WPP Production, việc ứng dụng AI không chỉ đẩy nhanh tiến độ làm phim mà còn thay thế các công đoạn phức tạp tốn kém trước đây như dựng bối cảnh thực tế hay diễn họa thủ công, giúp tổng chi phí sản xuất giảm gần một nửa.
+Ứng dụng AI trong ngành sản xuất nội dung truyền hình và quảng cáo đang mang lại hiệu quả kinh tế rõ rệt. Theo [[Radar — Tác động giảm chi phí sản xuất truyền hình của AI tại WPP Production|WPP Production]], việc ứng dụng AI không chỉ đẩy nhanh tiến độ làm phim mà còn thay thế các công đoạn phức tạp tốn kém trước đây như dựng bối cảnh thực tế hay diễn họa thủ công, giúp tổng chi phí sản xuất giảm gần một nửa.
 
 ---
 

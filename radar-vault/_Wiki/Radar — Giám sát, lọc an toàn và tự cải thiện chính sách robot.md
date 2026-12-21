@@ -13,7 +13,7 @@ aliases:
 - DRIVE
 - Principal Policy Refinement
 - FCI-F
-updated: '2026-12-12'
+updated: '2026-12-21'
 status: draft
 source_count: 7
 ---
@@ -46,6 +46,7 @@ source_count: 7
 - [[2026-12-10_radar_Agentic_Progress_Estimation_fo|Agentic Progress Estimation for Robotic Tasks]] · [link](https://arxiv.org/abs/2612.13848) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tự học và tiến hoá kỹ năng robot qua ngữ cảnh]]
 - [[Radar — Định vị xe tự hành và mô phỏng lái xe]]
 - [[Radar — Kỹ thuật điều khiển, thao tác an toàn và quản lý bộ nhớ cho robot]]
 - [[Radar — Trí tuệ Nhân tạo Tương tác, Robot và Hệ thống Multi-Agent]]

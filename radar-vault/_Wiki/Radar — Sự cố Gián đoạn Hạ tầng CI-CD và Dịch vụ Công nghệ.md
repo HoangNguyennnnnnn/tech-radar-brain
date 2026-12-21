@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Sự cố Gián đoạn Hạ tầng CI-CD
 - Dịch vụ Công nghệ
@@ -11,6 +10,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
+type: note
 updated: '2026-12-15'
 ---
 
@@ -21,7 +21,7 @@ updated: '2026-12-15'
 ## Vấn đề
 
 - Dịch vụ GitHub Actions và mô hình Copilot (MAI-Code-2) bị suy giảm hiệu năng nghiêm trọng suốt tháng 12/2026, với tỷ lệ lỗi yêu cầu lên tới 67%. · 🗓 2026-12-09
-- Sự cố nút Redis làm 5% luồng công việc không thể khởi tạo và 2% gặp lỗi hạ tầng. · 🗓 2026-12-09
+- Sự cố nút [[Radar — Sự cố rò rỉ dữ liệu sao lưu tại Redis|Redis]] làm 5% luồng công việc không thể khởi tạo và 2% gặp lỗi hạ tầng. · 🗓 2026-12-09
 - Hệ thống CI của HashiCorp gặp sự cố bảo mật chưa được công bố chi tiết. · 🗓 2026-12-09
 
 ## Điểm chính

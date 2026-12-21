@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - ESP32
 - Cheap Yellow Display
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-20'
+updated: '2026-12-21'
 ---
 
 # Phần cứng nguồn mở và Hệ thống Radar tự chế (DIY)
@@ -39,6 +39,7 @@ updated: '2026-08-20'
 - [[2026-08-18_radar_witnessmenowESP32-Cheap-Yellow|witnessmenow/ESP32-Cheap-Yellow-Display]] · [link](https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display)
 
 ## Liên quan
+- [[Radar — Dự án phần cứng và mạng kết nối mã nguồn mở]]
 - [[Radar — Công cụ Năng suất & Tiện ích Mã nguồn mở]]
 - [[Radar — Ứng dụng AI thực tế & Công cụ sáng tạo (chi tiết)]]
 - [[Radar — Trí tuệ không gian, Giám sát toàn cầu & Quản lý truyền thông]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Spatial Temporal Reasoning
 - Moving Regions
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-17'
+updated: '2026-12-22'
 ---
 
 # Nghiên cứu lý thuyết chuỗi thời gian không gian định hình vùng chuyển động
@@ -34,6 +34,7 @@ updated: '2026-12-17'
 - [[2026-12-17_radar_Tractable_Fragments_of_Topolog|Tractable Fragments of Topological Temporal Sequences of Constant-Size Moving Regions]] · [link](https://arxiv.org/abs/2612.23274) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khung R^2-Transfer dự báo chuỗi không gian - thời gian liên thành phố]]
 - [[Radar — Thuật toán chuỗi thời gian động và lý thuyết tự động chứng minh toán học]]
 - [[Radar — Lý thuyết nền tảng và Động lực học trong Mô hình Học sâu]]
 - [[Radar — Thuật toán chuỗi thời gian động và lý thuyết tự động chứng minh toán học (chi tiết)]]

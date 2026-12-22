@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-10
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-10
 ---
 
 # Cơ chế can thiệp an toàn và ngăn chặn hành vi vi phạm — Chi tiết
@@ -12,7 +16,7 @@ source_count: 2
 
 ## Tổng hợp đầy đủ
 
-OpenAI triển khai hệ thống an toàn mới trên ChatGPT nhằm xử lý các hành vi có nguy cơ bạo lực hoặc tự hại. Thay vì dựa vào phản hồi từ chối của mô hình ở cuối chuỗi, hệ thống phát hiện các mẫu hành vi cố định hoặc ý đồ tiêu cực để phát cảnh báo trong trò chuyện, dừng cuộc đối thoại hoặc khóa tài khoản 24 giờ. Được phát triển cùng Moonshot AI Safety Lab và các chuyên gia lâm sàng, hệ thống đã giúp giảm 43% tin nhắn vi phạm trong giai đoạn thử nghiệm và dự kiến sẽ xuất hiện trong Báo cáo An toàn Cộng đồng đầu năm 2027.
+OpenAI triển khai hệ thống an toàn mới trên ChatGPT nhằm xử lý các hành vi có nguy cơ bạo lực hoặc tự hại. Thay vì dựa vào phản hồi từ chối của mô hình ở cuối chuỗi, hệ thống phát hiện các mẫu hành vi cố định hoặc ý đồ tiêu cực để phát cảnh báo trong trò chuyện, dừng cuộc đối thoại hoặc khóa tài khoản 24 giờ. Được phát triển cùng Moonshot AI [[Radar — Đánh giá an toàn và Jailbreak AI|Safety]] Lab và các chuyên gia lâm sàng, hệ thống đã giúp giảm 43% tin nhắn vi phạm trong giai đoạn thử nghiệm và dự kiến sẽ xuất hiện trong Báo cáo An toàn Cộng đồng đầu năm 2027.
 
 ---
 

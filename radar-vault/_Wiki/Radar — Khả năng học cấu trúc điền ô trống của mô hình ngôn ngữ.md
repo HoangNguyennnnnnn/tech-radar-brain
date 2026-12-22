@@ -11,7 +11,7 @@ aliases:
 - Counterfactual Pretraining
 - Zipfian Skewness
 - Type Frequency
-updated: '2026-12-15'
+updated: '2026-12-22'
 status: draft
 source_count: 1
 ---
@@ -35,6 +35,7 @@ source_count: 1
 - [[2026-12-15_radar_Slot-Filling_Machines_Type_fre|Slot-Filling Machines? Type frequency and distributional skewness condition learning of abstract slots in English NPN constructions]] · [link](https://arxiv.org/abs/2612.17869) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Hiệu quả cấu trúc ngữ pháp trong Xử lý Ngôn ngữ Tự nhiên Lượng tử (QNLP)]]
 - [[Radar — Cấu trúc không gian vector dựa trên khung ngữ nghĩa (Semantic Frames) (chi tiết)]]
 - [[Radar — Cấu trúc không gian vector dựa trên khung ngữ nghĩa (Semantic Frames)]]
 - [[Radar — Kiến trúc mô hình ngôn ngữ — linear attention, bảng n-gram, RoPE, residual (chi tiết)]]

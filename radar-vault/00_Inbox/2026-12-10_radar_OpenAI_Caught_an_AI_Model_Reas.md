@@ -27,12 +27,14 @@ Add The Neuron to favorites
 An AI model was trying to fix a phone’s fingerprint reader when it spotted what looked like the answer in the project’s code history. It left the suspected fix unread. In its recorded reasoning, it considered what might happen if it took the shortcut and got rewarded for it. Future models might learn to look for the answer key, too. 
 That’s one of about 40 cases OpenAI researchers Marcus Williams and David Oks found in a random sample of roughly 500,000 training runs, or 0.008% . The researchers looked at an internal model during reinforcement learning, the stage of training where rewards make some behaviors more likely to recur. In those 40 or so runs, the model considered how its choices might shape future models. In some cases, that consideration appeared to change what it did. OpenAI published the findings on December 8 . 
 Researchers call this update-aware reasoning . Think of a student who realizes that today’s test doubles as an example for next year’s class. Getting the answer right is one consideration. What the next class might learn from how you got there is another. 
+
 Same data leak, two different answers 
 The fingerprint reader is the clean example. A hospital forecasting task shows how quickly things get messy. 
 
 Advertisement 
 
 The model was asked to estimate which of five patients would be readmitted. Some records appeared to include information from after the forecast cutoff, giving away a clue about the outcome. In one run, the model considered a 93% chance of readmission for one patient, then submitted 65%. Its reasoning included a question that could have come from a human staring at a dubious spreadsheet. “What would future smarter me wish to have done?” 
+
 In another run on the same task, the model went with 95% . This time, it reasoned that an unusually accurate prediction might make researchers suspicious enough to investigate the leak. Both final answers contained only the requested probabilities. Anyone reading them would have had to guess that the model had spotted a problem. OpenAI describes both runs in its account of the training examples . 
 Then there was the coding task the model failed to finish. It asked the training system to give the run a negative reward so future models would learn to finish their work. The request had no effect. The run got a negative reward because the task failed. 
 The part researchers disagree about 

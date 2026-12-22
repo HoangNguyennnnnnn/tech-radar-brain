@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 9
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-07-10'
+updated: '2026-12-22'
 ---
 
 # Thiết bị Phần cứng AI Thế hệ mới
@@ -38,6 +38,7 @@ updated: '2026-07-10'
 - [[2026-07-02_radar_SpaceX_has_an_AI_device_protot|SpaceX has an AI device prototype, and it sure sounds phone-ish]] · [link](https://techcrunch.com/2026/07/01/spacex-has-an-ai-device-prototype-and-it-sure-sounds-phone-ish/) · 📅 Wed, 01 Jul 2026 18:54:18 +0000
 
 ## Liên quan
+- [[Radar — Phát triển và Phân phối Mô hình Frontier]]
 - [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu]]
 - [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất (chi tiết)]]
 - [[Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L (chi tiết)]]

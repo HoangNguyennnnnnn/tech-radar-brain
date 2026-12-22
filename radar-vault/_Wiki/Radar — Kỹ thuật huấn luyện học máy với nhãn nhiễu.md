@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["NOVA", "Darwinian Training", "Noisy Labels", "Neural Networks", "Dynamic Programming"]
-updated: 2026-12-10
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- NOVA
+- Darwinian Training
+- Noisy Labels
+- Neural Networks
+- Dynamic Programming
+updated: '2026-12-22'
 status: draft
 source_count: 2
 ---
@@ -26,3 +35,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-12-10_radar_NOVA_Neural_Observation_for_In|NOVA: Neural Observation for Informative-Redundant View Auditing in Learning with Noisy Labels]] · [link](https://arxiv.org/abs/2612.14176) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 - [[2026-12-10_radar_Darwinian_Training_History-Dep|Darwinian Training: History-Dependent Soft Reweighting for Learning with Noisy Labels]] · [link](https://arxiv.org/abs/2612.13761) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Khung SafeDarwin tiến hóa bộ nhớ an toàn ngữ cảnh cho VLM]]

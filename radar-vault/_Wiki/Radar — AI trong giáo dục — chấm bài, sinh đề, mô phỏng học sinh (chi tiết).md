@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-18
-status: draft
 source_count: 14
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-18
 ---
 
 # AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh — Chi tiết
@@ -27,7 +31,7 @@ source_count: 14
 3 bài arXiv (3/12) về [[Radar — AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh|AI kèm học]], trợ giảng và [[Radar — AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh|thi thích ứng]].
 
 - [[Radar — AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh|AI kèm học]] có cấu trúc có thể rút ngắn thời gian đạt chuẩn năng lực; ở Mỹ thời gian từ cử nhân tới tiến sĩ tăng từ 8,7 năm (1975) lên 10,9 năm (1995) rồi giảm còn 8,6 năm (2025) [[2026-12-03_radar_Beyond_the_Implant_AI_and_the_|nguồn]]
-- Kết hợp CNN với lý thuyết đáp ứng câu hỏi (IRT) trong [[Radar — AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh|thi thích ứng]] trên máy để ước lượng năng lực chính xác hơn khi ít dữ liệu [[2026-12-03_radar_Convolutional_Neural_Network-D|nguồn]]
+- Kết hợp CNN với lý thuyết đáp ứng câu hỏi ([[Radar — Kỹ thuật IRT biên hóa mục tiêu tối ưu hóa đánh giá xếp hạng LLM|IRT]]) trong [[Radar — AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh|thi thích ứng]] trên máy để ước lượng năng lực chính xác hơn khi ít dữ liệu [[2026-12-03_radar_Convolutional_Neural_Network-D|nguồn]]
 - So sánh [[Radar — AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh|wiki do LLM biên soạn]] với RAG cho trợ giảng AI của môn học máy DS3001, khi tài liệu môn học thay đổi trong học kỳ [[2026-12-03_radar_LLM-Compiled_Wiki_versus_RAG_f|nguồn]]
 
 **🔄 Bổ sung mới:**

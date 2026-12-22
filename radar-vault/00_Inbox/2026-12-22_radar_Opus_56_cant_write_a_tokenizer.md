@@ -1,11 +1,13 @@
 ---
-type: rss-capture
-created: 2026-12-22
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-12-22
+published: Mon, 21 Dec 2026 23:34:20 +0000
 source: https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1
-published: "Mon, 21 Dec 2026 23:34:20 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
+type: rss-capture
 ---
 
 # Opus 5.6 can't write a tokenizer

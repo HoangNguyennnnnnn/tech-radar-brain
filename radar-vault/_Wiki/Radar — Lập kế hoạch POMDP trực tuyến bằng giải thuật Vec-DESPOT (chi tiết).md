@@ -16,7 +16,7 @@ updated: 2026-12-21
 
 ## Tổng hợp đầy đủ
 
-Quá trình quyết định Markov quan sát được một phần (POMDP) giúp robot lập kế hoạch tốt dưới các bất định thực tế, nhưng chi phí tính toán trực tuyến (online search) lại cực kỳ đắt đỏ. [[Radar — Lập kế hoạch POMDP trực tuyến bằng giải thuật Vec-DESPOT|Vec-DESPOT]] giải quyết triệt để vấn đề này bằng cách tận dụng sức mạnh tính toán song song SIMD trên CPU thông thường. Nhờ đóng gói trạng thái/quan sát thành các từ máy (machine words) và xử lý chuyển trạng thái bằng phép toán bit, Vec-DESPOT đạt được phần thưởng tích lũy vượt trội so với các phương pháp trước đó trong khoảng thời gian khắt khe 0.1s, tạo bước tiến lớn cho robot cần phản xạ nhanh.
+Quá trình quyết định Markov quan sát được một phần (POMDP) giúp robot lập kế hoạch tốt dưới các bất định thực tế, nhưng chi phí tính toán trực tuyến (online search) lại cực kỳ đắt đỏ. [[Radar — Lập kế hoạch POMDP trực tuyến bằng giải thuật Vec-DESPOT|Vec-DESPOT]] giải quyết triệt để vấn đề này bằng cách tận dụng sức mạnh tính toán song song SIMD trên CPU thông thường. Nhờ đóng gói trạng thái/quan sát thành các từ máy (machine words) và xử lý chuyển trạng thái bằng phép toán bit, [[Radar — Lập kế hoạch POMDP trực tuyến bằng giải thuật Vec-DESPOT|Vec-DESPOT]] đạt được phần thưởng tích lũy vượt trội so với các phương pháp trước đó trong khoảng thời gian khắt khe 0.1s, tạo bước tiến lớn cho robot cần phản xạ nhanh.
 
 ---
 

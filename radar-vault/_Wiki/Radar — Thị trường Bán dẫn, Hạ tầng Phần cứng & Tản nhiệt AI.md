@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Thị trường Bán dẫn
 - Hạ tầng Phần cứng
@@ -10,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-12-16'
+updated: '2026-12-22'
 ---
 
 # Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI
@@ -41,6 +41,7 @@ updated: '2026-12-16'
 - [[2026-06-25_radar_Explainer_Why_your_legacy_stor|Explainer: Why your legacy storage is choking your expensive GPU]] · [link](https://www.theregister.com/storage/2026/06/24/explainer-why-your-legacy-storage-is-choking-your-expensive-gpu/5260472) · 📅 Wed, 24 Jun 2026 10:00:00 +0200
 
 ## Liên quan
+- [[Radar — Hạ tầng, Phần cứng và Đầu tư]]
 - [[Radar — Hạ tầng AI và Cuộc đua chip bán dẫn]]
 - [[Radar — Tăng trưởng và Dự báo Thị trường Bán dẫn AI]]
 - [[Radar — Thị trường, Tài chính và Địa chính trị Ngành AI]]

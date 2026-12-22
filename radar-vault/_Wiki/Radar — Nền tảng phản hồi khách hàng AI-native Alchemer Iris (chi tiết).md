@@ -16,7 +16,7 @@ updated: 2026-12-17
 
 ## Tổng hợp đầy đủ
 
-[[Radar — Nền tảng phản hồi khách hàng AI-native Alchemer Iris|Iris]] tích hợp các công cụ hỗ trợ như AI Survey Builder, AI Removal Assistant và điều hướng dạng hội thoại. Nền tảng này giúp các doanh nghiệp xử lý phản hồi khách hàng nhanh chóng, rút ngắn 50% thời gian phân tích (như trường hợp của Washburn & McGoldrick). Sản phẩm sẽ phát hành rộng rãi (GA) từ Q1/2027.
+[[Radar — Nền tảng phản hồi khách hàng AI-native Alchemer Iris|Iris]] tích hợp các công cụ hỗ trợ như [[Radar — Nền tảng phản hồi khách hàng AI-native Alchemer Iris|AI Survey]] Builder, AI Removal Assistant và điều hướng dạng hội thoại. Nền tảng này giúp các doanh nghiệp xử lý phản hồi khách hàng nhanh chóng, rút ngắn 50% thời gian phân tích (như trường hợp của Washburn & McGoldrick). Sản phẩm sẽ phát hành rộng rãi (GA) từ Q1/2027.
 
 ---
 

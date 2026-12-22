@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Agreement Trap
 - Human-AI Decision Making
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: 2026-12-17
+updated: '2026-12-22'
 ---
 
 # "Bẫy đồng thuận" trong hệ thống ra quyết định kết hợp Con người - AI
@@ -44,3 +44,6 @@ updated: 2026-12-17
 ## Nguồn (2)
 - [[2026-12-17_radar_The_Agreement_Trap_in_Human-AI|The Agreement Trap in Human-AI Decision-Making]] · [link](https://digestai.news/story/the-agreement-trap-in-human-ai-decision-making?utm_source=rss) · 📅 Mon, 14 Dec 2026 05:00:00 GMT
 - [[2026-12-15_radar_The_Agreement_Trap_in_Human-AI|The Agreement Trap in Human-AI Decision-Making]] · [link](https://arxiv.org/abs/2612.17588) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Khung ẩn danh NER bảo vệ riêng tư và kiểm soát định kiến trong tuyển dụng AI]]

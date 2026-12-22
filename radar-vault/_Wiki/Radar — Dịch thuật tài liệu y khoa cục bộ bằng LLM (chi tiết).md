@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-17
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-22'
 status: draft
 source_count: 1
 ---
@@ -20,3 +24,6 @@ Kết quả đánh giá mù (blinded test) cho thấy quy trình cục bộ đ�
 
 ## Nguồn (1)
 - [[2026-12-17_radar_On-premises_machine_translatio|On-premises machine translation of Japanese medical lecture slides into English: a blinded comparison with cloud-based services and human translation]] · [link](https://arxiv.org/abs/2612.23587) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Hạn chế của LLM trong dịch thuật tin nhắn cảnh báo khẩn cấp]]

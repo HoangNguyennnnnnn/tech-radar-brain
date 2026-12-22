@@ -11,7 +11,7 @@ aliases:
 - Chain-of-Thought Compression
 - Visually Grounded Reasoning
 - Path Consistency
-updated: '2026-12-17'
+updated: '2026-12-22'
 status: draft
 source_count: 5
 ---
@@ -45,6 +45,7 @@ source_count: 5
 - [[2026-12-09_radar_Seeing_Is_Not_Using_Revisiting|Seeing Is Not Using: Revisiting Visually Grounded Reasoning in Multimodal Reasoning Models]] · [link](https://arxiv.org/abs/2612.11792) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Lỗ hổng an toàn mô hình do nghẽn định tuyến trong các đầu chú ý (Attention]]
 - [[Radar — Rủi ro An toàn, Học Ngầm và Lỗi Tối ưu hóa Căn chỉnh trong Mô hình Ngôn ngữ Lớn]]
 - [[Radar — Bẫy hoàn thành sớm ở các mô hình ngôn ngữ gọi công cụ]]
 - [[Nén mô hình ngôn ngữ lớn]]

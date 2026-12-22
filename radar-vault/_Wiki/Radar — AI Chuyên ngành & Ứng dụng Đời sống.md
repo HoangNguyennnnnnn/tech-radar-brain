@@ -26,7 +26,7 @@ updated: '2026-08-14'
 - Ứng dụng AI chuyên sâu vào các lĩnh vực ngách như phân tích kỹ thuật tài chính, giáo dục cá nhân hóa và điều khiển robot humanoid.
 - Tự động hóa giao diện người dùng (UI Automation) chuyển dịch sang hướng tiếp cận dựa trên thị giác máy tính (vision-driven).
 - Ứng dụng nhập liệu bằng giọng nói cục bộ (on-device STT) trên macOS đạt tốc độ phản hồi gần như tức thì.
-- Các mô hình điều khiển toàn thân ([[Radar — Điều khiển Robot và Mô phỏng chuyển động|Whole-Body Control]]) cho robot humanoid đạt bước tiến mới về độ trễ thấp.
+- Các mô hình điều khiển toàn thân ([[Radar — Điều khiển Robot và Mô phỏng chuyển động|Whole-Body Control]]) cho robot [[Radar — Robot hình người (Humanoid) và Loco-manipulation|humanoid]] đạt bước tiến mới về độ trễ thấp.
 
 ## Chi tiết
 

@@ -11,7 +11,7 @@ aliases:
 - MSRI
 - NeurIPS 2026
 - Quyền riêng tư AI
-updated: '2026-12-17'
+updated: '2026-12-22'
 status: draft
 source_count: 7
 ---
@@ -42,5 +42,6 @@ source_count: 7
 - [[2026-12-12_radar_Everything_That_Happened_in_AI|Everything That Happened in AI Today (Friday, December 11, 2026)]] · [link](https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-11-2026/) · 📅 2026-12-11T06:00:00.000Z
 
 ## Liên quan
+- [[Radar — Khung ẩn danh NER bảo vệ riêng tư và kiểm soát định kiến trong tuyển dụng AI]]
 - [[Radar — Bảo mật và ẩn danh dữ liệu trong nhật ký hoạt động của Agent AI]]
 - [[Radar — Rủi ro rò rỉ thông tin định danh cá nhân trên các mô hình AI đa thức]]

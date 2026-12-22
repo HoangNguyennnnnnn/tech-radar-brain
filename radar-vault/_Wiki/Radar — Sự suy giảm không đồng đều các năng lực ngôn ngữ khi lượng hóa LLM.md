@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Quantization Degradation
 - Capability-Specific Impact
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-15'
+updated: '2026-12-22'
 ---
 
 # Sự suy giảm không đồng đều các năng lực ngôn ngữ khi lượng hóa LLM
@@ -35,6 +35,7 @@ updated: '2026-12-15'
 - [[2026-12-15_radar_Not_All_Linguistic_Capabilitie|Not All Linguistic Capabilities Degrade Equally Under Quantization]] · [link](https://arxiv.org/abs/2612.17349) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Độ lệch đánh giá của LLM trước câu hỏi chứa ngôn ngữ ẩn dụ]]
 - [[Radar — Giảm ảo giác ở LLM lượng hóa bằng phương pháp QuantEL (chi tiết)]]
 - [[Radar — Các nghiên cứu tối ưu hóa, nén và kiến trúc kỹ thuật của mô hình ngôn ngữ lớn (L]]
 - [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ]]

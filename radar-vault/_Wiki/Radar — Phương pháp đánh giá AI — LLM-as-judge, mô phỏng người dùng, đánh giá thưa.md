@@ -18,7 +18,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-18'
+updated: '2026-12-22'
 ---
 
 # Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa
@@ -65,5 +65,6 @@ updated: '2026-12-18'
 - [[2026-11-24_radar_How_to_build_and_maintain_an_a|How to build and maintain an agentic evaluation]] · [link](https://huggingface.co/blog/agentic-evals) · 📅 Mon, 23 Nov 2026 00:00:00 GMT
 
 ## Liên quan
+- [[Radar — Độ lệch đánh giá của LLM trước câu hỏi chứa ngôn ngữ ẩn dụ]]
 - [[Radar — Độ Tin cậy Hạn chế của LLM-as-a-Judge Trong Đánh giá Chiến lược Hội thoại]]
 - [[Radar — Hạn chế và sai số tồn tại trong đánh giá và thực thi của LLM]]

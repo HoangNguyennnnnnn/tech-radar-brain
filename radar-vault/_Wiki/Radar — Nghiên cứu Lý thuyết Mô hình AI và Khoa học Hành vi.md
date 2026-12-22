@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-13'
+updated: '2026-12-22'
 ---
 
 # Nghiên cứu Lý thuyết Mô hình AI và Khoa học Hành vi
@@ -48,6 +48,7 @@ updated: '2026-12-13'
 - [[2026-12-04_radar_Inferring_cognitive_profiles_w|Inferring cognitive profiles with cognition-conditioned deep inverse planning]] · [link](https://arxiv.org/abs/2612.04336) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Nghiên cứu cơ bản và Phương pháp luận]]
 - [[Radar — Nghiên cứu và Phát triển Mô hình AI]]
 - [[Radar — Nghiên cứu lý thuyết tối ưu hóa và kiến trúc mạng thần kinh]]
 - [[Radar — Bảo mật Edge, Giám sát OOD & Dịch chuyển Cảm biến]]

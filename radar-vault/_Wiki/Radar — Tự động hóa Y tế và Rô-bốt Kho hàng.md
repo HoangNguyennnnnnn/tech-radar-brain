@@ -11,7 +11,7 @@ aliases:
 - J&J Monarch
 - UCI Health
 - Endourology
-updated: '2026-12-15'
+updated: '2026-12-22'
 status: draft
 source_count: 2
 ---
@@ -34,4 +34,5 @@ source_count: 2
 - [[2026-12-10_radar_A_surgeons_take_on_JJs_Monarch|A surgeon’s take on J&J’s Monarch robot for kidney stones]] · [link](https://www.therobotreport.com/a-surgeons-take-on-jjs-monarch-robot-for-kidney-stones/) · 📅 Wed, 09 Dec 2026 15:40:38 +0000
 
 ## Liên quan
+- [[Radar — Ứng dụng AI trong Công nghiệp và Đời sống]]
 - [[Radar — Các ứng dụng và thiết bị robot trong thương mại và y tế]]

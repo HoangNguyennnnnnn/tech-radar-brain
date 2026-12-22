@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-21'
+updated: '2026-12-22'
 ---
 
 # Agent robot di động và định hướng trong môi trường không gian
@@ -41,6 +41,7 @@ updated: '2026-12-21'
 - [[2026-12-10_radar_C-WARP_Confidence-Aware_World-|C-WARP: Confidence-Aware World-Action-Reward Prediction for Long-Range Visual Servoing on Nonholonomic Robots]] · [link](https://arxiv.org/abs/2612.13812) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Điều hướng và Tác nhân tự hành (Navigation & Agents)]]
 - [[Radar — Đánh giá agent robot định vị và thao tác đa dạng]]
 - [[Radar — Điều hướng và lập bản đồ cho robot dựa trên thị giác - ngôn ngữ]]
 - [[Radar — Thiết bị và giải pháp điều khiển robot chuyên dụng]]

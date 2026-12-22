@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-07
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-22'
 status: draft
 source_count: 6
 ---
@@ -29,3 +33,6 @@ Các nghiên cứu lý thuyết AI tập trung làm rõ khả năng tính toán 
 - [[2026-12-04_radar_Teacher_Forcing_Variants_as_Im|Teacher Forcing Variants as Implicit Regularizers: A Perturbation Analysis with Application to Opportunistic Teacher Forcing]] · [link](https://arxiv.org/abs/2612.03785) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_Structure_Preserving_Neural_Ne|Structure Preserving Neural Networks for Nambu-Poisson Dynamics]] · [link](https://arxiv.org/abs/2612.03527) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_Sequential_Stopping_Rules_for_|Sequential Stopping Rules for LLM Reasoning]] · [link](https://arxiv.org/abs/2612.04034) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Nghiên cứu cơ bản và Phương pháp luận]]

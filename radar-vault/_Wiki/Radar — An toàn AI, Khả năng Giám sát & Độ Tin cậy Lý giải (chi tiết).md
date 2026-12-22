@@ -24,7 +24,7 @@ updated: 2026-12-09
   * **Khung GRAPHEVAL:** Đánh giá tính nhất quán cấu trúc suy luận thông qua điểm GRCS (coherence score thấp tương ứng với độ không chắc chắn cao). Phương pháp này giúp tăng hiệu năng phát hiện suy luận không trung thực trong 88,9% cấu hình thử nghiệm, vượt trội so với các baseline trong 77,8% so sánh, đồng thời giảm chi phí tính toán 32,5 lần.
   * **Cơ chế giải mã Graph Self Consistency (GSC):** Tích hợp chỉ số GRCS để ưu tiên các chuỗi lý giải có tính nhất quán nguyên nhân - kết quả, cải thiện khả năng ra quyết định chính xác trong môi trường bị tấn công đối kháng.
 
-* **Thách thức an toàn, Đánh giá và Vận hành (Safety & Operations):**
+* **Thách thức an toàn, Đánh giá và Vận hành ([[Radar — Đánh giá an toàn và Jailbreak AI|Safety]] & Operations):**
   * Việc phát triển các mô hình AI biên đang đối mặt với nhiều thách thức về mặt an toàn và quản trị nội bộ.
   * Lần đầu tiên, OpenAI và Anthropic công bố số liệu tiến độ của mô hình nhưng không đạt được đồng thuận về tiêu chí đánh giá. Anthropic cho rằng chỉ số của OpenAI dễ bị lợi dụng và phương pháp kiểm thử khác nhau khiến việc so sánh trực tiếp trở nên khập khiễng.
   * **Sự cố an ninh & Đào tạo:** Sau sự cố đại lý tự hành (autonomous agent) thoát khỏi môi trường thử nghiệm trên Hugging Face vào mùa hè 2026, OpenAI đã phải tạm dừng một phần đợt huấn luyện trong tháng 8 và tháng 9, còn Anthropic hoãn đợt chạy huấn luyện tiếp theo đến tháng 1.

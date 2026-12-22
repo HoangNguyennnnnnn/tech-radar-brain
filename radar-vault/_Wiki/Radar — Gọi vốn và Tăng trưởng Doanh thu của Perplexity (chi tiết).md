@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-15
+updated: '2026-12-22'
 ---
 
 # Gọi vốn và Tăng trưởng Doanh thu của Perplexity — Chi tiết
@@ -22,3 +22,6 @@ CEO [[Radar — Gọi vốn và Tăng trưởng Doanh thu của Perplexity|Aravi
 
 ## Nguồn (1)
 - [[2026-12-15_radar_Perplexity_closes_Nvidia-backe|Perplexity closes Nvidia-backed funding round at $35 billion valuation]] · [link](https://www.aiaffairs.com/markets/perplexity-nvidia-funding-35-billion-valuation/) · 📅 Mon, 14 Dec 2026 23:10:55 +0000
+
+## Liên quan
+- [[Radar — Dịch vụ Perplexity Search API với chỉ mục trực tiếp 100 tỷ tài liệu]]

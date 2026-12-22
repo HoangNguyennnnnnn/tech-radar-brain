@@ -11,7 +11,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-12-12'
+updated: '2026-12-22'
 ---
 
 # Cạnh tranh thị trường LLM, Tác động lao động và Giám sát từ Chính phủ
@@ -37,6 +37,7 @@ updated: '2026-12-12'
 - [[2026-06-26_radar_Elastic_stretches_workforce_7_|Elastic stretches workforce 7% thinner as AI does more of the heavy lifting]] · [link](https://www.theregister.com/databases/2026/06/25/elastic-stretches-workforce-7-thinner-as-ai-does-more-of-the-heavy-lifting/5261993) · 📅 Thu, 25 Jun 2026 12:55:00 +0200
 
 ## Liên quan
+- [[Radar — Phát triển và Phân phối Mô hình Frontier]]
 - [[Radar — Thị trường, Tài chính và Địa chính trị Ngành AI]]
 - [[Radar — AI trong quản lý đô thị, môi trường, năng lượng và doanh nghiệp]]
 - [[Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ]]

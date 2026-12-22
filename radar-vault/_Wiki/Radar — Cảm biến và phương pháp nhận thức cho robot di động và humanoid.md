@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Inbolt
 - Universal Robots
@@ -13,9 +7,15 @@ aliases:
 - Depth Camera
 - Force Sensor
 - Torque Sensor
-updated: '2026-12-17'
-status: draft
 source_count: 3
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-17'
 ---
 
 # Cảm biến và phương pháp nhận thức cho robot di động và humanoid
@@ -26,7 +26,7 @@ source_count: 3
 
 - Phần mềm thị giác 3D Inbolt Standard hiện có thể chạy trực tiếp trên bộ điều khiển CB7 Core (Gen 7) của Universal Robots mà không cần PC công nghiệp riêng.
 - Hướng dẫn thiết kế nhận thức cho robot di động phân định rõ phạm vi ứng dụng giữa 3D Lidar (tầm xa, quét 360 độ) và Depth Camera (cận cảnh, thao tác chính xác).
-- Các chuyên gia kỹ thuật nhấn mạnh tầm quan trọng của cảm biến lực và mô-men xoắn (force/torque sensing) trực tiếp tại khớp cho robot humanoid thay vì chỉ dựa vào phản hồi vị trí.
+- Các chuyên gia kỹ thuật nhấn mạnh tầm quan trọng của cảm biến lực và mô-men xoắn (force/torque sensing) trực tiếp tại khớp cho robot [[Radar — Robot hình người (Humanoid) và Loco-manipulation|humanoid]] thay vì chỉ dựa vào phản hồi vị trí.
 
 ## Chi tiết
 

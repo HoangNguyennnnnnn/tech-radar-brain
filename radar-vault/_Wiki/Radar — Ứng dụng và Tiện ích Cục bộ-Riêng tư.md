@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Umi-OCR
 - PlxNative
@@ -14,9 +8,15 @@ aliases:
 - Dyad
 - MangoDisk
 - PhotoSuite
-updated: '2026-10-22'
-status: draft
 source_count: 10
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-22'
 ---
 
 # Ứng dụng và Tiện ích Cục bộ/Riêng tư

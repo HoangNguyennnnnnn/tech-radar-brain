@@ -12,7 +12,7 @@ aliases:
 - Look-Ahead
 - Roll-Out
 - Quadruped Robot
-updated: '2026-12-18'
+updated: '2026-12-22'
 status: draft
 source_count: 1
 ---
@@ -36,4 +36,5 @@ source_count: 1
 - [[2026-12-18_radar_LARO_Look-Ahead_and_Roll-Out_w|LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation]] · [link](https://arxiv.org/abs/2612.26008) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Phương pháp RoLT điều khiển robot bằng văn bản không cần kiến trúc VLA chuyên]]
 - [[Radar — Triển khai và tối ưu hóa mô hình Robot học (Embodied AI)]]

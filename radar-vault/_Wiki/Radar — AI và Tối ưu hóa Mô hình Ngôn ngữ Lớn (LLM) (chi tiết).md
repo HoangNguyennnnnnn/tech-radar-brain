@@ -22,7 +22,7 @@ Dưới đây là bản cập nhật thông tin công nghệ đã được tích
 - **sgl-project/sglang (8)**: SGLang là framework phục vụ hiệu năng cao cho large language models và multimodal models, hỗ trợ nhiều công nghệ mới và tối ưu hóa hiệu suất inference.
 - **radixark/miles (19)**: Miles là framework reinforcement learning cấp doanh nghiệp cho post-training mô hình quy mô lớn. Nó kết hợp SGLang cho rollout thông lượng cao và Megatron-LM cho training có thể mở rộng.
 - **teng-lin/notebooklm-py (41)**: Python API không chính thức và kỹ năng agentic cho Google Gemini Notebook, cung cấp quyền truy cập chương trình đầy đủ.
-- **superlinked/sie (56)**: SIE (Superlinked Inference Engine) là máy chủ inference mã nguồn mở và cụm sản xuất cho các mô hình AI, cho phép tự host inference cho agent, phục vụ nhiều mô hình qua một API duy nhất, bao gồm các tác vụ như retrieval và content safety, đồng thời được thiết kế để tối ưu hóa hiệu suất.
+- **superlinked/sie (56)**: SIE (Superlinked Inference Engine) là máy chủ inference mã nguồn mở và cụm sản xuất cho các mô hình AI, cho phép tự host inference cho agent, phục vụ nhiều mô hình qua một API duy nhất, bao gồm các tác vụ như retrieval và content [[Radar — Đánh giá an toàn và Jailbreak AI|safety]], đồng thời được thiết kế để tối ưu hóa hiệu suất.
 
 ## Nguồn (5)
 - [[2026-09-06_radar_upstashcontext7|upstash/context7]] · [link](https://github.com/upstash/context7)

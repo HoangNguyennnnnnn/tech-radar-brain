@@ -27,7 +27,7 @@ updated: '2026-09-06'
 - **prompts.chat (30)**: Thư viện prompt mã nguồn mở lớn nhất thế giới cho AI chat models.
 - **GEO-SEO (38)**: Tối ưu hóa [[Radar — Cập nhật Thuật toán Tìm kiếm Google và Tỉ lệ Nhấp chuột của AI Overview|SEO]] cho AI search engines, tập trung vào yếu tố địa lý.
 - **Humanizer (54)**: Kỹ năng agent loại bỏ dấu hiệu văn bản do AI tạo ra.
-- **SIE (56)**: Máy chủ inference cho các mô hình AI, hỗ trợ các tác vụ như retrieval và content safety.
+- **SIE (56)**: Máy chủ inference cho các mô hình AI, hỗ trợ các tác vụ như retrieval và content [[Radar — Đánh giá an toàn và Jailbreak AI|safety]].
 
 ## Chi tiết
 

@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["Semantic Lenia", "Autoregressive Senescence", "KV-Cache Decay", "Fisher Sensitivity", "Dynamic Logits"]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- Semantic Lenia
+- Autoregressive Senescence
+- KV-Cache Decay
+- Fisher Sensitivity
+- Dynamic Logits
+updated: '2026-12-22'
 status: draft
 source_count: 1
 ---
@@ -24,3 +33,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-15_radar_Temporal_Dynamics_of_Semantic_|Temporal Dynamics of Semantic Lenia: From Autoregressive Senescence in Large Language Models to Certified Positive-Entropy Invariant Subsystems]] · [link](https://arxiv.org/abs/2612.17946) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Cơ chế Suy thoái Tiến trình Văn bản ở LLM (Drifting và Merging)]]

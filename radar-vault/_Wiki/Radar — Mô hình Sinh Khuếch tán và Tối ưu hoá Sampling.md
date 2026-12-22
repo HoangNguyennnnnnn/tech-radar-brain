@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - AdaELF
 - Continuous Diffusion
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-21'
+updated: '2026-12-22'
 ---
 
 # Mô hình Sinh Khuếch tán và Tối ưu hoá Sampling
@@ -37,6 +37,8 @@ updated: '2026-12-21'
 - [[2026-12-17_radar_Fractional_Score_Probability_F|Fractional Score Probability Flows for L\'{e}vy Bridge Generative Models]] · [link](https://arxiv.org/abs/2612.23747) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Phương pháp DiffPrompt thích ứng liên tục tại thời điểm kiểm tra (Continual TTA)]]
+- [[Radar — Mô hình TriAD tích hợp Tự hồi quy và Khuếch tán trên một bộ khung AI]]
 - [[Radar — Mô hình Sinh Flow Matching trong Khoa học Tự nhiên & Vũ trụ]]
 - [[Radar — Điều chỉnh Độ đa dạng Ảnh trong Tinh chỉnh Mô hình Sinh]]
 - [[Radar — Mô hình Sinh Ảnh-Video Dựa trên Diffusion & Autoregressive]]

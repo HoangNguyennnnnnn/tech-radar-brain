@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-22'
 status: draft
 source_count: 1
 ---
@@ -18,3 +22,6 @@ Khả năng mô hình tự dự đoán xem mình có giải được một bài 
 
 ## Nguồn (1)
 - [[2026-12-15_radar_Self-Awareness_in_Frontier_Lan|Self-Awareness in Frontier Language Models]] · [link](https://arxiv.org/abs/2612.18003) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tác động của quy mô và dòng mô hình lên đặc tính tự nhận thức (Self-Knowledge)]]

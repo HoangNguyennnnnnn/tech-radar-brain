@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Grok
 - Anthropic
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-17'
+updated: '2026-12-22'
 ---
 
 # Lạm dụng AI trong tạo ảnh nhạy cảm và chiến dịch chiêu mộ quân sự
@@ -40,6 +40,7 @@ updated: '2026-12-17'
 - [[2026-12-17_radar_Anthropic_OpenAI_Meta_warn_of_|Anthropic, OpenAI, Meta warn of Russian AI-driven recruitment campaign targeting African men]] · [link](https://digestai.news/story/anthropic-openai-meta-warn-of-russian-ai-driven-recruitment-campaign-t?utm_source=rss) · 📅 Tue, 15 Dec 2026 17:50:04 GMT
 
 ## Liên quan
+- [[Radar — Rủi ro, An toàn và Tranh cãi AI]]
 - [[Radar — Các điều tra cạnh tranh và tranh chấp pháp lý trong ngành AI]]
 - [[Radar — Vụ kiện x.AI liên quan đến Hình ảnh Nhạy cảm từ Grok (chi tiết)]]
 - [[Radar — Vụ kiện x.AI liên quan đến Hình ảnh Nhạy cảm từ Grok]]

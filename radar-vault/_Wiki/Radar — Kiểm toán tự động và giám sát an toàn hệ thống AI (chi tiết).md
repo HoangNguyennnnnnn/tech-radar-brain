@@ -18,7 +18,7 @@ updated: 2026-12-21
 
 Khi các hệ thống AI tự cải thiện (RSI) và các agent AI đảm nhận công việc nghiên cứu phức tạp, khối lượng dữ liệu phát sinh vượt quá khả năng kiểm tra của con người:
 - **Tự kiểm toán nhật ký (FALSELEAD):** Nếu nhật ký thử nghiệm quá khứ chứa kết luận sai, hệ thống RSI sẽ đi sai hướng. Benchmark FALSELEAD cho thấy các mô hình hiện tại như Claude Opus 5.5 chỉ tìm được trung bình 38.9% sự cố trong một lần chạy đơn lẻ, nhưng khi kết hợp 18 lượt chạy từ nhiều hệ thống, tỷ lệ phát hiện lỗi tăng lên 84.6%.
-- **Khung giám sát an toàn độc lập:** [[Radar — Kiểm toán tự động và giám sát an toàn hệ thống AI|Automated Auditing]] đề xuất đặt các [[AI Agent]] kiểm toán độc lập chạy bên trong hạ tầng của các công ty AI để tự động truy vết (audit trail), kiểm tra nhật ký gọi công cụ và phát hiện các hành vi thao túng nguy hiểm.
+- **Khung giám sát an toàn độc lập:** [[Radar — Kiểm toán tự động và giám sát an toàn hệ thống AI|Automated Auditing]] đề xuất đặt các [[AI Agent]] [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|kiểm toán]] độc lập chạy bên trong hạ tầng của các công ty AI để tự động truy vết (audit trail), kiểm tra nhật ký gọi công cụ và phát hiện các hành vi thao túng nguy hiểm.
 - **[[Radar — An ninh mạng, Quản trị rủi ro & Bảo mật thông tin|Quản trị rủi ro]] quyết định (Phân tích y tế):** Nghiên cứu chỉ ra rằng độ mơ hồ (ambiguity) trong dữ liệu là nguyên nhân chính gây ra rủi ro kiểm toán. Khung đánh giá mới giúp phát hiện vùng mơ hồ để chủ động chuyển hồ sơ cho chuyên gia con người thẩm định.
 
 ## Nguồn (3)

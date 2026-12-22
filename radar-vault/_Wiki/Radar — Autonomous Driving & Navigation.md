@@ -14,7 +14,7 @@ aliases:
 - COHERE
 - PhotoDAgger
 - JEPA-SIM
-updated: '2026-12-21'
+updated: '2026-12-22'
 status: draft
 source_count: 9
 ---
@@ -46,6 +46,7 @@ source_count: 9
 - [[2026-12-19_radar_JEPA-SIM_Render-Free_Closed-Lo|JEPA-SIM: Render-Free Closed-Loop Driving Simulation]] · [link](https://arxiv.org/abs/2612.27831) · 📅 Fri, 18 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Điều hướng và Tác nhân tự hành (Navigation & Agents)]]
 - [[Radar — Điều hướng và điều khiển robot tự hành]]
 - [[Radar — Mô hình AI Tự lái và Lập bản đồ Xe tự hành]]
 - [[Radar — Hệ thống điều hướng địa hình tự chủ ZETA-NAV sử dụng VLM và LiDAR]]

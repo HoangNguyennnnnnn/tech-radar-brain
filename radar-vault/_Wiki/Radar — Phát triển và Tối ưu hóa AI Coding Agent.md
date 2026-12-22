@@ -25,7 +25,7 @@ updated: '2026-12-20'
 
 - Google ra mắt SpannerCG giúp giảm 50% lượng token và 65% số lần gọi công cụ cho các coding agent.
 - Các nền tảng như Kilo Code, Claude Code, và các công cụ như CC Desk Tunnel đang định hình lại cách quản lý phiên làm việc và đa nhiệm cho lập trình viên.
-- Xu hướng sử dụng [[AI Agent]] trong kỹ thuật phần mềm tăng mạnh (từ 5% lên 12,5% tin tuyển dụng tại Mỹ/Anh).
+- Xu hướng sử dụng [[AI Agent]] trong kỹ thuật phần mềm tăng mạnh (từ 5% lên 12,5% tin [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|tuyển dụng]] tại Mỹ/Anh).
 - Các nghiên cứu mới tập trung vào quản lý bộ nhớ vòng đời agent (lifecycle-level [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ|memory]]) và phân bổ ngân sách token theo giai đoạn (0xClaw).
 
 ## Chi tiết

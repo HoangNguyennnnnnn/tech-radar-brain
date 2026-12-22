@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Perplexity", "$35 Billion Valuation", "Nvidia Backing", "Aravind Srinivas", "Enterprise Revenue"]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Perplexity
+- $35 Billion Valuation
+- Nvidia Backing
+- Aravind Srinivas
+- Enterprise Revenue
+updated: '2026-12-22'
 status: draft
 source_count: 1
 ---
@@ -24,3 +33,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-15_radar_Perplexity_closes_Nvidia-backe|Perplexity closes Nvidia-backed funding round at $35 billion valuation]] · [link](https://www.aiaffairs.com/markets/perplexity-nvidia-funding-35-billion-valuation/) · 📅 Mon, 14 Dec 2026 23:10:55 +0000
+
+## Liên quan
+- [[Radar — Dịch vụ Perplexity Search API với chỉ mục trực tiếp 100 tỷ tài liệu]]

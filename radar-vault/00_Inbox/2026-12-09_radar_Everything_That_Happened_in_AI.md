@@ -14,15 +14,79 @@ type: rss-capture
 
 > Nguồn: https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-9-2026/ · 📅 2026-12-09T06:00:00.000Z
 
-Skip to content 
+AI Courses 
+Podcast 
+Top Tools 
+
+Partner 
+Events 
+
+Related Topics 
+Digest Explainer Articles Guides News Robotics Insider 
+
+Articles 
+View All 
+
+Loading stories 
+
+Resource Hubs 
+What Makes GTM AI Scale 
+
+Featured Resources 
+Link to What Makes GTM AI Scale 
+
+What Makes GTM AI Scale 
+
+Scalable go-to-market AI takes more than connected tools. See how context, agents, and a shared workspace turn scattered workflows into a system that can act on live revenue data. 
+
+linkedin 
+
+instagram 
+
+x 
+
+facebook 
+
+youtube 
+
+rss 
+
+Newsletter 
+
+AI Courses AI Courses 
+Podcast Podcast 
+Top Tools Top Tools 
+Blog Related Topics 
+Digest Explainer Articles Guides News Robotics Insider 
+
+Top Articles 
+
+Loading stories 
+
+Partner Partner 
+Events Events 
+Resources Resource Hubs 
+What Makes GTM AI Scale 
+
+Featured Resources 
+Link to What Makes GTM AI Scale 
+
+What Makes GTM AI Scale 
+
+Scalable go-to-market AI takes more than connected tools. See how context, agents, and a shared workspace turn scattered workflows into a system that can act on live revenue data. 
+
+SHARE 
+
+Add The Neuron to favorites 
 
 Everything That Happened in AI Today (Wednesday, December 9, 2026) 
 Claude helped discover a potential dwarf planet beyond Neptune; Anthropic examined coding agents' impact on scientific productivity; Canva introduced Cora; and Meta released Muse Ember 1.1. 
+Written By 
 
-By Ysabel Garcia 
-Dec 9, 2026 7 min read 
+Ysabel Garcia 
+Dec 9, 2026 
 
-Add The Neuron to favorites 
+· 7 minute read 
 
 Somewhere in a decade-old telescope photograph, an undiscovered world was waiting for someone to notice it. 
 Welcome to Around the Horn! We've got quite the range of AI applications today, from searching the outer solar system to reconciling your business expenses. 
@@ -41,6 +105,9 @@ Claude Fable 5.2 wrote its own software to align and combine telescope images al
 
 In under five hours, Claude identified a candidate estimated to measure 700–900 kilometers across, roughly one-third of Pluto's diameter. Subsequent searches found the object in multiple sets of archival observations, while an image from the Subaru telescope helped verify its predicted position. 
 Imagine being photographed more than a decade ago and only now having someone notice you're there. 
+
+Advertisement 
+
 An MIT research team independently identified the same object, designated TESS TNO-2, during a separate, broader search. Combining the teams' observations allowed researchers to calculate its orbit with approximately four times the precision of MIT's original estimate. 
 The object remains a dwarf planet candidate, not a formally recognized dwarf planet. And no, Claude didn't find Planet Nine. 
 But the discovery illustrates how AI could help scientists uncover new findings in enormous collections of observations that already exist. How many other discoveries are sitting unnoticed in public archives? 
@@ -77,9 +144,11 @@ Thursday, December 3, 2026 : Claude outperformed published research implementati
 Wednesday, December 2, 2026 : Nvidia and SpaceX unveiled orbital AI hardware, Google introduced CellGemma, and Ai2 released DR Tulu 2. 
 Tuesday, December 1, 2026 : Anthropic delayed its next major training run, OpenAI countersued Apple, and Amazon introduced AI office applications. 
 Friday, November 27, 2026 : US chip restrictions threatened Chinese AI development, OpenAI corrected a billing error, and Canada expanded its AI computing fund. 
+
+Advertisement 
+
 That's a Wrap 
 That's 17 more AI stories. Congratulations on making it through the entire solar system and back without having to reconcile a single QuickBooks transaction. 
-
 For the daily version (bite-sized, five-minute reads), make sure you're subscribed to The Neuron . We send six issues a week, and yes, we read all of this so you don't have to. 
 See you tomorrow. 
 P.S. Know someone who'd find this useful? Forward this to them and tell them to subscribe here . 
@@ -88,9 +157,35 @@ Advertisement
 
 Advertisement 
 
-Add The Neuron to favorites 
+Ysabel Garcia 
+
+Ysabel Garcia specializes in crafting compelling, engaging, and informative material that resonates with readers.Her diverse background includes everything from industry analyses for loan credit packages to scripts for visual novels and video games, demonstrating a keen ability to adapt style and tone to suit each project's unique requirements. 
 
 Loading more content… 
+
+Don't fall behind on AI. Get the AI trends & tools you need to know. Join 700,000+ professionals from top companies like Microsoft, Apple, Salesforce and more. 
+linkedin 
+
+instagram 
+
+x 
+
+facebook 
+
+youtube 
+
+rss 
+
+Company 
+Contact us Advertise with us Newsletter AI Courses Write Anything (with AI) 
+
+Categories 
+Blog Resources 
+
+Property of TechnologyAdvice. © 2026 TechnologyAdvice. All Rights Reserved 
+Advertiser Disclosure: Some of the products that appear on this site are from companies from which TechnologyAdvice receives compensation. This compensation may impact how and where products appear on this site including, for example, the order in which they appear. TechnologyAdvice does not include all companies or all types of products available in the marketplace. 
+
+Terms of Service Privacy Policy California - Do Not Sell My Information 
 
 Stay in the loop 
 Get notified when we publish new articles.

@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Claude Code
 - Codex
@@ -10,12 +9,13 @@ aliases:
 - Orca
 - Corsair
 source_count: 10
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-10-22'
 ---
 

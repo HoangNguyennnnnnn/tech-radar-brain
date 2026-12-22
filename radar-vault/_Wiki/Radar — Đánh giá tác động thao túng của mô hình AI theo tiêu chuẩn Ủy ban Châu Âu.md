@@ -15,7 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-12-18'
+updated: '2026-12-22'
 ---
 
 # Đánh giá tác động thao túng của mô hình AI theo tiêu chuẩn Ủy ban Châu Âu
@@ -38,4 +38,5 @@ updated: '2026-12-18'
 - [[2026-12-12_radar_European_Commission_publishes_|European Commission publishes report on AI manipulation evaluations]] · [link](https://digestai.news/story/european-commission-publishes-report-on-ai-manipulation-evaluations?utm_source=rss) · 📅 Thu, 10 Dec 2026 00:00:00 GMT
 
 ## Liên quan
+- [[Radar — Rủi ro an toàn và độ nhạy của AI Agent trong tư vấn đầu tư tài chính]]
 - [[Radar — Danh mục Kiểm toán và Đánh giá AI Tự do Độc lập]]

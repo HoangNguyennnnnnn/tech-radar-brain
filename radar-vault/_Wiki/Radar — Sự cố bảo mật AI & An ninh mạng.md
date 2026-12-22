@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Suno
 - React2Shell
@@ -10,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-07-22'
+updated: '2026-12-22'
 ---
 
 # Sự cố bảo mật AI & An ninh mạng
@@ -35,6 +35,7 @@ updated: '2026-07-22'
 - [[2026-07-21_radar_Weaponizing_And_Defending_The_|Weaponizing And Defending The React Flight Protocol: Deserialization Sinks In RSCs]] · [link](https://smashingmagazine.com/2026/07/weaponizing-defending-react-flight-protocol/) · 📅 Tue, 21 Jul 2026 10:00:00 GMT
 
 ## Liên quan
+- [[Radar — Rủi ro, An toàn và Tranh cãi AI]]
 - [[Radar — AI Agent tự trị tấn công hạ tầng của Hugging Face]]
 - [[Radar — An ninh mạng, Lỗ hổng Phần mềm & Quyền riêng tư Dữ liệu]]
 - [[Radar — Rủi rủi vận hành, bảo mật dữ liệu và gánh nặng chi phí của các mô hình AI lớn]]

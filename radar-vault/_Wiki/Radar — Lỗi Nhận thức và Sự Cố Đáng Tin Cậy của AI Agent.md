@@ -13,7 +13,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-12-19'
+updated: '2026-12-22'
 ---
 
 # Lỗi Nhận thức và Sự Cố Đáng Tin Cậy của AI Agent
@@ -29,7 +29,7 @@ updated: '2026-12-19'
 ## Điểm chính
 
 - Nghiên cứu chỉ ra các [[Radar — Kiến trúc Bộ nhớ và Quản lý Ngữ cảnh cho AI Agent|LLM agent]] cỡ nhỏ mắc phải khoảng cách Tri thức - Hành động (Knowledge-Action Gap) khi làm việc với [[Radar — Kiến trúc bộ nhớ AI Agent dựa trên truy vấn nhật ký sự kiện|SQL]] và bảng dữ liệu.
-- Một nghiên cứu tình huống cho thấy [[Radar — Kiểm chứng, đánh giá và an toàn AI|Verifier]] lỗi làm biến đổi tỷ lệ dữ liệu đi bộ trong khảo sát giao thông từ 70% xuống dưới 10% trên 10.090 hồ sơ.
+- Một nghiên cứu tình huống cho thấy [[Radar — Kiểm chứng, đánh giá và an toàn AI|Verifier]] lỗi làm biến đổi tỷ lệ dữ liệu đi bộ trong khảo sát [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]] từ 70% xuống dưới 10% trên 10.090 hồ sơ.
 - Đánh giá trên Gemini 3.6 Flash trong pháp y kỹ thuật số ghi nhận 21 sự cố trôi dạt nhận thức và 26 tuyên bố không có căn cứ dù recall bằng chứng đạt 100%.
 
 ## Chi tiết
@@ -42,6 +42,7 @@ updated: '2026-12-19'
 - [[2026-12-04_radar_Beyond_Artifact_Fidelity_Measu|Beyond Artifact Fidelity: Measuring Epistemic Drift in LLM-Assisted Digital Forensics]] · [link](https://arxiv.org/abs/2612.04853) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Rủi ro từ giải thích của AI Agent đối với cổng kiểm duyệt (Action Gate)]]
 - [[Radar — Kiểm chứng và độ tin cậy của AI]]
 - [[Radar — Kiểm toán và Đánh giá Lập kế hoạch Chu kỳ Dài cho AI Agent]]
 - [[Radar — An toàn AI, Khả năng Giám sát & Độ Tin cậy Lý giải]]

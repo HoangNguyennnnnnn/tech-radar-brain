@@ -11,7 +11,7 @@ aliases:
 - Claude
 - thiết kế protein
 - Đài Rubin
-updated: '2026-12-10'
+updated: '2026-12-22'
 status: draft
 source_count: 7
 ---
@@ -41,4 +41,5 @@ source_count: 7
 - [[2026-11-25_radar_GPT-6_models_demonstrate_intri|GPT-6 models demonstrate intrinsic protein-design capabilities]] · [link](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/) · 📅 Tue, 24 Nov 2026 21:02:22 +0000
 
 ## Liên quan
+- [[Radar — AI trong Nghiên cứu Khoa học và Kỹ thuật]]
 - [[Radar — Đánh giá Tác động của AI đối với Năng suất Nghiên cứu Khoa học]]

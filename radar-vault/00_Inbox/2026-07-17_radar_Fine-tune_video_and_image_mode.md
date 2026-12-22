@@ -218,15 +218,15 @@ Datasets mentioned in this article 3
 
 More from this author 
 
+From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano 
+
+7 
+December 21, 2026 
+
 Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters 
 
-23 
+31 
 December 18, 2026 
-
-Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents 
-
-16 
-December 17, 2026 
 
 Community 
 

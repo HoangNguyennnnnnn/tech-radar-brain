@@ -11,7 +11,7 @@ aliases:
 - Latin
 - Diachronic Semantics
 - Buddhist Sutras
-updated: '2026-12-20'
+updated: '2026-12-22'
 status: draft
 source_count: 2
 ---
@@ -36,4 +36,5 @@ source_count: 2
 - [[2026-12-09_radar_Sense-Based_Annotation_of_Geog|Sense-Based Annotation of Geographical Nouns in Ancient Greek and Latin: A Diachronic Study with LLMs]] · [link](https://arxiv.org/abs/2612.13026) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khả năng kích hoạt kiến thức văn hóa qua ẩn dụ văn học Ba Tư]]
 - [[Radar — Đánh giá LLM trên ngôn ngữ ít tài nguyên và ứng dụng chuyên biệt]]

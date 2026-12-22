@@ -16,7 +16,7 @@ aliases:
 - Context Parallelism
 - Hebbian Update
 - Graph-Looped Transformer
-updated: '2026-12-20'
+updated: '2026-12-22'
 status: draft
 source_count: 10
 ---
@@ -51,6 +51,7 @@ source_count: 10
 - [[2026-12-05_radar_Architectural_Limits_on_Workin|Architectural Limits on Working Memory Make LLMs More Human-Like]] · [link](https://arxiv.org/abs/2612.04579) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tối ưu hóa thời gian suy luận của LLM thông qua bài thi nhóm (Multi-Question]]
 - [[Radar — Tối ưu suy luận, tự điều chỉnh và quản lý độ bất định của LLM]]
 - [[Radar — Đổi mới trong Tối ưu hóa Chuỗi Suy luận và Mô hình Diffusion LLM (chi tiết)]]
 - [[Radar — Tối ưu hóa và Mô hình AI chuyên biệt]]

@@ -23,7 +23,7 @@ updated: '2026-07-20'
 - **Các nghiên cứu học thuật mới**:
   - *Critic Experience Bank (CEB)* (arXiv:2607.12397v1): Khung đánh giá tự tiến hóa giúp ước lượng độ tin cậy của tác nhân ở từng bước thực hiện bằng cách tích lũy kinh nghiệm từ các quyết định trong quá khứ và phản hồi từ môi trường.
   - *Double Ratchet* (arXiv:2607.12790v1): Cơ chế đồng tiến hóa giữa bộ chỉ số đánh giá (evaluation metrics) và kỹ năng của tác nhân, giúp hệ thống tự cải thiện mà không cần bộ dữ liệu nhãn chuẩn có sẵn.
-  - *Đánh giá lại [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|Harness]] Evolution* (arXiv:2607.12227v1): Nghiên cứu chỉ ra rằng các phương pháp tự động tiến hóa khung kiểm thử cho tác nhân không nhất quán vượt trội hơn các phương pháp mở rộng quy mô thử nghiệm đơn giản (test-time scaling) và có khả năng tổng quát hóa hạn chế trên các tác vụ mới.
+  - *Đánh giá lại [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|Harness]] Evolution* (arXiv:2607.12227v1): Nghiên cứu chỉ ra rằng các phương pháp tự động tiến hóa khung kiểm thử cho tác nhân không nhất quán vượt trội hơn các phương pháp mở rộng quy mô thử nghiệm đơn giản ([[Radar — Khung TTS-Route điều hướng tính toán Test-Time Scaling thích ứng theo truy vấn|test-time scaling]]) và có khả năng tổng quát hóa hạn chế trên các tác vụ mới.
 
 ---
 

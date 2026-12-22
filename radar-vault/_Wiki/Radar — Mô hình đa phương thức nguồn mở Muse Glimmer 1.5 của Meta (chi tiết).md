@@ -16,7 +16,7 @@ updated: 2026-12-20
 
 ## Tổng hợp đầy đủ
 
-Meta chính thức phát hành [[Radar — Mô hình đa phương thức nguồn mở Muse Glimmer 1.5 của Meta|Muse Glimmer 1.5]], mô hình đa phương thức mật độ cao 30 tỷ tham số (30B) hỗ trợ chạy hoàn toàn cục bộ trên thiết bị cá nhân. Phiên bản này giữ nguyên kiến trúc của Glimmer 1.0 nhưng tập trung cải thiện vượt bậc về khả năng xử lý tác vụ agent, lập trình và đọc hiểu tài liệu/màn hình.
+Meta chính thức phát hành [[Radar — Mô hình đa phương thức nguồn mở Muse Glimmer 1.5 của Meta|Muse Glimmer 1.5]], [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI|mô hình đa phương thức]] mật độ cao 30 tỷ tham số (30B) hỗ trợ chạy hoàn toàn cục bộ trên thiết bị cá nhân. Phiên bản này giữ nguyên kiến trúc của Glimmer 1.0 nhưng tập trung cải thiện vượt bậc về khả năng xử lý tác vụ agent, lập trình và đọc hiểu tài liệu/màn hình.
 
 Về mặt phần cứng, phiên bản lượng hóa 4-bit của mô hình yêu cầu tối thiểu card đồ họa Nvidia RTX 4090, AMD RX 7900 XTX hoặc máy Mac dùng chip Apple M4/M5 trang bị 32GB RAM. Mô hình hỗ trợ tích hợp trực tiếp với các framework phổ biến như `llama.cpp`, `vLLM` và công cụ `muse-inference` của Meta. 
 

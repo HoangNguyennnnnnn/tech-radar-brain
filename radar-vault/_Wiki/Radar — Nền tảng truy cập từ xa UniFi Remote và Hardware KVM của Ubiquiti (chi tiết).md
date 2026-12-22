@@ -16,7 +16,7 @@ updated: 2026-12-17
 
 ## Tổng hợp đầy đủ
 
-[[Radar — Nền tảng truy cập từ xa UniFi Remote và Hardware KVM của Ubiquiti|Ubiquiti]] mở rộng hệ sinh thái UniFi với bộ giải pháp UniFi Remote, cho phép doanh nghiệp quản trị hạ tầng phần cứng và thiết bị đầu cuối trên một giao diện thống nhất Site Manager mà không tốn phí bản quyền hàng tháng.
+[[Radar — Nền tảng truy cập từ xa UniFi Remote và Hardware KVM của Ubiquiti|Ubiquiti]] mở rộng hệ sinh thái UniFi với bộ giải pháp [[Radar — Nền tảng truy cập từ xa UniFi Remote và Hardware KVM của Ubiquiti|UniFi Remote]], cho phép doanh nghiệp quản trị hạ tầng phần cứng và thiết bị đầu cuối trên một giao diện thống nhất Site Manager mà không tốn phí bản quyền hàng tháng.
 
 Giải pháp gồm ba hợp phần chính:
 1. **UniFi Endpoint**: Cho phép người dùng chia sẻ màn hình an toàn với IT admin để xử lý sự cố tức thì.

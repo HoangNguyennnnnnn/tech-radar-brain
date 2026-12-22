@@ -20,7 +20,7 @@ Everything That Happened in AI Today (Monday, December 14, 2026)
 OpenAI publishes new mathematical research manuscripts; GPT-6.3 Astra introduces persistent reasoning; researchers use video games to disrupt AI cyberattacks; and Nvidia explores how AI agents can rebuild bloated codebases. 
 
 By Marianne Sison 
-Dec 14, 2026 8 min read 
+Updated Dec 16, 2026 8 min read 
 
 Add The Neuron to favorites 
 

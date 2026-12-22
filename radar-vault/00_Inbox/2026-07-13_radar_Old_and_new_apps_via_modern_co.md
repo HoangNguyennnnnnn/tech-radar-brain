@@ -59,6 +59,12 @@ Recent Comments
 
 | | Anonymous on More posts, repositories,… |
 |---|---|
+| | jenfns on More posts, repositories,… |
+| | twinheterodox on More posts, repositories,… |
+| | Anonymous on Lean kernel challenge –… |
+| | Xiangyu Guo on A motivated explanation of the… |
+| | Anonymous on More posts, repositories,… |
+| | Anonymous on More posts, repositories,… |
 | | Anonymous on More posts, repositories,… |
 | | Anonymous on A motivated explanation of the… |
 | | old-bielefelder on Lean kernel challenge –… |
@@ -66,13 +72,7 @@ Recent Comments
 | | Anonymous on More posts, repositories,… |
 | | twinheterodox on A motivated explanation of the… |
 | | Xiangyu Guo on A motivated explanation of the… |
-| | Anonymous on More posts, repositories,… |
-| | Anonymous on More posts, letters, talks, pe… |
-| | jmdpark on New exponent pairs, zero densi… |
-| | Anonymous on More posts, repositories,… |
-| | Terence Tao on A motivated explanation of the… |
-| | Anonymous on More posts, letters, talks, pe… |
-| | Xiangyu Guo on A motivated explanation of the… | 
+| | Anonymous on More posts, repositories,… | 
 
 Top Posts 
 A motivated explanation of the negative solution to the invariant subspace problem 

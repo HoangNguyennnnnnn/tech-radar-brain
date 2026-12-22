@@ -28,7 +28,7 @@ updated: '2026-12-19'
 
 - T3MP3ST cung cấp nền tảng tấn công tự động (red teaming) cho các tác nhân AI.
 - NebulaGuard là hệ thống guardrail hợp nhất cho các tác nhân GUI di động, kiểm soát cả nội dung và [[Radar — Quản trị và an toàn AI|rủi ro]] hành động.
-- Phương pháp phát hiện OOD (Out-of-distribution) mới cho phép phát hiện tấn công mà không cần huấn luyện lại classifier.
+- Phương pháp phát hiện OOD ([[Radar — Phương pháp DiffPrompt thích ứng liên tục tại thời điểm kiểm tra (Continual TTA)|Out-of-distribution]]) mới cho phép phát hiện tấn công mà không cần huấn luyện lại classifier.
 
 ## Chi tiết
 

@@ -19,9 +19,9 @@ updated: 2026-12-18
 Dưới đây là bản ghi chú tổng hợp đã được tích hợp đầy đủ thông tin cũ và mới:
 
 * **Chiến lược Phổ cập AI & Các Chương trình Quốc gia:**
-  * Bộ Khoa học và CNTT-TT [[Radar — Phong trào Phổ cập và Thi đấu AI Toàn dân tại Hàn Quốc|Hàn Quốc]] triển khai chiến lược nâng cao năng lực số và phổ cập ứng dụng AI toàn dân qua nhiều chương trình quy mô lớn.
+  * Bộ Khoa học và [[Radar — Sự cố Công nghệ, Tranh chấp Pháp lý và Quản trị CNTT Doanh nghiệp|CNTT]]-TT [[Radar — Phong trào Phổ cập và Thi đấu AI Toàn dân tại Hàn Quốc|Hàn Quốc]] triển khai chiến lược nâng cao năng lực số và phổ cập ứng dụng AI toàn dân qua nhiều chương trình quy mô lớn.
   * **Cuộc thi AI Quốc gia Toàn dân:** Khởi động từ tháng 3 với 60 cuộc thi nhỏ, thu hút hơn 5 triệu lượt người tham gia (gấp 2,5 lần so với chỉ tiêu phủ sóng ban đầu).
-  * **Chương trình AI cộng đồng "AI for All":** Cho ra mắt dịch vụ AI miễn phí phục vụ 51 triệu người dân.
+  * **Chương trình AI cộng đồng "[[Radar — Phong trào Phổ cập và Thi đấu AI Toàn dân tại Hàn Quốc|AI for All]]":** Cho ra mắt dịch vụ AI miễn phí phục vụ 51 triệu người dân.
 
 * **Ngân sách & Hạ tầng Đầu tư:**
   * Dự án "AI for All" nhận khoản đầu tư 250 tỷ Won (tương đương 189 triệu USD) từ ngân sách nhà nước năm 2027.

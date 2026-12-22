@@ -9,7 +9,7 @@ aliases:
 - Business Hub
 - công cụ lập trình
 - MCP
-updated: '2026-12-18'
+updated: '2026-12-22'
 status: draft
 source_count: 15
 ---
@@ -47,6 +47,7 @@ source_count: 15
 - [[2026-12-13_radar_Ar9avobsidian-wiki|Ar9av/obsidian-wiki]] · [link](https://github.com/Ar9av/obsidian-wiki)
 
 ## Liên quan
+- [[Radar — Công cụ, Hệ sinh thái và Ứng dụng]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình]]
 - [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]
 - [[Radar — Tích hợp Trợ lý AI vào Quy trình Doanh nghiệp và Tài chính]]

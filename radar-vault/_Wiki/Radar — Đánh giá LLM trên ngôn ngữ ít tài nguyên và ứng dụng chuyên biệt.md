@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - BaLeQA
 - Bilge
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-20'
+updated: '2026-12-22'
 ---
 
 # Đánh giá LLM trên ngôn ngữ ít tài nguyên và ứng dụng chuyên biệt
@@ -43,6 +43,7 @@ updated: '2026-12-20'
 - [[2026-12-18_radar_BaLeQA_A_Benchmark_for_Bangla_|BaLeQA: A Benchmark for Bangla Legal Question Answering]] · [link](https://arxiv.org/abs/2612.25477) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khả năng kích hoạt kiến thức văn hóa qua ẩn dụ văn học Ba Tư]]
 - [[Radar — Bản địa hoá Tri thức Văn hoá Cho Mô hình Ngôn ngữ Nhỏ]]
 - [[Radar — Số hóa và Phân tích Xử lý Ngôn ngữ Tự nhiên Lịch sử]]
 - [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ]]

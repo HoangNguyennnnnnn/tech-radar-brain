@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["Research Comprehension", "Decision Model", "Human Understanding", "Active Time", "Proof Graphs"]
-updated: 2026-12-12
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- Research Comprehension
+- Decision Model
+- Human Understanding
+- Active Time
+- Proof Graphs
+updated: '2026-12-22'
 status: draft
 source_count: 1
 ---
@@ -24,3 +33,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-10_radar_Human_Understanding_at_Machine|Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations]] · [link](https://arxiv.org/abs/2612.13798) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tác động của quy mô và dòng mô hình lên đặc tính tự nhận thức (Self-Knowledge)]]

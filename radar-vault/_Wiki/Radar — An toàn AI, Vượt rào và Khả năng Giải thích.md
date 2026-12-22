@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Prefill Jailbreak
 - PRISM
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
+type: note
 updated: '2026-12-09'
 ---
 
@@ -23,7 +23,7 @@ updated: '2026-12-09'
 
 ## Điểm chính
 
-- Nghiên cứu cơ chế "Prefill Jailbreak" chỉ ra hành vi từ chối (refusal) của LLM là một tính toán nông ở giai đoạn phản hồi sớm và dễ bị vô hiệu hóa bởi cơ chế autoregressive thông thường.
+- Nghiên cứu cơ chế "Prefill Jailbreak" chỉ ra hành vi từ chối (refusal) của LLM là một tính toán nông ở giai đoạn phản hồi sớm và dễ bị vô hiệu hóa bởi cơ chế [[Radar — Mô hình TriAD tích hợp Tự hồi quy và Khuếch tán trên một bộ khung AI|autoregressive]] thông thường.
 - Bộ dò [[Radar — Bảo mật, Rủi ro và Quản trị Tác nhân AI (AI Agents)|PRISM]] giúp phát hiện nguy hiểm vật lý (physical danger) từ trạng thái ẩn của LLM với độ chính xác cao, vượt qua các bộ lọc văn bản thông thường.
 - MedFailBench cung cấp một benchmark do bác sĩ xây dựng để kiểm tra ranh giới an toàn của AI y tế thông qua phân loại lỗi và mức độ nghiêm trọng.
 - Phương pháp [[Radar — Phát triển Phần mềm, Toán học và Công nghệ Truyền thống|Random Logit Scaling]] ([[Radar — Phát triển Phần mềm, Phần cứng truyền thống và An ninh mạng|RLS]]) giúp bảo vệ mạng thần kinh sâu trước các cuộc tấn công mẫu đối nghịch hộp đen bằng cách làm giả điểm số đầu ra.

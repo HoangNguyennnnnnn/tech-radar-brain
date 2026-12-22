@@ -16,7 +16,7 @@ updated: 2026-12-20
 
 ## Tổng hợp đầy đủ
 
-AI đang chứng minh khả năng vượt trội trong các tác vụ khoa học chuyên sâu. Trong y tế, các mô hình như [[Radar — Nghiên cứu AI trong Y tế và Khoa học|FetalRep]] giúp giảm tải cho bác sĩ [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|chẩn đoán hình ảnh]], trong khi các nghiên cứu về MRI não bộ cho thấy AI có thể khai thác các thông tin di truyền ẩn giấu mà phương pháp truyền thống bỏ lỡ. Tuy nhiên, các nghiên cứu cũng cảnh báo về rủi ro "cohort bias" – nơi mô hình học quá sâu vào đặc điểm của nhóm dữ liệu huấn luyện, làm giảm khả năng ứng dụng trên các nhóm bệnh nhân khác.
+AI đang chứng minh khả năng vượt trội trong các tác vụ khoa học chuyên sâu. Trong y tế, các mô hình như [[Radar — Nghiên cứu AI trong Y tế và Khoa học|FetalRep]] giúp giảm tải cho bác sĩ [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|chẩn đoán hình ảnh]], trong khi các nghiên cứu về [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI não]] bộ cho thấy AI có thể khai thác các thông tin di truyền ẩn giấu mà phương pháp truyền thống bỏ lỡ. Tuy nhiên, các nghiên cứu cũng cảnh báo về rủi ro "cohort bias" – nơi mô hình học quá sâu vào đặc điểm của nhóm dữ liệu huấn luyện, làm giảm khả năng ứng dụng trên các nhóm bệnh nhân khác.
 
 ## Nguồn (5)
 - [[2026-12-19_radar_Assessing_Cross-Cohort_General|Assessing Cross-Cohort Generalization of Medical Foundation Models for MRI-based Alzheimer's Disease Classification]] · [link](https://arxiv.org/abs/2612.28298) · 📅 Fri, 18 Dec 2026 00:00:00 -0500

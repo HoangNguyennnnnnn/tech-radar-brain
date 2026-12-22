@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - GGUF
 - chat template
@@ -16,8 +17,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-04'
+updated: '2026-12-22'
 ---
 
 # Rủi ro chuỗi cung ứng và giám sát AI agent — mô hình tải về, skill, runtime
@@ -59,5 +59,6 @@ updated: '2026-12-04'
 - [[2026-11-29_radar_GGUF_LLM_Models_with_Hidden_Ma|GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims]] · [link](https://malspark.com/blog/malicious-gguf-models-hugging-face/) · 📅 Sat, 28 Nov 2026 11:57:04 +0000
 
 ## Liên quan
+- [[Radar — Quản trị và An toàn AI Agent]]
 - [[Radar — An toàn AI, Khả năng Giám sát & Độ Tin cậy Lý giải]]
 - [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent]]

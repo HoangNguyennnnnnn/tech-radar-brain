@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-21
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-21
 ---
 
 # Chẩn đoán offline cho chính sách học bắt chước trên robot — Chi tiết
@@ -12,7 +16,7 @@ source_count: 1
 
 ## Tổng hợp đầy đủ
 
-Khi chính sách học bắt chước (Imitation Learning) thất bại trên robot thực, rất khó để tìm ra nguyên nhân gốc rễ nếu chỉ quan sát hành vi bên ngoài. Nghiên cứu khai thác hai thành phần mục tiêu huấn luyện của ACT (khớp hành động demo và giữ biến style gần với nhiễu) để tạo ra 10 quy trình kiểm tra tự động chạy trực tiếp trên các tập tin lưu trữ sau quá trình huấn luyện. Phương pháp giúp nhà phát triển nhanh chóng phát hiện lỗi thiếu dữ liệu cảm biến khớp, lỗi hội tụ sớm, và đánh giá mức độ lệch phân phối (out-of-distribution) của dữ liệu thử nghiệm mới mà không tốn chi phí vận hành lại robot.
+Khi chính sách học bắt chước (Imitation Learning) thất bại trên robot thực, rất khó để tìm ra nguyên nhân gốc rễ nếu chỉ quan sát hành vi bên ngoài. Nghiên cứu khai thác hai thành phần mục tiêu huấn luyện của ACT (khớp hành động demo và giữ biến style gần với nhiễu) để tạo ra 10 quy trình kiểm tra tự động chạy trực tiếp trên các tập tin lưu trữ sau quá trình huấn luyện. Phương pháp giúp nhà phát triển nhanh chóng phát hiện lỗi thiếu dữ liệu cảm biến khớp, lỗi hội tụ sớm, và đánh giá mức độ lệch phân phối ([[Radar — Phương pháp DiffPrompt thích ứng liên tục tại thời điểm kiểm tra (Continual TTA)|out-of-distribution]]) của dữ liệu thử nghiệm mới mà không tốn chi phí vận hành lại robot.
 
 ---
 

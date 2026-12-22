@@ -36,7 +36,7 @@ updated: 2026-12-04
 - Mô hình thế giới dựa trên vật lý cho mô não: dựng ảnh, suy ngược và can thiệp vào vi cấu trúc trong ảnh MRI [[2026-12-03_radar_A_Physics-Grounded_World_Model|nguồn]]
 - Tăng tốc ước lượng độ bất định cho mạng nơ-ron số phức trong chụp MR fingerprinting (dùng cho ung thư, xạ trị) bằng cách khai thác tính thưa [[2026-12-03_radar_Accelerating_Complex-valued_Un|nguồn]]
 - Phân loại X-quang ngực bình thường/nghi ngờ trên CheXpert bằng DenseNet-121 có attention, tách phần cải thiện xếp hạng khỏi phần do đổi ngưỡng vận hành [[2026-12-03_radar_Chest_X-ray_Triage_with_Attent|nguồn]]
-- [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|VoxLQ]]: nội suy ảnh MRI não theo dõi dọc ([[Radar — Nghiên cứu AI trong Y tế và Khoa học|Alzheimer]]) theo đúng khoảng cách tái khám thực tế và biến dạng 3D bậc hai, để bù các lần chụp bị thiếu [[2026-12-03_radar_VoxLQ_Longitudinal_Brain_MRI_I|nguồn]]
+- [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|VoxLQ]]: nội suy ảnh [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|MRI não]] theo dõi dọc ([[Radar — Nghiên cứu AI trong Y tế và Khoa học|Alzheimer]]) theo đúng khoảng cách tái khám thực tế và biến dạng 3D bậc hai, để bù các lần chụp bị thiếu [[2026-12-03_radar_VoxLQ_Longitudinal_Brain_MRI_I|nguồn]]
 
 ## Nguồn (15)
 - [[2026-12-03_radar_A_Physics-Grounded_World_Model|A Physics-Grounded World Model of Brain Tissue: Rendering, Inverting and Intervening on Microstructure in MRI]] · [link](https://arxiv.org/abs/2612.02861) · 📅 Thu, 03 Dec 2026 00:00:00 -0500

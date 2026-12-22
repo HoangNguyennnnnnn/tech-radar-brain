@@ -12,7 +12,7 @@ aliases:
 - Loss Function
 - Routing Balance
 - Pre-Norm Dilution
-updated: '2026-12-15'
+updated: '2026-12-22'
 status: draft
 source_count: 1
 ---
@@ -41,4 +41,5 @@ source_count: 1
 - [[2026-12-15_radar_Starved_by_Attention_Mitigatin|Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss]] · [link](https://arxiv.org/abs/2612.17604) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Hệ thống MINT giám sát nội tại mô hình trong huấn luyện phân tán]]
 - [[Radar — Định tuyến LLM bằng kích hoạt chuyên gia nội bộ MoER]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Độc quyền
 - Chủ quyền số
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-09'
+updated: '2026-12-22'
 ---
 
 # Pháp lý, Độc quyền & Chủ quyền số
@@ -33,6 +33,7 @@ updated: '2026-12-09'
 - [[2026-07-17_radar_Telegram_shortlinks_knocked_of|Telegram shortlinks knocked offline over sanctioned VPN connection]] · [link](https://www.theregister.com/security/2026/07/16/telegram-shortlinks-knocked-offline-over-sanctioned-vpn-connection/5271964) · 📅 Thu, 16 Jul 2026 12:07:00 +0200
 
 ## Liên quan
+- [[Radar — Pháp lý và Quản trị]]
 - [[Radar — Quản lý Pháp lý và Giám sát AI Chatbot tại Anh và Châu Âu]]
 - [[Radar — Pháp lý & Bản quyền số]]
 - [[Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude)]]

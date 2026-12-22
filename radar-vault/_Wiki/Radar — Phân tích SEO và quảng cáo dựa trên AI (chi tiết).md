@@ -22,7 +22,7 @@ Sự giao thoa giữa tìm kiếm AI, tiếp thị và quảng cáo đang tạo 
 
 1. **Đo lường SEO Generative**: 
     - Google mở thuộc tính `generativeAi` trong Search Analytics API, giúp các chuyên gia SEO trích xuất dữ liệu lượt nhấp, lượt hiển thị và CTR của các tính năng AI từ mốc dữ liệu lịch sử tháng 5/2026.
-    - Google triển khai tính năng báo cáo mới giúp các nhà quản trị web đo lường chính xác lưu lượng truy cập đến từ các tính năng tìm kiếm AI. Người dùng chỉ cần kết nối thuộc tính [[Radar — Phân tích SEO và quảng cáo dựa trên AI|Search Console]] vào Google Analytics để xem phân tích chi tiết theo trang, quốc gia và thiết bị truy cập từ các nguồn AI Search.
+    - Google triển khai tính năng báo cáo mới giúp các nhà quản trị web đo lường chính xác lưu lượng truy cập đến từ các tính năng tìm kiếm AI. Người dùng chỉ cần kết nối thuộc tính [[Radar — Phân tích SEO và quảng cáo dựa trên AI|Search Console]] vào [[Radar — Phân tích SEO và quảng cáo dựa trên AI|Google Analytics]] để xem phân tích chi tiết theo trang, quốc gia và thiết bị truy cập từ các nguồn AI Search.
 
 2. **Tăng trưởng chi tiêu quảng cáo**: WPP dự báo doanh thu quảng cáo tìm kiếm AI đạt 9,8 tỷ USD trong năm 2026 và 22,9 tỷ USD vào năm 2027, trở thành mảng tăng trưởng nhanh nhất ngành quảng cáo.
 

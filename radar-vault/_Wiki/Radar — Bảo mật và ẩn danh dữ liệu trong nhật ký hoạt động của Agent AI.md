@@ -10,7 +10,7 @@ aliases:
 - LLM Agent Traces
 - Privacy Protection
 - Microsoft Presidio
-updated: '2026-12-17'
+updated: '2026-12-22'
 status: draft
 source_count: 1
 ---
@@ -34,6 +34,7 @@ source_count: 1
 - [[2026-12-17_radar_When_Redaction_Breaks_Debuggin|When Redaction Breaks Debugging: Measuring and Mitigating Diagnostic Information Loss in LLM Agent Traces]] · [link](https://arxiv.org/abs/2612.23685) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khung ẩn danh NER bảo vệ riêng tư và kiểm soát định kiến trong tuyển dụng AI]]
 - [[Radar — Rủi ro rò rỉ thông tin định danh cá nhân trên các mô hình AI đa thức]]
 - [[Radar — Nghiên cứu lý thuyết về quyền riêng tư dữ liệu, xử lý tài liệu và tổng hợp]]
 - [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá]]

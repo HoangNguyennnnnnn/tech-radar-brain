@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-17
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-22'
 status: draft
 source_count: 7
 ---
@@ -26,3 +30,6 @@ Về mặt học máy và mô phỏng, phương pháp Super Visual Mimic rút ng
 - [[2026-12-17_radar_Ping-Pong_Robot_Is_a_Breakthro|Ping-Pong Robot Is a Breakthrough for Humanoids]] · [link](https://spectrum.ieee.org/ping-pong-humanoid-robot) · 📅 Wed, 16 Dec 2026 15:00:02 +0000
 - [[2026-12-17_radar_PRED_Proprioception-Aware_Even|PRED: Proprioception-Aware Event-Stream Decomposition for Independently Moving Objects Segmentation and Forecasting on Humanoids]] · [link](https://arxiv.org/abs/2612.23708) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 - [[2026-12-17_radar_Human_Meta-Human_Humanoid_One_|Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos]] · [link](https://arxiv.org/abs/2612.23185) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Robot hình người (Humanoid) và Loco-manipulation]]

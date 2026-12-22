@@ -43,7 +43,7 @@ Nếu thích nghi detector kiểu [[REUNION (phát hiện vật thể thời ti�
 RSOD (2.100 ảnh tuyết thật, nhãn COCO/YOLO, 4 mức khó): detector huấn luyện trời quang → (a) nguyên trạng, (b) PVRF rồi nhận diện, (c) thích nghi không nguồn (REUNION, hoặc một phương pháp SFDA có code mở nếu REUNION chưa công bố). So mAP theo mức khó.
 
 ## Bỏ nếu
-(c) không hơn (a) ít nhất 2 mAP ở 2 mức khó nhất → bỏ (tuyết dày thật có thể xoá hẳn tín hiệu, giống hạn chế 'vật nhỏ trong tối' của REUNION).
+(c) không hơn (a) ít nhất 2 mAP ở 2 mức khó nhất → bỏ (tuyết dày thật có thể xoá hẳn tín hiệu, giống hạn chế 'vật nhỏ trong tối' của [[REUNION (phát hiện vật thể thời tiết xấu không cần dữ liệu nguồn)|REUNION]]).
 
 ## Giả định
 - Ảnh RSOD gần điều kiện tuyết Hokkaido (chưa chắc)

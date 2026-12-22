@@ -15,7 +15,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-18'
+updated: '2026-12-22'
 ---
 
 # Rủi ro mất kiểm soát và quản trị AI tự chủ
@@ -50,6 +50,7 @@ updated: '2026-12-18'
 - [[2026-12-10_radar_A_bill_to_provide_for_federal_|A bill to provide for federal oversight of frontier AI [pdf]]] · [link](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf) · 📅 Thu, 10 Dec 2026 04:24:35 +0000
 
 ## Liên quan
+- [[Radar — Quản trị và An toàn AI Agent]]
 - [[Radar — Vấn đề, Rủi ro và Quản trị AI]]
 - [[Radar — Đề xuất Thẩm định An toàn AI Tiền Trái nghiệm tại Vương quốc Anh]]
 - [[Radar — Quản trị và an toàn AI]]

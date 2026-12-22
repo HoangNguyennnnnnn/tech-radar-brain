@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-21'
+updated: '2026-12-22'
 ---
 
 # Hạn chế và sai số tồn tại trong đánh giá và thực thi của LLM
@@ -48,6 +48,7 @@ updated: '2026-12-21'
 - [[2026-12-04_radar_LatentCommBench_Benchmarking_a|LatentCommBench: Benchmarking and Diagnosing Latent Communication in Multi-Agent LLM Systems]] · [link](https://arxiv.org/abs/2612.03355) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Độ lệch đánh giá của LLM trước câu hỏi chứa ngôn ngữ ẩn dụ]]
 - [[Radar — Đánh giá khả năng suy luận vật lý của mô hình ngôn ngữ lớn]]
 - [[Radar — Rủi ro An toàn, Học Ngầm và Lỗi Tối ưu hóa Căn chỉnh trong Mô hình Ngôn ngữ Lớn]]
 - [[Radar — Bẫy hoàn thành sớm ở các mô hình ngôn ngữ gọi công cụ]]

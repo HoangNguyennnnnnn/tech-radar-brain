@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Hạ tầng bán dẫn
 - Làm mát
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-12-18'
+updated: '2026-12-22'
 ---
 
 # Hạ tầng bán dẫn, Làm mát & Trung tâm dữ liệu (Semiconductor, Cooling & Data Cent
@@ -35,6 +35,7 @@ updated: '2026-12-18'
 - [[2026-06-30_radar_Omen_AIs_plan_to_optimize_data|Omen AI’s plan to optimize data centers is all wet]] · [link](https://techcrunch.com/2026/06/29/omen-ais-plan-to-optimize-data-centers-is-all-wet/) · 📅 Mon, 29 Jun 2026 13:00:00 +0000
 
 ## Liên quan
+- [[Radar — Hạ tầng, Phần cứng và Đầu tư]]
 - [[Radar — Hạ tầng, Phần cứng và Chuỗi cung ứng AI]]
 - [[Radar — Hạ tầng Trung tâm Dữ liệu, Năng lượng và Môi trường]]
 - [[Radar — Phần cứng AI, Chip bán dẫn & Hạ tầng Trung tâm dữ liệu]]

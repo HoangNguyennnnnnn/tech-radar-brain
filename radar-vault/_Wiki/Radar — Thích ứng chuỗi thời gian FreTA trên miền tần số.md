@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["FreTA", "Test-Time Adaptation", "Time Series Forecasting", "Global Spectral Shaping", "Spectral Cross-Variate Mixer"]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- FreTA
+- Test-Time Adaptation
+- Time Series Forecasting
+- Global Spectral Shaping
+- Spectral Cross-Variate Mixer
+updated: '2026-12-22'
 status: draft
 source_count: 1
 ---
@@ -24,3 +33,7 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-15_radar_Spectral_Test-Time_Adaptation_|Spectral Test-Time Adaptation for Multivariate Time Series Forecasting]] · [link](https://arxiv.org/abs/2612.18035) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Cơ chế tương tác giữa các mục tiêu trong Test-Time Training (TTT)]]
+- [[Radar — Khung R^2-Transfer dự báo chuỗi không gian - thời gian liên thành phố]]

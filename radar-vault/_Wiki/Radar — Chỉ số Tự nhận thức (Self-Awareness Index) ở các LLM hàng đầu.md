@@ -11,7 +11,7 @@ aliases:
 - Self-Prediction
 - Frontier LLMs
 - Capability Monitoring
-updated: '2026-12-15'
+updated: '2026-12-22'
 status: draft
 source_count: 1
 ---
@@ -35,6 +35,7 @@ source_count: 1
 - [[2026-12-15_radar_Self-Awareness_in_Frontier_Lan|Self-Awareness in Frontier Language Models]] · [link](https://arxiv.org/abs/2612.18003) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tác động của quy mô và dòng mô hình lên đặc tính tự nhận thức (Self-Knowledge)]]
 - [[Radar — Khung tương tác đa lượt BluePen thu thập thông tin người dùng hiệu quả]]
 - [[Radar — Trí tuệ Bầy đàn và Đời sống Nhân tạo trong Không gian Mở]]
 - [[Radar — Kiểm toán độc lập cơ chế truy vấn web trên API của các LLM lớn]]

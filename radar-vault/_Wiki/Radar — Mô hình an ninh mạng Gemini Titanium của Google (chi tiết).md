@@ -24,7 +24,7 @@ updated: '2026-12-18'
 *   Riêng đối với trình duyệt Chromium, Gemini Titanium đã hỗ trợ chỉ ra 140 lỗ hổng tiềm ẩn chưa từng được công bố.
 *   Ngoài khả năng phát hiện lỗi, mô hình có khả năng phân tích nguyên nhân gốc rễ (root cause) của lỗ hổng và tự động tạo ra các đoạn mã vá lỗi đề xuất.
 *   Tất cả các phát hiện hiện đang được xử lý theo quy trình tiết lộ có trách nhiệm (responsible disclosure).
-*   Google cung cấp [[Radar — Mô hình an ninh mạng Gemini Titanium của Google|Gemini Titanium]] cho các tổ chức đối tác đủ điều kiện thông qua cấp độ truy cập an toàn mới mang tên Fairwind Beacon.
+*   Google cung cấp [[Radar — Mô hình an ninh mạng Gemini Titanium của Google|Gemini Titanium]] cho các tổ chức đối tác đủ điều kiện thông qua cấp độ truy cập an toàn mới mang tên [[Radar — Mô hình an ninh mạng Gemini Titanium của Google|Fairwind Beacon]].
 
 ## Nguồn (7)
 - [[2026-12-18_radar_Gemini_Titanium_How_Googles_AI|Gemini Titanium: How Google’s AI Finds and Fixes Software Security Flaws]] · [link](https://www.theneuron.ai/news/gemini-titanium-software-security-flaws/) · 📅 2026-12-17T03:06:13.496Z

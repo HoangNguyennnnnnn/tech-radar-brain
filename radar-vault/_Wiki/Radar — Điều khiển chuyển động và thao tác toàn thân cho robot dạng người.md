@@ -12,7 +12,7 @@ aliases:
 - HOI2ROI
 - SONIC
 - Whole-Body Control
-updated: '2026-12-18'
+updated: '2026-12-22'
 status: draft
 source_count: 3
 ---
@@ -37,6 +37,7 @@ source_count: 3
 - [[2026-12-18_radar_EgoTrack_Learning_Humanoid_Loc|EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations]] · [link](https://arxiv.org/abs/2612.25410) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Robot hình người (Humanoid) và Loco-manipulation]]
 - [[Radar — Điều khiển Robot và Mô phỏng chuyển động (chi tiết)]]
 - [[Radar — Điều khiển Robot và Mô phỏng chuyển động]]
 - [[Radar — Điều khiển chuyển động và tự điều chỉnh cho Robot hình người]]

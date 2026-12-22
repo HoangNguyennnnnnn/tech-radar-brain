@@ -25,7 +25,7 @@ updated: 2026-12-15
 - Nhà phát triển Leo Stehlik ra mắt No Slop UI, công cụ miễn phí bổ sung kỹ năng tinh chỉnh UI cho Claude Code và Codex.
 - Lưu trữ các truy vấn UI thường gặp, giúp [[AI Agent]] phản hồi và sửa giao diện mà không cần nhắc lại câu lệnh.
 - Hỗ trợ tự động tối ưu hóa góc nhìn giao diện cho cả màn hình máy tính (1280 × 800) và điện thoại (390 × 820).
-- Cài đặt đơn giản qua lệnh npx từ bộ đăng ký skills.sh hoặc GitHub với Node.js 22.20+.
+- Cài đặt đơn giản qua lệnh npx từ bộ đăng ký [[Radar — Quản trị và An toàn AI Agent|skills.sh]] hoặc GitHub với Node.js 22.20+.
 
 ## Chi tiết
 

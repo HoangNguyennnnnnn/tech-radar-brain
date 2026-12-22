@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - suy luận LLM
 - Puzzling-Bench
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-21'
+updated: '2026-12-22'
 ---
 
 # Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái
@@ -58,6 +58,7 @@ updated: '2026-12-21'
 - [[2026-11-21_radar_A_minimal_probe_of_task_modeli|A minimal probe of task modeling in language models]] · [link](https://arxiv.org/abs/2605.02028) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tối ưu hóa thời gian suy luận của LLM thông qua bài thi nhóm (Multi-Question]]
 - [[Radar — Đánh giá khả năng suy luận vật lý của mô hình ngôn ngữ lớn]]
 - [[Radar — Bộ Tiêu chí Đánh giá Trích dẫn ViOMuRe cho Tiếng Việt]]
 - [[Radar — Nghiên cứu Tối ưu hóa, Căn chỉnh & Đánh giá LLM]]

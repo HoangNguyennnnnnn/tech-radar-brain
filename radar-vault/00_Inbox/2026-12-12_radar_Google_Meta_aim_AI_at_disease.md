@@ -18,7 +18,7 @@ Skip to content
 
 😺 Google, Meta aim AI at disease 
 
-By Corey Noles , Corey Noles and Corey Noles 
+By Corey Noles and Corey Noles 
 Dec 11, 2026 9 min read 
 
 Add The Neuron to favorites 

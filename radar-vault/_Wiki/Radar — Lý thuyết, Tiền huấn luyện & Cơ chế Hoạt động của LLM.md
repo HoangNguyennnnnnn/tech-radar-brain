@@ -26,7 +26,7 @@ updated: '2026-12-12'
 - Hiện tượng "Grokking" được xác định là trạng thái huấn luyện thông thường khi mô hình có độ trùng lặp quan hệ cao và dung lượng (capacity) đủ lớn.
 - Generative Curriculum Learning sử dụng dữ liệu tổng hợp được tạo theo lộ trình độ khó tăng dần (ví dụ toán lớp 1–7), cải thiện 3–6 điểm % trên GSM8K và MATH-500.
 - Chiều dài chuỗi giới hạn (Critical Sequence Length - $S^*$) xác định điểm mà việc tăng chiều dài chuỗi không còn giúp giảm nhiễu độ dốc (gradient noise).
-- Phân tích ở cấp độ token giữa [[Radar — Huấn luyện mô hình Olmo thế hệ mới trên hạ tầng Google Cloud TPU|Olmo]] 3 (Transformer) và Olmo Hybrid cho thấy mô hình lai giảm loss tốt hơn ở các từ nội dung mở (open-class content words), trong khi Transformer tốt hơn ở khớp ngoặc cú pháp.
+- Phân tích ở cấp độ token giữa [[Radar — Huấn luyện mô hình Olmo thế hệ mới trên hạ tầng Google Cloud TPU|Olmo]] 3 (Transformer) và Olmo Hybrid cho thấy mô hình lai giảm loss tốt hơn ở các từ nội dung mở (open-class content words), trong khi [[Radar — Cơ chế tiền huấn luyện dữ liệu AI viết lại (Synthetic Rewriting)|Transformer]] tốt hơn ở khớp ngoặc cú pháp.
 - Reference-Calibrated [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|Unlearning]] áp dụng mô hình tham chiếu proxy LoRA để ngăn chặn hiện tượng [[Radar — Chưng cất tri thức, học liên tục và dữ liệu pretraining|quên]] quá đà (distributional overshoot) khi loại bỏ dữ liệu khỏi LLM.
 
 ## Chi tiết

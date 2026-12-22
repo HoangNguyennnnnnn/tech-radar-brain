@@ -1,11 +1,13 @@
 ---
-type: rss-capture
-created: 2026-12-22
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-12-22
+published: '2026-12-21T09:53:04.924Z'
 source: https://www.theneuron.ai/newsletter/anthropic-limits-claudes-help-building-ai-for-others/
-published: "2026-12-21T09:53:04.924Z"
+status: draft
+tags:
+- type/rss-capture
+- radar
+type: rss-capture
 ---
 
 # 😺 Anthropic limits Claude’s help building AI (for Others)

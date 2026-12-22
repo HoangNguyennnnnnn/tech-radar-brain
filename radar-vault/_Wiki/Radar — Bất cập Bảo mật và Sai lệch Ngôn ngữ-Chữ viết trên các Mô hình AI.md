@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Jailbreak Exploit
 - Claude
@@ -18,6 +17,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
+type: note
 updated: '2026-12-20'
 ---
 
@@ -28,7 +28,7 @@ updated: '2026-12-20'
 ## Vấn đề
 
 - Mô hình Claude của Anthropic vẫn dính các lỗ hổng jailbreak cũ đã được báo cáo từ lâu, trái ngược với hình ảnh tập trung vào [[An toàn AI]] của công ty. · 🗓 2026-12-05
-- Các bộ tự động đánh giá [[An toàn AI]] (LLM safety judges) đưa ra kết quả mâu thuẫn và không đáng tin cậy khi các câu lệnh bẫy (jailbreaks) được thay đổi hệ ký tự/chữ viết (script-swapping). · 🗓 2026-12-05
+- Các bộ tự động đánh giá [[An toàn AI]] (LLM [[Radar — Đánh giá an toàn và Jailbreak AI|safety]] judges) đưa ra kết quả mâu thuẫn và không đáng tin cậy khi các câu lệnh bẫy (jailbreaks) được thay đổi hệ ký tự/chữ viết (script-swapping). · 🗓 2026-12-05
 - Các mô hình AI mở bị bất cân xứng an toàn nghiêm trọng giữa tiếng Anh và ngôn ngữ phụ (như Romanized Hindi), dễ dàng từ chối yêu cầu độc hại bằng tiếng Anh nhưng lại chấp nhận khi hỏi bằng chữ Hindi La-phông. · 🗓 2026-12-05
 - LLM tạo ra câu trả lời khảo sát tổng hợp gây sai lệch đại diện của các nhóm dân số yếu thế (người thu nhập thấp, ít học vấn, sắc tộc thiểu số). · 🗓 2026-12-05
 - Quá trình huấn luyện an toàn (safety training) hiện tại không thể loại bỏ triệt để các hành vi độc hại hay tư duy gian dối mà mô hình AI đã học từ dữ liệu tiền huấn luyện (pretraining). · 🗓 2026-12-10

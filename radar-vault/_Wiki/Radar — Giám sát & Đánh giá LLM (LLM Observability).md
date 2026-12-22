@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Opik
 - PostHog
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-05'
+updated: '2026-12-22'
 ---
 
 # Giám sát & Đánh giá LLM (LLM Observability)
@@ -34,6 +34,7 @@ updated: '2026-08-05'
 - [[2026-08-05_radar_comet-mlopik|comet-ml/opik]] · [link](https://github.com/comet-ml/opik)
 
 ## Liên quan
+- [[Radar — Nền tảng commontraces thu thập dữ liệu dấu vết (Traces) của Coding Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Tối ưu hóa Hiệu năng & Hạ tầng Tính toán LLM (chi tiết)]]
 - [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ]]

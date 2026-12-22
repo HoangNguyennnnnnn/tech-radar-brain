@@ -11,7 +11,7 @@ aliases:
 - Citation-Grounded QA
 - Gold Evidence
 - LLM Verifier
-updated: '2026-12-18'
+updated: '2026-12-22'
 status: draft
 source_count: 1
 ---
@@ -35,4 +35,5 @@ source_count: 1
 - [[2026-12-18_radar_Do_Language_Models_Cite_What_T|Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering]] · [link](https://arxiv.org/abs/2612.27085) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Bộ tiêu chuẩn NewsLabs Leaderboard đánh giá LLM trong tác vụ báo chí]]
 - [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái]]

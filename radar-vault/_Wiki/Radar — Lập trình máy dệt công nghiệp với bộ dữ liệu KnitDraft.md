@@ -1,8 +1,16 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["KnitDraft", "Stoll SINTRAL", "Industrial Knitting", "Expert Revisions"]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- KnitDraft
+- Stoll SINTRAL
+- Industrial Knitting
+- Expert Revisions
+updated: '2026-12-22'
 status: draft
 source_count: 1
 ---
@@ -23,3 +31,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-15_radar_KnitDraft_A_Benchmark_of_Exper|KnitDraft: A Benchmark of Expert Revisions for Learning Industrial Knitting-Machine Programming]] · [link](https://arxiv.org/abs/2612.17594) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Khung KNIT khôi phục chuỗi bằng chứng bị đứt gãy trong hệ thống RAG]]

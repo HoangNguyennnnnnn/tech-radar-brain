@@ -16,7 +16,7 @@ updated: 2026-12-18
 
 ## Tổng hợp đầy đủ
 
-Xuất phát từ khó khăn cá nhân khi làm việc trên máy tính ở tư thế nằm nghiêng (không thể đeo kính) dẫn đến hiện tượng nhòe hình do chứng [[Radar — Phông chữ Astigmo hỗ trợ lập trình viên loạn thị|loạn thị]] chiều dọc (vertical astigmatism), một nhà phát triển đã thiết kế bộ phông chữ mã nguồn mở dành riêng cho lập trình viên mang tên Astigmo.
+Xuất phát từ khó khăn cá nhân khi làm việc trên máy tính ở tư thế nằm nghiêng (không thể đeo kính) dẫn đến hiện tượng nhòe hình do chứng [[Radar — Phông chữ Astigmo hỗ trợ lập trình viên loạn thị|loạn thị]] chiều dọc (vertical astigmatism), một nhà phát triển đã thiết kế bộ phông chữ mã nguồn mở dành riêng cho lập trình viên mang tên [[Radar — Phông chữ Astigmo hỗ trợ lập trình viên loạn thị|Astigmo]].
 
 Astigmo sở hữu 538 ký tự hỗ trợ các kiểu chữ thông dụng. Dựa trên mô hình toán học về sự biến dạng ánh sáng khi đi qua võng mạc bị loạn thị, tác giả đã điều chỉnh nét chữ để khi đường nét bị nhòe theo chiều dọc, mắt người vẫn có thể nhận diện chính xác ký tự. Phông chữ giải quyết triệt để sự nhầm lẫn giữa các nhóm ký tự dễ gây nhầm lẫn phổ biến trong mã nguồn như `il1I` hay `0Oo`, giúp giảm đáng kể độ điều tiết của mắt và chống mỏi mắt cho lập trình viên.
 

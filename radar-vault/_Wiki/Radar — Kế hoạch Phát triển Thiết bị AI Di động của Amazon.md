@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Amazon", "Panos Panay", "Alexa+", "Smart Glasses", "Thiết bị di động AI"]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Amazon
+- Panos Panay
+- Alexa+
+- Smart Glasses
+- Thiết bị di động AI
+updated: '2026-12-22'
 status: draft
 source_count: 1
 ---
@@ -23,3 +32,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-13_radar_Amazon_may_launch_mobile_AI_ga|Amazon may launch mobile AI gadgets in 2027, says device exec]] · [link](https://digestai.news/story/amazon-may-launch-mobile-ai-gadgets-in-2027-says-device-exec?utm_source=rss) · 📅 Thu, 10 Dec 2026 19:48:22 GMT
+
+## Liên quan
+- [[Radar — Ứng dụng AI trong Công nghiệp và Đời sống]]

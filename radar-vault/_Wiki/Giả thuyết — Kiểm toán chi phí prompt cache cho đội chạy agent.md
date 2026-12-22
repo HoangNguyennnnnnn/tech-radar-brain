@@ -85,7 +85,7 @@ Tiết kiệm dưới 10% hoá đơn, hoặc Datadog/nhà cung cấp LLM đã l�
   - Bộ nhớ của AI Agent thường xuyên gặp lỗi gộp nhầm đại từ phụ thuộc ngữ cảnh ([[Radar — Bộ nhớ Agent và quản lý ngữ cảnh Prompt|Context-Dependent Reference]] Merges), ví dụ gộp "mẹ của tôi" từ hai người nói khác nhau thành một nhân vật duy nhất ([[Radar — Bộ nhớ Agent và quản lý ngữ cảnh Prompt|Graphiti]] bị lỗi ở 39/120 kịch bản).
   - Chi phí ghi cache (cache writes) chiếm 54-68% ngân sách input prompt của agent dù tỷ lệ hit-rate báo cáo cao, do thiếu cơ chế quản lý cấu trúc prompt ổn định.
 - **Năng lực** (nghiên-cứu): [[Radar — Chẩn đoán sự cố Prompt Cache và nén KV-Cache bằng KVBytePack]]
-  - Ra mắt công cụ KVBytePack (v0.5.0) phát hiện và khắc phục tự động các sự cố ngầm làm giảm tỷ lệ trúng Prompt-Cache về 0%.
+  - Ra mắt công cụ [[Radar — Chẩn đoán sự cố Prompt Cache và nén KV-Cache bằng KVBytePack|KVBytePack]] (v0.5.0) phát hiện và khắc phục tự động các sự cố ngầm làm giảm tỷ lệ trúng Prompt-Cache về 0%.
   - Phân loại 7 mã sự cố phá vỡ cache do sai lệch byte (sắp xếp lại khóa json, thêm timestamp vào byte đầu, trôi sliding window...).
   - Tự động sửa chữa 5/6 sự cố phổ biến trên GitHub, phục hồi tỷ lệ hit-rate từ 0% lên 75.81% - 86.88%.
   - Tích hợp codec KVZ1 giúp nén tensor KV dạng byte, nâng tỷ lệ nén Zstandard-1 trên Qwen BF16 từ 1.29x lên 1.60x.

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Explore
 - Gemini Team Minis
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-18'
+updated: '2026-12-22'
 ---
 
 # Tự động hóa Agent và Tích hợp Doanh nghiệp
@@ -68,6 +68,7 @@ updated: '2026-12-18'
 - [[2026-12-10_radar_Agents_That_Wake_Up_How_CUGA_L|Agents That Wake Up: How CUGA Listens, Acts and Reports Back]] · [link](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up) · 📅 Wed, 09 Dec 2026 17:04:49 GMT
 
 ## Liên quan
+- [[Radar — Công cụ, Hệ sinh thái và Ứng dụng]]
 - [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị]]
 - [[Radar — Sự mở rộng của các Agent AI cá nhân trên thiết bị di động Meta Muse và Google]]
 - [[Radar — Các thương vụ thâu tóm và công cụ đánh giá AI Agent mới]]

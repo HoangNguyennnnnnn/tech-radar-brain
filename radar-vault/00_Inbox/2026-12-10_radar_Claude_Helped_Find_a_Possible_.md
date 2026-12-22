@@ -29,8 +29,12 @@ The University of Toronto astrophysics PhD student wanted the AI to search publi
 Claude didn't find Planet Nine. But it did find something worth investigating. 
 In a first-person account published by Anthropic on December 8 , Koblischke described how Claude Fable 5.2 helped him identify a possible dwarf planet beyond Neptune. A separate team at MIT had independently found the same object. 
 The discovery happened in November. What's new is Koblischke's account of how he used AI to find it, and how astronomers subsequently worked together to establish its orbit. 
+
 How Claude found something astronomers had missed 
 The search relied on images from NASA's Transiting Exoplanet Survey Satellite (TESS) , a space telescope launched in 2018 to find planets orbiting other stars by detecting small dips in their brightness. 
+
+Advertisement 
+
 Fortunately, its observations are also useful for finding moving objects much closer to home. 
 The problem is that a distant object in our solar system can be too faint to distinguish in a single image. Simply combining photographs won't necessarily help, either, because the object moves between exposures. 
 Astronomers get around this with a technique called image stacking: line up a series of photos as if the faint dot were moving along the predicted path, so its signal adds up. 
@@ -52,6 +56,9 @@ Two searches, one possible dwarf planet
 Meanwhile, MIT researchers led by Te Han had been conducting a much broader investigation. 
 Their November 13 preprint describes a search spanning eight years of TESS observations that identified eleven previously unknown objects beyond Neptune. 
 On November 16, Koblischke recognized one of those objects, designated TESS TNO-2, as the same one he'd been investigating. 
+
+Advertisement 
+
 As Scientific American reported , this was an independent discovery of an object another team had already reported, rather than an exclusive discovery by Claude. 
 
 The MIT researchers also used AI for coding assistance, among other tasks, but did not have an AI agent direct their search. 
@@ -62,6 +69,10 @@ We've already seen AI help amateur astronomers search for exoplanets . What's pa
 None of that replaces the need for independent observations, scientific expertise, or researchers who know how to distinguish a promising result from a convincing mistake. 
 But it could change which questions scientists have the time and resources to investigate. 
 The next astronomical discovery might not require building a more powerful telescope. It might begin with a better way of looking at what our existing telescopes have already seen. 
+
+Advertisement 
+
+Advertisement 
 
 Add The Neuron to favorites 
 

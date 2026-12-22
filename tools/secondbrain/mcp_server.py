@@ -402,6 +402,28 @@ _TOOLS = [
         },
     },
     {
+        "name": "radar_today",
+        "description": (
+            "TIN TRONG KHUNG GIỜ THEO GIỜ ĐĂNG (0 LLM): lọc tin thô 00_Inbox theo `published`, "
+            "mặc định từ 00:00 hôm nay (giờ Nhật) tới bây giờ, gộp tin trùng nhiều feed, trả bảng "
+            "tin + bản nháp mẫu Report_TechNews. Gọi khi người dùng hỏi 'sáng nay / hôm nay có tin "
+            "gì', 'tin ngày X', 'N giờ qua' — KHÔNG dùng 'Bảng tin nổi cộm' cho câu này (bảng đó "
+            "là chủ đề nhiều ngày). 0 tin → nightly chưa chạy: bảo người dùng git pull hoặc "
+            "sb radar crawl."
+        ),
+        "inputSchema": {
+            "type": "object",
+            "properties": {
+                "date": {"type": "string", "description": "Trọn ngày YYYY-MM-DD (tuỳ chọn)"},
+                "hours": {"type": "number", "default": 0, "description": "N giờ gần nhất"},
+                "tz": {"type": "string", "default": "Asia/Tokyo"},
+                "all_sources": {"type": "boolean", "default": False,
+                                "description": "Cả arXiv + GitHub (mặc định chỉ tin tức)"},
+                "limit": {"type": "integer", "default": 60, "description": "Tối đa số tin trả về"},
+            },
+        },
+    },
+    {
         "name": "radar_focus_feedback",
         "description": (
             "Ghi phản hồi của NGƯỜI DÙNG cho một tin thô (hữu ích / không) để radar_focus hiệu "
@@ -668,6 +690,9 @@ class MCPServer:
             "conjecture_plan": lambda a: self.conjecture_plan(
                 a.get("weeks", 4), a.get("updates"), a.get("write", True)),
             "radar_focus": lambda a: self.radar_focus(a.get("days", 1), a.get("k", 5)),
+            "radar_today": lambda a: self.radar_today(
+                a.get("date", ""), a.get("hours", 0), a.get("tz", "Asia/Tokyo"),
+                a.get("all_sources", False), a.get("limit", 60)),
             "radar_focus_feedback": lambda a: self.radar_focus_feedback(
                 a.get("note", ""), a.get("useful", True), a.get("target", "")),
             "capture_from_url": lambda a: self.capture_from_url(
@@ -1280,6 +1305,28 @@ class MCPServer:
                 "3. Nêu tin 'explore' (ngoài mục tiêu) và các mục tiêu 'quiet' (hôm nay yên ắng).",
                 "4. Người dùng nói tin nào hữu ích / không → radar_focus_feedback.",
             ]
+        return res
+
+    def radar_today(self, date: str = "", hours: float = 0, tz: str = "Asia/Tokyo",
+                    all_sources: bool = False, limit: int = 60) -> dict:
+        from . import radar
+
+        try:
+            res = radar.today_report(self.vault_path, date=date or "", hours=float(hours or 0),
+                                     tz=tz or "Asia/Tokyo", all_sources=bool(all_sources))
+        except ValueError as e:
+            return {"error": f"tham số sai: {e}"}
+        items = res["items"][: int(limit or 60)]
+        res["items"] = [
+            {k: (v.isoformat() if k == "dt" else v) for k, v in it.items()} for it in items]
+        res["count"] = len(res["items"])
+        res["steps"] = [
+            "1. Đọc bảng 'items' (đã lọc đúng khung giờ theo giờ đăng, đã gộp trùng).",
+            "2. Cần chi tiết tin nào → wiki_read với 'slug' (note thô trong 00_Inbox).",
+            "3. Điền các mục còn trống trong 'markdown' (Điểm nóng / Xu hướng / Đáng theo dõi): "
+            "khách quan, chỉ điều nguồn nói; nguồn tổng hợp độ tin cậy thấp thì ghi rõ.",
+            "4. count = 0 → nói nightly chưa chạy; gợi ý git pull hoặc `sb radar crawl --days 1`.",
+        ]
         return res
 
     def radar_focus_feedback(self, note: str, useful: bool = True, target: str = "") -> dict:

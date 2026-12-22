@@ -611,6 +611,39 @@ def radar_relations(
         console.print(f"[green]✓[/] {len(facts)} quan hệ → {escape(out)}")
 
 
+@radar_app.command("today")
+def radar_today(
+    day: str = typer.Option("", "--date", help="Trọn ngày YYYY-MM-DD (mặc định: từ 00:00 hôm nay)"),
+    hours: float = typer.Option(0, "--hours", help="N giờ gần nhất (thay cho --date)"),
+    tz: str = typer.Option("Asia/Tokyo", "--tz", help="Múi giờ của khung ngày"),
+    all_sources: bool = typer.Option(
+        False, "--all-sources", help="Lấy cả arXiv + GitHub (mặc định chỉ tin tức)"),
+    include_undated: bool = typer.Option(
+        False, "--include-undated", help="Tin thiếu giờ đăng → tính theo ngày nạp"),
+    out: str = typer.Option("", "--out", help="Ghi bản nháp markdown ra file"),
+) -> None:
+    """Tin trong khung giờ theo GIỜ ĐĂNG (0 LLM) → bản nháp mẫu Report_TechNews.
+
+    Khác 'Bảng tin nổi cộm' (chủ đề nhiều ngày): đây là đúng các tin đăng trong khung giờ, đã gộp
+    tin trùng nhiều feed. Phần 'vì sao quan trọng' để trống cho người/agent điền."""
+    from . import radar
+
+    vault = _radar_vault()
+    try:
+        res = radar.today_report(vault, date=day, hours=hours, tz=tz,
+                                 all_sources=all_sources, include_undated=include_undated)
+    except ValueError as e:
+        console.print(f"[red]Tham số sai: {e}[/]")
+        raise typer.Exit(1) from e
+    if out:
+        _save_report(res["markdown"], out)
+    else:
+        console.print(res["markdown"], markup=False)
+    if not res["items"]:
+        console.print("[yellow]0 tin trong khung giờ — nightly chưa chạy? thử `git pull` hoặc "
+                      "`sb radar crawl --days 1`[/]")
+
+
 @radar_app.command("focus")
 def radar_focus(
     days: int = typer.Option(1, "--days", help="Cửa sổ ngày tin thô, tính tới --date"),

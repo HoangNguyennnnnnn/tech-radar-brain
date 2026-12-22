@@ -14,6 +14,7 @@ on:
     # nhất); lần nào tới trước thì chạy, các lần sau thấy hôm nay đã có "tin thô" thì tự bỏ qua.
     - cron: "17 18 * * *"    # 03:17 giờ Nhật
     - cron: "43 20 * * *"    # 05:43 giờ Nhật
+    - cron: "29 21 * * *"    # 06:29 giờ Nhật (thêm mốc trước giờ làm — lịch hay bị trễ/bỏ)
     - cron: "11 23 * * *"    # 08:11 giờ Nhật (dự phòng)
   workflow_dispatch: {}        # cho phép chạy tay
 
@@ -80,10 +81,16 @@ jobs:
       # (nhiều giờ) xong mới push một lần ở cuối, nên sáng ra chưa có tin của ngày.
       - name: Push tin thô ngay sau crawl
         if: steps.gate.outputs.run == 'true'
+        env:
+          SB_VAULT_PATH: radar-vault
         run: |
+          # Bản tin "hôm nay" theo GIỜ ĐĂNG (0 LLM, vài giây) → có ngay trên GitHub buổi sáng, không
+          # phải đợi bước AI gom note nhiều giờ. Ghi đè mỗi lần chạy.
+          uv run sb radar today --out docs/radar-today.md || true
           git config user.name  "radar-bot"
           git config user.email "radar@local"
           git add radar-vault/00_Inbox
+          if [ -f docs/radar-today.md ]; then git add docs/radar-today.md; fi
           git commit -m "chore(radar): tin thô $(date +%F)" || echo "không có tin mới"
           git pull --rebase --autostash || true
           git push || echo "không push được (bỏ qua)"

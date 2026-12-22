@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-22
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.30330
+published: "Mon, 21 Dec 2026 00:00:00 -0500"
+---
+
+# xFract: An Agent-Driven Approach for Detecting Pathological Fractures in Paediatric Radiology Reports
+
+> Nguồn: https://arxiv.org/abs/2612.30330 · 📅 Mon, 21 Dec 2026 00:00:00 -0500
+
+arXiv:2612.30330v1 Announce Type: new 
+Abstract: Continuous monitoring of rare patient-safety events, such as inpatient pathological fractures, is critical for healthcare Quality Improvement (QI) but severely constrained by the reliance on manual auditing of free-text radiology reports. At Great Ormond Street Hospital (GOSH), standard incident reporting historically under-captured true fracture incidence, while severe class imbalance (4% prevalence) rendered traditional supervised learning approaches ineffective. In this paper, we present xFract, an Agentic AI system deployed and piloted within the hospital setting to autonomously identify inpatient fractures from unstructured paediatric radiology reports. The system includes a clinician-facing user interface application that displays evidences, clinical reasoning, and potential fractures identified within reports. Clinicians and the QI team then review and approve these findings. The piloting phase demonstrates that the system reduced monthly clinician validation time from around three days to one hour while maintaining the level of data completeness required for statistical process control. We also provide an interactive demonstration application that showcases the full end-to-end pipeline using synthetic paediatric radiology reports within a replica clinician interface. This allows users to explore agent-driven reasoning chains, NLI-based safety guardrails, and human-in-the-loop verification, illustrating a highly generalisable approach for unlocking unstructured data in healthcare quality improvement.

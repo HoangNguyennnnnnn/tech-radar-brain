@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-22
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.29955
+published: "Mon, 21 Dec 2026 00:00:00 -0500"
+---
+
+# Which Answers does Option Rotation fix? Reference-dependent Gains after Medical VLM Fine-tuning
+
+> Nguồn: https://arxiv.org/abs/2612.29955 · 📅 Mon, 21 Dec 2026 00:00:00 -0500
+
+arXiv:2612.29955v1 Announce Type: new 
+Abstract: Aggregating answers across option orders can raise a model's test score. Does it also preserve the specific answers acquired during fine-tuning? We trace two successive decisions on 2,000 five-choice MedXpertQA-MM items, first from Qwen2.5-VL-3B to its PMC-VQA adaptation and then from the adapted model's original response to an aggregate over five cyclic orders. The aggregate corrects 174 errors and introduces 128, a gain of 2.30 percentage points (95% interval 0.60 to 4.00). Yet it recovers only 70 of 242 fine-tuning regressions while losing 106 of 245 newly correct answers. On these 487 items, the aggregate loses 36 correct responses against the original order but gains 32.2 in expectation against a uniformly selected single order. When we reserve the original order for grouping alone, pooling the other four orders still beats their single-order mean by 4.21 points. The corresponding contrast is uncertain on a smaller four-choice medical set. Across all five-choice items, pooling adds 0.99 points over a random single order (95% interval -0.18 to 2.16). These results distinguish the cost of replacing an existing answer from the value of combining multiple orders. We recommend reporting both comparisons alongside item-level gains and losses.

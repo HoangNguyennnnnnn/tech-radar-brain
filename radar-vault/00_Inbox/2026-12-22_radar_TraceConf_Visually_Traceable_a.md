@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-22
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.30194
+published: "Mon, 21 Dec 2026 00:00:00 -0500"
+---
+
+# TraceConf: Visually Traceable and Calibrated Confidence in Multimodal Large Language Models
+
+> Nguồn: https://arxiv.org/abs/2612.30194 · 📅 Mon, 21 Dec 2026 00:00:00 -0500
+
+arXiv:2612.30194v1 Announce Type: new 
+Abstract: As multimodal large language models are increasingly used, confidence estimates are becoming central to assessing the reliability of their predictions. Existing calibration objectives, however, primarily ask whether an answer is likely to be correct, without revealing which visual evidence warrants that confidence. This limitation arises because binary correctness assigns the same calibration target to predictions with different evidential bases, allowing confidence to be statistically calibrated while remaining visually untraceable. We introduce \textsc{TraceConf}, a post-training approach that jointly generates declared visual evidence, an answer, and a confidence choice. \textsc{TraceConf} counterfactually assesses the necessity and sufficiency of the declared regions by removing and isolating them. The resulting evidence gate rewards evidence-grounded response generation and weights a local proper confidence loss, while the confidence-choice token is excluded from the shared sequence-level GRPO advantage to prevent response-level rewards from misassigning credit to confidence. Because the gate is determined before the confidence report, evidence weighting preserves the proper conditional target wherever the gate is positive. Across six multimodal benchmarks, \textsc{TraceConf} improves confidence calibration on average and error discrimination across all benchmarks while maintaining competitive answer accuracy. Further experiments establish a direct link between model confidence and its declared visual evidence: removing the declared regions causes larger confidence drops, while retaining only these regions better preserves confidence than retaining their complementary regions. Together, these results demonstrate that visually traceable confidence can enhance multimodal reliability without compromising answer quality.

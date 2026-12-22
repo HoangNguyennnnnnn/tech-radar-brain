@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-22
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.30235
+published: "Mon, 21 Dec 2026 00:00:00 -0500"
+---
+
+# A Minimal Action-Conditioned Energy-Based Predictive Model Learns a Filtering-Sufficient Latent State from a Single Scalar Observation
+
+> Nguồn: https://arxiv.org/abs/2612.30235 · 📅 Mon, 21 Dec 2026 00:00:00 -0500
+
+arXiv:2612.30235v1 Announce Type: new 
+Abstract: Can a small learned model that receives one scalar light reading per step build a latent state good enough for multi-step prediction and planning when most locations produce the same reading? We study a minimal action-conditioned energy-based predictive model. It keeps a low-dimensional latent state, advances it with an action-gated transition, scores the next reading with an energy normalised exactly by one-dimensional quadrature, and corrects the state after each reading with a few analytic prediction-error steps. It is trained only to maximise the likelihood of future readings over a ten-step horizon. On an aliased ring of 24 positions, an exact Bayes filter gives the optimal predictive density and the filtering posterior over positions. With 514 parameters, the model is the smallest that meets pre-registered viability thresholds on all seeds, with planning success of 0.920. With 1,378 parameters, its ten-step predictive Kullback-Leibler divergence from the exact filter is 0.158 nats, against 0.587 or more for window, recurrent and persistence baselines, a probe recovers the filtering posterior from its latent state with a coefficient of determination of 0.914 and planning in the latent state succeeds in 0.882 of episodes, against 0.135 for a reactive hill-climbing controller. One prediction-error step, action conditioning and at least eight latent dimensions are each necessary. A twenty percent change of sensor gain collapses planning, but maximum-likelihood selection over a bank of 21 fixed-gain copies of the filter restores success to between 0.76 and 0.89 without retraining. Exact normalisation keeps the energy-based model cheap and testable.

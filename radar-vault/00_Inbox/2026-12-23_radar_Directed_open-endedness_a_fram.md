@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-23
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.31511
+published: "Tue, 22 Dec 2026 00:00:00 -0500"
+---
+
+# Directed open-endedness: a framework for inhabitable stories
+
+> Nguồn: https://arxiv.org/abs/2612.31511 · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+
+arXiv:2612.31511v1 Announce Type: new 
+Abstract: What would it take to live inside a story, free to be someone else, somewhere else, as if it were real? Every established storytelling medium rests on an understood contract with its audience, but none offers terms such as these. Authored media deliver narrative significance, yet audiences participate only as witnesses, with limited agency if any. Open-ended worlds grant real freedom, but their novelty emerges indifferently, and the experience of any particular inhabitant is likely to be mundane. Foundation models are bringing capabilities that, for the first time, lead towards experiences whose contract joins narrative significance with the participant's freedom. We call them inhabitable stories. This emerging medium can be captured by a formal framework we describe as directed open-endedness (DOE), in which a director continuously steers interesting events into a participant's experience in pursuit of a creator's direction, while keeping its steering indistinguishable from the world's own workings. Just as writing a film differs from writing a novel, inhabitable stories ask their creators for a new craft, authoring what a story commits to rather than how it unfolds.

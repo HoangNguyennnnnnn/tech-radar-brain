@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-23
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.31935
+published: "Tue, 22 Dec 2026 00:00:00 -0500"
+---
+
+# Interpretable Multi-Expert Ordinal Learning for Eggshell Translucency Assessment
+
+> Nguồn: https://arxiv.org/abs/2612.31935 · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+
+arXiv:2612.31935v1 Announce Type: new 
+Abstract: Eggshell translucency is an important indicator of egg quality and highly translucent eggs have been associated with reduced hatchability, increased bacterial penetration, and lower consumer acceptance. In practice, translucency is evaluated using images or direct observation of candled eggs, where experts assign eggs to a small number of ordinal categories. However, translucency varies continuously across eggs, and different experts often apply grading boundaries differently, leading to inconsistent assessments. As a result, it remains unclear whether observed disagreement reflects true differences among eggs or differences in how experts interpret the grading scale. To improve the consistency and interpretability of eggshell translucency assessment, we propose an interpretable, multi-expert framework that combines self-supervised visual feature learning with ordinal classification. A BYOL-ConvNeXt encoder first learns visual representations without translucency labels, after which an ordinal model estimates the underlying translucency score and applies expert-specific thresholds to predict each expert's grade. The model was developed from images of 2,878 candled broiler eggs. Across 8,607 expert ratings, the proposed model achieved an out-of-fold accuracy of 77.8% and a negative loglikelihood of 0.580. The learned grading thresholds revealed that experts generally evaluated eggs along the same underlying translucency spectrum but differed in where they placed the boundaries between grading categories. The proposed framework achieved competitive predictive performance while preserving interpretability, providing a transparent approach for automated translucency assessment and supporting more consistent and standardized grading practices.

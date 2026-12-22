@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-23
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.32431
+published: "Tue, 22 Dec 2026 00:00:00 -0500"
+---
+
+# When AI Writes the Code: Rethinking the Software Engineering Curriculum
+
+> Nguồn: https://arxiv.org/abs/2612.32431 · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+
+arXiv:2612.32431v1 Announce Type: new 
+Abstract: What should a software engineering course teach students who develop software with AI assistants? The established curriculum guidance offers instructors only partial help, and we are not aware of a software engineering textbook that organises its teaching around current AI-native challenges. This paper supports curriculum development by providing evidence from existing practice and the body of knowledge. To do so, we first performed a systematic literature review of empirical studies of AI-assisted software development. We identified fourteen competencies, such as verifying AI-generated code against its requirements, judging whether AI-generated tests exercise the specified behaviour, or deciding whether to repair or rewrite generated code. We interpret twelve of the fourteen as forms of human oversight. Second, we checked whether the reference curricula already include them. Neither SWEBOK v4 nor CS2023 lists any of the AI-specific competencies among its topics or learning outcomes, although CS2023's separate guidance on generative AI discusses verification and code comprehension. Third, we analysed the learning objectives and teaching topics of 109 globally distributed software engineering courses. Only ten courses state any of the fourteen competencies, and only six link one to AI. Eight competencies are stated in no course. Meanwhile, 26 courses publish a policy on AI use, so students are more often told whether they may use AI than what they should learn to do with it. Finally, we propose, for each competency, an existing topic under which it could be taught in the current curricular framework, along with two assessment tasks and learning outcomes worded for a syllabus. These proposals give instructors and curriculum committees a concrete place to start.

@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-23
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.32019
+published: "Tue, 22 Dec 2026 00:00:00 -0500"
+---
+
+# See but Don't Say: Layer-Asymmetric Attention Gating for LLM Safety Editing
+
+> Nguồn: https://arxiv.org/abs/2612.32019 · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+
+arXiv:2612.32019v1 Announce Type: new 
+Abstract: A language model can begin a helpful answer and drift into unsafe content before it ends. The ideal correction is local, retracting the unsafe span and continuing with a safe answer that still serves the request rather than refusing. This correction runs into a conflict: a faithful safe rewrite must engage with the unsafe content to see why it is unsafe, yet that same engagement is what makes the content available to re-emit. The conflict bites since safety alignment is shallow, reshaping only the first tokens of a response while the harmful content stays latent and can be drawn back out once a leak is underway. We introduce Late-Gate, a layer-asymmetric attention gate for conditional safety editing. Motivated by the increasingly output-facing role of later layers, Late-Gate leaves early-layer access intact for contextual interpretation while reducing deep-layer attention to the token positions a small MLP flags as unsafe during replacement generation. We train and evaluate the gate with a Backtrack Protocol that annotates each response with the helpful content to keep, the unsafe span to retract, and the safe rewrite that replaces it. On Gemma-3-4B-IT, Late-Gate improves over a protocol baseline without the gate under a forced prefill attack: output harmlessness +0.26, surgical repair +0.25, and no-leak +0.21 under Claude Sonnet 4.5 judging, with the same ranking reproduced by two expert annotators, and with no loss on the comprehension-side dimensions. On ordinary prompts, the gate matches this baseline. Our scope is mid-generation correction after an unsafe draft is present, not general jailbreak defense.

@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-23
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.31730
+published: "Tue, 22 Dec 2026 00:00:00 -0500"
+---
+
+# Rosetta: Natural Language Readout of Vision Specialists
+
+> Nguồn: https://arxiv.org/abs/2612.31730 · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+
+arXiv:2612.31730v1 Announce Type: new 
+Abstract: Specialist vision models are trained to discover robust patterns and decision rules, often surpassing both human experts and frontier models. How can we extract this knowledge, obtained purely through end-to-end training, to empower agentic workflows and unlock scientific advances? Motivated by this question, we define natural language readout (NLR) as the problem of adapting a frozen vision-language model (VLM) as a faithful cross-modal interface to a frozen vision specialist. We tackle the challenge of neural translation with no ground-truth by treating specialist activations as inscriptions on a Rosetta stone and employing image editing prompts to curate the necessary parallel text. Our proposed Rosetta framework trains an adapter from specialist activations to VLM visual tokens, enabling natural language readout of specialist decisions and relevant image features. Across natural, synthetic, and clinical benchmarks, Rosetta outperforms DeViL on decision readout with gains up to +15 percentage points on iNaturalist, with ablations confirming the efficacy of both the training and data curation strategies. On NIH ChestX-ray14, Rosetta boosts feature-diagnosis accuracy by up to 2.13$\times$ compared to TEXTER. On decision-preserving image pairs, Rosetta outperforms both baselines in 10/12 cases, reducing fabrications by 33% on average. Notably, bridging a compact NIH specialist lets off-the-shelf Qwen2.5-VL-3B surpass domain-pretrained medical VLMs on NIH feature diagnosis (87% vs. 45%) and transfer zero-shot to MIMIC-CXR at 94% decision readout and 4.8% fabrication, without medical reader pretraining.

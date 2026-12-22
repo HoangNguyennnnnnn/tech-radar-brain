@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-23
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.32007
+published: "Tue, 22 Dec 2026 00:00:00 -0500"
+---
+
+# Progressive Spatial-to-Semantic Visual Token Pruning for Efficient VLM Inference
+
+> Nguồn: https://arxiv.org/abs/2612.32007 · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+
+arXiv:2612.32007v1 Announce Type: new 
+Abstract: Pruning visual tokens before the decoder reduces prefill costs, but encoder salience only indirectly reflects a patch's importance to the answer. We find that a ridge scorer trained on the dense model's answer-loss gradients can identify answer-sensitive patches from image features alone. We also find that patch sensitivity varies across questions about the same image, and that refining a fixed candidate set for the target question helps the model answer more accurately. These findings motivate Progressive Spatial-to-Semantic Pruning (Ps$^2$P), a two-stage method for visual token pruning. Before the decoder, the ridge scorer selects spatially distributed patches, which absorb similar neighbors through gated merging. At an intermediate decoder layer, text-to-visual attention selects a question-specific subset. On LLaVA-1.5-7B, Ps$^2$P cuts FLOPs by 70.6% and prefill KV-cache storage by 73.5% and achieves the best average performance among the compared pruning methods with 88.9% fewer visual tokens per decoder layer on average than the dense model, retaining 95.8% of dense-model performance across seven benchmarks.

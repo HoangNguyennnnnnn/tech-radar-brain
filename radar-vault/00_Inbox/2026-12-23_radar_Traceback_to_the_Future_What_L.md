@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-23
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.32895
+published: "Tue, 22 Dec 2026 00:00:00 -0500"
+---
+
+# Traceback to the Future: What Logs Add to LLM-Based Root-Cause Localization
+
+> Nguồn: https://arxiv.org/abs/2612.32895 · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+
+arXiv:2612.32895v1 Announce Type: new 
+Abstract: When a failure is reported in production, the engineer often has only the issue report, some runtime logs and the source code. The logs seem to point at the culprit, but a log line names the code that detected the failure, not the code where it began. We ask what logs add to root-cause code localization once a language model can read the report and search the code. We built LogLoc-Apache, a benchmark of 1,205 fixed bugs from five Apache projects with method-level ground truth, and evaluate on four further datasets, one with human root-cause labels. In most reports whose log lines we can trace, the fix lies outside the method that printed them. A read-only coding agent that searches the source tree is the most accurate method we measured, ahead of retrieval pipelines, Agentless and Pathidea, with three model families. Yet the log lines that reporters paste add no measurable accuracy to it, and tracing them to the statements that printed them gave a gain on a pre-specified sample that did not replicate. Full logs matter when the report is thin: on 480 faults injected into OpenStack, whose reports show only the client's error, the service logs raised top-1 accuracy from 6% to 48%, almost entirely through server-side tracebacks. A log-triage skill, tested on faults it was not built on, places the fault among the first three candidates more often, though not at the first rank.

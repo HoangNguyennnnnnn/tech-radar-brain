@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-23
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.31930
+published: "Tue, 22 Dec 2026 00:00:00 -0500"
+---
+
+# GaussianTryOn: 2D Gaussian Splatting for Image-Based Virtual Try-On
+
+> Nguồn: https://arxiv.org/abs/2612.31930 · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+
+arXiv:2612.31930v1 Announce Type: new 
+Abstract: Image-based virtual try-on (VTON) aims to synthesize a realistic image of a person wearing a target garment while faithfully preserving garment appearance and person identity. Existing methods mainly follow either warping-based or diffusion-based paradigms. Warping-based methods are highly sensitive to geometric misalignment, often producing artifacts around garment boundaries. In contrast, diffusion-based methods rely on computationally expensive iterative denoising and tend to lose fine-grained garment details due to latent-space generation. To address these limitations, we propose GaussianTryOn, a geometry-scaffolded render-and-refine framework that introduces 2D Gaussian splatting into image-based virtual try-on. Specifically, a coarse geometric scaffold first establishes explicit spatial correspondence, after which a progressive Gaussian rendering module accurately restores garment structures and textures. Subsequently, a lightweight region-gated refiner removes rendering artifacts and enhances local details, while multi-region supervision enables region-specific optimization. On VITON-HD and DressCode, GaussianTryOn is competitive with state-of-the-art methods and faster than diffusion-based approaches. Code is available at https://github.com/MML-Group/GaussianTryOn

@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-23
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.32316
+published: "Tue, 22 Dec 2026 00:00:00 -0500"
+---
+
+# MarketChartBench: Evaluating Complete Numerical Claim Extraction from Market Reports
+
+> Nguồn: https://arxiv.org/abs/2612.32316 · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+
+arXiv:2612.32316v1 Announce Type: new 
+Abstract: Reliable reuse of numerical information from market reports requires keeping the reported value together with its context, such as its measure, unit and period. We introduce MarketChartBench, an open-ended numerical extraction benchmark of 40 pages from venture capital and institutional reports, with 523 human-reviewed reference records. Eight multimodal models extract complete records: value, scale, unit, period, qualifier and claim type. On average, the eight models find 98% of the reference values, but complete-record F1, which counts an answer only if every field is correct, averages 0.73 (range 0.67 to 0.78). Period errors are the main source of incorrect or incomplete matched answers: 77% of them have a wrong or missing period. Under the benchmark's scoring categories, unsupported answers are rare. A more detailed period instruction reduced the share of answers with no period for all eight models, but did not consistently improve complete-record recall. Higher API costs were not consistently associated with higher scores. Cloud OCR finds slightly more of the reference values, yet two models given its text returned fewer complete records than when they read the page image. These results separate locating a number from extracting a complete numerical claim, with implications for automated financial and market research workflows.

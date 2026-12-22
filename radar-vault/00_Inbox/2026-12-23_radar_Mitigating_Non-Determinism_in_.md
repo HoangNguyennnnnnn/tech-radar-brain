@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-23
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.31630
+published: "Tue, 22 Dec 2026 00:00:00 -0500"
+---
+
+# Mitigating Non-Determinism in LLM-Based Judges through Ensembling
+
+> Nguồn: https://arxiv.org/abs/2612.31630 · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+
+arXiv:2612.31630v1 Announce Type: new 
+Abstract: LLMs are increasingly employed as automated judges to assess the correctness of software artifacts. However, LLMs exhibit non-deterministic behavior. The same judge, given the same input, can produce conflicting verdicts across repeated executions. This non-determinism can result in both missed defects and false alarms, reducing the trustworthiness of single-judge designs in practice. In this paper, we investigate whether ensembling multiple LLM-based judges can mitigate this non-determinism. We evaluate 17 LLMs across two capacity tiers (small and large) from four provider families (OpenAI, Meta, DeepSeek, and MistralAI) and compare three aggregation strategies for collapsing repeated judgments into a single verdict, namely averaging, majority voting, and strict agreement. We conduct our experiment on a dataset of 2,071 structured questions with known ground truth, drawn from ScienceQA. We further construct 2-judge and 3-judge ensembles under systematic diversification strategies, including within-family, within-tier, and across-family configurations. Our results show that strict agreement is consistently the most effective aggregation strategy across all configurations studied. For single judges, agreement improved the average F1 by approximately +0.12, while majority voting improved it by only +0.02. For 3-judge ensembles within families, the median F1 increased from 0.57 to 0.80 under agreement. For across-family ensembles, it increased from 0.53 to 0.79. Within tiers, agreement raised the median F1 from 0.41 to 0.70 for small-tier ensembles and from 0.62 to 0.85 for large-tier ensembles. These findings indicate that agreement-based ensemble designs offer a practical and effective approach to improve the trustworthiness of LLM-based judging.

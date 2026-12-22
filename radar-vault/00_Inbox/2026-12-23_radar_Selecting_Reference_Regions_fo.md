@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-23
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.31449
+published: "Tue, 22 Dec 2026 00:00:00 -0500"
+---
+
+# Selecting Reference Regions for Surface Inspection with Sharp Bounds on Mean Patch Deviation
+
+> Nguồn: https://arxiv.org/abs/2612.31449 · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+
+arXiv:2612.31449v1 Announce Type: new 
+Abstract: Rigid alignment can absorb part of a surface deviation when the region under inspection also contributes to the fit. Holding out that region avoids direct leakage, but the choice of reference regions still controls how precisely its deviation can be recovered. We consider the sample mean of signed normal deviations over a prescribed patch, allowing its internal displacement field to be arbitrary. For a linearized pose model with shared error modes and a joint deterministic error budget, we derive the exact interval of means compatible with the observations. Its maximum half-width gives a target-specific criterion for selecting groups of reference samples. Across 108 synthetic inspection tasks, exhaustive selection of three out of fourteen regions gave a median worst-case half-width of 0.235 mm, compared with 0.438 mm for a pose-volume criterion. A local search that exchanges one region at a time recovered the optimal width in 68 tasks. For one unreliable reference group of unknown location, we show that the minimax error equals the largest clean half-width after two deletions. On five-region designs, optimizing for this failure reduced the median worst-case error from 1.360 to 0.633 mm. A separate spectral calculation gives the exact contribution of a bounded rotation to a fixed linear measurement. The results concern fixed correspondences and analytic surfaces. They do not establish scanner accuracy or conformity of manufactured parts.

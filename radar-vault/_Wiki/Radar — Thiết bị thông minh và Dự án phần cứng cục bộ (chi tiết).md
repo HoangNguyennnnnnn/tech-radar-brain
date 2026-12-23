@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-12-15'
+updated: '2026-12-23'
 ---
 
 # Thiết bị thông minh và Dự án phần cứng cục bộ — Chi tiết
@@ -26,4 +26,5 @@ updated: '2026-12-15'
 - [[2026-09-19_radar_arnegiacomofugleramme|arnegiacomo/fugleramme]] · [link](https://github.com/arnegiacomo/fugleramme)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái công cụ mã nguồn mở và dự án tự host]]
 - [[Radar — Dự án Phần cứng DIY và Tái sử dụng Thiết bị Cũ]]

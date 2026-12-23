@@ -88,6 +88,6 @@ Tiết kiệm dưới 10% hoá đơn, hoặc Datadog/nhà cung cấp LLM đã l�
   - Ra mắt công cụ [[Radar — Chẩn đoán sự cố Prompt Cache và nén KV-Cache bằng KVBytePack|KVBytePack]] (v0.5.0) phát hiện và khắc phục tự động các sự cố ngầm làm giảm tỷ lệ trúng Prompt-Cache về 0%.
   - Phân loại 7 mã sự cố phá vỡ cache do sai lệch byte (sắp xếp lại khóa json, thêm timestamp vào byte đầu, trôi sliding window...).
   - Tự động sửa chữa 5/6 sự cố phổ biến trên GitHub, phục hồi tỷ lệ hit-rate từ 0% lên 75.81% - 86.88%.
-  - Tích hợp codec KVZ1 giúp nén tensor KV dạng byte, nâng tỷ lệ nén Zstandard-1 trên Qwen BF16 từ 1.29x lên 1.60x.
+  - Tích hợp codec [[Radar — Chẩn đoán sự cố Prompt Cache và nén KV-Cache bằng KVBytePack|KVZ1]] giúp nén tensor KV dạng byte, nâng tỷ lệ nén Zstandard-1 trên Qwen BF16 từ 1.29x lên 1.60x.
 - **Cầu nối**: tỷ lệ hit rate, cache, prompt
 - **Đã có người làm?** https://www.datadoghq.com/blog/prompt-cache-investigation-ccm-agent-observability.md (Datadog điều tra cache miss), https://dev.to/mukundakatta/cachebench-stop-finding-out-about-prompt-cache-regressions-from-the-invoice-j7m (agenttrace, claude-cost)

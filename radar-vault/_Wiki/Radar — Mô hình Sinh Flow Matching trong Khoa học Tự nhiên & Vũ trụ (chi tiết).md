@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-12-09'
+updated: '2026-12-23'
 ---
 
 # Mô hình Sinh Flow Matching trong Khoa học Tự nhiên & Vũ trụ — Chi tiết
@@ -23,4 +23,5 @@ Kỹ thuật Flow Matching được áp dụng thành công để giải quyết
 - [[2026-12-04_radar_Flow_Matching-Based_Surrogate_|Flow Matching-Based Surrogate Model for Solar-Perturbed Lunar Flyby Tours]] · [link](https://arxiv.org/abs/2612.03631) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tích hợp ràng buộc vật lý và cấu trúc tri thức vào AI tạo sinh]]
 - [[Radar — Lý thuyết nền tảng và Động lực học trong Mô hình Học sâu]]

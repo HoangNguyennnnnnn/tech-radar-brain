@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - open-weight
 - Amazon Ergo
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-12-15'
+updated: '2026-12-23'
 ---
 
 # Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT
@@ -52,4 +52,5 @@ updated: '2026-12-15'
 - [[2026-12-01_radar_Introducing_Olmicro_Small_effi|Introducing Olmicro: Small, efficient hybrid models built in the open]] · [link](https://huggingface.co/blog/allenai/olmicro) · 📅 Mon, 30 Nov 2026 16:17:39 GMT
 
 ## Liên quan
+- [[Radar — Mở rộng quy mô và kiến trúc phối hợp Multi-Agent theo hướng tổ chức]]
 - [[Radar — Thị phần và Sự Phát triển của Mô hình Mã nguồn Mở]]

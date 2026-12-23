@@ -32,7 +32,7 @@ updated: '2026-12-07'
 - **Năng lượng**: BKW dùng Aurora 1.5 cho vận hành năng lượng phụ thuộc thời tiết (tái tạo).
 - **Hấp thụ carbon**: Terradot / TerraNova dùng biểu diễn thời tiết từ Aurora để ước lượng CO₂ hấp thụ bằng phong hoá đá tăng cường.
 - **Khí hậu**: thử nghiệm cùng UK Met Office.
-- Ngành mục tiêu: năng lượng, nông nghiệp, [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]], [[Radar — Quản trị và an toàn AI|rủi ro]] khí hậu.
+- Ngành mục tiêu: năng lượng, nông nghiệp, [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]], [[Radar — Quản trị và an toàn AI|rủi ro]] [[Radar — Tác động môi trường và năng lượng từ các trung tâm dữ liệu AI|khí hậu]].
 
 ## Phát hành
 - Mã mở trên GitHub, checkpoint trên [[Hugging Face]]; có trên Microsoft Foundry; kèm Agent Skills để thích nghi Aurora cho ứng dụng mới. Dùng thương mại: liên hệ Microsoft.

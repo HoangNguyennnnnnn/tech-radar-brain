@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-updated: '2026-12-22'
+updated: '2026-12-23'
 status: draft
 source_count: 2
 ---
@@ -27,5 +27,6 @@ Các nghiên cứu thực nghiệm mới mang lại cái nhìn hai chiều về 
 - [[2026-12-10_radar_Anthropic_study_finds_free_Cla|Anthropic study finds free Claude access raises project starts 14% but no detectable paper gain]] · [link](https://digestai.news/story/anthropic-study-finds-free-claude-access-raises-project-starts-14-but?utm_source=rss) · 📅 Mon, 07 Dec 2026 20:28:04 GMT
 
 ## Liên quan
+- [[Radar — Mức độ tăng trưởng ứng dụng đại lý AI trong nghiên cứu nội bộ Anthropic]]
 - [[Radar — AI trong Nghiên cứu Khoa học và Kỹ thuật]]
 - [[Radar — Nghiên cứu và Đánh giá mô hình AI]]

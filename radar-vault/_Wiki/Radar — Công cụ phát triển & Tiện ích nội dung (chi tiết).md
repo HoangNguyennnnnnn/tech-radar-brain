@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-10-23
-status: draft
 source_count: 15
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-10-23
 ---
 
 # Công cụ phát triển & Tiện ích nội dung — Chi tiết
@@ -12,7 +16,7 @@ source_count: 15
 
 ## Tổng hợp đầy đủ
 
-Nhóm này bao gồm các tiện ích giúp tối ưu hóa quy trình làm việc hàng ngày. Đáng chú ý là xu hướng "local-first" (chạy cục bộ) trong các công cụ như HeliosGen (tạo ảnh/video) hay Locally Uncensored (studio AI tất cả trong một). Các công cụ như Repowise giúp lập trình viên hiểu sâu về codebase mà không cần gửi dữ liệu ra ngoài, trong khi các dự án như EdgeQuake mang sức mạnh của GraphRAG vào một binary duy nhất, giúp việc truy xuất thông tin từ tài liệu trở nên chính xác hơn.
+Nhóm này bao gồm các [[Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng|tiện ích]] giúp tối ưu hóa quy trình làm việc hàng ngày. Đáng chú ý là xu hướng "local-first" (chạy cục bộ) trong các công cụ như HeliosGen (tạo ảnh/video) hay Locally Uncensored (studio AI tất cả trong một). Các công cụ như Repowise giúp lập trình viên hiểu sâu về codebase mà không cần gửi dữ liệu ra ngoài, trong khi các dự án như EdgeQuake mang sức mạnh của GraphRAG vào một binary duy nhất, giúp việc truy xuất thông tin từ tài liệu trở nên chính xác hơn.
 
 ## Nguồn (15)
 - [[2026-10-22_radar_emdash-cmsemdash|emdash-cms/emdash]] · [link](https://github.com/emdash-cms/emdash)

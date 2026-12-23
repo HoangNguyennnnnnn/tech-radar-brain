@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Bedrock AgentCore
 - LangGraph
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-12'
+updated: '2026-12-23'
 ---
 
 # Phát triển và Quản trị AI Agent
@@ -44,6 +44,7 @@ updated: '2026-12-12'
 - [[2026-12-12_radar_Amazon_IVS_enables_lowlatency_|Amazon IVS enables low‑latency WebRTC voice agents with Nova 2.5 Sonic]] · [link](https://digestai.news/story/amazon-ivs-enables-lowlatency-webrtc-voice-agents-with-nova-2-5-sonic?utm_source=rss) · 📅 Thu, 10 Dec 2026 21:29:28 GMT
 
 ## Liên quan
+- [[Radar — Công cụ chuyển đổi bộ đánh giá sang Amazon Bedrock AgentCore]]
 - [[Radar — Nền tảng Amazon Bedrock Claude Managed Agents (chi tiết)]]
 - [[Radar — Nền tảng Amazon Bedrock Claude Managed Agents]]
 - [[Radar — Khung phát triển và Giao thức kết nối AI Agent]]

@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-updated: '2026-12-15'
+updated: '2026-12-23'
 status: draft
 source_count: 1
 ---
@@ -24,4 +24,5 @@ Nghiên cứu trên các dòng Qwen2.5, Phi-3.5 và Llama-3.1 giải mã ẩn s�
 - [[2026-12-15_radar_Manifold_Recrystallization_Pha|Manifold Recrystallization: Phase Transitions, Geometric Barriers, and Capability Survival in Large Language Models]] · [link](https://arxiv.org/abs/2612.17909) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Lý thuyết suy thoái đệ quy và bảo tồn mẫu hiếm khi AI tự huấn luyện]]
 - [[Radar — Động lực hình học hai giai đoạn giải thích hiện tượng bộc phát ở LLM]]

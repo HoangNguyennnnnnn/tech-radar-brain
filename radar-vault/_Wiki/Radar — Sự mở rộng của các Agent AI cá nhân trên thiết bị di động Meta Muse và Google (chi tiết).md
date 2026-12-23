@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-17
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-23'
 status: draft
 source_count: 3
 ---
@@ -26,3 +30,6 @@ Cuộc đua tích hợp Agent AI cá nhân vào các hệ điều hành và ứn
 - [[2026-12-17_radar_Meta_launches_Muse_personal_AI|Meta launches Muse personal AI agent in India with WhatsApp integration and 20 brand partners]] · [link](https://digestai.news/story/meta-launches-muse-personal-ai-agent-in-india-with-whatsapp-integratio?utm_source=rss) · 📅 Wed, 16 Dec 2026 05:16:27 GMT
 - [[2026-12-17_radar_Google_Gemini_Agent_iOS_273_Up|Google Gemini Agent iOS 27.3 Update]] · [link](https://digestai.news/story/google-gemini-agent-ios-27-3-update?utm_source=rss) · 📅 Wed, 16 Dec 2026 05:00:00 GMT
 - [[2026-12-17_radar_Claude_outperforms_Gemini_in_S|Claude outperforms Gemini in Spotify playlist creation, hands-on test shows]] · [link](https://digestai.news/story/claude-outperforms-gemini-in-spotify-playlist-creation-hands-on-test-s?utm_source=rss) · 📅 Tue, 15 Dec 2026 16:00:00 GMT
+
+## Liên quan
+- [[Radar — Meta phát triển tính năng Muse Network kết nối các đại lý AI cá nhân]]

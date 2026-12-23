@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Cloudflare
 - AI Crawler
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-12'
+updated: '2026-12-23'
 ---
 
 # Cloudflare tự động chia sẻ thông tin trang web cho AI Crawler
@@ -35,5 +35,6 @@ updated: '2026-12-12'
 - [[2026-12-12_radar_Cloudflare_extends_page_insigh|Cloudflare extends page insights sharing to all sites by default on Jan 15 2027]] · [link](https://digestai.news/story/cloudflare-extends-page-insights-sharing-to-all-sites-by-default-on-ja?utm_source=rss) · 📅 Thu, 10 Dec 2026 16:00:01 GMT
 
 ## Liên quan
+- [[Radar — Cloudflare ra mắt Autonomous WAF ứng phó đợt tấn công bằng đại lý AI]]
 - [[Radar — Chính sách Bản quyền và Thu thập Dữ liệu Web]]
 - [[Radar — Chính sách Bản quyền và Thu thập Dữ liệu Web (chi tiết)]]

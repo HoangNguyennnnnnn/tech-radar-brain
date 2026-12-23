@@ -13,7 +13,7 @@ aliases:
 - Internet Videos
 - Token Compression
 - Viewpoint Robustness
-updated: '2026-12-18'
+updated: '2026-12-23'
 status: draft
 source_count: 3
 ---
@@ -39,4 +39,5 @@ source_count: 3
 - [[2026-12-18_radar_Kernel-Guided_Optimal_Transpor|Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies]] · [link](https://arxiv.org/abs/2612.26459) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Biểu diễn và giải mã tri thức đa phương tiện Vision-Language]]
 - [[Radar — Tối ưu hóa và Độ tin cậy cho Robot dựa trên Vision-Language-Action (VLA)]]

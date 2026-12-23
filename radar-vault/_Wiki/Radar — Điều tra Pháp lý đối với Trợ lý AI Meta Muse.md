@@ -12,7 +12,7 @@ aliases:
 - Trát tòa Florida
 - UK CMA
 - Độc quyền
-updated: '2026-12-15'
+updated: '2026-12-23'
 status: draft
 source_count: 2
 ---
@@ -41,6 +41,7 @@ source_count: 2
 - [[2026-12-15_radar_UK_watchdog_orders_Meta_to_kee|UK watchdog orders Meta to keep rival AI assistants on WhatsApp]] · [link](https://www.aiaffairs.com/government/uk-cma-orders-meta-rival-ai-agents-whatsapp/) · 📅 Mon, 14 Dec 2026 21:05:55 +0000
 
 ## Liên quan
+- [[Radar — Cảnh báo rủi ro quyền riêng tư đối với dịch vụ Meta Muse tại Hà Lan]]
 - [[Radar — Kiểm soát Pháp lý & Phản ứng của Dư luận đối với Meta]]
 - [[Radar — Các điều tra cạnh tranh và tranh chấp pháp lý trong ngành AI (chi tiết)]]
 - [[Radar — Các điều tra cạnh tranh và tranh chấp pháp lý trong ngành AI]]

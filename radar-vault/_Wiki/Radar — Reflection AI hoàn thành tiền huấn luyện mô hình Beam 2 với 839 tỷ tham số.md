@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Reflection AI", "Beam 2", "GB300", "MuonH", "Mixture-of-Experts"]
-updated: 2026-12-12
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Reflection AI
+- Beam 2
+- GB300
+- MuonH
+- Mixture-of-Experts
+updated: '2026-12-23'
 status: draft
 source_count: 1
 ---
@@ -24,3 +33,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-10_radar_Reflection_AI_completes_pretra|Reflection AI completes pretraining for 839B-parameter Beam 2]] · [link](https://digestai.news/story/reflection-ai-completes-pretraining-for-839b-parameter-beam-2?utm_source=rss) · 📅 Mon, 07 Dec 2026 21:05:02 GMT
+
+## Liên quan
+- [[Radar — Xu hướng thị trường và Benchmark]]

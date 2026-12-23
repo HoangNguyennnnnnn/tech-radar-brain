@@ -18,7 +18,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-22'
+updated: '2026-12-23'
 ---
 
 # Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent
@@ -54,6 +54,7 @@ updated: '2026-12-22'
 - [[2026-12-04_radar_I_Know_Better_Than_You_Evaluat|"I Know Better Than You" : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows]] · [link](https://arxiv.org/abs/2612.03914) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Bảo mật và An toàn mô hình AI]]
 - [[Radar — Quản trị và An toàn AI Agent]]
 - [[Radar — Kiểm toán tự động và giám sát an toàn hệ thống AI]]
 - [[Radar — Rủi ro rò rỉ thông tin định danh cá nhân trên các mô hình AI đa thức (chi tiết)]]

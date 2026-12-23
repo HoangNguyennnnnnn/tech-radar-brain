@@ -10,7 +10,7 @@ aliases:
 - Anthropic
 - Token
 - Phản hồi tự động
-updated: '2026-12-13'
+updated: '2026-12-23'
 status: draft
 source_count: 1
 ---
@@ -38,6 +38,7 @@ source_count: 1
 - [[2026-12-07_radar_Claude_now_burns_your_own_toke|Claude now burns your own tokens preparing bug reports for Anthropic]] · [link](https://twitter.com/game00dev/status/2129709935953076495) · 📅 Sun, 06 Dec 2026 22:53:09 +0000
 
 ## Liên quan
+- [[Radar — Làn sóng phản đối chính sách hạn chế nghiên cứu AI của Anthropic]]
 - [[Radar — Gói dịch vụ cao cấp Claude Ultra của Anthropic]]
 - [[Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude)]]
 - [[Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude) (chi tiết)]]

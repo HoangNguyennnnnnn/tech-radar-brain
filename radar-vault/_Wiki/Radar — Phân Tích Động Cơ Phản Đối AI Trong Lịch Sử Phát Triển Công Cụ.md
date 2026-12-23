@@ -11,7 +11,7 @@ aliases:
 - Chi phí tiến bộ
 - Công cụ sáng tạo
 - Thay thế kỹ năng
-updated: '2026-12-09'
+updated: '2026-12-23'
 status: draft
 source_count: 1
 ---
@@ -34,4 +34,5 @@ source_count: 1
 - [[2026-12-09_radar_I_am_curious_about_the_anti-AI|I am curious about the anti-AI motivations]] · [link](https://twitter.com/ID_AA_Carmack/status/2130364067005251907) · 📅 Tue, 08 Dec 2026 18:25:27 +0000
 
 ## Liên quan
+- [[Radar — Nhận thức về giá trị kỹ năng lập trình và tác động của AI trong phát triển phần]]
 - [[Radar — Tranh luận về triết lý phát triển AI và mô hình cục bộ]]

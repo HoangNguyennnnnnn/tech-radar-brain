@@ -220,7 +220,7 @@ More from this author
 
 From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano 
 
-7 
+17 
 December 21, 2026 
 
 Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters 

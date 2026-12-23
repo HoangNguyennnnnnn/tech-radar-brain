@@ -12,7 +12,7 @@ aliases:
 - Fictitious Cross-Play
 - Slay the Spire 2
 - Multi-Agent RL
-updated: '2026-12-15'
+updated: '2026-12-23'
 status: draft
 source_count: 4
 ---
@@ -39,4 +39,5 @@ source_count: 4
 - [[2026-12-10_radar_SpireNet_Search-Free_Reinforce|SpireNet: Search-Free Reinforcement Learning across Six Characters in Slay the Spire 2]] · [link](https://arxiv.org/abs/2612.14299) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Phương pháp học tăng cường và tự cải tiến cho Multi-Turn AI Agent]]
 - [[Radar — Tối ưu hóa nhiều mục tiêu bằng học tăng cường PowerRL]]

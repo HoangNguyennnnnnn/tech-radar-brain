@@ -27,7 +27,7 @@ updated: '2026-09-07'
 - **zubair-trabzada/geo-seo-claude (38)**: [[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent|GEO]]-first [[Radar — Cập nhật Thuật toán Tìm kiếm Google và Tỉ lệ Nhấp chuột của AI Overview|SEO]] skill cho Claude Code, tối ưu hóa tìm kiếm AI cho website.
 - **teng-lin/[[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent|notebooklm-py]] (41)**: Python API không chính thức và kỹ năng agentic cho Google [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] Notebook, cung cấp quyền truy cập chương trình đầy đủ.
 - **datawhalechina/hello-agents (46)**: Hướng dẫn xây dựng [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|hệ thống agent]] từ đầu, tập trung vào AI Native Agent.
-- **earendil-works/pi (48)**: Bộ công cụ [[AI Agent]] bao gồm API LLM thống nhất, vòng lặp agent, TUI, và CLI coding agent.
+- **[[Radar — Công cụ và nền tảng phát triển AI agent|earendil]]-works/pi (48)**: Bộ công cụ [[AI Agent]] bao gồm API LLM thống nhất, vòng lặp agent, TUI, và CLI coding agent.
 - **browseros-ai/BrowserOS (49)**: Trình duyệt agentic mã nguồn mở, cho phép AI agents thực hiện các tác vụ web.
 
 ## Nguồn (13)

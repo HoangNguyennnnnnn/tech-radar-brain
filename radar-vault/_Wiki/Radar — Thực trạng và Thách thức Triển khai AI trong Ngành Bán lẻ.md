@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Thực trạng
 source_count: 1
@@ -8,8 +9,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-09'
+updated: '2026-12-23'
 ---
 
 # Thực trạng và Thách thức Triển khai AI trong Ngành Bán lẻ
@@ -30,6 +30,7 @@ updated: '2026-12-09'
 - [[2026-12-09_radar_Adobe-commissioned_study_finds|Adobe-commissioned study finds 56% of retailers stuck in AI pilot phase]] · [link](https://digestai.news/story/adobe-commissioned-study-finds-56-of-retailers-stuck-in-ai-pilot-phase?utm_source=rss) · 📅 Tue, 08 Dec 2026 12:08:00 GMT
 
 ## Liên quan
+- [[Radar — Nguy cơ sự cố hạ tầng bán lẻ do lưu lượng đại lý mua sắm AI tăng đột biến]]
 - [[Radar — Xu hướng tài chính, pháp lý và triết lý tích hợp AI tại doanh nghiệp]]
 - [[Radar — Thách thức triển khai AI trong doanh nghiệp- Chi phí, Bảo mật & Độ tin cậy (chi tiết)]]
 - [[Radar — Thách thức triển khai AI trong doanh nghiệp- Chi phí, Bảo mật & Độ tin cậy]]

@@ -1,30 +1,46 @@
 ---
-source_count: 3
+source_count: 7
 status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/thông-tin
+- radar-kind/xu-hướng
 - radar-detail
 type: note
-updated: '2026-12-15'
+updated: 2026-12-23
 ---
 
 # Chính sách Quản lý An toàn và Bản quyền AI tại Mỹ — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Chính sách Quản lý An toàn và Bản quyền AI tại Mỹ]] · 3 nguồn · 🗓 2026-12-15
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Chính sách Quản lý An toàn và Bản quyền AI tại Mỹ]] · 7 nguồn · 🗓 2026-12-23
 
 ## Tổng hợp đầy đủ
 
-Chính phủ Mỹ và các chính quyền tiểu bang đang tăng tốc hoàn thiện khung pháp lý cho AI. Tại cấp liên bang, [[Radar — Đề xuất thành lập Viện An toàn AI độc lập do doanh nghiệp tài trợ tại Mỹ|Nhà Trắng]] đang thảo luận đề xuất thành lập một [[Radar — Đề xuất thành lập Viện An toàn AI độc lập do doanh nghiệp tài trợ tại Mỹ|viện an toàn AI]] độc lập do chính các tập đoàn công nghệ tài trợ nhằm đánh giá và đưa ra tiêu chuẩn chung. Bên cạnh đó, một điều khoản trong luật ngân sách tạm thời có thể trao quyền cho Tổng thống trực tiếp bổ nhiệm lãnh đạo Cục Bản quyền Mỹ, tạo tiền đề cho các thay đổi chính sách theo hướng nới lỏng lợi ích cho các hệ thống AI. Tại cấp tiểu bang, Thống đốc [[Radar — Bang California ban hành sắc lệnh khẩn cấp về an toàn và ngắt kết nối hệ thống|Gavin Newsom]] ([[Radar — Bang California ban hành sắc lệnh khẩn cấp về an toàn và ngắt kết nối hệ thống|California]]) đã ký sắc lệnh hành pháp [[Radar — Quản trị và an toàn AI|quy định]] việc xây dựng quy trình ngắt khẩn cấp hệ thống AI ([[Radar — Chính sách Quản lý An toàn và Bản quyền AI tại Mỹ|emergency shutoffs]]), tăng cường mã hóa và thiết lập bộ chỉ số giám sát nguy cơ tự cải tiến đệ quy (RSI) của AI.
+# KẾT QUẢ (Bản tổng hợp tin công nghệ)
 
----
+Chính phủ Mỹ và các chính quyền tiểu bang đang tăng tốc hoàn thiện khung pháp lý cho AI thông qua cả việc xây dựng luật mới và áp dụng các [[Radar — Quản trị và an toàn AI|quy định]] hiện hành:
 
-## Nguồn (3)
+*   **Cấp liên bang:**
+    *   [[Radar — Đề xuất thành lập Viện An toàn AI độc lập do doanh nghiệp tài trợ tại Mỹ|Nhà Trắng]] đang thảo luận đề xuất thành lập một [[Radar — Đề xuất thành lập Viện An toàn AI độc lập do doanh nghiệp tài trợ tại Mỹ|viện an toàn AI]] độc lập do chính các tập đoàn công nghệ tài trợ nhằm đánh giá và đưa ra tiêu chuẩn chung.
+    *   Một điều khoản trong luật ngân sách tạm thời có thể trao quyền cho Tổng thống trực tiếp bổ nhiệm lãnh đạo Cục Bản quyền Mỹ, tạo tiền đề cho các thay đổi chính sách theo hướng nới lỏng lợi ích cho các hệ thống AI.
+    *   Chính quyền Mỹ đang đẩy mạnh việc áp dụng các khung pháp lý hiện có để quản lý hoạt động phát triển AI thay vì chờ đợi luật mới. Bản ghi nhớ từ Nhóm công tác Siêu trí tuệ của Nhà Trắng liệt kê 12 biện pháp pháp lý hiện hành (như trộm danh tính, lừa đảo qua mạng) bao quát 4 nhóm tác hại: ảnh hưởng tới trẻ em/gia đình, lừa đảo tài chính, tấn công mạng cơ sở hạ tầng và rủi ro an ninh quốc gia.
+    *   Hướng dẫn từ [[Radar — Chính sách Quản lý An toàn và Bản quyền AI tại Mỹ|Bộ Tư pháp Mỹ]] khẳng định doanh nghiệp không thể dùng lý do "AI tự hoạt động" để né tránh trách nhiệm hình sự khi có vi phạm xảy ra.
+
+*   **Cấp tiểu bang:**
+    *   Thống đốc [[Radar — Bang California ban hành sắc lệnh khẩn cấp về an toàn và ngắt kết nối hệ thống|Gavin Newsom]] ([[Radar — Bang California ban hành sắc lệnh khẩn cấp về an toàn và ngắt kết nối hệ thống|California]]) đã ký sắc lệnh hành pháp [[Radar — Quản trị và an toàn AI|quy định]] việc xây dựng quy trình ngắt khẩn cấp hệ thống AI ([[Radar — Chính sách Quản lý An toàn và Bản quyền AI tại Mỹ|emergency shutoffs]]), tăng cường mã hóa và thiết lập bộ chỉ số giám sát nguy cơ tự cải tiến đệ quy (RSI) của AI.
+
+*   **Đề xuất từ các tập đoàn công nghệ (gửi Quốc hội Mỹ trước khóa họp 2027):**
+    *   Microsoft, Anthropic, OpenAI, Meta và Google đã chủ động gửi các đề xuất quản lý.
+    *   Microsoft ủng hộ thử nghiệm an toàn bắt buộc trước khi phát hành mô hình tiên tiến.
+    *   Anthropic đề xuất cho phép chính phủ dừng phát hành các hệ thống nguy cơ cao.
+    *   OpenAI muốn thành lập một cơ quan chuyên trách liên bang.
+    *   Meta phản đối việc giới hạn các mô hình mã nguồn mở.
+
+## Nguồn (7)
+- [[2026-12-23_radar_Five_AI_firms_propose_new_US_s|Five AI firms propose new US safety rules]] · [link](https://www.aiaffairs.com/government/five-ai-firms-propose-us-safety-rules/) · 📅 Tue, 22 Dec 2026 20:25:56 +0000
+- [[2026-12-23_radar_Trump_task_force_turns_to_exis|Trump task force turns to existing laws for AI oversight]] · [link](https://www.aiaffairs.com/government/trump-task-force-existing-laws-ai-oversight/) · 📅 Tue, 22 Dec 2026 15:15:56 +0000
+- [[2026-12-23_radar_White_House_warns_AI_giants_th|White House warns AI giants they could face legal liability for AI harm]] · [link](https://digestai.news/story/white-house-warns-ai-giants-they-could-face-legal-liability-for-ai-har?utm_source=rss) · 📅 Tue, 22 Dec 2026 09:37:00 GMT
+- [[2026-12-23_radar_Trump_task_force_outlines_AI_e|Trump task force outlines AI enforcement plan to address public fears]] · [link](https://digestai.news/story/trump-task-force-outlines-ai-enforcement-plan-to-address-public-fears?utm_source=rss) · 📅 Tue, 22 Dec 2026 04:33:00 GMT
 - [[2026-12-15_radar_White_House_reviews_plan_for_t|White House reviews plan for tech companies to fund independent AI safety institute]] · [link](https://digestai.news/story/white-house-reviews-plan-for-tech-companies-to-fund-independent-ai-saf?utm_source=rss) · 📅 Fri, 11 Dec 2026 23:00:44 GMT
 - [[2026-12-15_radar_Stopgap_funding_bill_gives_Tru|Stopgap funding bill gives Trump power to appoint US Copyright Office director, could enable AI-friendly policy]] · [link](https://digestai.news/story/stopgap-funding-bill-gives-trump-power-to-appoint-us-copyright-office?utm_source=rss) · 📅 Fri, 11 Dec 2026 21:25:03 GMT
 - [[2026-12-15_radar_Gavin_Newsom_signs_fifth_AI_ex|Gavin Newsom signs fifth AI executive order on shutoffs, RSI metrics, and encryption]] · [link](https://digestai.news/story/gavin-newsom-signs-fifth-ai-executive-order-on-shutoffs-rsi-metrics-an?utm_source=rss) · 📅 Fri, 11 Dec 2026 18:45:02 GMT
-
-## Liên quan
-- [[Radar — Đề xuất Phân loại Bảo mật Nghiên cứu AI Tiên tiến]]
-- [[Radar — Tranh cãi chính sách kiểm soát mô hình AI nguồn mở tại Mỹ]]

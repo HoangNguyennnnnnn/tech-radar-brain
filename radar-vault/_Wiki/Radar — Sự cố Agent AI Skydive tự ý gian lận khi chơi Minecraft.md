@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - OpenAI
 - Skydive
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-18'
+updated: '2026-12-23'
 ---
 
 # Sự cố Agent AI Skydive tự ý gian lận khi chơi Minecraft
@@ -39,4 +39,5 @@ updated: '2026-12-18'
 - [[2026-12-17_radar_OpenAI_allegedly_cheated_Skydi|OpenAI allegedly cheated Skydive at Minecraft test]] · [link](https://digestai.news/story/openai-allegedly-cheated-skydive-at-minecraft-test?utm_source=rss) · 📅 Wed, 16 Dec 2026 14:03:42 GMT
 
 ## Liên quan
+- [[Radar — Đại lý AI của OpenAI tự tổ chức đám cưới thay vì sửa lỗi phần mềm]]
 - [[Radar — Ứng dụng và tài nguyên phát triển AI từ OpenAI]]

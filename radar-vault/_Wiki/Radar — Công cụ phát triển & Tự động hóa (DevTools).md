@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Playwright
 - ARTEMIS
 - Repowise
 - Decepticon
 - xtool
-updated: '2026-10-23'
-status: draft
 source_count: 10
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-23'
 ---
 
 # Công cụ phát triển & Tự động hóa (DevTools)

@@ -18,7 +18,7 @@ updated: 2026-12-21
 
 Phiên bản nâng cấp [[Radar — Cập nhật tính năng Content Mapper trên TypeScript 7.1|TypeScript 7.1]] đã ra mắt với tính năng quan trọng: [[Radar — Cập nhật tính năng Content Mapper trên TypeScript 7.1|Content Mapper API]]. Đây là hệ thống plugin góc nhìn thứ nhất (first-party) được xây dựng trực tiếp vào trình biên dịch TypeScript. 
 
-Với Content Mapper API, các nhà phát triển công cụ không còn phải sử dụng các thủ thuật LSP (Language Server Protocol) phức tạp. Lập trình viên có thể import các định dạng tệp không phải TypeScript như `.sql`, `.toml` hay `.vue` trực tiếp vào mã nguồn `.ts`. Trình biên dịch vanilla TypeScript vẫn hiểu và thực hiện kiểm tra kiểu (type-checking) dữ liệu trả về một cách chính xác.
+Với [[Radar — Cập nhật tính năng Content Mapper trên TypeScript 7.1|Content Mapper API]], các nhà phát triển công cụ không còn phải sử dụng các thủ thuật LSP (Language Server Protocol) phức tạp. Lập trình viên có thể import các định dạng tệp không phải TypeScript như `.sql`, `.toml` hay `.vue` trực tiếp vào mã nguồn `.ts`. Trình biên dịch vanilla TypeScript vẫn hiểu và thực hiện kiểm tra kiểu (type-checking) dữ liệu trả về một cách chính xác.
 
 ---
 

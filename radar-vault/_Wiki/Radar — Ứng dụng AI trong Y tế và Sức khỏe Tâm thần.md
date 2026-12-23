@@ -12,7 +12,7 @@ aliases:
 - PsyCogSim
 - MARPA
 - Wearable Data
-updated: '2026-12-04'
+updated: '2026-12-23'
 status: draft
 source_count: 4
 ---
@@ -39,6 +39,7 @@ source_count: 4
 - [[2026-12-04_radar_MARPA_A_Multi-Agent_Large_Lang|MARPA: A Multi-Agent Large Language Model Framework Grounding Personalised Physical Activity Recommendations in Temporal Wearable Data]] · [link](https://arxiv.org/abs/2612.04820) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — 6. Ứng dụng AI trong Khoa học & Y tế]]
 - [[Radar — Ứng dụng AI trong Y tế, Sinh học và Chẩn đoán Bệnh lý]]
 - [[Radar — Ứng dụng AI trong Y tế, Sinh học và Chẩn đoán Bệnh lý (chi tiết)]]
 - [[Radar — Ứng dụng AI trong Y tế, Tín hiệu Sinh học & Tâm thần học]]

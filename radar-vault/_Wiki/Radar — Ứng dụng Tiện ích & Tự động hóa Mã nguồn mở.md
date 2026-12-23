@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - OhMyKeymint
 - EchoMuse
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-21'
+updated: '2026-12-23'
 ---
 
 # Ứng dụng Tiện ích & Tự động hóa Mã nguồn mở
@@ -47,6 +47,7 @@ updated: '2026-09-21'
 - [[2026-09-18_radar_abue-ammartinycast|abue-ammar/tinycast]] · [link](https://github.com/abue-ammar/tinycast)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái công cụ mã nguồn mở và dự án tự host]]
 - [[Radar — Ứng dụng Local-first và Đời sống]]
 - [[Radar — Ứng dụng & Tiện ích nguồn mở nổi bật]]
 - [[Radar — Ứng dụng Mã nguồn mở Thay thế & Tiện ích Hệ thống]]

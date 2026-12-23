@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Sim-to-Real
 - Weight-Space Programming
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-21'
+updated: '2026-12-23'
 ---
 
 # Huấn luyện robot trong môi trường mô phỏng và chuyển giao Sim-to-Real
@@ -44,6 +44,7 @@ updated: '2026-12-21'
 - [[2026-12-15_radar_ReCaP_Resumable_Code_as_Policy|ReCaP: Resumable Code as Policy with On-Demand LLM Recovery]] · [link](https://arxiv.org/abs/2612.17848) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Học máy đa động lực và lập kế hoạch không gian ẩn trong Robot học sâu]]
 - [[Radar — Mô hình thế giới và học chính sách ẩn cho robot]]
 - [[Radar — Mô phỏng và chuyển giao Sim-to-Real cho robot di chuyển]]
 - [[Radar — Học máy tăng cường (RL) và mô phỏng robot học]]

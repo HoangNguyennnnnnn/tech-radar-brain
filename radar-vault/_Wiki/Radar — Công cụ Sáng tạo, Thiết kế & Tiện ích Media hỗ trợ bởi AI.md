@@ -28,7 +28,7 @@ updated: '2026-09-12'
 - `voicebox` mang lại giải pháp phòng thu giọng nói AI local-first, hỗ trợ nhân bản giọng nói (voice cloning) và 23 ngôn ngữ.
 - `logocreator` tạo logo miễn phí không cần tài khoản dựa trên mô hình Flux trên Together AI.
 - Các công cụ chuyển đổi đồ họa và dịch thuật chuyên biệt như `vtracer` (raster sang vector bằng Rust) và `koharu` (dịch manga tự động bằng ML).
-- Các tiện ích tải và phát media mã nguồn mở như `douyin-downloader`, `MusicFree` và máy chủ media `remux`.
+- Các [[Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng|tiện ích]] tải và phát media mã nguồn mở như `douyin-downloader`, `MusicFree` và máy chủ media `remux`.
 
 ## Chi tiết
 

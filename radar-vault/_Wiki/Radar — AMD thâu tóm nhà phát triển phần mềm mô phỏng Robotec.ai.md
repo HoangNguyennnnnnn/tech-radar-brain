@@ -12,7 +12,7 @@ aliases:
 - Ryzen AI
 - Virtual Simulation
 - Liquid AI
-updated: '2026-12-12'
+updated: '2026-12-23'
 status: draft
 source_count: 1
 ---
@@ -36,4 +36,5 @@ source_count: 1
 - [[2026-12-08_radar_AMD_acquires_robotics_simulati|AMD acquires robotics simulation developer Robotec.ai]] · [link](https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/) · 📅 Mon, 07 Dec 2026 22:08:42 +0000
 
 ## Liên quan
+- [[Radar — HCLTech thành lập trung tâm thử nghiệm AMD AI Factory Hub tại Ấn Độ]]
 - [[Radar — Ứng dụng AI trong Công nghiệp và Robot]]

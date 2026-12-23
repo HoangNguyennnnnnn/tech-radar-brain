@@ -11,7 +11,7 @@ aliases:
 - STANCE
 - ShadowMimic
 - InterHarness
-updated: '2026-12-22'
+updated: '2026-12-23'
 status: draft
 source_count: 6
 ---
@@ -40,6 +40,7 @@ source_count: 6
 - [[2026-12-22_radar_ShadowMimic_Frozen_Propriocept|ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation]] · [link](https://arxiv.org/abs/2612.29589) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Robot học và Điều khiển Embodiment]]
 - [[Radar — Động lực học và điều khiển robot hình người (chi tiết)]]
 - [[Radar — Điều khiển chuyển động và thao tác toàn thân cho robot dạng người]]
 - [[Radar — Điều khiển chuyển động và lập kế hoạch cho Robot hình người]]

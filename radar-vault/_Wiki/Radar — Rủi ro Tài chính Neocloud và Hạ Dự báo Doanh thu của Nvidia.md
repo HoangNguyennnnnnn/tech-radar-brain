@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Evercore ISI
 - Nvidia Forecast Cut
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: 2026-12-15
+updated: '2026-12-23'
 ---
 
 # Rủi ro Tài chính Neocloud và Hạ Dự báo Doanh thu của Nvidia
@@ -39,3 +39,6 @@ updated: 2026-12-15
 
 ## Nguồn (1)
 - [[2026-12-15_radar_Evercore_cuts_2028_Nvidia_sale|Evercore cuts 2028 Nvidia sales forecast 12% to $815 billion]] · [link](https://www.aiaffairs.com/markets/evercore-cuts-nvidia-2028-sales-forecast-neocloud-financing/) · 📅 Mon, 14 Dec 2026 18:00:58 +0000
+
+## Liên quan
+- [[Radar — Biến động quản trị và rủi ro điều hành tại Nvidia]]

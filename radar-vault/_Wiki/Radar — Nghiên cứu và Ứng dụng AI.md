@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Ứng dụng AI
 source_count: 15
@@ -8,8 +9,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-07-10'
+updated: '2026-12-23'
 ---
 
 # Nghiên cứu và Ứng dụng AI
@@ -46,6 +46,7 @@ updated: '2026-07-10'
 - [[2026-07-10_radar_A_Good_Initialization_is_All_Y|A Good Initialization is All You Need for Faithful Visual Attribution]] · [link](https://arxiv.org/abs/2607.06726) · 📅 Thu, 09 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Mức độ tăng trưởng ứng dụng đại lý AI trong nghiên cứu nội bộ Anthropic]]
 - [[Radar — Nghiên cứu Thuật toán, Biểu diễn Tri thức & Ứng dụng Kỹ thuật (Algorithms, Knowl]]
 - [[Radar — Nghiên cứu khoa học và giải mã mô hình ngôn ngữ lớn (LLM)]]
 - [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn (chi tiết)]]

@@ -11,7 +11,7 @@ aliases:
 - CoreWeave
 - Data Center Compute
 - AI Infrastructure Deals
-updated: '2026-12-16'
+updated: '2026-12-23'
 status: draft
 source_count: 3
 ---
@@ -37,6 +37,7 @@ source_count: 3
 - [[2026-12-15_radar_CoreWeave_closes_43_billion_lo|CoreWeave closes $4.3 billion loan secured by chips used for Meta]] · [link](https://www.aiaffairs.com/markets/coreweave-closes-4-3-billion-loan-meta-contract/) · 📅 Mon, 14 Dec 2026 14:55:55 +0000
 
 ## Liên quan
+- [[Radar — Oracle cung cấp dữ liệu AI đám mây cho trung tâm SI Workforce Hub]]
 - [[Radar — Hạ tầng AI và Cuộc đua chip bán dẫn]]
 - [[Radar — Hạ tầng đám mây- Đầu tư tỷ đô tại Ấn Độ, Neoclouds và Siết chặt quản lý tại Châu (chi tiết)]]
 - [[Radar — Hạ tầng Điện toán đám mây và Xu hướng Bán sỉ Compute (chi tiết)]]

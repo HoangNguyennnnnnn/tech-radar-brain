@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-15
+updated: '2026-12-23'
 ---
 
 # Hiệu chỉnh độ tin cậy mô hình suy luận bằng LD-SFT — Chi tiết
@@ -22,3 +22,6 @@ Các mô hình suy luận hiện nay thường mắc lỗi "tự tin vô căn c�
 
 ## Nguồn (1)
 - [[2026-12-15_radar_Logits_Dont_Lie_Simple_Supervi|Logits Don't Lie: Simple Supervision Rapidly Calibrates Reasoning Models]] · [link](https://arxiv.org/abs/2612.18000) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Phương pháp huấn luyện, tối ưu không gian biểu diễn và tinh chỉnh LLM]]

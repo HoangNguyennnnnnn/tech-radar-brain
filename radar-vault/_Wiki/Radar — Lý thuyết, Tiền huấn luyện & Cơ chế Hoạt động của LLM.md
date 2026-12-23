@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Grokking
 - Generative Curriculum Learning
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-12'
+updated: '2026-12-23'
 ---
 
 # Lý thuyết, Tiền huấn luyện & Cơ chế Hoạt động của LLM
@@ -41,5 +41,6 @@ updated: '2026-12-12'
 - [[2026-12-04_radar_Comparing_Transformers_and_Hyb|Comparing Transformers and Hybrid Models at the Token Level]] · [link](https://arxiv.org/abs/2606.20936) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khắc phục độ trễ và suy giảm ngữ cảnh trong Mô hình Ngôn ngữ Đệ quy]]
 - [[Radar — Tối ưu hóa LLM gia sư dựa trên mô hình phản hồi học sinh thực tế]]
 - [[Radar — Tinh chỉnh và Căn chỉnh Mô hình Ngôn ngữ lớn bằng Học tăng cường]]

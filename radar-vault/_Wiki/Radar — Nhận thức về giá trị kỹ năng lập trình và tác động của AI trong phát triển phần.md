@@ -16,14 +16,14 @@ aliases:
 - Developer Burnout
 - Agentic Coding
 - Attention Saturation
-updated: '2026-12-21'
+updated: '2026-12-23'
 status: draft
-source_count: 4
+source_count: 11
 ---
 
 # Nhận thức về giá trị kỹ năng lập trình và tác động của AI trong phát triển phần
 
-> ⚠️ Vấn đề · 4 nguồn · 🗓 🔄 Cập nhật 2026-12-09
+> ⚠️ Vấn đề · 11 nguồn · 🗓 🔄 Cập nhật 2026-12-23
 
 ## Vấn đề
 
@@ -32,24 +32,30 @@ source_count: 4
 
 ## Điểm chính
 
-- Bài thảo luận trên Hacker News thu hút hơn 820 điểm, phản ánh góc khuất tâm lý của cộng đồng lập trình viên trước làn sóng AI.
-- Lập trình viên đối mặt với mâu thuẫn: khả năng hiện thực hoá ý tưởng nhanh hơn rất nhiều, nhưng giá trị nhận lại cảm thấy giảm đi vì bão hòa thị trường.
-- Sự bùng nổ của agentic coding và các mô hình mới diễn ra quá dồn dập khiến việc theo kịp công nghệ trở thành một gánh nặng tâm lý liên tục.
+- Các nghiên cứu trên arXiv phân tích sự dịch chuyển trong ngành kỹ thuật phần mềm khi đại lý AI tham gia lập trình quy mô lớn.
+- Khảo sát thực tế chỉ ra giáo trình kỹ thuật phần mềm tại các đại học đang thiếu hụt nghiêm trọng các kỹ năng kiểm soát AI.
+- Bình luận trên các Pull Request do AI tạo ra nhận nhiều chỉ trích độc hại (toxicity), đặc biệt hướng vào các công cụ như Cursor và Claude Code.
+- Nhật ký hệ thống (runtime logs) chỉ phát huy hiệu quả hỗ trợ AI định vị lỗi mã nguồn khi các báo cáo sự cố quá ngắn hoặc thiếu thông tin.
+- Hiện tượng "Verification-Stopping Asymmetry": AI Agent tự dừng công việc khi nghĩ là đã hoàn thành dù code thực tế vẫn tồn tại lỗi ngầm chưa được cam kết (uncommitted).
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Nhận thức về giá trị kỹ năng lập trình và tác động của AI trong phát triển phần (chi tiết)|Nhận thức về giá trị kỹ năng lập trình và tác động của AI trong phát triển phần — chi tiết]]
 
-## Nguồn (4)
+## Nguồn (11)
+- [[2026-12-23_radar_Who_Guards_the_Gatekeepers_Hum|Who Guards the Gatekeepers? Human Oversight in Open-Source Development with AI Coding Agents]] · [link](https://arxiv.org/abs/2612.34508) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+- [[2026-12-23_radar_When_AI_Writes_the_Code_Rethin|When AI Writes the Code: Rethinking the Software Engineering Curriculum]] · [link](https://arxiv.org/abs/2612.32431) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+- [[2026-12-23_radar_Traceback_to_the_Future_What_L|Traceback to the Future: What Logs Add to LLM-Based Root-Cause Localization]] · [link](https://arxiv.org/abs/2612.32895) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+- [[2026-12-23_radar_Toward_Reproducible_Prompt_Tra|Toward Reproducible Prompt Transfer in Collaborative LLM-Assisted Software Engineering]] · [link](https://arxiv.org/abs/2612.34681) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+- [[2026-12-23_radar_Tone_and_Toxicity_Unveiling_Af|Tone and Toxicity: Unveiling Affective Dynamics Around AI Pull Requests]] · [link](https://arxiv.org/abs/2612.31770) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+- [[2026-12-23_radar_Thinking_More_Fixing_Less_Expe|Thinking More, Fixing Less? Experiences from Using SocratesLLM in SE Education]] · [link](https://arxiv.org/abs/2612.34103) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+- [[2026-12-23_radar_The_Verification-Stopping_Asym|The Verification-Stopping Asymmetry in Long-Horizon Coding Agents: A Longitudinal Single-Practitioner Multi-Agent Field Study and Controlled Multi-Repository Agent Ablation]] · [link](https://arxiv.org/abs/2612.31933) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 - [[2026-12-09_radar_Ask_HN_Im_burned_out|Ask HN: I'm burned out]] · [link](https://news.ycombinator.com/item?id=50808749) · 📅 Tue, 08 Dec 2026 14:25:02 +0000
 - [[2026-12-08_radar_Ask_HN_Is_AI_Skill_Irrelevant|Ask HN: Is AI "Skill" Irrelevant?]] · [link](https://news.ycombinator.com/item?id=50796504) · 📅 Mon, 07 Dec 2026 15:39:06 +0000
 - [[2026-12-08_radar_Ask_HN_Is_learning_a_waste_of_|Ask HN: Is learning a waste of time?]] · [link](https://news.ycombinator.com/item?id=50797973) · 📅 Mon, 07 Dec 2026 17:37:36 +0000
 - [[2026-12-08_radar_So_all_software_is_free_as_in_|So all software is free as in money now?]] · [link](https://matduggan.com/so-all-software-is-free-as-in-money-now/) · 📅 Mon, 07 Dec 2026 08:43:46 +0000
 
 ## Liên quan
-- [[Radar — Thảo luận cộng đồng về tương lai nghề nghiệp trong kỷ nguyên AI]]
-- [[Radar — Thực trạng quá tải văn bản do AI tạo ra trong môi trường làm việc]]
-- [[Radar — AI và việc làm — lập trình viên, freelancer, tổ chức]]
-- [[Radar — Phương pháp Viết Kỹ thuật trong Thời đại AI]]
-- [[Radar — Thị trường Việc làm Công nghệ (Hacker News)]]
-- [[Radar — Sự cố Gián đoạn Hạ tầng CI-CD và Dịch vụ Công nghệ]]
+- [[Radar — Chất lượng code do AI agent viết — review, độ phức tạp, lỗi lan truyền]]
+- [[Radar — Phân Tích Động Cơ Phản Đối AI Trong Lịch Sử Phát Triển Công Cụ]]
+- [[Radar — Thảo luận, Triết lý & Góc nhìn về Trí tuệ Nhân tạo]]

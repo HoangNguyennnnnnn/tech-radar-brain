@@ -11,7 +11,7 @@ aliases:
 - Residual Stream
 - Reachability Judgment
 - Feature Space
-updated: '2026-12-15'
+updated: '2026-12-23'
 status: draft
 source_count: 1
 ---
@@ -40,6 +40,7 @@ source_count: 1
 - [[2026-12-15_radar_When_Local_Progress_Misleads_R|When Local Progress Misleads: Reachability Judgment and Premature Completion in Tool-Calling Language Models]] · [link](https://arxiv.org/abs/2612.17897) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Can thiệp và dự báo hành vi trên mô hình ngôn ngữ đóng băng]]
 - [[Radar — Xác thực phát biểu toàn diện với Proof-Carrying Claims (PCC)]]
 - [[Radar — Nhược điểm và hạn chế trong hành vi, lập luận của mô hình ngôn ngữ lớn]]
 - [[Radar — Hạn chế và sai số tồn tại trong đánh giá và thực thi của LLM]]

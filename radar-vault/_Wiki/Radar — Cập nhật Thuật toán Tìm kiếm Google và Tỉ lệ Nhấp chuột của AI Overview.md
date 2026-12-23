@@ -16,7 +16,7 @@ aliases:
 - Rajan Patel
 - Freshness
 - B2B
-updated: '2026-12-17'
+updated: '2026-12-23'
 status: draft
 source_count: 3
 ---
@@ -42,5 +42,6 @@ source_count: 3
 - [[2026-12-15_radar_Google_reports_december_spam_u|Google reports december spam update rolled out in about a day]] · [link](https://digestai.news/story/google-reports-december-spam-update-rolled-out-in-about-a-day?utm_source=rss) · 📅 Sat, 12 Dec 2026 13:00:00 GMT
 
 ## Liên quan
+- [[Radar — Tranh cãi quanh bài viết bị gỡ của Google Cloud về lưu lượng truy cập web]]
 - [[Radar — Tính năng tự động tạo tiêu đề ngắn trên Google Merchant Center]]
 - [[Radar — Phân tích SEO và quảng cáo dựa trên AI]]

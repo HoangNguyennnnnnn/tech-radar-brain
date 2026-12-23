@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-08
+updated: '2026-12-23'
 ---
 
 # Ứng dụng mô phỏng phân bố lực đĩa nhựa Plastic Disk Force Chain Simulator — Chi tiết
@@ -20,3 +20,6 @@ Một nhà phát triển đã giới thiệu trên Hacker News ứng dụng web 
 
 ## Nguồn (1)
 - [[2026-12-08_radar_Show_HN_Plastic_disk_force_cha|Show HN: Plastic disk force chain simulator]] · [link](https://forcechains.jkool.dev/) · 📅 Fri, 04 Dec 2026 19:15:57 +0000
+
+## Liên quan
+- [[Radar — Ứng dụng AI trong thiết kế và phát minh vật liệu mới]]

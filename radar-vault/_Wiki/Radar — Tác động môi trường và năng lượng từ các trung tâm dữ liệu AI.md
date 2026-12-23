@@ -1,24 +1,28 @@
 ---
+type: note
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
 aliases:
 - Trung tâm dữ liệu
 - CO2
 - Tiêu thụ điện
 - Hyperscale
 - Thiếu nước
-source_count: 1
+- Khí hậu
+- Nature Climate Change
+- Phát thải carbon
+- Ngành dầu khí
+updated: '2026-12-23'
 status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
-type: note
-updated: '2026-12-21'
+source_count: 3
 ---
 
 # Tác động môi trường và năng lượng từ các trung tâm dữ liệu AI
 
-> ⚠️ Vấn đề · 1 nguồn · 🗓 🆕 Mới 2026-12-21
+> ⚠️ Vấn đề · 3 nguồn · 🗓 🔄 Cập nhật 2026-12-23
 
 ## Vấn đề
 
@@ -28,19 +32,21 @@ updated: '2026-12-21'
 
 ## Điểm chính
 
-- Nghiên cứu 2.900 cơ sở tại 32 quốc gia chỉ ra các trung tâm dữ liệu mới tại EU có thể phát thải tới 120 triệu tấn CO2/năm.
-- Nhu cầu điện của các dự án mới dự kiến tăng gấp 10 lần lên ~752 TWh, vượt mức tiêu thụ 500 TWh của toàn nước Đức.
-- Amazon, Google, Microsoft và Meta chiếm một nửa tổng lượng phát thải từ các trung tâm dữ liệu hiện tại.
-- Các nhà nghiên cứu và chính trị gia kêu gọi minh bạch hơn trong Đạo luật Phát triển AI và Đám mây của EU.
+- Nghiên cứu trên Nature Climate Change chỉ ra AI có thể làm tăng 11% lượng ô nhiễm khí hậu toàn cầu trong 15 năm nếu không có chính sách can thiệp.
+- Việc ứng dụng AI trong khai thác dầu khí có thể làm gia tăng từ 470 triệu đến 1,8 tỷ tấn khí thải mỗi năm vào năm 2035.
+- Cử tri tại 40/41 cuộc trưng cầu dân ý gần đây ở Mỹ phản đối việc phát triển các trung tâm dữ liệu mới.
+- Ireland và Tây Ban Nha ban hành quy định bắt buộc sử dụng năng lượng tái tạo đối với trung tâm dữ liệu.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Tác động môi trường và năng lượng từ các trung tâm dữ liệu AI (chi tiết)|Tác động môi trường và năng lượng từ các trung tâm dữ liệu AI — chi tiết]]
 
-## Nguồn (1)
+## Nguồn (3)
+- [[2026-12-23_radar_AI_is_worse_for_the_climate_th|AI is worse for the climate than previously known]] · [link](https://skepticalscience.com/ai-worse-for-climate.html) · 📅 Tue, 22 Dec 2026 21:02:33 +0000
+- [[2026-12-23_radar_Study_finds_AI_could_raise_glo|Study finds AI could raise global climate pollution by 11% in 15 years]] · [link](https://digestai.news/story/study-finds-ai-could-raise-global-climate-pollution-by-11-in-15-years?utm_source=rss) · 📅 Tue, 22 Dec 2026 21:02:33 GMT
 - [[2026-12-21_radar_EU_AI_push_could_add_120_milli|EU AI push could add 120 million metric tons CO₂ from new data centers]] · [link](https://digestai.news/story/eu-ai-push-could-add-120-million-metric-tons-co2-from-new-data-centers?utm_source=rss) · 📅 Sun, 20 Dec 2026 04:00:00 GMT
 
 ## Liên quan
-- [[Radar — Tác động môi trường của AI (chi tiết)]]
-- [[Radar — Phát thải từ các nhà máy điện khí phục vụ trung tâm dữ liệu AI tại Mỹ]]
-- [[Radar — Tác động Môi trường & Năng lượng của Hạ tầng Dữ liệu]]
+- [[Radar — Hạ tầng Năng lượng và Trung tâm Dữ liệu (chi tiết)]]
+- [[Radar — AI cho năng lượng, khí hậu và ô nhiễm — toà nhà, carbon, phát thải, thời tiết (chi tiết)]]
+- [[Radar — Phát thải từ các nhà máy điện khí phục vụ trung tâm dữ liệu AI tại Mỹ (chi tiết)]]

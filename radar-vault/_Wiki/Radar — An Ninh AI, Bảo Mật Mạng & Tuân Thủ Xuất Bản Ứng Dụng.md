@@ -31,7 +31,7 @@ updated: 2026-12-03
 - Bộ sưu tập Jailbreaks tổng hợp các Prompt hệ thống và kỹ thuật can thiệp chính sách mô hình AI.
 - [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|App Store Compliance Playbook]] giúp tự động hóa việc rà soát ứng dụng mobile tránh bị Apple/Google từ chối.
 - Bộ công cụ bảo mật chuyên dụng biến AI đại lý thành chuyên gia kiểm thử xâm nhập (red-team) và săn lỗi nhận thưởng.
-- Xây dựng trung tâm vận hành an ninh mạng (SOC) mã nguồn mở hoàn toàn dựa trên đại lý AI với nhật ký quyết định có thể xem lại.
+- Xây dựng trung tâm vận hành [[Radar — CloudCover huy động vốn Series A triển khai phòng thủ mạng viễn thông|an ninh mạng]] (SOC) mã nguồn mở hoàn toàn dựa trên đại lý AI với nhật ký quyết định có thể xem lại.
 - Tổng hợp 32 kịch bản [[Radar — An ninh mạng AI, Đội ngũ SOC và Nghiên cứu Mẫu Prompt Jailbreak|prompt injection]] và jailbreak trên 26+ dòng mô hình AI nhằm phục vụ [[Radar — Nghiên cứu An toàn, Bảo mật, Công bằng & Xác thực AI (AI Safety, Security, Fairn|nghiên cứu an toàn]].
 - Cung cấp sổ tay và công cụ tự động quét 117 nguyên nhân từ chối ứng dụng trên App Store / [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|Google Play]] và kiểm tra 95 [[Radar — Quản trị và an toàn AI|quy định]] pháp lý.
 

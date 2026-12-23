@@ -21,7 +21,7 @@ Dưới đây là bản tổng hợp tin công nghệ đã được cập nhật
 # BẢN CẬP NHẬT TIN CÔNG NGHỆ
 
 * **Gỡ bỏ tính năng AI trên Instagram**: 
-    * Meta đã phải đảo ngược quyết định và loại bỏ tính năng cho phép người dùng sử dụng cú pháp @-mention tài khoản Instagram công khai để lấy ảnh làm tài liệu tham khảo cho AI tạo ảnh Muse Image. 
+    * Meta đã phải đảo ngược quyết định và loại bỏ tính năng cho phép người dùng sử dụng cú pháp @-mention tài khoản [[Radar — Meta phát triển tính năng Muse Network kết nối các đại lý AI cá nhân|Instagram]] công khai để lấy ảnh làm tài liệu tham khảo cho AI tạo ảnh Muse Image. 
     * Tính năng này bị chỉ trích vì xâm phạm quyền riêng tư khi không có cơ chế cảnh báo chủ tài khoản. 
     * Meta thừa nhận tính năng "chưa đạt kỳ vọng" và đã vô hiệu hóa nó sau làn sóng phản đối từ người dùng và các báo cáo từ TechCrunch, Puck News.
 * **Cáo buộc từ EU đối với Meta**: 

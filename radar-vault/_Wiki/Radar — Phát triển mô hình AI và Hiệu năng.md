@@ -11,7 +11,7 @@ aliases:
 - DeepSeek V4 Pro
 - Voxtral Mini TTS 3.1
 - SambaNova SN50
-updated: '2026-12-22'
+updated: '2026-12-23'
 status: draft
 source_count: 9
 ---
@@ -44,5 +44,6 @@ source_count: 9
 - [[2026-12-22_radar_DeepSeek_takes_OpenRouters_top|DeepSeek takes OpenRouter’s top three weekly spots]] · [link](https://www.aiaffairs.com/technology/deepseek-openrouter-top-three-weekly-models/) · 📅 Mon, 21 Dec 2026 09:20:54 +0000
 
 ## Liên quan
+- [[Radar — Điểm tin tổng hợp The Daily về các mô hình và công cụ AI mới]]
 - [[Radar — Kết quả đánh giá mô hình mã nguồn DeepSeek V4.1 Flash]]
 - [[Radar — Phát triển và Phân phối Mô hình Frontier]]

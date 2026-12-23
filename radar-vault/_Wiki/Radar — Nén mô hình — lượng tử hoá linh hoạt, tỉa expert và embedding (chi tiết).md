@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-12-03
+updated: '2026-12-23'
 ---
 
 # Nén mô hình — lượng tử hoá linh hoạt, tỉa expert và embedding — Chi tiết
@@ -30,3 +30,6 @@ updated: 2026-12-03
 - [[2026-11-21_radar_Why_Sub-4-Bit_Vision_CNNs_Coll|Why Sub-4-Bit Vision CNNs Collapse and Where Mixed-Precision Recovery Stops]] · [link](https://arxiv.org/abs/2611.23445) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_STEPQuant_When_and_Where_Error|STEPQuant: When and Where Errors Matter in Delta-Rule Recurrent State Quantization]] · [link](https://arxiv.org/abs/2609.38169) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Intelligent_Embedding_Pruning_|Intelligent Embedding Pruning for Large-Scale Recommendation Models]] · [link](https://arxiv.org/abs/2611.25288) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tối ưu hóa hiệu năng và Nén mô hình]]

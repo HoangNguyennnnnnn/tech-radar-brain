@@ -12,7 +12,7 @@ aliases:
 - An ninh thị giác
 - Intelligence
 - DesignArena
-updated: '2026-12-18'
+updated: '2026-12-23'
 status: draft
 source_count: 1
 ---
@@ -41,5 +41,6 @@ source_count: 1
 - [[2026-12-18_radar_OpenAIs_GPT-63_Astra_model_may|OpenAI’s GPT-6.3 Astra model may guess smartphone passwords by watching]] · [link](https://digestai.news/story/openais-gpt-6-3-astra-model-may-guess-smartphone-passwords-by-watching?utm_source=rss) · 📅 Wed, 16 Dec 2026 14:15:56 GMT
 
 ## Liên quan
+- [[Radar — Khả năng vượt trội và nguy cơ an ninh của mô hình GPT-6.3 Astra]]
 - [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI]]
 - [[Radar — Bản tin Tổng hợp An ninh Mạng, Doanh thu và Nghiên cứu AI]]

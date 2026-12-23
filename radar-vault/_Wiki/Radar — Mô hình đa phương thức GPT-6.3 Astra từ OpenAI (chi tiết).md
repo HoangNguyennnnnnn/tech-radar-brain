@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 14
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: '2026-12-20'
+updated: '2026-12-23'
 ---
 
 # Mô hình đa phương thức GPT-6.3 Astra từ OpenAI — Chi tiết
@@ -56,4 +56,5 @@ updated: '2026-12-20'
 - [[2026-12-12_radar_GPT-63_Astra_is_1_point_behind|GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task]] · [link](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) · 📅 Fri, 11 Dec 2026 21:12:51 +0000
 
 ## Liên quan
+- [[Radar — Khả năng vượt trội và nguy cơ an ninh của mô hình GPT-6.3 Astra]]
 - [[Radar — Phát triển và Kiểm soát Mô hình AI]]

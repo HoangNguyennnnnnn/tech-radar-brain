@@ -11,7 +11,7 @@ aliases:
 - Micro-Perturb
 - Peer Review AI
 - Code Generation
-updated: '2026-12-17'
+updated: '2026-12-23'
 status: draft
 source_count: 3
 ---
@@ -37,4 +37,5 @@ source_count: 3
 - [[2026-12-09_radar_Micro-Perturb_An_Automated_Per|Micro-Perturb: An Automated Perturbation-Based Framework for Evaluating LLMs on Table-Text Weakness Detection]] · [link](https://arxiv.org/abs/2612.13188) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Đánh giá chất lượng và hiệu năng mã nguồn do AI Coding Agent tạo ra]]
 - [[Radar — Hệ thống Benchmark Đánh giá AI Agent Chuyên biệt]]

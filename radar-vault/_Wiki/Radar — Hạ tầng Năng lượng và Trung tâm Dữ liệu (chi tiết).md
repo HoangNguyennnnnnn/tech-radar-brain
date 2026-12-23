@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-20
+updated: '2026-12-23'
 ---
 
 # Hạ tầng Năng lượng và Trung tâm Dữ liệu — Chi tiết
@@ -24,3 +24,6 @@ Nhu cầu [[Radar — Hạ tầng, Phần cứng và Năng lượng|năng lượ
 - [[2026-12-20_radar_Amazon_plans_to_invest_in_Vist|Amazon plans to invest in Vistra’s 12-reactor AI project]] · [link](https://www.aiaffairs.com/markets/amazon-vistra-beaver-valley-small-modular-reactors/) · 📅 Sat, 19 Dec 2026 03:10:54 +0000
 - [[2026-12-20_radar_Metas_Louisiana_AI_campus_trig|Meta’s Louisiana AI campus triggers $15B energy buildout]] · [link](https://digestai.news/story/entergy-approves-meta-data-center-plan-amid-baaja-dispute?utm_source=rss) · 📅 Fri, 18 Dec 2026 02:01:55 GMT
 - [[2026-12-19_radar_Japan_plans_data_centre_safegu|Japan plans data centre safeguards near homes by mid-2027]] · [link](https://www.aiaffairs.com/government/japan-data-centre-community-guidelines-2027/) · 📅 Fri, 18 Dec 2026 12:30:56 +0000
+
+## Liên quan
+- [[Radar — Tác động môi trường và năng lượng từ các trung tâm dữ liệu AI]]

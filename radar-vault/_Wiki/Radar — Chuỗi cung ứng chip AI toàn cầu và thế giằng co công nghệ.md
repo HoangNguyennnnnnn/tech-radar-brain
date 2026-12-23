@@ -1,14 +1,18 @@
 ---
-type: note
+aliases:
+- Chuỗi cung ứng chip
+- TSMC
+- ASML
+- Mỹ-Trung
+source_count: 1
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-aliases: ["Chuỗi cung ứng chip", "TSMC", "ASML", "Mỹ-Trung"]
+type: note
 updated: '2026-12-21'
-status: draft
-source_count: 1
 ---
 
 # Chuỗi cung ứng chip AI toàn cầu và thế giằng co công nghệ
@@ -18,7 +22,7 @@ source_count: 1
 ## Điểm chính
 
 - Toàn bộ ngành công nghiệp AI toàn cầu bị phụ thuộc vào một nhóm nhỏ công ty: Nvidia, TSMC, ASML, Samsung và SK Hynix.
-- Mỹ tiếp tục siết chặt kiểm soát xuất khẩu khiến căng thẳng công nghệ Mỹ - Trung leo thang.
+- Mỹ tiếp tục siết chặt kiểm soát xuất khẩu khiến căng thẳng công nghệ [[Radar — Siết chặt xuất khẩu chip AI sang Trung Quốc|Mỹ - Trung]] leo thang.
 - Các tập đoàn Trung Quốc (như Alibaba, Tencent) đang tích cực tìm kiếm các giải pháp tính toán thay thế để lách hạn chế.
 
 ## Chi tiết

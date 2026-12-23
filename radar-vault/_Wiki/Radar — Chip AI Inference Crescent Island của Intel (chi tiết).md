@@ -18,7 +18,7 @@ updated: 2026-12-21
 
 CEO [[Radar — Chip AI Inference Crescent Island của Intel|Lip-Bu Tan]] của Intel công bố một khách hàng duy nhất đã cam kết đơn đặt hàng trị giá gần 2,2 tỷ USD cho dòng GPU AI [[Radar — Chip AI Inference Crescent Island của Intel|Crescent Island]] sắp ra mắt của công ty, và dự kiến sẽ có khách hàng hyperscale thứ hai nối tiếp. 
 
-Crescent Island là dòng chip được Intel thiết kế tối ưu riêng cho các tác vụ suy luận (AI inference). Thay vì sử dụng bộ nhớ băng thông cao (HBM) đắt đỏ, chip tích hợp tới 480GB bộ nhớ LPDDR5X công suất thấp, đạt 1,3 Petaflops hiệu năng tính toán FP8 với mức tiêu thụ điện năng chỉ 350W. Phó Chủ tịch Intel John Pitzer lưu ý rằng công ty đang lo ngại về nguy cơ thiếu hụt năng lực sản xuất để đáp ứng đủ nhu cầu đặt hàng cho năm 2027.
+[[Radar — Chip AI Inference Crescent Island của Intel|Crescent Island]] là dòng chip được Intel thiết kế tối ưu riêng cho các tác vụ suy luận (AI inference). Thay vì sử dụng bộ nhớ băng thông cao (HBM) đắt đỏ, chip tích hợp tới 480GB bộ nhớ LPDDR5X công suất thấp, đạt 1,3 Petaflops hiệu năng tính toán FP8 với mức tiêu thụ điện năng chỉ 350W. Phó Chủ tịch Intel John Pitzer lưu ý rằng công ty đang lo ngại về nguy cơ thiếu hụt năng lực sản xuất để đáp ứng đủ nhu cầu đặt hàng cho năm 2027.
 
 ---
 

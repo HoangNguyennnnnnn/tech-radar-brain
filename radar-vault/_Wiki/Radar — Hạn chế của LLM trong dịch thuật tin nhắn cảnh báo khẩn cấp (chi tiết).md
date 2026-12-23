@@ -16,7 +16,7 @@ updated: 2026-12-22
 
 ## Tổng hợp đầy đủ
 
-Nghiên cứu đi sâu vào tính an toàn của việc áp dụng LLM để dịch tự động các thông báo thiên tai, thảm họa ([[Radar — Hạn chế của LLM trong dịch thuật tin nhắn cảnh báo khẩn cấp|emergency warnings]]). Phân tích lỗi theo chuẩn MQM trên dữ liệu CrisiText cho thấy một thực tế đáng quan ngại: LLM có thể tạo ra bản dịch trôi chảy nhưng lại dịch sai các từ khóa chí mạng (như hướng di chuyển sơ tán hay loại nguy hiểm). Nghiên cứu khẳng định việc tin tưởng tuyệt đối vào bản dịch AI hoặc dùng AI để tự giám sát bản dịch trong kịch bản ứng phó sự cố khẩn cấp vẫn chứa đựng nhiều [[Radar — Quản trị và an toàn AI|rủi ro]] tiềm ẩn.
+Nghiên cứu đi sâu vào tính an toàn của việc áp dụng LLM để dịch tự động các thông báo thiên tai, thảm họa ([[Radar — Hạn chế của LLM trong dịch thuật tin nhắn cảnh báo khẩn cấp|emergency warnings]]). Phân tích lỗi theo chuẩn MQM trên dữ liệu [[Radar — Hạn chế của LLM trong dịch thuật tin nhắn cảnh báo khẩn cấp|CrisiText]] cho thấy một thực tế đáng quan ngại: LLM có thể tạo ra bản dịch trôi chảy nhưng lại dịch sai các từ khóa chí mạng (như hướng di chuyển sơ tán hay loại nguy hiểm). Nghiên cứu khẳng định việc tin tưởng tuyệt đối vào bản dịch AI hoặc dùng AI để tự giám sát bản dịch trong kịch bản ứng phó sự cố khẩn cấp vẫn chứa đựng nhiều [[Radar — Quản trị và an toàn AI|rủi ro]] tiềm ẩn.
 
 ---
 

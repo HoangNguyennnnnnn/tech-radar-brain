@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-05'
+updated: '2026-12-23'
 ---
 
 # Thảo luận, Triết lý & Góc nhìn về Trí tuệ Nhân tạo
@@ -40,6 +40,7 @@ updated: '2026-12-05'
 - [[2026-07-23_radar_Making|Making]] · [link](https://beej.us/blog/data/ai-making/) · 📅 Wed, 22 Jul 2026 15:33:48 +0000
 
 ## Liên quan
+- [[Radar — Nhận thức về giá trị kỹ năng lập trình và tác động của AI trong phát triển phần]]
 - [[Radar — Rủi ro Lừa đảo, Tấn công Trọng số và Vi phạm Quyền Phép Truy cập Web của AI]]
 - [[Radar — 3. Đánh giá, Kiểm định & Rủi ro AI]]
 - [[Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng (chi tiết)]]

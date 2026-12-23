@@ -93,7 +93,7 @@ Kiểu MoveBench:    "phân phối nơi nó có thể ở" → chấm bằng ENE
 
 ## Ứng dụng
 
-Thiết kế khu bảo tồn và hành lang di cư, dự báo xung đột người–động vật (đường [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]], nông trại), đánh giá tác động biến đổi khí hậu lên tuyến di chuyển.
+Thiết kế khu bảo tồn và hành lang di cư, dự báo xung đột người–động vật (đường [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]], nông trại), đánh giá tác động biến đổi [[Radar — Tác động môi trường và năng lượng từ các trung tâm dữ liệu AI|khí hậu]] lên tuyến di chuyển.
 
 ## Liên quan
 - [[Step-selection function (SSF, iSSF)]] · [[Energy score (thước đo dự báo xác suất)]]

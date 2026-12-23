@@ -28,7 +28,7 @@ Dưới đây là bản note tổng hợp tin công nghệ đã được tích h
     *   Nền tảng HackerOne ghi nhận kỷ lục 90.000 báo cáo hợp lệ trong năm qua.
     *   Tuy nhiên, việc kẻ xấu/người dùng dùng công cụ AI tự tạo báo cáo khiến các nhà phát triển mã nguồn mở bị quá tải trầm trọng: Dự án cURL báo cáo khối lượng công việc tăng gấp 7 lần; Nextcloud và Google phải điều chỉnh hoặc dừng chương trình trả thưởng cho mã nguồn mở.
 
-*   **Lỗ hổng bảo mật thực tế trên công cụ AI:**
+*   **[[Radar — Cloudflare ra mắt Autonomous WAF ứng phó đợt tấn công bằng đại lý AI|Lỗ hổng bảo mật]] thực tế trên công cụ AI:**
     *   Nhà nghiên cứu Paul phát hiện lỗ hổng trên dịch vụ Punctual của Google Gemini: Cho phép người dùng chưa đăng nhập nhận được luồng cập nhật tiêu đề cuộc hội thoại riêng tư của người khác chỉ bằng 4 yêu cầu HTTP. Google đã khắc phục sự cố sau 70 ngày nhận báo cáo.
 
 *   **Phản ứng của chính phủ và các sự cố an ninh mạng:**

@@ -57,37 +57,37 @@ Like Loading...
 
 Recent Comments 
 
-| | Anonymous on More posts, repositories,… |
+| | Andrey Tsvetkov on A digestion of unit distance… |
 |---|---|
-| | jenfns on More posts, repositories,… |
-| | twinheterodox on More posts, repositories,… |
-| | Anonymous on Lean kernel challenge –… |
-| | Xiangyu Guo on A motivated explanation of the… |
-| | Anonymous on More posts, repositories,… |
-| | Anonymous on More posts, repositories,… |
-| | Anonymous on More posts, repositories,… |
-| | Anonymous on A motivated explanation of the… |
-| | old-bielefelder on Lean kernel challenge –… |
-| | Lean kernel challeng… on SAIR competition – Lean… |
-| | Anonymous on More posts, repositories,… |
-| | twinheterodox on A motivated explanation of the… |
-| | Xiangyu Guo on A motivated explanation of the… |
-| | Anonymous on More posts, repositories,… | 
+| | Anonymous on New SAIR competition: the Unde… |
+| | Grigori Avramidi on New SAIR competition: the Unde… |
+| | Anonymous on New SAIR competition: the Unde… |
+| | Anonymous on Who owns the embedding of your… |
+| | AC Evoy on A sketch of the proof of non-e… |
+| | Daniel Pezzi on New SAIR competition: the Unde… |
+| | jmdpark on New SAIR competition: the Unde… |
+| | old-bielefelder on New SAIR competition: the Unde… |
+| | curious on Who owns the embedding of your… |
+| | twinheterodox on Who owns the embedding of your… |
+| | Anonymous on Even more of my interviews and… |
+| | Hernan on Unforced Euler singularity, un… |
+| | Celeste on Who owns the embedding of your… |
+| | Anonymous on Finite-Time Singularity Format… | 
 
 Top Posts 
-A motivated explanation of the negative solution to the invariant subspace problem 
-Lean kernel challenge - stage 1 report 
-A Severe Misalignment of AI in Mathematics 
+Who owns the embedding of your mathematics? 
 New SAIR competition: the Understanding challenge 
-More posts, repositories, interviews 
 G.R.H. Polymath 
-What mathematicians should know about the Lean Theorem Prover: questions of reliability and AI 
+A Severe Misalignment of AI in Mathematics 
 Unforced Euler singularity, unforced Navier-Stokes singularity, and the Generalized Riemann Hypothesis 
+The Future of Mathematics 
+On a Physicist's Version of Proofs and Prompts 
 Career advice 
-Anonymath.ai 
+Even more of my interviews and talks 
+What mathematicians should know about the Lean Theorem Prover: questions of reliability and AI 
 
 Archives 
-December 2026 (8) 
+December 2026 (4) 
 November 2026 (19) 
 October 2026 (43) 
 September 2026 (39) 
@@ -319,10 +319,10 @@ March 2007 (9)
 February 2007 (4) 
 
 Categories 
-expository (335) tricks (13) 
+expository (334) tricks (13) 
 
-guest blog (72) 
-Mathematics (990) math.AC (9) 
+guest blog (71) 
+Mathematics (989) math.AC (9) 
 math.AG (45) 
 math.AP (123) 
 math.AT (17) 
@@ -332,7 +332,7 @@ math.CT (9)
 math.CV (40) 
 math.DG (37) 
 math.DS (90) 
-math.FA (25) 
+math.FA (24) 
 math.GM (53) 
 math.GN (21) 
 math.GR (92) 
@@ -353,15 +353,15 @@ math.SG (4)
 math.SP (48) 
 math.ST (11) 
 
-non-technical (255) admin (49) 
-advertising (112) 
+non-technical (252) admin (49) 
+advertising (110) 
 diversions (8) 
-media (27) journals (5) 
+media (26) journals (5) 
 
 obituary (15) 
 
-opinion (77) 
-paper (279) book (24) 
+opinion (75) 
+paper (278) book (24) 
 Companion (13) 
 update (27) 
 
@@ -391,6 +391,7 @@ Logic reading seminar (8)
 
 The sciences (1) 
 travel (26) 
+Uncategorized (1) 
 
 additive combinatorics AI approximate groups arithmetic progressions Artificial Intelligence Ben Green Cauchy-Schwarz central limit theorem Chowla conjecture compressed sensing correspondence principle distributions divisor function eigenvalues Elias Stein Emmanuel Breuillard entropy equidistribution Erdos ergodic theory Euler equations exponential sums finite fields Fourier transform Freiman's theorem Gowers uniformity norm Gowers uniformity norms graph theory Gromov's theorem GUE Hilbert's fifth problem ICM incompressible Euler equations inverse conjecture Joni Teravainen Kaisa Matomaki Kakeya conjecture Lie algebras Lie groups Liouville function Littlewood-Offord problem Maksym Radziwill Mobius function Navier-Stokes equations nilpotent groups nilsequences nonstandard analysis Paul Erdos politics polymath1 polymath8 Polymath15 polynomial method polynomials prime gaps prime numbers prime number theorem random matrices randomness Ratner's theorem regularity lemma Ricci flow Riemann zeta function SAIR Schrodinger equation Shannon entropy sieve theory structure Szemeredi's theorem Tamar Ziegler UCLA ultrafilters universality Van Vu Yitang Zhang 
 The Polymath Blog 

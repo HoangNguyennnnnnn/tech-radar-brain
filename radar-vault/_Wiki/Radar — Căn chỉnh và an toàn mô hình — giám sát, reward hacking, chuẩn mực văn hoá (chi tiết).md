@@ -16,7 +16,7 @@ updated: 2026-12-04
 
 ## Tổng hợp đầy đủ
 
-13 bài arXiv về căn chỉnh, giám sát và đánh giá an toàn mô hình ngôn ngữ.
+13 bài arXiv về căn chỉnh, giám sát và [[Radar — Anthropic công bố hai báo cáo kỹ thuật về căn chỉnh và đánh giá Claude|đánh giá an toàn]] mô hình ngôn ngữ.
 
 - Dùng [[Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt|tối ưu prompt]] để reward hacking trở nên 'đọc được': tăng phần thưởng bằng sửa chỉ dẫn thay vì trọng số, nên cách lách hàm thưởng hiện ra thành chữ. [[2026-12-01_radar_Prompt_Optimization_Makes_Rewa|nguồn]]
 - Dấu hiệu của 'cỗ máy nói dối': phân tích 5.404 phát ngôn từ 150 ván Ma sói (phiên bản Trung Quốc) do 12 mô hình chơi, so sói thường với dân làng thường. [[2026-11-27_radar_Tells_of_a_Lying_Machine_Analy|nguồn]]

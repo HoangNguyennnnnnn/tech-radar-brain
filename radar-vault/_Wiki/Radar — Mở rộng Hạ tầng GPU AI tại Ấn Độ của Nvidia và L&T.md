@@ -1,5 +1,10 @@
 ---
-aliases: ["Larsen & Toubro", "LTN Compute", "Vyoma.AI", "Chennai GPU Cluster"]
+type: note
+aliases:
+- Larsen & Toubro
+- LTN Compute
+- Vyoma.AI
+- Chennai GPU Cluster
 source_count: 1
 status: draft
 tags:
@@ -7,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-15'
+updated: '2026-12-23'
 ---
 
 # Mở rộng Hạ tầng GPU AI tại Ấn Độ của Nvidia và L&T
@@ -30,4 +34,5 @@ updated: '2026-12-15'
 - [[2026-12-15_radar_Nvidia_buys_14_of_Larsen_Toubr|Nvidia buys 14% of Larsen & Toubro’s AI unit for ₹218.60 crore]] · [link](https://www.aiaffairs.com/markets/nvidia-stake-larsen-toubro-ltn-compute/) · 📅 Mon, 14 Dec 2026 17:35:57 +0000
 
 ## Liên quan
+- [[Radar — HCLTech thành lập trung tâm thử nghiệm AMD AI Factory Hub tại Ấn Độ]]
 - [[Radar — Hạ tầng đám mây- Đầu tư tỷ đô tại Ấn Độ, Neoclouds và Siết chặt quản lý tại Châu (chi tiết)]]

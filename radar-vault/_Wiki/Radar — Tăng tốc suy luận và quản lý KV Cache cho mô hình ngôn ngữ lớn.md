@@ -13,7 +13,7 @@ aliases:
 - SinkLoop
 - ReTree
 - Ocyroe
-updated: '2026-12-20'
+updated: '2026-12-23'
 status: draft
 source_count: 5
 ---
@@ -41,6 +41,7 @@ source_count: 5
 - [[2026-12-18_radar_Ocyroe_Learning_and_Verifying_|Ocyroe: Learning and Verifying Draft Trees for Long-Horizon Speculative Decoding]] · [link](https://arxiv.org/abs/2612.26162) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khôi phục Attention Sink cho mô hình ngôn ngữ lai Hybrid LLM]]
 - [[Radar — Tối ưu hóa hiệu năng suy luận LLM và quản lý bộ nhớ cache]]
 - [[Radar — Tăng tốc phục vụ LLM — speculative decoding, KV cache, sparse attention]]
 - [[Radar — Nén bộ nhớ KV-Cache tự động cho mô hình ngôn ngữ lớn (chi tiết)]]

@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["Alpha Factors", "Grounded LLM Agents", "Knowledge Graph", "Systematic Investing", "Literature-Grounded"]
-updated: 2026-12-18
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- Alpha Factors
+- Grounded LLM Agents
+- Knowledge Graph
+- Systematic Investing
+- Literature-Grounded
+updated: '2026-12-23'
 status: draft
 source_count: 1
 ---
@@ -24,3 +33,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-18_radar_Grounding_Beats_Evolution_An_A|Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research]] · [link](https://arxiv.org/abs/2612.25399) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Can thiệp và dự báo hành vi trên mô hình ngôn ngữ đóng băng]]

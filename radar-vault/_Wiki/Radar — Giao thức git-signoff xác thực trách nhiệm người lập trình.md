@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - git-signoff
 - Git Signoff Attestation
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-12
+updated: '2026-12-23'
 ---
 
 # Giao thức git-signoff xác thực trách nhiệm người lập trình
@@ -33,3 +33,6 @@ updated: 2026-12-12
 
 ## Nguồn (1)
 - [[2026-12-10_radar_git-signoff_Bringing_Human_Acc|git-signoff: Bringing Human Accountability Back to Agent-Powered Research]] · [link](https://arxiv.org/abs/2612.13894) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Đánh giá chất lượng và hiệu năng mã nguồn do AI Coding Agent tạo ra]]

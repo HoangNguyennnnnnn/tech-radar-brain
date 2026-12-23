@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - chẩn đoán hình ảnh
 - chụp CT
@@ -16,8 +17,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-20'
+updated: '2026-12-23'
 ---
 
 # AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh
@@ -55,5 +55,6 @@ updated: '2026-12-20'
 - [[2026-11-21_radar_CAG-VLM_Fine-Tuning_of_a_Large|CAG-VLM: Fine-Tuning of a Large-Scale Model to Recognize Angiographic Images for Next-Generation Diagnostic Systems]] · [link](https://arxiv.org/abs/2505.04964) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — 6. Ứng dụng AI trong Khoa học & Y tế]]
 - [[Radar — Nghiên cứu AI trong Y tế và Khoa học]]
 - [[Radar — AI trong Chẩn đoán Hình ảnh Y tế và Phẫu thuật]]

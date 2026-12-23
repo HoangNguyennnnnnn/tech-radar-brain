@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-08
+updated: '2026-12-23'
 ---
 
 # AMD thâu tóm nhà phát triển phần mềm mô phỏng Robotec.ai — Chi tiết
@@ -22,3 +22,6 @@ Hãng sản xuất chip AMD đã công bố thương vụ thâu tóm [[Radar —
 
 ## Nguồn (1)
 - [[2026-12-08_radar_AMD_acquires_robotics_simulati|AMD acquires robotics simulation developer Robotec.ai]] · [link](https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/) · 📅 Mon, 07 Dec 2026 22:08:42 +0000
+
+## Liên quan
+- [[Radar — HCLTech thành lập trung tâm thử nghiệm AMD AI Factory Hub tại Ấn Độ]]

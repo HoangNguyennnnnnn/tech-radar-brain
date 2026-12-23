@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Thị trường IPO
 - Xu hướng Đầu tư Công nghệ
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-07-13'
+updated: '2026-12-23'
 ---
 
 # Tài chính Công nghệ: Thương vụ IPO Lịch sử & Mô hình Vốn ngành Bán dẫn
@@ -42,6 +42,7 @@ updated: '2026-07-13'
 - [[2026-07-02_radar_Ashton_Kutcher_leaving_Sound_V|Ashton Kutcher leaving Sound Ventures to launch new VC firm with Morgan Beller]] · [link](https://techcrunch.com/2026/07/01/ashton-kutcher-leaving-sound-ventures-to-launch-new-vc-firm-with-morgan-beller/) · 📅 Wed, 01 Jul 2026 18:47:22 +0000
 
 ## Liên quan
+- [[Radar — Anthropic gia nhập chỉ số Nasdaq 100 và điều chỉnh cấu trúc công ty]]
 - [[Radar — Robot nhân hình và làn sóng đổ vốn từ thị trường tài chính (chi tiết)]]
 - [[Radar — Biến động Nhân sự, Đầu tư & Doanh nghiệp Công nghệ]]
 - [[Radar — Thị trường Startup, Tài chính và Xu hướng Định giá AI (chi tiết)]]

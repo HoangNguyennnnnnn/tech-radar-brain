@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - TAP
 - Fool’s Gold
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-21'
+updated: '2026-12-23'
 ---
 
 # Kiểm chứng, Bảo mật và Quản trị AI
@@ -51,6 +51,7 @@ updated: '2026-12-21'
 - [[2026-12-16_radar_Verification_of_the_AlpögeAnon|Verification of the Alpöge–Anonymous–Claude Lean Proofs]] · [link](https://math.mit.edu/~drew/alpoge-anon-claude/index.html) · 📅 Tue, 15 Dec 2026 00:05:28 +0000
 
 ## Liên quan
+- [[Radar — Bảo mật và An toàn mô hình AI]]
 - [[Radar — Kiểm chứng, đánh giá và an toàn AI]]
 - [[Radar — Rủi ro và bảo mật trong AI]]
 - [[Radar — Rủi ro bảo mật và Đạo đức trong AI]]

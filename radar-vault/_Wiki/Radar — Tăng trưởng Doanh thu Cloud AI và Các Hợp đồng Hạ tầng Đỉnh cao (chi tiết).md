@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-12-21'
+updated: '2026-12-23'
 status: draft
 source_count: 3
 ---
@@ -26,4 +26,5 @@ Lĩnh vực hạ tầng đám mây cho AI đang chứng kiến sự bùng nổ t
 - [[2026-12-15_radar_CoreWeave_closes_43_billion_lo|CoreWeave closes $4.3 billion loan secured by chips used for Meta]] · [link](https://www.aiaffairs.com/markets/coreweave-closes-4-3-billion-loan-meta-contract/) · 📅 Mon, 14 Dec 2026 14:55:55 +0000
 
 ## Liên quan
+- [[Radar — Oracle cung cấp dữ liệu AI đám mây cho trung tâm SI Workforce Hub]]
 - [[Radar — Kinh tế AI và Tăng trưởng doanh nghiệp]]

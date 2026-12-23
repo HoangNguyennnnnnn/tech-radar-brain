@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Bun 1.5
 - Claude Code
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: 2026-12-21
+updated: '2026-12-23'
 ---
 
 # Trình biên dịch AOT và ngôn ngữ lập trình xác minh mới từ Bun và Anthropic
@@ -34,3 +34,6 @@ updated: 2026-12-21
 ## Nguồn (2)
 - [[2026-12-21_radar_Anthropics_Bun_15_adds_AOT_com|Anthropic's Bun 1.5 adds AOT compiler, cuts Claude Code memory and CPU by 40%]] · [link](https://digestai.news/story/anthropic-s-bun-1-5-adds-aot-compiler-cuts-claude-code-memory-and-cpu?utm_source=rss) · 📅 Sun, 20 Dec 2026 18:55:01 GMT
 - [[2026-12-20_radar_Anthropic_releases_Rattle_a_ve|Anthropic releases Rattle, a verified Rust-like language for AI-era code]] · [link](https://digestai.news/story/anthropic-releases-rattle-a-rust-like-language-for-verified-code?utm_source=rss) · 📅 Fri, 18 Dec 2026 16:15:01 GMT
+
+## Liên quan
+- [[Radar — Phân tích độc lập mã nguồn ngôn ngữ lập trình Rattle của Anthropic]]

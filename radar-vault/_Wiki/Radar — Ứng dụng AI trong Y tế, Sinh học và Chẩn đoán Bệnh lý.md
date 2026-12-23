@@ -1,8 +1,22 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["Parkinson Fall Alert", "ProtT5", "Permuted Tuning", "InfiMed2", "Medical MLLM", "Agentic AI Clinical Trials", "Evidence-Bottleneck Agent", "DuET-MD", "Agentic-TPH", "Medical SysOne"]
-updated: 2026-12-21
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- Parkinson Fall Alert
+- ProtT5
+- Permuted Tuning
+- InfiMed2
+- Medical MLLM
+- Agentic AI Clinical Trials
+- Evidence-Bottleneck Agent
+- DuET-MD
+- Agentic-TPH
+- Medical SysOne
+updated: '2026-12-23'
 status: draft
 source_count: 10
 ---
@@ -36,3 +50,6 @@ source_count: 10
 - [[2026-12-04_radar_Predicting_falls_and_near_fall|Predicting falls and near falls with wearable IMU and ECG in parkinson]] · [link](https://arxiv.org/abs/2612.03135) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_Permuted_Evolutionary_Tuning_I|Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction]] · [link](https://arxiv.org/abs/2612.04304) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_InfiMed2_Medical_MLLMs_from_He|InfiMed2: Medical MLLMs from Heterogeneous Evidence and Stability-Aware Explanatory Supervision]] · [link](https://arxiv.org/abs/2609.34798) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — 6. Ứng dụng AI trong Khoa học & Y tế]]

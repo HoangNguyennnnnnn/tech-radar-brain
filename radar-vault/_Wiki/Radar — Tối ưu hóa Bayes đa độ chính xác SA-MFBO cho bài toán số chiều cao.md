@@ -11,7 +11,7 @@ aliases:
 - High-Dimensional Optimisation
 - Directional Search
 - Black-Box
-updated: '2026-12-15'
+updated: '2026-12-23'
 status: draft
 source_count: 1
 ---
@@ -35,4 +35,5 @@ source_count: 1
 - [[2026-12-15_radar_Local_Beats_Global_Exploiting_|Local Beats Global: Exploiting Low-Fidelity Structure in High-Dimensional Multi-Fidelity Bayesian Optimisation]] · [link](https://arxiv.org/abs/2612.17688) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Phương pháp tối ưu hóa bộ kiểm thử và kiểm định an toàn hệ thống ML]]
 - [[Radar — Mô hình Sinh Flow Matching trong Khoa học Tự nhiên & Vũ trụ]]

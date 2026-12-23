@@ -11,7 +11,7 @@ aliases:
 - Koopman Flow Maps
 - PDE Autonomous Reasoning
 - Interpretability
-updated: '2026-12-12'
+updated: '2026-12-23'
 status: draft
 source_count: 4
 ---
@@ -38,6 +38,7 @@ source_count: 4
 - [[2026-12-10_radar_Koopman_Flow_Maps_Mode_Structu|Koopman Flow Maps: Mode Structure for Flow Map Matching]] · [link](https://arxiv.org/abs/2612.14356) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tích hợp ràng buộc vật lý và cấu trúc tri thức vào AI tạo sinh]]
 - [[Radar — Nghiên cứu Tối ưu hóa Kiến trúc Transformer & Học máy (Transformer Optimization (chi tiết)]]
 - [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông (chi tiết)]]
 - [[Radar — Ứng dụng AI trong Công nghiệp, Truyền thông và Phân tích Học thuật]]

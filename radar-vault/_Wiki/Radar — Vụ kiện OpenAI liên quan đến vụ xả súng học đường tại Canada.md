@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - OpenAI
 - ChatGPT
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-17'
+updated: '2026-12-23'
 ---
 
 # Vụ kiện OpenAI liên quan đến vụ xả súng học đường tại Canada
@@ -39,4 +39,5 @@ updated: '2026-12-17'
 - [[2026-12-17_radar_Families_sue_OpenAI_over_ChatG|Families sue OpenAI over ChatGPT’s alleged role in school shooting planning]] · [link](https://digestai.news/story/families-sue-openai-over-chatgpts-alleged-role-in-school-shooting-plan?utm_source=rss) · 📅 Wed, 16 Dec 2026 03:00:26 GMT
 
 ## Liên quan
+- [[Radar — OpenAI mở văn phòng tại Toronto và mở rộng nhân sự tại Canada]]
 - [[Radar — Cơ chế can thiệp an toàn và ngăn chặn hành vi vi phạm]]

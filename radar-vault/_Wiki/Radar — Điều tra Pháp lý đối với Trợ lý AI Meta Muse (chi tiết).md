@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 2
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-type: note
-updated: 2026-12-15
+updated: '2026-12-23'
 ---
 
 # Điều tra Pháp lý đối với Trợ lý AI Meta Muse — Chi tiết
@@ -25,3 +25,7 @@ Tại Vương quốc Anh, cơ quan quản lý CMA đã ban hành lệnh tạm th
 ## Nguồn (2)
 - [[2026-12-15_radar_Florida_subpoenas_Meta_over_re|Florida subpoenas Meta over reports Muse accessed private messages]] · [link](https://www.aiaffairs.com/government/florida-subpoenas-meta-muse-private-messages/) · 📅 Tue, 15 Dec 2026 01:20:56 +0000
 - [[2026-12-15_radar_UK_watchdog_orders_Meta_to_kee|UK watchdog orders Meta to keep rival AI assistants on WhatsApp]] · [link](https://www.aiaffairs.com/government/uk-cma-orders-meta-rival-ai-agents-whatsapp/) · 📅 Mon, 14 Dec 2026 21:05:55 +0000
+
+## Liên quan
+- [[Radar — Cảnh báo rủi ro quyền riêng tư đối với dịch vụ Meta Muse tại Hà Lan]]
+- [[Radar — Meta phát triển tính năng Muse Network kết nối các đại lý AI cá nhân]]

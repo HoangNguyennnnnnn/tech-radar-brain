@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 2
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-07-13
+updated: '2026-12-23'
 ---
 
 # OpenAI Thay đổi Chiến lược Sản phẩm Tiêu dùng — Chi tiết
@@ -24,3 +24,6 @@ updated: 2026-07-13
 ## Nguồn (2)
 - [[2026-07-12_radar_OpenAI_bets_on_families_as_Cha|OpenAI bets on families as ChatGPT goes deeper into households]] · [link](https://techcrunch.com/2026/07/11/openai-bets-on-families-as-chatgpt-goes-deeper-into-households/) · 📅 Sat, 11 Jul 2026 14:13:00 +0000
 - [[2026-07-12_radar_OpenAIs_Atlas_browser_doesnt_m|OpenAI's Atlas browser doesn't make it to its first birthday]] · [link](https://www.theregister.com/ai-and-ml/2026/07/10/openais-atlas-browser-doesnt-make-it-to-its-first-birthday/5269818) · 📅 Fri, 10 Jul 2026 16:59:00 +0200
+
+## Liên quan
+- [[Radar — OpenAI mở văn phòng tại Toronto và mở rộng nhân sự tại Canada]]

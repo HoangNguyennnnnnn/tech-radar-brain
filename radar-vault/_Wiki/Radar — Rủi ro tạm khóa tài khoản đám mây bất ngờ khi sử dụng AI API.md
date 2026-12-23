@@ -12,7 +12,7 @@ aliases:
 - Ngắt dịch vụ cloud
 - Khóa tài khoản Google
 - Azure
-updated: '2026-12-18'
+updated: '2026-12-23'
 status: draft
 source_count: 2
 ---
@@ -42,5 +42,6 @@ source_count: 2
 - [[2026-12-18_radar_Ask_HN_Google_disabled_my_comp|Ask HN: Google disabled my company's billing mail out of the blue]] · [link](https://news.ycombinator.com/item?id=50936177) · 📅 Thu, 17 Dec 2026 14:24:41 +0000
 
 ## Liên quan
+- [[Radar — Tranh cãi quanh bài viết bị gỡ của Google Cloud về lưu lượng truy cập web]]
 - [[Radar — Sự cố Gián đoạn Dịch vụ Microsoft 365]]
 - [[Radar — Quản lý Pháp lý và Giám sát AI Chatbot tại Anh và Châu Âu (chi tiết)]]

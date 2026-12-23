@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Force Chain Simulator", "Plastic Disk", "Steve Mould", "Codex", "Gemini", "Web Application"]
-updated: 2026-12-08
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Force Chain Simulator
+- Plastic Disk
+- Steve Mould
+- Codex
+- Gemini
+- Web Application
+updated: '2026-12-23'
 status: draft
 source_count: 1
 ---
@@ -24,3 +34,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-08_radar_Show_HN_Plastic_disk_force_cha|Show HN: Plastic disk force chain simulator]] · [link](https://forcechains.jkool.dev/) · 📅 Fri, 04 Dec 2026 19:15:57 +0000
+
+## Liên quan
+- [[Radar — Ứng dụng AI trong thiết kế và phát minh vật liệu mới]]

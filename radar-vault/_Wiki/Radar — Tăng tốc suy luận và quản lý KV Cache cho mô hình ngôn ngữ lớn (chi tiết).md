@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-18
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-23'
 status: draft
 source_count: 5
 ---
@@ -22,3 +26,6 @@ Suy luận trên đoạn ngữ cảnh dài (Long-Context) và gọi công cụ �
 - [[2026-12-18_radar_SinkLoop_Aligned_Shallow-Prefi|SinkLoop: Aligned Shallow-Prefill KV Reuse for Long-Context Recurrent-Depth Language ModelsZuowei Zhang, Xiaotian Li, Siyuan Li, Te Sun, Shipeng Luo, Chenghao Sun, Hanbo Song]] · [link](https://arxiv.org/abs/2612.26528) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 - [[2026-12-18_radar_ReTree_Reusing_Target-Scored_B|ReTree: Reusing Target-Scored Branches for Training-Free Speculative Decoding to Accelerate LLM Inference]] · [link](https://arxiv.org/abs/2612.26034) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 - [[2026-12-18_radar_Ocyroe_Learning_and_Verifying_|Ocyroe: Learning and Verifying Draft Trees for Long-Horizon Speculative Decoding]] · [link](https://arxiv.org/abs/2612.26162) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Khôi phục Attention Sink cho mô hình ngôn ngữ lai Hybrid LLM]]

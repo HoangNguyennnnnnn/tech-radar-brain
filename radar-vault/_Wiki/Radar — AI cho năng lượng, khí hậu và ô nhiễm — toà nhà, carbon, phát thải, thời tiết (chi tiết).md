@@ -7,7 +7,7 @@ tags:
 - radar-kind/nghiên-cứu
 - radar-detail
 type: note
-updated: 2026-12-04
+updated: '2026-12-23'
 ---
 
 # AI cho năng lượng, khí hậu và ô nhiễm — toà nhà, carbon, phát thải, thời tiết — Chi tiết
@@ -16,7 +16,7 @@ updated: 2026-12-04
 
 ## Tổng hợp đầy đủ
 
-5 bài arXiv dùng AI cho các bài toán năng lượng, khí hậu và môi trường đô thị.
+5 bài arXiv dùng AI cho các bài toán năng lượng, [[Radar — Tác động môi trường và năng lượng từ các trung tâm dữ liệu AI|khí hậu]] và môi trường đô thị.
 
 - Nên vô hướng hoá hay ràng buộc yêu cầu dịch vụ (SLA, dải tiện nghi, biên an toàn) khi tối thiểu chi phí? Nghiên cứu điển hình trên điều khiển HVAC. [[2026-11-28_radar_Should_Service_Requirements_Be|nguồn]]
 - World model môi trường trong nhà kèm học thích ứng phản thực tế để tăng [[Radar — AI cho năng lượng, khí hậu và ô nhiễm — toà nhà, carbon, phát thải, thời tiết|hiệu quả năng lượng]] toà nhà (SDG 11, 13) — RL thường gặp khó vì quán tính nhiệt và quan sát không đầy đủ. [[2026-11-28_radar_Improving_Building_Energy_Effi|nguồn]]
@@ -36,3 +36,6 @@ updated: 2026-12-04
 - [[2026-11-27_radar_FlowersBench_A_FluidFlower-Ins|FlowersBench: A FluidFlower-Inspired Dataset for Benchmarking Carbon Storage Surrogates Across Geological Structures]] · [link](https://arxiv.org/abs/2611.33335) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_Deep_Learning-Based_Mesoscopic|Deep Learning-Based Mesoscopic Emission Modeling]] · [link](https://arxiv.org/abs/2611.33179) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Auditing_Learned_Dynamics_in_W|Auditing Learned Dynamics in Weather Models]] · [link](https://arxiv.org/abs/2611.25119) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tác động môi trường và năng lượng từ các trung tâm dữ liệu AI]]

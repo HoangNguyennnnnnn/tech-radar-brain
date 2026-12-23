@@ -11,7 +11,7 @@ aliases:
 - Matrix Multiplication
 - AI Discovery
 - Theoretical Computer Science
-updated: '2026-12-17'
+updated: '2026-12-23'
 status: draft
 source_count: 2
 ---
@@ -35,6 +35,7 @@ source_count: 2
 - [[2026-12-05_radar_OpenAIs_matrix_multiplication_|OpenAI's matrix multiplication paper solved a harder problem in computer science]] · [link](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/) · 📅 Fri, 04 Dec 2026 22:01:24 +0000
 
 ## Liên quan
+- [[Radar — Giới toán học yêu cầu làm rõ chứng minh các bài toán Millennium do AI tạo]]
 - [[Radar — Giải pháp toán học cho Giả thuyết Beal bằng mô hình AI của OpenAI]]
 - [[Radar — Nghiên cứu và Ứng dụng khoa học]]
 - [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI]]

@@ -31,7 +31,7 @@ updated: '2026-10-28'
 - Xu hướng "Stateful API" (vLLM [[Radar — Khung phát triển & Môi trường thực thi AI Agent|Agentic API]]) và quản lý bộ nhớ dài hạn cho Agent ([[Radar — Hạ tầng và Công cụ tối ưu hóa cho AI Agent|Funes]], CocoIndex) để tăng tính nhất quán.
 - Chuyển dịch từ các prompt đơn lẻ sang các bộ kỹ năng (Skills) có thể tái sử dụng và chia sẻ trong cộng đồng.
 - Agenta cung cấp không gian làm việc mã nguồn mở để xây dựng, chạy và tự động hóa các agent bằng cách trò chuyện và kết nối ứng dụng.
-- Agentgateway đóng vai trò là [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống|proxy]] kết nối thế hệ mới cho [[AI Agent]], hỗ trợ các giao thức MCP và A2A (Agent-to-Agent).
+- Agentgateway đóng vai trò là [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống|proxy]] kết nối thế hệ mới cho [[AI Agent]], hỗ trợ các giao thức MCP và A2A ([[Radar — Meta phát triển tính năng Muse Network kết nối các đại lý AI cá nhân|Agent-to-Agent]]).
 - [[Radar — Hạ tầng điều phối, Cổng kết nối và Giám sát AI Agent|LiveKit Agents]] là framework xây dựng các [[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói|agent giọng nói]] đa phương thức thời gian thực, hỗ trợ WebRTC và tích hợp sẵn MCP.
 - Microsoft giới thiệu HVE Core, một thư viện prompt và quy trình AI được chuẩn hóa cho GitHub Copilot.
 - OpenWorker (phát triển từ [[Radar — Nền tảng phát triển ứng dụng AI và Điều phối Agent (Agent Orchestration)|aisuite]] của [[Radar — Sự phát triển của các mô hình AI chạy cục bộ|Andrew Ng]]) và Deep Agents Code cung cấp các trợ lý AI chạy trực tiếp trên máy tính để thực hiện tác vụ văn phòng và lập trình.

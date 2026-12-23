@@ -5,8 +5,17 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-aliases: ["HBM4", "Nvidia B300", "Kiểm soát xuất khẩu", "Lách luật bán dẫn", "Thiếu hụt lao động", "Thượng viện Mỹ", "Đạo luật S.6088", "Ubitus", "Megaspeed"]
-updated: '2026-12-21'
+aliases:
+- HBM4
+- Nvidia B300
+- Kiểm soát xuất khẩu
+- Lách luật bán dẫn
+- Thiếu hụt lao động
+- Thượng viện Mỹ
+- Đạo luật S.6088
+- Ubitus
+- Megaspeed
+updated: '2026-12-23'
 status: draft
 source_count: 9
 ---
@@ -47,6 +56,7 @@ source_count: 9
 - [[2026-12-09_radar_Nvidia_suppliers_say_US_manufa|Nvidia suppliers say US manufacturing needs skilled workers]] · [link](https://digestai.news/story/nvidia-suppliers-say-us-manufacturing-needs-skilled-workers?utm_source=rss) · 📅 Mon, 07 Dec 2026 23:05:46 GMT
 
 ## Liên quan
+- [[Radar — Siết chặt xuất khẩu chip AI sang Trung Quốc]]
 - [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo (chi tiết)]]
 - [[Radar — Quản lý xuất khẩu và An ninh công nghệ (chi tiết)]]
 - [[Radar — Hạ tầng AI và Cuộc đua chip bán dẫn (chi tiết)]]

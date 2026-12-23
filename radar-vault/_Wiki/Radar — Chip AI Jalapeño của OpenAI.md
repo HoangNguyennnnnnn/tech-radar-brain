@@ -12,7 +12,7 @@ aliases:
 - Meta
 - NVIDIA Vera Rubin
 - AI Chip
-updated: '2026-12-17'
+updated: '2026-12-23'
 status: draft
 source_count: 1
 ---
@@ -35,4 +35,5 @@ source_count: 1
 - [[2026-12-17_radar_OpenAI_Jalapeño_Chip_Beats_NVI|OpenAI Jalapeño Chip Beats NVIDIA by Up to 17x Per Watt]] · [link](https://www.theneuron.ai/news/openai-jalapeno-chip-nvidia-17x-per-watt/) · 📅 2026-12-16T12:41:34.563Z
 
 ## Liên quan
+- [[Radar — OpenAI phát hành mô hình GPT-6.2 Cyber cho các đội kiểm thử an ninh mạng]]
 - [[Radar — Thị trường Bán dẫn, Hạ tầng Phần cứng & Tản nhiệt AI (chi tiết)]]

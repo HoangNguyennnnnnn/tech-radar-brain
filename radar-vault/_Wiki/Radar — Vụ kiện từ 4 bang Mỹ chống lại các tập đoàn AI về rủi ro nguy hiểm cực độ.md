@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Lawsuit
 - OpenAI
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-17'
+updated: '2026-12-23'
 ---
 
 # Vụ kiện từ 4 bang Mỹ chống lại các tập đoàn AI về rủi ro nguy hiểm cực độ
@@ -42,6 +42,7 @@ updated: '2026-12-17'
 - [[2026-12-17_radar_Four_states_ask_court_to_halt_|Four states ask court to halt training of AI models in development]] · [link](https://www.aiaffairs.com/government/four-states-sue-ai-companies-halt-new-model-training/) · 📅 Wed, 16 Dec 2026 12:50:57 +0000
 
 ## Liên quan
+- [[Radar — Chính sách Quản lý An toàn và Bản quyền AI tại Mỹ]]
 - [[Radar — Tranh chấp Pháp lý, Cáo buộc & Đạo đức Kinh doanh Công nghệ (chi tiết)]]
 - [[Radar — Tranh Chấp Pháp Lý Về Bản Quyền, Quyền Sớm Trẻ Em và AI Trong Giáo Dục (chi tiết)]]
 - [[Radar — Lạm dụng AI trong tạo ảnh nhạy cảm và chiến dịch chiêu mộ quân sự]]

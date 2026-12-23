@@ -26,11 +26,11 @@ updated: 2026-09-19
 
 ## Điểm chính
 
-- Các công cụ OSINT (tình báo nguồn mở) và kiểm thử bảo mật tự động hóa bằng AI giúp phát hiện nhanh các [[Radar — Quản trị và an toàn AI|rủi ro]] thông tin và [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point|lỗ hổng]] hệ thống.
+- Các công cụ OSINT (tình báo nguồn mở) và [[Radar — Fortra thâu tóm Shinobi Security mở rộng kiểm thử xâm nhập tự động|kiểm thử bảo mật]] tự động hóa bằng AI giúp phát hiện nhanh các [[Radar — Quản trị và an toàn AI|rủi ro]] thông tin và [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point|lỗ hổng]] hệ thống.
 - `maigret` thu thập hồ sơ cá nhân chỉ bằng tên người dùng (username) từ hơn 3.000 trang web mà không cần khóa API.
 - `holehe` kiểm tra xem một email có được đăng ký tài khoản trên hơn 120 trang web hay không thông qua tính năng quên mật khẩu mà không cảnh báo mục tiêu.
 - `Shannon 2.0` là Agent kiểm thử xâm nhập (pentester) tự động cho ứng dụng web và API, kết hợp phân tích mã nguồn và thực thi khai thác thực tế.
-- `deepsec` quét lỗ hổng bảo mật diện rộng trong mã nguồn bằng cách sử dụng các mô hình AI có khả năng suy nghĩ chuyên sâu.
+- `deepsec` quét [[Radar — Cloudflare ra mắt Autonomous WAF ứng phó đợt tấn công bằng đại lý AI|lỗ hổng bảo mật]] diện rộng trong mã nguồn bằng cách sử dụng các mô hình AI có khả năng suy nghĩ chuyên sâu.
 - Các công cụ tình báo nguồn mở (OSINT) giúp tự động hóa việc xác định danh tính số thông qua email hoặc tên người dùng (username).
 - Holehe kiểm tra sự tồn tại của tài khoản liên kết với một email trên hơn 120 trang web bằng cách sử dụng chức năng quên mật khẩu.
 - Maigret hỗ trợ quét và thu thập hồ sơ cá nhân từ hơn 3.000 trang web chỉ dựa vào tên người dùng.

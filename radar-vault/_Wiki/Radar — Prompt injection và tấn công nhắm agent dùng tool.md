@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - prompt injection
 - agent dùng tool
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: 2026-12-03
+updated: '2026-12-23'
 ---
 
 # Prompt injection và tấn công nhắm agent dùng tool
@@ -46,3 +46,6 @@ updated: 2026-12-03
 - [[2026-11-27_radar_Antares-Smaug_Adversarial_Name|Antares-Smaug: Adversarial Names, Tokens and Attack Rewrites: Sanitisers Miss Unseen Generalisations]] · [link](https://arxiv.org/abs/2611.31347) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-27_radar_AVERT_Anomalous_Value_Erasure_|AVERT: Anomalous Value Erasure with Response Testing against Visual Prompt Injection]] · [link](https://arxiv.org/abs/2611.33532) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-24_radar_Correct_Precedents_Induce_Poli|Correct Precedents Induce Policy Violations in On-Device LLM Agents]] · [link](https://arxiv.org/abs/2611.27216) · 📅 Mon, 23 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Rủi ro lỗ hổng Prompt Injection vượt qua các cơ chế phục hồi hệ thống AI Agent]]

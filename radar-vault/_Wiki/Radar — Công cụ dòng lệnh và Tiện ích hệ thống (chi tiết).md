@@ -16,7 +16,7 @@ updated: 2026-10-04
 
 ## Tổng hợp đầy đủ
 
-Các tiện ích hệ thống và công cụ dòng lệnh đang được nâng cấp mạnh mẽ về mặt hiệu năng nhờ các ngôn ngữ hiện đại như Rust và sự tích hợp của công nghệ AI. FluxDown nổi lên như một giải pháp thay thế mã nguồn mở cho IDM, sử dụng công cụ Rust và thư viện Tokio để tăng tốc tải xuống lên tới 10 lần thông qua cơ chế phân đoạn động, hỗ trợ nhiều giao thức (HTTP, FTP, BitTorrent, HLS, DASH) và tích hợp sẵn máy chủ MCP để các AI Agent (như Claude, Cursor) có thể quản lý tiến trình tải xuống.
+Các [[Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng|tiện ích]] hệ thống và công cụ dòng lệnh đang được nâng cấp mạnh mẽ về mặt hiệu năng nhờ các ngôn ngữ hiện đại như Rust và sự tích hợp của công nghệ AI. FluxDown nổi lên như một giải pháp thay thế mã nguồn mở cho IDM, sử dụng công cụ Rust và thư viện Tokio để tăng tốc tải xuống lên tới 10 lần thông qua cơ chế phân đoạn động, hỗ trợ nhiều giao thức (HTTP, FTP, BitTorrent, HLS, DASH) và tích hợp sẵn máy chủ MCP để các AI Agent (như Claude, Cursor) có thể quản lý tiến trình tải xuống.
 
 Về mặt quản trị hệ thống và kết nối, Submarine cung cấp một client SSH & SFTP hiện đại viết bằng Rust và Tauri, hỗ trợ quản lý nhiều máy chủ trong một cửa sổ tab, chuyển tiếp cổng, và đồng bộ hóa cấu hình bảo mật không tri thức (zero-knowledge cloud sync) qua thuật toán Argon2id và AES-256-GCM. Đối với việc phân tích dữ liệu, Data Formulator của Microsoft mang đến một không gian làm việc trực quan, cho phép người dùng kết nối các nguồn dữ liệu và sử dụng các tác nhân AI để tạo biểu đồ thông qua ngôn ngữ trực quan hóa mã nguồn mở Flint.
 

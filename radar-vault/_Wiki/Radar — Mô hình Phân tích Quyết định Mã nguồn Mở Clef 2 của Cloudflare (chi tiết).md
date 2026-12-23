@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-15
+updated: '2026-12-23'
 ---
 
 # Mô hình Phân tích Quyết định Mã nguồn Mở Clef 2 của Cloudflare — Chi tiết
@@ -22,3 +22,6 @@ updated: 2026-12-15
 
 ## Nguồn (1)
 - [[2026-12-15_radar_Cloudflare_releases_Clef_2_ope|Cloudflare releases Clef 2 open-weight decision model on Workers AI]] · [link](https://digestai.news/story/cloudflare-releases-clef-2-open-weight-decision-model-on-workers-ai?utm_source=rss) · 📅 Sun, 13 Dec 2026 02:41:28 GMT
+
+## Liên quan
+- [[Radar — Cloudflare ra mắt Autonomous WAF ứng phó đợt tấn công bằng đại lý AI]]

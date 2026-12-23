@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 10
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-09-24'
+updated: '2026-12-23'
 ---
 
 # Ứng dụng Tiện ích & Tự động hóa Mã nguồn mở — Chi tiết
@@ -41,5 +41,6 @@ updated: '2026-09-24'
 - [[2026-09-18_radar_abue-ammartinycast|abue-ammar/tinycast]] · [link](https://github.com/abue-ammar/tinycast)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái công cụ mã nguồn mở và dự án tự host]]
 - [[Radar — Thiết bị thông minh và Dự án phần cứng cục bộ]]
 - [[Radar — Ứng dụng Local-first và Đời sống]]

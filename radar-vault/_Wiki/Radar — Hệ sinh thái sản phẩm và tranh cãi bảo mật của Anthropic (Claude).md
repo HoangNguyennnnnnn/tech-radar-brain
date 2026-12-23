@@ -10,7 +10,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-21'
+updated: '2026-12-23'
 ---
 
 # Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude)
@@ -41,6 +41,7 @@ updated: '2026-12-21'
 - [[2026-07-01_radar_X_now_offers_an_MCP_server_to_|X now offers an MCP server to make its platform easier for AI tools to use]] · [link](https://techcrunch.com/2026/06/30/x-now-offers-an-mcp-server-to-make-its-platform-easier-for-ai-tools-to-use/) · 📅 Tue, 30 Jun 2026 15:08:42 +0000
 
 ## Liên quan
+- [[Radar — Làn sóng phản đối chính sách hạn chế nghiên cứu AI của Anthropic]]
 - [[Radar — Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic]]
 - [[Radar — Claude Code tự động tiêu tốn token của người dùng]]
 - [[Radar — Tranh chấp pháp lý, Bản quyền và Giám sát AI tại nơi làm việc]]

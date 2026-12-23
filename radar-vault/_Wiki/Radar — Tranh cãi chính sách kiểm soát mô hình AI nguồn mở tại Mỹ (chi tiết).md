@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-type: note
-updated: 2026-12-17
+updated: '2026-12-23'
 ---
 
 # Tranh cãi chính sách kiểm soát mô hình AI nguồn mở tại Mỹ — Chi tiết
@@ -39,3 +39,6 @@ Các đề xuất lập pháp tại Mỹ nhằm tăng cường kiểm soát vi�
 - [[2026-12-12_radar_Opinion_Parent_warns_of_AI_hac|Opinion: Parent warns of 'AI hacker' signs in sons]] · [link](https://digestai.news/story/opinion-parent-warns-of-ai-hacker-signs-in-sons?utm_source=rss) · 📅 Fri, 11 Dec 2026 05:00:21 GMT
 - [[2026-12-12_radar_What_the_TRACE_Act_and_SAFE_AI|What the TRACE Act and SAFE AI Act Mean for Open-Weight Models]] · [link](https://www.theneuron.ai/news/trace-act-safe-ai-act-open-weight-models/) · 📅 2026-12-10T16:16:56.848Z
 - [[2026-12-12_radar_The_Daily_Friday_11_December_2|The Daily · Friday 11 December 2026 — UK investigates Meta over WhatsApp restrictions on rival AI agents]] · [link](https://ai.info/daily/2026-12-11) · 📅 Fri, 11 Dec 2026 05:02:14 GMT
+
+## Liên quan
+- [[Radar — Chính sách Quản lý An toàn và Bản quyền AI tại Mỹ]]

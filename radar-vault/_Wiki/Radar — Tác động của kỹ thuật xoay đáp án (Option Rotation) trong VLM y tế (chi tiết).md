@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-22
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-23'
 status: draft
 source_count: 1
 ---
@@ -18,3 +22,6 @@ Nghiên cứu phân tích tính hai mặt của phương pháp gom nhóm xoay đ
 
 ## Nguồn (1)
 - [[2026-12-22_radar_Which_Answers_does_Option_Rota|Which Answers does Option Rotation fix? Reference-dependent Gains after Medical VLM Fine-tuning]] · [link](https://arxiv.org/abs/2612.29955) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Khắc phục độ trễ và suy giảm ngữ cảnh trong Mô hình Ngôn ngữ Đệ quy]]

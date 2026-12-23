@@ -27,7 +27,7 @@ updated: 2026-12-12
 * **Tối ưu hóa & Phân công vai trò:**
   * Dự án áp dụng công nghệ huấn luyện mới dựa trên phần mềm [[Radar — Huấn luyện mô hình Olmo thế hệ mới trên hạ tầng Google Cloud TPU|MaxText]] của Google kết hợp tối ưu phần cứng (như tỷ lệ chú ý hỗn hợp 7:1), giúp cắt giảm tới 70% lượng tài nguyên tính toán so với mô hình Olmo 3 32B cũ mà vẫn đạt hiệu năng tương đương hoặc vượt trội.
   * **Ai2:** Chịu trách nhiệm cung cấp kiến trúc, tập dữ liệu Dolma và mã nguồn.
-  * **Google Cloud:** Hỗ trợ hạ tầng chip TPU và tối ưu phần cứng.
+  * **Google Cloud:** Hỗ trợ hạ tầng chip [[Radar — Huấn luyện mô hình Olmo thế hệ mới trên hạ tầng Google Cloud TPU|TPU]] và tối ưu phần cứng.
 * **Cam kết mở & Lộ trình phát hành:**
   * Ai2 tái khẳng định cam kết mở toàn bộ trọng số (weights), dữ liệu huấn luyện và mã nguồn của Olmo nhằm giúp cộng đồng nghiên cứu toàn cầu có thể kiểm chứng và tái sản xuất quy trình phát triển mô hình.
   * Dự kiến toàn bộ kết quả và checkpoints sẽ được phát hành đầy đủ vào đầu năm 2027.

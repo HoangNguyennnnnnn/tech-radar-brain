@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Cosmos-Latent-Policy
 - KeyTree
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-12-21'
+updated: '2026-12-23'
 ---
 
 # Mô hình thế giới và học chính sách ẩn cho robot
@@ -41,6 +41,7 @@ updated: '2026-12-21'
 - [[2026-12-16_radar_Deletion_Tuning_for_JEPA_World|Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control]] · [link](https://arxiv.org/abs/2612.20225) · 📅 Tue, 15 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Học máy đa động lực và lập kế hoạch không gian ẩn trong Robot học sâu]]
 - [[Radar — Huấn luyện robot trong môi trường mô phỏng và chuyển giao Sim-to-Real]]
 - [[Radar — Mô hình thế giới trong dự đoán động lực học robot]]
 - [[Radar — Trí tuệ Nhân tạo Tương tác, Robot và Hệ thống Multi-Agent]]

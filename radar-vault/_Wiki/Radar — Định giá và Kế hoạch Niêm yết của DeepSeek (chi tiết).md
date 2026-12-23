@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-12-18'
+updated: '2026-12-23'
 ---
 
 # Định giá và Kế hoạch Niêm yết của DeepSeek — Chi tiết
@@ -26,4 +26,5 @@ Trước đó, vào tháng 6/2026, vòng gọi vốn bên ngoài đầu tiên c�
 - [[2026-12-10_radar_DeepSeek_considers_a_Shanghai_|DeepSeek considers a Shanghai listing at a $250 billion valuation]] · [link](https://www.aiaffairs.com/markets/deepseek-shanghai-ipo-250-billion-valuation/) · 📅 Thu, 10 Dec 2026 10:25:57 +0000
 
 ## Liên quan
+- [[Radar — DeepSeek chuyển sang thu phí theo lưu lượng trước khi IPO tại Thượng Hải]]
 - [[Radar — Mô hình máy tính và năng lực tự chủ chip của DeepSeek]]

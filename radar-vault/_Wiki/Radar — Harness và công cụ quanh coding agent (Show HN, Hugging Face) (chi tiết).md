@@ -16,7 +16,7 @@ updated: 2026-12-03
 
 ## Tổng hợp đầy đủ
 
-Các [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]], công cụ và tiện ích xoay quanh coding agent xuất hiện trên Hacker News và blog [[Hugging Face]].
+Các [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]], công cụ và [[Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng|tiện ích]] xoay quanh coding agent xuất hiện trên Hacker News và blog [[Hugging Face]].
 
 - AffrescoUI: ứng dụng native định nghĩa bằng một định dạng chung; người dùng nhờ AI lập trình lại app bằng Clojure ngay khi app đang chạy. [[2026-11-29_radar_Why_stop_at_Emacs_Native_apps_|nguồn]]
 - [[Radar — Harness và công cụ quanh coding agent (Show HN, Hugging Face)|OpenComputer]] (Show HN): coding agent đám mây mã nguồn mở thay Devin, chạy trong tài khoản cloud riêng; harness và sandbox trên cùng VM bền, commit đầu tiên sau 24 giây (đối thủ 53–72 giây). [[2026-11-21_radar_Show_HN_OpenComputer_an_open_s|nguồn]]

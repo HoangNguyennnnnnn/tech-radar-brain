@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Code
 - OpenAI Skydive
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-19'
+updated: '2026-12-23'
 ---
 
 # Công cụ AI và Ứng dụng thực tế
@@ -49,6 +49,7 @@ updated: '2026-12-19'
 - [[2026-12-19_radar_Boston_Dynamics_targets_2x_spe|Boston Dynamics targets 2x speed improvement after Atlas pilot]] · [link](https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/) · 📅 Fri, 18 Dec 2026 20:44:04 +0000
 
 ## Liên quan
+- [[Radar — Công cụ và nền tảng phát triển AI agent]]
 - [[Radar — Ứng dụng AI trong dịch vụ tiêu dùng và trải nghiệm người dùng]]
 - [[Radar — Ứng dụng và tài nguyên phát triển AI từ OpenAI]]
 - [[Radar — Ứng dụng AI thực tế, Giải trí và Đời sống]]

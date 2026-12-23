@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Fireworks AI
 - NetBox Labs
@@ -12,9 +6,15 @@ aliases:
 - Cyberstarts
 - Lead Edge Capital
 - AI Infrastructure
-updated: '2026-12-17'
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-17'
 ---
 
 # Hoạt động gọi vốn và định giá các công ty hạ tầng AI
@@ -25,7 +25,7 @@ source_count: 4
 
 - Fireworks AI đàm phán gọi vốn với định giá khoảng 32 tỷ USD, tăng mạnh từ mức 17,5 tỷ USD hồi tháng 7.
 - NetBox Labs huy động 85 triệu USD vòng Series C, nâng tổng vốn lên 140 triệu USD với doanh thu ARR tăng 400%.
-- Công ty an ninh mạng AI Cyera gọi vốn thành công 1 tỷ USD vòng Series H, nâng định giá lên 20 tỷ USD.
+- Công ty [[Radar — CloudCover huy động vốn Series A triển khai phòng thủ mạng viễn thông|an ninh mạng]] AI Cyera gọi vốn thành công 1 tỷ USD vòng Series H, nâng định giá lên 20 tỷ USD.
 
 ## Chi tiết
 

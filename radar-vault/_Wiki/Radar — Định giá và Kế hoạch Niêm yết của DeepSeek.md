@@ -10,7 +10,7 @@ aliases:
 - STAR Market
 - Shanghai Listing
 - $250B Valuation
-updated: '2026-12-18'
+updated: '2026-12-23'
 status: draft
 source_count: 1
 ---
@@ -33,4 +33,5 @@ source_count: 1
 - [[2026-12-10_radar_DeepSeek_considers_a_Shanghai_|DeepSeek considers a Shanghai listing at a $250 billion valuation]] · [link](https://www.aiaffairs.com/markets/deepseek-shanghai-ipo-250-billion-valuation/) · 📅 Thu, 10 Dec 2026 10:25:57 +0000
 
 ## Liên quan
+- [[Radar — DeepSeek chuyển sang thu phí theo lưu lượng trước khi IPO tại Thượng Hải]]
 - [[Radar — Mô hình máy tính và năng lực tự chủ chip của DeepSeek]]

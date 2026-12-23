@@ -16,7 +16,7 @@ updated: 2026-12-22
 
 ## Tổng hợp đầy đủ
 
-[[Radar — Công cụ Glassbox phát hiện lỗi suy luận qua tín hiệu nội tại của mô hình nhỏ|Glassbox]] giải quyết vấn đề LLM tạo ra các chuỗi suy luận có vẻ thuyết phục nhưng kết luận lại sai. Thay vì tin vào văn bản đầu ra, Glassbox sử dụng một mô hình nhỏ mở (như Qwen3.5-9B hoặc Llama-3.1-8B) đóng vai trò "máy quét", phân tích các trạng thái kích hoạt bên trong (attention heads và neuron MLP) khi đọc lại chuỗi suy luận. Kết quả cho thấy các tín hiệu nội tại này phản ánh độ trung thực của lập luận chính xác hơn nhiều so với việc yêu cầu LLM tự chấm điểm. Glassbox giúp tăng tốc và tiết kiệm chi phí suy luận bằng cách lọc đáp án sai và dừng sớm các chuỗi lấy mẫu không cần thiết.
+[[Radar — Công cụ Glassbox phát hiện lỗi suy luận qua tín hiệu nội tại của mô hình nhỏ|Glassbox]] giải quyết vấn đề LLM tạo ra các chuỗi suy luận có vẻ thuyết phục nhưng kết luận lại sai. Thay vì tin vào văn bản đầu ra, [[Radar — Công cụ Glassbox phát hiện lỗi suy luận qua tín hiệu nội tại của mô hình nhỏ|Glassbox]] sử dụng một mô hình nhỏ mở (như Qwen3.5-9B hoặc Llama-3.1-8B) đóng vai trò "máy quét", phân tích các trạng thái kích hoạt bên trong (attention heads và neuron MLP) khi đọc lại chuỗi suy luận. Kết quả cho thấy các tín hiệu nội tại này phản ánh độ trung thực của lập luận chính xác hơn nhiều so với việc yêu cầu LLM tự chấm điểm. Glassbox giúp tăng tốc và tiết kiệm chi phí suy luận bằng cách lọc đáp án sai và dừng sớm các chuỗi lấy mẫu không cần thiết.
 
 ---
 

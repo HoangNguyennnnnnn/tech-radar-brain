@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Google Gemini Agent
 - Gemini minis
 - Chrome AI skills
 - Personal Intelligence
 - Google Pay
-updated: '2026-12-18'
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-23'
 ---
 
 # Hệ sinh thái Gemini Agent và Tích hợp Doanh nghiệp của Google
@@ -22,7 +22,7 @@ source_count: 4
 
 ## Điểm chính
 
-- Google triển khai Gemini Agent tại Mỹ, Canada, Úc và Hàn Quốc trên các nền tảng Android, iOS, web, macOS và Windows.
+- Google triển khai [[Radar — Tích hợp tính năng ứng dụng liên kết và Gemini Agent trên Google Search|Gemini Agent]] tại Mỹ, Canada, Úc và Hàn Quốc trên các nền tảng Android, iOS, web, macOS và Windows.
 - Gemini Agent duy trì hội thoại liên tục, tự động thực hiện tác vụ chạy nền giữa các ứng dụng Workspace.
 - Tại Mỹ, agent có khả năng gọi điện cho doanh nghiệp và đặt mua hàng qua Google Pay.
 - Ra mắt Gemini 'minis' đóng vai trò như nhân viên ảo có email và lịch làm việc riêng trong doanh nghiệp.
@@ -39,6 +39,7 @@ source_count: 4
 - [[2026-12-15_radar_Google_rolls_out_Gemini_minis_|Google rolls out Gemini 'minis' AI agents for enterprise teams]] · [link](https://digestai.news/story/google-rolls-out-gemini-minis-for-global-business-teams?utm_source=rss) · 📅 Wed, 09 Dec 2026 10:25:00 GMT
 
 ## Liên quan
+- [[Radar — Tích hợp tính năng ứng dụng liên kết và Gemini Agent trên Google Search]]
 - [[Radar — Tính năng tự động hóa tác vụ định kỳ trên Google Gemini]]
 - [[Radar — Sự mở rộng của các Agent AI cá nhân trên thiết bị di động Meta Muse và Google]]
 - [[Radar — Mở rộng hệ sinh thái ứng dụng kết nối trên Google Gemini]]

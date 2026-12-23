@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-type: note
-updated: '2026-12-18'
+updated: '2026-12-23'
 ---
 
 # Lỗ hổng bảo mật PIN từ khả năng phân tích thị giác của GPT-6.3 Astra — Chi tiết
@@ -26,4 +26,5 @@ Trong điều kiện thử nghiệm với màn hình điện thoại bị che kh
 - [[2026-12-18_radar_OpenAIs_GPT-63_Astra_model_may|OpenAI’s GPT-6.3 Astra model may guess smartphone passwords by watching]] · [link](https://digestai.news/story/openais-gpt-6-3-astra-model-may-guess-smartphone-passwords-by-watching?utm_source=rss) · 📅 Wed, 16 Dec 2026 14:15:56 GMT
 
 ## Liên quan
+- [[Radar — Khả năng vượt trội và nguy cơ an ninh của mô hình GPT-6.3 Astra]]
 - [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI]]

@@ -352,6 +352,7 @@ def radar_crawl(
     concurrency: int = typer.Option(
         5, "--concurrency", help="Số feed tải song song (1 = tuần tự)"
     ),
+    report: str = typer.Option("", "--report", help="Ghi bảng sức khoẻ từng nguồn ra file .md"),
 ) -> None:
     """Hút tin AI/IT từ RSS feeds → 00_Inbox (tin MỚI, sát ngày, chỉ AI/IT, 0 LLM, chống lặp)."""
     from . import radar
@@ -369,6 +370,11 @@ def radar_crawl(
         f"{rep.stale} cũ (>{days}d) · {rep.off_topic} lệch chủ đề · "
         f"{rep.failed_feeds}/{rep.feeds} feed lỗi"
     )
+    for url, r in rep.per_feed.items():
+        if r["status"] != "ok":
+            console.print(f"  [yellow]⚠ {r['status']}[/]: {url}")
+    if report:
+        Path(report).write_text(radar.feed_table(rep), encoding="utf-8")
     for t in rep.titles[:15]:
         console.print(f"  • {t}")
 

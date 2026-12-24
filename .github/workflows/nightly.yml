@@ -16,6 +16,9 @@ on:
     - cron: "43 20 * * *"    # 05:43 giờ Nhật
     - cron: "29 21 * * *"    # 06:29 giờ Nhật (thêm mốc trước giờ làm — lịch hay bị trễ/bỏ)
     - cron: "11 23 * * *"    # 08:11 giờ Nhật (dự phòng)
+    # 24/12/2026: tới 17:18 vẫn không có tin → thêm 2 mốc muộn; ngày bình thường cổng tự bỏ qua.
+    - cron: "37 1 * * *"     # 10:37 giờ Nhật (vớt)
+    - cron: "7 4 * * *"      # 13:07 giờ Nhật (vớt)
   workflow_dispatch: {}        # cho phép chạy tay
 
 permissions:
@@ -75,7 +78,7 @@ jobs:
           SB_LLM_FALLBACK: gemini/gemini-3.1-flash-lite,gemini/gemini-2.5-flash,gemini/gemini-2.5-flash-lite
           SB_VAULT_PATH: radar-vault         # vault RIÊNG — không lẫn vault kiến thức cá nhân
         run: |
-          uv run sb radar crawl --max 50 --enrich --days 7
+          uv run sb radar crawl --max 50 --enrich --days 7 --report docs/radar-sources.md
 
       # Đẩy TIN THÔ lên ngay (vài phút sau khi bắt đầu) — trước đây phải chờ cả bước AI gom note
       # (nhiều giờ) xong mới push một lần ở cuối, nên sáng ra chưa có tin của ngày.
@@ -90,6 +93,7 @@ jobs:
           git config user.name  "radar-bot"
           git config user.email "radar@local"
           git add radar-vault/00_Inbox
+          if [ -f docs/radar-sources.md ]; then git add docs/radar-sources.md; fi
           if [ -f docs/radar-today.md ]; then git add docs/radar-today.md; fi
           git commit -m "chore(radar): tin thô $(date +%F)" || echo "không có tin mới"
           git pull --rebase --autostash || true

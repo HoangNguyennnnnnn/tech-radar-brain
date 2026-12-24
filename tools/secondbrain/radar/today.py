@@ -12,7 +12,7 @@ Tin không có `published` (đa số GitHub Trending) không có giờ đăng th
 from __future__ import annotations
 
 import re
-from datetime import datetime, timedelta, timezone
+from datetime import UTC, datetime, timedelta
 from pathlib import Path
 from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
@@ -41,7 +41,7 @@ def window(
     - mặc định → từ 00:00 hôm nay (giờ địa phương) tới ``now``.
     """
     zone = ZoneInfo(tz)
-    now_l = (now or datetime.now(timezone.utc)).astimezone(zone)
+    now_l = (now or datetime.now(UTC)).astimezone(zone)
     if date:
         start = datetime.fromisoformat(date).replace(tzinfo=zone)
         end = start + timedelta(days=1)
@@ -51,7 +51,7 @@ def window(
     else:
         start = now_l.replace(hour=0, minute=0, second=0, microsecond=0)
         end = now_l
-    return start.astimezone(timezone.utc), end.astimezone(timezone.utc)
+    return start.astimezone(UTC), end.astimezone(UTC)
 
 
 def _gist(summary: str, limit: int = 220) -> str:

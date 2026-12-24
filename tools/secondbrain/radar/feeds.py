@@ -44,14 +44,27 @@ def _parse_pub(s: str) -> datetime | None:
 # GitHub trending, sản phẩm Show HN, paper arXiv, blog release kỹ thuật của hãng. Tin lệch chủ đề
 # còn sót bị _is_relevant() lọc. Sửa/thêm tuỳ ý; hoặc truyền feeds= / file feeds (1 URL/dòng).
 DEFAULT_FEEDS: list[str] = [
+    # --- PAPER ĐƯỢC CỘNG ĐỒNG BÌNH CHỌN (đặt ĐẦU: paper trùng arXiv thì giữ bản có số 👍) ---
+    "https://huggingface.co/api/daily_papers?limit=100",    # JSON, xếp theo 👍
+    # --- NGUỒN GỐC: blog của chính lab (thay vì đọc lại qua trang tổng hợp) ---
+    "https://openai.com/news/rss.xml",
+    "https://deepmind.google/blog/rss.xml",
+    "https://research.google/blog/rss/",
+    "https://www.microsoft.com/en-us/research/feed/",
+    # --- NGƯỜI VIẾT CÓ CHỌN LỌC / PHÂN TÍCH ---
+    "https://simonwillison.net/atom/entries/",          # dùng thử model/tool thật
+    "https://www.interconnects.ai/feed",                # Nathan Lambert — model mở, post-training
+    "https://www.latent.space/feed",                    # Latent Space + AINews
+    "https://importai.substack.com/feed",               # Import AI — tuyển paper hằng tuần
+    "https://www.quantamagazine.org/feed/",             # khoa học/toán (vẫn qua lọc AI/IT)
     # --- REPO HAY: GitHub Trending (dự án nổi bật trong ngày, RSS cộng đồng) ---
     "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml",         # trending mọi ngôn ngữ
     "https://mshibanami.github.io/GitHubTrendingRSS/daily/python.xml",      # trending Python
     "https://mshibanami.github.io/GitHubTrendingRSS/daily/rust.xml",        # trending Rust
     "https://mshibanami.github.io/GitHubTrendingRSS/daily/typescript.xml",  # trending TypeScript
     # --- CÔNG NGHỆ MỚI: sản phẩm/tool người ta vừa build ---
-    "https://hnrss.org/show?points=50",                 # Show HN (≥50đ) — dự án/tool mới ra mắt
-    "https://hnrss.org/frontpage?points=100",           # Hacker News top (≥100đ; lọc lại AI/IT)
+    "https://hnrss.org/show?points=50&count=50",         # Show HN (≥50đ) — dự án/tool mới ra mắt
+    "https://hnrss.org/frontpage?points=100&count=50",    # Hacker News top (≥100đ; lọc lại AI/IT)
     # --- PAPER HAY: arXiv (nghiên cứu mới) ---
     "http://export.arxiv.org/rss/cs.AI",                # AI
     "http://export.arxiv.org/rss/cs.LG",                # machine learning
@@ -72,6 +85,58 @@ DEFAULT_FEEDS: list[str] = [
     "https://ai.info/rss/daily.xml",                    # ai.info The Daily — 5 tin/ngày
     "https://www.theneuron.ai/feed/",                   # The Neuron — teaser → enrich lấy bài
 ]
+
+
+# Trần RIÊNG theo nguồn (khớp chuỗi con trong URL feed), áp cùng --max: lấy số NHỎ hơn.
+# Đo 2026-12-23: arXiv 300 + DigestAI 50 trên 401 tin, trong khi kho chỉ có 10/41 paper được bình
+# chọn trên HF đã tới lượt crawl. Feed arXiv không có tín hiệu chất lượng (50 tin đầu = tình cờ) →
+# giảm; phần chất lượng lấy từ HF.
+FEED_CAPS: dict[str, int] = {
+    "arxiv.org/rss": 25,
+    "digestai.news": 15,        # tổng hợp tự động, lẫn tin SEO
+    "aiaffairs.com": 10,
+    "huggingface.co/api/daily_papers": 40,
+}
+
+HF_MIN_UPVOTES = 5              # dưới ngưỡng thì chưa phải tín hiệu; mai đủ phiếu sẽ được lấy
+
+
+def _feed_cap(url: str, max_items: int) -> int:
+    """Trần tin của feed. ``max_items`` ≤ 0 (không giới hạn) → vẫn giữ trần riêng nếu có."""
+    cap = next((n for frag, n in FEED_CAPS.items() if frag in url), 0)
+    limits = [n for n in (cap, max_items) if n > 0]
+    return min(limits) if limits else 0
+
+
+def _parse_hf_daily(text: str) -> list[dict]:
+    """JSON Hugging Face Daily Papers → item như _parse_feed, NHIỀU 👍 TRƯỚC. JSON hỏng → [].
+
+    Link quy về arxiv.org/abs/<id> để dedup được với feed arXiv.
+    """
+    try:
+        rows = json.loads(text)
+    except ValueError as e:
+        logger.warning(f"HF daily papers JSON lỗi: {e}")
+        return []
+    out: list[tuple[int, dict]] = []
+    for row in rows if isinstance(rows, list) else []:
+        paper = row.get("paper") or {}
+        pid, title = paper.get("id"), (row.get("title") or paper.get("title") or "").strip()
+        votes = int(paper.get("upvotes") or 0)
+        if not pid or not title or votes < HF_MIN_UPVOTES:
+            continue
+        extra = f"👍 {votes} (Hugging Face Daily Papers)"
+        if repo := paper.get("githubRepo"):
+            extra += f" · code: {repo}"
+        out.append((votes, {
+            "title": " ".join(title.split()),
+            "link": f"https://arxiv.org/abs/{pid}",
+            "summary": f"{extra} — {paper.get('summary') or row.get('summary') or ''}",
+            # ngày LÊN BẢNG, không phải ngày nộp: paper cũ vừa nổi vẫn là tin mới
+            "published": paper.get("submittedOnDailyAt") or row.get("publishedAt") or "",
+        }))
+    out.sort(key=lambda t: t[0], reverse=True)
+    return [item for _, item in out]
 
 
 # Lọc chủ đề: CHỈ giữ tin AI / IT (phần mềm, hạ tầng, bảo mật, phần cứng máy tính). Khớp theo
@@ -189,6 +254,20 @@ class RadarReport:
     off_topic: int = 0         # không phải AI/IT → bỏ (lọc chủ đề)
     failed_feeds: int = 0
     titles: list[str] = field(default_factory=list)
+    # url → {status: ok|lỗi|rỗng, items: mục trong feed, new: tin lưu, dropped: chưa xét vì trần}
+    per_feed: dict[str, dict] = field(default_factory=dict)
+
+
+def feed_table(rep: RadarReport) -> str:
+    """Bảng markdown sức khoẻ TỪNG nguồn của lượt crawl — feed chết/bị cắt nhiều lộ ra ngay."""
+    lines = [f"# Radar — nguồn tin (lượt crawl {date.today().isoformat()})", "",
+             "| Nguồn | Trạng thái | Mục trong feed | Tin mới lưu | Chưa xét vì chạm trần |",
+             "|---|:--:|--:|--:|--:|"]
+    for url, r in rep.per_feed.items():
+        mark = "✅" if r["status"] == "ok" else f"⚠️ {r['status']}"
+        name = re.sub(r"^https?://(www\.)?", "", url)
+        lines.append(f"| {name} | {mark} | {r['items']} | {r['new']} | {r['dropped']} |")
+    return "\n".join(lines) + "\n"
 
 
 def _fetch_feeds(feeds: list[str], concurrency: int) -> list[tuple[str, str | None]]:
@@ -240,12 +319,22 @@ def crawl(
     for _url, xml_text in _fetch_feeds(feeds, concurrency):   # tải feed song song, xử lý tuần tự
         if xml_text is None:                          # feed lỗi (đã log trong _fetch_feeds)
             rep.failed_feeds += 1
+            rep.per_feed[_url] = {"status": "lỗi", "items": 0, "new": 0, "dropped": 0}
             continue
-        items = capture._parse_feed(xml_text)
-        items.sort(key=lambda it: _parse_pub(it.get("published", "")) or _MIN_DT, reverse=True)
+        if "/api/daily_papers" in _url:
+            items = _parse_hf_daily(xml_text)     # đã xếp theo 👍 — KHÔNG xếp lại theo ngày
+        else:
+            items = capture._parse_feed(xml_text)
+            items.sort(key=lambda it: _parse_pub(it.get("published", "")) or _MIN_DT, reverse=True)
+        cap = _feed_cap(_url, max_items)
+        stat = {"status": "ok" if items else "rỗng", "items": len(items), "new": 0, "dropped": 0}
+        rep.per_feed[_url] = stat
         kept = 0
         for item in items:
-            if max_items and kept >= max_items:   # max_items ≤ 0 → không giới hạn số tin/feed
+            if cap and kept >= cap:               # 0 = không giới hạn; đếm phần chưa xét rồi dừng
+                stat["dropped"] = sum(
+                    1 for it in items[items.index(item):]
+                    if not (dedup and (it.get("link") or it["title"]) in seen))
                 break
             link = item.get("link") or ""
             key = link or item["title"]
@@ -281,6 +370,7 @@ def crawl(
             rep.new_items += 1
             rep.titles.append(item["title"])
             kept += 1
+            stat["new"] += 1
     if dedup:
         _save_seen(vault, seen)
     return rep

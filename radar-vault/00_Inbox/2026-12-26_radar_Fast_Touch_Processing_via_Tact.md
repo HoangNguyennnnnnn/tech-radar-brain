@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-26
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.40345
+published: "Fri, 25 Dec 2026 00:00:00 -0500"
+---
+
+# Fast Touch Processing via Tactile Token Pruning
+
+> Nguồn: https://arxiv.org/abs/2612.40345 · 📅 Fri, 25 Dec 2026 00:00:00 -0500
+
+arXiv:2612.40345v1 Announce Type: cross 
+Abstract: Vision Transformers (ViTs) are increasingly used for processing touch. A standard ViT processes an image as a sequence of patch tokens; however, not every patch contains useful tactile information. This motivates our work: can we accelerate ViTs by pruning uninformative tokens? To this end, we propose Tactile Token Pruning (TTP) for tactile ViTs. By subtracting the no-contact reference from the current image and applying Otsu's method, TTP automatically determines which tokens to prune or retain before the first transformer block. This avoids manually chosen thresholds or retention rates. We evaluate our approach on four tactile downstream tasks and across multiple ViT model sizes. Experimental results show that up to 88% of the input tokens can be pruned while largely retaining task performance, substantially reducing computation and end-to-end inference latency. On an NVIDIA Jetson AGX Xavier, TTP achieves an inference speedup of $3.5\times$ on the largest evaluated ViT backbone compared with a standard, unpruned ViT. We envision touch processing in future robotic systems becoming increasingly local and decentralized, with TTP providing a step toward more efficient on-device tactile computation. Code is available at: https://github.com/lasr-lab/tactile-token-pruning

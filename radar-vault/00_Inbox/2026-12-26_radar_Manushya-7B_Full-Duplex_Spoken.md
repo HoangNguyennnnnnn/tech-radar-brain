@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-26
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.40799
+published: "Fri, 25 Dec 2026 00:00:00 -0500"
+---
+
+# Manushya-7B: Full-Duplex Spoken Dialogue in Hindi
+
+> Nguồn: https://arxiv.org/abs/2612.40799 · 📅 Fri, 25 Dec 2026 00:00:00 -0500
+
+arXiv:2612.40799v1 Announce Type: new 
+Abstract: Full-duplex speech models listen while they speak, but building one for a new language has so far required thousands of hours of natively recorded two-channel conversation. We show that speaker-separated web audio can serve as the main training source instead. Our curation pipeline turns Creative Commons-licensed YouTube recordings into 16,503 hours of speaker-separated, word-aligned Hindi dialogue in 477,387 clips. On this corpus we train Manushya-7B, a 7.7 billion-parameter Moshi-based model with a 32,000-token Hindi vocabulary, pretrained for one epoch (about 6.7 billion supervised tokens) and finetuned on 150 hours of native two-channel IndicVoices conversation, in about 600 H200 GPU-hours on a single node. In a paired comparison under identical inputs, decoding and streaming harness with Human-1, the public Hindi model trained on about 26,000 hours of native recordings, Manushya-7B lets the user keep the floor in 95.0\% of backchannel tests against 55.0% (exact McNemar p = 0.00014). It also scores higher on pause handling and on judged reply quality in scripted Hindi service calls. We release the model weights, SAIL, a 1,000-hour subset of the training corpus, and the curation pipeline.

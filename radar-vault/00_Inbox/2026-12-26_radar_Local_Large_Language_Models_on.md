@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-26
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.39960
+published: "Fri, 25 Dec 2026 00:00:00 -0500"
+---
+
+# Local Large Language Models on a Consumer Mac Approach Cloud Accuracy but Lag on Long Contexts
+
+> Nguồn: https://arxiv.org/abs/2612.39960 · 📅 Fri, 25 Dec 2026 00:00:00 -0500
+
+arXiv:2612.39960v1 Announce Type: new 
+Abstract: Cloud LLMs send every prompt to a third party and charge per token, which is not acceptable for sensitive documents and is prohibitively expensive for large batch jobs. Work on quantization, memory management and edge inference has made local models viable, but this work is typically done in isolation with different hardware and test sets, so there is no real comparison of a local system against hosted models under the same set of requests. This paper sets out to close that gap on standard consumer hardware. We deployed a private, OpenAI-compatible MLX server on an Apple M4 Pro with 48 GB of unified memory, ran a pilot study with both a dense and a mixture-of-experts (MoE) model and then went on to evaluate three local and seven hosted configurations on the same 57 tasks (spanning mathematics, knowledge, instruction following, code, tool calling, refusals and retrieval from contexts of up to 32k tokens). The MoE model was 6x faster than the dense model at the same accuracy. The best local configuration got 55/56 of the graded tasks correct (the best hosted models got 56/56), and returned the first token in 0.19-0.35 s (all hosted models took 0.86-2.30 s). Hosted models were, however, 1.6-6.1x faster at generating text, and it took 70-89 s to answer a question on a 32k-token document locally compared to 2.0-3.7 s in the cloud. The results show that a single consumer machine can be a private assistant for short tasks at no cost per request, with the main limitation being long-context work.

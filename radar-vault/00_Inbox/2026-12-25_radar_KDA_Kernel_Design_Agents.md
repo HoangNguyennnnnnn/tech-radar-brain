@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-25
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.38337
+published: "Fri, 25 Dec 2026 00:00:00 -0500"
+---
+
+# KDA: Kernel Design Agents
+
+> Nguồn: https://arxiv.org/abs/2612.38337 · 📅 Fri, 25 Dec 2026 00:00:00 -0500
+
+arXiv:2612.38337v1 Announce Type: new 
+Abstract: Tokens write faster kernels, and faster kernels produce more tokens. We envision a recursive improvement loop in which coding agents optimize the GPU kernels powering their own inference. We present Kernel Design Agents (KDA), built around three lessons from production kernel engineering: (1) implementation is cheap, but definition and evaluation are precious: KDA turns real workloads into executable task contracts run through a shared GPU scheduler and an isolated judge; (2) human attention is scarce: Python workflows on Humanize automate both outer serving handoffs and inner optimization loops so engineers focus on key decisions; and (3) expert knowledge remains valuable: concise hardware and profiling skills improve coding agents on complex kernels and transfer across GPU generations. When optimizing 16 serving kernels in parallel on four GB300 GPUs, KDA uses 24.9% fewer output tokens and 76.5% fewer uncached input tokens than directly launched subagents. On five attention tasks without skills, our Ralph Loop workflow raises geometric-mean speedup by 13.9% over native /goal loops. Across five proprietary and open-weight models on four complex attention and MoE tasks, our skills produce the fastest kernel on every task and raise the geometric-mean best per-task speedup by 13.5%. In end-to-end LLM serving on NVIDIA B300 GPUs, KDA speeds up mean time per output token by 1.13-1.42x over SGLang, and also accelerates video generation and scientific computing. Using KDA, our team won 1st place in the Muse Spark Open Kernel Challenge serving track at 4.42x the throughput of SGLang, and placed 1st, 2nd, and 3rd across the three Full-Agent tracks of the MLSys'26 FlashInfer AI Kernel Generation Contest. Across four open-source projects including SGLang and FlashInfer, 53 pull requests written with KDA have been merged upstream. Code, workflows, and skills: https://github.com/NVlabs/kda.

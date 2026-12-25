@@ -404,12 +404,13 @@ _TOOLS = [
     {
         "name": "radar_today",
         "description": (
-            "TIN TRONG KHUNG GIỜ THEO GIỜ ĐĂNG (0 LLM): lọc tin thô 00_Inbox theo `published`, "
-            "mặc định từ 00:00 hôm nay (giờ Nhật) tới bây giờ, gộp tin trùng nhiều feed, trả bảng "
-            "tin + bản nháp mẫu Report_TechNews. Gọi khi người dùng hỏi 'sáng nay / hôm nay có tin "
-            "gì', 'tin ngày X', 'N giờ qua' — KHÔNG dùng 'Bảng tin nổi cộm' cho câu này (bảng đó "
-            "là chủ đề nhiều ngày). 0 tin → nightly chưa chạy: bảo người dùng git pull hoặc "
-            "sb radar crawl."
+            "TIN TRONG KHUNG GIỜ, XẾP THEO ĐIỂM CHẤT LƯỢNG (0 LLM): lọc tin thô 00_Inbox theo giờ "
+            "đăng, mặc định từ 00:00 hôm nay (giờ Nhật) tới bây giờ, MỌI nguồn (paper, repo, bản "
+            "phát hành, bảo mật, kỹ thuật; kinh doanh/chính sách xếp cuối), gộp tin trùng, điểm "
+            "cao trước; trả items (kind, score, signal, also) + bản nháp mẫu Report_TechNews đã "
+            "điền sẵn 'Điểm nóng'. Gọi khi người dùng hỏi 'hôm nay có gì', 'tin ngày X'; hỏi 'gần "
+            "đây / tuần này có gì hay' → hours=168. KHÔNG dùng 'Bảng tin nổi cộm' cho các câu này. "
+            "0 tin → nightly chưa chạy: bảo người dùng git pull hoặc sb radar crawl."
         ),
         "inputSchema": {
             "type": "object",
@@ -417,9 +418,10 @@ _TOOLS = [
                 "date": {"type": "string", "description": "Trọn ngày YYYY-MM-DD (tuỳ chọn)"},
                 "hours": {"type": "number", "default": 0, "description": "N giờ gần nhất"},
                 "tz": {"type": "string", "default": "Asia/Tokyo"},
-                "all_sources": {"type": "boolean", "default": False,
-                                "description": "Cả arXiv + GitHub (mặc định chỉ tin tức)"},
-                "limit": {"type": "integer", "default": 60, "description": "Tối đa số tin trả về"},
+                "all_sources": {"type": "boolean", "default": True,
+                                "description": "false = chỉ tin tức (bỏ arXiv + GitHub)"},
+                "limit": {"type": "integer", "default": 60,
+                          "description": "Tối đa số tin trả về (điểm cao trước)"},
             },
         },
     },
@@ -692,7 +694,7 @@ class MCPServer:
             "radar_focus": lambda a: self.radar_focus(a.get("days", 1), a.get("k", 5)),
             "radar_today": lambda a: self.radar_today(
                 a.get("date", ""), a.get("hours", 0), a.get("tz", "Asia/Tokyo"),
-                a.get("all_sources", False), a.get("limit", 60)),
+                a.get("all_sources", True), a.get("limit", 60)),
             "radar_focus_feedback": lambda a: self.radar_focus_feedback(
                 a.get("note", ""), a.get("useful", True), a.get("target", "")),
             "capture_from_url": lambda a: self.capture_from_url(
@@ -1308,7 +1310,7 @@ class MCPServer:
         return res
 
     def radar_today(self, date: str = "", hours: float = 0, tz: str = "Asia/Tokyo",
-                    all_sources: bool = False, limit: int = 60) -> dict:
+                    all_sources: bool = True, limit: int = 60) -> dict:
         from . import radar
 
         try:
@@ -1321,7 +1323,9 @@ class MCPServer:
             {k: (v.isoformat() if k == "dt" else v) for k, v in it.items()} for it in items]
         res["count"] = len(res["items"])
         res["steps"] = [
-            "1. Đọc bảng 'items' (đã lọc đúng khung giờ theo giờ đăng, đã gộp trùng).",
+            "1. Đọc 'items': đã lọc đúng khung giờ, gộp trùng, ĐIỂM CAO TRƯỚC (kind = loại tin, "
+            "signal = 👍/⭐/điểm HN, also = số nguồn khác cùng đưa). Ưu tiên paper/repo/bản phát "
+            "hành/bảo mật/kỹ thuật; kinh doanh/chính sách chỉ nhắc khi thật lớn.",
             "2. Cần chi tiết tin nào → wiki_read với 'slug' (note thô trong 00_Inbox).",
             "3. Điền các mục còn trống trong 'markdown' (Điểm nóng / Xu hướng / Đáng theo dõi): "
             "khách quan, chỉ điều nguồn nói; nguồn tổng hợp độ tin cậy thấp thì ghi rõ.",

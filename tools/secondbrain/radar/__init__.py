@@ -8,8 +8,9 @@ Vòng lặp đêm (GitHub Action):
 
 Hợp pháp + $0: chỉ dùng RSS/Atom (kênh feed công khai), KHÔNG scrape HTML thẳng.
 
-Package `radar/`: feeds → notes → trends → links → topics → queue → pipeline (xem docstring
-từng file). Mọi tên cũ của `radar.py` vẫn re-export ở đây → `radar.X` không đổi.
+Package `radar/`: score (chấm điểm từng tin) → sources (nguồn có tín hiệu + tự chỉnh) → feeds →
+notes → trends → links → topics → queue → pipeline → today (xem docstring từng file). Mọi tên cũ
+của `radar.py` vẫn re-export ở đây → `radar.X` không đổi.
 """
 
 from __future__ import annotations
@@ -32,6 +33,7 @@ from .feeds import (
     _recent_radar_records,
     _save_seen,
     _seen_path,
+    base_caps,
     crawl,
     enrich_inbox,
     feed_table,
@@ -91,6 +93,18 @@ from .queue import (
     radar_health,
     render_health,
     source_class,
+)
+from .score import explain as score_explain
+from .score import kind_of, score_item
+from .sources import (
+    _parse_github_repos,
+    _parse_hf_models,
+    candidate_sites,
+    evolve_feeds,
+    extra_feeds,
+    find_feed,
+    mirror_of,
+    tuned_caps,
 )
 from .today import items_in_window as today_items
 from .today import today_report

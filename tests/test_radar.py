@@ -8,9 +8,11 @@ import pytest
 from secondbrain import capture, radar
 
 # pubDate cố định → _recent_radar_records sort ổn định (AI chip mới hơn → là tin số 1).
+# Tiêu đề là tin KỸ THUẬT: tin gọi vốn/kiện tụng đơn lẻ bị crawl bỏ từ 2026-12-25 (radar.score),
+# còn các test ở đây đo cơ chế crawl/dedup chứ không đo việc chọn tin (xem test_radar_score.py).
 _SAMPLE_RSS = """<?xml version="1.0"?>
 <rss version="2.0"><channel>
-<item><title>AI chip startup raises 100M</title><link>https://ex.com/a</link>
+<item><title>AI chip startup ships 100M accelerators</title><link>https://ex.com/a</link>
 <description>New AI hardware accelerates inference.</description>
 <pubDate>Sun, 21 Jun 2026 10:00:00 GMT</pubDate></item>
 <item><title>Open-source LLM beats GPT on benchmark</title><link>https://ex.com/b</link>
@@ -385,7 +387,7 @@ def test_radar_topic_note_updates_on_rerun(tmp_path: Path, monkeypatch):
     radar.crawl(tmp_path, feeds=["http://feed"])                  # 1 tin mới cùng chủ đề
     res3 = radar.synthesize_notes(tmp_path, limit=10, link=False)
     assert "ships inference card" in prompts[-1]
-    assert "raises 100M" not in prompts[-1]                       # tin cũ KHÔNG bị gửi lại
+    assert "ships 100M accelerators" not in prompts[-1]           # tin cũ KHÔNG bị gửi lại
     assert res3["updated"] >= 1                                   # chủ đề cũ được CẬP NHẬT
     note = (tmp_path / "_Wiki" / "Radar — Phần cứng AI tăng tốc.md").read_text(encoding="utf-8")
     assert note.count("- [[") == 2                     # 1 nguồn cũ + 1 mới, không nhân đôi

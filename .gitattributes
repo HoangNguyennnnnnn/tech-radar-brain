@@ -13,6 +13,10 @@
 # Sổ hàng đợi tổng hợp radar (append-only: tin LLM bỏ sót / đã làm note thô) — cùng lý do.
 **/_Wiki/_meta/radar_queue.tsv merge=union
 **/_Wiki/_meta/radar_dedupe.tsv merge=union
+# Sổ theo dõi nguồn (mỗi lượt crawl nối 1 dòng/nguồn) + danh sách nguồn bot tự thêm — cùng lý do:
+# CI và máy cá nhân cùng nối dòng, không được xung đột.
+**/_Wiki/_meta/radar_sources.tsv merge=union
+**/_Wiki/_meta/radar_feeds.txt merge=union
 
 # Git hook (sh) BẮT BUỘC LF: CRLF → shebang '/bin/sh\r' hỏng ('bad interpreter: /bin/sh^M')
 # trên git-for-windows. eol=lf giữ LF khi checkout dù core.autocrlf=true.

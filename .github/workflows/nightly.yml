@@ -78,6 +78,10 @@ jobs:
           SB_LLM_FALLBACK: gemini/gemini-3.1-flash-lite,gemini/gemini-2.5-flash,gemini/gemini-2.5-flash-lite
           SB_VAULT_PATH: radar-vault         # vault RIÊNG — không lẫn vault kiến thức cá nhân
         run: |
+          # Chọn tin theo ĐIỂM chất lượng (radar/score.py), không theo thứ tự feed; tin kinh
+          # doanh/chính sách chỉ nhận 5 chuyện lớn nhất. Mỗi lượt ghi sổ từng nguồn
+          # (_meta/radar_sources.tsv) → lượt sau bot tự nới/siết trần, tự thêm nguồn hay cho tin
+          # tốt (_meta/radar_feeds.txt), tự bỏ nguồn tự thêm đã hết tin tốt. Xem docs/radar-sources.md.
           uv run sb radar crawl --max 50 --enrich --days 7 --report docs/radar-sources.md
 
       # Đẩy TIN THÔ lên ngay (vài phút sau khi bắt đầu) — trước đây phải chờ cả bước AI gom note
@@ -87,14 +91,18 @@ jobs:
         env:
           SB_VAULT_PATH: radar-vault
         run: |
-          # Bản tin "hôm nay" theo GIỜ ĐĂNG (0 LLM, vài giây) → có ngay trên GitHub buổi sáng, không
-          # phải đợi bước AI gom note nhiều giờ. Ghi đè mỗi lần chạy.
+          # Bản tin "hôm nay" theo GIỜ ĐĂNG, xếp theo điểm, đủ paper + repo (0 LLM, vài giây) → có
+          # ngay trên GitHub buổi sáng, không phải đợi bước AI gom note nhiều giờ. Thêm bản "7 ngày
+          # qua" để câu "gần đây có gì hay" không sót tin lớn của mấy hôm trước. Ghi đè mỗi lần chạy.
           uv run sb radar today --out docs/radar-today.md || true
+          uv run sb radar today --hours 168 --top 20 --out docs/radar-week.md || true
           git config user.name  "radar-bot"
           git config user.email "radar@local"
           git add radar-vault/00_Inbox
-          if [ -f docs/radar-sources.md ]; then git add docs/radar-sources.md; fi
-          if [ -f docs/radar-today.md ]; then git add docs/radar-today.md; fi
+          for f in docs/radar-sources.md docs/radar-today.md docs/radar-week.md \
+                   radar-vault/_Wiki/_meta/radar_sources.tsv radar-vault/_Wiki/_meta/radar_feeds.txt; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
           git commit -m "chore(radar): tin thô $(date +%F)" || echo "không có tin mới"
           git pull --rebase --autostash || true
           git push || echo "không push được (bỏ qua)"

@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-25
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.37969
+published: "Thu, 24 Dec 2026 00:00:00 -0500"
+---
+
+# Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan
+
+> Nguồn: https://arxiv.org/abs/2612.37969 · 📅 Thu, 24 Dec 2026 00:00:00 -0500
+
+arXiv:2612.37969v1 Announce Type: new 
+Abstract: Titan's dense atmosphere and methane-based hydrological cycle make Saturn's largest moon a major exploration target, yet thick haze hides its surface until the final kilometers of descent, preventing prior deployment planning. Conventional missions are limited to single-site or sequential exploration, missing the simultaneous wide-area in situ coverage needed to study spatially distributed, time-varying processes. To address this, we propose dropping an IoT mesh network of small sensor nodes and gateways from a descending probe to monitor broad regions concurrently, including priority sites like shorelines. This deployment requires coupled, sequential steering and release decisions in real time. To compute them for an unpowered, gridfin-steered probe, we investigate deep reinforcement learning (DRL) policies. These policies are trained and evaluated in a procedural Titan simulator combining synthetic terrains (hydrocarbon lakes, dry basins, and importance maps), uncertain polar winds, point-mass ballistics, and multihop radio connectivity. Effective policies are learned rapidly through a model-based DRL approach, the footprint world model (FWM), which fits compact models only for probe motion and landing drift while evaluating survival, connectivity, and coverage directly from known physical rules. Measuring guaranteed importance (weighted-surface value covered at 90% confidence) across over 3,000 unseen terrains, FWM outperforms the strongest hand-designed controllers by 30% on average and 47% on the worst tenth. By contrast, DreamerV3, a state-of-the-art DRL agent that infers network formation from images and scalar rewards, slightly trails those controllers, whereas FWM surpasses it by 44% using under one-thirtieth of its 13.5-million-step training budget.

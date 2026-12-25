@@ -12,6 +12,10 @@ from datetime import UTC, date, datetime, timedelta
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
+from . import score as _score
+from . import sources as _sources
+from .sources import HF_MIN_UPVOTES, _parse_hf_daily  # noqa: F401 — tên cũ vẫn dùng ở radar.X
+
 logger = logging.getLogger("secondbrain.radar")
 
 
@@ -44,8 +48,14 @@ def _parse_pub(s: str) -> datetime | None:
 # GitHub trending, sản phẩm Show HN, paper arXiv, blog release kỹ thuật của hãng. Tin lệch chủ đề
 # còn sót bị _is_relevant() lọc. Sửa/thêm tuỳ ý; hoặc truyền feeds= / file feeds (1 URL/dòng).
 DEFAULT_FEEDS: list[str] = [
-    # --- PAPER ĐƯỢC CỘNG ĐỒNG BÌNH CHỌN (đặt ĐẦU: paper trùng arXiv thì giữ bản có số 👍) ---
-    "https://huggingface.co/api/daily_papers?limit=100",    # JSON, xếp theo 👍
+    # --- CỘNG ĐỒNG ĐÃ XẾP HẠNG SẴN (JSON có con số; đặt ĐẦU: tin trùng thì giữ bản có tín hiệu) ---
+    "https://huggingface.co/api/daily_papers?limit=100",    # paper theo 👍
+    "https://huggingface.co/api/models?sort=trendingScore&direction=-1&limit=40",   # model nổi ❤
+    # repo MỚI nhiều ⭐: cả tuần (dự án lớn) + 2 ngày gần nhất (vừa ló). {sinceN} = N ngày trước
+    "https://api.github.com/search/repositories?q=created:%3E{since7}+stars:%3E300"
+    "&sort=stars&order=desc&per_page=30",
+    "https://api.github.com/search/repositories?q=created:%3E{since2}+stars:%3E100"
+    "&sort=stars&order=desc&per_page=30",
     # --- NGUỒN GỐC: blog của chính lab (thay vì đọc lại qua trang tổng hợp) ---
     "https://openai.com/news/rss.xml",
     "https://deepmind.google/blog/rss.xml",
@@ -65,13 +75,15 @@ DEFAULT_FEEDS: list[str] = [
     # --- CÔNG NGHỆ MỚI: sản phẩm/tool người ta vừa build ---
     "https://hnrss.org/show?points=50&count=50",         # Show HN (≥50đ) — dự án/tool mới ra mắt
     "https://hnrss.org/frontpage?points=100&count=50",    # Hacker News top (≥100đ; lọc lại AI/IT)
-    # --- PAPER HAY: arXiv (nghiên cứu mới) ---
-    "http://export.arxiv.org/rss/cs.AI",                # AI
-    "http://export.arxiv.org/rss/cs.LG",                # machine learning
-    "http://export.arxiv.org/rss/cs.CL",                # NLP / ngôn ngữ (LLM)
-    "http://export.arxiv.org/rss/cs.CV",                # computer vision
-    "http://export.arxiv.org/rss/cs.SE",                # software engineering
-    "https://rss.arxiv.org/rss/cs.RO",                  # robotics / physical AI (export.* trả 403)
+    # --- PAPER THÔ: arXiv. KHÔNG có tín hiệu chất lượng (đo 17–23/12: 3,8% paper lấy ở đây được
+    # ≥3 👍) → chỉ giữ vài tin/mục làm "vé vớt", phần hay lấy từ HF ở trên. Máy chủ rss.* rỗng/lỗi
+    # thì crawl tự thử export.* (và ngược lại) — xem sources.mirror_of.
+    "https://rss.arxiv.org/rss/cs.AI",                  # AI
+    "https://rss.arxiv.org/rss/cs.LG",                  # machine learning
+    "https://rss.arxiv.org/rss/cs.CL",                  # NLP / ngôn ngữ (LLM)
+    "https://rss.arxiv.org/rss/cs.CV",                  # computer vision
+    "https://rss.arxiv.org/rss/cs.SE",                  # software engineering
+    "https://rss.arxiv.org/rss/cs.RO",                  # robotics / physical AI
     # --- Model/phần cứng mới: blog kỹ thuật của hãng (ít PR) ---
     "https://huggingface.co/blog/feed.xml",             # Hugging Face — model/release mới
     "https://developer.nvidia.com/blog/feed/",          # NVIDIA — GPU/CUDA/kỹ thuật
@@ -87,56 +99,44 @@ DEFAULT_FEEDS: list[str] = [
 ]
 
 
-# Trần RIÊNG theo nguồn (khớp chuỗi con trong URL feed), áp cùng --max: lấy số NHỎ hơn.
-# Đo 2026-12-23: arXiv 300 + DigestAI 50 trên 401 tin, trong khi kho chỉ có 10/41 paper được bình
-# chọn trên HF đã tới lượt crawl. Feed arXiv không có tín hiệu chất lượng (50 tin đầu = tình cờ) →
-# giảm; phần chất lượng lấy từ HF.
+# Trần GỐC riêng theo nguồn (khớp chuỗi con trong URL feed), áp cùng --max: lấy số NHỎ hơn.
+# Trong mỗi nguồn tin được xếp theo ĐIỂM (radar.score) rồi mới cắt trần → trần cắt tin kém nhất,
+# không cắt tin đứng sau trong feed. Bot tự nới/siết các trần này theo số tin tốt thật có mỗi ngày
+# (radar.sources.tuned_caps) — đây chỉ là điểm xuất phát.
 FEED_CAPS: dict[str, int] = {
-    "arxiv.org/rss": 25,
+    # arXiv thô: đo 17–23/12/2026, chỉ 40/1.051 paper lấy ở đây (3,8%) được ≥3 👍 trên HF, và xếp
+    # theo câu chữ chỉ đoán trúng hơn ngẫu nhiên một chút (AUC 0,67) → giữ ít làm "vé vớt".
+    "arxiv.org/rss/cs.RO": 15,  # robot: HF phủ mỏng hơn các mảng khác → rộng tay hơn (khớp trước)
+    "arxiv.org/rss": 10,
     "digestai.news": 15,        # tổng hợp tự động, lẫn tin SEO
     "aiaffairs.com": 10,
     "huggingface.co/api/daily_papers": 40,
+    "huggingface.co/api/models": 10,
+    "api.github.com/search": 15,
 }
 
-HF_MIN_UPVOTES = 5              # dưới ngưỡng thì chưa phải tín hiệu; mai đủ phiếu sẽ được lấy
+# Tin kinh doanh/chính sách: mỗi lượt chỉ nhận vài chuyện LỚN NHẤT — phải có ≥2 nguồn khác cùng
+# đưa và mới trong 48 giờ. Còn lại bỏ ("có cũng được nhưng ít thôi").
+OFFTECH_MAX = 5
+OFFTECH_MIN_ALSO = 2
+OFFTECH_MAX_AGE = timedelta(hours=48)
 
 
-def _feed_cap(url: str, max_items: int) -> int:
-    """Trần tin của feed. ``max_items`` ≤ 0 (không giới hạn) → vẫn giữ trần riêng nếu có."""
-    cap = next((n for frag, n in FEED_CAPS.items() if frag in url), 0)
+def _base_cap(url: str) -> int:
+    return next((n for frag, n in FEED_CAPS.items() if frag in url), 0)
+
+
+def base_caps(feeds: list[str]) -> dict[str, int]:
+    """url → trần gốc, chỉ cho nguồn CÓ trần riêng (để radar.sources tự chỉnh)."""
+    return {u: c for u in feeds if (c := _base_cap(u))}
+
+
+def _feed_cap(url: str, max_items: int, tuned: dict[str, int] | None = None) -> int:
+    """Trần tin của feed. ``max_items`` ≤ 0 (không giới hạn) → vẫn giữ trần riêng nếu có.
+    ``tuned``: trần bot tự chỉnh (url → số) thay cho trần gốc."""
+    cap = (tuned or {}).get(url) or _base_cap(url)
     limits = [n for n in (cap, max_items) if n > 0]
     return min(limits) if limits else 0
-
-
-def _parse_hf_daily(text: str) -> list[dict]:
-    """JSON Hugging Face Daily Papers → item như _parse_feed, NHIỀU 👍 TRƯỚC. JSON hỏng → [].
-
-    Link quy về arxiv.org/abs/<id> để dedup được với feed arXiv.
-    """
-    try:
-        rows = json.loads(text)
-    except ValueError as e:
-        logger.warning(f"HF daily papers JSON lỗi: {e}")
-        return []
-    out: list[tuple[int, dict]] = []
-    for row in rows if isinstance(rows, list) else []:
-        paper = row.get("paper") or {}
-        pid, title = paper.get("id"), (row.get("title") or paper.get("title") or "").strip()
-        votes = int(paper.get("upvotes") or 0)
-        if not pid or not title or votes < HF_MIN_UPVOTES:
-            continue
-        extra = f"👍 {votes} (Hugging Face Daily Papers)"
-        if repo := paper.get("githubRepo"):
-            extra += f" · code: {repo}"
-        out.append((votes, {
-            "title": " ".join(title.split()),
-            "link": f"https://arxiv.org/abs/{pid}",
-            "summary": f"{extra} — {paper.get('summary') or row.get('summary') or ''}",
-            # ngày LÊN BẢNG, không phải ngày nộp: paper cũ vừa nổi vẫn là tin mới
-            "published": paper.get("submittedOnDailyAt") or row.get("publishedAt") or "",
-        }))
-    out.sort(key=lambda t: t[0], reverse=True)
-    return [item for _, item in out]
 
 
 # Lọc chủ đề: CHỈ giữ tin AI / IT (phần mềm, hạ tầng, bảo mật, phần cứng máy tính). Khớp theo
@@ -252,35 +252,47 @@ class RadarReport:
     skipped: int = 0           # đã thấy trước đó (dedup)
     stale: int = 0             # quá cũ so với --days (lọc tin lỗi thời)
     off_topic: int = 0         # không phải AI/IT → bỏ (lọc chủ đề)
+    offtech: int = 0           # kinh doanh/chính sách ngoài hạn mức → bỏ
     failed_feeds: int = 0
     titles: list[str] = field(default_factory=list)
-    # url → {status: ok|lỗi|rỗng, items: mục trong feed, new: tin lưu, dropped: chưa xét vì trần}
+    # url → {status: ok|lỗi|rỗng, items: mục trong feed, new: tin lưu, dropped: không lưu vì trần,
+    #        good: ứng viên đạt điểm "tin tốt", offtech: bỏ vì ngoài kỹ thuật, cap: trần đã áp,
+    #        via: máy chủ dự phòng đã dùng ('' = nguồn chính)}
     per_feed: dict[str, dict] = field(default_factory=dict)
 
 
 def feed_table(rep: RadarReport) -> str:
     """Bảng markdown sức khoẻ TỪNG nguồn của lượt crawl — feed chết/bị cắt nhiều lộ ra ngay."""
     lines = [f"# Radar — nguồn tin (lượt crawl {date.today().isoformat()})", "",
-             "| Nguồn | Trạng thái | Mục trong feed | Tin mới lưu | Chưa xét vì chạm trần |",
-             "|---|:--:|--:|--:|--:|"]
+             "| Nguồn | Trạng thái | Mục trong feed | Tin mới lưu | Không lưu vì chạm trần "
+             "| Ứng viên tốt | Bỏ vì ngoài kỹ thuật | Trần |",
+             "|---|:--:|--:|--:|--:|--:|--:|--:|"]
     for url, r in rep.per_feed.items():
         mark = "✅" if r["status"] == "ok" else f"⚠️ {r['status']}"
+        if r.get("via"):
+            mark += f" (qua {r['via']})"
         name = re.sub(r"^https?://(www\.)?", "", url)
-        lines.append(f"| {name} | {mark} | {r['items']} | {r['new']} | {r['dropped']} |")
+        cap = r.get("cap") or "–"
+        lines.append(f"| {name} | {mark} | {r['items']} | {r['new']} | {r['dropped']} | "
+                     f"{r.get('good', 0)} | {r.get('offtech', 0)} | {cap} |")
+    lines += ["", "> Trong mỗi nguồn, tin được xếp theo điểm chất lượng rồi mới cắt trần "
+              "(`radar/score.py`). 'Ứng viên tốt' = tin chưa thấy đạt điểm ≥ "
+              f"{_score.GOOD_SCORE:g}."]
     return "\n".join(lines) + "\n"
 
 
 def _fetch_feeds(feeds: list[str], concurrency: int) -> list[tuple[str, str | None]]:
-    """Tải XML các feed SONG SONG (mỗi feed 1 domain → lịch sự, an toàn) → [(url, xml|None)].
+    """Tải XML/JSON các feed SONG SONG (mỗi feed 1 domain → lịch sự, an toàn) → [(url, text|None)].
 
     Học MediaCrawler: crawl đồng thời có kiểm soát. Feed lỗi → (url, None), không chặn feed khác.
-    ``concurrency`` ≤ 1 hoặc ≤ 1 feed → chạy tuần tự.
+    ``concurrency`` ≤ 1 hoặc ≤ 1 feed → chạy tuần tự. URL có ``{sinceN}`` được điền ngày lúc tải;
+    kết quả vẫn mang URL GỐC (khoá ổn định cho bảng nguồn và sổ theo dõi).
     """
     from .. import capture
 
     def _one(u: str) -> tuple[str, str | None]:
         try:
-            return u, capture._fetch_url(u)
+            return u, capture._fetch_url(_sources.expand_url(u))
         except Exception as e:  # noqa: BLE001 — 1 feed lỗi không chặn feed khác
             logger.warning(f"radar feed lỗi {u}: {e}")
             return u, None
@@ -292,50 +304,105 @@ def _fetch_feeds(feeds: list[str], concurrency: int) -> list[tuple[str, str | No
         return list(ex.map(_one, feeds))
 
 
+def _parse_any(url: str, text: str) -> list[dict]:
+    """Nguồn JSON có tín hiệu → đã xếp sẵn theo tín hiệu; RSS/Atom → mới nhất trước."""
+    from .. import capture
+
+    items = _sources.parse_source(url, text)
+    if items is None:
+        items = capture._parse_feed(text)
+        items.sort(key=lambda it: _parse_pub(it.get("published", "")) or _MIN_DT, reverse=True)
+    return items
+
+
+def _try_mirror(url: str) -> tuple[list[dict], str]:
+    """Nguồn chính rỗng/lỗi → thử máy chủ dự phòng (nếu có). Trả (items, tên máy chủ đã dùng)."""
+    from .. import capture
+
+    alt = _sources.mirror_of(url)
+    if not alt:
+        return [], ""
+    try:
+        items = _parse_any(alt, capture._fetch_url(alt))
+    except Exception as e:  # noqa: BLE001 — dự phòng cũng hỏng → coi như không có
+        logger.warning(f"radar feed dự phòng lỗi {alt}: {e}")
+        return [], ""
+    return items, (_score.domain(alt) if items else "")
+
+
+def _pick_offtech(cands: list[dict], limit: int, now: datetime) -> set[int]:
+    """Chọn tối đa ``limit`` tin kinh doanh/chính sách LỚN NHẤT của cả lượt (id của ứng viên).
+
+    Điều kiện: ≥ ``OFFTECH_MIN_ALSO`` nguồn khác cùng đưa và đăng trong 48 giờ. Cùng một chuyện từ
+    nhiều feed chỉ tính 1 suất (giữ bản điểm cao nhất)."""
+    if limit <= 0:
+        return set()
+    pool = [c for c in cands
+            if c["kind"] in _score.OFFTECH and c["also"] >= OFFTECH_MIN_ALSO
+            and (c["pub_dt"] is None or now - c["pub_dt"] <= OFFTECH_MAX_AGE)]
+    pool.sort(key=lambda c: c["score"], reverse=True)
+    picked: list[dict] = []
+    for c in pool:
+        words = _score.title_words(c["title"])
+        if any(_score.same_story(words, _score.title_words(p["title"]), min_shared=2)
+               for p in picked):
+            continue
+        picked.append(c)
+        if len(picked) >= limit:
+            break
+    return {id(c) for c in picked}
+
+
 def crawl(
     vault: str | Path, *, feeds: list[str] | None = None,
     max_items: int = 15, dedup: bool = True, enrich: bool = False, enrich_min: int = 200,
     days: int | None = None, topic_filter: bool = True, concurrency: int = 5,
+    rank: bool = True, offtech_max: int = OFFTECH_MAX, caps: dict[str, int] | None = None,
 ) -> RadarReport:
     """Fetch feeds → lưu tin MỚI vào 00_Inbox (tag `radar`). 0 LLM. Dedup theo link đã thấy.
 
     ``days``: chỉ giữ tin đăng trong N ngày gần đây (crawl SÁT NGÀY, bỏ tin lỗi thời evergreen
     mà feed kẹp vào). Tin không đọc được ngày → vẫn giữ. ``None``/≤0 = không lọc.
-    Mỗi feed lấy tin MỚI NHẤT trước (sort theo ngày đăng) rồi mới cắt ``max_items``.
+
+    ``rank`` (mặc định bật): CHỌN THEO ĐIỂM, không theo thứ tự feed. Mọi tin chưa thấy của mọi
+    feed được chấm điểm (`radar.score`: nguồn + loại tin + độ kỹ thuật + tín hiệu cộng đồng + số
+    nguồn cùng đưa); mỗi feed giữ các tin ĐIỂM CAO NHẤT trong trần của nó. Tin kinh doanh/chính
+    sách chỉ nhận ``offtech_max`` chuyện lớn nhất của cả lượt. ``rank=False`` → cách cũ: mỗi feed
+    lấy tin MỚI NHẤT trước rồi cắt ``max_items``, không phân loại.
+
+    ``caps``: trần bot tự chỉnh (url → số), thay trần gốc ``FEED_CAPS``.
 
     ``topic_filter``: CHỈ giữ tin AI/IT (``_is_relevant``) — bỏ tin khoa học/chính trị/tài chính
     lệch chủ đề. Tắt bằng ``topic_filter=False`` nếu muốn lấy tất cả.
 
-    ``enrich``: feed nào tóm tắt < ``enrich_min`` ký tự (HN/HF chỉ có tiêu đề) → tự fetch bài báo
-    lấy nội dung thật. Graceful: paywall/timeout/chặn → giữ tóm tắt gốc, không sập.
+    ``enrich``: tin ĐƯỢC CHỌN mà tóm tắt < ``enrich_min`` ký tự (HN/HF chỉ có tiêu đề) → tự fetch
+    bài báo lấy nội dung thật. Graceful: paywall/timeout/chặn → giữ tóm tắt gốc, không sập.
     """
     from .. import capture
 
     feeds = feeds if feeds is not None else list(DEFAULT_FEEDS)
     seen: dict[str, None] = (
         {**dict.fromkeys(_inbox_sources(vault)), **_load_seen(vault)} if dedup else {})
-    cutoff = datetime.now(UTC) - timedelta(days=days) if days and days > 0 else None
+    now = datetime.now(UTC)
+    cutoff = now - timedelta(days=days) if days and days > 0 else None
     rep = RadarReport(feeds=len(feeds))
+
+    # ── 1. Tải + lọc: mỗi feed → danh sách ỨNG VIÊN (chưa thấy, còn mới, đúng chủ đề) ───────────
+    plan: list[tuple[str, list[dict]]] = []
     for _url, xml_text in _fetch_feeds(feeds, concurrency):   # tải feed song song, xử lý tuần tự
-        if xml_text is None:                          # feed lỗi (đã log trong _fetch_feeds)
+        items = _parse_any(_url, xml_text) if xml_text is not None else []
+        via = ""
+        if not items:                                 # rỗng/lỗi → thử máy chủ dự phòng (arXiv)
+            items, via = _try_mirror(_url)
+        if xml_text is None and not items:            # feed lỗi (đã log trong _fetch_feeds)
             rep.failed_feeds += 1
             rep.per_feed[_url] = {"status": "lỗi", "items": 0, "new": 0, "dropped": 0}
             continue
-        if "/api/daily_papers" in _url:
-            items = _parse_hf_daily(xml_text)     # đã xếp theo 👍 — KHÔNG xếp lại theo ngày
-        else:
-            items = capture._parse_feed(xml_text)
-            items.sort(key=lambda it: _parse_pub(it.get("published", "")) or _MIN_DT, reverse=True)
-        cap = _feed_cap(_url, max_items)
-        stat = {"status": "ok" if items else "rỗng", "items": len(items), "new": 0, "dropped": 0}
+        stat = {"status": "ok" if items else "rỗng", "items": len(items), "new": 0, "dropped": 0,
+                "good": 0, "offtech": 0, "cap": _feed_cap(_url, max_items, caps), "via": via}
         rep.per_feed[_url] = stat
-        kept = 0
+        cands: list[dict] = []
         for item in items:
-            if cap and kept >= cap:               # 0 = không giới hạn; đếm phần chưa xét rồi dừng
-                stat["dropped"] = sum(
-                    1 for it in items[items.index(item):]
-                    if not (dedup and (it.get("link") or it["title"]) in seen))
-                break
             link = item.get("link") or ""
             key = link or item["title"]
             if dedup and key in seen:
@@ -346,30 +413,84 @@ def crawl(
                 rep.stale += 1
                 continue
             _, summary = capture._strip_html(item.get("summary", ""))
-            if topic_filter and not _is_relevant(item["title"], summary):   # chỉ giữ AI/IT
+            if topic_filter and not item.get("on_topic") \
+                    and not _is_relevant(item["title"], summary):   # chỉ giữ AI/IT
                 rep.off_topic += 1
                 continue
+            sig_type, sig_n = _score.parse_signal(item.get("signal", ""), summary)
+            cands.append({
+                "title": item["title"], "link": link, "key": key, "summary": summary,
+                "source": link, "published": item.get("published") or "", "pub_dt": pub_dt,
+                "signal": f"{sig_type} {sig_n}" if sig_type else "",
+                "also": 0, "kind": "other", "score": 0.0,
+            })
+        plan.append((_url, cands))
+
+    # ── 2. Chấm điểm (cần thấy mọi feed để đếm "bao nhiêu nguồn cùng đưa") ───────────────────────
+    offtech_ok: set[int] = set()
+    if rank:
+        every = [c for _, cands in plan for c in cands]
+        _score.count_also(every)
+        for c in every:
+            info = _score.explain(c["title"], c["summary"], c["source"],
+                                  signal=c["signal"], also=c["also"])
+            c["score"], c["kind"] = info["score"], info["kind"]
+        offtech_ok = _pick_offtech(every, offtech_max, now)
+
+    # ── 3. Mỗi feed: giữ tin điểm cao nhất trong trần, lưu vào 00_Inbox ──────────────────────────
+    for _url, cands in plan:
+        stat = rep.per_feed[_url]
+        cap = stat["cap"]
+        if rank:
+            stat["good"] = sum(1 for c in cands if c["score"] >= _score.GOOD_SCORE)
+            # sort ổn định: hoà điểm → giữ thứ tự feed (mới nhất / nhiều phiếu trước)
+            cands = sorted(cands, key=lambda c: c["score"], reverse=True)
+        kept = 0
+        for c in cands:
+            if dedup and c["key"] in seen:            # feed trước trong lượt này vừa lưu tin này
+                rep.skipped += 1
+                continue
+            big_story = id(c) in offtech_ok
+            if rank and c["kind"] in _score.OFFTECH and not big_story:
+                rep.offtech += 1
+                stat["offtech"] += 1
+                continue
+            # cap 0 = không giới hạn; chuyện lớn ngoài kỹ thuật đi suất riêng, không tính trần
+            if cap and kept >= cap and not big_story:
+                stat["dropped"] += 1
+                continue
+            link, summary = c["link"], c["summary"]
             thin = len(summary) < enrich_min or _looks_truncated(summary, link)
             if enrich and thin and link.startswith("http"):
                 try:                                          # tin thiếu nội dung → lấy từ bài báo
                     _, full = capture._strip_html(capture._fetch_url(link, timeout=10))
                     if len(full) > len(summary):
-                        summary = full[:_ARTICLE_MAX]
+                        # giữ dòng tín hiệu (⭐/❤/👍/Points) ở đầu: bài gốc không có các con số này
+                        lead = summary if c["signal"] and len(summary) < 400 else ""
+                        summary = (f"{lead}\n\n{full}" if lead else full)[:_ARTICLE_MAX]
                 except Exception:  # noqa: BLE001 — paywall/timeout/chặn → giữ summary gốc
                     pass
-            pub = (item.get("published") or "").replace('"', "'").strip()
+            pub = c["published"].replace('"', "'").strip()
             head = f"> Nguồn: {link}" + (f" · 📅 {pub}" if pub else "")
             body = f"{head}\n\n{summary}"
+            meta: dict[str, str] = {}
+            if pub:
+                meta["published"] = f'"{pub}"'
+            if c["signal"]:
+                meta["signal"] = c["signal"]      # vd 'hn 135' (enrich có thể thay mất dòng điểm)
+            if c["also"]:
+                meta["also"] = str(c["also"])         # số nguồn khác cùng đưa lúc crawl
             content = capture._build_note(
-                item["title"], body, source=link, tags=["type/rss-capture", "radar"],
-                extra_meta={"published": f'"{pub}"'} if pub else None,
+                c["title"], body, source=link, tags=["type/rss-capture", "radar"],
+                extra_meta=meta or None,
             )
-            fname = f"{date.today().isoformat()}_radar_{capture._slugify(item['title'], 30)}.md"
+            fname = f"{date.today().isoformat()}_radar_{capture._slugify(c['title'], 30)}.md"
             capture._save(content, fname, Path(vault))
-            seen[key] = None
+            seen[c["key"]] = None
             rep.new_items += 1
-            rep.titles.append(item["title"])
-            kept += 1
+            rep.titles.append(c["title"])
+            if not big_story:
+                kept += 1
             stat["new"] += 1
     if dedup:
         _save_seen(vault, seen)
@@ -396,6 +517,13 @@ def _capture_dt(stem: str) -> datetime | None:
         return None
 
 
+def _int(v: object) -> int:
+    try:
+        return int(v)  # type: ignore[arg-type]
+    except (TypeError, ValueError):
+        return 0
+
+
 def _raw_record(f: Path) -> dict:
     """1 tin radar thô → {title, summary, source, published, file, _dt} (0 LLM).
 
@@ -416,6 +544,8 @@ def _raw_record(f: Path) -> dict:
         "source": str(post.get("source", "") or ""),
         "published": pub,
         "file": f.stem,                   # để topic note trỏ [[raw]] về tin gốc (truy nguồn)
+        "signal": str(post.get("signal", "") or ""),      # 'hn 135' · 'hf 90' · 'stars 2400'…
+        "also": _int(post.get("also")),                   # số nguồn khác cùng đưa lúc crawl
         "_dt": _parse_pub(pub) or _capture_dt(f.stem) or _MIN_DT,
     }
 

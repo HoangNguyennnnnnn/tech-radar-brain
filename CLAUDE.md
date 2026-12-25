@@ -53,6 +53,7 @@ uv run sb wiki rename "<CŨ>" "<MỚI>" [--apply]                # đổi tên s
 uv run sb wiki index · persona · dream · link · alias-index · consolidate · archive · measure · errorbook
 uv run sb eval qa · raw · bench · multihop · ragas · longctx · golden  # đo truy hồi (raw = hỏi bằng chữ NGUỒN, chống thiên vị self-test; longctx = wiki vs đọc thẳng nguồn thô)
 uv run sb radar crawl --days 7 --enrich → notes → rekind → focus   # nightly: .github/workflows/nightly.yml
+uv run sb radar today [--hours 168] [--top 20] · sources        # bản tin XẾP THEO ĐIỂM (mọi nguồn, 0 LLM) · xem bot tự chỉnh nguồn (radar/score.py, radar/sources.py)
 uv run sb radar terms · dedupe · merge · autolink · concepts   # phân tích + dọn radar (DRY-RUN mặc định)
 uv run sb radar reground [--apply]                           # trang khái niệm tự sinh 0 nguồn → gắn bài Wikipedia + viết lại từ bài
 uv run sb radar conjecture [--focus X] [--mode transfer] [--apply]   # giả thuyết: vấn đề × năng lực CHƯA nối, hoặc DỊCH kết quả A→B → thẻ + điểm + Elo (DRY-RUN 0 LLM)

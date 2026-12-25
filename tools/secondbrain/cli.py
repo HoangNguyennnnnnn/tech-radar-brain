@@ -353,30 +353,84 @@ def radar_crawl(
         5, "--concurrency", help="Số feed tải song song (1 = tuần tự)"
     ),
     report: str = typer.Option("", "--report", help="Ghi bảng sức khoẻ từng nguồn ra file .md"),
+    no_rank: bool = typer.Option(
+        False, "--no-rank", help="Cách cũ: lấy tin mới nhất mỗi feed, không chấm điểm"),
+    offtech: int = typer.Option(
+        5, "--offtech",
+        help="Số tin kinh doanh/chính sách LỚN NHẤT được nhận mỗi lượt (0 = bỏ hết)"),
+    no_tune: bool = typer.Option(
+        False, "--no-tune",
+        help="Không tự chỉnh: giữ trần gốc, không ghi sổ nguồn, không dò nguồn mới"),
 ) -> None:
-    """Hút tin AI/IT từ RSS feeds → 00_Inbox (tin MỚI, sát ngày, chỉ AI/IT, 0 LLM, chống lặp)."""
+    """Hút tin AI/IT → 00_Inbox (tin MỚI, sát ngày, chỉ AI/IT, 0 LLM, chống lặp).
+
+    Chọn theo ĐIỂM chất lượng (nguồn gốc · loại tin · tín hiệu cộng đồng · số nguồn cùng đưa),
+    không theo thứ tự feed. Mỗi lượt ghi sổ từng nguồn → lượt sau tự nới/siết trần, tự thêm nguồn
+    hay cho tin tốt, tự bỏ nguồn tự thêm không còn tin tốt (`sb radar sources` để xem)."""
     from . import radar
+    from .radar import sources
 
     vault = _radar_vault()
     feeds = radar.load_feeds(feeds_file or None)
+    tune = not no_tune and not no_rank
+    base: dict[str, int] = {}
+    caps: dict[str, int] = {}
+    if tune:
+        extra = [u for u in sources.extra_feeds(vault) if u not in feeds]
+        feeds = feeds + extra
+        base = {**radar.base_caps(feeds), **dict.fromkeys(extra, sources.EXTRA_FEED_CAP)}
+        caps = {**dict.fromkeys(extra, sources.EXTRA_FEED_CAP), **sources.tuned_caps(vault, base)}
     with console.status(f"Đang quét {len(feeds)} feed..."):
         rep = radar.crawl(
             vault, feeds=feeds, max_items=max_items, dedup=not no_dedup,
             enrich=enrich, days=days or None, topic_filter=not all_topics,
-            concurrency=concurrency,
+            concurrency=concurrency, rank=not no_rank, offtech_max=offtech, caps=caps or None,
         )
     console.print(
         f"[green]✓ {rep.new_items} tin mới[/] · bỏ qua {rep.skipped} (đã thấy) · "
         f"{rep.stale} cũ (>{days}d) · {rep.off_topic} lệch chủ đề · "
-        f"{rep.failed_feeds}/{rep.feeds} feed lỗi"
+        f"{rep.offtech} ngoài kỹ thuật · {rep.failed_feeds}/{rep.feeds} feed lỗi"
     )
     for url, r in rep.per_feed.items():
         if r["status"] != "ok":
             console.print(f"  [yellow]⚠ {r['status']}[/]: {url}")
+        elif r.get("via"):
+            console.print(f"  [cyan]↪ dùng máy chủ dự phòng {r['via']}[/]: {url}")
+    evolved = None
+    if tune:
+        try:                                   # sổ nguồn + tự thêm/bỏ nguồn: lỗi không chặn crawl
+            sources.log_run(vault, rep.per_feed)
+            evolved = sources.evolve_feeds(vault, radar.load_feeds(feeds_file or None))
+            for u in evolved["added"]:
+                console.print(f"  [green]+ nguồn mới tự thêm[/]: {u}")
+            for u in evolved["dropped"]:
+                console.print(f"  [yellow]− bỏ nguồn tự thêm (hết tin tốt)[/]: {u}")
+        except Exception as e:  # noqa: BLE001
+            console.print(f"  [yellow]tự chỉnh nguồn bỏ qua ({e})[/]")
     if report:
-        Path(report).write_text(radar.feed_table(rep), encoding="utf-8")
+        text = radar.feed_table(rep)
+        if tune:
+            text += sources.render_tuning(vault, feeds, base, caps, evolved=evolved)
+        Path(report).write_text(text, encoding="utf-8")
     for t in rep.titles[:15]:
         console.print(f"  • {t}")
+
+
+@radar_app.command("sources")
+def radar_sources_cmd() -> None:
+    """Xem bot đang tự chỉnh nguồn thế nào (0 LLM, 0 mạng): trần từng nguồn, nguồn chết nhiều
+    ngày, nguồn tự thêm, trang hay cho tin tốt mà chưa theo dõi."""
+    from . import radar
+    from .radar import sources
+
+    vault = _radar_vault()
+    feeds = radar.load_feeds(None)
+    extra = [u for u in sources.extra_feeds(vault) if u not in feeds]
+    base = {**radar.base_caps(feeds), **dict.fromkeys(extra, sources.EXTRA_FEED_CAP)}
+    caps = sources.tuned_caps(vault, base)
+    cands = sources.candidate_sites(vault, feeds + extra)
+    console.print(sources.render_tuning(
+        vault, feeds + extra, base, caps, evolved={"candidates": cands}), markup=False)
 
 
 @radar_app.command("enrich")
@@ -620,24 +674,30 @@ def radar_relations(
 @radar_app.command("today")
 def radar_today(
     day: str = typer.Option("", "--date", help="Trọn ngày YYYY-MM-DD (mặc định: từ 00:00 hôm nay)"),
-    hours: float = typer.Option(0, "--hours", help="N giờ gần nhất (thay cho --date)"),
+    hours: float = typer.Option(0, "--hours", help="N giờ gần nhất (thay cho --date); 168 = tuần"),
     tz: str = typer.Option("Asia/Tokyo", "--tz", help="Múi giờ của khung ngày"),
+    news_only: bool = typer.Option(
+        False, "--news-only", help="Chỉ tin tức (bỏ arXiv + GitHub) như bản cũ"),
     all_sources: bool = typer.Option(
-        False, "--all-sources", help="Lấy cả arXiv + GitHub (mặc định chỉ tin tức)"),
+        True, "--all-sources/--no-all-sources", hidden=True, help="(cũ) nay mặc định bật"),
     include_undated: bool = typer.Option(
-        False, "--include-undated", help="Tin thiếu giờ đăng → tính theo ngày nạp"),
+        True, "--include-undated/--dated-only",
+        help="Tin thiếu giờ đăng (GitHub Trending) tính theo ngày nạp"),
+    top: int = typer.Option(10, "--top", help="Số tin điền sẵn ở mục Điểm nóng"),
     out: str = typer.Option("", "--out", help="Ghi bản nháp markdown ra file"),
 ) -> None:
-    """Tin trong khung giờ theo GIỜ ĐĂNG (0 LLM) → bản nháp mẫu Report_TechNews.
+    """Tin trong khung giờ theo GIỜ ĐĂNG, XẾP THEO ĐIỂM (0 LLM) → bản nháp mẫu Report_TechNews.
 
     Khác 'Bảng tin nổi cộm' (chủ đề nhiều ngày): đây là đúng các tin đăng trong khung giờ, đã gộp
-    tin trùng nhiều feed. Phần 'vì sao quan trọng' để trống cho người/agent điền."""
+    tin trùng nhiều feed, điểm cao trước, chia theo loại (paper · repo · bản phát hành · bảo mật ·
+    kỹ thuật). 'Điểm nóng' điền sẵn; cột 'vì sao quan trọng' để người/agent viết."""
     from . import radar
 
     vault = _radar_vault()
     try:
         res = radar.today_report(vault, date=day, hours=hours, tz=tz,
-                                 all_sources=all_sources, include_undated=include_undated)
+                                 all_sources=all_sources and not news_only,
+                                 include_undated=include_undated, top=top)
     except ValueError as e:
         console.print(f"[red]Tham số sai: {e}[/]")
         raise typer.Exit(1) from e

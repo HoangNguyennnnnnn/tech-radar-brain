@@ -22,6 +22,7 @@ from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
 
+from . import score as _score
 from .feeds import _capture_dt, _raw_record
 
 QUEUE_LOG = "radar_queue.tsv"
@@ -153,7 +154,9 @@ def queue_records(
     - Bỏ tin đã được trang wiki trích / đã ghi sổ (không bao giờ gom lại lần 2).
     - Quá cửa sổ mà chưa xử lý → 'expired' (tính vào thống kê, KHÔNG tổng hợp; vẫn tra được ở raw).
       ``max_age_days`` ≤ 0 → không giới hạn tuổi (dùng để tổng hợp bù tồn kho cũ).
-    - Mới trước (ngày nạp → ngày đăng), xen kẽ theo nguồn; ``limit`` ≤ 0 → lấy hết.
+    - Mới trước theo NGÀY NẠP; trong cùng một ngày thì tin ĐIỂM CAO trước (`radar.score`) rồi
+      mới tới ngày đăng → lượt LLM có hạn mỗi đêm dành cho tin đáng tổng hợp nhất; xen kẽ theo
+      nguồn; ``limit`` ≤ 0 → lấy hết.
     """
     today = today or date.today()
     inbox = Path(vault) / "00_Inbox"
@@ -176,14 +179,17 @@ def queue_records(
     for d, f in picked:
         rec = _raw_record(f)
         rec["_cap"] = d
+        rec["_score"] = _score.score_item(
+            rec["title"], rec["summary"], rec["source"], signal=rec["signal"], also=rec["also"])
         groups[source_class(rec["source"])].append(rec)
     for recs in groups.values():
-        recs.sort(key=lambda r: (r["_cap"], r["_dt"], r["file"]), reverse=True)
+        recs.sort(key=lambda r: (r["_cap"], r["_score"], r["_dt"], r["file"]), reverse=True)
     ordered = _interleave(groups)
     out = ordered if limit <= 0 else ordered[:limit]
     for r in ordered:
         r.pop("_cap", None)
         r.pop("_dt", None)
+        r.pop("_score", None)
     sel = Counter(source_class(r["source"]) for r in out)
     stats.update({
         "eligible": len(ordered), "selected": len(out), "pending_after": len(ordered) - len(out),

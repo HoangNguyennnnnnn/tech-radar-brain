@@ -53,7 +53,8 @@ def test_hf_wins_over_same_arxiv_paper_and_old_paper_kept(tmp_path: Path, monkey
 
 
 def test_caps_per_source():
-    assert radar._feed_cap("http://export.arxiv.org/rss/cs.AI", 50) == 25
+    assert radar._feed_cap("http://export.arxiv.org/rss/cs.AI", 50) == 10
+    assert radar._feed_cap("https://rss.arxiv.org/rss/cs.RO", 50) == 15   # khoá riêng khớp trước
     assert radar._feed_cap("https://rss.arxiv.org/rss/cs.RO", 10) == 10
     assert radar._feed_cap("https://digestai.news/rss.xml", 0) == 15
     assert radar._feed_cap("https://openai.com/news/rss.xml", 50) == 50

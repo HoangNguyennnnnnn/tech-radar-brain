@@ -10,7 +10,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-12-15'
+updated: '2026-12-25'
 ---
 
 # Kiểm soát Pháp lý & Phản ứng của Dư luận đối với Meta
@@ -35,6 +35,7 @@ updated: '2026-12-15'
 - [[2026-07-12_radar_EU_puts_addictive_design_of_Fa|EU puts 'addictive' design of Facebook, Instagram under the DSA microscope]] · [link](https://www.theregister.com/personal-tech/2026/07/10/eu-puts-addictive-design-of-facebook-instagram-under-the-dsa-microscope/5269975) · 📅 Fri, 10 Jul 2026 14:59:00 +0200
 
 ## Liên quan
+- [[Radar — Cáo buộc Meta vi phạm bản quyền và loại bỏ truy cập của nhà xuất bản]]
 - [[Radar — Điều tra Pháp lý đối với Trợ lý AI Meta Muse]]
 - [[Radar — Chấm dứt Thỏa thuận Bảo mật NDAs cho Trung tâm Dữ liệu]]
 - [[Radar — Các điều tra cạnh tranh và tranh chấp pháp lý trong ngành AI]]

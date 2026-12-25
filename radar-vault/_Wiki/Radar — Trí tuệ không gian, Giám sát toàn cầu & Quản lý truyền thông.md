@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - RuView
 - World Monitor
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-08-31'
+updated: '2026-12-25'
 ---
 
 # Trí tuệ không gian, Giám sát toàn cầu & Quản lý truyền thông
@@ -43,6 +43,7 @@ updated: '2026-08-31'
 - [[2026-07-24_radar_jellyfinjellyfin|jellyfin/jellyfin]] · [link](https://github.com/jellyfin/jellyfin)
 
 ## Liên quan
+- [[Radar — Tổng hợp và Xử lý dữ liệu đa phương thức]]
 - [[Radar — Giám sát địa lý, Không gian & Mô phỏng thời gian thực]]
 - [[Radar — Ứng dụng đa phương tiện, Bản đồ & Giám sát thời gian thực]]
 - [[Radar — Phần cứng nguồn mở và Hệ thống Radar tự chế (DIY)]]

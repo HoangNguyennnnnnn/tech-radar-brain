@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 2
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-05
+updated: '2026-12-25'
 ---
 
 # Giới hạn Tăng trưởng Mô hình và Báo cáo Tài chính NVIDIA — Chi tiết
@@ -24,3 +24,6 @@ Hai thông tin quan trọng tác động đến góc nhìn quản trị và đ�
 ## Nguồn (2)
 - [[2026-12-05_radar_Nvidia_Delays_Quarterly_Report|Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls]] · [link](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645) · 📅 Fri, 04 Dec 2026 22:12:40 +0000
 - [[2026-12-05_radar_Measuring_model_capabilities_f|Measuring model capabilities for pacing the frontier]] · [link](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) · 📅 Fri, 04 Dec 2026 19:32:35 +0000
+
+## Liên quan
+- [[Radar — Nvidia- Từ chip sang mô hình AI và chiến lược đầu tư]]

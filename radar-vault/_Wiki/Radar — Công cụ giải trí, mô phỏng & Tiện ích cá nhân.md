@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - ZLUDA
 - PlxNative
@@ -12,9 +6,15 @@ aliases:
 - OpenCore Legacy Patcher
 - ALVR
 - build123d
-updated: '2026-10-25'
-status: draft
 source_count: 15
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-25'
 ---
 
 # Công cụ giải trí, mô phỏng & Tiện ích cá nhân

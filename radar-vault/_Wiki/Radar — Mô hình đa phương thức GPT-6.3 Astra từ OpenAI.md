@@ -3,7 +3,7 @@ type: note
 tags:
 - type/radar
 - domain/tech
-- radar-kind/nghiên-cứu
+- radar-kind/thông-tin
 - radar-summary
 aliases:
 - OpenAI
@@ -16,27 +16,30 @@ aliases:
 - toán học
 - Sam Altman
 - Persistent Reasoning
-updated: '2026-12-20'
+updated: '2026-12-25'
 status: draft
-source_count: 14
+source_count: 17
 ---
 
 # Mô hình đa phương thức GPT-6.3 Astra từ OpenAI
 
-> 🔬 Nghiên cứu · 14 nguồn · 🗓 🔄 Cập nhật 2026-12-18
+> 📄 Thông tin · 17 nguồn · 🗓 🔄 Cập nhật 2026-12-25
 
 ## Điểm chính
 
-- Công cụ OpenAI Codex (chạy trên nền GPT-6.3 Astra) tạo ra bản thảo chứng minh toán học bảo vệ thuật toán Bitcoin trong dưới 6 giờ.
-- Một phát hiện toán học cốt lõi trong bản thảo đã được máy tính xác minh tính đúng đắn.
-- Đặt ra các tiền đề nghiên cứu mới về khả năng ứng dụng AI để phân tích và đánh giá độ an toàn của ví tiền mã hóa.
-- Đánh dấu bước tiến của mô hình AI trong việc xử lý các bài toán mã hóa lý thuyết phức tạp.
+- OpenAI phát hành cập nhật GPT-6.3 Astra với khả năng suy luận tài chính vượt trội và tính năng chạy độc lập kéo dài ("persistent mode").
+- Startup Hebbia ghi nhận GPT-6.3 Astra hoàn thành các tác vụ phân tích tài chính M&A phức tạp chỉ trong 5 bước, giảm 40% số bước so với mô hình cũ (9 bước).
+- Ra mắt phiên bản nâng cấp "ChatGPT for Financial Services" tích hợp dữ liệu ước tính từ LSEG và dữ liệu công ty tư nhân từ Grata Intelligence.
+- Tính năng "persistent mode" cho phép agent thực hiện các tác vụ kéo dài hàng giờ đến hơn một ngày mà không bị ngắt quãng context.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI (chi tiết)|Mô hình đa phương thức GPT-6.3 Astra từ OpenAI — chi tiết]]
 
-## Nguồn (14)
+## Nguồn (17)
+- [[2026-12-25_radar_Hebbia_gets_the_right_answer_i|Hebbia gets the right answer in 40% fewer steps with GPT-6.3]] · [link](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra) · 📅 Mon, 21 Dec 2026 00:00:00 GMT
+- [[2026-12-25_radar_The_new_ChatGPT_for_Financial_|The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra]] · [link](https://openai.com/index/chatgpt-financial-services-updates) · 📅 Tue, 22 Dec 2026 19:00:00 GMT
+- [[2026-12-25_radar_OpenAI_Best_Practices_for_Pers|OpenAI Best Practices for Persistent Mode, Skydive and Dots]] · [link](https://latent.space/p/openai-agentic-modes/) · 📅 Wed, 23 Dec 2026 15:00:00 GMT
 - [[2026-12-18_radar_GPT-63_Astra_Found_a_New_Way_t|GPT-6.3 Astra Found a New Way to Attack the Math Behind Bitcoin]] · [link](https://www.theneuron.ai/news/gpt-63-astra-found-a-new-way-to-attack-the-math-behind-bitcoin/) · 📅 2026-12-17T15:41:23.507Z
 - [[2026-12-16_radar_Opinion_OpenAI_GPT-63_Astra_us|Opinion: OpenAI GPT-6.3 Astra uses C++ code and image tools to build 2D and 3D video]] · [link](https://digestai.news/story/opinion-openai-gpt-6-3-astra-uses-c-code-and-image-tools-to-build-2d-a?utm_source=rss) · 📅 Sun, 13 Dec 2026 22:16:51 GMT
 - [[2026-12-15_radar_GPT-63_Astra_is_a_beast_at_vid|GPT-6.3 Astra is a beast at video creation and 3D modeling]] · [link](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) · 📅 Tue, 15 Dec 2026 00:41:50 +0000
@@ -53,9 +56,6 @@ source_count: 14
 - [[2026-12-12_radar_GPT-63_Astra_is_1_point_behind|GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task]] · [link](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) · 📅 Fri, 11 Dec 2026 21:12:51 +0000
 
 ## Liên quan
-- [[Radar — Phát triển và Kiểm soát Mô hình AI]]
-- [[Radar — Giải pháp toán học cho Giả thuyết Beal bằng mô hình AI của OpenAI]]
-- [[Radar — Giải pháp toán học cho Giả thuyết Beal bằng mô hình AI của OpenAI (chi tiết)]]
-- [[Radar — Lỗ hổng bảo mật PIN từ khả năng phân tích thị giác của GPT-6.3 Astra (chi tiết)]]
-- [[Radar — Lỗ hổng bảo mật PIN từ khả năng phân tích thị giác của GPT-6.3 Astra]]
-- [[Radar — Nghiên cứu và Benchmark]]
+- [[Radar — Khả năng vượt trội và nguy cơ an ninh của mô hình GPT-6.3 Astra]]
+- [[Radar — Khả năng vượt trội và nguy cơ an ninh của mô hình GPT-6.3 Astra (chi tiết)]]
+- [[Radar — OpenAI phát hành mô hình GPT-6.2 Cyber cho các đội kiểm thử an ninh mạng]]

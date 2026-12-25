@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-10-07'
+updated: '2026-12-25'
 ---
 
 # Công cụ lập trình, Terminal & Tối ưu hóa phần cứng cho AI — Chi tiết
@@ -30,4 +30,5 @@ updated: '2026-10-07'
 - [[2026-09-30_radar_ashhartTensorFold|ashhart/TensorFold]] · [link](https://github.com/ashhart/TensorFold)
 
 ## Liên quan
+- [[Radar — Công cụ và Framework phát triển AI]]
 - [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới]]

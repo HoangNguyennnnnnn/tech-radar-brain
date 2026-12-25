@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - OmniMemory
 - Episodic Memory
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: 2026-12-15
+updated: '2026-12-25'
 ---
 
 # Bộ nhớ đa thức OmniMemory cho trợ lý AI tương tác
@@ -34,3 +34,6 @@ updated: 2026-12-15
 
 ## Nguồn (1)
 - [[2026-12-15_radar_OmniMemory_Towards_Unified_Omn|OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants]] · [link](https://arxiv.org/abs/2612.17453) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tổng hợp và Xử lý dữ liệu đa phương thức]]

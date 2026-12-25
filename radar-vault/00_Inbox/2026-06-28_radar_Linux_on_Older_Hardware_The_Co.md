@@ -19,7 +19,7 @@ From dusty desk drawer to daily driver: a hands-on guide to reviving old hardwar
 by Liam S. June 24, 2026 
 By Liam S. Published: June 24, 2026 Updated: July 29, 2026 
 
-5.6K Liam’s Desktop UX Brief: I have been reviving old hardware with Linux for the better part of a decade. The machines Windows 11 left behind are not trash. They are waiting for the right operating system. In this guide, I walk you through distro selection, RAM tuning, SSD upgrades, and browser optimization based on real testing, not guesswork. 
+5.7K Liam’s Desktop UX Brief: I have been reviving old hardware with Linux for the better part of a decade. The machines Windows 11 left behind are not trash. They are waiting for the right operating system. In this guide, I walk you through distro selection, RAM tuning, SSD upgrades, and browser optimization based on real testing, not guesswork. 
 Why Your Old PC Is Not Dead Yet (2026) 
 Every year, roughly 62 million metric tons of electronic waste get dumped worldwide. That number keeps climbing, and a surprising chunk of it is perfectly functional hardware that Microsoft simply decided not to support anymore. Windows 11 requires TPM 2.0, Secure Boot, and relatively modern CPUs. Machines from 2014 to 2019 that still run perfectly fine got left out in the cold. 
 Here is the thing: those machines are not slow because they are old. They are slow because Windows got heavier while the hardware stayed the same. Linux does not have that problem. A fresh Ubuntu install with Xfce uses roughly 650MB of RAM at idle. Windows 11 uses 3 to 4GB before you even open a browser. The math is not complicated. 
@@ -72,9 +72,9 @@ Insight: zram compresses memory contents in RAM instead of writing them to disk.
 RAM Optimization: zram, Swappiness, and Service Trimming (2026) 
 Once you pick a distro, the next step is squeezing every drop of performance out of your hardware. These three techniques work on any Linux distribution and make a measurable difference on old machines. 
 Also Read 
-How to Create a Bootable Windows USB on Linux: The Definitive Guide (2026) 
-Understanding sudo, Users & Groups: A Beginner’s Guide 
-What Is Rsync? Beginner Guide to File Synchronization 
+How to Install Void Linux: The Complete Step-by-Step Guide (2026) 
+How to Check Disk Space via Command-Line in Linux 
+Ubuntu vs. Red Hat Linux: An in-depth comparison 
 
 Setting Up zram 
 zram creates a compressed swap device in your RAM. Instead of writing memory contents to a slow hard drive, Linux compresses them and keeps them in memory. The trade-off is a small CPU cost for compression, but on any machine made in the last 15 years, that cost is negligible compared to the disk I/O savings. 
@@ -131,9 +131,9 @@ Worth Knowing: BunsenLabs Carbon dropped i386 support in its February 2026 relea
 Repurposing as a Home Server (2026) 
 Sometimes the best use for old hardware is not as a desktop at all. If the machine is too slow for daily desktop use but still functional, turning it into a home server gives it a second life with minimal resource demands. 
 Also Read 
-Linux Backup Bible: Timeshift, rsync, Borg, Restic (2026) 
-CentOS Vs. Ubuntu Server : Everything You Need to Know 
-Top 10 Laptops that Ship with Linux Pre-installed [2020 Edition] 
+Let’s Go! – Installing the Go programming language on Debian 
+10 Best Linux Mini PCs for Every Budget and Use Case 
+How to Install Puppy Linux [Comprehensive Guide] 
 
 A file server running Ubuntu Server or Debian Minimal can serve your home network with less than 512MB of RAM. A Pi-hole DNS server needs even less. A media server running Jellyfin can stream to your other devices without breaking a sweat on modest hardware. The key insight is that server workloads are typically bursty: the machine sits idle most of the time and only works hard when someone requests something. 
 If you want to go this route, I recommend Ubuntu Server 26.04 LTS or Debian 12 Minimal. Both are lightweight, stable, and supported for years. For a breakdown of the best server distros for home use, check out John’s Top 5 Linux Server Distros guide . 

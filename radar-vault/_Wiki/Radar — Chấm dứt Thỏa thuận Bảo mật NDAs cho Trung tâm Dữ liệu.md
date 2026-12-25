@@ -12,7 +12,7 @@ aliases:
 - Local Governments
 - Amazon
 - Microsoft
-updated: '2026-12-17'
+updated: '2026-12-25'
 status: draft
 source_count: 1
 ---
@@ -36,5 +36,6 @@ source_count: 1
 - [[2026-12-15_radar_Meta_ends_NDA_policy_with_loca|Meta ends NDA policy with local officials over AI data centers]] · [link](https://digestai.news/story/meta-ends-nda-policy-with-local-officials-over-ai-data-centers?utm_source=rss) · 📅 Tue, 08 Dec 2026 13:10:00 GMT
 
 ## Liên quan
+- [[Radar — Cáo buộc Meta vi phạm bản quyền và loại bỏ truy cập của nhà xuất bản]]
 - [[Radar — Trễ hạn công suất trung tâm dữ liệu của Meta]]
 - [[Radar — Kiểm soát Pháp lý & Phản ứng của Dư luận đối với Meta]]

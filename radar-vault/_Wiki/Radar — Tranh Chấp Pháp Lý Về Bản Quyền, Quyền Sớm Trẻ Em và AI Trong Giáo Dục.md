@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-17'
+updated: '2026-12-25'
 ---
 
 # Tranh Chấp Pháp Lý Về Bản Quyền, Quyền Sớm Trẻ Em và AI Trong Giáo Dục
@@ -45,6 +45,7 @@ updated: '2026-12-17'
 - [[2026-12-09_radar_NYC_schools_block_AI_features_|NYC schools block AI features in Google Search amid standoff with tech giant]] · [link](https://digestai.news/story/nyc-schools-block-ai-features-in-google-search-amid-standoff-with-tech?utm_source=rss) · 📅 Mon, 07 Dec 2026 18:47:02 GMT
 
 ## Liên quan
+- [[Radar — Quy định và chính sách AI]]
 - [[Radar — Thỏa thuận giữa Google và FTC về tính năng AI trong Tìm kiếm và Môi trường học]]
 - [[Radar — Tranh chấp Bản quyền và Khai thác Dữ liệu trong Kỷ nguyên AI]]
 - [[Radar — Tranh chấp bản quyền và pháp lý trong đào tạo AI (chi tiết)]]

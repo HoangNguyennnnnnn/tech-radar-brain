@@ -1,37 +1,43 @@
 ---
+type: note
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
 aliases:
 - vLLM-Omni
 - LobsterAI
 - GPUI
 - Weave Router
 - Freqtrade
-source_count: 13
+- Rust
+- Metal 4.1
+- Inference Engine
+- Developer Tools
+- GUI
+updated: '2026-12-25'
 status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
-type: note
-updated: '2026-12-12'
+source_count: 19
 ---
 
 # Công cụ và Framework phát triển AI
 
-> 📄 Thông tin · 13 nguồn · 🗓 🆕 Mới 2026-12-12
+> 📄 Thông tin · 19 nguồn · 🗓 🔄 Cập nhật 2026-12-25
 
 ## Điểm chính
 
-- Các framework mới như vLLM-Omni hỗ trợ phục vụ mô hình đa phương thức (text, audio, video) hiệu quả.
-- LobsterAI và các công cụ như Weave Router giúp tối ưu hóa chi phí và hiệu suất cho các Agent chạy cục bộ hoặc trên đám mây.
-- GPUI (Rust) đang trở thành nền tảng UI phổ biến cho các ứng dụng AI hiệu năng cao, thay thế [[Radar — Tối ưu hóa kiến trúc ứng dụng OpenCode với ngôn ngữ Rust|Electron]].
-- Các [[Radar — Công cụ mã nguồn mở, Lập trình và Ứng dụng năng suất|công cụ mã nguồn mở]] như Freqtrade và PathOfBuilding tiếp tục phát triển mạnh mẽ trong cộng đồng.
+- Sự trỗi dậy của các công cụ phát triển bằng Rust (Inferrax, Dardo, Hyperflare) nhằm tối ưu hóa hiệu năng trên phần cứng Apple Silicon và NVIDIA Blackwell.
+- Các nền tảng như Gui và Huobao Drama cho phép người dùng thiết kế giao diện hoặc sản xuất nội dung video thông qua tương tác với tác nhân AI.
+- Công cụ giám sát xu hướng (TrendRadar) hỗ trợ tổng hợp thông tin đa nền tảng, giúp giảm tải quá tải thông tin cho người dùng.
 
-## Chi tiết
-
-📖 Đọc bản đầy đủ: [[Radar — Công cụ và Framework phát triển AI (chi tiết)|Công cụ và Framework phát triển AI — chi tiết]]
-
-## Nguồn (13)
+## Nguồn (19)
+- [[2026-12-25_radar_Show_HN_A_benchmark_for_Libc_s|Show HN: A benchmark for Libc string/memory functions]] · [link](https://github.com/ClickHouse/libcBench) · 📅 Tue, 22 Dec 2026 14:25:01 +0000
+- [[2026-12-25_radar_Show_HN_Inferrax_Rust_and_Meta|Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB]] · [link](https://github.com/erfanzar/inferrex) · 📅 Wed, 23 Dec 2026 13:43:24 +0000
+- [[2026-12-25_radar_sansan0TrendRadar|sansan0/TrendRadar]] · [link](https://github.com/sansan0/TrendRadar)
+- [[2026-12-25_radar_NVIDIAhyperflare-inference|NVIDIA/hyperflare-inference]] · [link](https://github.com/NVIDIA/hyperflare-inference)
+- [[2026-12-25_radar_chatfire-AIhuobao-drama|chatfire-AI/huobao-drama]] · [link](https://github.com/chatfire-AI/huobao-drama)
+- [[2026-12-25_radar_brijrgui|brijr/gui]] · [link](https://github.com/brijr/gui)
 - [[2026-12-12_radar_weave-osrouter|weave-os/router]] · [link](https://github.com/weave-os/router)
 - [[2026-12-12_radar_vllm-projectvllm-omni|vllm-project/vllm-omni]] · [link](https://github.com/vllm-project/vllm-omni)
 - [[2026-12-12_radar_usemossmoss|usemoss/moss]] · [link](https://github.com/usemoss/moss)
@@ -47,6 +53,6 @@ updated: '2026-12-12'
 - [[2026-12-12_radar_Show_HN_Underlay_Arch_Linux_fu|Show HN: Underlay, Arch Linux full screen on a Mac without dual booting]] · [link](https://seg6.space/underlay/) · 📅 Fri, 11 Dec 2026 04:39:47 +0000
 
 ## Liên quan
-- [[Radar — Tiến bộ Kỹ thuật, Tối ưu hóa và Mã nguồn mở trong AI]]
-- [[Radar — Framework & Công cụ phát triển ứng dụng (Generative UI & Web)]]
-- [[Radar — Framework & Công cụ phát triển ứng dụng (Generative UI & Web) (chi tiết)]]
+- [[Radar — Hạ tầng AI, Runtime & Công cụ tối ưu hóa]]
+- [[Radar — Công cụ lập trình, Terminal & Tối ưu hóa phần cứng cho AI (chi tiết)]]
+- [[Radar — Công cụ và Ứng dụng AI đa phương tiện (chi tiết)]]

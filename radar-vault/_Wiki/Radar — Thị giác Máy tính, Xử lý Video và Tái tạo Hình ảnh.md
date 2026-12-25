@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-12-23'
+updated: '2026-12-25'
 ---
 
 # Thị giác Máy tính, Xử lý Video và Tái tạo Hình ảnh
@@ -47,6 +47,7 @@ updated: '2026-12-23'
 - [[2026-12-04_radar_KFCAvatar_Training-Free_Keyfra|KFCAvatar: Training-Free Keyframe Control for Talking Avatar Generation]] · [link](https://arxiv.org/abs/2612.03219) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tối ưu hóa suy luận và kiến trúc mô hình]]
 - [[Radar — Tối ưu hóa hiệu năng và Nén mô hình]]
 - [[Radar — Tăng tốc và tối ưu hóa kiến trúc Transformer và Diffusion Language Models]]
 - [[Radar — Nghiên cứu Thị giác máy tính, Xử lý Video & Mô hình Thế giới (Computer Vision, V]]

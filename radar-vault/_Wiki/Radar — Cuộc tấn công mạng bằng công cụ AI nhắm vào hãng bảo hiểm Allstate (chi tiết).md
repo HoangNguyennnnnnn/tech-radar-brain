@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-type: note
-updated: 2026-12-17
+updated: '2026-12-25'
 ---
 
 # Cuộc tấn công mạng bằng công cụ AI nhắm vào hãng bảo hiểm Allstate — Chi tiết
@@ -22,3 +22,6 @@ Chủ tịch kiêm CEO [[Radar — Cuộc tấn công mạng bằng công cụ A
 
 ## Nguồn (1)
 - [[2026-12-17_radar_Allstate_has_been_attacked_alm|Allstate has been attacked almost continuously by AI tools]] · [link](https://www.allstate.com/serviceupdate) · 📅 Wed, 16 Dec 2026 16:22:03 +0000
+
+## Liên quan
+- [[Radar — Gia tăng nguy cơ tấn công mạng hỗ trợ bởi AI và phản ứng của Chính phủ Mỹ]]

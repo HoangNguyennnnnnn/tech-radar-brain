@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - ZeroClaw
 - Transformers
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-30'
+updated: '2026-12-25'
 ---
 
 # Hạ tầng AI, Runtime & Công cụ tối ưu hóa
@@ -40,6 +40,7 @@ updated: '2026-09-30'
 - [[2026-09-12_radar_huggingfacespeech-to-speech|huggingface/speech-to-speech]] · [link](https://github.com/huggingface/speech-to-speech)
 
 ## Liên quan
+- [[Radar — Công cụ và Framework phát triển AI]]
 - [[Radar — AI cục bộ (Local AI), Phân tích dữ liệu và Bảo mật trên thiết bị]]
 - [[Radar — Công cụ phát triển & Hiệu năng hệ thống]]
 - [[Radar — Hạ tầng AI, Phục vụ Mô hình (Serving) & Tối ưu hóa Phần cứng]]

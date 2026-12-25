@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-12-23'
+updated: '2026-12-25'
 ---
 
 # Phát triển và Phân phối Mô hình Frontier
@@ -41,6 +41,7 @@ updated: '2026-12-23'
 - [[2026-12-22_radar_Anthropic_held_Opus_56_for_saf|Anthropic held Opus 5.6 for safety and reroutes requests]] · [link](https://www.aiaffairs.com/technology/anthropic-opus-5-6-biology-safeguards-rerouting/) · 📅 Mon, 21 Dec 2026 23:35:53 +0000
 
 ## Liên quan
+- [[Radar — Hệ sinh thái thử nghiệm GPT-Ada và chương trình OpenAI Voyager]]
 - [[Radar — Điểm tin tổng hợp The Daily về các mô hình và công cụ AI mới]]
 - [[Radar — Thiết bị Phần cứng AI Thế hệ mới]]
 - [[Radar — Phát triển mô hình AI và Hiệu năng]]

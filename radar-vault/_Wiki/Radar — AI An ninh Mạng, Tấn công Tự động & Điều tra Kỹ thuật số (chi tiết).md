@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 3
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-10-24'
-status: draft
-source_count: 3
 ---
 
 # AI An ninh Mạng, Tấn công Tự động & Điều tra Kỹ thuật số — Chi tiết

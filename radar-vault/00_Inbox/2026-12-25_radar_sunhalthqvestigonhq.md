@@ -1,16 +1,107 @@
 ---
-type: rss-capture
-created: 2026-12-25
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
-source: https://github.com/sunhalthq/vestigonhq
-published: "2026-12-24T06:48:14Z"
+created: 2026-12-25
+published: '2026-12-24T06:48:14Z'
 signal: stars 151
+source: https://github.com/sunhalthq/vestigonhq
+status: draft
+tags:
+- type/rss-capture
+- radar
+type: rss-capture
 ---
 
 # sunhalthq/vestigonhq
 
 > Nguồn: https://github.com/sunhalthq/vestigonhq · 📅 2026-12-24T06:48:14Z
 
-⭐ 151 (repo tạo 2026-12-24) · JavaScript · chủ đề: cli, mcp, secret-scanning, security, supply-chain, wallet — Find the wallet keys your MCP clients left behind, and check server updates before they run.
+Branches Tags 
+
+Open more actions menu 
+
+Latest commit 
+
+History 
+22 Commits 
+22 Commits 
+
+Folders and files 
+
+| Name | Name | Name | Last commit message | Last commit date |
+|---|---|---|---|---|
+| .github/ workflows | .github/ workflows | .github/ workflows | | |
+| _src | _src | _src | | |
+| assets | assets | assets | | |
+| bin | bin | bin | | |
+| cli | cli | cli | | |
+| engine | engine | engine | | |
+| live | live | live | | |
+| test | test | test | | |
+| web | web | web | | |
+| .gitignore | .gitignore | .gitignore | | |
+| LICENSE | LICENSE | LICENSE | | |
+| README.md | README.md | README.md | | |
+| package.json | package.json | package.json | | |
+| View all files | View all files | View all files | | | 
+
+Repository files navigation 
+
+Find the keys your agents left behind 
+
+Vestigon finds wallet keys in MCP configs, logs and chat transcripts on your computer, and stops an MCP server from changing its code behind your back. 
+vestigon.xyz npm X 
+$VESTIGON on Robinhood Chain 0xC935a29AA6D7c7AB06E650930726D3Ed18307308 
+Early build, version 0.1.2. macOS and Linux, Node 22 or newer. Reads the files of Claude Desktop, Claude Code and Cursor. 
+npm install -g vestigon
+
+vestigon scan # read-only, no network, never prints a key vestigon scan --fix # black out keys in logs, with an encrypted backup vestigon scan --balances # ask the chains what the exposed wallets hold vestigon init --dry-run # show which servers would be pinned and which keys moved vestigon init # do it, and check every Monday vestigon uninstall # put everything back vestigon --help # every command 
+If a key was exposed, move the funds yourself. Blacking it out does not make it safe again, and Vestigon never moves money. 
+How it works 
+
+Redaction overwrites the same bytes in the same file, at the same length. A client that is still writing loses nothing. The backup holds only the replaced pieces, encrypted with AES-256-GCM. Its key is in the system keychain, and backups are deleted after 7 days. 
+Configs are edited one server entry at a time. Comments and layout elsewhere stay as they were. uninstall puts the original entries back. 
+Pinning keeps the server and everything it depends on in ~/.vestigon/pkgs . Install scripts never run. The copy is checked before every start. 
+New versions are compared package by package and looked up in OSV. Nothing is accepted without approve . 
+Network goes through cli/net.mjs , which refuses hosts that are not on its list. npm makes its own connections when it installs. scan sends nothing, and --balances sends wallet addresses to the RPC. 
+Limits 
+
+The code check is a coarse filter. In the sample set 4 of 5 harmful updates are caught. A new version that misuses a key it could already read, through a server it already used, is not caught. 
+Keys in the system keychain are out of files and backups, but a program running as you can still ask for them. 
+Servers that need an install script to work will not start from the pinned copy. 
+Not covered: Python (uvx), Windows, token balances, and Cursor's chat database (reported, not read). 
+JavaScript can't guarantee that a key is wiped from memory. 
+Tested so far 
+
+44 tests run the real commands in a made-up home folder, with public test keys and a local package registry. Lookups on live chains and in the live OSV list were tried by hand. 
+The live test runs the whole path on fresh macOS and Linux machines: the real Claude Code, @modelcontextprotocol/server-everything from npm, the system keychain, and the weekly job started through launchd or systemd. It checks that the key leaves the config, that the server still gets it, that a newer version is held back, and that uninstall puts everything back. The script is live/run.mjs . Linux runs on every push. macOS runs when the scanner changes. 
+Not tried yet: Claude Desktop and Cursor as running apps, and weeks of daily use. 
+npm install
+npm test npm run web # the page, on http://127.0.0.1:5978 
+Independent project, not made or endorsed by any company named or shown here. Logos belong to their owners. MIT licence. 
+
+About 
+Find the wallet keys your MCP clients left behind, and check server updates before they run. 
+vestigon.xyz 
+Topics 
+cli mcp secret-scanning security supply-chain wallet 
+Resources 
+Readme 
+MIT license 
+Activity 
+
+Stars 
+151 stars 
+Watchers 
+0 watching 
+Forks 
+0 forks 
+
+Report repository 
+
+Releases 
+
+Packages 
+
+Contributors 
+
+Languages

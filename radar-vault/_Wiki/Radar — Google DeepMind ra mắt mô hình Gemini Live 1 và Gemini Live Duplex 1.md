@@ -11,7 +11,7 @@ aliases:
 - Gemini Live Duplex 1
 - Full-Duplex
 - Voice AI
-updated: '2026-12-17'
+updated: '2026-12-25'
 status: draft
 source_count: 3
 ---
@@ -37,6 +37,7 @@ source_count: 3
 - [[2026-12-17_radar_Google_releases_Gemini_Live_1_|Google releases Gemini Live 1 and Gemini Live Duplex 1]] · [link](https://digestai.news/story/google-releases-gemini-live-1-and-gemini-live-duplex-1?utm_source=rss) · 📅 Wed, 16 Dec 2026 20:00:00 GMT
 
 ## Liên quan
+- [[Radar — Ra mắt mô hình giọng nói GPT-Live-1.2 tích hợp video thời gian thực]]
 - [[Radar — Bộ mô hình nhận dạng giọng nói Gemini Transcribe 1 và Live 1]]
 - [[Radar — Bộ mô hình nhận dạng giọng nói Gemini Transcribe 1 và Live 1 (chi tiết)]]
 - [[Radar — Mô hình an ninh mạng Gemini Titanium của Google]]

@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-12-17'
+updated: '2026-12-25'
 ---
 
 # Khung tối ưu chi phí trợ lý bán lẻ NVIDIA Nemotron — Chi tiết
@@ -26,5 +26,6 @@ Thử nghiệm 25 hành trình mua sắm trên 4 GPU H100 cho thấy việc bậ
 - [[2026-12-12_radar_Serve_More_Shoppers_at_Once_Sc|Serve More Shoppers at Once: Scale Your Retail AI Assistant with NVIDIA Nemotron]] · [link](https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/) · 📅 2026-12-11T22:36:00Z
 
 ## Liên quan
+- [[Radar — Nvidia- Từ chip sang mô hình AI và chiến lược đầu tư]]
 - [[Radar — Mô Hình AI Doanh Nghiệp và Nghiên Cứu Robot Học Từ Google Và NVIDIA]]
 - [[Radar — Công bố 72 Bộ Dữ liệu Huấn luyện Mở Nemotron của Nvidia]]

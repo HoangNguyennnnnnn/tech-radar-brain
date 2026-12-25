@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-23
+updated: '2026-12-25'
 ---
 
 # Công cụ và nền tảng phát triển AI agent — Chi tiết
@@ -29,3 +29,6 @@ Về mặt hạ tầng thử nghiệm, Nvidia phát hành công cụ mã nguồn
 - [[2026-12-23_radar_MengToSkills|MengTo/Skills]] · [link](https://github.com/MengTo/Skills)
 - [[2026-12-22_radar_OpenAI_Voyager|OpenAI Voyager]] · [link](https://openai.com/index/voyager/) · 📅 Mon, 21 Dec 2026 13:58:01 +0000
 - [[2026-12-23_radar_Show_HN_Pi_Claude_Code_and_Ope|Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals]] · [link](https://github.com/day50-dev/unrefuse) · 📅 Tue, 22 Dec 2026 03:39:25 +0000
+
+## Liên quan
+- [[Radar — Hệ sinh thái Y Combinator và AI-native]]

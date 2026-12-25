@@ -16,7 +16,7 @@ updated: 2026-12-05
 
 ## Tổng hợp đầy đủ
 
-Ứng dụng AI vào điều khiển vật lý (Physical AI) và giao diện ứng dụng (GUI) đang được tối ưu cho môi trường thực tế:
+Ứng dụng AI vào điều khiển vật lý (Physical AI) và giao diện ứng dụng ([[Radar — Công cụ và Framework phát triển AI|GUI]]) đang được tối ưu cho môi trường thực tế:
 
 - **[[Radar — AI trong Robot Tự chủ (Physical AI) và Giao diện Người dùng (GUI Agents)|Ash VLA]] cho Edge Robotics:** Multiverse Computing phát triển hai phiên bản Ash-Droid và Ash-Libero dựa trên mô hình mở π0.5 của Physical Intelligence nhờ công nghệ CompactifAI. Mô hình giảm 60% dung lượng, giảm 40-50% thời gian chạy và 50% bộ nhớ, giúp cài đặt vừa vặn trên các máy tính biên (edge computer) gắn trên robot thay vì phải gửi dữ liệu xử lý qua Cloud với độ trễ cao.
 - **Bộ nhớ S$^2$Mem cho Robot:** Giải quyết thách thức thưa thớt tín hiệu thị giác trong tác vụ thao tác tay máy. S$^2$Mem sử dụng bộ nhớ sự kiện đa tỷ lệ (Multi-Scale Event Memory), nén lịch sử proprioceptive bằng DCT, kết hợp LoRA bảo tồn biểu diễn và tái cấu trúc sự kiện bị ẩn, giúp robot ghi nhớ chính xác các chi tiết thị giác xuất hiện thoáng qua.

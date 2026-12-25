@@ -13,7 +13,7 @@ aliases:
 - Anyware Robotics
 - FedEx
 - F-Prime Capital
-updated: '2026-12-18'
+updated: '2026-12-25'
 status: draft
 source_count: 5
 ---
@@ -42,6 +42,7 @@ source_count: 5
 - [[2026-12-17_radar_Meet_the_robots_helping_FedEx_|Meet the robots helping FedEx deliver packages through the holidays]] · [link](https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/) · 📅 Mon, 14 Dec 2026 21:06:41 +0000
 
 ## Liên quan
+- [[Radar — Xu hướng Robot học]]
 - [[Radar — Tiến bộ về robot di động và trí tuệ nhân tạo vật lý]]
 - [[Radar — Robot nhân hình và làn sóng đổ vốn từ thị trường tài chính (chi tiết)]]
 - [[Radar — Ứng dụng robot nhân dạng Digit trong quốc phòng và sản xuất]]

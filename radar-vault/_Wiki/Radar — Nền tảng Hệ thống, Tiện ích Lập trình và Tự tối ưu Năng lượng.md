@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - iDroid
 - Dossier
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-10'
+updated: '2026-12-25'
 ---
 
 # Nền tảng Hệ thống, Tiện ích Lập trình và Tự tối ưu Năng lượng
@@ -44,4 +44,5 @@ updated: '2026-12-10'
 - [[2026-12-10_radar_Surviving_the_RAMpocalypse_swa|Surviving the RAMpocalypse: swap, zram and zswap on Linux]] · [link](https://blog.bosscher.ch/posts/linux_memory_hierarchy/) · 📅 Tue, 08 Dec 2026 13:18:55 +0000
 
 ## Liên quan
+- [[Radar — Dự án phần mềm và phần cứng mã nguồn mở]]
 - [[Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình]]

@@ -23,7 +23,7 @@ Chính phủ Mỹ và các chính quyền tiểu bang đang tăng tốc hoàn th
 *   **Cấp liên bang:**
     *   [[Radar — Đề xuất thành lập Viện An toàn AI độc lập do doanh nghiệp tài trợ tại Mỹ|Nhà Trắng]] đang thảo luận đề xuất thành lập một [[Radar — Đề xuất thành lập Viện An toàn AI độc lập do doanh nghiệp tài trợ tại Mỹ|viện an toàn AI]] độc lập do chính các tập đoàn công nghệ tài trợ nhằm đánh giá và đưa ra tiêu chuẩn chung.
     *   Một điều khoản trong luật ngân sách tạm thời có thể trao quyền cho Tổng thống trực tiếp bổ nhiệm lãnh đạo Cục Bản quyền Mỹ, tạo tiền đề cho các thay đổi chính sách theo hướng nới lỏng lợi ích cho các hệ thống AI.
-    *   Chính quyền Mỹ đang đẩy mạnh việc áp dụng các khung pháp lý hiện có để quản lý hoạt động phát triển AI thay vì chờ đợi luật mới. Bản ghi nhớ từ Nhóm công tác Siêu trí tuệ của Nhà Trắng liệt kê 12 biện pháp pháp lý hiện hành (như trộm danh tính, lừa đảo qua mạng) bao quát 4 nhóm tác hại: ảnh hưởng tới trẻ em/gia đình, lừa đảo tài chính, tấn công mạng cơ sở hạ tầng và rủi ro an ninh quốc gia.
+    *   Chính quyền Mỹ đang đẩy mạnh việc áp dụng các khung pháp lý hiện có để quản lý hoạt động phát triển AI thay vì chờ đợi luật mới. Bản ghi nhớ từ Nhóm công tác Siêu trí tuệ của Nhà Trắng liệt kê 12 biện pháp pháp lý hiện hành (như trộm danh tính, lừa đảo qua mạng) bao quát 4 nhóm tác hại: ảnh hưởng tới trẻ em/gia đình, [[Radar — Các vụ bê bối tài chính, lừa đảo và lỗ hổng bảo mật ngân hàng|lừa đảo]] tài chính, tấn công mạng cơ sở hạ tầng và rủi ro an ninh quốc gia.
     *   Hướng dẫn từ [[Radar — Chính sách Quản lý An toàn và Bản quyền AI tại Mỹ|Bộ Tư pháp Mỹ]] khẳng định doanh nghiệp không thể dùng lý do "AI tự hoạt động" để né tránh trách nhiệm hình sự khi có vi phạm xảy ra.
 
 *   **Cấp tiểu bang:**

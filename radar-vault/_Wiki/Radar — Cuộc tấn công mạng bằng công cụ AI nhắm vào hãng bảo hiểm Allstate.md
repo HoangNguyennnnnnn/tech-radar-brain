@@ -11,7 +11,7 @@ aliases:
 - AI Attack
 - Tom Wilson
 - Operational Outage
-updated: '2026-12-17'
+updated: '2026-12-25'
 status: draft
 source_count: 1
 ---
@@ -38,6 +38,7 @@ source_count: 1
 - [[2026-12-17_radar_Allstate_has_been_attacked_alm|Allstate has been attacked almost continuously by AI tools]] · [link](https://www.allstate.com/serviceupdate) · 📅 Wed, 16 Dec 2026 16:22:03 +0000
 
 ## Liên quan
+- [[Radar — Gia tăng nguy cơ tấn công mạng hỗ trợ bởi AI và phản ứng của Chính phủ Mỹ]]
 - [[Radar — Tấn công Mạng AI và Giải pháp Phòng thủ Mạng tại Mỹ]]
 - [[Radar — Chuỗi Tấn công Mạng do AI Hỗ trợ vào Hạ tầng Công và Doanh nghiệp]]
 - [[Radar — Tấn công Mạng AI và Giải pháp Phòng thủ Mạng tại Mỹ (chi tiết)]]

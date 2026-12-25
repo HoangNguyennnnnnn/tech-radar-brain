@@ -1,17 +1,17 @@
 ---
-type: note
 aliases:
 - DeskcommCRM
 - video-use
 - OpenPencil
 - Scientific Agent Skills
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-10-25'
 ---
 

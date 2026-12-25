@@ -91,6 +91,10 @@ The Exchange
 
 Choose CNBC as your preferred source on Google and never miss a moment from the most trusted name in business news. 
 
+AI enters its voice era as OpenAI, Anthropic and Meta vie to win users 
+
+Ashley Capoot 
+
 OpenAI eyes retail investors in new job posting ahead of expected IPO 
 
 Ashley Capoot 
@@ -98,9 +102,5 @@ Ashley Capoot
 OpenAI's Altman, Brockman try to shape DC's AI regulation push 
 
 Ashley Capoot 
-
-What is neuralese? Why Microsoft is worried about how AI agents communicate 
-
-Trevor Laurence Jockims 
 
 Read More

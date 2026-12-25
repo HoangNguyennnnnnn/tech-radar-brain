@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-type: note
-updated: '2026-12-10'
+updated: '2026-12-25'
 ---
 
 # Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người — Chi tiết
@@ -34,4 +34,5 @@ Các quan điểm trái chiều quanh kiểm soát, minh bạch và rủi ro c�
 - [[2026-11-23_radar_Perplexity_and_Intelligence|Perplexity and Intelligence]] · [link](https://openai.com/index/perplexity-and-intelligence/) · 📅 Sun, 22 Nov 2026 17:06:27 +0000
 
 ## Liên quan
+- [[Radar — Nghiên cứu mức độ giám sát của con người đối với quyết định của AI Agent]]
 - [[Radar — Rủi ro mất kiểm soát và quản trị AI tự chủ]]

@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-23
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-12-25'
 status: draft
 source_count: 3
 ---
@@ -22,3 +26,6 @@ Tuy nhiên, các tính năng nhận diện thị giác của GPT-6.3 Astra đang
 - [[2026-12-23_radar_OpenAI_updates_ChatGPT_for_Fin|OpenAI updates ChatGPT for Financial Services with GPT-6.3 Astra]] · [link](https://digestai.news/story/openai-updates-chatgpt-for-financial-services-with-gpt-6-3-astra?utm_source=rss) · 📅 Tue, 22 Dec 2026 19:00:00 GMT
 - [[2026-12-23_radar_OpenAIs_GPT63Astra_can_reconst|OpenAI’s GPT‑6.3‑Astra can reconstruct shredded documents, guess phone PINs, read lips]] · [link](https://digestai.news/story/openais-gpt6-3astra-can-reconstruct-shredded-documents-guess-phone-pin?utm_source=rss) · 📅 Tue, 22 Dec 2026 13:18:00 GMT
 - [[2026-12-23_radar_GPT-63_Astra_completes_26_of_4|GPT-6.3 Astra completes 26 of 45 protocols to lead LabAtlas benchmark]] · [link](https://digestai.news/story/gpt-6-3-astra-completes-26-of-45-protocols-to-lead-labatlas-benchmark?utm_source=rss) · 📅 Tue, 22 Dec 2026 05:57:00 GMT
+
+## Liên quan
+- [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI]]

@@ -16,7 +16,7 @@ updated: 2026-12-23
 
 ## Tổng hợp đầy đủ
 
-AWS đã chính thức ra mắt kỹ năng `migrating-evaluators-to-agentcore` thuộc bộ [[Radar — Công cụ chuyển đổi bộ đánh giá sang Amazon Bedrock AgentCore|Agent Toolkit]] cho Amazon Bedrock. Công cụ này được thiết kế để hỗ trợ các đội ngũ phát triển dễ dàng chuyển đổi các bộ đánh giá AI tùy chỉnh (custom AI evaluators) sang hệ thống Amazon Bedrock AgentCore Evaluations.
+AWS đã chính thức ra mắt kỹ năng `migrating-evaluators-to-agentcore` thuộc bộ [[Radar — Công cụ chuyển đổi bộ đánh giá sang Amazon Bedrock AgentCore|Agent Toolkit]] cho [[Radar — Công cụ chuyển đổi bộ đánh giá sang Amazon Bedrock AgentCore|Amazon Bedrock]]. Công cụ này được thiết kế để hỗ trợ các đội ngũ phát triển dễ dàng chuyển đổi các bộ đánh giá AI tùy chỉnh (custom AI evaluators) sang hệ thống Amazon Bedrock AgentCore Evaluations.
 
 Kỹ năng mới tự động ánh xạ các bộ đánh giá hiện có sang các đường dẫn triển khai tích hợp sẵn: dạng LLM-as-a-Judge hoặc dạng thuật toán trên AWS Lambda, đồng thời tự động chuyển đổi các test case thành các OpenTelemetry spans để theo dõi. Theo dữ liệu công bố từ AWS, công cụ giúp cắt giảm 3 lần chi phí di chuyển hệ thống, đồng thời tăng mạnh hiệu suất hoạt động của các đại lý lập trình trong quá trình di chuyển mã nguồn.
 

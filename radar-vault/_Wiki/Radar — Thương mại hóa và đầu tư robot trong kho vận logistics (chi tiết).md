@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-12-17
+updated: '2026-12-25'
 ---
 
 # Thương mại hóa và đầu tư robot trong kho vận logistics — Chi tiết
@@ -28,3 +28,6 @@ Ngành công nghiệp robot ghi nhận sự tăng trưởng kỷ lục về dòn
 - [[2026-12-17_radar_The_best_of_times_the_worst_of|The best of times, the worst of times: robotics investing in 2026]] · [link](https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/) · 📅 Wed, 16 Dec 2026 20:37:46 +0000
 - [[2026-12-17_radar_From_trailer_to_pallet_Pixmo_r|From trailer to pallet, Pixmo robots pull double duty at Saddle Creek]] · [link](https://www.therobotreport.com/from-trailer-to-pallet-pixmo-robots-pull-double-duty-at-saddle-creek/) · 📅 Tue, 15 Dec 2026 14:00:00 +0000
 - [[2026-12-17_radar_Meet_the_robots_helping_FedEx_|Meet the robots helping FedEx deliver packages through the holidays]] · [link](https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/) · 📅 Mon, 14 Dec 2026 21:06:41 +0000
+
+## Liên quan
+- [[Radar — Xu hướng Robot học]]

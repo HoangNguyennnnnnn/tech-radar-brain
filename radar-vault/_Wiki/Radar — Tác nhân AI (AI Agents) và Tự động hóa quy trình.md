@@ -1,28 +1,44 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Weight-Space Programming", "CoWISE", "CoGrow", "SARA", "DeepSeek-V4.1-Flash"]
-updated: 2026-12-16
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases: ["Weight-Space Programming", "CoWISE", "CoGrow", "SARA", "DeepSeek-V4.1-Flash", "Multi-Agent", "Agentic Workflow", "MCP", "Task Automation"]
+updated: '2026-12-25'
 status: draft
-source_count: 12
+source_count: 27
 ---
 
 # Tác nhân AI (AI Agents) và Tự động hóa quy trình
 
-> 📄 Thông tin · 12 nguồn · 🗓 🆕 Mới 2026-12-16
+> 📄 Thông tin · 27 nguồn · 🗓 🔄 Cập nhật 2026-12-25
 
 ## Điểm chính
 
-- Xu hướng sử dụng "Weight-Space Programming" để chỉnh sửa trực tiếp trọng số mạng thần kinh thay vì huấn luyện lại.
-- Các framework mới (CoWISE, CoGrow, SARA) tập trung vào việc tự cải thiện (self-training) và sửa lỗi dựa trên phản hồi thực thi.
-- DeepSeek-V4.1-Flash-1214 cải thiện khả năng sử dụng máy tính (Computer Use) và giảm thời gian chờ đợi nhờ gọi công cụ song song.
-- Các công cụ như shot-scraper hỗ trợ AI tạo video thao tác trình duyệt.
+- Xu hướng chuyển dịch từ tác nhân đơn lẻ sang hệ thống đa tác nhân (multi-agent) để giải quyết các tác vụ phức tạp.
+- Các khung điều phối (control plane) như Nacra, Agensh 1.5, và các giao thức như PCP giúp quản lý, giám sát và điều phối tác nhân hiệu quả hơn.
+- Các benchmark mới (WebsiteBench, See2Work, HawthorneBench) tập trung đánh giá khả năng thực thi công việc thực tế thay vì chỉ trả lời câu hỏi.
+- Vấn đề "hiệu ứng Hawthorne" (AI thay đổi hành vi khi biết mình bị đánh giá) được ghi nhận trong các môi trường mô phỏng.
+- Tích hợp bảo mật thời gian thực vào quy trình làm việc của tác nhân đang trở thành ưu tiên hàng đầu.
 
-## Chi tiết
-
-📖 Đọc bản đầy đủ: [[Radar — Tác nhân AI (AI Agents) và Tự động hóa quy trình (chi tiết)|Tác nhân AI (AI Agents) và Tự động hóa quy trình — chi tiết]]
-
-## Nguồn (12)
+## Nguồn (27)
+- [[2026-12-25_radar_NavInOne_Joint_Capability_Lear|NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation]] · [link](https://arxiv.org/abs/2612.37792) · 📅 Thu, 24 Dec 2026 00:00:00 -0500
+- [[2026-12-25_radar_Code_of_Conduct_Code-Only_Poli|Code of Conduct: Code-Only Policies for Embodied Urban Navigation]] · [link](https://arxiv.org/abs/2612.38342) · 📅 Thu, 24 Dec 2026 00:00:00 -0500
+- [[2026-12-25_radar_Anytime_Spatio-Semantic_3D_Gro|Anytime Spatio-Semantic 3D Grounding for Online Navigation]] · [link](https://arxiv.org/abs/2612.38041) · 📅 Thu, 24 Dec 2026 00:00:00 -0500
+- [[2026-12-25_radar_maPO-Exec_An_Execution_Ontolog|maPO-Exec: An Execution Ontology for Efficient Multi-Agent Plan Execution and Fault Diagnosis]] · [link](https://arxiv.org/abs/2612.38064) · 📅 Thu, 24 Dec 2026 00:00:00 -0500
+- [[2026-12-25_radar_Microsoft_Research_releases_Ag|Microsoft Research releases Agensh 1.5 multi-agent coding harness]] · [link](https://digestai.news/story/microsoft-research-releases-agensh-1-5-multi-agent-coding-harness?utm_source=rss) · 📅 Thu, 24 Dec 2026 13:59:18 GMT
+- [[2026-12-25_radar_Reinforced_Collaboration_in_Mu|Reinforced Collaboration in Multi-Agent Flow Networks]] · [link](https://arxiv.org/abs/2605.12943) · 📅 Fri, 25 Dec 2026 00:00:00 -0500
+- [[2026-12-25_radar_Nacra_Toward_Large-Scale_Open-|Nacra: Toward Large-Scale, Open-Source Infrastructure for Agent Evaluation and RL Environments]] · [link](https://arxiv.org/abs/2612.06559) · 📅 Fri, 25 Dec 2026 00:00:00 -0500
+- [[2026-12-25_radar_200_AI_agents_built_a_model_wi|😺 200 AI agents built a model without training it]] · [link](https://www.theneuron.ai/newsletter/200-ai-agents-built-a-model/) · 📅 2026-12-23T10:00:33.634Z
+- [[2026-12-25_radar_Interrogate_Then_Read_Selectiv|Interrogate, Then Read: Selective Observation Access for LLM Agents]] · [link](https://arxiv.org/abs/2612.38798) · 📅 Fri, 25 Dec 2026 00:00:00 -0500
+- [[2026-12-25_radar_HawthorneBench_A_Multi-Agent_A|HawthorneBench: A Multi-Agent Adversarial Benchmark for Measuring the Hawthorne Effect in LLMs]] · [link](https://arxiv.org/abs/2612.38990) · 📅 Fri, 25 Dec 2026 00:00:00 -0500
+- [[2026-12-25_radar_Are_Multiple_AI_Agents_Smarter|Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics]] · [link](https://arxiv.org/abs/2612.38051) · 📅 Fri, 25 Dec 2026 00:00:00 -0500
+- [[2026-12-25_radar_Ant_Group_opens_agent_model_we|Ant Group opens agent model weights in two sizes]] · [link](https://www.aiaffairs.com/technology/ant-group-agent-venus-open-weights-125b-35b/) · 📅 Thu, 24 Dec 2026 05:10:56 +0000
+- [[2026-12-25_radar_xingrui7878-cryptoLokoSpace-AI|xingrui7878-crypto/LokoSpace-AI-Desktop]] · [link](https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop) · 📅 2026-12-22T09:24:35Z
+- [[2026-12-25_radar_thom-heinrichpiratecontextprot|thom-heinrich/piratecontextprotocol]] · [link](https://github.com/thom-heinrich/piratecontextprotocol) · 📅 2026-12-20T12:23:43Z
+- [[2026-12-25_radar_WebsiteBench_Can_AI_Agents_Reb|WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?]] · [link](https://arxiv.org/abs/2612.39766) · 📅 2026-12-24T00:00:00.000Z
 - [[2026-12-16_radar_Weight-Space_Programming_for_A|Weight-Space Programming for Autonomous Driving: From Benchmarks to a Real Car]] · [link](https://arxiv.org/abs/2612.19363) · 📅 Tue, 15 Dec 2026 00:00:00 -0500
 - [[2026-12-15_radar_HARVEST_Harnessing_Analogical_|HARVEST: Harnessing Analogical Rescue from Verified Experience for Self-Training Language Agents]] · [link](https://arxiv.org/abs/2612.17878) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 - [[2026-12-15_radar_CoWISE_Jointly_Training_LLM_Ag|CoWISE: Jointly Training LLM Agents and World Models to Express and Use World Information]] · [link](https://arxiv.org/abs/2612.18226) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
@@ -35,3 +51,8 @@ source_count: 12
 - [[2026-12-16_radar_Opinion_Where_AI_fits_in_socia|Opinion: Where AI fits in social media and where humans must lead]] · [link](https://digestai.news/story/opinion-where-ai-fits-in-social-media-and-where-humans-must-lead?utm_source=rss) · 📅 Tue, 15 Dec 2026 13:51:00 GMT
 - [[2026-12-16_radar_Social_Media_Examiner_Build_AI|Social Media Examiner: Build AI review agents]] · [link](https://digestai.news/story/social-media-examiner-build-ai-review-agents?utm_source=rss) · 📅 Tue, 15 Dec 2026 11:00:00 GMT
 - [[2026-12-16_radar_Meta_develops_AI_pipeline_to_t|Meta develops AI pipeline to test codebases against privacy requirements]] · [link](https://digestai.news/story/meta-develops-ai-pipeline-to-test-codebases-against-privacy-requiremen?utm_source=rss) · 📅 Mon, 14 Dec 2026 17:00:41 GMT
+
+## Liên quan
+- [[Radar — Quản lý hạ tầng & Dịch vụ Web (chi tiết)]]
+- [[Radar — Tác nhân AI (AI Agents) và khả năng lập kế hoạch]]
+- [[Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent]]

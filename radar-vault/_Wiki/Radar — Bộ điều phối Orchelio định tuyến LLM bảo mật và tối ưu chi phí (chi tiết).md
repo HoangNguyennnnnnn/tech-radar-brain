@@ -16,7 +16,7 @@ updated: 2026-12-22
 
 ## Tổng hợp đầy đủ
 
-[[Radar — Bộ điều phối Orchelio định tuyến LLM bảo mật và tối ưu chi phí|Orchelio]] giải quyết [[Radar — Bài toán chi phí và hiệu quả thực tế của AI doanh nghiệp|bài toán chi phí]] và bảo mật khi doanh nghiệp sử dụng nhiều LLM cùng lúc. Các bộ định tuyến cũ thường đòi hỏi phải gửi toàn bộ prompt lên server trung gian để phân tích, gây nguy cơ rò rỉ dữ liệu. [[Radar — Bộ điều phối Orchelio định tuyến LLM bảo mật và tối ưu chi phí|Orchelio]] tách đôi quy trình: việc phân tích văn bản diễn ra tại máy cục bộ của người dùng, máy chủ đám mây chỉ nhận các thông số đặc trưng để tính toán đường đi tối ưu nhất cho truy vấn. Nhờ đó, Orchelio vừa bảo vệ tuyệt đối dữ liệu riêng tư, vừa giúp giảm tới 98% chi phí API mà hầu như không làm giảm chất lượng đầu ra.
+[[Radar — Bộ điều phối Orchelio định tuyến LLM bảo mật và tối ưu chi phí|Orchelio]] giải quyết [[Radar — Bài toán chi phí và hiệu quả thực tế của AI doanh nghiệp|bài toán chi phí]] và bảo mật khi doanh nghiệp sử dụng nhiều LLM cùng lúc. Các bộ định tuyến cũ thường đòi hỏi phải gửi toàn bộ prompt lên server trung gian để phân tích, gây nguy cơ rò rỉ dữ liệu. [[Radar — Bộ điều phối Orchelio định tuyến LLM bảo mật và tối ưu chi phí|Orchelio]] tách đôi quy trình: việc phân tích văn bản diễn ra tại máy cục bộ của người dùng, máy chủ đám mây chỉ nhận các thông số đặc trưng để tính toán đường đi tối ưu nhất cho truy vấn. Nhờ đó, [[Radar — Bộ điều phối Orchelio định tuyến LLM bảo mật và tối ưu chi phí|Orchelio]] vừa bảo vệ tuyệt đối dữ liệu riêng tư, vừa giúp giảm tới 98% chi phí API mà hầu như không làm giảm chất lượng đầu ra.
 
 ---
 

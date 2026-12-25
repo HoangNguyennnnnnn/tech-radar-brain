@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Self-Shot
 - ARISE
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-12-21'
+updated: '2026-12-25'
 ---
 
 # Tự học và tiến hoá kỹ năng robot qua ngữ cảnh
@@ -38,5 +38,6 @@ updated: '2026-12-21'
 - [[2026-12-16_radar_DemoEvo_Agentic_Evolution_beyo|DemoEvo: Agentic Evolution beyond a Single Human Demonstration toward Deployable Robot Skills]] · [link](https://arxiv.org/abs/2612.19550) · 📅 Tue, 15 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Robot học và Điều khiển Embodied AI]]
 - [[Radar — Giám sát, lọc an toàn và tự cải thiện chính sách robot]]
 - [[Radar — Học kỹ năng thao tác khéo léo và tự thích ứng cho robot]]

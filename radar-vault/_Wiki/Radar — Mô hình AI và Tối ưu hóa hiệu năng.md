@@ -18,7 +18,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-12-23'
+updated: '2026-12-25'
 ---
 
 # Mô hình AI và Tối ưu hóa hiệu năng
@@ -62,6 +62,7 @@ updated: '2026-12-23'
 - [[2026-12-19_radar_OpenAI_ships_GPT-63_Astra_alon|OpenAI ships GPT-6.3 Astra alongside releases from Google and Anthropic]] · [link](https://digestai.news/story/openai-ships-gpt-6-3-astra-alongside-releases-from-google-and-anthropi?utm_source=rss) · 📅 Fri, 18 Dec 2026 01:00:00 GMT
 
 ## Liên quan
+- [[Radar — Mô hình ngôn ngữ và Đa phương thức (Multimodal Models)]]
 - [[Radar — Dòng mô hình Gemini thế hệ mới và hiệu năng vận hành của Google DeepMind]]
 - [[Radar — Hạ tầng phần cứng, chip AI và các vấn đề năng lượng, môi trường]]
 - [[Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng]]

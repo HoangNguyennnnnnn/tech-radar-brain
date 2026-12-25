@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 13
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-type: note
-updated: 2026-09-10
+updated: '2026-12-25'
 ---
 
 # Quản lý hạ tầng & Dịch vụ Web — Chi tiết
@@ -32,3 +32,6 @@ Hạ tầng web đang trở nên phức tạp hơn, đòi hỏi các công cụ 
 - [[2026-09-08_radar_cocoindex-iococoindex|cocoindex-io/cocoindex]] · [link](https://github.com/cocoindex-io/cocoindex)
 - [[2026-09-08_radar_donnemartinsystem-design-prime|donnemartin/system-design-primer]] · [link](https://github.com/donnemartin/system-design-primer)
 - [[2026-09-08_radar_Soju06codex-lb|Soju06/codex-lb]] · [link](https://github.com/Soju06/codex-lb)
+
+## Liên quan
+- [[Radar — Tác nhân AI (AI Agents) và Tự động hóa quy trình]]

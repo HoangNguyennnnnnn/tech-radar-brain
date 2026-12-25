@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - HeliosGen
 - LibreTV
 - PlxNative
 - VERT
 - PhotoSuite
-updated: '2026-10-24'
-status: draft
 source_count: 5
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-24'
 ---
 
 # Trình Phát Đa Phương Tiện & Tiện Ích Đồ Họa Desktop

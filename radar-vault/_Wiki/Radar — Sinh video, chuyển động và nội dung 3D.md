@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - sinh video
 - chuyển động người–vật
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-04'
+updated: '2026-12-25'
 ---
 
 # Sinh video, chuyển động và nội dung 3D
@@ -48,4 +48,5 @@ updated: '2026-12-04'
 - [[2026-11-25_radar_PenGPT_A_Generative_Transforme|PenGPT: A Generative Transformer for Handwriting and Sketches]] · [link](https://greydanus.github.io/2026/11/12/pengpt/) · 📅 Wed, 25 Nov 2026 00:54:49 +0000
 
 ## Liên quan
+- [[Radar — Tối ưu hóa suy luận và kiến trúc mô hình]]
 - [[Radar — Thị giác Máy tính, Xử lý Video và Tái tạo Hình ảnh]]

@@ -12,7 +12,7 @@ aliases:
 - Sign Language Generation
 - Natural Language Readout
 - Multimodal Representation
-updated: '2026-12-23'
+updated: '2026-12-25'
 status: draft
 source_count: 3
 ---
@@ -38,6 +38,7 @@ source_count: 3
 - [[2026-12-23_radar_Orlando_One_Video_Generator_fo|Orlando: One Video Generator for Sign Language Production and Understanding]] · [link](https://arxiv.org/abs/2612.31740) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tổng hợp và Xử lý dữ liệu đa phương thức]]
 - [[Radar — Tiền huấn luyện Mô hình Vision-Language-Action Từ Video Internet]]
 - [[Radar — Mô hình Thị giác-Ngôn ngữ (VLM) và Nhận thức Đa thức]]
 - [[Radar — AI cho ngôn ngữ ký hiệu — sinh chuyển động và avatar ký hiệu]]

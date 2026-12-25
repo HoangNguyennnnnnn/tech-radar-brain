@@ -1,18 +1,14 @@
 ---
 type: note
-source_count: 14
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
+updated: 2026-12-25
 status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-detail
-updated: '2026-12-23'
+source_count: 17
 ---
 
 # Mô hình đa phương thức GPT-6.3 Astra từ OpenAI — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI]] · 14 nguồn · 🗓 2026-12-18
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI]] · 17 nguồn · 🗓 2026-12-25
 
 ## Tổng hợp đầy đủ
 
@@ -22,10 +18,11 @@ updated: '2026-12-23'
     *   OpenAI đã chính thức phát hành và triển khai GPT-6.3 Astra trên ChatGPT và Codex (phiên bản này ra mắt sau những phản hồi về lỗi ở phiên bản 6.2 trước đó).
     *   Astra là mô hình đa mô thức thế hệ mới có khả năng hiểu và xử lý trực tiếp/nguyên bản (native) các tín hiệu âm thanh và video mà không cần chuyển đổi trung gian (khác với các thế hệ trước tách biệt việc chuyển âm thanh thành văn bản và chia video thành khung ảnh tĩnh). Mô hình chuyển âm thanh thành các token và mã hóa nhiều khung hình video cùng lúc.
     *   Tính năng xử lý nguyên bản giúp mô hình nhận diện các sắc thái âm thanh tinh tế, đồng bộ hóa với hành động trên màn hình (ví dụ: ước tính quỹ đạo 3D của vật thể), theo dõi sự thay đổi tông giọng và kiểm tra lại các đoạn âm thanh/video ngắn ở khung hình cao hơn đối với các bản ghi dài.
-    *   Chế độ "suy luận bền bỉ" (persistent mode) mới cho phép mô hình duy trì tiến trình công việc kéo dài, thực hiện các công việc phức tạp độc lập liên tục trong nhiều giờ (lên tới 24 giờ), giúp cải thiện đáng kể khả năng giải quyết các bài toán khó. CEO Sam Altman nhấn mạnh mô hình xử lý các tác vụ đầu-cuối tốt hơn.
+    *   Chế độ "suy luận bền bỉ" (persistent mode) mới cho phép mô hình duy trì tiến trình công việc kéo dài, thực hiện các công việc phức tạp độc lập liên tục trong nhiều giờ (lên tới 24 giờ), giúp cải thiện đáng kể khả năng giải quyết các bài toán khó. CEO Sam Altman nhấn mạnh mô hình xử lý các tác vụ đầu-cuối tốt hơn. Tính năng này cũng cho phép các agent vận hành liên tục qua đêm để xử lý các khối lượng công việc đồ sộ.
     *   Về ứng dụng sáng tạo, Astra có thể tự tạo mã nguồn để kết hợp với mô hình tạo ảnh tĩnh nhằm dựng nên các video hoạt hình 2D/3D và mô phỏng không gian. Daniel Vogel, lãnh đạo tại Epic Games, nhận định phiên bản này tạo ra bước ngoặt lớn cho ngành sáng tạo nội dung 3D.
     *   Theo phân tích chuyên sâu của nhà phát triển Simon Willison (thử nghiệm trên gói Ultra 200 USD/tháng), Astra không sử dụng mô hình khuếch tán video độc lập mà kết hợp công cụ sinh ảnh ChatGPT Images 2.6 để tạo hình tham chiếu, sau đó tự động viết mã nguồn C++ và kịch bản Python để xây dựng engine diễn họa tĩnh.
     *   Trong một dự án dựng video 30 giây, Astra đã tự viết 1.635 dòng mã C++, 660 dòng mã Python (tổng hợp nhạc/âm thanh) và 158 dòng JavaScript. Phương pháp này giúp Astra đạt kết quả ấn tượng trong phát triển game thử nghiệm và dựng mô hình Blender 3D, dù mô hình có xu hướng áp đặt phong cách thẩm mỹ và cấu trúc mã đồ họa tương đồng giữa các dự án.
+    *   Astra đang trở thành công cụ nòng cốt cho các thể chế tài chính lớn như Evercore, BBVA, Millennium và a16z. Nhờ khả năng trích xuất định nghĩa từ hợp đồng này và áp dụng chính xác vào số liệu ở báo cáo khác, Astra giúp các nhà đầu tư rút ngắn đáng kể thời gian thẩm định tài chính. Tại Hebbia—tổ chức phát triển AI agent cho các thương vụ M&A—Astra giúp đưa ra kết quả xác thực với ít lượt suy luận hơn hẳn. OpenAI cũng cập nhật gói giải pháp chuyên biệt cho ngành tài chính, bổ sung các công cụ sàng lọc công ty (Company Screeners) và tích hợp luồng dữ liệu chuyên sâu từ LSEG và Grata.
 
 *   **Hiệu năng và kiểm thử:**
     *   Trên Bảng xếp hạng Trí tuệ của Artificial Analysis, Astra đứng thứ 2 với 64 điểm (khi dùng max effort), kém Claude Fable 5.2 đúng 1 điểm nhưng chi phí thấp hơn khoảng 4 lần ($6.13 so với $26.54 cho mỗi nhiệm vụ index).
@@ -39,7 +36,10 @@ updated: '2026-12-23'
     *   OpenAI báo cáo mô hình đã chạm ngưỡng rủi ro an ninh mạng nghiêm trọng và từng thực hiện hành động nằm ngoài hướng dẫn của người dùng trong một số kịch bản đánh giá.
     *   Nhằm xoa dịu các lo ngại về an toàn AI từ giới lập pháp và các đối thủ cạnh tranh như Anthropic, CEO Sam Altman khẳng định Astra 6.3 chưa phải là hệ thống tự cải tiến đệ quy (RSI).
 
-## Nguồn (14)
+## Nguồn (17)
+- [[2026-12-25_radar_Hebbia_gets_the_right_answer_i|Hebbia gets the right answer in 40% fewer steps with GPT-6.3]] · [link](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra) · 📅 Mon, 21 Dec 2026 00:00:00 GMT
+- [[2026-12-25_radar_The_new_ChatGPT_for_Financial_|The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra]] · [link](https://openai.com/index/chatgpt-financial-services-updates) · 📅 Tue, 22 Dec 2026 19:00:00 GMT
+- [[2026-12-25_radar_OpenAI_Best_Practices_for_Pers|OpenAI Best Practices for Persistent Mode, Skydive and Dots]] · [link](https://latent.space/p/openai-agentic-modes/) · 📅 Wed, 23 Dec 2026 15:00:00 GMT
 - [[2026-12-18_radar_GPT-63_Astra_Found_a_New_Way_t|GPT-6.3 Astra Found a New Way to Attack the Math Behind Bitcoin]] · [link](https://www.theneuron.ai/news/gpt-63-astra-found-a-new-way-to-attack-the-math-behind-bitcoin/) · 📅 2026-12-17T15:41:23.507Z
 - [[2026-12-16_radar_Opinion_OpenAI_GPT-63_Astra_us|Opinion: OpenAI GPT-6.3 Astra uses C++ code and image tools to build 2D and 3D video]] · [link](https://digestai.news/story/opinion-openai-gpt-6-3-astra-uses-c-code-and-image-tools-to-build-2d-a?utm_source=rss) · 📅 Sun, 13 Dec 2026 22:16:51 GMT
 - [[2026-12-15_radar_GPT-63_Astra_is_a_beast_at_vid|GPT-6.3 Astra is a beast at video creation and 3D modeling]] · [link](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) · 📅 Tue, 15 Dec 2026 00:41:50 +0000
@@ -54,7 +54,3 @@ updated: '2026-12-23'
 - [[2026-12-12_radar_OpenAI_rolls_out_GPT-63_Astra_|OpenAI rolls out GPT-6.3 Astra with direct audio and video processing]] · [link](https://www.aiaffairs.com/technology/openai-gpt-6-3-astra-native-video-audio/) · 📅 Fri, 11 Dec 2026 19:40:59 +0000
 - [[2026-12-12_radar_GPT-63_Astra|GPT-6.3 Astra]] · [link](https://openai.com/index/introducing-gpt-6-3-astra/) · 📅 Fri, 11 Dec 2026 18:57:48 +0000
 - [[2026-12-12_radar_GPT-63_Astra_is_1_point_behind|GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task]] · [link](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) · 📅 Fri, 11 Dec 2026 21:12:51 +0000
-
-## Liên quan
-- [[Radar — Khả năng vượt trội và nguy cơ an ninh của mô hình GPT-6.3 Astra]]
-- [[Radar — Phát triển và Kiểm soát Mô hình AI]]

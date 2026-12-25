@@ -12,7 +12,7 @@ aliases:
 - Bảo mật PIN
 - Đọc khẩu hình
 - Khôi phục tài liệu
-updated: '2026-12-23'
+updated: '2026-12-25'
 status: draft
 source_count: 3
 ---
@@ -44,6 +44,7 @@ _(chưa tổng hợp — xem nguồn bên dưới)_
 - [[2026-12-23_radar_GPT-63_Astra_completes_26_of_4|GPT-6.3 Astra completes 26 of 45 protocols to lead LabAtlas benchmark]] · [link](https://digestai.news/story/gpt-6-3-astra-completes-26-of-45-protocols-to-lead-labatlas-benchmark?utm_source=rss) · 📅 Tue, 22 Dec 2026 05:57:00 GMT
 
 ## Liên quan
+- [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI]]
 - [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI (chi tiết)]]
 - [[Radar — Lỗ hổng bảo mật PIN từ khả năng phân tích thị giác của GPT-6.3 Astra (chi tiết)]]
 - [[Radar — Lỗ hổng bảo mật PIN từ khả năng phân tích thị giác của GPT-6.3 Astra]]

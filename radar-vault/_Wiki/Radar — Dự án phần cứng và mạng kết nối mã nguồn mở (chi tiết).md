@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-21
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-25'
 status: draft
 source_count: 3
 ---
@@ -23,3 +27,6 @@ Các dự án phần cứng và hệ điều hành mã nguồn mở mang lại n
 - [[2026-12-21_radar_seemoo-labopenhaystack|seemoo-lab/openhaystack]] · [link](https://github.com/seemoo-lab/openhaystack)
 - [[2026-12-21_radar_Show_HN_ESP-DECT_a_DECT_base_s|Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip]] · [link](https://github.com/gianklug/esp-dect) · 📅 Sun, 20 Dec 2026 02:43:03 +0000
 - [[2026-12-20_radar_timschneebawesome-shizuku|timschneeb/awesome-shizuku]] · [link](https://github.com/timschneeb/awesome-shizuku)
+
+## Liên quan
+- [[Radar — Dự án phần mềm và phần cứng mã nguồn mở]]

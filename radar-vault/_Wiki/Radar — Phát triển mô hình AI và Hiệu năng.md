@@ -11,28 +11,34 @@ aliases:
 - DeepSeek V4 Pro
 - Voxtral Mini TTS 3.1
 - SambaNova SN50
-updated: '2026-12-23'
+- Anthropic
+- Claude Sonnet 5.6
+- Cost of Intelligence
+- Microsoft Copilot
+updated: '2026-12-25'
 status: draft
-source_count: 9
+source_count: 12
 ---
 
 # Phát triển mô hình AI và Hiệu năng
 
-> 📄 Thông tin · 9 nguồn · 🗓 🆕 Mới 2026-12-22
+> 📄 Thông tin · 12 nguồn · 🗓 🔄 Cập nhật 2026-12-25
 
 ## Điểm chính
 
-- Anthropic ra mắt Claude Opus 5.6 và Sonnet 5.6 với giá không đổi; Sonnet 5.6 trở thành bản mặc định cho gói miễn phí.
-- Claude Opus 5.6 đạt điểm cao trên các bảng xếp hạng (Artificial Analysis, Remote Labor Index), cải thiện khả năng lập trình và phân tích bảo mật.
-- DeepSeek V4 Pro và các biến thể Flash đang chiếm ưu thế về lưu lượng truy cập trên OpenRouter.
-- SambaNova SN50 được công nhận là chip AI làm mát bằng không khí hiệu năng cao nhất cho suy luận.
-- Voxtral Mini TTS 3.1 của Mistral vươn lên vị trí thứ 3 trên Provider Voice Arena với chi phí cạnh tranh.
+- Anthropic chính thức ra mắt Claude Opus 5.6 và Claude Sonnet 5.6 với mức giá giữ nguyên nhưng chi phí tính trên hiệu năng trí tuệ giảm tới 10 lần.
+- Opus 5.6 vươn lên vị trí số 1 trên chỉ số Artificial Analysis Intelligence Index (đạt 65 điểm tuyệt đối).
+- Đột phá về năng lực giải quyết tác vụ thị giác: Opus 5.6 giải xong trò chơi xếp hình jigsaw bằng chuột/bàn phím trong 13–17 phút.
+- Microsoft cập nhật đưa hai mô hình mới này lên hệ sinh thái Copilot, Word, Excel và PowerPoint từ ngày 22/12.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Phát triển mô hình AI và Hiệu năng (chi tiết)|Phát triển mô hình AI và Hiệu năng — chi tiết]]
 
-## Nguồn (9)
+## Nguồn (12)
+- [[2026-12-25_radar_AINews_Claude_Opus_56_and_Sonn|[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy]] · [link](https://latent.space/p/ainews-claude-opus-sonnet-5-6/) · 📅 Tue, 22 Dec 2026 03:18:21 GMT
+- [[2026-12-25_radar_Claude_56_Sonnet_and_Opus_prov|Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you]] · [link](https://simonwillison.net/2026/Dec/21/claude-5-6/) · 📅 2026-12-21T23:47:39+00:00
+- [[2026-12-25_radar_The_Daily_Thursday_24_December|The Daily · Thursday 24 December 2026 — OpenAI requires safety cases for all research inference jobs]] · [link](https://ai.info/daily/2026-12-24) · 📅 Thu, 24 Dec 2026 00:31:25 GMT
 - [[2026-12-22_radar_Anthropic_keeps_prices_flat_fo|Anthropic keeps prices flat for new Opus and Sonnet models]] · [link](https://www.aiaffairs.com/technology/anthropic-opus-sonnet-5-6-prices-coding-3d/) · 📅 Mon, 21 Dec 2026 20:25:55 +0000
 - [[2026-12-22_radar_Anthropic_launches_Claude_Opus|Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with pretraining restrictions]] · [link](https://digestai.news/story/anthropic-releases-claude-opus-5-6-and-sonnet-5-6-priced-same-as-prede?utm_source=rss) · 📅 Mon, 21 Dec 2026 19:47:26 GMT
 - [[2026-12-22_radar_Claude_Opus_56_scores_529_on_R|Claude Opus 5.6 scores 52.9% on Remote Labor Index freelance benchmark]] · [link](https://digestai.news/story/claude-opus-5-6-builds-working-models-films-and-games-from-text-prompt?utm_source=rss) · 📅 Mon, 21 Dec 2026 19:38:51 GMT
@@ -44,6 +50,4 @@ source_count: 9
 - [[2026-12-22_radar_DeepSeek_takes_OpenRouters_top|DeepSeek takes OpenRouter’s top three weekly spots]] · [link](https://www.aiaffairs.com/technology/deepseek-openrouter-top-three-weekly-models/) · 📅 Mon, 21 Dec 2026 09:20:54 +0000
 
 ## Liên quan
-- [[Radar — Điểm tin tổng hợp The Daily về các mô hình và công cụ AI mới]]
-- [[Radar — Kết quả đánh giá mô hình mã nguồn DeepSeek V4.1 Flash]]
-- [[Radar — Phát triển và Phân phối Mô hình Frontier]]
+- [[Radar — Điểm tin tổng hợp The Daily về các mô hình và công cụ AI mới (chi tiết)]]

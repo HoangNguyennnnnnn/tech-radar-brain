@@ -16,7 +16,7 @@ aliases:
 - Reinforcement Learning
 - GazeSafe
 - AnchorNav
-updated: '2026-12-22'
+updated: '2026-12-25'
 status: draft
 source_count: 24
 ---
@@ -63,6 +63,7 @@ source_count: 24
 - [[2026-12-16_radar_ChassisHarness_Physics-Aware_S|ChassisHarness: Physics-Aware Safe Coordination of Autonomous Driving and Intelligent Chassis]] · [link](https://arxiv.org/abs/2612.19520) · 📅 Tue, 15 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Công nghệ Robot và Điều khiển tự hành]]
 - [[Radar — Robot Manipulation & World Models]]
 - [[Radar — Điều khiển Robot và Mô phỏng chuyển động]]
 - [[Radar — Tương tác người - robot và tạo chính sách hành động liên tục (chi tiết)]]

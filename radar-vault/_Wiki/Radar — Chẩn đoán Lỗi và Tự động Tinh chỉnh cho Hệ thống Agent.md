@@ -11,7 +11,7 @@ aliases:
 - Agentic Fine-Tuning
 - Failure Attribution
 - Multi-Agent Systems
-updated: '2026-12-18'
+updated: '2026-12-25'
 status: draft
 source_count: 2
 ---
@@ -36,4 +36,5 @@ source_count: 2
 - [[2026-12-18_radar_ModCue_Model-Based_Failure_Att|ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems]] · [link](https://arxiv.org/abs/2612.26013) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Công cụ và hạ tầng hỗ trợ duy trì vòng lặp hoạt động lâu dài cho AI Agent]]
 - [[Radar — Tự cải thiện, sửa lỗi mã nguồn và học từ thất bại của Agent]]

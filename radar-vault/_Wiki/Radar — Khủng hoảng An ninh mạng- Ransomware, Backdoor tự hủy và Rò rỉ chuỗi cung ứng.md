@@ -1,5 +1,9 @@
 ---
-aliases: ["Khủng hoảng An ninh mạng", "Backdoor tự hủy", "Rò rỉ chuỗi cung ứng"]
+type: note
+aliases:
+- Khủng hoảng An ninh mạng
+- Backdoor tự hủy
+- Rò rỉ chuỗi cung ứng
 source_count: 8
 status: archived
 tags:
@@ -7,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-07-18'
+updated: '2026-12-25'
 ---
 
 # Khủng hoảng An ninh mạng: Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng
@@ -37,6 +40,7 @@ updated: '2026-07-18'
 - [[2026-06-26_radar_Hacked_Klue_says_criminals_are|Hacked Klue says criminals are deleting stolen customer data, but now other hackers are making threats]] · [link](https://techcrunch.com/2026/06/25/hacked-klue-says-criminals-are-deleting-stolen-customer-data-but-now-other-hackers-are-making-threats/) · 📅 Thu, 25 Jun 2026 16:40:15 +0000
 
 ## Liên quan
+- [[Radar — Gia tăng nguy cơ tấn công mạng hỗ trợ bởi AI và phản ứng của Chính phủ Mỹ]]
 - [[Radar — An ninh mạng và Tội phạm công nghệ]]
 - [[Radar — Các lỗ hổng bảo mật nghiêm trọng và các cuộc tấn công mạng sử dụng AI]]
 - [[Radar — Các cuộc tấn công mạng nghiêm trọng và sự cố an ninh hạ tầng]]

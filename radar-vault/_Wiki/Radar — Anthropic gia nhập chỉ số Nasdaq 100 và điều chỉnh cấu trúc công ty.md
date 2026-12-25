@@ -15,7 +15,7 @@ aliases:
 - IPO
 - SpaceX
 - QQQ Trust
-updated: '2026-12-23'
+updated: '2026-12-25'
 status: draft
 source_count: 5
 ---
@@ -43,4 +43,5 @@ source_count: 5
 - [[2026-12-12_radar_OpenAI_and_Anthropic_commit_10|OpenAI and Anthropic commit $100M each to $240M SF housing fund]] · [link](https://digestai.news/story/openai-and-anthropic-commit-100m-each-to-240m-sf-housing-fund?utm_source=rss) · 📅 Thu, 10 Dec 2026 12:10:00 GMT
 
 ## Liên quan
+- [[Radar — Hồ sơ IPO của Anthropic và định giá thị trường 1.500 tỷ USD]]
 - [[Radar — Tài chính Công nghệ- Thương vụ IPO Lịch sử & Mô hình Vốn ngành Bán dẫn]]

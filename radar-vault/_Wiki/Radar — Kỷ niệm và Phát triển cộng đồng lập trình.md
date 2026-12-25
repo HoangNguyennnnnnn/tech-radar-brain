@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Kỷ niệm
 - Phát triển cộng đồng lập trình
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-07-18'
+updated: '2026-12-25'
 ---
 
 # Kỷ niệm và Phát triển cộng đồng lập trình
@@ -31,6 +31,7 @@ updated: '2026-07-18'
 - [[2026-07-17_radar_Thanks_HN_for_15_years_of_supp|Thanks HN for 15 years of support and helping me find my life's work]] · [link](https://news.ycombinator.com/item?id=48949551) · 📅 Fri, 17 Jul 2026 16:57:27 +0000
 
 ## Liên quan
+- [[Radar — Hệ sinh thái Y Combinator và AI-native]]
 - [[Radar — Nghiên cứu và Phát triển AI (Kỹ thuật) (chi tiết)]]
 - [[Radar — Công cụ Lập trình & Hệ sinh thái Phát triển Phần mềm (chi tiết)]]
 - [[Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng (chi tiết)]]

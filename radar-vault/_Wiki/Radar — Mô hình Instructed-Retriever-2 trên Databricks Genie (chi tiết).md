@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-12
+updated: '2026-12-25'
 ---
 
 # Mô hình Instructed-Retriever-2 trên Databricks Genie — Chi tiết
@@ -24,3 +24,6 @@ Mô hình được huấn luyện dựa trên các câu hỏi giả lập về c
 
 ## Nguồn (1)
 - [[2026-12-12_radar_Databricks_gives_Genie_one_mod|Databricks gives Genie one model to search documents, workspaces and apps]] · [link](https://www.aiaffairs.com/technology/databricks-instructed-retriever-2-enterprise-search/) · 📅 Fri, 11 Dec 2026 18:40:59 +0000
+
+## Liên quan
+- [[Radar — Nền tảng quản trị Unity Ontology và dòng vốn đầu tư của Databricks]]

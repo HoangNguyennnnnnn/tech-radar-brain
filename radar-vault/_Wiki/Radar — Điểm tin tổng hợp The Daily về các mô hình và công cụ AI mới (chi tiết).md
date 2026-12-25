@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-23
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-25'
 status: draft
 source_count: 1
 ---
@@ -20,3 +24,6 @@ Về mặt ứng dụng khoa học và hạ tầng, các nhà nghiên cứu vậ
 
 ## Nguồn (1)
 - [[2026-12-22_radar_The_Daily_Tuesday_22_December_|The Daily · Tuesday 22 December 2026 — Anthropic releases Claude Opus 5.6 and Sonnet 5.6]] · [link](https://ai.info/daily/2026-12-22) · 📅 Tue, 22 Dec 2026 00:30:41 GMT
+
+## Liên quan
+- [[Radar — Phát triển mô hình AI và Hiệu năng]]

@@ -25,7 +25,7 @@ updated: '2026-12-20'
 - Google đang thiết kế chip máy chủ AI mới mang mã hiệu "Frozen v2" (dự kiến ra mắt năm 2028) nhằm tối ưu hóa hiệu năng tiêu thụ điện của mô hình Gemini từ 6 đến 10 lần.
 - Startup Infinity huy động thành công 15 triệu USD để phát triển phần mềm nhân (kernel) vạn năng nhằm phá vỡ thế độc quyền của kiến trúc [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|CUDA]] từ [[NVIDIA]].
 - Các nhà nghiên cứu [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]] công bố phương thức tấn công "Bit2Watt", cho phép kẻ xấu điều phối tải GPU để phá hủy vật lý lưới điện của trung tâm dữ liệu.
-- Mối lo ngại về môi trường gia tăng khi các siêu trung tâm dữ liệu AI như Colossus của xAI tại Memphis liên tục xây dựng các tuabin khí tự phát điện, gây ảnh hưởng đến [[Radar — Tác động môi trường và năng lượng từ các trung tâm dữ liệu AI|khí hậu]].
+- Mối lo ngại về môi trường gia tăng khi các siêu [[Radar — Tình hình tài chính và nguy cơ gián đoạn hạ tầng trung tâm dữ liệu AI|trung tâm dữ liệu AI]] như Colossus của xAI tại Memphis liên tục xây dựng các tuabin khí tự phát điện, gây ảnh hưởng đến [[Radar — Tác động môi trường và năng lượng từ các trung tâm dữ liệu AI|khí hậu]].
 
 ## Chi tiết
 

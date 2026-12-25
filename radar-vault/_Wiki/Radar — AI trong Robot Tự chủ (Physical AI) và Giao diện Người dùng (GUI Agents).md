@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Physical AI
 - Vision-Language-Action
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-12-09'
 ---
 
@@ -25,7 +25,7 @@ updated: '2026-12-09'
 
 - Mô hình Ash (Ash-Droid và Ash-Libero) nén 60% kích thước từ π0.5, cho phép chạy trực tiếp bộ não Robot Vision-Language-Action (VLA) trên thiết bị Edge mà không phụ thuộc Cloud.
 - Khung ghi nhớ S$^2$Mem giúp mô hình VLA lưu trữ và truy xuất các manh mối thị giác lướt qua trong các tác vụ thao tác robot dài hạn, đạt tỷ lệ thành công 96.3% trên RoboTwin-MeM.
-- Phương pháp SPACE (See-Plan-Act) cải thiện gán tín hiệu thưởng ([[Radar — Agent tìm kiếm và deep research — huấn luyện, đánh giá, đa phương thức|credit assignment]]) cho Agent tương tác GUI mà không cần thêm mô hình đánh giá phụ trợ.
+- Phương pháp SPACE (See-Plan-Act) cải thiện gán tín hiệu thưởng ([[Radar — Agent tìm kiếm và deep research — huấn luyện, đánh giá, đa phương thức|credit assignment]]) cho Agent tương tác [[Radar — Công cụ và Framework phát triển AI|GUI]] mà không cần thêm mô hình đánh giá phụ trợ.
 
 ## Chi tiết
 

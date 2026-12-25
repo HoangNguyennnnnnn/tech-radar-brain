@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 13
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-10-24'
-status: draft
-source_count: 13
 ---
 
 # Tiện ích Hệ thống, Đa phương tiện & Phần mềm Nguồn Mở — Chi tiết

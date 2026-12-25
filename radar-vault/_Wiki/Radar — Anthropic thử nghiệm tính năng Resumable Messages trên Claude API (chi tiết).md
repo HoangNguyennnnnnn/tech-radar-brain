@@ -16,7 +16,7 @@ updated: 2026-12-23
 
 ## Tổng hợp đầy đủ
 
-Anthropic vừa bổ sung tính năng [[Radar — Anthropic thử nghiệm tính năng Resumable Messages trên Claude API|Resumable Messages]] thử nghiệm dành cho các nhà phát triển sử dụng Claude API. Nhờ tính năng này, khi một phản hồi của Claude bị ngắt giữa chừng do chạm giới hạn maxtokens hoặc sự cố timeout, hệ thống sẽ cấp một đoạn mã resumption token có giá trị trong 24 giờ. Lập trình viên có thể dùng mã này để yêu cầu AI viết tiếp thay vì phải chạy lại từ đầu toàn bộ câu lệnh.
+Anthropic vừa bổ sung tính năng [[Radar — Anthropic thử nghiệm tính năng Resumable Messages trên Claude API|Resumable Messages]] thử nghiệm dành cho các nhà phát triển sử dụng [[Radar — Anthropic thử nghiệm tính năng Resumable Messages trên Claude API|Claude API]]. Nhờ tính năng này, khi một phản hồi của Claude bị ngắt giữa chừng do chạm giới hạn maxtokens hoặc sự cố timeout, hệ thống sẽ cấp một đoạn mã resumption token có giá trị trong 24 giờ. Lập trình viên có thể dùng mã này để yêu cầu AI viết tiếp thay vì phải chạy lại từ đầu toàn bộ câu lệnh.
 
 Tuy nhiên, Anthropic áp dụng quy tắc tính phí tích lũy: phiên gọi nối lại vẫn bị tính tiền, và toàn bộ phần văn bản đầu ra đã xuất ở lượt trước sẽ bị quy đổi thành dữ liệu đầu vào (input) cho lượt tiếp theo. Hiện tại, tính năng chỉ hỗ trợ qua thẻ header beta trên các dòng mô hình Claude Opus 4.8, Claude 5 và chưa được tích hợp sẵn dưới dạng trường dữ liệu chuẩn trên các bộ SDK chính thức.
 

@@ -7,7 +7,7 @@ aliases:
 - oh-my-claudecode
 - Cindy
 source_count: 7
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

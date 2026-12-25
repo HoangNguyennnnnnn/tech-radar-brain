@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 24
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-12-20
+updated: '2026-12-25'
 ---
 
 # Robot điều khiển và Điều hướng tự hành — Chi tiết
@@ -49,3 +49,6 @@ Trong lĩnh vực điều hướng, các giải pháp như [[Radar — Robot đi
 - [[2026-12-16_radar_DCTM-RRT_Distributed_and_Commu|DCTM-RRT: Distributed and Communication-Aware Temporal Memory-Based RRT Exploration for Multi-AGV in Unknown Environments]] · [link](https://arxiv.org/abs/2612.20025) · 📅 Tue, 15 Dec 2026 00:00:00 -0500
 - [[2026-12-16_radar_Collaborative_Pushing_with_Car|Collaborative Pushing with Car-Like Robots via Contact Multimodality]] · [link](https://arxiv.org/abs/2612.20315) · 📅 Tue, 15 Dec 2026 00:00:00 -0500
 - [[2026-12-16_radar_ChassisHarness_Physics-Aware_S|ChassisHarness: Physics-Aware Safe Coordination of Autonomous Driving and Intelligent Chassis]] · [link](https://arxiv.org/abs/2612.19520) · 📅 Tue, 15 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Công nghệ Robot và Điều khiển tự hành]]

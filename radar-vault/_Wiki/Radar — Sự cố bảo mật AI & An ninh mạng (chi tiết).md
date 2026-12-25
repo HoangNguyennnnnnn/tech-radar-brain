@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 4
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-type: note
-updated: 2026-07-22
+updated: '2026-12-25'
 ---
 
 # Sự cố bảo mật AI & An ninh mạng — Chi tiết
@@ -27,3 +27,6 @@ updated: 2026-07-22
 - [[2026-07-21_radar_OpenAI_and_Hugging_Face_addres|OpenAI and Hugging Face address security incident during model evaluation]] · [link](https://openai.com/index/hugging-face-model-evaluation-security-incident/) · 📅 Tue, 21 Jul 2026 20:09:52 +0000
 - [[2026-07-21_radar_AI_music_generator_Suno_breach|AI music generator Suno breach affects 55M users, per Have I Been Pwned]] · [link](https://techcrunch.com/2026/07/21/ai-music-generator-suno-breach-affects-55m-users-per-have-i-been-pwned/) · 📅 Tue, 21 Jul 2026 14:48:18 +0000
 - [[2026-07-21_radar_Weaponizing_And_Defending_The_|Weaponizing And Defending The React Flight Protocol: Deserialization Sinks In RSCs]] · [link](https://smashingmagazine.com/2026/07/weaponizing-defending-react-flight-protocol/) · 📅 Tue, 21 Jul 2026 10:00:00 GMT
+
+## Liên quan
+- [[Radar — Sự cố an ninh nội bộ và hành vi tự phát của mô hình EIM-1 tại OpenAI]]

@@ -10,7 +10,7 @@ aliases:
 - Nemotron 3.5
 - Synthetic Data
 - Open Data
-updated: '2026-12-17'
+updated: '2026-12-25'
 status: draft
 source_count: 1
 ---
@@ -34,6 +34,7 @@ source_count: 1
 - [[2026-12-13_radar_Nvidia_details_72_open_trainin|Nvidia details 72 open training datasets behind its Nemotron 3 and 3.5 models]] · [link](https://digestai.news/story/nvidia-details-72-open-training-datasets-behind-its-nemotron-3-and-3-5?utm_source=rss) · 📅 Thu, 10 Dec 2026 19:15:09 GMT
 
 ## Liên quan
+- [[Radar — Nvidia- Từ chip sang mô hình AI và chiến lược đầu tư]]
 - [[Radar — Mô Hình AI Doanh Nghiệp và Nghiên Cứu Robot Học Từ Google Và NVIDIA]]
 - [[Radar — Kiến trúc Mô hình Quyết định Không Sinh văn bản]]
 - [[Radar — Khung tối ưu chi phí trợ lý bán lẻ NVIDIA Nemotron]]

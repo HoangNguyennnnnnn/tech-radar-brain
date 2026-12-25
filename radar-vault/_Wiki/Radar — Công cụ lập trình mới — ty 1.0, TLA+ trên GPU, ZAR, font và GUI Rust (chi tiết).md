@@ -18,7 +18,7 @@ updated: 2026-12-03
 
 Các công cụ và tài nguyên cho lập trình viên xuất hiện trên Hacker News và GitHub.
 
-- ZAR (Show HN): định dạng lưu trữ thay tar/zip/7z — nén zstd song song, truy cập ngẫu nhiên tức thì, lịch sử theo commit, khử trùng lặp, mã hoá, mount FUSE; viết bằng Rust, có CLI, GUI và thư viện. [[2026-12-03_radar_Show_HN_ZAR_A_new_archive_form|nguồn]]
+- ZAR (Show HN): định dạng lưu trữ thay tar/zip/7z — nén zstd song song, truy cập ngẫu nhiên tức thì, lịch sử theo commit, khử trùng lặp, mã hoá, mount FUSE; viết bằng Rust, có CLI, [[Radar — Công cụ và Framework phát triển AI|GUI]] và thư viện. [[2026-12-03_radar_Show_HN_ZAR_A_new_archive_form|nguồn]]
 - SimDrop (Show HN): [[Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng|tiện ích]] macOS đưa các iOS simulator đang chạy vào sidebar Finder để kéo-thả file vào ra. [[2026-11-28_radar_Show_HN_SimDrop_Running_iOS_si|nguồn]]
 - rvoip: bộ thư viện VoIP viết bằng Rust — SIP, RTP, WebRTC, QUIC/WebTransport, Media over QUIC và agent giọng nói AI dùng chung một mô hình cuộc gọi, không cần SIP/media server bên ngoài. [[2026-11-27_radar_Rvoip_VoIP_stack_in_Rust|nguồn]]
 - Intel One Mono (2023): [[Radar — Công cụ lập trình mới — ty 1.0, TLA+ trên GPU, ZAR, font và GUI Rust|font monospace]] mã nguồn mở cho lập trình viên, thiết kế (Frere-Jones Type) chú trọng người thị lực kém. [[2026-11-27_radar_Intel_One_Mono_font_2023|nguồn]]

@@ -25,8 +25,8 @@ updated: '2026-12-22'
 - Nhiều công cụ mới hỗ trợ lập trình viên: [[Radar — Mistral ra mắt AI Agent -Vibe- tối ưu cho mã nguồn quy mô lớn|Mistral Vibe]] (CLI agent), OpenHack (quét bảo mật), và Reverse API Engineer.
 - Google Antigravity ra mắt ứng dụng di động, cho phép quản lý tác nhân AI từ xa.
 - Các thư viện UI như assistant-ui giúp tích hợp trải nghiệm chat AI vào ứng dụng React nhanh chóng.
-- Stagwell triển khai quảng cáo hướng đến AI (AI-targeted ads) thông qua [[Radar — Ứng dụng AI trong thương mại và phát lại truyền thông|Mobian]].
-- Earendil gọi vốn 25 triệu USD cho nền tảng Pi Roam, cho phép cộng tác xây dựng tác nhân AI.
+- [[Radar — Ứng dụng AI trong thương mại và phát lại truyền thông|Stagwell]] triển khai quảng cáo hướng đến AI (AI-targeted ads) thông qua [[Radar — Ứng dụng AI trong thương mại và phát lại truyền thông|Mobian]].
+- [[Radar — Công cụ và nền tảng phát triển AI agent|Earendil]] gọi vốn 25 triệu USD cho nền tảng Pi Roam, cho phép cộng tác xây dựng tác nhân AI.
 
 ## Chi tiết
 

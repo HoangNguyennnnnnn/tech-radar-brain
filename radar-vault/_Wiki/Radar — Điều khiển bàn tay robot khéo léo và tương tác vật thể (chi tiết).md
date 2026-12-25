@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 7
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: '2026-12-21'
+updated: '2026-12-25'
 ---
 
 # Điều khiển bàn tay robot khéo léo và tương tác vật thể — Chi tiết
@@ -37,5 +37,6 @@ Các nghiên cứu tập trung vào việc tối ưu hóa khả năng thao tác 
 - [[2026-12-10_radar_Unified_Grasp_Planning_Feasibi|Unified Grasp Planning: Feasibility-Aware Refinement for Dexterous Grasping]] · [link](https://arxiv.org/abs/2612.14616) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Công nghệ Robot và Điều khiển tự hành]]
 - [[Radar — Phân rã tác vụ thao tác hai tay theo độ kết nối thời gian]]
 - [[Radar — Học kỹ năng thao tác khéo léo và tự thích ứng cho robot]]

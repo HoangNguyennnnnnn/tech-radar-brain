@@ -6,7 +6,7 @@ aliases:
 - Anbernic RG SP
 - Market Data
 source_count: 3
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

@@ -18,7 +18,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-23'
+updated: '2026-12-25'
 ---
 
 # Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic
@@ -53,6 +53,7 @@ updated: '2026-12-23'
 - [[2026-12-06_radar_Anthropic_is_not_living_up_to_|Anthropic is not living up to its ideals]] · [link](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals) · 📅 Sat, 05 Dec 2026 20:43:01 +0000
 
 ## Liên quan
+- [[Radar — Xung đột giữa Anthropic và Bộ Quốc phòng Mỹ về điều khoản sử dụng Claude]]
 - [[Radar — Làn sóng phản đối chính sách hạn chế nghiên cứu AI của Anthropic]]
 - [[Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude)]]
 - [[Radar — Anthropic hoãn huấn luyện mô hình mới và nâng mức rủi ro tự động hóa R&D AI]]

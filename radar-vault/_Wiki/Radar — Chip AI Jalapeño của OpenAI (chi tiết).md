@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-12-23'
+updated: '2026-12-25'
 ---
 
 # Chip AI Jalapeño của OpenAI — Chi tiết
@@ -24,4 +24,5 @@ OpenAI đã thử nghiệm thành công chip suy luận tự phát triển đầ
 - [[2026-12-17_radar_OpenAI_Jalapeño_Chip_Beats_NVI|OpenAI Jalapeño Chip Beats NVIDIA by Up to 17x Per Watt]] · [link](https://www.theneuron.ai/news/openai-jalapeno-chip-nvidia-17x-per-watt/) · 📅 2026-12-16T12:41:34.563Z
 
 ## Liên quan
+- [[Radar — Kiến trúc Intelligent UI tự động tạo giao diện tương tác trên ChatGPT]]
 - [[Radar — OpenAI phát hành mô hình GPT-6.2 Cyber cho các đội kiểm thử an ninh mạng]]

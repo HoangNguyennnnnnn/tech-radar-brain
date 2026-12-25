@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-18'
+updated: '2026-12-25'
 status: draft
 source_count: 1
 ---
@@ -32,6 +32,7 @@ source_count: 1
 - [[2026-12-09_radar_Researcher_finds_12M_in_Anthro|Researcher finds $1.2M in Anthropic-linked donations to senators at Huang hearing]] · [link](https://digestai.news/story/researcher-finds-1-2m-in-anthropic-linked-donations-to-senators-at-hua?utm_source=rss) · 📅 Tue, 08 Dec 2026 18:09:27 GMT
 
 ## Liên quan
+- [[Radar — Xung đột giữa Anthropic và Bộ Quốc phòng Mỹ về điều khoản sử dụng Claude]]
 - [[Radar — Sáng kiến phát hiện và kiểm chứng khám phá sinh học Claude Conjectures]]
 - [[Radar — Anthropic gia nhập chỉ số Nasdaq 100 và điều chỉnh cấu trúc công ty]]
 - [[Radar — Thị trường, Tài chính và Địa chính trị Ngành AI]]

@@ -1,8 +1,19 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["OpenCut", "LocalSend", "Fred TV", "Bilibili Downloader", "HyScribe", "WordPress", "Rust"]
-updated: 2026-12-04
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- OpenCut
+- LocalSend
+- Fred TV
+- Bilibili Downloader
+- HyScribe
+- WordPress
+- Rust
+updated: '2026-12-25'
 status: draft
 source_count: 5
 ---
@@ -28,3 +39,6 @@ source_count: 5
 - [[2026-08-13_radar_localsendlocalsend|localsend/localsend]] · [link](https://github.com/localsend/localsend)
 - [[2026-08-11_radar_Fredolxopen-tv|Fredolx/open-tv]] · [link](https://github.com/Fredolx/open-tv)
 - [[2026-08-09_radar_lanyeeeebilibili-video-downloa|lanyeeee/bilibili-video-downloader]] · [link](https://github.com/lanyeeee/bilibili-video-downloader)
+
+## Liên quan
+- [[Radar — Dự án phần mềm và phần cứng mã nguồn mở]]

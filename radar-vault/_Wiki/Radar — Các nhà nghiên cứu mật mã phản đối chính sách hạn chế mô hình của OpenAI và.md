@@ -11,7 +11,7 @@ aliases:
 - Anthropic
 - Hạn chế truy cập
 - Lỗ hổng an ninh
-updated: '2026-12-12'
+updated: '2026-12-25'
 status: draft
 source_count: 1
 ---
@@ -40,6 +40,7 @@ source_count: 1
 - [[2026-12-12_radar_A_Statement_from_Cryptography_|A Statement from Cryptography Researchers]] · [link](https://cryptography-letter.ai) · 📅 Fri, 11 Dec 2026 13:13:34 +0000
 
 ## Liên quan
+- [[Radar — Làn sóng phản đối chính sách hạn chế nghiên cứu AI của Anthropic]]
 - [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic (chi tiết)]]
 - [[Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic]]
 - [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người]]

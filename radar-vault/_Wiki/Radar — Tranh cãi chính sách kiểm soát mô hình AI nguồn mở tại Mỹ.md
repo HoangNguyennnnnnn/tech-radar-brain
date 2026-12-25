@@ -16,7 +16,7 @@ aliases:
 - Identity Verification
 - Platform Fines
 - Open Intelligence Foundation
-updated: '2026-12-17'
+updated: '2026-12-25'
 status: draft
 source_count: 5
 ---
@@ -52,5 +52,6 @@ source_count: 5
 - [[2026-12-12_radar_The_Daily_Friday_11_December_2|The Daily · Friday 11 December 2026 — UK investigates Meta over WhatsApp restrictions on rival AI agents]] · [link](https://ai.info/daily/2026-12-11) · 📅 Fri, 11 Dec 2026 05:02:14 GMT
 
 ## Liên quan
+- [[Radar — Quy định và chính sách AI]]
 - [[Radar — Tranh cãi trong cộng đồng lập trình và Mã nguồn mở]]
 - [[Radar — Chính sách và Quản lý AI (chi tiết)]]

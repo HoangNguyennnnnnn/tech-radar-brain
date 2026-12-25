@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - CrewAI
 - HarnessRouter
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-11-25'
+updated: '2026-12-25'
 ---
 
 # Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent
@@ -41,6 +41,7 @@ updated: '2026-11-25'
 - [[2026-10-24_radar_bowenliang123dsh-context|bowenliang123/dsh-context]] · [link](https://github.com/bowenliang123/dsh-context)
 
 ## Liên quan
+- [[Radar — Tác nhân AI (AI Agents) và Tự động hóa quy trình]]
 - [[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống]]
 - [[Radar — Khung đa agent và hệ thống điều phối AI tự động]]
 - [[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống]]

@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-20
+updated: '2026-12-25'
 ---
 
 # Công cụ và Ứng dụng AI đa phương tiện — Chi tiết
@@ -24,3 +24,6 @@ Các công cụ AI đang tập trung vào việc tối ưu hóa trải nghiệm 
 - [[2026-12-19_radar_Google_adds_186_regional_voice|Google adds 186 regional voice options to Google Vids]] · [link](https://digestai.news/story/google-adds-186-regional-voice-options-to-google-vids?utm_source=rss) · 📅 Fri, 18 Dec 2026 18:54:16 GMT
 - [[2026-12-20_radar_grapedjuiceytm-rs|grapedjuice/ytm-rs]] · [link](https://github.com/grapedjuice/ytm-rs)
 - [[2026-12-20_radar_mbillowlocalthings|mbillow/localthings]] · [link](https://github.com/mbillow/localthings)
+
+## Liên quan
+- [[Radar — Công cụ và Framework phát triển AI]]

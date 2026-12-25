@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 15
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-12-04
+updated: '2026-12-25'
 ---
 
 # Căn chỉnh và an toàn mô hình — giám sát, reward hacking, chuẩn mực văn hoá — Chi tiết
@@ -54,3 +54,6 @@ updated: 2026-12-04
 - [[2026-11-21_radar_Swiss-Knife_A_Framework_for_Re|Swiss-Knife: A Framework for Reconfigurable Externalised Multi-Objective Alignment at Decode Time]] · [link](https://arxiv.org/abs/2609.22226) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Safe_AI_Evaluation_A_Systems_P|Safe AI Evaluation: A Systems Perspective]] · [link](https://arxiv.org/abs/2611.24987) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Can_you_make_models_believe_fa|Can you make models believe false facts in the prompt?]] · [link](https://arxiv.org/abs/2611.23938) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent]]

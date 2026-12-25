@@ -12,7 +12,7 @@ aliases:
 - LazySweep
 - LoopNav
 - Graph2Act-VLA
-updated: '2026-12-19'
+updated: '2026-12-25'
 status: draft
 source_count: 12
 ---
@@ -44,5 +44,7 @@ source_count: 12
 - [[2026-12-19_radar_Graph2Act-VLA_Enhancing_Long-H|Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals]] · [link](https://arxiv.org/abs/2612.28606) · 📅 Fri, 18 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tác nhân AI (AI Agents) và Tự động hóa quy trình]]
+- [[Radar — Tác nhân AI (AI Agents) và Tự cải thiện đệ quy]]
 - [[Radar — Tác nhân AI (AI Agents) trong vận hành và kỹ thuật]]
 - [[Radar — Nghiên cứu & Khung phát triển AI Agent]]

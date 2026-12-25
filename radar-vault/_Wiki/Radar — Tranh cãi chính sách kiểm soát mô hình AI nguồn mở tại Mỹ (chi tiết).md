@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-updated: '2026-12-23'
+updated: '2026-12-25'
 ---
 
 # Tranh cãi chính sách kiểm soát mô hình AI nguồn mở tại Mỹ — Chi tiết
@@ -41,4 +41,5 @@ Các đề xuất lập pháp tại Mỹ nhằm tăng cường kiểm soát vi�
 - [[2026-12-12_radar_The_Daily_Friday_11_December_2|The Daily · Friday 11 December 2026 — UK investigates Meta over WhatsApp restrictions on rival AI agents]] · [link](https://ai.info/daily/2026-12-11) · 📅 Fri, 11 Dec 2026 05:02:14 GMT
 
 ## Liên quan
+- [[Radar — Quy định và chính sách AI]]
 - [[Radar — Chính sách Quản lý An toàn và Bản quyền AI tại Mỹ]]

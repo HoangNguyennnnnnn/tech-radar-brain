@@ -23,7 +23,7 @@ updated: '2026-12-21'
 
 - Toàn bộ ngành công nghiệp AI toàn cầu bị phụ thuộc vào một nhóm nhỏ công ty: Nvidia, TSMC, ASML, Samsung và SK Hynix.
 - Mỹ tiếp tục siết chặt kiểm soát xuất khẩu khiến căng thẳng công nghệ [[Radar — Siết chặt xuất khẩu chip AI sang Trung Quốc|Mỹ - Trung]] leo thang.
-- Các tập đoàn Trung Quốc (như Alibaba, Tencent) đang tích cực tìm kiếm các giải pháp tính toán thay thế để lách hạn chế.
+- Các tập đoàn Trung Quốc (như Alibaba, [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU|Tencent]]) đang tích cực tìm kiếm các giải pháp tính toán thay thế để lách hạn chế.
 
 ## Chi tiết
 

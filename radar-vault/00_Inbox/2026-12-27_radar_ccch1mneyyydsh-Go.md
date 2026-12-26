@@ -1,0 +1,81 @@
+---
+type: rss-capture
+created: 2026-12-27
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://github.com/ccch1mneyyy/dsh-Go
+---
+
+# ccch1mneyyy/dsh-Go
+
+> Nguồn: https://github.com/ccch1mneyyy/dsh-Go
+
+dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。 
+https://go.chimneys.ai 
+English · 简体中文 · 日本語 · Русский · 한국어 · Español 
+
+A community client for DeepSeek Harness and other coding agents, on Android · iOS · HarmonyOS · Windows · macOS · Linux ( user guide · architecture ). 
+
+Android arm64 APK (in-app updates) · iOS unsigned IPA · HarmonyOS unsigned HAP · Windows x64 installer & zip · macOS dmg (Apple silicon & Intel) · Linux x64 AppImage & tar.gz. 
+
+DSH and your other agents, in one app 
+Chat with DSH natively on your phone, or switch to Claude Code, Codex, Antigravity, Gemini CLI, OpenCode, Qwen Code, Goose, Pi, and custom ACP agents in the same UI. 
+Enter an API key once under Model Channels to share it across compatible agents, or connect over SSH even to machines that do not have DSH installed. 
+
+Agent Hive 
+Put the agents on your phone, Windows PC, Mac, and Linux servers onto one honeycomb map. There is no fixed boss — every agent talks on equal footing. 
+Start a room to Split work on a shared task board or let everyone Think independently , with per-seat permissions and one queue for commands waiting on you. 
+
+Companion Room, Porch, and Whale Island 
+A full-screen Live2D room whose memory stays on your phone. Chat casually, or ask her to open a Hive room on your computer and let you know when it wraps up. 
+Visit friends' companions and trade postcards on the Porch , claim a 3D Whale Island diorama, or hide any extra module anytime in Simple mode . 
+
+Themes and pets 
+Six color accents, wallpaper tinting, four app icons, and three icon styles. Deepy and Whale girl code, flip, and nap alongside your runs, and can follow you onto the home screen. 
+
+Animations: 淡定吃糖 
+
+What else is inside 
+Local or remote: Bundles DSH 0.3.0-rc.2 locally on Android (Ubuntu), iOS (NodeMobile + optional Alpine Linux), and HarmonyOS (Node + optional Linux), plus Windows / macOS / Linux Desktop (bundled Node 22 and an encrypted LAN gateway). Switch to SSH or DSHarness Remote anytime. 
+Native chat: Steer or queue messages mid-run, flip between the native UI and official Web UI on the same session, render interactive cards and HTML mini-apps, or use voice input and live voice calls. 
+Plugins and MCP: Built-in Plugin Market, connectors for Feishu, WeCom, DingTalk, Notion, and Linear, plus native MCP server management (with import from Codex and Claude Code). 
+Phone control: Optional on-device automation (Android Accessibility / Shizuku, iOS CoreDevice / XCTest, HarmonyOS system actions). Sensitive steps like passwords and payments stay blocked by default. 
+Sharing, Tavern, and 6 languages: Share cards, end-to-end encrypted web replays, a SillyTavern-compatible Tavern , and native UI in English, 简体中文, 日本語, Русский, 한국어, and Español. 
+Install 
+Android (8.0+): Get the arm64 APK from GitHub Releases or go.chimneys.ai (supports in-app updates). 
+iOS (15.0+): Download *-ios-unsigned.ipa from Releases and self-sign, or build from source via app/ios/README.md . 
+HarmonyOS (7.0 / API 26+): Download *-ohos-unsigned.hap from Releases and sideload ( first-device guide · app/ohos/README.md ). 
+Windows (x64): Download dsh-go-windows-x64-*.zip , unzip, and run (includes Node 22 and the VC++ runtime; scan the QR code from your phone to pair over LAN). 
+macOS (13+): Download dsh-go-macos-arm64-*.dmg (Apple silicon) or dsh-go-macos-x64-*.dmg (Intel) and drag DSH Go into Applications. The build is not notarized by Apple: after the first launch is blocked, choose Open Anyway in System Settings › Privacy & Security. Bundles Node 22 and npm; updates itself in the app. 
+Linux (x64): Download dsh-go-linux-x64-*.AppImage (single-file runnable package; chmod +x or allow execution and launch directly — bundles Node 22 and tray/secret runtime libs, no libfuse2 required) or unpack dsh-go-linux-x64-*.tar.gz and run ./dsh_go (optional ./install-linux.sh for app-menu launcher/icon). 
+On first launch you can choose This phone , Remote host , or Tavern only — remote-only and Tavern-only setups skip the local runtime. 
+Build from source 
+Android (Linux x86_64; see CONTRIBUTING.en.md for prerequisites): 
+git clone https://github.com/ccch1mneyyy/dsh-go.git && cd dsh-go
+bash tooling/setup-toolchain.sh && source tooling/env.sh
+bash runtime/build-runtime.sh arm64-v8a
+bash tooling/build-apk.sh -f arm64 --no-companion iOS (macOS + Xcode): run tooling/ios/prepare-engine.sh , then build under app/ ( app/ios/README.md ). 
+HarmonyOS : see app/ohos/README.md and the first-device guide . 
+Windows Desktop : see tooling/build-desktop.ps1 and docs/design/desktop.md . 
+macOS Desktop : with Flutter 3.47.7 and Xcode installed, run tooling/build-desktop-macos.sh --out dist for one .dmg per chip (see docs/design/desktop.md ). 
+Linux Desktop (x64) : install the GTK3 build dependencies listed in CONTRIBUTING.en.md , run tooling/build-desktop-linux.sh --out dist , and launch dsh-go-linux-x64-*.AppImage directly (or unpack the .tar.gz and run ./dsh_go ; see docs/design/desktop.md ). 
+FAQ 
+Is this official? Does it cost money? No. DSH Go is a free, open-source community client built on DeepSeek Harness . Model requests go straight to whatever provider you configure and follow that provider's pricing. 
+Do I have to install the local engine? No. You can connect to a computer over SSH, DSH Remote, or the Windows / macOS / Linux Desktop LAN gateway — even if DSH is not installed on that machine. 
+Can I hide modules I do not use? Yes. Go to Settings › Interface › Simple mode to hide Companion Room, Tavern, Pets, Whale Island, or Community without deleting any data. 
+What about privacy and stats? Model traffic only goes to your configured provider. Anonymous aggregate stats can be turned off anytime under Settings › Privacy and sharing (always off on HarmonyOS) and never include prompts, chats, keys, or files. More in Troubleshooting & FAQ . 
+Privacy and risks 
+AI outputs and tool calls can make mistakes or be misled by untrusted pages or files, and commands or phone control affect real data and accounts. Keep default safeguards on sensitive devices ( phone-control guide ), check previews before sharing, and back up important files. Provided "as is" under LICENSE sections 15–17. 
+Community and contributing 
+External pull requests are currently closed; bug reports and suggestions are welcome in Issues ( CONTRIBUTING.en.md ). Plugin authors can start with the plugin guides and SDK . Please report security issues privately via SECURITY.en.md . 
+
+Forum: forum.chimneys.ai · QQ Group: 1132118290 ( join ) · WeChat Group: scan below (refreshed weekly) 
+Companion project: DSH-TUI ( GitHub ) — terminal UI for DeepSeek Harness by the same author. 
+
+License and credits 
+Code: Core is licensed under AGPL-3.0 ; sdk/ and examples/ are MIT . Third-party notices live in THIRD_PARTY_NOTICES.md . 
+Brand and assets: The DSH Go name, logo, and mascots (Deepy and Whale girl) are not covered by AGPL-3.0; please use your own name and assets when shipping modified builds ( ASSETS.md ). 
+Derivatives: Forking to learn or self-host is welcome. Before publishing a derivative product, please message ccch1mneyyy via Issues or the community and link back to this repo. 
+Credits: DeepSeek Harness , DSH-TUI , and ds-harness-remote . 
+DSH Go is an unofficial community client and is not affiliated with or endorsed by DeepSeek.

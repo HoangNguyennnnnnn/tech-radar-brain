@@ -26,7 +26,7 @@ updated: '2026-12-09'
 - Suno triển khai nhãn đánh dấu các bài hát AI có sự tham gia của con người (qua nhiều prompt) và nhãn riêng cho bài hát hoàn toàn do AI tạo ra.
 - Trình tạo nhạc Suno bổ sung tính năng "Linear Notes" hỗ trợ chia sẻ thông tin sáng tác cho các nhãn đĩa và nền tảng.
 - Đại học RMIT phát hành phông chữ "Sans AI" mã hóa văn bản thành ký tự vô nghĩa đối với trình cào dữ liệu AI nhưng con người vẫn đọc bình thường.
-- Sans AI đi kèm tiện ích mở rộng Chrome và công cụ chuyển đổi [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] chạy trực tiếp trên thiết bị cá nhân.
+- Sans AI đi kèm [[Radar — Công cụ lập trình, Tiện ích & Tin tức công nghệ đa dạng|tiện ích]] mở rộng Chrome và công cụ chuyển đổi [[Radar — Dịch Thuật Tự Động, OCR & Xử Lý Tài Liệu Bằng AI|PDF]] chạy trực tiếp trên thiết bị cá nhân.
 
 ## Chi tiết
 

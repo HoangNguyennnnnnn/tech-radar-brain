@@ -10,7 +10,7 @@ aliases:
 - oh-my-claudecode
 - Codex
 - DeepSeek Harness
-source_count: 55
+source_count: 67
 status: draft
 tags:
 - type/radar
@@ -18,25 +18,36 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-11-24'
+updated: '2026-12-26'
 ---
 
 # Hệ sinh thái AI Agent & Công cụ hỗ trợ
 
-> 📄 Thông tin · 55 nguồn · 🗓 🔄 Cập nhật 2026-10-28
+> 📄 Thông tin · 67 nguồn · 🗓 🔄 Cập nhật 2026-12-26
 
 ## Điểm chính
 
-- Sự bùng nổ của các nền tảng "Agent-first" (hệ điều hành cho tác nhân AI) như OpenBot, PilotDeck, và Ghostex.
-- Xu hướng chuẩn hóa kỹ năng cho AI thông qua "Agent Skills" ([[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent|SKILL.md]]) giúp các agent có thể chia sẻ và tái sử dụng quy trình làm việc.
-- Các công cụ quản lý tập trung ([[Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent|HarnessRouter]], [[Radar — Hạ tầng & Gateway cho LLM|SMG]], Otari) cho phép điều phối nhiều loại agent và mô hình qua một API duy nhất.
-- Chú trọng vào tính bền vững (persistence) và khả năng làm việc nhóm giữa các agent (multi-agent collaboration).
+- Nhiều công cụ mới hỗ trợ quản lý và phát triển [[AI Agent]]: Agent HUD (giám sát phiên làm việc), OpenFactory (quản lý kỹ năng), CompanyOS (hệ điều hành cho công ty AI-native).
+- Các framework kiểm thử và thiết kế tích hợp AI: e2e (kiểm thử tự động), Onlook (thiết kế giao diện bằng code), Open UI (thư viện tương tác UI).
+- Xu hướng "Skill-based workflow": Các phương pháp như ARIS cho phép tích hợp kỹ năng nghiên cứu vào các CLI như Claude Code.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ (chi tiết)|Hệ sinh thái AI Agent & Công cụ hỗ trợ — chi tiết]]
 
-## Nguồn (55)
+## Nguồn (67)
+- [[2026-12-26_radar_AgentlyLabsOpenFactory|AgentlyLabs/OpenFactory]] · [link](https://github.com/AgentlyLabs/OpenFactory) · 📅 2026-12-24T15:28:49Z
+- [[2026-12-26_radar_wanshuiyinAuto-claude-code-res|wanshuiyin/Auto-claude-code-research-in-sleep]] · [link](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)
+- [[2026-12-26_radar_kortix-aiCompanyOS|kortix-ai/CompanyOS]] · [link](https://github.com/kortix-ai/CompanyOS)
+- [[2026-12-26_radar_jazzenchenagent-hud-open|jazzenchen/agent-hud-open]] · [link](https://github.com/jazzenchen/agent-hud-open)
+- [[2026-12-25_radar_adaptyteampaywall-expert|adaptyteam/paywall-expert]] · [link](https://github.com/adaptyteam/paywall-expert) · 📅 2026-12-24T01:17:11Z
+- [[2026-12-26_radar_ConnorAILaurentPawMuse|ConnorAILaurent/PawMuse]] · [link](https://github.com/ConnorAILaurent/PawMuse) · 📅 2026-12-22T08:07:57Z
+- [[2026-12-25_radar_21aropen-ui|21ar/open-ui]] · [link](https://github.com/21ar/open-ui) · 📅 2026-12-21T06:15:06Z
+- [[2026-12-25_radar_aimrdydotta-experiments|aimrdy/dotta-experiments]] · [link](https://github.com/aimrdy/dotta-experiments) · 📅 2026-12-24T06:10:45Z
+- [[2026-12-25_radar_Abomination81magic-scraper|Abomination81/magic-scraper]] · [link](https://github.com/Abomination81/magic-scraper) · 📅 2026-12-24T22:23:31Z
+- [[2026-12-26_radar_mizunoreisukeAI-Video-Workflow|mizunoreisuke/AI-Video-Workflow]] · [link](https://github.com/mizunoreisuke/AI-Video-Workflow) · 📅 2026-12-24T00:06:28Z
+- [[2026-12-26_radar_onlook-devonlook|onlook-dev/onlook]] · [link](https://github.com/onlook-dev/onlook)
+- [[2026-12-26_radar_e2e-ince2e|e2e-inc/e2e]] · [link](https://github.com/e2e-inc/e2e)
 - [[2026-10-28_radar_nicobailonpi-subagents|nicobailon/pi-subagents]] · [link](https://github.com/nicobailon/pi-subagents)
 - [[2026-10-28_radar_microsoftskill-recorder|microsoft/skill-recorder]] · [link](https://github.com/microsoft/skill-recorder)
 - [[2026-10-28_radar_HarnessRouterharnessrouter|HarnessRouter/harnessrouter]] · [link](https://github.com/HarnessRouter/harnessrouter)
@@ -94,8 +105,6 @@ updated: '2026-11-24'
 - [[2026-07-28_radar_jgravellejcodemunch-mcp|jgravelle/jcodemunch-mcp]] · [link](https://github.com/jgravelle/jcodemunch-mcp)
 
 ## Liên quan
+- [[Radar — Môi trường đa Agent và Đồng nghiệp AI trên Desktop]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ điều phối]]
-- [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]]
-- [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]]
-- [[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]]
-- [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]]
+- [[Radar — Hệ sinh thái và công cụ hỗ trợ AI Coding Agent]]

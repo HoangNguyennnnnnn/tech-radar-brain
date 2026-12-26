@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Meta
 - Muse Network
 - Agent-to-Agent
 - WhatsApp
 - Instagram
-updated: '2026-12-23'
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-23'
 ---
 
 # Meta phát triển tính năng Muse Network kết nối các đại lý AI cá nhân
@@ -25,7 +25,7 @@ source_count: 2
 - Meta ra mắt Muse Network cho phép các đại lý AI cá nhân (Muse) tự tương tác và phối hợp công việc với nhau.
 - Hỗ trợ lên lịch họp, so sánh lịch rảnh, nhắc nhở công việc giữa bạn bè, gia đình và đồng nghiệp.
 - Giới hạn kết nối ban đầu cho bạn bè trên Facebook hoặc người theo dõi lẫn nhau trên Instagram.
-- Các đại lý giao tiếp qua kênh mã hóa, hiển thị hội thoại theo thời gian thực và đòi hỏi xác nhận trước khi chia sẻ dữ liệu riêng tư.
+- Các đại lý giao tiếp qua kênh mã hóa, hiển thị hội thoại theo thời gian thực và đòi hỏi xác nhận trước khi chia sẻ dữ liệu [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|riêng tư]].
 
 ## Chi tiết
 

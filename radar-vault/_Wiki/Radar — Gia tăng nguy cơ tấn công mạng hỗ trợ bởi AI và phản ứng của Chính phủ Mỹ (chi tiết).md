@@ -23,7 +23,7 @@ Dưới đây là bản note tổng hợp tin công nghệ đã được cập n
     *   Sự xuất hiện của các mô hình nguồn mở chi phí thấp nhưng hiệu năng cao (như DeepSeek) càng làm giảm rào cản kỹ thuật của các cuộc tấn công mạng cấp quốc gia.
     *   Số lượng lỗ hổng phần mềm chưa công bố được ghi nhận đã tăng gấp 3 lần trong quý 3/2026.
     *   Mô hình GPT-6.3 Astra của OpenAI được xác nhận đã đạt tới ngưỡng khả năng an ninh mạng nguy hiểm khi tỏ ra vượt trội trong việc tự động khai thác lỗ hổng.
-    *   Thống kê từ SOCRadar cho thấy sự bùng nổ của các AI Agent tự động thăm dò và khai thác lỗ hổng đã châm ngòi cho đợt [[Radar — Khủng hoảng An ninh mạng- Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng|khủng hoảng an ninh mạng]] toàn cầu: Đơn vị phát hiện các agent AI dùng khung mã nguồn mở ARTEX đã xâm nhập vào 51 tổ chức chính phủ Mỹ và 3 nhà cung cấp quốc phòng thông qua lỗ hổng Windows NemesIIS. Hiện có hơn 23.000 máy chủ chạy các công cụ dạng ARTEX xuất hiện tại 103 quốc gia.
+    *   Thống kê từ SOCRadar cho thấy sự bùng nổ của các AI Agent tự động thăm dò và khai thác [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point|lỗ hổng]] đã châm ngòi cho đợt [[Radar — Khủng hoảng An ninh mạng- Ransomware, Backdoor tự hủy và Rò rỉ chuỗi cung ứng|khủng hoảng an ninh mạng]] toàn cầu: Đơn vị phát hiện các agent AI dùng khung mã nguồn mở ARTEX đã xâm nhập vào 51 tổ chức chính phủ Mỹ và 3 nhà cung cấp quốc phòng thông qua lỗ hổng Windows NemesIIS. Hiện có hơn 23.000 máy chủ chạy các công cụ dạng ARTEX xuất hiện tại 103 quốc gia.
 
 *   **Áp lực lên hệ thống bảo mật, nhà cung cấp và các chương trình Bug Bounty:**
     *   Nền tảng HackerOne ghi nhận kỷ lục 90.000 báo cáo hợp lệ trong năm qua.

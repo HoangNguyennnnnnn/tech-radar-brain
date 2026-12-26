@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-12
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-26'
 status: draft
 source_count: 2
 ---
@@ -21,3 +25,6 @@ Mô hình thế giới (World Models) đóng vai trò nền tảng trong việc 
 ## Nguồn (2)
 - [[2026-12-10_radar_Back_to_Structure_Refining_Obj|Back to Structure: Refining Object State Predictions in World Models with Latent Graph Representations]] · [link](https://arxiv.org/abs/2612.14321) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 - [[2026-12-10_radar_EgoExoWM_Agent-Environment_Fac|EgoExoWM: Agent-Environment Factorization for World Models]] · [link](https://arxiv.org/abs/2612.13857) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Robot, AI Thể hóa & Bộ nhớ Mô hình Thế giới]]

@@ -72,9 +72,9 @@ Insight: zram compresses memory contents in RAM instead of writing them to disk.
 RAM Optimization: zram, Swappiness, and Service Trimming (2026) 
 Once you pick a distro, the next step is squeezing every drop of performance out of your hardware. These three techniques work on any Linux distribution and make a measurable difference on old machines. 
 Also Read 
-How to Install Void Linux: The Complete Step-by-Step Guide (2026) 
-How to Check Disk Space via Command-Line in Linux 
-Ubuntu vs. Red Hat Linux: An in-depth comparison 
+12 Best Python IDEs for Linux 
+How to dual-boot Deepin Linux and Windows on your PC 
+Install and Setup ADB Tools on Linux (2026) 
 
 Setting Up zram 
 zram creates a compressed swap device in your RAM. Instead of writing memory contents to a slow hard drive, Linux compresses them and keeps them in memory. The trade-off is a small CPU cost for compression, but on any machine made in the last 15 years, that cost is negligible compared to the disk I/O savings. 
@@ -131,9 +131,9 @@ Worth Knowing: BunsenLabs Carbon dropped i386 support in its February 2026 relea
 Repurposing as a Home Server (2026) 
 Sometimes the best use for old hardware is not as a desktop at all. If the machine is too slow for daily desktop use but still functional, turning it into a home server gives it a second life with minimal resource demands. 
 Also Read 
-Let’s Go! – Installing the Go programming language on Debian 
-10 Best Linux Mini PCs for Every Budget and Use Case 
-How to Install Puppy Linux [Comprehensive Guide] 
+Getting Started with Linux: A Complete Beginner Guide 
+10 Tips on mastering Sublime Text Editor 
+20 Best Uses of Linux: From Supercomputers to Your Pocket 
 
 A file server running Ubuntu Server or Debian Minimal can serve your home network with less than 512MB of RAM. A Pi-hole DNS server needs even less. A media server running Jellyfin can stream to your other devices without breaking a sweat on modest hardware. The key insight is that server workloads are typically bursty: the machine sits idle most of the time and only works hard when someone requests something. 
 If you want to go this route, I recommend Ubuntu Server 26.04 LTS or Debian 12 Minimal. Both are lightweight, stable, and supported for years. For a breakdown of the best server distros for home use, check out John’s Top 5 Linux Server Distros guide . 

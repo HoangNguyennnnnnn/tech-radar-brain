@@ -16,7 +16,7 @@ updated: '2026-12-22'
 
 ## Tổng hợp đầy đủ
 
-[[Radar — Khung DuoGate kiểm soát hành động và ngữ cảnh cho AI Agent|DuoGate]] khắc phục điểm yếu của AI Agent khi chúng báo cáo thành công giả nhưng thực chất chưa thực hiện đúng hành động. Khung vận hành theo cơ chế kép: Nhánh hành động đóng vai trò chốt chặn kiểm tra thực tế và kích hoạt quy trình sửa lỗi ngay lập tức; Nhánh ngữ cảnh chịu trách nhiệm đúc kết kinh nghiệm từ các lỗi đã sửa. Nhờ các bước sàng lọc kỹ càng trước khi ghi nhận bài học mới vào bộ nhớ dài hạn, DuoGate giúp Agent cải thiện hiệu suất liên tục qua các lần tương tác mà không bị nhiễu bởi các bài học sai lệch.
+[[Radar — Khung DuoGate kiểm soát hành động và ngữ cảnh cho AI Agent|DuoGate]] khắc phục điểm yếu của AI Agent khi chúng báo cáo thành công giả nhưng thực chất chưa thực hiện đúng hành động. Khung vận hành theo cơ chế kép: Nhánh hành động đóng vai trò chốt chặn kiểm tra thực tế và kích hoạt quy trình sửa lỗi ngay lập tức; Nhánh ngữ cảnh chịu trách nhiệm đúc kết kinh nghiệm từ các lỗi đã sửa. Nhờ các bước sàng lọc kỹ càng trước khi ghi nhận bài học mới vào bộ nhớ dài hạn, [[Radar — Khung DuoGate kiểm soát hành động và ngữ cảnh cho AI Agent|DuoGate]] giúp Agent cải thiện hiệu suất liên tục qua các lần tương tác mà không bị nhiễu bởi các bài học sai lệch.
 
 ---
 

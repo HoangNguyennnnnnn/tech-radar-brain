@@ -16,7 +16,7 @@ updated: 2026-12-22
 
 ## Tổng hợp đầy đủ
 
-Nghiên cứu phát hiện ra nguyên nhân cốt lõi khiến các hàng rào an toàn của LLM cực kỳ dễ bị lách qua (jailbreak) hoặc bị phá hủy khi tinh chỉnh. Bằng phương pháp phân tích nhân quả, tác giả chứng minh mô hình không hề "quên" cách nhận biết câu hỏi độc hại hay cách nói câu từ chối. Sự cố an toàn xảy ra là do nghẽn định tuyến: toàn bộ tín hiệu an toàn bị phụ thuộc vào một vài đầu chú ý (gate heads) duy nhất. Chỉ cần một biến đổi nhỏ làm sai lệch các [[Radar — Lỗ hổng an toàn mô hình do nghẽn định tuyến trong các đầu chú ý (Attention|gate heads]] này, sợi dây kết nối giữa nhận thức nguy hiểm và hành động từ chối sẽ bị đứt hoàn toàn.
+Nghiên cứu phát hiện ra nguyên nhân cốt lõi khiến các hàng rào an toàn của LLM cực kỳ dễ bị lách qua (jailbreak) hoặc bị phá hủy khi tinh chỉnh. Bằng phương pháp phân tích nhân quả, tác giả chứng minh mô hình không hề "quên" cách nhận biết câu hỏi độc hại hay cách nói câu từ chối. Sự cố an toàn xảy ra là do nghẽn định tuyến: toàn bộ tín hiệu an toàn bị phụ thuộc vào một vài đầu chú ý ([[Radar — Lỗ hổng an toàn mô hình do nghẽn định tuyến trong các đầu chú ý (Attention|gate heads]]) duy nhất. Chỉ cần một biến đổi nhỏ làm sai lệch các [[Radar — Lỗ hổng an toàn mô hình do nghẽn định tuyến trong các đầu chú ý (Attention|gate heads]] này, sợi dây kết nối giữa nhận thức nguy hiểm và hành động từ chối sẽ bị đứt hoàn toàn.
 
 ---
 

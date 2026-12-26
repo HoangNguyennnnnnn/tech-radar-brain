@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Pirates of America (PoA)", "Adversarial Environment", "Agent Harness Benchmark", "Rule Extraction", "Imperfect Information"]
-updated: 2026-12-23
-status: draft
+aliases:
+- Pirates of America (PoA)
+- Adversarial Environment
+- Agent Harness Benchmark
+- Rule Extraction
+- Imperfect Information
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-23
 ---
 
 # Khung môi trường Pirates of America đánh giá AI Agent trong kịch bản đối kháng
@@ -16,7 +25,7 @@ source_count: 1
 - Pirates of America (PoA) là khung môi trường mã nguồn mở mô phỏng trận hải chiến đối kháng và thông tin không hoàn hảo để đánh giá AI Agent và bộ điều phối (harness).
 - Môi trường hỗ trợ 2 đội đối đầu cạnh tranh hoàn thành tác vụ trong cả kịch bản chơi đơn và đối kháng đa đại lý.
 - Tích hợp phương pháp trích xuất quy tắc (rule extraction) giúp rút ra các chiến lược có thể giải thích từ vết quyết định trong quá khứ để cải thiện hiệu năng các lượt chạy sau.
-- Kết quả thử nghiệm làm nổi bật các dạng lỗi hệ thống khi đánh giá LLM riêng biệt thay vì đánh giá kết hợp cùng bộ điều phối harness.
+- Kết quả thử nghiệm làm nổi bật các dạng lỗi hệ thống khi đánh giá LLM riêng biệt thay vì đánh giá kết hợp cùng bộ điều phối [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]].
 
 ## Chi tiết
 

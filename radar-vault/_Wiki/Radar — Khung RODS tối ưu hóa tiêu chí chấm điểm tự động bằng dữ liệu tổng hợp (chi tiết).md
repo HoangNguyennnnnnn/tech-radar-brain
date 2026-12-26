@@ -16,7 +16,7 @@ updated: 2026-12-22
 
 ## Tổng hợp đầy đủ
 
-[[Radar — Khung RODS tối ưu hóa tiêu chí chấm điểm tự động bằng dữ liệu tổng hợp|RODS]] (Rubric Optimization with Data Synthesis) là giải pháp nâng cao chất lượng tự chấm bài của LLM. Do việc thu thập bài làm có gán nhãn của học sinh tốn nhiều chi phí, RODS ứng dụng LLM để tự tạo các câu trả lời giả lập. Để giải quyết vấn đề nhãn tổng hợp bị nhiễu và lệch so với thực tế, RODS đưa vào mô-đun GAQC để lọc dữ liệu và áp dụng quy trình tối ưu lặp kết hợp giữa ít dữ liệu thật và dữ liệu mô phỏng đã qua kiểm duyệt. Kết quả thực nghiệm chứng minh tiêu chí chấm điểm sau khi tối ưu bằng RODS giúp LLM chấm bài chính xác và đáng tin cậy hơn.
+[[Radar — Khung RODS tối ưu hóa tiêu chí chấm điểm tự động bằng dữ liệu tổng hợp|RODS]] ([[Radar — Khung RODS tối ưu hóa tiêu chí chấm điểm tự động bằng dữ liệu tổng hợp|Rubric Optimization]] with Data Synthesis) là giải pháp nâng cao chất lượng tự chấm bài của LLM. Do việc thu thập bài làm có gán nhãn của học sinh tốn nhiều chi phí, RODS ứng dụng LLM để tự tạo các câu trả lời giả lập. Để giải quyết vấn đề nhãn tổng hợp bị nhiễu và lệch so với thực tế, RODS đưa vào mô-đun GAQC để lọc dữ liệu và áp dụng quy trình tối ưu lặp kết hợp giữa ít dữ liệu thật và dữ liệu mô phỏng đã qua kiểm duyệt. Kết quả thực nghiệm chứng minh tiêu chí chấm điểm sau khi tối ưu bằng RODS giúp LLM chấm bài chính xác và đáng tin cậy hơn.
 
 ---
 

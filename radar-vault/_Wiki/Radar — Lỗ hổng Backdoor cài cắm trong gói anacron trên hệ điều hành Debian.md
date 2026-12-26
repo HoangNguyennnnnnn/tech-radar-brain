@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["Debian", "Anacron", "Backdoor", "Security Audit", "SHA256 Payload"]
-updated: 2026-12-25
-status: draft
+aliases:
+- Debian
+- Anacron
+- Backdoor
+- Security Audit
+- SHA256 Payload
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: 2026-12-25
 ---
 
 # Lỗ hổng Backdoor cài cắm trong gói anacron trên hệ điều hành Debian
@@ -13,13 +22,13 @@ source_count: 1
 
 ## Vấn đề
 
-- Phát hiện lỗ hổng backdoor nghiêm trọng ẩn trong mã nguồn upstream của gói anacron trên Linux Debian (ảnh hưởng từ bản 2.3-46 đến 2.3-53) tồn tại từ tháng 12/2025. · 🗓 2026-12-25
+- Phát hiện lỗ hổng backdoor nghiêm trọng ẩn trong mã nguồn upstream của gói anacron trên [[Radar — Phát hành máy chủ đồ họa X.Org Server 26.1.0|Linux]] Debian (ảnh hưởng từ bản 2.3-46 đến 2.3-53) tồn tại từ tháng 12/2025. · 🗓 2026-12-25
 - Kẻ tấn công cố tình ngụy trang mã độc dưới dạng một tính năng sửa lỗi kiểm tra hash file, cho phép thực thi một đoạn payload 4KB tùy chỉnh với quyền quản trị cao nhất (root). · 🗓 2026-12-25
 
 ## Điểm chính
 
 - Đội ngũ kiểm toán an ninh của Google phát hiện mã độc chèn ngầm trong tệp `readtab.c` của hệ thống anacron thuộc Debian.
-- Đoạn mã độc được cài cắm thông qua một bản commit sửa lỗi công khai do chính thủ phạm báo cáo trước đó.
+- Đoạn [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]] được cài cắm thông qua một bản commit sửa lỗi công khai do chính thủ phạm báo cáo trước đó.
 - Khi được kích hoạt bằng mã SHA256 tương thích, hệ thống sẽ thực thi mã độc dưới quyền root mà không để lại cảnh báo.
 
 ## Chi tiết

@@ -1,10 +1,19 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["MTC 2.0", "Humanoid Data Collection", "VR Simulation", "Motion Capture", "Whole-Body Motion"]
-updated: 2026-12-21
-status: draft
+aliases:
+- MTC 2.0
+- Humanoid Data Collection
+- VR Simulation
+- Motion Capture
+- Whole-Body Motion
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: 2026-12-21
 ---
 
 # Hệ thống thu thập dữ liệu thao tác toàn thân MTC 2.0
@@ -15,7 +24,7 @@ source_count: 1
 
 - MTC 2.0 là hệ thống thu thập dữ liệu dựa trên thực tế ảo (VR) dành cho robot dạng người (humanoid) thao tác trong môi trường bừa bộn.
 - Kết hợp chụp chuyển động (mocap) toàn thân và khớp ngón tay người với không gian nhà cửa tái tạo 3D chuẩn xác.
-- Tự động thay đổi tỷ lệ không gian ảo theo tỷ lệ chiều cao người-robot để thu hẹp khoảng cách thể hình (embodiment gap).
+- Tự động thay đổi tỷ lệ không gian ảo theo tỷ lệ chiều cao người-robot để thu hẹp khoảng cách thể hình ([[Radar — Robot học và Điều khiển Embodiment|embodiment]] gap).
 - Cho phép render lại quan sát thị giác từ bất kỳ góc nhìn camera onboard nào của robot.
 
 ## Chi tiết

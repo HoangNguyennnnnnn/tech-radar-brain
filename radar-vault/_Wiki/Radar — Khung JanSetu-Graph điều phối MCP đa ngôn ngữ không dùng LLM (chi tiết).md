@@ -16,7 +16,7 @@ updated: 2026-12-22
 
 ## Tổng hợp đầy đủ
 
-[[Radar — Khung JanSetu-Graph điều phối MCP đa ngôn ngữ không dùng LLM|JanSetu-Graph]] là giải pháp kỹ thuật hạ tầng định tuyến công cụ MCP (Model Context Protocol) hiệu năng cao cho các ứng dụng pháp lý và y tế đa ngữ. Thay vì phụ thuộc vào các LLM tốn kém và chậm chạp để hiểu truy vấn và gọi API, JanSetu-Graph sử dụng đồ thị thuộc tính nhúng lập trình bằng Rust. Mô hình kết hợp tìm kiếm HNSW hai chiều và xác minh pháp lý ngược, giúp định tuyến chính xác câu hỏi của người dùng bằng 22 ngôn ngữ vào đúng công cụ chuyên môn mà không bị lỗi trôi biểu mẫu hay nhầm lẫn thứ tự hiệu lực của các văn bản luật.
+[[Radar — Khung JanSetu-Graph điều phối MCP đa ngôn ngữ không dùng LLM|JanSetu-Graph]] là giải pháp kỹ thuật hạ tầng định tuyến công cụ MCP (Model Context Protocol) hiệu năng cao cho các ứng dụng pháp lý và y tế đa ngữ. Thay vì phụ thuộc vào các LLM tốn kém và chậm chạp để hiểu truy vấn và gọi API, [[Radar — Khung JanSetu-Graph điều phối MCP đa ngôn ngữ không dùng LLM|JanSetu-Graph]] sử dụng đồ thị thuộc tính nhúng lập trình bằng Rust. Mô hình kết hợp tìm kiếm HNSW hai chiều và xác minh pháp lý ngược, giúp định tuyến chính xác câu hỏi của người dùng bằng 22 ngôn ngữ vào đúng công cụ chuyên môn mà không bị lỗi trôi biểu mẫu hay nhầm lẫn thứ tự hiệu lực của các văn bản luật.
 
 ---
 

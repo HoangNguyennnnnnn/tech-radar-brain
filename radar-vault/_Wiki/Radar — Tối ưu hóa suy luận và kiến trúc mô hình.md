@@ -11,7 +11,7 @@ aliases:
 - LLaVA-OneVision-2.5
 - PixRenderer
 - ZPressor++
-updated: '2026-12-25'
+updated: '2026-12-26'
 status: draft
 source_count: 5
 ---
@@ -40,6 +40,7 @@ source_count: 5
 - [[2026-12-25_radar_ZPressor_Adaptive_Bottleneck-A|ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS]] · [link](https://arxiv.org/abs/2612.38455) · 📅 2026-12-24T00:00:00.000Z
 
 ## Liên quan
+- [[Radar — Tối ưu hóa Hiệu năng và Tài nguyên AI]]
 - [[Radar — Thị giác Máy tính, Xử lý Video và Tái tạo Hình ảnh]]
 - [[Radar — Sinh video, chuyển động và nội dung 3D]]
 - [[Radar — Tối ưu hóa hiệu năng và Nén mô hình]]

@@ -31,7 +31,7 @@ updated: 2026-12-03
 - **omnigent-ai/[[Radar — Hệ điều hành và Môi trường quản lý AI Agent|omnigent]]**: Khung điều phối (meta-[[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]]) mã nguồn mở cho phép quản lý đồng thời Claude Code, Codex, Cursor, Pi. Hỗ trợ đồng bộ hóa phiên làm việc theo thời gian thực trên nhiều thiết bị (terminal, trình duyệt, điện thoại).
 - **holaboss-ai/holaOS**: Không gian làm việc [[AI Agent]] cục bộ (local-first), cho phép chạy song song Claude Code, Codex và holaOS trên cùng một tệp dữ liệu, bộ nhớ chia sẻ và hơn 100 công cụ tích hợp.
 - **stablyai/orca**: Môi trường phát triển agent (ADE) hỗ trợ chạy song song các agent trên các nhánh làm việc (worktree) Git cô lập để so sánh kết quả. Tích hợp terminal WebGL, chế độ thiết kế (Design Mode) để gửi trực tiếp HTML/CSS/ảnh chụp màn hình vào prompt của agent, và ứng dụng đồng hành trên di động.
-- **garrytan/gbrain**: Lớp xử lý tri thức do Garry Tan (CEO Y Combinator) phát triển cho các agent OpenClaw và Hermes của mình. Hệ thống tự động tổng hợp thông tin, duyệt đồ thị và phân tích khoảng trống dữ liệu từ các nguồn như cuộc họp, email, tweet, cuộc gọi; hỗ trợ phân quyền truy cập dữ liệu theo tài khoản người dùng trong doanh nghiệp.
+- **garrytan/gbrain**: Lớp xử lý tri thức do Garry Tan (CEO [[Radar — Hệ sinh thái Y Combinator và AI-native|Y Combinator]]) phát triển cho các agent OpenClaw và Hermes của mình. Hệ thống tự động tổng hợp thông tin, duyệt đồ thị và phân tích khoảng trống dữ liệu từ các nguồn như cuộc họp, email, tweet, cuộc gọi; hỗ trợ phân quyền truy cập dữ liệu theo tài khoản người dùng trong doanh nghiệp.
 
 ## Nguồn (15)
 - [[2026-08-29_radar_microsofthve-core|microsoft/hve-core]] · [link](https://github.com/microsoft/hve-core)

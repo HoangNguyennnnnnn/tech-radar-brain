@@ -25,12 +25,12 @@ updated: '2026-09-11'
 ## Điểm chính
 
 - `Orca` ra mắt môi trường phát triển tác nhân (ADE) hỗ trợ chạy song song nhiều coding agent (Codex, ClaudeCode, Pi) trên các git worktree độc lập.
-- Garry Tan (CEO của Y Combinator) giới thiệu `GBrain`, lớp xử lý tri thức và bộ nhớ dài hạn cho các tác nhân tự trị như OpenClaw và Hermes.
+- Garry Tan (CEO của [[Radar — Hệ sinh thái Y Combinator và AI-native|Y Combinator]]) giới thiệu `GBrain`, lớp xử lý tri thức và bộ nhớ dài hạn cho các tác nhân tự trị như OpenClaw và Hermes.
 - `Eigent` cung cấp ứng dụng desktop mã nguồn mở thay thế cho Claude Cowork, xây dựng trên nền tảng CAMEL-AI và tích hợp giao thức MCP.
 - `Corsair` đóng vai trò là lớp tích hợp hợp nhất (Integration Layer), giúp kiểm soát quyền hạn, thông tin đăng nhập và phê duyệt hành động của [[AI Agent]].
 - `Rivet Actors` giới thiệu mô hình tiến trình nhẹ, chạy lâu dài (long-running) với bộ nhớ trạng thái tự động lưu trữ dành riêng cho [[AI Agent]].
 - `InsForge` cung cấp nền tảng backend "tất cả trong một" (database, auth, storage, compute) được thiết kế riêng cho các tác nhân lập trình qua MCP hoặc CLI.
-- `Kun` là không gian làm việc [[AI Agent]] cục bộ (local-first) chia sẻ chung một runtime giữa giao diện [[Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)|đồ họa]] (GUI) và giao diện dòng lệnh (TUI).
+- `Kun` là không gian làm việc [[AI Agent]] cục bộ (local-first) chia sẻ chung một runtime giữa giao diện [[Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)|đồ họa]] ([[Radar — Công cụ và Framework phát triển AI|GUI]]) và giao diện dòng lệnh (TUI).
 
 ## Chi tiết
 

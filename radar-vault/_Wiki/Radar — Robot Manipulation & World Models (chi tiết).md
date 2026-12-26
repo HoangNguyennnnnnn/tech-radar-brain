@@ -1,14 +1,14 @@
 ---
 type: note
 tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-22
+updated: 2026-12-26
 status: draft
-source_count: 24
+source_count: 31
 ---
 
 # Robot Manipulation & World Models — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Robot Manipulation & World Models]] · 24 nguồn · 🗓 2026-12-22
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Robot Manipulation & World Models]] · 31 nguồn · 🗓 2026-12-26
 
 ## Tổng hợp đầy đủ
 
@@ -19,17 +19,31 @@ Dưới đây là bản tổng hợp tin công nghệ đã được tích hợp 
 *   **Khắc phục hạn chế của mô hình thế giới và VLA:**
     *   Các nghiên cứu tập trung vào việc giải quyết hạn chế của các mô hình thế giới hiện tại vốn thường chỉ dựa trên hình ảnh (appearance-centric).
     *   Các nghiên cứu tập trung vào việc khắc phục hạn chế của các mô hình VLA (Vision-Language-Action) truyền thống vốn thường thất bại ở các tác vụ đòi hỏi độ chính xác cao hoặc các tình huống chưa từng gặp.
+    *   Các mô hình như W-WAM đang dần thay thế VLA nhờ khả năng dự đoán tương lai tốt hơn trong quá trình huấn luyện.
+    *   Các nghiên cứu tập trung vào việc cải thiện khả năng tổng quát hóa và độ chính xác của robot trong môi trường thực tế.
+
 *   **Tối ưu hóa hình học và không gian 3D:**
     *   Các giải pháp mới như GoWAM, Gae-WAM và GAF-WAM đưa các ràng buộc hình học (geometric constraints) vào quá trình dự báo để robot hiểu rõ hơn về không gian 3D.
     *   Các mô hình như GC-WAM tập trung vào việc học hình học 3D thay vì chỉ dự đoán video RGB để cải thiện tính nhất quán.
+    *   SplatWorlds giải quyết vấn đề thiếu dữ liệu huấn luyện bằng cách tái cấu trúc môi trường 3D hiệu quả.
+
 *   **Phản hồi xúc giác và tương tác vật lý:**
     *   GrimoDex nổi bật trong việc xử lý các tác vụ thao tác khéo léo (nhiều ngón tay) bằng cách kết hợp phản hồi xúc giác và các kỹ năng có thể tái sử dụng.
     *   Giải pháp Tactile Flow Reversal Steering (TacFRS) bổ sung phản hồi xúc giác tần số cao để sửa lỗi hành động theo thời gian thực.
     *   Các công trình như Memento và ForceWorld nhấn mạnh tầm quan trọng của việc tách biệt đối tượng khỏi bối cảnh (moment) và tích hợp phản hồi lực để mô phỏng chính xác hơn các tương tác vật lý.
+
 *   **Lập kế hoạch và thích nghi:**
     *   Các phương pháp lập kế hoạch như PALM và SRS cho phép robot thích nghi tốt hơn với các tác vụ mới thông qua việc tối ưu hóa quỹ đạo hoặc tinh chỉnh chính sách (policy) trực tuyến.
+    *   STARS* và MiniSkydive nhấn mạnh vào khả năng tự cải tiến và phản hồi thời gian thực, cho phép robot xử lý các tác vụ phức tạp như tháo dỡ linh kiện hoặc điều khiển máy tính mà không cần mô phỏng tốn kém.
 
-## Nguồn (24)
+## Nguồn (31)
+- [[2026-12-26_radar_SplatWorlds_Scaling_Visual_Env|SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation]] · [link](https://arxiv.org/abs/2612.40948) · 📅 Fri, 25 Dec 2026 00:00:00 -0500
+- [[2026-12-26_radar_STARS_Staged_Agentic_Robotic_D|STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model]] · [link](https://arxiv.org/abs/2612.40330) · 📅 Fri, 25 Dec 2026 00:00:00 -0500
+- [[2026-12-23_radar_ChangeJEPA_Learning_and_Planni|ChangeJEPA: Learning and Planning in the Space of Changes]] · [link](https://arxiv.org/abs/2612.32781) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+- [[2026-12-23_radar_InfiniRUA_Asynchronous_Context|InfiniRUA: Asynchronous Context Compaction for Continuous Robot Use]] · [link](https://arxiv.org/abs/2612.32891) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+- [[2026-12-26_radar_WAM_Beats_VLA_on_Most_Tasks_in|WAM Beats VLA on Most Tasks in a Controlled Comparison]] · [link](https://arxiv.org/abs/2612.41454) · 📅 2026-12-25T00:00:00.000Z
+- [[2026-12-26_radar_Spatial_Coding_First_Exam_Eval|Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space]] · [link](https://arxiv.org/abs/2612.39846) · 📅 2026-12-25T00:00:00.000Z
+- [[2026-12-25_radar_MiniSkydive_Exploring_Open-Sou|MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction]] · [link](https://arxiv.org/abs/2612.35593) · 📅 2026-12-23T00:00:00.000Z
 - [[2026-12-22_radar_STAGE-WAM_Hierarchical_Generat|STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models]] · [link](https://arxiv.org/abs/2612.29539) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
 - [[2026-12-22_radar_KDDMKuramoto_Decision_Diffusio|KDDM:Kuramoto Decision Diffusion Models]] · [link](https://arxiv.org/abs/2612.29864) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
 - [[2026-12-22_radar_GeoFirst_Learning_World-Consis|GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation]] · [link](https://arxiv.org/abs/2612.29886) · 📅 Mon, 21 Dec 2026 00:00:00 -0500

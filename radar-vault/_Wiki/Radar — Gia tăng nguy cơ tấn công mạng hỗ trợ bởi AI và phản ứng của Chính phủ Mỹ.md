@@ -30,7 +30,7 @@ updated: '2026-12-25'
 - AI nâng năng lực của các hacker cá nhân lên ngang tầm các nhóm tấn công cấp quốc gia, khiến tần suất các vụ xâm nhập mạng tăng vọt. · 🗓 2026-12-12
 - Các hệ thống CNTT cũ kỹ của chính phủ Mỹ lộ nhiều lỗ hổng nghiêm trọng; thực tế đã xảy ra sự cố ngừng trệ hệ thống trợ cấp thất nghiệp tại 17 bang. · 🗓 2026-12-12
 - AI giúp kẻ tấn công tìm và khai thác lỗ hổng nhanh hơn tốc độ các nhà phát triển kịp vá hệ thống ("quy luật vật lý mới của an ninh mạng"). · 🗓 2026-12-21
-- Các chương trình Bug Bounty bị quá tải bởi hàng loạt báo cáo lỗ hổng do AI tạo ra, gây nên tình trạng "nợ phơi nhiễm" (exposure debt). · 🗓 2026-12-21
+- Các chương trình Bug Bounty bị quá tải bởi hàng loạt báo cáo [[Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point|lỗ hổng]] do AI tạo ra, gây nên tình trạng "nợ phơi nhiễm" (exposure debt). · 🗓 2026-12-21
 - Lỗ hổng rò rỉ dữ liệu [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|riêng tư]] trên các công cụ AI lớn (như lỗi lộ tiêu đề chat trên Google Gemini). · 🗓 2026-12-21
 
 ## Điểm chính

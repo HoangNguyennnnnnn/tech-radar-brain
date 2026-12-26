@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - GPT-6-Astra
 - Hy4.1 Flash
@@ -12,9 +6,15 @@ aliases:
 - Nemotron-Labs
 - MoE
 - Speculative Decoding
-updated: '2026-12-25'
-status: draft
 source_count: 9
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-25'
 ---
 
 # Mô hình ngôn ngữ và Đa phương thức (Multimodal Models)
@@ -23,7 +23,7 @@ source_count: 9
 
 ## Điểm chính
 
-- Các mô hình mới (Hy4.1 Flash, Agent-Venus, Nemotron-Labs Cascade-3) tập trung vào kiến trúc Mixture-of-Experts (MoE) để tối ưu hóa hiệu suất/chi phí.
+- Các mô hình mới (Hy4.1 Flash, [[Radar — Tác nhân AI (AI Agents) và Tự cải thiện đệ quy|Agent-Venus]], Nemotron-Labs [[Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt|Cascade]]-3) tập trung vào kiến trúc Mixture-of-Experts (MoE) để tối ưu hóa hiệu suất/chi phí.
 - Xu hướng phát hành trọng số (weights) mô hình cho phép triển khai cục bộ (local inference) thay vì phụ thuộc hoàn toàn vào API.
 - Cải thiện đáng kể về hiệu suất suy luận (inference) thông qua kỹ thuật speculative decoding và nén mô hình (ví dụ: Neutrino-2 nén 10.87x).
 - Ứng dụng AI trong nghiên cứu toán học và lập trình chip (chip layout) cho thấy khả năng vượt qua các công cụ thương mại truyền thống.

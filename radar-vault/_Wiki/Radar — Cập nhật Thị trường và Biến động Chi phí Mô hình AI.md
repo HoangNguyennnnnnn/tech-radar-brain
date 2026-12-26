@@ -10,7 +10,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-12-20'
+updated: '2026-12-26'
 ---
 
 # Cập nhật Thị trường và Biến động Chi phí Mô hình AI
@@ -37,6 +37,7 @@ updated: '2026-12-20'
 - [[2026-12-09_radar_The_Daily_Thursday_3_December_|The Daily · Thursday 3 December 2026 — Anthropic delays its next model’s pretraining for security and alignment work]] · [link](https://ai.info/daily/2026-12-03) · 📅 Thu, 03 Dec 2026 05:04:03 GMT
 
 ## Liên quan
+- [[Radar — Phát triển mô hình AI và Hiệu năng]]
 - [[Radar — Mô hình AI và Tối ưu hóa hiệu năng]]
 - [[Radar — Xu hướng Bùng nổ Lưu lượng Token và Sự Trỗi dậy của AI Agent]]
 - [[Radar — Cập nhật thị trường AI- Nous Research gọi vốn, Anthropic giảm giá tại Ấn Độ và t (chi tiết)]]

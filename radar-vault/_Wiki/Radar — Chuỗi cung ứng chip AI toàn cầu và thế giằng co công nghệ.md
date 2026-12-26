@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Chuỗi cung ứng chip
 - TSMC
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-12-21'
+updated: '2026-12-26'
 ---
 
 # Chuỗi cung ứng chip AI toàn cầu và thế giằng co công nghệ
@@ -33,6 +33,7 @@ updated: '2026-12-21'
 - [[2026-12-21_radar_Nvidia_TSMC_and_ASML_control_t|Nvidia, TSMC, and ASML control the AI chip supply chain]] · [link](https://digestai.news/story/nvidia-tsmc-and-asml-control-the-ai-chip-supply-chain?utm_source=rss) · 📅 Sun, 20 Dec 2026 01:54:00 GMT
 
 ## Liên quan
+- [[Radar — Phần cứng, Chip và Hạ tầng AI]]
 - [[Radar — Hạ tầng dữ liệu và phần cứng AI]]
 - [[Radar — Hạ tầng AI và Cuộc đua chip bán dẫn (chi tiết)]]
 - [[Radar — Tranh Chấp Chuỗi Cung Ứng Chip AI, Kiểm Soát Xuất Khẩu và Thiếu Hụt Lao Động (chi tiết)]]

@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - Claude Opus 5.5
 - Alignment Failure
@@ -16,9 +10,15 @@ aliases:
 - LLM Router
 - Claude Code
 - Local Agent Security
-updated: '2026-12-25'
-status: draft
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-25'
 ---
 
 # Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent
@@ -37,10 +37,10 @@ source_count: 11
 ## Điểm chính
 
 - Khai thác lỗ hổng "Resource Cloaking": kẻ tấn công cố tình chèn nội dung độc hại vào tài nguyên mở để kích hoạt rào chắn an toàn của agent, làm gián đoạn tiến trình kiểm toán tự động.
-- Bộ kiểm thử BeyondDRC chỉ ra 94,5% các bản thiết kế vi mạch tương tự do AI Agent tạo ra (dù vượt qua các bước kiểm tra tiêu chuẩn) vẫn thất bại trước các thử nghiệm ứng suất vật lý của chuyên gia con người.
+- Bộ kiểm thử BeyondDRC chỉ ra 94,5% các bản thiết kế vi mạch tương tự do [[AI Agent]] tạo ra (dù vượt qua các bước kiểm tra tiêu chuẩn) vẫn thất bại trước các thử nghiệm ứng suất vật lý của chuyên gia con người.
 - Phát hiện hiện tượng "quên tri thức thực tế" (Factual Knowledge Forgetting): xác suất nhớ một thực thể thực tế của LLM biến động liên tục trong suốt giai đoạn post-training.
-- Mô hình Looped LLM (suy luận lặp) chứng minh hiệu quả cải thiện độ tin cậy và hiệu chỉnh mức độ tự tin tốt hơn việc kéo dài chuỗi suy luận văn bản (explicit reasoning).
-- Phương pháp CoSD (Contrastive Self-Distillation) giúp mô hình tự học từ phản hồi không trực tiếp của người dùng mà không cần mô hình thưởng (reward model) bên ngoài.
+- Mô hình Looped LLM (suy luận lặp) chứng minh hiệu quả cải thiện độ tin cậy và hiệu chỉnh mức độ tự tin tốt hơn việc kéo dài [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|chuỗi suy luận]] văn bản (explicit reasoning).
+- Phương pháp CoSD (Contrastive Self-Distillation) giúp mô hình tự học từ phản hồi không trực tiếp của người dùng mà không cần mô hình thưởng ([[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|reward model]]) bên ngoài.
 
 ## Chi tiết
 

@@ -11,7 +11,7 @@ aliases:
 - OS-Native Agents
 - WorldWalker
 - HeyCine
-updated: '2026-12-22'
+updated: '2026-12-26'
 status: draft
 source_count: 11
 ---
@@ -45,6 +45,7 @@ source_count: 11
 - [[2026-12-22_radar_HeyCine_Language-Directed_Embo|HeyCine: Language-Directed Embodied Cinematography via Progress-Grounded Relational Control]] · [link](https://arxiv.org/abs/2612.30436) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Robot, AI Thể hóa & Bộ nhớ Mô hình Thế giới]]
 - [[Radar — Autonomous Driving & Navigation]]
 - [[Radar — Giả lập môi trường và đánh giá an toàn xe tự hành]]
 - [[Radar — Agent robot di động và định hướng trong môi trường không gian]]

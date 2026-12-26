@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Rust
 - Metal
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-25'
+updated: '2026-12-26'
 ---
 
 # Dự án phần mềm và phần cứng mã nguồn mở
@@ -46,6 +46,7 @@ updated: '2026-12-25'
 - [[2026-12-25_radar_madriztraMadify|madriztra/Madify]] · [link](https://github.com/madriztra/Madify) · 📅 2026-12-21T11:48:14Z
 
 ## Liên quan
+- [[Radar — Công cụ và Tiện ích phần mềm (Open Source)]]
 - [[Radar — Nền tảng Hệ thống, Tiện ích Lập trình và Tự tối ưu Năng lượng]]
 - [[Radar — Công cụ mã nguồn mở thay thế ứng dụng phổ biến]]
 - [[Radar — Dự án phần cứng và mạng kết nối mã nguồn mở (chi tiết)]]

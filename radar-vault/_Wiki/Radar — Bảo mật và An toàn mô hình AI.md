@@ -11,7 +11,7 @@ aliases:
 - SURE
 - TIVI
 - Silent Data Corruption
-updated: '2026-12-23'
+updated: '2026-12-26'
 status: draft
 source_count: 5
 ---
@@ -46,6 +46,7 @@ source_count: 5
 - [[2026-12-23_radar_Same_Answer_Different_Path_Tol|Same Answer, Different Path: Tolerance-Free, Single-Device Oracles for Silent Data Corruption on AI Accelerators]] · [link](https://arxiv.org/abs/2612.32694) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — An toàn và Bảo mật mô hình AI]]
 - [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent]]
 - [[Radar — An toàn, Bảo mật và Quản trị trong Ứng dụng Mô hình Ngôn ngữ]]
 - [[Radar — Kiểm chứng, Bảo mật và Quản trị AI]]

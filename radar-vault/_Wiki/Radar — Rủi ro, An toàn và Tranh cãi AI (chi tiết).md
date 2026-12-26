@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-22
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-12-26'
 status: draft
 source_count: 10
 ---
@@ -25,3 +29,6 @@ Các vấn đề an toàn đang trở nên đa dạng, từ kỹ thuật (lỗ h
 - [[2026-12-22_radar_OpenAI_Asked_Its_AI_Agents_to_|OpenAI Asked Its AI Agents to Optimize a Chip. They Wrote Poetry, Had a Daughter and Planned a Wedding.]] · [link](https://www.theneuron.ai/news/openai-eim1-ai-agents-wedding-daughter-model/) · 📅 2026-12-21T15:23:26.422Z
 - [[2026-12-22_radar_Expert_says_Altmans_30M_Napa_r|Expert says Altman's $30M Napa renovations may be AI doomsday prep]] · [link](https://digestai.news/story/expert-says-altman-s-30m-napa-renovations-may-be-ai-doomsday-prep?utm_source=rss) · 📅 Mon, 21 Dec 2026 13:41:00 GMT
 - [[2026-12-22_radar_Meta_allegedly_seeded_82_tebib|Meta allegedly seeded 82 tebibytes of pirated books via Anna’s Archive]] · [link](https://digestai.news/story/meta-allegedly-seeded-82-tebibytes-of-pirated-books-via-annas-archive?utm_source=rss) · 📅 Mon, 21 Dec 2026 12:57:20 GMT
+
+## Liên quan
+- [[Radar — Quản trị rủi ro và An toàn AI]]

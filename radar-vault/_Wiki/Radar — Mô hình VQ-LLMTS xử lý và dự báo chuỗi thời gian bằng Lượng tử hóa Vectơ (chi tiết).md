@@ -16,7 +16,7 @@ updated: 2026-12-22
 
 ## Tổng hợp đầy đủ
 
-[[Radar — Mô hình VQ-LLMTS xử lý và dự báo chuỗi thời gian bằng Lượng tử hóa Vectơ|VQ-LLMTS]] giải quyết bài toán kết hợp biểu diễn số liệu liên tục của chuỗi thời gian với không gian token rời rạc của mô hình ngôn ngữ. Bằng cách mã hóa biểu đồ thời gian thành các mã rời rạc (temporal codes) nhờ RVQ, VQ-LLMTS cho phép LLM vừa "đọc" được diễn biến biến động số liệu vừa hiểu được văn bản giải thích ngữ cảnh đi kèm. Thử nghiệm trên bộ tiêu chí M4 và dữ liệu hiểu tổng hợp xác nhận mô hình đạt kết quả vượt trội trong cả tác vụ dự báo con số tương lai lẫn giải thích xu hướng chuỗi thời gian.
+[[Radar — Mô hình VQ-LLMTS xử lý và dự báo chuỗi thời gian bằng Lượng tử hóa Vectơ|VQ-LLMTS]] giải quyết bài toán kết hợp biểu diễn số liệu liên tục của chuỗi thời gian với không gian token rời rạc của mô hình ngôn ngữ. Bằng cách mã hóa biểu đồ thời gian thành các mã rời rạc (temporal codes) nhờ [[Radar — Mô hình VQ-LLMTS xử lý và dự báo chuỗi thời gian bằng Lượng tử hóa Vectơ|RVQ]], VQ-LLMTS cho phép LLM vừa "đọc" được diễn biến biến động số liệu vừa hiểu được văn bản giải thích ngữ cảnh đi kèm. Thử nghiệm trên bộ tiêu chí M4 và dữ liệu hiểu tổng hợp xác nhận mô hình đạt kết quả vượt trội trong cả tác vụ dự báo con số tương lai lẫn giải thích xu hướng chuỗi thời gian.
 
 ---
 

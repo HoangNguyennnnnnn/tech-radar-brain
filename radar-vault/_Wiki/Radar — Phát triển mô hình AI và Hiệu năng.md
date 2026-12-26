@@ -15,27 +15,34 @@ aliases:
 - Claude Sonnet 5.6
 - Cost of Intelligence
 - Microsoft Copilot
-updated: '2026-12-25'
+- Muse Ember 1.1
+updated: '2026-12-26'
 status: draft
-source_count: 12
+source_count: 18
 ---
 
 # Phát triển mô hình AI và Hiệu năng
 
-> 📄 Thông tin · 12 nguồn · 🗓 🔄 Cập nhật 2026-12-25
+> 📄 Thông tin · 18 nguồn · 🗓 🔄 Cập nhật 2026-12-26
 
 ## Điểm chính
 
-- Anthropic chính thức ra mắt Claude Opus 5.6 và Claude Sonnet 5.6 với mức giá giữ nguyên nhưng chi phí tính trên hiệu năng trí tuệ giảm tới 10 lần.
-- Opus 5.6 vươn lên vị trí số 1 trên chỉ số Artificial Analysis Intelligence Index (đạt 65 điểm tuyệt đối).
-- Đột phá về năng lực giải quyết tác vụ thị giác: Opus 5.6 giải xong trò chơi xếp hình jigsaw bằng chuột/bàn phím trong 13–17 phút.
-- Microsoft cập nhật đưa hai mô hình mới này lên hệ sinh thái Copilot, Word, Excel và PowerPoint từ ngày 22/12.
+- Anthropic ra mắt Claude Opus 5.6 và Sonnet 5.6 với khả năng tương tác màn hình, nhận diện không gian và xử lý tài liệu hình ảnh.
+- Meta triển khai thu phí cho mô hình Muse Ember 1.1.
+- OpenAI hạn chế khả năng tạo nhạc MIDI/code trực tiếp trên ChatGPT, buộc người dùng sử dụng plugin Sound.
+- Google hợp tác với cộng đồng sáng tạo Nhật Bản để thử nghiệm các công cụ AI như Veo và Lyria.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Phát triển mô hình AI và Hiệu năng (chi tiết)|Phát triển mô hình AI và Hiệu năng — chi tiết]]
 
-## Nguồn (12)
+## Nguồn (18)
+- [[2026-12-26_radar_How_were_partnering_with_Japan|How we’re partnering with Japan’s creative community to build AI responsibly]] · [link](https://blog.google/company-news/inside-google/around-the-globe/google-asia/japan-creative-community-ai-responsible-2026/) · 📅 Wed, 23 Dec 2026 02:00:00 +0000
+- [[2026-12-26_radar_Anthropic_launches_Claude_Opus|Anthropic launches Claude Opus 5.6 and Claude Sonnet 5.6 on Amazon bedrock]] · [link](https://digestai.news/story/anthropic-releases-claude-opus-5-6-and-sonnet-5-6-at-unchanged-prices?utm_source=rss) · 📅 Mon, 21 Dec 2026 12:46:00 GMT
+- [[2026-12-26_radar_Anthropics_Claude_Opus_56_repo|Anthropic's Claude Opus 5.6 reportedly tops AI index at half the cost]] · [link](https://digestai.news/story/anthropic-releases-claude-opus-5-6-with-goal-based-prompting?utm_source=rss) · 📅 Fri, 25 Dec 2026 01:00:00 GMT
+- [[2026-12-26_radar_Simon_Willison_uses_Claude_Opu|Simon Willison uses Claude Opus 5.6 for Christmas animation]] · [link](https://digestai.news/story/simon-willison-uses-claude-opus-5-6-for-christmas-animation?utm_source=rss) · 📅 Fri, 25 Dec 2026 15:45:33 GMT
+- [[2026-12-25_radar_OpenAI_restricts_Codex_and_Cha|OpenAI restricts Codex and ChatGPT from composing original music via MIDI and code]] · [link](https://digestai.news/story/openai-restricts-codex-and-chatgpt-from-composing-original-music-via-m?utm_source=rss) · 📅 Thu, 24 Dec 2026 20:02:13 GMT
+- [[2026-12-26_radar_Meta_rolls_out_paid_Muse_Ember|Meta rolls out paid Muse Ember 1.1 model as analysts monitor AI revenue]] · [link](https://digestai.news/story/meta-rolls-out-paid-muse-ember-1-1-model-as-analysts-monitor-ai-revenu?utm_source=rss) · 📅 Thu, 24 Dec 2026 04:54:00 GMT
 - [[2026-12-25_radar_AINews_Claude_Opus_56_and_Sonn|[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy]] · [link](https://latent.space/p/ainews-claude-opus-sonnet-5-6/) · 📅 Tue, 22 Dec 2026 03:18:21 GMT
 - [[2026-12-25_radar_Claude_56_Sonnet_and_Opus_prov|Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you]] · [link](https://simonwillison.net/2026/Dec/21/claude-5-6/) · 📅 2026-12-21T23:47:39+00:00
 - [[2026-12-25_radar_The_Daily_Thursday_24_December|The Daily · Thursday 24 December 2026 — OpenAI requires safety cases for all research inference jobs]] · [link](https://ai.info/daily/2026-12-24) · 📅 Thu, 24 Dec 2026 00:31:25 GMT
@@ -50,4 +57,6 @@ source_count: 12
 - [[2026-12-22_radar_DeepSeek_takes_OpenRouters_top|DeepSeek takes OpenRouter’s top three weekly spots]] · [link](https://www.aiaffairs.com/technology/deepseek-openrouter-top-three-weekly-models/) · 📅 Mon, 21 Dec 2026 09:20:54 +0000
 
 ## Liên quan
-- [[Radar — Điểm tin tổng hợp The Daily về các mô hình và công cụ AI mới (chi tiết)]]
+- [[Radar — Cập nhật Thị trường và Biến động Chi phí Mô hình AI]]
+- [[Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude)]]
+- [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]

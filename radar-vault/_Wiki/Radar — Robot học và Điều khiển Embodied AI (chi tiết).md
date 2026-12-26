@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-25
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-26'
 status: draft
 source_count: 12
 ---
@@ -27,3 +31,6 @@ Lĩnh vực robot đang tiến tới việc sử dụng các mô hình thế gi�
 - [[2026-12-25_radar_From_Parts_to_Sim_Bottom-Up_Au|From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets]] · [link](https://arxiv.org/abs/2612.39800) · 📅 2026-12-25T00:00:00.000Z
 - [[2026-12-25_radar_HIVE_History-Initialized_Visuo|HIVE: History-Initialized Visuomotor Evolution with a Compact Visual Bottleneck for Robotic Manipulation]] · [link](https://arxiv.org/abs/2612.38369) · 📅 Thu, 24 Dec 2026 00:00:00 -0500
 - [[2026-12-25_radar_Terrain-Aware_Whole-Body_MPC_f|Terrain-Aware Whole-Body MPC for Agile Quadrupedal Locomotion]] · [link](https://arxiv.org/abs/2612.38079) · 📅 Thu, 24 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Robot, AI Thể hóa & Bộ nhớ Mô hình Thế giới]]

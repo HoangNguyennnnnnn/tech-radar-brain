@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - OpenCode
 - Electron
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-18'
+updated: '2026-12-26'
 ---
 
 # Tối ưu hóa kiến trúc ứng dụng OpenCode với ngôn ngữ Rust
@@ -37,5 +37,6 @@ updated: '2026-12-18'
 - [[2026-12-18_radar_Goodbye_Electron_Native_deskto|Goodbye Electron: Native desktop and web on Rune]] · [link](https://opencode.ai/changelog/v2.6.0) · 📅 Thu, 17 Dec 2026 15:01:06 +0000
 
 ## Liên quan
+- [[Radar — Công cụ và Tiện ích phần mềm (Open Source)]]
 - [[Radar — Trình thực thi AMDA chạy CUDA trên GPU AMD không cần ROCm]]
 - [[Radar — Trình thực thi AMDA chạy CUDA trên GPU AMD không cần ROCm (chi tiết)]]

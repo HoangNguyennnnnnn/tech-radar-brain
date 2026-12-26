@@ -23,7 +23,7 @@ updated: '2026-12-15'
 
 - Tập đoàn SK Hynix cân nhắc xây dựng nhà máy đóng gói và kiểm thử chip đầu tiên tại tỉnh Miyagi, Nhật Bản.
 - Dự án xuất phát từ nhu cầu chip AI ngày càng tăng trên toàn cầu.
-- SK Hynix đang phối hợp với chính phủ Nhật Bản và [[Radar — Phong trào Phổ cập và Thi đấu AI Toàn dân tại Hàn Quốc|Hàn Quốc]] để triển khai kế hoạch.
+- [[Radar — Phần cứng, Chip và Hạ tầng AI|SK Hynix]] đang phối hợp với chính phủ Nhật Bản và [[Radar — Phong trào Phổ cập và Thi đấu AI Toàn dân tại Hàn Quốc|Hàn Quốc]] để triển khai kế hoạch.
 
 ## Chi tiết
 

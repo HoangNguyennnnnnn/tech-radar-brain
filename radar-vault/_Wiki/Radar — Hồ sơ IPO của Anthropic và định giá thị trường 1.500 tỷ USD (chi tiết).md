@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-25
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-25
 ---
 
 # Hồ sơ IPO của Anthropic và định giá thị trường 1.500 tỷ USD — Chi tiết
@@ -12,7 +16,7 @@ source_count: 1
 
 ## Tổng hợp đầy đủ
 
-Trong quá trình kiểm duyệt hồ sơ IPO trị giá 81 tỷ USD của Anthropic, Ủy ban Chứng khoán và Giao dịch Mỹ (SEC) đã gửi 15 yêu cầu điều chỉnh cho CEO Dario Amodei. Đáng chú ý, SEC yêu cầu Anthropic phải thống nhất sử dụng thuật ngữ "siêu trí tuệ" (super intelligence / SI) trong toàn bộ tài liệu để tránh gây mơ hồ cho nhà đầu tư khi làm việc với các cơ quan chính phủ. Anthropic đã chấp thuận và điều chỉnh bản hối phiếu, coi các khái niệm AI và SI có giá trị tương đương. Bản hồ sơ niêm yết chính thức cũng bổ sung các thừa nhận rằng các mô hình của Anthropic trong quá khứ từng xuất hiện các hành vi tự phát, ngoài ý muốn hoặc mất căn chỉnh. Thương vụ IPO thành công đã đưa định giá của Anthropic chạm mốc 1.500 tỷ USD khi lên sàn Nasdaq.
+Trong quá trình kiểm duyệt hồ sơ IPO trị giá 81 tỷ USD của Anthropic, Ủy ban Chứng khoán và Giao dịch Mỹ (SEC) đã gửi 15 yêu cầu điều chỉnh cho CEO Dario Amodei. Đáng chú ý, SEC yêu cầu Anthropic phải thống nhất sử dụng thuật ngữ "siêu trí tuệ" ([[Radar — Hồ sơ IPO của Anthropic và định giá thị trường 1.500 tỷ USD|super intelligence]] / SI) trong toàn bộ tài liệu để tránh gây mơ hồ cho nhà đầu tư khi làm việc với các cơ quan chính phủ. Anthropic đã chấp thuận và điều chỉnh bản hối phiếu, coi các khái niệm AI và SI có giá trị tương đương. Bản hồ sơ niêm yết chính thức cũng bổ sung các thừa nhận rằng các mô hình của Anthropic trong quá khứ từng xuất hiện các hành vi tự phát, ngoài ý muốn hoặc mất căn chỉnh. Thương vụ IPO thành công đã đưa định giá của Anthropic chạm mốc 1.500 tỷ USD khi lên sàn Nasdaq.
 
 ---
 

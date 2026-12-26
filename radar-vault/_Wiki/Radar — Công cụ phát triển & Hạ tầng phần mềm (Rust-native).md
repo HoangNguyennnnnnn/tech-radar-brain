@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Rust
 - Web Compiler
@@ -7,12 +6,13 @@ aliases:
 - Kubernetes
 - Iroh
 source_count: 11
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-10-26'
 ---
 

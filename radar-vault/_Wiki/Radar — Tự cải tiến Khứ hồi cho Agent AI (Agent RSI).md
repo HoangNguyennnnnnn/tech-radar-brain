@@ -12,7 +12,7 @@ aliases:
 - AI-train-AI
 - Recursive Self-Improvement
 - Multi-objective Agent
-updated: '2026-12-25'
+updated: '2026-12-26'
 status: draft
 source_count: 3
 ---
@@ -38,6 +38,7 @@ source_count: 3
 - [[2026-12-18_radar_Evidence-Driven_Discovery_Loop|Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions]] · [link](https://arxiv.org/abs/2612.26017) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tác nhân AI và Tự cải tiến (Agentic Systems & RSI)]]
 - [[Radar — Tác nhân AI (AI Agents) và Tự cải thiện đệ quy]]
 - [[Radar — Tự cải thiện, sửa lỗi mã nguồn và học từ thất bại của Agent (chi tiết)]]
 - [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động]]

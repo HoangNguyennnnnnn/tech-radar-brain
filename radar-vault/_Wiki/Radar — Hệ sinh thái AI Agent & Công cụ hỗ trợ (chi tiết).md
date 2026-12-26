@@ -1,5 +1,5 @@
 ---
-source_count: 55
+source_count: 67
 status: draft
 tags:
 - type/radar
@@ -7,12 +7,12 @@ tags:
 - radar-kind/thông-tin
 - radar-detail
 type: note
-updated: 2026-10-28
+updated: 2026-12-26
 ---
 
 # Hệ sinh thái AI Agent & Công cụ hỗ trợ — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]] · 55 nguồn · 🗓 2026-10-28
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]] · 67 nguồn · 🗓 2026-12-26
 
 ## Tổng hợp đầy đủ
 
@@ -25,6 +25,8 @@ Các dự án trong danh sách này tập trung vào việc biến AI từ một
     *   *Itsaplan*, **[[Radar — Môi trường Workspace & CLI Đa tác vụ cho AI Agent|PilotDeck]]**, **Ghostex** và *OpenBot*: Cung cấp môi trường [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp|workspace]] native và quản lý dự án, nơi AI có quyền hạn, vai trò cụ thể trong nhóm làm việc; hỗ trợ ghi nhớ, quản lý tệp tin, thực thi lệnh Bash và đảm nhận các tác vụ dài hạn.
     *   **[[Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent|herdr]]**: Công cụ quản lý terminal chuyên biệt cho agent.
     *   **Cindy** và **LibreChat**: Các nền tảng cung cấp môi trường vận hành (Agent OS) cho phép AI tương tác sâu với hệ thống.
+    *   **Agent HUD**: Công cụ giám sát hàng chục phiên làm việc của agent cùng lúc.
+    *   **CompanyOS**: Dự án hướng tới xây dựng hệ điều hành hoàn chỉnh cho các doanh nghiệp vận hành bằng AI.
 
 *   **Điều phối, kết nối và hạ tầng cho Agent:**
     *   **[[Radar — Công cụ lập trình, Harness & Quản lý Token cho AI Coding Agent|Ruflo]]**, **[[Radar — Quản lý Kỹ năng (Skills) & Bộ nhớ (Context-Memory) cho AI Agent|AG Kit]]**, *HarnessRouter*, *[[Radar — Hạ tầng & Gateway cho LLM|SMG]]* (Shepherd Model Gateway) và *Otari*: Đóng vai trò là lớp hạ tầng và "hệ thần kinh" điều phối các [[Radar — Hệ đa agent — điều phối, quản trị, thông đồng và đánh giá|swarm]] (bầy) Agent làm việc song song, hỗ trợ kết nối nhiều mô hình và hạ tầng agent.
@@ -32,6 +34,8 @@ Các dự án trong danh sách này tập trung vào việc biến AI từ một
     *   **Claude Code**, **Cursor**, và **Codex**: Các agent và công cụ chuyên biệt được tích hợp sâu vào quy trình làm việc để thực hiện các tác vụ lập trình.
     *   **Phone Harness** và **ARTEMIS**: Giải pháp cho phép agent điều khiển thiết bị di động ngoại vi (Android/iOS) để thực hiện các tác vụ thực tế.
     *   **nao** và **Decepticon**: Các agent thực hiện tác vụ chuyên biệt như phân tích dữ liệu (nao) và hacking (Decepticon).
+    *   **Onlook**: Công cụ thiết kế giao diện trực quan bằng code.
+    *   **e2e**: Framework hỗ trợ tự động hóa việc kiểm thử bằng ngôn ngữ tự nhiên.
 
 *   **Tiêu chuẩn hóa, tối ưu hóa và quản trị:**
     *   **Tiêu chuẩn hóa kỹ năng (Agent Skills):** Các dự án như *Agent Skills* (agentskills.io) và *[[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent|Skill Recorder]]* của Microsoft đang tạo ra một ngôn ngữ chung để "dạy" AI các quy trình cụ thể, áp dụng trong nhiều lĩnh vực như thiết kế (Huashu Design, Hallmark), nghiên cứu mạng xã hội (ScrapeCreators) và tác vụ văn phòng (GenOffice).
@@ -41,8 +45,21 @@ Các dự án trong danh sách này tập trung vào việc biến AI từ một
 
 *   **Xu hướng triển khai:**
     *   **Tự lưu trữ (Self-hosted)**: Xu hướng chung nhằm đảm bảo quyền riêng tư dữ liệu và kiểm soát chi phí vận hành cho các hệ thống [[AI Agent]].
+    *   **Local-first & Code-first**: [[Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)|Xu hướng phát triển]] chủ đạo, ưu tiên khả năng vận hành cục bộ và tích hợp sâu vào mã nguồn.
 
-## Nguồn (55)
+## Nguồn (67)
+- [[2026-12-26_radar_AgentlyLabsOpenFactory|AgentlyLabs/OpenFactory]] · [link](https://github.com/AgentlyLabs/OpenFactory) · 📅 2026-12-24T15:28:49Z
+- [[2026-12-26_radar_wanshuiyinAuto-claude-code-res|wanshuiyin/Auto-claude-code-research-in-sleep]] · [link](https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep)
+- [[2026-12-26_radar_kortix-aiCompanyOS|kortix-ai/CompanyOS]] · [link](https://github.com/kortix-ai/CompanyOS)
+- [[2026-12-26_radar_jazzenchenagent-hud-open|jazzenchen/agent-hud-open]] · [link](https://github.com/jazzenchen/agent-hud-open)
+- [[2026-12-25_radar_adaptyteampaywall-expert|adaptyteam/paywall-expert]] · [link](https://github.com/adaptyteam/paywall-expert) · 📅 2026-12-24T01:17:11Z
+- [[2026-12-26_radar_ConnorAILaurentPawMuse|ConnorAILaurent/PawMuse]] · [link](https://github.com/ConnorAILaurent/PawMuse) · 📅 2026-12-22T08:07:57Z
+- [[2026-12-25_radar_21aropen-ui|21ar/open-ui]] · [link](https://github.com/21ar/open-ui) · 📅 2026-12-21T06:15:06Z
+- [[2026-12-25_radar_aimrdydotta-experiments|aimrdy/dotta-experiments]] · [link](https://github.com/aimrdy/dotta-experiments) · 📅 2026-12-24T06:10:45Z
+- [[2026-12-25_radar_Abomination81magic-scraper|Abomination81/magic-scraper]] · [link](https://github.com/Abomination81/magic-scraper) · 📅 2026-12-24T22:23:31Z
+- [[2026-12-26_radar_mizunoreisukeAI-Video-Workflow|mizunoreisuke/AI-Video-Workflow]] · [link](https://github.com/mizunoreisuke/AI-Video-Workflow) · 📅 2026-12-24T00:06:28Z
+- [[2026-12-26_radar_onlook-devonlook|onlook-dev/onlook]] · [link](https://github.com/onlook-dev/onlook)
+- [[2026-12-26_radar_e2e-ince2e|e2e-inc/e2e]] · [link](https://github.com/e2e-inc/e2e)
 - [[2026-10-28_radar_nicobailonpi-subagents|nicobailon/pi-subagents]] · [link](https://github.com/nicobailon/pi-subagents)
 - [[2026-10-28_radar_microsoftskill-recorder|microsoft/skill-recorder]] · [link](https://github.com/microsoft/skill-recorder)
 - [[2026-10-28_radar_HarnessRouterharnessrouter|HarnessRouter/harnessrouter]] · [link](https://github.com/HarnessRouter/harnessrouter)

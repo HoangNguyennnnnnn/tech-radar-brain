@@ -57,8 +57,12 @@ Like Loading...
 
 Recent Comments 
 
-| | Anonymous on Starting a new journal |
+| | Anonymous on AI and the Infinite Beach of… |
 |---|---|
+| | Anonymous on AI and the Infinite Beach of… |
+| | uiwork on AI and the Infinite Beach of… |
+| | The Monster on Frankenstein; or, What Not To… |
+| | Anonymous on Starting a new journal |
 | | Anonymous on A motivated explanation of the… |
 | | Bob on Starting a new journal |
 | | Minnesota Medical St… on AI and the Infinite Beach of… |
@@ -68,23 +72,19 @@ Recent Comments
 | | darkomulej on Frankenstein; or, What Not To… |
 | | Anonymous on AI and the Infinite Beach of… |
 | | Anonymous on AI and the Infinite Beach of… |
-| | Gwennael Moginot on A Severe Misalignment of AI in… |
-| | Tom Copeland on Frankenstein; or, What Not To… |
-| | Gwennael Moginot on A Severe Misalignment of AI in… |
-| | Anonymous on AI and the Infinite Beach of… |
-| | Anonymous on AI and the Infinite Beach of… | 
+| | Gwennael Moginot on A Severe Misalignment of AI in… | 
 
 Top Posts 
-AI and the Infinite Beach of Mathematics 
-Frankenstein; or, What Not To Do When Creating New Gods 
 Starting a new journal 
+AI and the Infinite Beach of Mathematics 
 A motivated explanation of the negative solution to the invariant subspace problem 
+Frankenstein; or, What Not To Do When Creating New Gods 
 A Severe Misalignment of AI in Mathematics 
-245A, Notes 5: Differentiation theorems 
 Career advice 
-What mathematicians should know about the Lean Theorem Prover: questions of reliability and AI 
-Books 
 Unforced Euler singularity, unforced Navier-Stokes singularity, and the Generalized Riemann Hypothesis 
+What mathematicians should know about the Lean Theorem Prover: questions of reliability and AI 
+G.R.H. Polymath 
+Books 
 
 Archives 
 December 2026 (10) 

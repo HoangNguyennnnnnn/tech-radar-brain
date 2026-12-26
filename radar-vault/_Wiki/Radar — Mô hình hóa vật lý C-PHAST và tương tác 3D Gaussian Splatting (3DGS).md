@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - C-PHAST
 - ARISE-GS
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-26'
 ---
 
 # Mô hình hóa vật lý C-PHAST và tương tác 3D Gaussian Splatting (3DGS)
@@ -34,3 +34,6 @@ updated: 2026-12-04
 ## Nguồn (2)
 - [[2026-12-04_radar_C-PHAST_Compositional_Port-Ham|C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer]] · [link](https://arxiv.org/abs/2612.03677) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_Articulating_Static_Splats_Ski|Articulating Static Splats: Skill-Evolving Agents for Parameterized 3DGS via Replay-based Policy Improvement]] · [link](https://arxiv.org/abs/2612.03233) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Robot Manipulation & World Models]]

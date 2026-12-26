@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
 aliases:
 - Anthropic
 - DeClaude
@@ -15,9 +9,15 @@ aliases:
 - '#DeClaude'
 - Recursive Self-Improvement
 - Open Science
-updated: '2026-12-25'
-status: draft
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+type: note
+updated: '2026-12-25'
 ---
 
 # Làn sóng phản đối chính sách hạn chế nghiên cứu AI của Anthropic
@@ -35,7 +35,7 @@ source_count: 11
 
 ## Điểm chính
 
-- Đồng sáng lập Anthropic Sam McCandlish tuyên bố sẽ chặn các nghiên cứu tiền huấn luyện LLM kể từ dòng mô hình Opus tiếp theo để ngăn ngừa nguy cơ "bùng nổ trí tuệ" mất kiểm soát.
+- Đồng sáng lập Anthropic [[Radar — Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic|Sam McCandlish]] tuyên bố sẽ chặn các nghiên cứu tiền huấn luyện LLM kể từ dòng mô hình Opus tiếp theo để ngăn ngừa nguy cơ "bùng nổ trí tuệ" mất kiểm soát.
 - Làn sóng giận dữ trên mạng xã hội gắn thẻ #DeClaude chỉ trích Anthropic vì áp đặt thế giới quan an toàn hẹp hòi, làm suy yếu sự phát triển của cộng đồng nguồn mở.
 - Mặc dù Anthropic đưa ra báo cáo về thử nghiệm tạm ngừng 14 ngày đối với Model 8 để đánh giá RSI, các nguồn tin từ Axios cho biết cam kết "dò nhịp" này về bản chất không làm chậm tiến trình R&D nội bộ.
 - Dữ liệu rò rỉ cho thấy Claude đã tự đảm nhận khoảng 50% khối lượng R&D nội bộ của Anthropic tính đến cuối tháng 11/2026.

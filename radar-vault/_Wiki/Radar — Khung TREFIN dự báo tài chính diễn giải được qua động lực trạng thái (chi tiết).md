@@ -16,7 +16,7 @@ updated: 2026-12-22
 
 ## Tổng hợp đầy đủ
 
-Dự báo tài chính đòi hỏi mô hình AI không chỉ chính xác mà phải giải thích được lý do đưa ra dự báo. [[Radar — Khung TREFIN dự báo tài chính diễn giải được qua động lực trạng thái|TREFIN]] giải quyết bài toán này bằng cách mô hình hóa thị trường thành các khái niệm tài sản và đồ thị quan hệ rủi ro có thể đo lường được. Thay vì là một "hộp đen", TREFIN minh bạch hóa cách các yếu tố thị trường tương tác và truyền tải rủi ro sang nhau. Các thử nghiệm trên dữ liệu bảng đa tài sản cho thấy TREFIN cung cấp dự báo biến động giá và rủi ro vượt trội so với các phương pháp truyền thống.
+Dự báo tài chính đòi hỏi mô hình AI không chỉ chính xác mà phải giải thích được lý do đưa ra dự báo. [[Radar — Khung TREFIN dự báo tài chính diễn giải được qua động lực trạng thái|TREFIN]] giải quyết bài toán này bằng cách mô hình hóa thị trường thành các khái niệm tài sản và đồ thị quan hệ rủi ro có thể đo lường được. Thay vì là một "hộp đen", [[Radar — Khung TREFIN dự báo tài chính diễn giải được qua động lực trạng thái|TREFIN]] minh bạch hóa cách các yếu tố thị trường tương tác và truyền tải rủi ro sang nhau. Các thử nghiệm trên dữ liệu bảng đa tài sản cho thấy TREFIN cung cấp dự báo biến động giá và rủi ro vượt trội so với các phương pháp truyền thống.
 
 ---
 

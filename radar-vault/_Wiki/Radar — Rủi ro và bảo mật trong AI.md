@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Intent-to-Transaction
 - Backdoor
@@ -10,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-19'
+updated: '2026-12-26'
 ---
 
 # Rủi ro và bảo mật trong AI
@@ -33,6 +33,7 @@ updated: '2026-12-19'
 - [[2026-12-19_radar_Provenance_Verification_for_Vi|Provenance Verification for Vision-Language Models Robust to Downstream Adaptation]] · [link](https://arxiv.org/abs/2612.28008) · 📅 Fri, 18 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — An toàn và Bảo mật mô hình AI]]
 - [[Radar — Backdoor, watermark và truy nguồn nội dung do AI tạo]]
 - [[Radar — Rủi ro an ninh và sự cố AI]]
 - [[Radar — Kiểm chứng, Bảo mật và Quản trị AI]]

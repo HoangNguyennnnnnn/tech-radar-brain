@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-23
-status: draft
 source_count: 2
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-23
 ---
 
 # Mistral ra mắt nhóm nghiên cứu Mistral Discovery cho khoa học mở — Chi tiết
@@ -12,7 +16,7 @@ source_count: 2
 
 ## Tổng hợp đầy đủ
 
-Mistral AI chính thức giới thiệu đội ngũ Mistral Discovery gồm 12 nhà khoa học và kỹ sư với sứ mệnh đẩy mạnh ứng dụng AI trong nghiên cứu khoa học cơ bản (vật lý, sinh học, máy tính). Khác với xu hướng đóng kín của các đối thủ Mỹ, Mistral khẳng định định hướng "chủ quyền khoa học" bằng việc mở hoàn toàn các công cụ, phương pháp và dữ liệu tư duy để cộng đồng toàn cầu có thể tái lập nghiên cứu.
+[[Radar — Mistral ra mắt AI Agent -Vibe- tối ưu cho mã nguồn quy mô lớn|Mistral AI]] chính thức giới thiệu đội ngũ [[Radar — Mistral ra mắt nhóm nghiên cứu Mistral Discovery cho khoa học mở|Mistral Discovery]] gồm 12 nhà khoa học và kỹ sư với sứ mệnh đẩy mạnh ứng dụng AI trong nghiên cứu khoa học cơ bản (vật lý, sinh học, máy tính). Khác với xu hướng đóng kín của các đối thủ Mỹ, Mistral khẳng định định hướng "chủ quyền khoa học" bằng việc mở hoàn toàn các công cụ, phương pháp và dữ liệu tư duy để cộng đồng toàn cầu có thể tái lập nghiên cứu.
 
 Ngay trong đợt ra mắt, nhóm đã phối hợp cùng viện École Polytechnique xuất bản hai bản thảo nghiên cứu ứng dụng mạng thần kinh nhân tạo để mô phỏng hệ thống lượng tử và tính toán phổ năng lượng của vật liệu từ tính. Mục tiêu dài hạn của Mistral Discovery là tối ưu hóa để các thuật toán lý giải khoa học phức tạp có thể chạy mượt mà ngay trên các thiết bị phần cứng thông thường của sinh viên và nhà nghiên cứu.
 

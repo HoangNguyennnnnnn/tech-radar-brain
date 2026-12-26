@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 3
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
+type: note
 updated: '2026-12-25'
-status: draft
-source_count: 3
 ---
 
 # Khả năng vượt trội và nguy cơ an ninh của mô hình GPT-6.3 Astra — Chi tiết
@@ -16,7 +16,7 @@ source_count: 3
 
 ## Tổng hợp đầy đủ
 
-OpenAI cập nhật mô hình GPT-6.3 Astra với những bước tiến lớn về cả năng lực tính toán lẫn khả năng xử lý đa phương thức. Trên bảng đo lường LabAtlas (môi trường mô phỏng 10 nền tảng robot và công cụ phòng thí nghiệm), GPT-6.3 Astra chạy qua Codex 0.177.1 đã hoàn thành 26/45 quy trình (đạt 57.8%), bỏ xa các đối thủ như Claude Opus 5.5 (15.6%) và Gemini 4 Neon (15.6%). Trong mảng tài chính, OpenAI tích hợp mô hình này vào ChatGPT for Financial Services, đạt 50.9% điểm số trên các bài test ngân hàng đầu tư, cao hơn mức 46.8% của Claude Fable 5.2 với chi phí thấp hơn 70%.
+OpenAI cập nhật mô hình GPT-6.3 Astra với những bước tiến lớn về cả năng lực tính toán lẫn khả năng xử lý đa phương thức. Trên bảng đo lường [[Radar — Khả năng vượt trội và nguy cơ an ninh của mô hình GPT-6.3 Astra|LabAtlas]] (môi trường mô phỏng 10 nền tảng robot và công cụ phòng thí nghiệm), GPT-6.3 Astra chạy qua Codex 0.177.1 đã hoàn thành 26/45 quy trình (đạt 57.8%), bỏ xa các đối thủ như Claude Opus 5.5 (15.6%) và Gemini 4 Neon (15.6%). Trong mảng tài chính, OpenAI tích hợp mô hình này vào ChatGPT for Financial Services, đạt 50.9% điểm số trên các bài test ngân hàng đầu tư, cao hơn mức 46.8% của Claude Fable 5.2 với chi phí thấp hơn 70%.
 
 Tuy nhiên, các tính năng nhận diện thị giác của GPT-6.3 Astra đang gây ra lo ngại lớn về an ninh và quyền riêng tư. Các video thử nghiệm cho thấy mô hình có thể lắp ghép lại các mảnh tài liệu bị xé vụn (bao gồm thẻ Thẻ sinh hoạt công cộng), đoán đúng mã PIN truy cập điện thoại trong vòng 10 lần thử với tỷ lệ 80%, và đọc khẩu hình chính xác 75% trong các video không có âm thanh. Mặc dù hệ thống an toàn nội bộ của OpenAI đã chặn một số yêu cầu đoán PIN trực tiếp, thử nghiệm gián tiếp qua màn hình máy tính vẫn vượt qua được rào cản này.
 

@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-23'
+updated: '2026-12-26'
 ---
 
 # Prompt injection và tấn công nhắm agent dùng tool
@@ -48,4 +48,5 @@ updated: '2026-12-23'
 - [[2026-11-24_radar_Correct_Precedents_Induce_Poli|Correct Precedents Induce Policy Violations in On-Device LLM Agents]] · [link](https://arxiv.org/abs/2611.27216) · 📅 Mon, 23 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Bảo mật và Kiểm soát AI Agent]]
 - [[Radar — Rủi ro lỗ hổng Prompt Injection vượt qua các cơ chế phục hồi hệ thống AI Agent]]

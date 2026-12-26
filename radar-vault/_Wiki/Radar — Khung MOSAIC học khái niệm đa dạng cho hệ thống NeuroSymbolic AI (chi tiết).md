@@ -16,7 +16,7 @@ updated: 2026-12-22
 
 ## Tổng hợp đầy đủ
 
-[[Radar — Khung MOSAIC học khái niệm đa dạng cho hệ thống NeuroSymbolic AI|NeuroSymbolic AI]] (kết hợp mạng nơ-ron và logic ký hiệu) rất mạnh về suy luận nhưng dễ bị "học vẹt/lối tắt" nếu một khái niệm logic có nhiều hình thái thể hiện ngoài đời thực (ví dụ: khái niệm "xe cộ" bao gồm cả xe đạp, ô tô, xe máy). MOSAIC đưa vào thuật toán phân tách các hình thái ẩn này. Không cần con người phải gán nhãn từng dạng biến thể, MOSAIC tự phát hiện ra các cách thể hiện khác nhau của cùng một khái niệm, giúp AI suy luận chính xác, đúng bản chất và không bị lừa bởi các lối tắt ngữ nghĩa trong các ứng dụng an toàn cao như xe tự lái.
+[[Radar — Khung MOSAIC học khái niệm đa dạng cho hệ thống NeuroSymbolic AI|NeuroSymbolic AI]] (kết hợp mạng nơ-ron và logic ký hiệu) rất mạnh về suy luận nhưng dễ bị "học vẹt/lối tắt" nếu một khái niệm logic có nhiều hình thái thể hiện ngoài đời thực (ví dụ: khái niệm "xe cộ" bao gồm cả xe đạp, ô tô, xe máy). [[Radar — Khung MOSAIC học khái niệm đa dạng cho hệ thống NeuroSymbolic AI|MOSAIC]] đưa vào thuật toán phân tách các hình thái ẩn này. Không cần con người phải gán nhãn từng dạng biến thể, MOSAIC tự phát hiện ra các cách thể hiện khác nhau của cùng một khái niệm, giúp AI suy luận chính xác, đúng bản chất và không bị lừa bởi các lối tắt ngữ nghĩa trong các ứng dụng an toàn cao như xe tự lái.
 
 ---
 

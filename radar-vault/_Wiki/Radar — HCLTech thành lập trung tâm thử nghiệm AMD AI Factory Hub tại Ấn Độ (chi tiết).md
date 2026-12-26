@@ -16,7 +16,7 @@ updated: 2026-12-23
 
 ## Tổng hợp đầy đủ
 
-Công ty dịch vụ công nghệ [[Radar — HCLTech thành lập trung tâm thử nghiệm AMD AI Factory Hub tại Ấn Độ|HCLTech]] hợp tác cùng AMD mở trung tâm AMD [[Radar — HCLTech thành lập trung tâm thử nghiệm AMD AI Factory Hub tại Ấn Độ|AI Factory]] Hub tại Chennai. Động thái này cụ thể hóa thỏa thuận đối tác chiến lược giữa hai bên ký kết từ giữa năm 2025. Trung tâm được trang bị đầy đủ các dòng phần cứng cao cấp của AMD bao gồm vi xử lý đồ họa Instinct, chip Ryzen AI, EPYC cùng nền tảng phần mềm ROCm.
+Công ty dịch vụ công nghệ [[Radar — HCLTech thành lập trung tâm thử nghiệm AMD AI Factory Hub tại Ấn Độ|HCLTech]] hợp tác cùng [[Radar — HCLTech thành lập trung tâm thử nghiệm AMD AI Factory Hub tại Ấn Độ|AMD]] mở trung tâm AMD [[Radar — HCLTech thành lập trung tâm thử nghiệm AMD AI Factory Hub tại Ấn Độ|AI Factory]] Hub tại Chennai. Động thái này cụ thể hóa thỏa thuận đối tác chiến lược giữa hai bên ký kết từ giữa năm 2025. Trung tâm được trang bị đầy đủ các dòng phần cứng cao cấp của AMD bao gồm vi xử lý đồ họa Instinct, chip Ryzen AI, EPYC cùng nền tảng phần mềm ROCm.
 
 Mục tiêu chính của trung tâm là cung cấp môi trường thử nghiệm thực tế cho các doanh nghiệp mua sắm công nghệ. Tại đây, khách hàng có thể chạy thử các tải công việc AI, kiểm tra các đại lý AI vận hành trực tiếp trên thiết bị AI PC cũng như đo lường hiệu năng để so sánh chi phí giữa việc đặt máy chủ tại chỗ, dùng đám mây hay chạy trên thiết bị đầu cuối.
 

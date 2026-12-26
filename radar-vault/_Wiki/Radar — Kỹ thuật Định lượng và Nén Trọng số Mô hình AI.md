@@ -12,7 +12,7 @@ aliases:
 - Multilinear Transformation Layers
 - Quantization
 - Weight Editing
-updated: '2026-12-21'
+updated: '2026-12-26'
 status: draft
 source_count: 5
 ---
@@ -41,6 +41,7 @@ source_count: 5
 - [[2026-12-19_radar_Depth-_and_Rank-Selective_Mult|Depth- and Rank-Selective Multilinear Transformation Layers for Compact CNNs]] · [link](https://arxiv.org/abs/2612.27737) · 📅 Fri, 18 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tối ưu hóa và Nén mô hình AI]]
 - [[Radar — Tối ưu hóa và Nén kiến trúc Mô hình Học sâu]]
 - [[Radar — Giảm ảo giác ở LLM lượng hóa bằng phương pháp QuantEL]]
 - [[Radar — Kỹ thuật Nén Mô hình và Tối ưu hóa Huấn luyện LLM]]

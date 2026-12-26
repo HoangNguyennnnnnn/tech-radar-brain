@@ -24,7 +24,7 @@ updated: '2026-12-15'
 
 - Qwen chính thức phát hành trọng số mô hình Qwen4-35B-A3B trên định dạng Hugging Face Transformers.
 - Mô hình tương thích hoàn toàn với các hạ tầng suy luận phổ biến như vLLM, SGLang và TokenSpeed.
-- Kiến trúc Qwen4 hướng tới tối ưu hóa suy luận hiệu quả, đặc biệt cho việc tự triển khai nội bộ (self-hosted).
+- Kiến trúc [[Radar — Mô hình AI và Tối ưu hóa hiệu năng|Qwen4]] hướng tới tối ưu hóa suy luận hiệu quả, đặc biệt cho việc tự triển khai nội bộ (self-hosted).
 - Dòng mô hình [[Radar — Mô hình AI và Tối ưu hóa hiệu năng|Qwen4]] bao gồm phiên bản cờ đầu [[Radar — Mô hình AI và Tối ưu hóa hiệu năng|Qwen4-Max]] chuyên xử lý các tác vụ agent dài hạn với chi phí tối ưu.
 
 ## Chi tiết

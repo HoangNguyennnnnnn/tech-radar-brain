@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Infinite Canvas
 - AI Video
 - Speech-to-Text
 - Local Inference
-updated: '2026-10-26'
-status: draft
 source_count: 11
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-26'
 ---
 
 # AI trong sáng tạo nội dung & Đa phương tiện

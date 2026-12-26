@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: '2026-12-18'
+updated: '2026-12-26'
 ---
 
 # Tự cải tiến Khứ hồi cho Agent AI (Agent RSI) — Chi tiết
@@ -29,4 +29,5 @@ Các nghiên cứu mới tập trung giải quyết bài toán Tự cải tiến
 - [[2026-12-18_radar_Evidence-Driven_Discovery_Loop|Evidence-Driven Discovery Loops for AI-Train-AI: From Trials to Better Decisions]] · [link](https://arxiv.org/abs/2612.26017) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tác nhân AI và Tự cải tiến (Agentic Systems & RSI)]]
 - [[Radar — Tự cải thiện, sửa lỗi mã nguồn và học từ thất bại của Agent]]

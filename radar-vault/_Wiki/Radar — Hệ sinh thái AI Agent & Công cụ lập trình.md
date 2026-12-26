@@ -28,7 +28,7 @@ updated: 2026-12-03
 ## Điểm chính
 
 - Sự bùng nổ của các nền tảng "Agent Engineering" ([[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|VoltAgent]], OpenRig, Zeron) giúp quản lý đa tác nhân (multi-agent) và điều phối công việc lập trình.
-- Các công cụ hỗ trợ trực quan hóa ([[Radar — Công cụ và Framework phát triển AI|GUI]]) cho AI Coding (Desktop CC GUI, [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới|Kaku]]) đang thay thế dần giao diện dòng lệnh thuần túy.
+- Các công cụ hỗ trợ trực quan hóa ([[Radar — Công cụ và Framework phát triển AI|GUI]]) cho AI Coding (Desktop CC [[Radar — Công cụ và Framework phát triển AI|GUI]], [[Radar — Công cụ Hỗ trợ Lập trình AI & Terminal Thế hệ mới|Kaku]]) đang thay thế dần giao diện dòng lệnh thuần túy.
 - Xu hướng "Local-first" (AgenticSeek, Starnet) cho phép chạy tác nhân AI cục bộ, đảm bảo quyền riêng tư và không phụ thuộc vào phí API đám mây.
 - Các thư viện kỹ năng ([[Radar — Khung phát triển & Kỹ năng cho AI Agent|Claude Skills]]) mở rộng khả năng thực thi của AI trong các tác vụ chuyên biệt từ C-level đến DevOps.
 - Sự phát triển mạnh mẽ của các nền tảng và công cụ [[AI Agent]], tập trung vào khả năng tự động hóa và tương tác đa nhiệm.

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - TeleMatte
 - PanoViT
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-19'
+updated: '2026-12-26'
 ---
 
 # Computer Vision & Data Processing
@@ -46,4 +46,5 @@ updated: '2026-12-19'
 - [[2026-12-19_radar_What_Makes_a_Watermark_Survive|What Makes a Watermark Survive? Understanding Robust Image Watermarking through Representation Margins]] · [link](https://arxiv.org/abs/2612.27927) · 📅 Fri, 18 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình Đa phương thức (MLLM) & Đọc hiểu Hình ảnh Chuyên sâu]]
 - [[Radar — Đánh giá quyết định đa phương thức và phân tích kỹ năng đa góc nhìn]]

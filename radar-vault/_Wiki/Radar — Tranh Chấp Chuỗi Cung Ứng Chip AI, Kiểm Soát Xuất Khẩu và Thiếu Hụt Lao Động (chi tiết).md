@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-updated: '2026-12-23'
+updated: '2026-12-26'
 ---
 
 # Tranh Chấp Chuỗi Cung Ứng Chip AI, Kiểm Soát Xuất Khẩu và Thiếu Hụt Lao Động — Chi tiết
@@ -45,5 +45,6 @@ Mảng hạ tầng phần cứng AI đang trở thành tâm điểm của các c
 - [[2026-12-09_radar_Nvidia_suppliers_say_US_manufa|Nvidia suppliers say US manufacturing needs skilled workers]] · [link](https://digestai.news/story/nvidia-suppliers-say-us-manufacturing-needs-skilled-workers?utm_source=rss) · 📅 Mon, 07 Dec 2026 23:05:46 GMT
 
 ## Liên quan
+- [[Radar — Phần cứng, Chip và Hạ tầng AI]]
 - [[Radar — Siết chặt xuất khẩu chip AI sang Trung Quốc]]
 - [[Radar — Chuỗi cung ứng chip AI toàn cầu và thế giằng co công nghệ]]

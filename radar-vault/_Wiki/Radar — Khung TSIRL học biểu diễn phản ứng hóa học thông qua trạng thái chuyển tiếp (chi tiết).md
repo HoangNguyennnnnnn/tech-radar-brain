@@ -16,7 +16,7 @@ updated: 2026-12-22
 
 ## Tổng hợp đầy đủ
 
-Trong hóa học tính toán, hầu hết các mô hình AI chỉ học từ cấu trúc đầu (chất tham gia) và kết quả (sản phẩm), bỏ qua giai đoạn biến đổi ở giữa (trạng thái chuyển tiếp - TS). Khung nghiên cứu [[Radar — Khung TSIRL học biểu diễn phản ứng hóa học thông qua trạng thái chuyển tiếp|TSIRL]] chứng minh rằng việc bổ sung tri thức về trạng thái chuyển tiếp giúp AI hiểu sâu hơn bản chất phản ứng. Ngay cả khi triển khai thực tế người dùng không cung cấp cấu trúc TS, việc sử dụng bộ mã hóa đã qua huấn luyện TSIRL vẫn giúp mô hình dự báo chính xác hơn nhiều các chỉ số hóa học quan trọng như rào cản năng lượng phản ứng.
+Trong hóa học tính toán, hầu hết các mô hình AI chỉ học từ cấu trúc đầu (chất tham gia) và kết quả (sản phẩm), bỏ qua giai đoạn biến đổi ở giữa (trạng thái chuyển tiếp - TS). Khung nghiên cứu [[Radar — Khung TSIRL học biểu diễn phản ứng hóa học thông qua trạng thái chuyển tiếp|TSIRL]] chứng minh rằng việc bổ sung tri thức về trạng thái chuyển tiếp giúp AI hiểu sâu hơn bản chất phản ứng. Ngay cả khi triển khai thực tế người dùng không cung cấp cấu trúc TS, việc sử dụng bộ mã hóa đã qua huấn luyện [[Radar — Khung TSIRL học biểu diễn phản ứng hóa học thông qua trạng thái chuyển tiếp|TSIRL]] vẫn giúp mô hình dự báo chính xác hơn nhiều các chỉ số hóa học quan trọng như rào cản năng lượng phản ứng.
 
 ---
 

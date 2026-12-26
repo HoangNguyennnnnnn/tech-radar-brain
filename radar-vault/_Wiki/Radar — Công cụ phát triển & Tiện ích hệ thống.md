@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Rust
 - Caddy
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-15'
+updated: '2026-12-26'
 ---
 
 # Công cụ phát triển & Tiện ích hệ thống
@@ -63,6 +63,7 @@ updated: '2026-10-15'
 - [[2026-10-02_radar_iced-rsiced|iced-rs/iced]] · [link](https://github.com/iced-rs/iced)
 
 ## Liên quan
+- [[Radar — Công cụ và Tiện ích phần mềm (Open Source)]]
 - [[Radar — Công cụ Phát triển & Nền tảng Hệ thống]]
 - [[Radar — Công cụ Phát triển Phần mềm, Lưu trữ & Giám sát Hệ thống]]
 - [[Radar — Công cụ Phát triển & Nền tảng Hệ thống]]

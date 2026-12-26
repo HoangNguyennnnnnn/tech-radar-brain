@@ -20,7 +20,7 @@ updated: 2026-09-24
 - **Stagehand**: SDK xây dựng trên nền tảng Playwright nhưng được tối ưu hóa cho [[AI Agent]]. Nó hỗ trợ duy trì session đăng nhập, tự động phục hồi khi giao diện trang web thay đổi (self-healing) và trích xuất dữ liệu có cấu trúc một cách chính xác.
 - **Agent Desktop**: Được viết bằng Rust, công cụ này cho phép [[AI Agent]] quan sát và tương tác với các ứng dụng desktop thông qua API hỗ trợ tiếp cận của hệ điều hành. Phương pháp này giúp giữ các tham chiếu phần tử ổn định và an toàn khi thực hiện lại tác vụ, giảm thiểu sai sót so với việc phân tích hình ảnh pixel.
 - **wx-cli**: Công cụ giải mã và truy vấn cơ sở dữ liệu WeChat cục bộ trên macOS (yêu cầu tắt SIP để trích xuất khóa). Nó cung cấp REST API và cơ chế SSE để đẩy tin nhắn thời gian thực cho Agent, giúp xây dựng bộ nhớ dài hạn hoặc tự động hóa quy trình làm việc từ WeChat.
-- **Trail of Bits Skills**: Cung cấp các plugin chuyên dụng cho Claude Code và Codex, hỗ trợ các tác vụ phân tích bảo mật, kiểm thử và phát hiện lỗ hổng bảo mật trong mã nguồn.
+- **Trail of Bits Skills**: Cung cấp các plugin chuyên dụng cho Claude Code và Codex, hỗ trợ các tác vụ phân tích bảo mật, kiểm thử và phát hiện [[Radar — Cloudflare ra mắt Autonomous WAF ứng phó đợt tấn công bằng đại lý AI|lỗ hổng bảo mật]] trong mã nguồn.
 - **Cloudflare MCP Server**: Sử dụng giao thức Model Context Protocol để cho phép các AI client (như Cursor, Claude) đọc cấu hình, phân tích dữ liệu và thực hiện các thay đổi trực tiếp trên tài khoản Cloudflare của người dùng thông qua câu lệnh tự nhiên.
 
 ---

@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-11-25'
+updated: '2026-12-26'
 ---
 
 # Môi trường đa Agent và Đồng nghiệp AI trên Desktop
@@ -41,6 +41,7 @@ updated: '2026-11-25'
 - [[2026-10-24_radar_CopilotKitOpenBot|CopilotKit/OpenBot]] · [link](https://github.com/CopilotKit/OpenBot)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]
 - [[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống]]
 - [[Radar — Môi trường làm việc (Workspace) và Điều phối Đa Agent (Multi-Agent]]
 - [[Radar — Nền tảng AI Coworkers & Agent Tự Vận Hành]]

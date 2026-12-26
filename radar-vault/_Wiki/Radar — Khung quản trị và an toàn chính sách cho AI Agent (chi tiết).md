@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 2
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-04
+updated: '2026-12-26'
 ---
 
 # Khung quản trị và an toàn chính sách cho AI Agent — Chi tiết
@@ -25,3 +25,6 @@ Hai nghiên cứu mới đề xuất các giải pháp quản trị và bảo m�
 ## Nguồn (2)
 - [[2026-12-04_radar_AgenticReiA_Holistic_Security_|AgenticRei:A Holistic Security Framework for Agentic AI Systems]] · [link](https://arxiv.org/abs/2612.04095) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_Agent_Control_as_Code_A_Declar|Agent Control as Code: A Declarative Specification for Cross-Plane Agent Governance]] · [link](https://arxiv.org/abs/2612.03493) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Bảo mật và Kiểm soát AI Agent]]

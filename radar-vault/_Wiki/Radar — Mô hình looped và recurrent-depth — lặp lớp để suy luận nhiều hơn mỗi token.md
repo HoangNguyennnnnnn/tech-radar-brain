@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - looped transformer
 - recurrent depth
@@ -16,8 +17,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-12-04'
+updated: '2026-12-26'
 ---
 
 # Mô hình looped và recurrent-depth — lặp lớp để suy luận nhiều hơn mỗi token
@@ -47,4 +47,5 @@ updated: '2026-12-04'
 - [[2026-11-21_radar_Inkling_2_Mini|Inkling 2 Mini]] · [link](https://thinkingmachines.ai/news/inkling-2-mini/) · 📅 Fri, 20 Nov 2026 20:12:19 +0000
 
 ## Liên quan
+- [[Radar — Tin tức Sản phẩm và Hệ sinh thái]]
 - [[Radar — Tối ưu hóa kiến trúc và tăng tốc suy luận cho mô hình lớn]]

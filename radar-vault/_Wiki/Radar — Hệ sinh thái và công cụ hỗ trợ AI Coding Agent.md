@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Code
 - Codex
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-10-01'
+updated: '2026-12-26'
 ---
 
 # Hệ sinh thái và công cụ hỗ trợ AI Coding Agent
@@ -51,6 +51,7 @@ updated: '2026-10-01'
 - [[2026-09-25_radar_DeusDatacodebase-memory-mcp|DeusData/codebase-memory-mcp]] · [link](https://github.com/DeusData/codebase-memory-mcp)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ lập trình (chi tiết)]]
 - [[Radar — Công cụ hỗ trợ AI Coding & Agent Skills (chi tiết)]]

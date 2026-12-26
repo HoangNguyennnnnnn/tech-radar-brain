@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-17
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+type: note
+updated: 2026-12-17
 ---
 
 # Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms) — Chi tiết
@@ -26,7 +30,7 @@ source_count: 15
 - **SkillSkepticBench**: Bộ dữ liệu gồm 35 cặp nhiệm vụ phản thực tế (counterfactual) có câu lệnh và kỹ năng giống hệt nhau nhưng nằm trong môi trường làm việc phù hợp ($E_{\mathrm{app}}$) hoặc không phù hợp ($E_{\mathrm{inapp}}$). Thử nghiệm trên DeepSeek-v4.1-Flash và Claude-Haiku-4.5 cho thấy giả thuyết ban đầu (dùng probing không rò rỉ tốt hơn execution scaffolding ở môi trường không phù hợp) không được xác nhận sau khi tiến hành lặp lại kiểm thử. Nghiên cứu nhấn mạnh tầm quan trọng của việc kiểm toán lỗi mã hóa và đăng ký trước các kịch bản thử nghiệm agent.
 - **SkillRefiner**: Giải pháp tinh chỉnh kỹ năng offline dựa trên lịch sử vết thực thi (execution traces). Phương pháp này gom nhóm các hành vi lặp lại và các kịch bản thất bại, từ đó rút ra các quy tắc sửa đổi targeted. Khối thành công giúp củng cố hành vi tốt, trong khi khối thất bại tạo ra các rào chắn bảo vệ (guardrails). Thử nghiệm trên các tác vụ xử lý bảng tính, suy luận toán học và kiểm duyệt Pull Request cho thấy SkillRefiner giúp cải thiện hiệu suất agent vượt mức kỹ năng do con người biên soạn, trong khi tiết kiệm từ 1,4x đến 42x chi phí token so với các phương pháp chỉnh sửa trực tuyến.
 
-Các dự án này cung cấp bộ công cụ toàn diện cho việc xây dựng, kiểm định và bảo vệ [[AI Agent]]. **[[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|nao]]** tập trung vào phân tích dữ liệu với khả năng tùy biến ngữ cảnh cao. **[[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|Cindy]]** và **Dyad** hướng tới trải nghiệm "out-of-the-box", cho phép chạy cục bộ trên máy tính cá nhân để thực hiện các tác vụ thực tế. **Agno** cung cấp một nền tảng quản lý toàn diện từ SDK đến runtime và giao diện điều khiển, cho phép người dùng làm chủ hoàn toàn hạ tầng AI của mình. Bên cạnh đó, sự phát triển của agent cũng đặt ra yêu cầu cấp thiết về an ninh mạng (như phòng thủ lỗ hổng bảo mật thị giác qua ProxyPilot) và đòi hỏi các giải pháp kiểm định, giám sát chuẩn hóa (như [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|SkillMediator]], [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|agentest]], RoboCommons, iFixAi, SkillSkepticBench, SkillRefiner).
+Các dự án này cung cấp bộ công cụ toàn diện cho việc xây dựng, kiểm định và bảo vệ [[AI Agent]]. **[[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|nao]]** tập trung vào phân tích dữ liệu với khả năng tùy biến ngữ cảnh cao. **[[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|Cindy]]** và **Dyad** hướng tới trải nghiệm "out-of-the-box", cho phép chạy cục bộ trên máy tính cá nhân để thực hiện các tác vụ thực tế. **Agno** cung cấp một nền tảng quản lý toàn diện từ SDK đến runtime và giao diện điều khiển, cho phép người dùng làm chủ hoàn toàn hạ tầng AI của mình. Bên cạnh đó, sự phát triển của agent cũng đặt ra yêu cầu cấp thiết về an ninh mạng (như phòng thủ [[Radar — Cloudflare ra mắt Autonomous WAF ứng phó đợt tấn công bằng đại lý AI|lỗ hổng bảo mật]] thị giác qua ProxyPilot) và đòi hỏi các giải pháp kiểm định, giám sát chuẩn hóa (như [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|SkillMediator]], [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|agentest]], RoboCommons, iFixAi, SkillSkepticBench, SkillRefiner).
 
 ## Nguồn (15)
 - [[2026-12-17_radar_SkillSkepticBench_Auditing_Ski|SkillSkepticBench: Auditing Skill Applicability and Precondition Gating via Counterfactual Pairs]] · [link](https://arxiv.org/abs/2612.23635) · 📅 Wed, 16 Dec 2026 00:00:00 -0500

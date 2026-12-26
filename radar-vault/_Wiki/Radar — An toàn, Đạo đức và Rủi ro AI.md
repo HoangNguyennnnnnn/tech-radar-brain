@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-23'
+updated: '2026-12-26'
 ---
 
 # An toàn, Đạo đức và Rủi ro AI
@@ -52,6 +52,7 @@ updated: '2026-12-23'
 - [[2026-12-19_radar_UK_Home_Office_used_25m_child_|UK Home Office used 2.5m child images without consent to test AI age verification]] · [link](https://digestai.news/story/uk-home-office-used-2-5m-child-images-without-consent-to-test-ai-age?utm_source=rss) · 📅 Fri, 18 Dec 2026 09:00:02 GMT
 
 ## Liên quan
+- [[Radar — Quản trị rủi ro và An toàn AI]]
 - [[Radar — Hạn chế trong hệ thống giám sát và rủi ro tự rò rỉ của đại lý AI Anthropic]]
 - [[Radar — Quản trị và an toàn AI]]
 - [[Radar — Vấn đề an toàn, pháp lý và đạo đức AI (chi tiết)]]

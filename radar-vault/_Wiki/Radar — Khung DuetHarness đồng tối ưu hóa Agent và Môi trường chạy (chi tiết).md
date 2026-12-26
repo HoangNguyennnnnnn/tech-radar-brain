@@ -16,7 +16,7 @@ updated: 2026-12-22
 
 ## Tổng hợp đầy đủ
 
-Năng lực của một [[AI Agent]] phụ thuộc vào hai yếu tố: "bộ não" suy luận của nó (policy) và "môi trường" API/chạy mã tương tác với bên ngoài ([[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]]). Các phương pháp cũ thường chỉ nâng cấp một trong hai. [[Radar — Khung DuetHarness đồng tối ưu hóa Agent và Môi trường chạy|DuetHarness]] áp dụng Lý thuyết Trò chơi để huấn luyện cả hai cùng tiến hóa: Harness tự điều chỉnh để dễ dùng hơn cho Agent, và Agent học cách khai thác Harness tốt hơn qua từng vòng lặp. Sự phối hợp ăn ý này giúp [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|hệ thống Agent]] đạt hiệu suất vượt trội trong các tác vụ thực thi phần mềm phức tạp.
+Năng lực của một [[AI Agent]] phụ thuộc vào hai yếu tố: "bộ não" suy luận của nó (policy) và "môi trường" API/chạy mã tương tác với bên ngoài ([[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]]). Các phương pháp cũ thường chỉ nâng cấp một trong hai. [[Radar — Khung DuetHarness đồng tối ưu hóa Agent và Môi trường chạy|DuetHarness]] áp dụng Lý thuyết Trò chơi để huấn luyện cả hai cùng tiến hóa: [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|Harness]] tự điều chỉnh để dễ dùng hơn cho Agent, và Agent học cách khai thác Harness tốt hơn qua từng vòng lặp. Sự phối hợp ăn ý này giúp [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|hệ thống Agent]] đạt hiệu suất vượt trội trong các tác vụ thực thi phần mềm phức tạp.
 
 ---
 

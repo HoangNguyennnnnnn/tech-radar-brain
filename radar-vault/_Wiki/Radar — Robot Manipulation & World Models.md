@@ -5,28 +5,46 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-aliases: ["GoWAM", "Gae-WAM", "GAF-WAM", "Pose-JEPA", "GrimoDex", "PALM", "SRS", "VLA", "Robot Manipulation"]
-updated: '2026-12-22'
+aliases:
+- GoWAM
+- Gae-WAM
+- GAF-WAM
+- Pose-JEPA
+- GrimoDex
+- PALM
+- SRS
+- VLA
+- Robot Manipulation
+- SplatWorlds
+updated: '2026-12-26'
 status: draft
-source_count: 24
+source_count: 31
 ---
 
 # Robot Manipulation & World Models
 
-> 📄 Thông tin · 24 nguồn · 🗓 🔄 Cập nhật 2026-12-22
+> 📄 Thông tin · 31 nguồn · 🗓 🔄 Cập nhật 2026-12-26
 
 ## Điểm chính
 
-- Nhiều nghiên cứu tập trung vào việc cải thiện độ chính xác của robot trong các tác vụ thao tác tinh vi (fine-grained manipulation) thông qua phản hồi xúc giác và mô hình thế giới (World Models).
-- Các phương pháp mới như STAGE-WAM, GC-WAM, và Drift-WAM giúp giảm thiểu hiện tượng "quên" kỹ năng cũ và tăng tốc độ xử lý.
-- Vấn đề "near-misses" (thao tác gần đúng nhưng thất bại) trong các mô hình phần thưởng dựa trên VLM đang là rào cản lớn.
-- Ứng dụng mô hình học từ dữ liệu thất bại (như CALM) giúp cải thiện đáng kể tỷ lệ thành công.
+- SplatWorlds sử dụng 3D Gaussian Splatting để tạo dữ liệu môi trường đa dạng, tăng tốc độ huấn luyện robot.
+- STARS* là hệ thống tự cải tiến (RSI) cho robot tháo dỡ linh kiện công nghiệp mà không cần mô phỏng.
+- ChangeJEPA tập trung vào việc học và lập kế hoạch dựa trên các thay đổi hình học thay vì toàn bộ trạng thái pixel.
+- W-WAM (World Action Model) cho thấy hiệu suất vượt trội so với các mô hình VLA truyền thống trong các tác vụ thao tác.
+- MiniSkydive cho phép tương tác máy tính thời gian thực với kiến trúc full-duplex, giảm độ trễ so với các tác nhân truyền thống.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Robot Manipulation & World Models (chi tiết)|Robot Manipulation & World Models — chi tiết]]
 
-## Nguồn (24)
+## Nguồn (31)
+- [[2026-12-26_radar_SplatWorlds_Scaling_Visual_Env|SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation]] · [link](https://arxiv.org/abs/2612.40948) · 📅 Fri, 25 Dec 2026 00:00:00 -0500
+- [[2026-12-26_radar_STARS_Staged_Agentic_Robotic_D|STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model]] · [link](https://arxiv.org/abs/2612.40330) · 📅 Fri, 25 Dec 2026 00:00:00 -0500
+- [[2026-12-23_radar_ChangeJEPA_Learning_and_Planni|ChangeJEPA: Learning and Planning in the Space of Changes]] · [link](https://arxiv.org/abs/2612.32781) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+- [[2026-12-23_radar_InfiniRUA_Asynchronous_Context|InfiniRUA: Asynchronous Context Compaction for Continuous Robot Use]] · [link](https://arxiv.org/abs/2612.32891) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+- [[2026-12-26_radar_WAM_Beats_VLA_on_Most_Tasks_in|WAM Beats VLA on Most Tasks in a Controlled Comparison]] · [link](https://arxiv.org/abs/2612.41454) · 📅 2026-12-25T00:00:00.000Z
+- [[2026-12-26_radar_Spatial_Coding_First_Exam_Eval|Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space]] · [link](https://arxiv.org/abs/2612.39846) · 📅 2026-12-25T00:00:00.000Z
+- [[2026-12-25_radar_MiniSkydive_Exploring_Open-Sou|MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction]] · [link](https://arxiv.org/abs/2612.35593) · 📅 2026-12-23T00:00:00.000Z
 - [[2026-12-22_radar_STAGE-WAM_Hierarchical_Generat|STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models]] · [link](https://arxiv.org/abs/2612.29539) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
 - [[2026-12-22_radar_KDDMKuramoto_Decision_Diffusio|KDDM:Kuramoto Decision Diffusion Models]] · [link](https://arxiv.org/abs/2612.29864) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
 - [[2026-12-22_radar_GeoFirst_Learning_World-Consis|GeoFirst: Learning World-Consistent Geometry for Robust Robot Manipulation]] · [link](https://arxiv.org/abs/2612.29886) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
@@ -53,6 +71,5 @@ source_count: 24
 - [[2026-12-19_radar_Steer_Refine_and_Select_Adapti|Steer, Refine, and Select: Adapting Generative Policies for Robot Manipulation via Online RL]] · [link](https://arxiv.org/abs/2612.28005) · 📅 Fri, 18 Dec 2026 00:00:00 -0500
 
 ## Liên quan
-- [[Radar — Robot điều khiển và Điều hướng tự hành]]
-- [[Radar — Khung thế giới và mô hình hành động thế giới trong robot]]
-- [[Radar — Robot, AI Thể hóa & Bộ nhớ Mô hình Thế giới]]
+- [[Radar — Mô hình hóa vật lý C-PHAST và tương tác 3D Gaussian Splatting (3DGS)]]
+- [[Radar — Mô hình thế giới trong dự đoán động lực học robot]]

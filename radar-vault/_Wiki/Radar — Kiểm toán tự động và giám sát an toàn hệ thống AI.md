@@ -26,7 +26,7 @@ updated: '2026-12-21'
 - Giới thiệu benchmark FALSELEAD kiểm tra khả năng của AI trong việc tự phát hiện lỗi sai hoặc kết luận không căn cứ trong nhật ký nghiên cứu của chính nó.
 - Claude Opus 5.5 (trong Claude Code) đạt điểm cao nhất trên FALSELEAD nhưng vẫn bỏ sót gần 2/3 số lỗi mà con người phát hiện được.
 - Đề xuất khung kiểm toán tự động (Automated Auditing) sử dụng [[AI Agent]] độc lập để giám sát, truy vết nhật ký và kiểm chứng cam kết an toàn của các công ty AI tiên phong.
-- Khung [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|kiểm toán]] AI nhận biết độ mơ hồ (Ambiguity-Aware) giúp quản trị rủi ro và ưu tiên sự can thiệp của con người trong các hệ thống hỗ trợ quyết định y tế/tâm thần.
+- Khung [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|kiểm toán]] AI nhận biết độ mơ hồ (Ambiguity-Aware) giúp [[Radar — An ninh mạng, Quản trị rủi ro & Bảo mật thông tin|quản trị rủi ro]] và ưu tiên sự can thiệp của con người trong các hệ thống hỗ trợ quyết định y tế/tâm thần.
 
 ## Chi tiết
 

@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Kỷ niệm
 - Phát triển cộng đồng lập trình
@@ -10,6 +9,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-12-25'
 ---
 
@@ -19,7 +19,7 @@ updated: '2026-12-25'
 
 ## Điểm chính
 
-- Dự án Recurse Center kỷ niệm 15 năm thành lập, xuất phát từ một ý tưởng thất bại tại vườn ươm Y Combinator (YC) năm 2010.
+- Dự án Recurse Center kỷ niệm 15 năm thành lập, xuất phát từ một ý tưởng thất bại tại vườn ươm [[Radar — Hệ sinh thái Y Combinator và AI-native|Y Combinator]] (YC) năm 2010.
 - Chuyển hướng thành mô hình khóa tu lập trình tự định hướng (self-directed programming retreat) phi lợi nhuận quy mô lớn.
 - Đã hỗ trợ và tác động tích cực tới hơn 3.000 lập trình viên trên toàn thế giới.
 

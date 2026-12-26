@@ -16,7 +16,7 @@ updated: 2026-12-22
 
 ## Tổng hợp đầy đủ
 
-Các hệ thống gợi ý thế hệ mới ([[Radar — Mô hình CRISP nâng cấp truy xuất thế tạo (Generative Retrieval) bằng biểu diễn|Generative Retrieval]] - GR) thường nén sản phẩm thành các chuỗi mã token (Semantic IDs) rồi dùng LLM để dự đoán. Tuy nhiên cách làm này khiến độ dài chuỗi tăng vọt, làm chậm tốc độ hệ thống. Mô hình CRISP đưa ra cải tiến quan trọng: giữ nguyên biểu diễn chuỗi dạng liên tục (continuous representation) trong quá trình xử lý lịch sử người dùng, và chỉ chuyển đổi sang mã SID ở đầu ra cuối cùng. Sự tách biệt này giúp CRISP đạt độ chính xác gợi ý sản phẩm vượt trội đồng thời tăng tốc độ xử lý lên gấp 4 lần.
+Các [[Radar — Hệ thống Gợi ý và Giảm thiểu Định kiến trong Học máy|hệ thống gợi ý]] thế hệ mới ([[Radar — Mô hình CRISP nâng cấp truy xuất thế tạo (Generative Retrieval) bằng biểu diễn|Generative Retrieval]] - GR) thường nén sản phẩm thành các chuỗi mã token ([[Radar — Mô hình CRISP nâng cấp truy xuất thế tạo (Generative Retrieval) bằng biểu diễn|Semantic IDs]]) rồi dùng LLM để dự đoán. Tuy nhiên cách làm này khiến độ dài chuỗi tăng vọt, làm chậm tốc độ hệ thống. Mô hình CRISP đưa ra cải tiến quan trọng: giữ nguyên biểu diễn chuỗi dạng liên tục (continuous representation) trong quá trình xử lý lịch sử người dùng, và chỉ chuyển đổi sang mã SID ở đầu ra cuối cùng. Sự tách biệt này giúp CRISP đạt độ chính xác gợi ý sản phẩm vượt trội đồng thời tăng tốc độ xử lý lên gấp 4 lần.
 
 ---
 

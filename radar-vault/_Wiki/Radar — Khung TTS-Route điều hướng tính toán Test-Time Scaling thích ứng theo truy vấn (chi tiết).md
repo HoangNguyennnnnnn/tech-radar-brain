@@ -16,7 +16,7 @@ updated: 2026-12-22
 
 ## Tổng hợp đầy đủ
 
-Kỹ thuật [[Radar — Khung TTS-Route điều hướng tính toán Test-Time Scaling thích ứng theo truy vấn|Test-Time Scaling]] (tăng thời gian suy nghĩ của AI khi chạy) giúp nâng cao độ chính xác nhưng dễ gây lãng phí nếu câu hỏi đơn giản cũng dùng tối đa chi phí. TTS-Route là hệ thống điều hướng thông minh: nó đánh giá độ khó của từng câu hỏi và chất lượng phản hồi trung gian từ bộ xác minh (verifier). Từ đó, TTS-Route tự động chọn mô hình phù hợp (mạnh hay yếu) và điều chỉnh quy mô đồ thị suy luận ngay trong lúc vận hành, giúp đạt điểm số tối đa với chi phí tài nguyên tối thiểu.
+Kỹ thuật [[Radar — Khung TTS-Route điều hướng tính toán Test-Time Scaling thích ứng theo truy vấn|Test-Time Scaling]] (tăng thời gian suy nghĩ của AI khi chạy) giúp nâng cao độ chính xác nhưng dễ gây lãng phí nếu câu hỏi đơn giản cũng dùng tối đa chi phí. [[Radar — Khung TTS-Route điều hướng tính toán Test-Time Scaling thích ứng theo truy vấn|TTS-Route]] là hệ thống điều hướng thông minh: nó đánh giá độ khó của từng câu hỏi và chất lượng phản hồi trung gian từ bộ xác minh (verifier). Từ đó, TTS-Route tự động chọn mô hình phù hợp (mạnh hay yếu) và điều chỉnh quy mô đồ thị suy luận ngay trong lúc vận hành, giúp đạt điểm số tối đa với chi phí tài nguyên tối thiểu.
 
 ---
 

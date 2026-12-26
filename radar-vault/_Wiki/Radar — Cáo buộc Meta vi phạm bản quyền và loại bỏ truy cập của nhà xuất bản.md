@@ -24,7 +24,7 @@ updated: '2026-12-25'
 
 - Nhân viên Meta bị phát hiện thảo luận nội bộ về việc trích xuất nội dung sách/tạp chí của nhà xuất bản để trả lời trực tiếp cho người dùng, cố tình chặn người dùng click chuyển hướng về website gốc. · 🗓 2026-12-25
 - Tác động trực tiếp làm sụt giảm 60% doanh số bán của các đầu sách có nội dung trùng khớp với dữ liệu phản hồi của mô hình Llama. · 🗓 2026-12-25
-- Meta không thực hiện chia sẻ doanh thu với các chủ sở hữu bản quyền nội dung trong quá trình thương mại hóa AI. · 🗓 2026-12-25
+- Meta không thực hiện chia sẻ doanh thu với các chủ sở hữu [[Radar — Tranh chấp bản quyền và đạo đức AI|bản quyền]] nội dung trong quá trình thương mại hóa AI. · 🗓 2026-12-25
 
 ## Điểm chính
 

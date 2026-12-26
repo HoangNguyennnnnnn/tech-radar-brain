@@ -26,7 +26,7 @@ updated: 2026-10-25
 - Xuất hiện chuỗi công cụ hỗ trợ truy cập từ xa, nén ngữ cảnh và điều phối nhiều coding agent cùng lúc.
 - Liguobao giới thiệu ds-harness-remote hỗ trợ truy cập P2P mã hóa đầu cuối cho DeepSeek Harness từ PC, Android, Web.
 - Dsh-context và Billion-context giải quyết bài toán quản lý và nén token context dài (tiết kiệm đến 5 lần token).
-- Codync, Ghostex, OpenClaude và Oh-my-claudecode mở rộng khả năng gửi lệnh cho hơn 40 agent (Claude Code, Cursor, Codex, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]]) qua CLI, Desktop GUI và di động.
+- Codync, Ghostex, OpenClaude và Oh-my-claudecode mở rộng khả năng gửi lệnh cho hơn 40 agent (Claude Code, Cursor, Codex, [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]]) qua CLI, Desktop [[Radar — Công cụ và Framework phát triển AI|GUI]] và di động.
 
 ## Chi tiết
 

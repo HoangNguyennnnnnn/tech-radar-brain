@@ -1,14 +1,23 @@
 ---
-type: note
+aliases:
+- Anthropic
+- OpenAI
+- Perplexity
+- LiteLLM
+- Tapstitch
+- Sam Altman
+- Meta
+- Alibaba
+- Oracle
+source_count: 22
+status: draft
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-aliases: ["Anthropic", "OpenAI", "Perplexity", "LiteLLM", "Tapstitch", "Sam Altman", "Meta", "Alibaba", "Oracle"]
+type: note
 updated: '2026-12-21'
-status: draft
-source_count: 22
 ---
 
 # Kinh tế AI và Tăng trưởng doanh nghiệp
@@ -19,7 +28,7 @@ source_count: 22
 
 - Chi tiêu vốn (capex) AI của Big Tech dự kiến vượt 1.000 tỷ USD vào năm 2027, gây lo ngại chi phí vượt xa doanh thu ngắn hạn.
 - Chỉ số S&P 500 bốc hơi hơn 4.500 tỷ USD từ đỉnh tháng 10/2026, các cổ phiếu Nvidia, Alphabet, Microsoft sụt giảm.
-- Anthropic vượt mốc định giá 2.000 tỷ USD sau khi cổ phiếu tăng 12,78% và chuẩn bị gia nhập Nasdaq-100.
+- Anthropic vượt mốc định giá 2.000 tỷ USD sau khi cổ phiếu tăng 12,78% và chuẩn bị gia nhập [[Radar — Anthropic gia nhập chỉ số Nasdaq 100 và điều chỉnh cấu trúc công ty|Nasdaq-100]].
 - Oracle ghi nhận 42 tỷ USD hợp đồng đám mây mới trong quý 2/2027 nhờ nhu cầu GPU kỷ lục.
 - Tỷ phú Stanley Druckenmiller bán toàn bộ cổ phiếu Nvidia để mua cổ phần SpaceX, đơn vị có mảng AI tăng trưởng doanh thu 800%.
 

@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - giải mã não
 - MEG
@@ -13,9 +7,15 @@ aliases:
 - brain-to-text
 - ảnh thần kinh
 - mất ngôn ngữ
-updated: '2026-12-21'
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-12-26'
 ---
 
 # Giải mã não và ngôn ngữ — MEG, EEG, fMRI
@@ -27,7 +27,7 @@ source_count: 6
 - Giải mã não ra chữ không xâm lấn từ MEG (MEG2text) [[2026-11-28_radar_Technical_Report_MEG2text_Beyo|nguồn]].
 - Giải mã trải nghiệm thị giác từ EEG khái quát sang người khác — phương pháp hiện có tụt mạnh khi đổi người (GALA) [[2026-11-21_radar_GALA_Gallery-Level_Alignment_f|nguồn]].
 - fMRI khi trẻ nghe truyện tiếng Quảng Đông nối xử lý tự sự với năng lực đọc viết [[2026-11-27_radar_Contextual_language_representa|nguồn]].
-- Giải mã EEG mạnh mà không cần tiền huấn luyện riêng, nhờ biểu diễn EEG dạng ảnh để dùng mô hình thị giác có sẵn [[2026-12-03_radar_Strong_EEG_Decoding_without_EE|nguồn]].
+- Giải mã [[Radar — Mô hình nền tảng và Nghiên cứu AI|EEG]] mạnh mà không cần tiền huấn luyện riêng, nhờ biểu diễn EEG dạng ảnh để dùng mô hình thị giác có sẵn [[2026-12-03_radar_Strong_EEG_Decoding_without_EE|nguồn]].
 - Học biểu diễn ảnh thần kinh đa phương thức giải thích được [[2026-12-03_radar_Interpretable_generative_graph|nguồn]]; làm tổn thương mô hình ngôn ngữ MoE để mô phỏng sa sút trí tuệ ngữ nghĩa và mất ngôn ngữ ngữ nghĩa [[2026-12-03_radar_Dissociating_word_retrieval_fr|nguồn]].
 
 ## Chi tiết
@@ -43,6 +43,7 @@ source_count: 6
 - [[2026-11-21_radar_GALA_Gallery-Level_Alignment_f|GALA: Gallery-Level Alignment for Real-Life Vision Decoding from EEG]] · [link](https://arxiv.org/abs/2611.24206) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình nền tảng và Nghiên cứu AI]]
 - [[Radar — Mô hình Thị giác-Ngôn ngữ (VLM) và Nhận thức Đa thức]]
 - [[Radar — Phân tích Tín hiệu Sinh học, Thị giác-Âm thanh và Nâng cao Chất lượng Ảnh]]
 - [[Radar — Giao diện não - máy tính và mô hình sinh học]]

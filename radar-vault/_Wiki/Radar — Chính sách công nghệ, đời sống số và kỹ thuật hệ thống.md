@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - đời sống số
 - kỹ thuật hệ thống
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-07-15'
+updated: '2026-12-26'
 ---
 
 # Chính sách công nghệ, đời sống số và kỹ thuật hệ thống
@@ -47,6 +47,7 @@ updated: '2026-07-15'
 - [[2026-07-14_radar_SupplyNetPy_An_Open-Source_Pyt|SupplyNetPy: An Open-Source Python Library for High-Fidelity Modeling and Simulation of Arbitrary Supply Chain and Inventory Networks]] · [link](https://arxiv.org/abs/2607.09745) · 📅 Tue, 14 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Quy định, Đạo đức và Tác động xã hội]]
 - [[Radar — Kiểm soát Pháp lý & Phản ứng của Dư luận đối với Meta (chi tiết)]]
 - [[Radar — Quyền riêng tư và Tuân thủ Pháp lý trong Kỷ nguyên AI (chi tiết)]]
 - [[Radar — Kiểm soát Pháp lý & Phản ứng của Dư luận đối với Meta]]

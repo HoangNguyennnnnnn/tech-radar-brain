@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Kỷ nguyên AI Agent
 - Ứng dụng di động tự trị
@@ -10,6 +9,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
+type: note
 updated: '2026-12-18'
 ---
 
@@ -21,7 +21,7 @@ updated: '2026-12-18'
 
 - Prime Intellect gọi vốn thành công $130 triệu vòng Series A (định giá $1 tỷ) để cung cấp hạ tầng huấn luyện [[AI Agent]] cho doanh nghiệp.
 - Cựu CEO GitHub ra mắt "Entire" - mạng lưới lưu trữ Git phi tập trung được thiết kế riêng cho lưu lượng truy cập lớn từ các AI Agent.
-- Phát hiện lỗ hổng bảo mật nghiêm trọng "GhostApproval" trên 6 trợ lý lập trình AI hàng đầu (bao gồm Amazon Q, Claude Code, Cursor) cho phép thực thi mã từ xa.
+- Phát hiện [[Radar — Cloudflare ra mắt Autonomous WAF ứng phó đợt tấn công bằng đại lý AI|lỗ hổng bảo mật]] nghiêm trọng "GhostApproval" trên 6 trợ lý lập trình AI hàng đầu (bao gồm Amazon Q, Claude Code, Cursor) cho phép thực thi mã từ xa.
 - Trung Quốc (CNVDB) cảnh báo các nhà phát triển gỡ bỏ Claude Code vì nghi ngờ có "mã cửa sau" thu thập dữ liệu vị trí và danh tính.
 - Các nghiên cứu mới tập trung giải quyết lỗi hệ thống của Agent: kiểm soát quyền hạn (PORTICO), dừng sớm các chu kỳ lỗi để tiết kiệm chi phí (Early Abort), và kiểm tra tính minh bạch trong nghiên cứu khoa học (FirstResearch).
 

@@ -16,7 +16,7 @@ updated: 2026-12-22
 
 ## Tổng hợp đầy đủ
 
-Trong kỹ thuật xây dựng, các agent LLM thường tạo ra bản thiết kế vi phạm quy chuẩn an toàn mà không tự phát hiện được. [[Radar — Mô hình ForgeLM hỗ trợ thiết kế khung thép tích hợp bộ kiểm tra kết cấu|ForgeLM]] giải quyết bài toán này bằng cách đưa tri thức phân tích phần tử hữu hạn vào mô hình ngôn ngữ 8B. ForgeLM hoạt động như một bộ sà lách kiểm tra độc lập: dự báo nhanh độ an toàn kết cấu và xác định điểm yếu của khung thép ngay trong quá trình sinh thiết kế. Sự kết hợp này giảm tải cho các phần mềm mô phỏng nặng nề, giúp quá trình tạo thiết kế vừa nhanh vừa đảm bảo tính khắt khe về an toàn kỹ thuật.
+Trong kỹ thuật xây dựng, các agent LLM thường tạo ra bản thiết kế vi phạm quy chuẩn an toàn mà không tự phát hiện được. [[Radar — Mô hình ForgeLM hỗ trợ thiết kế khung thép tích hợp bộ kiểm tra kết cấu|ForgeLM]] giải quyết bài toán này bằng cách đưa tri thức phân tích phần tử hữu hạn vào mô hình ngôn ngữ 8B. [[Radar — Mô hình ForgeLM hỗ trợ thiết kế khung thép tích hợp bộ kiểm tra kết cấu|ForgeLM]] hoạt động như một bộ sà lách kiểm tra độc lập: dự báo nhanh độ an toàn kết cấu và xác định điểm yếu của khung thép ngay trong quá trình sinh thiết kế. Sự kết hợp này giảm tải cho các phần mềm mô phỏng nặng nề, giúp quá trình tạo thiết kế vừa nhanh vừa đảm bảo tính khắt khe về an toàn kỹ thuật.
 
 ---
 

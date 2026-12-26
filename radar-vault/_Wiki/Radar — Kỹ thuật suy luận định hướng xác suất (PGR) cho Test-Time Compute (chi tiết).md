@@ -16,7 +16,7 @@ updated: 2026-12-22
 
 ## Tổng hợp đầy đủ
 
-Kỹ thuật [[Radar — Kỹ thuật suy luận định hướng xác suất (PGR) cho Test-Time Compute|PGR]] (Probability-Guided Reasoning) mang lại cách tiếp cận mới cho việc mở rộng tính toán lúc suy luận (Test-Time Scaling). Thay vì bắt mô hình sinh ra toàn bộ chuỗi suy luận dài rồi mới bầu chọn đáp án, PGR liên tục đọc các xác suất nội tại để biết nhánh suy luận hiện tại có tiềm năng hay không. Nếu phát hiện nhánh suy luận đi vào bế tắc, PGR lập tức ngắt nhánh để tiết kiệm tài nguyên; ngược lại nếu phát hiện đáp án có xác suất đúng vượt trội, mô hình sẽ dừng sớm. Kỹ thuật này giúp nâng cao đáng kể độ chính xác toán học và phân tích ngữ cảnh dài với chi phí token tối ưu.
+Kỹ thuật [[Radar — Kỹ thuật suy luận định hướng xác suất (PGR) cho Test-Time Compute|PGR]] ([[Radar — Kỹ thuật suy luận định hướng xác suất (PGR) cho Test-Time Compute|Probability-Guided Reasoning]]) mang lại cách tiếp cận mới cho việc mở rộng tính toán lúc suy luận ([[Radar — Khung TTS-Route điều hướng tính toán Test-Time Scaling thích ứng theo truy vấn|Test-Time Scaling]]). Thay vì bắt mô hình sinh ra toàn bộ chuỗi suy luận dài rồi mới bầu chọn đáp án, PGR liên tục đọc các xác suất nội tại để biết nhánh suy luận hiện tại có tiềm năng hay không. Nếu phát hiện nhánh suy luận đi vào bế tắc, PGR lập tức ngắt nhánh để tiết kiệm tài nguyên; ngược lại nếu phát hiện đáp án có xác suất đúng vượt trội, mô hình sẽ dừng sớm. Kỹ thuật này giúp nâng cao đáng kể độ chính xác toán học và phân tích ngữ cảnh dài với chi phí token tối ưu.
 
 ---
 

@@ -10,7 +10,7 @@ aliases:
 - Prompt Injection
 - Source Auditing
 - Bias
-updated: '2026-12-25'
+updated: '2026-12-26'
 status: draft
 source_count: 2
 ---
@@ -35,6 +35,7 @@ source_count: 2
 - [[2026-12-25_radar_Google_researchers_propose_tup|Google researchers propose tuple framework to audit AI search sources]] · [link](https://digestai.news/story/google-researchers-propose-tuple-framework-to-audit-ai-search-sources?utm_source=rss) · 📅 Thu, 24 Dec 2026 20:21:41 GMT
 
 ## Liên quan
+- [[Radar — Bảo mật và Kiểm soát AI Agent]]
 - [[Radar — An toàn AI, Khả năng Giám sát & Độ Tin cậy Lý giải]]
 - [[Radar — Kiểm chứng, Bảo mật và Quản trị AI]]
 - [[Radar — Đánh giá, An toàn và Kiểm soát mô hình (chi tiết)]]

@@ -16,7 +16,7 @@ aliases:
 - AgentScope
 - SWE-agent
 - Multi-agent
-updated: '2026-12-01'
+updated: '2026-12-26'
 status: draft
 source_count: 32
 ---
@@ -70,4 +70,5 @@ source_count: 32
 - [[2026-10-19_radar_elie222rakazo|elie222/rakazo]] · [link](https://github.com/elie222/rakazo)
 
 ## Liên quan
+- [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ]]
 - [[Radar — Khung đa agent và hệ thống điều phối AI tự động (chi tiết)]]

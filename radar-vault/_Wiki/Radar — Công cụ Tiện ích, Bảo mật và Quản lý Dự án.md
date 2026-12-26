@@ -23,7 +23,7 @@ updated: '2026-09-25'
 
 ## Điểm chính
 
-- Sự xuất hiện của các công cụ quản lý, tự động hóa và bảo mật đề cao tính riêng tư, mã nguồn mở và khả năng tự lưu trữ (self-hosting).
+- Sự xuất hiện của các công cụ quản lý, tự động hóa và bảo mật đề cao tính [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|riêng tư]], mã nguồn mở và khả năng tự lưu trữ ([[Radar — Tự host dịch vụ và rời bỏ SaaS lớn|self-hosting]]).
 - [[Radar — Bảo mật, OSINT & Công cụ Hacking|hackingtool]] tích hợp lớp AI hướng dẫn bằng tiếng Anh tự nhiên cho hơn 215 công cụ [[Radar — Fortra thâu tóm Shinobi Security mở rộng kiểm thử xâm nhập tự động|kiểm thử bảo mật]] thuộc 21 danh mục khác nhau.
 - [[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|Wealthfolio]] là ứng dụng theo dõi tài chính cá nhân ưu tiên lưu trữ cục bộ ([[Radar — Ứng dụng ưu tiên lưu trữ cục bộ & Bảo mật (Local-first)|local-first]]), không yêu cầu tài khoản đám mây và hỗ trợ đồng bộ hóa tùy chọn qua Wealthfolio Connect.
 - Kaneo mang đến giải pháp quản lý dự án tối giản, loại bỏ các tính năng rườm rà và thông báo thừa để tối ưu hóa hiệu suất làm việc của đội ngũ.

@@ -11,7 +11,7 @@ aliases:
 - Full-Duplex Video
 - ChatGPT
 - Screen Sharing
-updated: '2026-12-25'
+updated: '2026-12-26'
 status: draft
 source_count: 1
 ---
@@ -35,4 +35,5 @@ source_count: 1
 - [[2026-12-25_radar_Introducing_GPT-Live-12_with_f|Introducing GPT-Live-1.2 with full-duplex video]] · [link](https://openai.com/index/introducing-gpt-live-1-2) · 📅 Fri, 18 Dec 2026 08:00:00 GMT
 
 ## Liên quan
+- [[Radar — Công nghệ Full-Duplex và Tương tác giọng nói]]
 - [[Radar — Google DeepMind ra mắt mô hình Gemini Live 1 và Gemini Live Duplex 1]]

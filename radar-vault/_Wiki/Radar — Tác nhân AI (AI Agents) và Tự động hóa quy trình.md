@@ -5,8 +5,17 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-aliases: ["Weight-Space Programming", "CoWISE", "CoGrow", "SARA", "DeepSeek-V4.1-Flash", "Multi-Agent", "Agentic Workflow", "MCP", "Task Automation"]
-updated: '2026-12-25'
+aliases:
+- Weight-Space Programming
+- CoWISE
+- CoGrow
+- SARA
+- DeepSeek-V4.1-Flash
+- Multi-Agent
+- Agentic Workflow
+- MCP
+- Task Automation
+updated: '2026-12-26'
 status: draft
 source_count: 27
 ---
@@ -53,6 +62,7 @@ source_count: 27
 - [[2026-12-16_radar_Meta_develops_AI_pipeline_to_t|Meta develops AI pipeline to test codebases against privacy requirements]] · [link](https://digestai.news/story/meta-develops-ai-pipeline-to-test-codebases-against-privacy-requiremen?utm_source=rss) · 📅 Mon, 14 Dec 2026 17:00:41 GMT
 
 ## Liên quan
+- [[Radar — Tác nhân AI và Tự cải tiến (Agentic Systems & RSI)]]
 - [[Radar — Quản lý hạ tầng & Dịch vụ Web (chi tiết)]]
 - [[Radar — Tác nhân AI (AI Agents) và khả năng lập kế hoạch]]
 - [[Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent]]

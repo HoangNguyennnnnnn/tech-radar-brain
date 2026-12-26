@@ -23,7 +23,7 @@ updated: '2026-12-23'
 ## Điểm chính
 
 - Google triển khai [[Radar — Tích hợp tính năng ứng dụng liên kết và Gemini Agent trên Google Search|Gemini Agent]] tại Mỹ, Canada, Úc và Hàn Quốc trên các nền tảng Android, iOS, web, macOS và Windows.
-- Gemini Agent duy trì hội thoại liên tục, tự động thực hiện tác vụ chạy nền giữa các ứng dụng Workspace.
+- [[Radar — Tích hợp tính năng ứng dụng liên kết và Gemini Agent trên Google Search|Gemini Agent]] duy trì hội thoại liên tục, tự động thực hiện tác vụ chạy nền giữa các ứng dụng Workspace.
 - Tại Mỹ, agent có khả năng gọi điện cho doanh nghiệp và đặt mua hàng qua Google Pay.
 - Ra mắt Gemini 'minis' đóng vai trò như nhân viên ảo có email và lịch làm việc riêng trong doanh nghiệp.
 - Cho phép tạo các kỹ năng AI (Chrome AI skills) trực tiếp bằng cách trò chuyện với Gemini trên trình duyệt Chrome.

@@ -29,7 +29,7 @@ Các công cụ và tài nguyên cho lập trình viên xuất hiện trên Hack
 - [[Radar — Công cụ lập trình mới — ty 1.0, TLA+ trên GPU, ZAR, font và GUI Rust|ty 1.0]] (Astral): bộ kiểm tra kiểu và language server Python cực nhanh viết bằng Rust, thay thế mypy/Pyright/Pyrefly; đã là type checker mặc định và triển khai rộng nhất tại OpenAI. [[2026-12-02_radar_Ty_10_Fast_Python_type_checker|nguồn]]
 - Show HN: sách 'Learning to Play Vim' — hướng dẫn Vim từ nền tảng đến nâng cao, viết trong 4 năm. [[2026-11-27_radar_Show_HN_I_wrote_an_entire_Vim_|nguồn]]
 - Bài 'SSH is a GUI framework': SSH là luồng byte mã hoá, đa kênh, có sẵn trên mọi máy — dùng được làm nền giao diện ứng dụng qua terminal. [[2026-11-26_radar_SSH_is_a_GUI_framework|nguồn]]
-- Raph Levien: 'Advice for the next 100 Rust GUIs' — khoảng 20 bộ công cụ GUI Rust ra đời trong 4,5 năm qua, mối quan tâm đang tăng nhanh. [[2026-11-22_radar_Advice_for_the_next_100_Rust_G|nguồn]]
+- Raph Levien: 'Advice for the next 100 Rust GUIs' — khoảng 20 bộ công cụ [[Radar — Công cụ và Framework phát triển AI|GUI]] Rust ra đời trong 4,5 năm qua, mối quan tâm đang tăng nhanh. [[2026-11-22_radar_Advice_for_the_next_100_Rust_G|nguồn]]
 - Alloy CSS (Show HN): dialog, menu, tab vẫn hoạt động khi tắt JavaScript. [[2026-11-21_radar_Show_HN_Alloy_CSS_dialogs_menu|nguồn]]
 
 ## Nguồn (13)

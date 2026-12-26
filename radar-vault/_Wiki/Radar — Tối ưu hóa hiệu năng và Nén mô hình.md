@@ -11,7 +11,7 @@ aliases:
 - StaVER
 - TMT
 - Diffusion Model
-updated: '2026-12-25'
+updated: '2026-12-26'
 status: draft
 source_count: 7
 ---
@@ -42,6 +42,7 @@ source_count: 7
 - [[2026-12-23_radar_StrandLift_Real-Time_Hair_Simu|StrandLift: Real-Time Hair Simulation with Sparse Neural Prediction and Contact Correction]] · [link](https://arxiv.org/abs/2612.31944) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tối ưu hóa Hiệu năng và Tài nguyên AI]]
 - [[Radar — Tối ưu hóa suy luận và kiến trúc mô hình]]
 - [[Radar — Nén mô hình — lượng tử hoá linh hoạt, tỉa expert và embedding (chi tiết)]]
 - [[Radar — Thị giác Máy tính, Xử lý Video và Tái tạo Hình ảnh]]

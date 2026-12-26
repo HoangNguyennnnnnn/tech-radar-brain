@@ -16,7 +16,7 @@ updated: '2026-10-15'
 
 ## Tổng hợp đầy đủ
 
-Nhóm này tập trung vào hiệu năng hệ thống. **DeepGEMM** cung cấp các nhân tính toán hiệu suất cao cho GPU. **Velxio** cho phép giả lập nhiều loại board mạch nhúng ngay trên trình duyệt. **AnyPS5** là một nỗ lực kỹ thuật nhằm chạy các file thực thi PS5 trên Windows/Linux mà không cần giả lập hoàn toàn. **RAD Debugger** hướng tới việc tạo ra một trình gỡ lỗi native, đồ họa, đa tiến trình cho [[Radar — Hệ điều hành & Tương tác người dùng|Windows]].
+Nhóm này tập trung vào hiệu năng hệ thống. **DeepGEMM** cung cấp các nhân tính toán hiệu suất cao cho GPU. **Velxio** cho phép giả lập nhiều loại board mạch nhúng ngay trên trình duyệt. **AnyPS5** là một nỗ lực kỹ thuật nhằm chạy các file thực thi [[Radar — Lập trình viên sử dụng Claude AI hỗ trợ bẻ khóa PlayStation 5|PS5]] trên Windows/Linux mà không cần giả lập hoàn toàn. **RAD Debugger** hướng tới việc tạo ra một trình gỡ lỗi native, đồ họa, đa tiến trình cho [[Radar — Hệ điều hành & Tương tác người dùng|Windows]].
 
 ## Nguồn (8)
 - [[2026-10-12_radar_GLinnik21plx-native|GLinnik21/plx-native]] · [link](https://github.com/GLinnik21/plx-native)

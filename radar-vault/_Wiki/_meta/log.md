@@ -8435,3 +8435,62 @@ orphan=0 broken=0 stale=0
 → nối Radar — Ứng dụng robot nhân dạng Digit trong quốc phòng và sản xuất, Radar — Thương mại hóa và đầu tư robot trong kho vận logistics (chi tiết), Radar — Thương mại hóa và đầu tư robot trong kho vận logistics
 
 ## [2026-12-25] repair | 6 trang · gỡ 0 file lạ
+
+## [2026-12-26] radar | 21 note
+→ mode=llm · 5 cập nhật · 10 archived · hàng đợi: 240 tin (174 vào chủ đề, 66 bỏ sót) · còn chờ 304
+
+## [2026-12-26] evolve | Radar — Bảo mật và Kiểm soát AI Agent
+→ nối Radar — Khung quản trị và an toàn chính sách cho AI Agent (chi tiết), Radar — Prompt injection và tấn công nhắm agent dùng tool, Radar — Vấn đề và Rủi ro trong AI
+
+## [2026-12-26] evolve | Radar — Tối ưu hóa Hiệu năng và Tài nguyên AI
+→ nối Radar — Nén bộ nhớ KV-Cache tự động cho mô hình ngôn ngữ lớn, Radar — Tối ưu hóa hiệu năng và Nén mô hình, Radar — Tối ưu hóa suy luận và kiến trúc mô hình
+
+## [2026-12-26] evolve | Radar — Tin tức Sản phẩm và Hệ sinh thái
+→ nối Radar — Mô hình looped và recurrent-depth — lặp lớp để suy luận nhiều hơn mỗi token
+
+## [2026-12-26] evolve | Radar — Tối ưu hóa và Nén mô hình AI
+→ nối Radar — Kỹ thuật Định lượng và Nén Trọng số Mô hình AI
+
+## [2026-12-26] evolve | Radar — Robot, AI Thể hóa & Bộ nhớ Mô hình Thế giới
+→ nối Radar — Robot học và Điều khiển Embodied AI (chi tiết), Radar — Mô hình thế giới trong dự đoán động lực học robot (chi tiết), Radar — Điều hướng và Tác nhân tự hành (Navigation & Agents)
+
+## [2026-12-26] evolve | Radar — An toàn và Bảo mật mô hình AI
+→ nối Radar — Bảo mật và An toàn mô hình AI, Radar — Kiểm chứng, Bảo mật và Quản trị AI, Radar — Rủi ro và bảo mật trong AI
+
+## [2026-12-26] evolve | Radar — Robot Manipulation & World Models
+→ nối Radar — Mô hình thế giới trong dự đoán động lực học robot, Radar — Mô hình hóa vật lý C-PHAST và tương tác 3D Gaussian Splatting (3DGS)
+
+## [2026-12-26] evolve | Radar — Tác nhân AI và Tự cải tiến (Agentic Systems & RSI)
+→ nối Radar — Tự cải tiến Khứ hồi cho Agent AI (Agent RSI) (chi tiết), Radar — Tự cải tiến Khứ hồi cho Agent AI (Agent RSI), Radar — Tác nhân AI (AI Agents) và Tự động hóa quy trình
+
+## [2026-12-26] evolve | Radar — Mô hình Đa phương thức (MLLM) & Đọc hiểu Hình ảnh Chuyên sâu
+→ nối Radar — Tổng hợp và Xử lý dữ liệu đa phương thức, Radar — Biểu diễn và giải mã tri thức đa phương tiện Vision-Language, Radar — Computer Vision & Data Processing
+
+## [2026-12-26] evolve | Radar — Công nghệ Full-Duplex và Tương tác giọng nói
+→ nối Radar — Google DeepMind ra mắt mô hình Gemini Live 1 và Gemini Live Duplex 1, Radar — Ra mắt mô hình giọng nói GPT-Live-1.2 tích hợp video thời gian thực
+
+## [2026-12-26] evolve | Radar — Quy định, Đạo đức và Tác động xã hội
+→ nối Radar — Quy định và chính sách AI, Radar — Tranh Chấp Pháp Lý Về Bản Quyền, Quyền Sớm Trẻ Em và AI Trong Giáo Dục, Radar — Chính sách công nghệ, đời sống số và kỹ thuật hệ thống
+
+## [2026-12-26] evolve | Radar — Khoa học dữ liệu và Mô hình chuyên biệt (Scientific AI)
+→ nối Radar — Mô hình nền tảng và Nghiên cứu AI
+
+## [2026-12-26] evolve | Radar — Mô hình nền tảng và Nghiên cứu AI
+→ nối Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI (chi tiết), Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI, Radar — Phân tích Tín hiệu Sinh học, Thị giác-Âm thanh và Nâng cao Chất lượng Ảnh
+
+## [2026-12-26] evolve | Radar — Quản trị rủi ro và An toàn AI
+→ nối Radar — Quản trị và an toàn AI, Radar — An toàn, Đạo đức và Rủi ro AI, Radar — Rủi ro, An toàn và Tranh cãi AI (chi tiết)
+
+## [2026-12-26] evolve | Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ
+→ nối Radar — Hệ sinh thái và công cụ hỗ trợ AI Coding Agent, Radar — Hệ sinh thái AI Agent & Công cụ điều phối, Radar — Môi trường đa Agent và Đồng nghiệp AI trên Desktop
+
+## [2026-12-26] evolve | Radar — Phát triển mô hình AI và Hiệu năng
+→ nối Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp, Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude), Radar — Cập nhật Thị trường và Biến động Chi phí Mô hình AI
+
+## [2026-12-26] evolve | Radar — Phần cứng, Chip và Hạ tầng AI
+→ nối Radar — Tranh Chấp Chuỗi Cung Ứng Chip AI, Kiểm Soát Xuất Khẩu và Thiếu Hụt Lao Động (chi tiết), Radar — Chuỗi cung ứng chip AI toàn cầu và thế giằng co công nghệ, Radar — Hạ tầng dữ liệu và phần cứng AI
+
+## [2026-12-26] evolve | Radar — Công cụ và Tiện ích phần mềm (Open Source)
+→ nối Radar — Công cụ phát triển & Tiện ích hệ thống, Radar — Dự án phần mềm và phần cứng mã nguồn mở, Radar — Tối ưu hóa kiến trúc ứng dụng OpenCode với ngôn ngữ Rust
+
+## [2026-12-26] repair | 1 trang · gỡ 0 file lạ

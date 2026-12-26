@@ -31,7 +31,7 @@ updated: '2026-12-15'
 - LLM viết code khoa học: FEM-Bench mở rộng lên 17 tác vụ phần tử hữu hạn [[2026-11-21_radar_Scientific_Coding_with_Large_L|nguồn]]; kính hiển vi huỳnh quang [[2026-11-21_radar_lambdaSplit_Self-Supervised_Co|nguồn]]; truy xuất dữ liệu vũ trụ học [[2026-11-21_radar_Searching_the_Pareto_Front_Mul|nguồn]].
 - Điền tín hiệu chẩn đoán thiếu trong plasma nhiệt hạch mà vẫn giữ dấu hiệu bất ổn (HELIOS) [[2026-12-03_radar_HELIOS_Generative_Multi-modal_|nguồn]].
 - Mô hình nơ-ron giữ đúng vật lý: đóng mô men cho truyền bức xạ [[2026-12-03_radar_Machine_Learning_Moment_Closur|nguồn]]; toán tử symplectic cho PDE Hamilton [[2026-12-03_radar_SympNO_Intrinsic_structure-pre|nguồn]].
-- Điểm hoà vốn khi PINN/PINO thay mô phỏng phần tử hữu hạn cho tấm composite hàng không [[2026-12-03_radar_What_Parameter_and_Boundary-Op|nguồn]]; dự đoán tính chất hỗn hợp như điện giải pin [[2026-12-03_radar_Predicting_Multicomponent_Mixt|nguồn]].
+- Điểm hoà vốn khi PINN/PINO thay mô phỏng phần tử hữu hạn cho tấm composite hàng không [[2026-12-03_radar_What_Parameter_and_Boundary-Op|nguồn]]; dự đoán tính chất hỗn hợp như điện giải [[Radar — Ứng dụng AI trong thiết kế và phát minh vật liệu mới|pin]] [[2026-12-03_radar_Predicting_Multicomponent_Mixt|nguồn]].
 
 ## Chi tiết
 

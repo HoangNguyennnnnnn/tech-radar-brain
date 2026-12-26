@@ -28,7 +28,7 @@ updated: '2026-10-07'
 - **[[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)|Agno]]** và **VoltAgent** ra mắt các nền tảng kỹ nghệ Agent toàn diện từ SDK phát triển đến bảng điều khiển vận hành (Ops Console).
 - **InferenceX** công bố **AgentX**, bảng [[Radar — Sự trỗi dậy của Tác nhân AI (AI Agents) và Đánh giá Hiệu năng|đánh giá hiệu năng]] Agent mã nguồn mở đầu tiên trên thế giới hỗ trợ ngữ cảnh dài hơn 1 triệu token.
 - **iFixAi** giới thiệu công cụ kiểm toán độc lập cho AI Agent, đánh giá dựa trên KPI doanh nghiệp thay vì chỉ đo lường kỹ thuật.
-- **RedAmon** đạt tỷ lệ giải quyết 97.1% trên bộ kiểm thử bảo mật web XBOW hoàn toàn tự động không cần con người can thiệp.
+- **RedAmon** đạt tỷ lệ giải quyết 97.1% trên bộ [[Radar — Fortra thâu tóm Shinobi Security mở rộng kiểm thử xâm nhập tự động|kiểm thử bảo mật]] web XBOW hoàn toàn tự động không cần con người can thiệp.
 
 ## Chi tiết
 

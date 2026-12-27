@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -18,3 +22,6 @@ Dữ liệu mới ghi nhận sự trỗi dậy áp đảo của các mô hình A
 
 ## Nguồn (1)
 - [[2026-12-15_radar_Open-weight_models_took_62_of_|😺 Open-weight models took 62% of AI traffic]] · [link](https://www.theneuron.ai/newsletter/open-weight-models-took-62-of-ai-traffic/) · 📅 2026-12-13T18:30:18.743Z
+
+## Liên quan
+- [[Radar — Các xu hướng kiến trúc AI cốt lõi định hình năm 2026]]

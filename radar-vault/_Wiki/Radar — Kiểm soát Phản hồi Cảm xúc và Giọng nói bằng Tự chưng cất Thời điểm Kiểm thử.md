@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - SOFT
 - Speech Language Models
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-18
+updated: '2026-12-27'
 ---
 
 # Kiểm soát Phản hồi Cảm xúc và Giọng nói bằng Tự chưng cất Thời điểm Kiểm thử
@@ -33,3 +33,6 @@ updated: 2026-12-18
 
 ## Nguồn (1)
 - [[2026-12-18_radar_Internalizing_the_Unspoken_Tes|Internalizing the Unspoken: Test-Time Self-Distillation for Implicit Response Control in Speech Language Models]] · [link](https://arxiv.org/abs/2612.25816) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Ảnh hưởng của độ bất định và độ mịn nhãn đến hiệu chỉnh mô hình]]

@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 10
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-10-27'
-status: draft
-source_count: 10
 ---
 
 # Tự động hóa & Điều khiển thiết bị bằng AI — Chi tiết

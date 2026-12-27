@@ -13,7 +13,7 @@ aliases:
 - Asset Allocation
 - GPT-5.6-Luna
 - Claude-Sonnet-5.5
-updated: '2026-12-22'
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -42,5 +42,6 @@ source_count: 1
 - [[2026-12-22_radar_Verify_Before_You_Sign_Benchma|Verify Before You Sign: Benchmark Sensitivity and Tool-Output Deference in LLM Portfolio Advice]] · [link](https://arxiv.org/abs/2612.29821) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tính thiếu ổn định trong tư vấn tài chính cá nhân của LLM]]
 - [[Radar — Đánh giá tác động thao túng của mô hình AI theo tiêu chuẩn Ủy ban Châu Âu]]
 - [[Radar — Rủi ro từ giải thích của AI Agent đối với cổng kiểm duyệt (Action Gate)]]

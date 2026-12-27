@@ -11,7 +11,7 @@ aliases:
 - HiTRI
 - Queue Fidelity
 - AI Detection
-updated: '2026-12-20'
+updated: '2026-12-27'
 status: draft
 source_count: 4
 ---
@@ -38,4 +38,5 @@ source_count: 4
 - [[2026-12-17_radar_Global_Fidelity_Hides_Queue_Ch|Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review]] · [link](https://arxiv.org/abs/2612.23208) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Công nghệ xử lý đa phương thức, Diffusion và nhận diện hình ảnh]]
 - [[Radar — Ứng dụng LSTM-Autoencoder trong phát hiện gian lận thẻ tín dụng]]

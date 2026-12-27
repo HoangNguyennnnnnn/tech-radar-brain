@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-25'
+updated: '2026-12-27'
 ---
 
 # Lỗ hổng an toàn mô hình do nghẽn định tuyến trong các đầu chú ý (Attention
@@ -42,6 +42,8 @@ updated: '2026-12-25'
 - [[2026-12-22_radar_Safety_Fragility_Is_a_Routing_|Safety Fragility Is a Routing Problem: The Attention Bottleneck Between Harm Detection and Refusal]] · [link](https://arxiv.org/abs/2612.29802) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Thiên vị và rủi ro bỏ qua ràng buộc của LLM trong tuyển dụng và bảo mật]]
+- [[Radar — Rủi ro mất an toàn và tính hợp lệ khi can thiệp LLM đa ngôn ngữ]]
 - [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent]]
 - [[Radar — Nhược điểm và hạn chế trong hành vi, lập luận của mô hình ngôn ngữ lớn]]
 - [[Radar — Sự Bất ổn Phân loại Theo Dạng Diễn đạt Trong Phân luồng Y tế Bằng LLM]]

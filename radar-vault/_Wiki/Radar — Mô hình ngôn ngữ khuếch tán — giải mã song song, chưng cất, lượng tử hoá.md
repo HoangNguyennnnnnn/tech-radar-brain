@@ -15,7 +15,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-12-22'
+updated: '2026-12-27'
 ---
 
 # Mô hình ngôn ngữ khuếch tán — giải mã song song, chưng cất, lượng tử hoá
@@ -47,5 +47,6 @@ updated: '2026-12-22'
 - [[2026-11-21_radar_Supportive_Token_Revealing_for|Supportive Token Revealing for Fast Diffusion Language Model Decoding]] · [link](https://arxiv.org/abs/2606.04236) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình ngôn ngữ khuếch tán liên tục vượt trội hơn GPT trong nhiệm vụ thông minh]]
 - [[Radar — Mô hình TriAD tích hợp Tự hồi quy và Khuếch tán trên một bộ khung AI]]
 - [[Radar — Tăng tốc và tối ưu hóa kiến trúc Transformer và Diffusion Language Models]]

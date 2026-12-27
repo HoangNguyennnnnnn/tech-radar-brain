@@ -11,7 +11,7 @@ aliases:
 - Knowledge Graph
 - Unified Multimodal Embedding
 - Cross-Modal Retrieval
-updated: '2026-12-12'
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -35,6 +35,7 @@ source_count: 1
 - [[2026-12-10_radar_GMM-RAGA_Cross-Modal_Retrieval|GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding]] · [link](https://arxiv.org/abs/2612.14382) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tiến bộ trong RAG và truy xuất tài liệu thị giác (Visual Document Retrieval)]]
 - [[Radar — Chỉnh sửa tri thức cục bộ trên mô hình Graph Transformer]]
 - [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker]]
 - [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker (chi tiết)]]

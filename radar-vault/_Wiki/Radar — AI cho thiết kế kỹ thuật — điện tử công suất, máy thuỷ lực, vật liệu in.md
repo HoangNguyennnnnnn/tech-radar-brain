@@ -14,7 +14,7 @@ aliases:
 - ArchLang
 - CAD tham số
 - mặt bằng nhà
-updated: '2026-12-21'
+updated: '2026-12-27'
 status: draft
 source_count: 5
 ---
@@ -43,6 +43,7 @@ source_count: 5
 - [[2026-11-21_radar_Process-Knowledge-Guided_Laten|Process-Knowledge-Guided Latent Diffusion for Generative Design of Porous Architectures: A Case Study in Aerosol Jet Printing]] · [link](https://arxiv.org/abs/2611.25264) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — CADFlow- Benchmark đánh giá Agent AI trong thiết kế kỹ thuật CAD]]
 - [[Radar — Khung kiểm toán thiết kế cơ khí đa agent (Auditable Mechanical Design)]]
 - [[Radar — AI Agent trong thiết kế cơ khí, công nghiệp và hệ thống kỹ thuật]]
 - [[Radar — Mô phỏng vật lý và thiết kế công nghiệp bằng AI]]

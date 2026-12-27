@@ -12,7 +12,7 @@ aliases:
 - Spectral Filters
 - Diffusion Kernel
 - Joule Law
-updated: '2026-12-15'
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -36,4 +36,5 @@ source_count: 1
 - [[2026-12-15_radar_Neural_Networks_for_the_Repres|Neural Networks for the Representation of Physical Systems: What Do They Learn?]] · [link](https://arxiv.org/abs/2612.17617) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Nén toán tử mạng Neural bằng QTT cho mô phỏng Từ thủy động lực 3D]]
 - [[Radar — Học máy cho khoa học và kỹ thuật — PINN, toán tử nơ-ron, mô phỏng vật lý]]

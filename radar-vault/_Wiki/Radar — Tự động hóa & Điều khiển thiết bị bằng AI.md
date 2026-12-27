@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - ARTEMIS
 - ASPIRE
@@ -12,9 +6,15 @@ aliases:
 - Decepticon
 - PlxNative
 - LiteBox
-updated: '2026-10-27'
-status: draft
 source_count: 10
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-27'
 ---
 
 # Tự động hóa & Điều khiển thiết bị bằng AI

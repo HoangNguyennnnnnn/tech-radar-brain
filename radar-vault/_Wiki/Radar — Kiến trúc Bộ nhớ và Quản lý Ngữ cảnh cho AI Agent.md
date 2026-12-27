@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - GAPMem
 - EchoMem
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-05
+updated: '2026-12-27'
 ---
 
 # Kiến trúc Bộ nhớ và Quản lý Ngữ cảnh cho AI Agent
@@ -37,3 +37,6 @@ updated: 2026-12-05
 - [[2026-12-05_radar_EchoMem_Evaluating_Implicit_As|EchoMem: Evaluating Implicit Associations in Long-Term Conversational Assistants]] · [link](https://arxiv.org/abs/2612.05380) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 - [[2026-12-05_radar_ESTA-Mem_Compiling_Multi-Agent|ESTA-Mem: Compiling Multi-Agent Trajectories into Auditable Memory for High-Resolution Visual Reasoning]] · [link](https://arxiv.org/abs/2612.05939) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 - [[2026-12-05_radar_E2Mem_Learning_to_Evolve_Agent|E2Mem: Learning to Evolve Agentic Memory Efficiently via Reasoning within Semantic Boundaries]] · [link](https://arxiv.org/abs/2612.05645) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Evidence-Gated Memory- Bộ nhớ kiểm chứng bằng chứng cho Agent đa thức thể]]

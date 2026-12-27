@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Plex Client
 - CFW
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-10-17'
+updated: '2026-12-27'
 ---
 
 # Tiện ích & Ứng dụng Chuyên dụng
@@ -57,6 +57,7 @@ updated: '2026-10-17'
 - [[2026-10-07_radar_M-Abozaidesp32-c3-adblock|M-Abozaid/esp32-c3-adblock]] · [link](https://github.com/M-Abozaid/esp32-c3-adblock)
 
 ## Liên quan
+- [[Radar — Ứng dụng phần mềm đa nền tảng và Tiện ích hệ thống]]
 - [[Radar — Trình Phát Đa Phương Tiện & Tiện Ích Đồ Họa Desktop]]
 - [[Radar — Ứng dụng Chuyên biệt và Giải pháp Kỹ thuật]]
 - [[Radar — Ứng dụng và Tiện ích Cục bộ-Riêng tư]]

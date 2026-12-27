@@ -12,7 +12,7 @@ aliases:
 - In-Group Language
 - Low-Resource NLP
 - Lexical Innovation
-updated: '2026-12-05'
+updated: '2026-12-27'
 status: draft
 source_count: 4
 ---
@@ -39,4 +39,5 @@ source_count: 4
 - [[2026-12-05_radar_Data_Diversity_Matters_How_Var|Data Diversity Matters: How Varied Data Mixtures Lead to Robust Pretrained Language Models for Luxembourgish]] · [link](https://arxiv.org/abs/2612.04461) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Đánh giá khả năng phát hiện ngôn từ thù ghét của các LLM nhỏ tiếng Tây Ban Nha]]
 - [[Radar — Xử lý Ngôn ngữ Tự nhiên, Xử lý Giọng nói và Retrieval cho Ngôn ngữ Ít tài nguyên]]

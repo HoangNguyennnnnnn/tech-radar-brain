@@ -11,7 +11,7 @@ aliases:
 - Hindi Sentiment Analysis
 - Quantum Residual
 - Quantum NLP
-updated: '2026-12-22'
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -36,4 +36,5 @@ source_count: 1
 - [[2026-12-22_radar_When_Does_Grammar_Help_Quantum|When Does Grammar Help Quantum Natural Language Processing? A Controlled Study of Hindi Sentiment and Negation]] · [link](https://arxiv.org/abs/2612.30698) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Đánh giá khả năng phát hiện ngôn từ thù ghét của các LLM nhỏ tiếng Tây Ban Nha]]
 - [[Radar — Khả năng học cấu trúc điền ô trống của mô hình ngôn ngữ]]

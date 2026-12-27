@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-18
+updated: '2026-12-27'
 ---
 
 # Dịch vụ tối ưu hóa agent Gemini trong lĩnh vực y tế của Cognizant — Chi tiết
@@ -24,3 +24,6 @@ Hệ thống ứng dụng nền tảng "[[Radar — Dịch vụ tối ưu hóa a
 
 ## Nguồn (1)
 - [[2026-12-18_radar_Cognizant_launches_optimizatio|Cognizant launches optimization service for Gemini CX agents in healthcare]] · [link](https://digestai.news/story/cognizant-launches-optimization-service-for-gemini-cx-agents-in-health?utm_source=rss) · 📅 Wed, 16 Dec 2026 17:25:02 GMT
+
+## Liên quan
+- [[Radar — Gemini DemoLab- Bộ kỹ năng lập trình giao diện cho Agent]]

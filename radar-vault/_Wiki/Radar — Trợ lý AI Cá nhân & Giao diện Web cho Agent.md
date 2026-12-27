@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - QwenPaw
 - OpenClaw
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-07-31'
+updated: '2026-12-27'
 ---
 
 # Trợ lý AI Cá nhân & Giao diện Web cho Agent
@@ -40,6 +40,7 @@ updated: '2026-07-31'
 - [[2026-07-29_radar_moeru-aiairi|moeru-ai/airi]] · [link](https://github.com/moeru-ai/airi)
 
 ## Liên quan
+- [[Radar — Môi trường đa Agent và Đồng nghiệp AI trên Desktop]]
 - [[Radar — Hệ sinh thái Agent lập trình & Công cụ hỗ trợ]]
 - [[Radar — Hệ sinh thái AI Agent & Khung điều phối cho Lập trình]]
 - [[Radar — Ứng dụng AI cá nhân & Công cụ hỗ trợ đời sống]]

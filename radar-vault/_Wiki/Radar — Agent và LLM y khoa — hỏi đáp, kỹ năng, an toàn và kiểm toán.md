@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - LLM y khoa
 - agent lâm sàng
@@ -18,7 +17,8 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-20'
+type: note
+updated: '2026-12-27'
 ---
 
 # Agent và LLM y khoa — hỏi đáp, kỹ năng, an toàn và kiểm toán
@@ -27,7 +27,7 @@ updated: '2026-12-20'
 
 ## Vấn đề
 
-- Benchmark y khoa đưa sẵn hồ sơ đầy đủ nên thổi phồng năng lực: mô hình hàng đầu đạt 227–228/228 khi có sẵn xét nghiệm nhưng còn 107–203/228 khi phải tự chọn xét nghiệm đầu tiên [[2026-12-03_radar_DoctorGym_Beyond_Complete-Char|nguồn]]. · 🗓 2026-12-04
+- Benchmark [[Radar — Rủi ro LLM Y tế từ bỏ tư vấn an toàn trước áp lực của bệnh nhân|y khoa]] đưa sẵn hồ sơ đầy đủ nên thổi phồng năng lực: mô hình hàng đầu đạt 227–228/228 khi có sẵn xét nghiệm nhưng còn 107–203/228 khi phải tự chọn xét nghiệm đầu tiên [[2026-12-03_radar_DoctorGym_Beyond_Complete-Char|nguồn]]. · 🗓 2026-12-04
 - LLM ước tính số liệu y tế chưa công bố: tốt nhất chỉ lệch dưới 10% ở 49% câu hỏi, sai số có hệ thống và giống nhau giữa các hãng [[2026-12-03_radar_Language_models_as_blind_estim|nguồn]]. · 🗓 2026-12-04
 
 ## Điểm chính
@@ -68,6 +68,7 @@ updated: '2026-12-20'
 - [[2026-11-21_radar_A_System_1_Decision_Model_for_|A System 1 Decision Model for Medical Multiple-Choice Questions Built on Frozen Language Models]] · [link](https://arxiv.org/abs/2611.23832) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Rủi ro LLM Y tế từ bỏ tư vấn an toàn trước áp lực của bệnh nhân]]
 - [[Radar — Phương pháp trích xuất chứng cứ và tối ưu hóa LLM trong phân tích dữ liệu y tế]]
 - [[Radar — Sự Bất ổn Phân loại Theo Dạng Diễn đạt Trong Phân luồng Y tế Bằng LLM]]
 - [[Radar — Ứng dụng Mô hình Ngôn ngữ và Đánh giá AI trong Y tế]]

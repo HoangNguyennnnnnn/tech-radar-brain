@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - LLM-as-a-Judge
 - Response-Strategy Alignment
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-18'
+updated: '2026-12-27'
 ---
 
 # Độ Tin cậy Hạn chế của LLM-as-a-Judge Trong Đánh giá Chiến lược Hội thoại
@@ -40,6 +40,7 @@ updated: '2026-12-18'
 - [[2026-12-18_radar_Knowing_How_to_Respond_Respons|Knowing How to Respond: Response-Strategy Alignment and LLM-as-a-Judge Reliability]] · [link](https://arxiv.org/abs/2612.26537) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Rủi ro mất an toàn và tính hợp lệ khi can thiệp LLM đa ngôn ngữ]]
 - [[Radar — LLM và sức khoẻ tâm thần — lệ thuộc cảm xúc, an toàn trong hỗ trợ tâm lý]]
 - [[Radar — Đánh giá Độ tin cậy và Sự Căn chỉnh của Mô hình LLM (chi tiết)]]
 - [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa]]

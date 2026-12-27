@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Local Models
 - MLX LM
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-12-07'
+updated: '2026-12-27'
 ---
 
 # Sự phát triển của các mô hình AI chạy cục bộ
@@ -37,6 +37,8 @@ updated: '2026-12-07'
 - [[2026-12-07_radar_andrewyngopenworker|andrewyng/openworker]] · [link](https://github.com/andrewyng/openworker)
 
 ## Liên quan
+- [[Radar — Xu hướng thu hẹp khoảng cách năng lực của các mô hình mở chạy cục bộ]]
+- [[Radar — So sánh hiệu năng LLM cục bộ trên máy Mac tiêu dùng với AI đám mây]]
 - [[Radar — Tối ưu hóa LLM & Xử lý âm thanh trên Apple Silicon]]
 - [[Radar — Hạ tầng phần cứng và Chạy AI cục bộ]]
 - [[Radar — Tối ưu hóa và Hiệu suất LLM cục bộ]]

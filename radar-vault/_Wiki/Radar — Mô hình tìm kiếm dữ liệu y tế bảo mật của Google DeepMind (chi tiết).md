@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-12-18'
+updated: '2026-12-27'
 ---
 
 # Mô hình tìm kiếm dữ liệu y tế bảo mật của Google DeepMind — Chi tiết
@@ -26,4 +26,5 @@ Mô hình hiện được phát hành trên các nền tảng [[Hugging Face]], 
 - [[2026-12-18_radar_Google_DeepMind_releases_local|Google DeepMind releases local search model for private medical data]] · [link](https://www.aiaffairs.com/technology/google-deepmind-embeddinggemma-biomedicine-search/) · 📅 Thu, 17 Dec 2026 19:30:56 +0000
 
 ## Liên quan
+- [[Radar — Mô hình AI và bộ dữ liệu chuyên biệt cho Y tế, Sinh học và AAC]]
 - [[Radar — Phát triển & Tối ưu hóa mô hình AI]]

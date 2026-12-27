@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Show HN
 - mã nguồn mở
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: 2026-12-03
+updated: '2026-12-27'
 ---
 
 # Ứng dụng mã nguồn mở thú vị trên Show HN — desktop, bản đồ, giả lập
@@ -43,3 +43,6 @@ updated: 2026-12-03
 - [[2026-11-21_radar_Winedroid_run_Android_apps_wit|Winedroid – run Android apps without Android (WASM demo)]] · [link](https://winedroid.soham.sh/demo/) · 📅 Fri, 20 Nov 2026 19:30:16 +0000
 - [[2026-11-21_radar_Show_HN_Fast_deterministic_nat|Show HN: Fast deterministic natural language search for OpenStreetMap data]] · [link](https://hippomaps.ch/?q=cafes+by+the+Limmat+100+m+from+the+lake+in+zurich#map=15.02/47.36708/8.54935) · 📅 Thu, 19 Nov 2026 15:16:02 +0000
 - [[2026-11-21_radar_Show_HN_Take_Voyager_1_apart_d|Show HN: Take Voyager 1 apart, down to a single memory chip]] · [link](https://rshekhar.com/voyager/) · 📅 Wed, 18 Nov 2026 16:18:51 +0000
+
+## Liên quan
+- [[Radar — Ứng dụng phần mềm đa nền tảng và Tiện ích hệ thống]]

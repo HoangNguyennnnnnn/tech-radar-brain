@@ -11,7 +11,7 @@ aliases:
 - Appellate Courts
 - Pitch and Loudness
 - LLM Stance Analysis
-updated: '2026-12-15'
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -35,4 +35,5 @@ source_count: 1
 - [[2026-12-15_radar_Reading_the_Bench_Forecasting_|Reading the Bench: Forecasting Appellate Outcomes from Judges' Words and Voices with Large Language Models]] · [link](https://arxiv.org/abs/2612.17521) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Kỹ thuật Ensembling giảm tính không xác định của LLM Judge]]
 - [[Radar — Dự báo bạo lực gia đình bằng học máy]]

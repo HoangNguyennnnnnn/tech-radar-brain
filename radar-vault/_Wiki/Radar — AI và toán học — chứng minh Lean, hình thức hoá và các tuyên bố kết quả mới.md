@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-12-18'
+updated: '2026-12-27'
 ---
 
 # AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới
@@ -46,6 +46,8 @@ updated: '2026-12-18'
 - [[2026-11-23_radar_Progress_map_for_the_Lean_form|Progress map for the Lean formalization of Alessandro Masullo's manuscript]] · [link](https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3) · 📅 Sun, 22 Nov 2026 23:12:10 +0000
 
 ## Liên quan
+- [[Radar — Thư viện Toán học Hình học lượng tử Lean 4 từ Anthropic]]
+- [[Radar — Kiểm chứng tính Turing Complete của Transformer chú ý tuyến tính bằng Lean 4]]
 - [[Radar — Kiểm chứng chính xác mã máy giao thức Signal bằng AI]]
 - [[Radar — Kiểm chứng định lý toán học bằng Lean và Claude Code]]
 - [[Radar — Nghiên cứu toán học thuần túy về giả thuyết abc]]

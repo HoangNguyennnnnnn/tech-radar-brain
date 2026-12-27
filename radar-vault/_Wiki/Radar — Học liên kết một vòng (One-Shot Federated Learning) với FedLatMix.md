@@ -11,7 +11,7 @@ aliases:
 - Latent Mixing
 - Knowledge Distillation
 - Data Privacy
-updated: '2026-12-15'
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -35,6 +35,7 @@ source_count: 1
 - [[2026-12-15_radar_Mix_Once_Learn_Together_Budget|Mix Once, Learn Together: Budgeted Latent Mixing for One-Shot Federated Learning]] · [link](https://arxiv.org/abs/2612.17569) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Latent-R1- Suy luận hỗn hợp hiệu quả với mã ẩn rời rạc]]
 - [[Radar — Học Máy Liên kết & Bảo mật Quyền Riêng tư (chi tiết)]]
 - [[Radar — Học Máy Liên kết & Bảo mật Quyền Riêng tư]]
 - [[Radar — Hệ thống luồng dữ liệu Millrace huấn luyện mô hình dự đoán (Draft Model)]]

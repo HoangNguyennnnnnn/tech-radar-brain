@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Claude Code
 - MCP
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-22'
+updated: '2026-12-27'
 ---
 
 # Tiện ích mở rộng & Giao diện quản lý cho Claude Code và Codex
@@ -45,4 +45,5 @@ updated: '2026-09-22'
 - [[2026-09-20_radar_NanmiCodercc-haha|NanmiCoder/cc-haha]] · [link](https://github.com/NanmiCoder/cc-haha)
 
 ## Liên quan
+- [[Radar — Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent]]
 - [[Radar — Hệ sinh thái Công cụ và Tiện ích cho Claude Code & Codex]]

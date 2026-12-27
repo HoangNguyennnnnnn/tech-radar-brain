@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - FinVeriQA
 - XBRL
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2026-12-27'
 ---
 
 # LLM trong tài chính, đấu giá quảng cáo và thẩm định doanh nghiệp
@@ -43,3 +43,6 @@ updated: 2026-12-04
 - [[2026-11-24_radar_How_Much_of_a_Calculation-Erro|How Much of a Calculation-Error Rate Is Not Arithmetic: Auditing the FinReason Cup 2026 Task 3 Metric with a Deterministic Rule System]] · [link](https://arxiv.org/abs/2611.27192) · 📅 Mon, 23 Nov 2026 00:00:00 -0500
 - [[2026-11-24_radar_Do_Companies_Deliver_on_Their_|Do Companies Deliver on Their IPO Claims?]] · [link](https://arxiv.org/abs/2611.27273) · 📅 Mon, 23 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_FinVeriQA_Financial_Research_A|FinVeriQA: Financial Research Agents for Question Answering: Routing, Retrieval, MCP Tool Use, and Provenance-Aware Evidence Verification]] · [link](https://arxiv.org/abs/2611.25071) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tính thiếu ổn định trong tư vấn tài chính cá nhân của LLM]]

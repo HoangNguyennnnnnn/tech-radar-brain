@@ -12,7 +12,7 @@ aliases:
 - Sandbox Runtime
 - uzu
 - Omnigraph
-updated: '2026-11-02'
+updated: '2026-12-27'
 status: draft
 source_count: 6
 ---
@@ -41,5 +41,6 @@ source_count: 6
 - [[2026-10-22_radar_ModernRelayomnigraph|ModernRelay/omnigraph]] · [link](https://github.com/ModernRelay/omnigraph)
 
 ## Liên quan
+- [[Radar — Môi trường đa Agent và Đồng nghiệp AI trên Desktop]]
 - [[Radar — Quản lý Dữ liệu, Ghi chú & Đồng bộ hóa Local-First]]
 - [[Radar — Bảo mật & Kiểm soát AI Agent]]

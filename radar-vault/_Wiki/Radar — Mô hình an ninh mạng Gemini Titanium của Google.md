@@ -14,7 +14,7 @@ aliases:
 - Wiz
 - Chromium
 - Cyber AI
-updated: '2026-12-18'
+updated: '2026-12-27'
 status: draft
 source_count: 7
 ---
@@ -44,5 +44,6 @@ source_count: 7
 - [[2026-12-17_radar_Gemini_Titanium|Gemini Titanium]] · [link](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) · 📅 Wed, 16 Dec 2026 16:03:28 +0000
 
 ## Liên quan
+- [[Radar — Hệ thống AI quản lý chuỗi cung ứng của Google]]
 - [[Radar — Tính năng tạo Skill và tham chiếu tài liệu trên Gemini Chrome]]
 - [[Radar — Quỹ hỗ trợ xác minh giả thuyết khoa học của Google.org]]

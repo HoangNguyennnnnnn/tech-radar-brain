@@ -11,7 +11,7 @@ aliases:
 - Imitation Learning
 - Test-time Reward
 - Expert Closure
-updated: '2026-12-12'
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -35,6 +35,7 @@ source_count: 1
 - [[2026-12-10_radar_Skill_Discovery_as_a_New_Mode_|Skill Discovery as a New Mode of Transcendence in AI models]] · [link](https://arxiv.org/abs/2612.14182) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Sự suy giảm kỹ năng Agent do tự tiến hóa không có phản hồi]]
 - [[Radar — Giới hạn Đo lường và Đạo đức trong AI Nhận diện Cảm xúc]]
 - [[Radar — Đánh giá năng lực theo dõi kiến thức người học]]
 - [[Radar — Nghiên cứu AI- Lý thuyết học máy, thuật toán Bandit, MDP và Causal Discovery]]

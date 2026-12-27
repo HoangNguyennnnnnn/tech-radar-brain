@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-12-17
+updated: '2026-12-27'
 ---
 
 # Các mô hình nền tảng tổng hợp dữ liệu và xử lý tín hiệu chuyên biệt — Chi tiết
@@ -29,3 +29,6 @@ Loạt nghiên cứu tập trung phát triển các mô hình nền tảng (Foun
 - [[2026-12-17_radar_NERVE_Noise-Variability-Robust|NERVE: Noise-Variability-Robust EEG Foundation Model with Soft Electrode-Cortical Interactions]] · [link](https://arxiv.org/abs/2612.23873) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 - [[2026-12-17_radar_Multimodal_Foundation_Models_f|Multimodal Foundation Models for Natural Hazard Monitoring and Forecasting: Methods, Benchmarks, and Perspectives]] · [link](https://arxiv.org/abs/2612.23292) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 - [[2026-12-17_radar_MANTA_Medical_Answers_Natively|MANTA: Medical Answers, Natively from Text And images]] · [link](https://arxiv.org/abs/2612.23439) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — MANTA- Nén ngữ cảnh thích ứng thông tin bằng Matryoshka Tokens]]

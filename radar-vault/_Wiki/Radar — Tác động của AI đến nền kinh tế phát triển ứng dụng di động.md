@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-summary]
-aliases: ["App Store", "Software Scarcity", "Cross-Platform Development", "Apple", "AI Code Generation"]
-updated: 2026-12-25
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+aliases:
+- App Store
+- Software Scarcity
+- Cross-Platform Development
+- Apple
+- AI Code Generation
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -24,3 +33,7 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-25_radar_The_App_Store_and_the_end_of_s|The App Store and the end of software scarcity]] · [link](https://www.manton.org/2026/12/24/the-app-store-and-the.html) · 📅 Thu, 24 Dec 2026 17:56:56 +0000
+
+## Liên quan
+- [[Radar — Nhận thức về giá trị kỹ năng lập trình và tác động của AI trong phát triển phần]]
+- [[Radar — Thảo luận cộng đồng về tương lai nghề nghiệp trong kỷ nguyên AI]]

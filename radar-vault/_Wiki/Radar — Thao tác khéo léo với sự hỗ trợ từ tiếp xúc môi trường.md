@@ -11,7 +11,7 @@ aliases:
 - In-Hand Manipulation
 - Environmental Contacts
 - Shared Autonomy
-updated: '2026-12-21'
+updated: '2026-12-27'
 status: draft
 source_count: 2
 ---
@@ -36,6 +36,8 @@ source_count: 2
 - [[2026-12-16_radar_Intent-Driven_Shared_Autonomy_|Intent-Driven Shared Autonomy Enables In-Hand Manipulation in Dexterous Teleoperation]] · [link](https://arxiv.org/abs/2612.20185) · 📅 Tue, 15 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Thao tác khéo léo bằng robot hai tay và bộ kiểm thử WEDex]]
+- [[Radar — EvoDex- Agent tự tiến hóa cho các thao tác tay robot khéo léo]]
 - [[Radar — Học kỹ năng thao tác khéo léo và tự thích ứng cho robot (chi tiết)]]
 - [[Radar — Học kỹ năng thao tác khéo léo và tự thích ứng cho robot]]
 - [[Radar — Điều khiển bàn tay robot khéo léo và tương tác vật thể]]

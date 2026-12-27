@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["ProgramBench Pro", "QFEA-Bench", "GUI Application Reconstruction", "Quantum Feature Implementation", "Cross-Component Semantics"]
-updated: 2026-12-23
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- ProgramBench Pro
+- QFEA-Bench
+- GUI Application Reconstruction
+- Quantum Feature Implementation
+- Cross-Component Semantics
+updated: '2026-12-27'
 status: draft
 source_count: 2
 ---
@@ -26,3 +35,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-12-23_radar_QFEA-Bench_Benchmarking_LLM-Ba|QFEA-Bench: Benchmarking LLM-Based Agents on Repo-Level Quantum Feature Implementation]] · [link](https://arxiv.org/abs/2612.33073) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 - [[2026-12-23_radar_ProgramBench_Pro_Can_Coding_Ag|ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?]] · [link](https://arxiv.org/abs/2612.33947) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — BenchSage- Tự động khởi tạo Benchmark kiểm thử Agent từ yêu cầu tự nhiên]]

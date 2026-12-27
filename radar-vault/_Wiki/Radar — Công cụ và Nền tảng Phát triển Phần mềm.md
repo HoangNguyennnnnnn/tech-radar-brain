@@ -25,7 +25,7 @@ updated: '2026-09-18'
 
 ## Điểm chính
 
-- Các framework và công cụ phát triển phần mềm tiếp tục được cải tiến về hiệu suất, khả năng mở rộng và trải nghiệm nhà phát triển.
+- Các framework và [[Radar — Hệ điều hành, Lập trình & Công cụ phát triển phần mềm|công cụ phát triển phần mềm]] tiếp tục được cải tiến về hiệu suất, khả năng mở rộng và trải nghiệm nhà phát triển.
 - NestJS là một framework [[Radar — Công cụ và Nền tảng Lập trình & Phát triển Web|Node.js]] tiến bộ cho ứng dụng server-side.
 - Homebrew có giao diện [[Radar — Công cụ và Framework phát triển AI|GUI]] chính thức cho macOS.
 - Clippy là bộ công cụ linting cho Rust, giúp cải thiện chất lượng mã.

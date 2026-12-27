@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-17'
+updated: '2026-12-27'
 ---
 
 # Agent skill — hiệu quả thật, ghép nối và tái dùng an toàn
@@ -41,4 +41,5 @@ updated: '2026-12-17'
 - [[2026-11-21_radar_Continual_Tool-Space_Extension|Continual Tool-Space Extension Learning for Multimodal Agents]] · [link](https://arxiv.org/abs/2611.23810) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Sự suy giảm kỹ năng Agent do tự tiến hóa không có phản hồi]]
 - [[Radar — Khung phát triển, Quản lý & Đánh giá AI Agent (AI Agent Frameworks & Platforms)]]

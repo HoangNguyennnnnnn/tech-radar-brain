@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-23
+updated: '2026-12-27'
 ---
 
 # Khôi phục Attention Sink cho mô hình ngôn ngữ lai Hybrid LLM — Chi tiết
@@ -24,3 +24,6 @@ Nghiên cứu trên 9 dòng mô hình lai phát hiện nguyên nhân: việc man
 
 ## Nguồn (1)
 - [[2026-12-23_radar_ReSink_Why_Retaining_Recurrent|ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM]] · [link](https://arxiv.org/abs/2612.32186) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Điều hướng khái niệm qua trạng thái lặp Hybrid Steering trong LLM]]

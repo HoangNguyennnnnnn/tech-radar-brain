@@ -11,7 +11,7 @@ aliases:
 - VirusTotal
 - SKILL.md
 - Prompt Injection
-updated: '2026-12-18'
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -35,4 +35,5 @@ source_count: 1
 - [[2026-12-12_radar_Gemini_in_Chrome_adds_referenc|Gemini in Chrome adds reference files and auto-skill application]] · [link](https://digestai.news/story/gemini-in-chrome-adds-reference-files-and-auto-skill-application?utm_source=rss) · 📅 Thu, 10 Dec 2026 18:00:00 GMT
 
 ## Liên quan
+- [[Radar — Gemini DemoLab- Bộ kỹ năng lập trình giao diện cho Agent]]
 - [[Radar — Mô hình an ninh mạng Gemini Titanium của Google]]

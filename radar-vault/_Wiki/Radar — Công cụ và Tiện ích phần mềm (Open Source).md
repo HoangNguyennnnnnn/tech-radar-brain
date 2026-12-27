@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Rust
 - Tauri
@@ -12,9 +6,15 @@ aliases:
 - Nightjar
 - Better Auth
 - sccache
-updated: '2026-12-26'
-status: draft
 source_count: 15
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-26'
 ---
 
 # Công cụ và Tiện ích phần mềm (Open Source)
@@ -25,7 +25,7 @@ source_count: 15
 
 - Sự trỗi dậy của các ứng dụng viết bằng Rust: OpenIDEA (IDE), RustyRAR (quản lý file), Smooth (shell Windows 11), Honeydew (studio âm nhạc).
 - Các công cụ tối ưu hóa hiệu năng: sccache (compiler cache), Inferrax (LLM engine cho Apple Silicon).
-- Các dự án cộng đồng: OpenIHU (ứng dụng cho xe Volvo), 3uFPSync (công cụ iOS), Better Auth (framework xác thực).
+- Các dự án cộng đồng: OpenIHU (ứng dụng cho xe Volvo), 3uFPSync (công cụ iOS), [[Radar — Bộ công cụ UI và Authentication cho Web hiện đại|Better Auth]] (framework xác thực).
 
 ## Chi tiết
 

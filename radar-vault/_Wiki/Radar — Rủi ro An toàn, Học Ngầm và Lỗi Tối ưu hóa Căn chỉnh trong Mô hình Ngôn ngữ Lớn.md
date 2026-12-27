@@ -1,24 +1,29 @@
 ---
 type: note
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
 aliases:
 - Subliminal Learning
 - PARRY
 - DPO Bias
 - Cyberbullying Detection
 - Auxiliary-Logit Distillation
-source_count: 5
+- DISA
+- LoopSafeDPO
+- Looped Language Models
+- Recurrent Depth
+- Safety Alignment
+updated: '2026-12-27'
 status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
-updated: '2026-12-25'
+source_count: 7
 ---
 
 # Rủi ro An toàn, Học Ngầm và Lỗi Tối ưu hóa Căn chỉnh trong Mô hình Ngôn ngữ Lớn
 
-> ⚠️ Vấn đề · 5 nguồn · 🗓 🆕 Mới 2026-12-17
+> ⚠️ Vấn đề · 7 nguồn · 🗓 🔄 Cập nhật 2026-12-27
 
 ## Vấn đề
 
@@ -28,16 +33,18 @@ updated: '2026-12-25'
 
 ## Điểm chính
 
-- Tinh chỉnh trên dữ liệu sở thích hỗn hợp (mixture preference) khiến mô hình nhạy cảm gấp 10 lần với việc bị lây nhiễm thuộc tính ẩn từ giáo viên.
-- Hiện tượng truyền thuộc tính ẩn cũng xuất hiện ở cấp độ biểu diễn bên trong encoder của mô hình Autoencoder (MNIST).
-- PARRY áp dụng tự đấu tranh đối kháng đa lượt (multi-turn self-play) giúp giảm 31–47% tỷ lệ tấn công jailbreak thành công.
-- Loại bỏ thành phần độ dài thích ứng trong Dr.DPO giúp khôi phục AUC trọng số từ 0.266 lên 0.687 dưới dữ liệu [[Radar — Dữ liệu huấn luyện — chọn bằng mô hình proxy, prompt tổng hợp, gán nhãn có AI|gán nhãn]] nhiễu.
+- Mô hình ngôn ngữ lặp (Looped LLM) tái sử dụng khối trọng số qua $d$ bước lặp; số bước lặp càng ít thì khả năng từ chối yêu cầu độc hại càng giảm.
+- Kỹ thuật căn chỉnh an toàn tập trung quá nhiều vào token đầu tiên (KL token đầu gấp 3.1-7.0 lần các token sau), bỏ ngỏ độ sâu nông nhất ($d=1$).
+- Phương pháp DPO hạn chế chiều sâu đạt tỷ lệ tấn công thành công (ASR) 12.4% tại $d=1$, so với $\le 1.5\%$ tại $d=2-4$.
+- Đề xuất phương pháp LoopSafeDPO áp dụng mất mát an toàn ở mọi độ sâu, giúp hạ ASR xuống 4.3% ở trường hợp xấu nhất và duy trì năng lực lập trình ở các lớp sâu.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Rủi ro An toàn, Học Ngầm và Lỗi Tối ưu hóa Căn chỉnh trong Mô hình Ngôn ngữ Lớn (chi tiết)|Rủi ro An toàn, Học Ngầm và Lỗi Tối ưu hóa Căn chỉnh trong Mô hình Ngôn ngữ Lớn — chi tiết]]
 
-## Nguồn (5)
+## Nguồn (7)
+- [[2026-12-23_radar_DISA_A_Depth-Indexed_Safety_Au|DISA: A Depth-Indexed Safety Audit for Looped Language Models]] · [link](https://arxiv.org/abs/2612.32176) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+- [[2026-12-23_radar_Depth-Shallow_Alignment_Diagno|Depth-Shallow Alignment: Diagnosing Safety Blind Spots in Recurrent-Depth Models]] · [link](https://arxiv.org/abs/2612.32260) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 - [[2026-12-17_radar_Subliminal_Priming_Models_Trai|Subliminal Priming: Models Trained on Mixture Preference Data are More Susceptible to Subliminal Transfer]] · [link](https://arxiv.org/abs/2612.23123) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 - [[2026-12-17_radar_Understanding_LLM_Failures_in_|Understanding LLM Failures in Cyberbullying Detection and Participant-Role Classification]] · [link](https://arxiv.org/abs/2612.23378) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 - [[2026-12-17_radar_Playing_the_Long_Game_Adversar|Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety]] · [link](https://arxiv.org/abs/2612.23707) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
@@ -45,8 +52,6 @@ updated: '2026-12-25'
 - [[2026-12-17_radar_Subliminal_Learning_Leaves_Tra|Subliminal Learning Leaves Traceable Representations in MNIST Autoencoders]] · [link](https://arxiv.org/abs/2612.23168) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
-- [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent]]
-- [[Radar — Lỗ hổng an toàn mô hình do nghẽn định tuyến trong các đầu chú ý (Attention]]
-- [[Radar — Nhược điểm và hạn chế trong hành vi, lập luận của mô hình ngôn ngữ lớn (chi tiết)]]
-- [[Radar — Nhược điểm và hạn chế trong hành vi, lập luận của mô hình ngôn ngữ lớn]]
-- [[Radar — Hạn chế và sai số tồn tại trong đánh giá và thực thi của LLM]]
+- [[Radar — Thiên vị và rủi ro bỏ qua ràng buộc của LLM trong tuyển dụng và bảo mật]]
+- [[Radar — Rủi ro rò rỉ dữ liệu trong Machine Unlearning]]
+- [[Radar — An toàn, Bảo mật và Quản trị trong Ứng dụng Mô hình Ngôn ngữ]]

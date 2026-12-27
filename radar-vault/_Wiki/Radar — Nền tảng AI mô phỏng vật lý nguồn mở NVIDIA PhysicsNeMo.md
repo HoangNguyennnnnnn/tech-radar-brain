@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - PhysicsNeMo
 - SciML
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: 2026-12-20
+updated: '2026-12-27'
 ---
 
 # Nền tảng AI mô phỏng vật lý nguồn mở NVIDIA PhysicsNeMo
@@ -32,3 +32,6 @@ updated: 2026-12-20
 
 ## Nguồn (1)
 - [[2026-12-20_radar_NVIDIAphysicsnemo|NVIDIA/physicsnemo]] · [link](https://github.com/NVIDIA/physicsnemo)
+
+## Liên quan
+- [[Radar — Thư viện Python cho Khoa học Dữ liệu và AI]]

@@ -11,7 +11,7 @@ aliases:
 - Watermarking
 - cycleHCR
 - Anthropic
-updated: '2026-12-19'
+updated: '2026-12-27'
 status: draft
 source_count: 5
 ---
@@ -38,6 +38,7 @@ source_count: 5
 - [[2026-12-19_radar_Researchers_present_cycleHCR_s|Researchers present cycleHCR spatial omics framework for tissue-scale imaging]] · [link](https://digestai.news/story/researchers-present-cyclehcr-spatial-omics-framework-for-tissue-scale?utm_source=rss) · 📅 Fri, 18 Dec 2026 00:00:00 GMT
 
 ## Liên quan
+- [[Radar — Suy luận đặc tính mạng sinh học trực tiếp từ trọng số mô hình]]
 - [[Radar — Sáng kiến phát hiện và kiểm chứng khám phá sinh học Claude Conjectures (chi tiết)]]
 - [[Radar — Đánh giá Tác động của AI đối với Năng suất Nghiên cứu Khoa học (chi tiết)]]
 - [[Radar — Nghiên cứu khoa học và các tiến bộ kỹ thuật trong công nghệ AI]]

@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-20
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-27'
 status: draft
 source_count: 4
 ---
@@ -26,3 +30,6 @@ Nhóm các bài báo tập trung vào việc đánh giá tính chân thực, ph�
 - [[2026-12-19_radar_Beyond_Motion_Style_Similarity|Beyond Motion Style Similarity: Camera Motion Plagiarism Detection and Localization in Generative Videos]] · [link](https://arxiv.org/abs/2612.27918) · 📅 Fri, 18 Dec 2026 00:00:00 -0500
 - [[2026-12-19_radar_A_Benchmark_for_Detecting_AI-G|A Benchmark for Detecting AI-Generated Text-Rich Images in High-Stakes Applications]] · [link](https://arxiv.org/abs/2612.28031) · 📅 Fri, 18 Dec 2026 00:00:00 -0500
 - [[2026-12-17_radar_Global_Fidelity_Hides_Queue_Ch|Global Fidelity Hides Queue Churn: Evaluating Compressed Tree Ensembles for Retrospective Fraud Review]] · [link](https://arxiv.org/abs/2612.23208) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Bộ dữ liệu MGFake phục vụ phát hiện tin giả do LLM tạo]]

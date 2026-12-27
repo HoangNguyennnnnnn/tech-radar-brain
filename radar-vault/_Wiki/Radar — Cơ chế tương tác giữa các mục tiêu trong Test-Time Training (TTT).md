@@ -12,7 +12,7 @@ aliases:
 - Fast Parameters
 - Parameter Hessian
 - Non-linear Readout
-updated: '2026-12-22'
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -37,5 +37,6 @@ source_count: 1
 - [[2026-12-22_radar_When_Earlier_Updates_Change_La|When Earlier Updates Change Later Ones: Interactions Among Stored Targets in Test-Time Training]] · [link](https://arxiv.org/abs/2612.29462) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khung ReSource tái chế dữ liệu phản hồi nhiễu để huấn luyện sau]]
 - [[Radar — Thích ứng chuỗi thời gian FreTA trên miền tần số]]
 - [[Radar — Khung TTS-Route điều hướng tính toán Test-Time Scaling thích ứng theo truy vấn]]

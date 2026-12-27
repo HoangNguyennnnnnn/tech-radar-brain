@@ -12,7 +12,7 @@ aliases:
 - TVRPO
 - Math Word Problem
 - Subsidy Allocation
-updated: '2026-12-05'
+updated: '2026-12-27'
 status: draft
 source_count: 3
 ---
@@ -37,5 +37,6 @@ source_count: 3
 - [[2026-12-04_radar_Certified_Inverse_Feature_Attr|Certified Inverse Feature Attribution]] · [link](https://arxiv.org/abs/2612.03657) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Thuật toán nâng cao cho Học tăng cường và Quy hoạch toán học]]
 - [[Radar — Kỹ thuật Tối ưu Thuật toán, Hợp nhất Mô hình và Giải mã Tri thức (LLM]]
 - [[Radar — Học máy Nâng cao, Học Tăng cường và Điều độ Hệ thống]]

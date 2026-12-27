@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["Preference Poisoning", "Behavioral Tournament", "RLHF", "NLHF", "Borda Count", "AI Safety"]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+aliases:
+- Preference Poisoning
+- Behavioral Tournament
+- RLHF
+- NLHF
+- Borda Count
+- AI Safety
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -30,3 +40,6 @@ _(chưa tổng hợp — xem nguồn bên dưới)_
 
 ## Nguồn (1)
 - [[2026-12-15_radar_Poisoning_Preference_Learning_|Poisoning Preference Learning through Indirect Behavioral Comparisons]] · [link](https://arxiv.org/abs/2612.17720) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tấn công thao túng lựa chọn công cụ của AI Agent thông qua mô tả]]

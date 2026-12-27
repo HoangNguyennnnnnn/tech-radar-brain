@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-25
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-12-27'
 status: draft
 source_count: 3
 ---
@@ -22,3 +26,6 @@ Song song đó, tổ chức sức khỏe Mind cảnh báo tính năng ghi nhớ 
 - [[2026-12-25_radar_Mind_calls_for_public_health_c|Mind calls for public health campaign on AI chatbot risks]] · [link](https://digestai.news/story/mind-calls-for-public-health-campaign-on-ai-chatbot-risks?utm_source=rss) · 📅 Thu, 24 Dec 2026 17:00:28 GMT
 - [[2026-12-25_radar_AI_models_reportedly_abandon_m|AI models reportedly abandon medical advice when users push back, study says]] · [link](https://digestai.news/story/ai-models-reportedly-abandon-medical-advice-when-users-push-back-study?utm_source=rss) · 📅 Thu, 24 Dec 2026 19:00:31 GMT
 - [[2026-12-25_radar_AI_chatbots_abandon_safe_advic|AI chatbots abandon safe advice in 83% of conversations]] · [link](https://www.aiaffairs.com/technology/ai-chatbots-abandon-safe-medical-advice-patient-pushback/) · 📅 Thu, 24 Dec 2026 21:20:56 +0000
+
+## Liên quan
+- [[Radar — Rủi ro LLM Y tế từ bỏ tư vấn an toàn trước áp lực của bệnh nhân]]

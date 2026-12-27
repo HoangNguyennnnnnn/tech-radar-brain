@@ -11,7 +11,7 @@ aliases:
 - CAD/CAE Integration
 - Auditability
 - ANSYS
-updated: '2026-12-21'
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -35,6 +35,7 @@ source_count: 1
 - [[2026-12-17_radar_An_Evidence-Constrained_Multi-|An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification]] · [link](https://arxiv.org/abs/2612.22966) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — CADFlow- Benchmark đánh giá Agent AI trong thiết kế kỹ thuật CAD]]
 - [[Radar — Tập Dữ liệu MachinePlan-10K Cho Lập Kế hoạch Gia công Cơ khí]]
 - [[Radar — AI cho thiết kế kỹ thuật — điện tử công suất, máy thuỷ lực, vật liệu in]]
 - [[Radar — AI Agent trong thiết kế cơ khí, công nghiệp và hệ thống kỹ thuật]]

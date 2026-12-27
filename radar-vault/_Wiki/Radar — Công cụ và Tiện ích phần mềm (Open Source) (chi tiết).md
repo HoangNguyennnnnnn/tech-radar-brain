@@ -16,7 +16,7 @@ updated: 2026-12-26
 
 ## Tổng hợp đầy đủ
 
-Cộng đồng mã nguồn mở đang tích cực xây dựng các ứng dụng native hiệu năng cao bằng ngôn ngữ Rust. Các dự án này bao gồm từ IDE (OpenIDEA), công cụ hệ thống (Smooth), đến các ứng dụng chuyên biệt như studio âm nhạc (Honeydew) và GIS (RustGIS). Xu hướng này cho thấy sự dịch chuyển từ các ứng dụng dựa trên trình duyệt ([[Radar — Tối ưu hóa kiến trúc ứng dụng OpenCode với ngôn ngữ Rust|Electron]]) sang các ứng dụng native nhẹ, nhanh và bảo mật hơn.
+Cộng đồng mã nguồn mở đang tích cực xây dựng các ứng dụng native hiệu năng cao bằng ngôn ngữ Rust. Các dự án này bao gồm từ IDE (OpenIDEA), công cụ hệ thống (Smooth), đến các ứng dụng chuyên biệt như studio âm nhạc ([[Radar — Ứng dụng phần mềm đa nền tảng và Tiện ích hệ thống|Honeydew]]) và GIS (RustGIS). Xu hướng này cho thấy sự dịch chuyển từ các ứng dụng dựa trên trình duyệt ([[Radar — Tối ưu hóa kiến trúc ứng dụng OpenCode với ngôn ngữ Rust|Electron]]) sang các ứng dụng native nhẹ, nhanh và bảo mật hơn.
 
 ## Nguồn (15)
 - [[2026-12-26_radar_x119OpenIHU|x119/OpenIHU]] · [link](https://github.com/x119/OpenIHU)

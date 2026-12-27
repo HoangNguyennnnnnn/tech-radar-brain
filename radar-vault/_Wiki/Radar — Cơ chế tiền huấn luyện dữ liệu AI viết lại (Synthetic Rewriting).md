@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Rewriting-Pretraining Gap
 - Synthetic Data
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-22
+updated: '2026-12-27'
 ---
 
 # Cơ chế tiền huấn luyện dữ liệu AI viết lại (Synthetic Rewriting)
@@ -34,3 +34,6 @@ updated: 2026-12-22
 
 ## Nguồn (1)
 - [[2026-12-22_radar_Why_Does_Rewriting_Pretraining|Why Does Rewriting Pretraining Data Improve Generalization?]] · [link](https://arxiv.org/abs/2612.30115) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Khung ReSource tái chế dữ liệu phản hồi nhiễu để huấn luyện sau]]

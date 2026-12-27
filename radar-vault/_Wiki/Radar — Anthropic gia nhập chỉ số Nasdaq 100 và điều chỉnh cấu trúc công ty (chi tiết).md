@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-12-25'
+updated: '2026-12-27'
 ---
 
 # Anthropic gia nhập chỉ số Nasdaq 100 và điều chỉnh cấu trúc công ty — Chi tiết
@@ -39,4 +39,5 @@ Here is the updated text with all old information preserved and new details seam
 - [[2026-12-12_radar_OpenAI_and_Anthropic_commit_10|OpenAI and Anthropic commit $100M each to $240M SF housing fund]] · [link](https://digestai.news/story/openai-and-anthropic-commit-100m-each-to-240m-sf-housing-fund?utm_source=rss) · 📅 Thu, 10 Dec 2026 12:10:00 GMT
 
 ## Liên quan
+- [[Radar — Thị trường tài chính và Mức độ chấp nhận AI Agent thương mại]]
 - [[Radar — Hồ sơ IPO của Anthropic và định giá thị trường 1.500 tỷ USD]]

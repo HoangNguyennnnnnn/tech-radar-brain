@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Microsandbox
 - Microsoft Execution Container
@@ -7,12 +6,13 @@ aliases:
 - MicroVM
 - Sandboxing
 source_count: 2
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-10-27'
 ---
 

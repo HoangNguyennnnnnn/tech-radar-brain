@@ -27,7 +27,7 @@ updated: '2026-12-26'
 - Giải mã não ra chữ không xâm lấn từ MEG (MEG2text) [[2026-11-28_radar_Technical_Report_MEG2text_Beyo|nguồn]].
 - Giải mã trải nghiệm thị giác từ EEG khái quát sang người khác — phương pháp hiện có tụt mạnh khi đổi người (GALA) [[2026-11-21_radar_GALA_Gallery-Level_Alignment_f|nguồn]].
 - fMRI khi trẻ nghe truyện tiếng Quảng Đông nối xử lý tự sự với năng lực đọc viết [[2026-11-27_radar_Contextual_language_representa|nguồn]].
-- Giải mã [[Radar — Mô hình nền tảng và Nghiên cứu AI|EEG]] mạnh mà không cần tiền huấn luyện riêng, nhờ biểu diễn EEG dạng ảnh để dùng mô hình thị giác có sẵn [[2026-12-03_radar_Strong_EEG_Decoding_without_EE|nguồn]].
+- Giải mã [[Radar — Mô hình nền tảng và Nghiên cứu AI|EEG]] mạnh mà không cần tiền huấn luyện riêng, nhờ biểu diễn [[Radar — Mô hình nền tảng và Nghiên cứu AI|EEG]] dạng ảnh để dùng mô hình thị giác có sẵn [[2026-12-03_radar_Strong_EEG_Decoding_without_EE|nguồn]].
 - Học biểu diễn ảnh thần kinh đa phương thức giải thích được [[2026-12-03_radar_Interpretable_generative_graph|nguồn]]; làm tổn thương mô hình ngôn ngữ MoE để mô phỏng sa sút trí tuệ ngữ nghĩa và mất ngôn ngữ ngữ nghĩa [[2026-12-03_radar_Dissociating_word_retrieval_fr|nguồn]].
 
 ## Chi tiết

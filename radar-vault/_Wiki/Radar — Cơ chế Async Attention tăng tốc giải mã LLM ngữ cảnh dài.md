@@ -11,7 +11,7 @@ aliases:
 - KV Cache Offload
 - GPU Latency
 - Autoregressive Decode
-updated: '2026-12-23'
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -36,6 +36,7 @@ source_count: 1
 - [[2026-12-10_radar_Async_Attention|Async Attention]] · [link](https://arxiv.org/abs/2612.13771) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tối ưu hóa bộ nhớ KV Cache bằng kỹ thuật dự đoán Key trước Query]]
 - [[Radar — Khôi phục Attention Sink cho mô hình ngôn ngữ lai Hybrid LLM]]
 - [[Radar — Tối ưu hóa hiệu năng suy luận LLM và quản lý bộ nhớ cache]]
 - [[Radar — Nén bộ nhớ KV-Cache tự động cho mô hình ngôn ngữ lớn (chi tiết)]]

@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-17
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-27'
 status: draft
 source_count: 2
 ---
@@ -21,3 +25,6 @@ Cảm biến xúc giác đang chuyển hướng từ việc gắn trên ngón ta
 ## Nguồn (2)
 - [[2026-12-17_radar_Object-Centric_Tactile_Sensing|Object-Centric Tactile Sensing for Human-to-Robot Grasp Interaction]] · [link](https://arxiv.org/abs/2612.24003) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 - [[2026-12-17_radar_Multimodal_tactile_dataset_of_|Multimodal tactile dataset of 1,854 garments under motion-controlled robotic sliding]] · [link](https://arxiv.org/abs/2612.23763) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Mở rộng lý thuyết Form Closure cho vật thể biến dạng]]

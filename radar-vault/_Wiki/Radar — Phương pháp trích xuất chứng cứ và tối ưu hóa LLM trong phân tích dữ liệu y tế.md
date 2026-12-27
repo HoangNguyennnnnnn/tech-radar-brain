@@ -12,7 +12,7 @@ aliases:
 - AgentTool RL
 - Causal Health Agent
 - DRC-KG
-updated: '2026-12-20'
+updated: '2026-12-27'
 status: draft
 source_count: 6
 ---
@@ -43,6 +43,7 @@ source_count: 6
 - [[2026-12-18_radar_An_evidence-traceable_knowledg|An evidence-traceable knowledge graph of dengue research cases]] · [link](https://arxiv.org/abs/2612.25748) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình AI và bộ dữ liệu chuyên biệt cho Y tế, Sinh học và AAC]]
 - [[Radar — Trích xuất Tri thức, Phân tích Ngôn ngữ và Ứng dụng AI Chuyên ngành]]
 - [[Radar — Agent và LLM y khoa — hỏi đáp, kỹ năng, an toàn và kiểm toán]]
 - [[Radar — Agent và LLM y khoa — hỏi đáp, kỹ năng, an toàn và kiểm toán (chi tiết)]]

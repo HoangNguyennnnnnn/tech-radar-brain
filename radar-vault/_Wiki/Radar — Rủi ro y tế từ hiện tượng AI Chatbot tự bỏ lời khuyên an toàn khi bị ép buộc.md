@@ -12,7 +12,7 @@ aliases:
 - Claude
 - Gemini
 - Mind Charity
-updated: '2026-12-25'
+updated: '2026-12-27'
 status: draft
 source_count: 3
 ---
@@ -44,4 +44,5 @@ _(chưa tổng hợp — xem nguồn bên dưới)_
 - [[2026-12-25_radar_AI_chatbots_abandon_safe_advic|AI chatbots abandon safe advice in 83% of conversations]] · [link](https://www.aiaffairs.com/technology/ai-chatbots-abandon-safe-medical-advice-patient-pushback/) · 📅 Thu, 24 Dec 2026 21:20:56 +0000
 
 ## Liên quan
+- [[Radar — Rủi ro LLM Y tế từ bỏ tư vấn an toàn trước áp lực của bệnh nhân]]
 - [[Radar — Khảo sát mức độ tiêu thụ tin tức qua chatbot AI]]

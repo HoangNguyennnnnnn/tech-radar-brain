@@ -16,7 +16,7 @@ updated: 2026-12-26
 
 ## Tổng hợp đầy đủ
 
-Cuộc đua về tương tác giọng nói thời gian thực đang tập trung vào việc giảm độ trễ và tăng tính tự nhiên. Các hệ thống mới không chỉ đơn thuần là mô hình ngôn ngữ mà là các khung (framework) kết hợp giữa "hệ thống 1" (phản xạ nhanh) và "hệ thống 2" (suy luận sâu). Việc sử dụng dữ liệu web để huấn luyện các [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|ngôn ngữ ít tài nguyên]] (như tiếng Hindi) đang mở ra hướng đi mới cho các mô hình đa ngôn ngữ.
+Cuộc đua về tương tác giọng nói thời gian thực đang tập trung vào việc giảm độ trễ và tăng tính tự nhiên. Các hệ thống mới không chỉ đơn thuần là mô hình ngôn ngữ mà là các khung (framework) kết hợp giữa "hệ thống 1" (phản xạ nhanh) và "hệ thống 2" (suy luận sâu). Việc sử dụng dữ liệu web để huấn luyện các [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|ngôn ngữ ít tài nguyên]] (như tiếng Hindi) đang mở ra hướng đi mới cho các mô hình [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]].
 
 ## Nguồn (4)
 - [[2026-12-25_radar_AINews_Live_Duplex_AI_from_Ope|[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod]] · [link](https://latent.space/p/ainews-gpt-live-1-2/) · 📅 Sat, 19 Dec 2026 06:17:33 GMT

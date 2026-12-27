@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["Option Rotation", "Vision-Language Models", "MedXpertQA-MM", "Qwen2.5-VL-3B", "Model Evaluation"]
-updated: 2026-12-22
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- Option Rotation
+- Vision-Language Models
+- MedXpertQA-MM
+- Qwen2.5-VL-3B
+- Model Evaluation
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -25,3 +34,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-22_radar_Which_Answers_does_Option_Rota|Which Answers does Option Rotation fix? Reference-dependent Gains after Medical VLM Fine-tuning]] · [link](https://arxiv.org/abs/2612.29955) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Đánh giá độ lệch điểm số và Sycophancy trong AI Y tế]]

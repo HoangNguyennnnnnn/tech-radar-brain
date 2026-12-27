@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["Dynamic Linker", "C Library", "Unix", "glibc", "Operating Systems"]
-updated: 2026-12-17
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- Dynamic Linker
+- C Library
+- Unix
+- glibc
+- Operating Systems
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -25,3 +34,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-17_radar_Decoupling_the_Unix_Dynamic_Li|Decoupling the Unix Dynamic Linker from the C Library]] · [link](https://arxiv.org/abs/2612.23815) · 📅 Wed, 16 Dec 2026 14:01:47 +0000
+
+## Liên quan
+- [[Radar — Hệ thống biên dịch và tăng tốc thực thi mã nguồn]]

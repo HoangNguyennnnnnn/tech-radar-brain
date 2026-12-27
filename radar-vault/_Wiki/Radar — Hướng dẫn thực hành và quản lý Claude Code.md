@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Claude Code", "Agentic Engineering", "Buddy Switch", "Fable Next", "Prompt Engineering"]
-updated: 2026-12-17
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Claude Code
+- Agentic Engineering
+- Buddy Switch
+- Fable Next
+- Prompt Engineering
+updated: '2026-12-27'
 status: draft
 source_count: 3
 ---
@@ -26,3 +35,6 @@ source_count: 3
 - [[2026-12-17_radar_shanraisshanclaude-code-best-p|shanraisshan/claude-code-best-practice]] · [link](https://github.com/shanraisshan/claude-code-best-practice)
 - [[2026-12-17_radar_NextAgentXqoder-trae-workbuddy|NextAgentX/qoder-trae-workbuddy-switch]] · [link](https://github.com/NextAgentX/qoder-trae-workbuddy-switch)
 - [[2026-12-17_radar_Claude_Code_users_report_reque|Claude Code users report requests routed to unreleased Anthropic model 'Fable Next']] · [link](https://digestai.news/story/claude-code-users-report-requests-routed-to-unreleased-anthropic-model?utm_source=rss) · 📅 Wed, 16 Dec 2026 02:48:00 GMT
+
+## Liên quan
+- [[Radar — Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent]]

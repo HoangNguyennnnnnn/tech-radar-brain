@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Weight-Space Programming
 - WSP
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-15'
+updated: '2026-12-27'
 ---
 
 # Chỉnh sửa trọng số trực tiếp (WSP) bằng AI Agent để khắc phục lỗi biểu diễn
@@ -36,6 +36,7 @@ updated: '2026-12-15'
 - [[2026-12-15_radar_Representing_Unseen_Tokens_by_|Representing Unseen Tokens by Direct Weight Editing: An LLM-Agent Study on Security-Patch Classifiers]] · [link](https://arxiv.org/abs/2612.17823) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Suy luận đặc tính mạng sinh học trực tiếp từ trọng số mô hình]]
 - [[Radar — Hạn chế của AI Agent khi chỉnh sửa mô hình thế giới y tế]]
 - [[Radar — Mô hình tiên phong viết lại trọng số (weight-space programming) và sửa tri thức]]
 - [[Radar — Mô hình tiên phong viết lại trọng số (weight-space programming) và sửa tri thức (chi tiết)]]

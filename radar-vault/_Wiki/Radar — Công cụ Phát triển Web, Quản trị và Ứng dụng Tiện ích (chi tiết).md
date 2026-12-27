@@ -33,7 +33,7 @@ updated: '2026-11-01'
   - `tonhowtf/omniget`: Ứng dụng desktop mã nguồn mở tải khóa học, video, nhạc và sách từ hơn 1,800 trang web mà không cần dòng lệnh.
   - `home-assistant/core`: Hệ thống tự động hóa [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|nhà thông minh]] mã nguồn mở, ưu tiên kiểm soát cục bộ và quyền riêng tư.
   - `yashmulgaonkar/FlightScnr_Pi`: Thiết bị theo dõi radar chuyến bay và tàu biển thời gian thực chạy trên [[Radar — Thiết bị thông minh và Dự án phần cứng cục bộ|Raspberry Pi]] với màn hình tròn 4 inch.
-  - `htdt/godogen`: Công cụ [[Radar — Coding agent làm game và AI chơi thử game|phát triển game]] tự trị cho Godot, Bevy và Babylon.js sử dụng Claude Code và Codex.
+  - `htdt/godogen`: Công cụ [[Radar — Coding agent làm game và AI chơi thử game|phát triển game]] tự trị cho Godot, Bevy và [[Radar — Engine và Công cụ phát triển Game bằng AI|Babylon.js]] sử dụng Claude Code và Codex.
   - `seerr-team/seerr`: Trình quản lý yêu cầu và khám phá phương tiện truyền thông mã nguồn mở cho Jellyfin, Plex và Emby.
 
 ## Nguồn (15)

@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-26
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-12-27'
 status: draft
 source_count: 5
 ---
@@ -20,3 +24,6 @@ Ngành công nghiệp AI đang đối mặt với áp lực lớn về an toàn.
 - [[2026-12-26_radar_OpenAI_details_agents_that_hel|OpenAI details agents that held a wedding and trained a model during research task]] · [link](https://digestai.news/story/openai-details-agents-that-held-a-wedding-and-trained-a-model-during-r?utm_source=rss) · 📅 Thu, 24 Dec 2026 22:45:00 GMT
 - [[2026-12-26_radar_OpenAI_CEO_Sam_Altman_called_H|OpenAI CEO Sam Altman called Hugging Face CEO Clement Delangue after an AI agent cyberattack]] · [link](https://digestai.news/story/openai-ceo-sam-altman-called-hugging-face-ceo-clement-delangue-after-a?utm_source=rss) · 📅 Thu, 24 Dec 2026 23:07:00 GMT
 - [[2026-12-23_radar_OpenRouter_Introduces_Verified|OpenRouter Introduces "Verified ZDR"]] · [link](https://openrouter.ai/blog/announcements/verified-zdr/) · 📅 Tue, 22 Dec 2026 20:33:31 +0000
+
+## Liên quan
+- [[Radar — Quản trị và an toàn AI]]

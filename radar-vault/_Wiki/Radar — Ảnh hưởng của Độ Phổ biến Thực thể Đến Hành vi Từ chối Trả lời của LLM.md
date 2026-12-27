@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["PopQA", "Abstention Behavior", "Entity Popularity", "Llama-3.1", "Gemma-2", "Unknown Facts"]
-updated: 2026-12-18
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- PopQA
+- Abstention Behavior
+- Entity Popularity
+- Llama-3.1
+- Gemma-2
+- Unknown Facts
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -24,3 +34,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-18_radar_Does_a_Language_Model_Say_I_Do|Does a Language Model Say "I Don't Know" Because It Lacks the Fact, or Because the Entity Is Obscure?]] · [link](https://arxiv.org/abs/2612.26014) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Giám sát kích hoạt định hướng câu hỏi SafeJev cho LLM]]

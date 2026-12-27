@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 10
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-12-04
+updated: '2026-12-27'
 ---
 
 # Mô hình ngôn ngữ khuếch tán — giải mã song song, chưng cất, lượng tử hoá — Chi tiết
@@ -44,3 +44,6 @@ updated: 2026-12-04
 - [[2026-11-27_radar_DiCALM_Converting_Autoregressi|DiCALM: Converting Autoregressive Convolution-Attention Language Models into Discrete Diffusion Language Models]] · [link](https://arxiv.org/abs/2611.33919) · 📅 Thu, 26 Nov 2026 00:00:00 -0500
 - [[2026-11-24_radar_Open_CDLM_A_Benchmark_and_Libr|Open CDLM: A Benchmark and Library for Continuous Diffusion Language Models]] · [link](https://arxiv.org/abs/2611.27536) · 📅 Mon, 23 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Supportive_Token_Revealing_for|Supportive Token Revealing for Fast Diffusion Language Model Decoding]] · [link](https://arxiv.org/abs/2606.04236) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Mô hình ngôn ngữ khuếch tán liên tục vượt trội hơn GPT trong nhiệm vụ thông minh]]

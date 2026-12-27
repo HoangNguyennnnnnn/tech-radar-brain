@@ -16,7 +16,7 @@ aliases:
 - Stripe
 - Doanh thu AI
 - Tiêu thụ Token
-updated: '2026-12-17'
+updated: '2026-12-27'
 status: draft
 source_count: 6
 ---
@@ -46,6 +46,7 @@ source_count: 6
 - [[2026-12-09_radar_Nvidia_OpenAI_Microsoft_report|Nvidia, OpenAI, Microsoft reportedly form AI agent data consortium]] · [link](https://digestai.news/story/nvidia-openai-microsoft-and-notion-form-a-new-consortium-to-expand-sup?utm_source=rss) · 📅 Mon, 07 Dec 2026 17:00:50 GMT
 
 ## Liên quan
+- [[Radar — Các xu hướng kiến trúc AI cốt lõi định hình năm 2026]]
 - [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]
 - [[Radar — Phân tích SEO và quảng cáo dựa trên AI (chi tiết)]]
 - [[Radar — Phân tích SEO và quảng cáo dựa trên AI]]

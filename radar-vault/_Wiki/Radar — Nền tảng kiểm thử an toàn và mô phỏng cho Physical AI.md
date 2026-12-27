@@ -12,7 +12,7 @@ aliases:
 - NVIDIA IGX Thor
 - OpenShell
 - TÜV Rheinland
-updated: '2026-12-07'
+updated: '2026-12-27'
 status: draft
 source_count: 2
 ---
@@ -37,4 +37,5 @@ source_count: 2
 - [[2026-12-06_radar_From_Factory_Floors_to_Farm_Fi|From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies]] · [link](https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/) · 📅 Tue, 01 Dec 2026 10:00:08 +0000
 
 ## Liên quan
+- [[Radar — Tập dữ liệu và bộ công cụ đánh giá an toàn AI Iris Safety Evaluations]]
 - [[Radar — Phần cứng và hạ tầng điện toán cho Physical AI]]

@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-12-23
+updated: '2026-12-27'
 ---
 
 # Mức độ tăng trưởng ứng dụng đại lý AI trong nghiên cứu nội bộ Anthropic — Chi tiết
@@ -24,3 +24,6 @@ Anthropic chia sẻ số liệu thống kê nội bộ về sự thay đổi tro
 
 ## Nguồn (1)
 - [[2026-12-23_radar_Anthropic_researcher_spend_on_|Anthropic researcher spend on AI agents grew about 100 times in 2026, report says]] · [link](https://digestai.news/story/anthropic-researcher-spend-on-ai-agents-grew-about-100-times-in-2026-r?utm_source=rss) · 📅 Mon, 21 Dec 2026 00:00:00 GMT
+
+## Liên quan
+- [[Radar — Thị trường tài chính và Mức độ chấp nhận AI Agent thương mại]]

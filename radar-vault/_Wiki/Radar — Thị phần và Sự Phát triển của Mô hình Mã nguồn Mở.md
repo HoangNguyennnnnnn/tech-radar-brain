@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Open-weight Models
 - AI Traffic
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-12-15'
+updated: '2026-12-27'
 ---
 
 # Thị phần và Sự Phát triển của Mô hình Mã nguồn Mở
@@ -33,6 +33,7 @@ updated: '2026-12-15'
 - [[2026-12-15_radar_Open-weight_models_took_62_of_|😺 Open-weight models took 62% of AI traffic]] · [link](https://www.theneuron.ai/newsletter/open-weight-models-took-62-of-ai-traffic/) · 📅 2026-12-13T18:30:18.743Z
 
 ## Liên quan
+- [[Radar — Các xu hướng kiến trúc AI cốt lõi định hình năm 2026]]
 - [[Radar — Mô hình mở mới — Amazon Ergo, Ai2 Olmicro, Yandex AliceAI, CrowdGPT]]
 - [[Radar — Mô hình AI nguồn mở và Xu hướng tối ưu hóa phần cứng cũ (chi tiết)]]
 - [[Radar — Tùy chỉnh và Mở rộng Khả năng AI]]

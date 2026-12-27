@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Alchemer", "Iris", "Customer Feedback", "H&R Block", "AI Survey"]
-updated: 2026-12-17
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Alchemer
+- Iris
+- Customer Feedback
+- H&R Block
+- AI Survey
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -23,3 +32,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-17_radar_Alchemer_launches_Iris_AI-nati|Alchemer launches Iris AI-native customer feedback and intelligence platform]] · [link](https://digestai.news/story/alchemer-launches-iris-ai-native-customer-feedback-and-intelligence-pl?utm_source=rss) · 📅 Wed, 16 Dec 2026 20:31:40 GMT
+
+## Liên quan
+- [[Radar — Tập dữ liệu và bộ công cụ đánh giá an toàn AI Iris Safety Evaluations]]

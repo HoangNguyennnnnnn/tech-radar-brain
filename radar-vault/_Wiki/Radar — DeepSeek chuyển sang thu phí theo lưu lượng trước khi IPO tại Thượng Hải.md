@@ -11,7 +11,7 @@ aliases:
 - IPO
 - Chatbot
 - Thu phí dịch vụ
-updated: '2026-12-23'
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -35,5 +35,6 @@ source_count: 1
 - [[2026-12-22_radar_DeepSeek_plans_usage-based_fee|DeepSeek plans usage-based fees ahead of Shanghai IPO]] · [link](https://www.aiaffairs.com/markets/deepseek-usage-fees-shanghai-ipo/) · 📅 Mon, 21 Dec 2026 17:25:57 +0000
 
 ## Liên quan
+- [[Radar — DeepSeek Search API bổ sung tính năng tìm kiếm bằng hình ảnh]]
 - [[Radar — Định giá và Kế hoạch Niêm yết của DeepSeek]]
 - [[Radar — Định giá và Kế hoạch Niêm yết của DeepSeek (chi tiết)]]

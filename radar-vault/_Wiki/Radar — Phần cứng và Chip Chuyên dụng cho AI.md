@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["MatMul-free LM", "Intel Loihi 2", "Meta", "LG Electronics", "Transcoding ASIC", "UC Santa Cruz"]
-updated: 2026-12-21
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- MatMul-free LM
+- Intel Loihi 2
+- Meta
+- LG Electronics
+- Transcoding ASIC
+- UC Santa Cruz
+updated: '2026-12-27'
 status: draft
 source_count: 2
 ---
@@ -25,3 +35,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-12-21_radar_University_of_California_Santa|University of California, Santa Cruz develops matrix‑multiplication‑free LLM that cuts inference energy 96%]] · [link](https://digestai.news/story/university-of-california-santa-cruz-develops-matrixmultiplicationfree?utm_source=rss) · 📅 Sun, 20 Dec 2026 15:10:00 GMT
 - [[2026-12-21_radar_Meta_picks_LG_over_Broadcom_fo|Meta picks LG over Broadcom for Instagram video chip]] · [link](https://www.aiaffairs.com/corporate/meta-lg-instagram-video-chip-broadcom/) · 📅 Sun, 20 Dec 2026 14:05:56 +0000
+
+## Liên quan
+- [[Radar — Chip AI tương tự tối ưu hóa năng lượng cho suy luận LLM]]

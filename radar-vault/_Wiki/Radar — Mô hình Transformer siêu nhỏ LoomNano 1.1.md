@@ -1,8 +1,16 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["LoomNano", "Tiny Transformers", "Micro Models", "Open Source AI"]
-updated: 2026-12-17
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- LoomNano
+- Tiny Transformers
+- Micro Models
+- Open Source AI
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -25,3 +33,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-17_radar_LoomNano_releases_three_tiny_t|LoomNano releases three tiny transformers for training from scratch]] · [link](https://digestai.news/story/loomnano-releases-three-tiny-transformers-for-training-from-scratch?utm_source=rss) · 📅 Wed, 16 Dec 2026 17:40:07 GMT
+
+## Liên quan
+- [[Radar — Superintelligence 1- Mô hình suy luận siêu nhỏ 72.9 triệu tham số]]

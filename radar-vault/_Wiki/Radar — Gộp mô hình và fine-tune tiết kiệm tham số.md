@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-15'
+updated: '2026-12-27'
 ---
 
 # Gộp mô hình và fine-tune tiết kiệm tham số
@@ -39,6 +39,7 @@ updated: '2026-12-15'
 - [[2026-11-21_radar_Watch_Where_You_Linearize_Pred|Watch Where You Linearize: Predicting and Correcting Model-Merging Interference]] · [link](https://arxiv.org/abs/2611.25000) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Phân tích hiệu năng và hạn chế của các phương pháp sinh tham số LoRA]]
 - [[Radar — Đại số Post-Training- Trộn mô hình và chắt lọc kiến thức trên LLM]]
 - [[Radar — Định tuyến tối ưu hóa trong tinh chỉnh mô hình ngôn ngữ lớn]]
 - [[Radar — Đột phá trong kỹ thuật Fine-Tuning, Merging và Chỉnh sửa Trọng số Mô hình]]

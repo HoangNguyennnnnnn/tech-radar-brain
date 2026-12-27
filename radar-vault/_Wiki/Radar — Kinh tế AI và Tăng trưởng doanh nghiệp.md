@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Anthropic
 - OpenAI
@@ -16,8 +17,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-12-21'
+updated: '2026-12-27'
 ---
 
 # Kinh tế AI và Tăng trưởng doanh nghiệp
@@ -61,6 +61,7 @@ updated: '2026-12-21'
 - [[2026-12-16_radar_Tapstitch_raises_42M_Series_A_|Tapstitch raises $42M Series A to scale AI-powered fashion-on-demand platform]] · [link](https://digestai.news/story/tapstitch-raises-42m-series-a-to-scale-ai-powered-fashion-on-demand-pl?utm_source=rss) · 📅 Thu, 10 Dec 2026 02:41:17 GMT
 
 ## Liên quan
+- [[Radar — Thị trường tài chính và Mức độ chấp nhận AI Agent thương mại]]
 - [[Radar — Thị trường AI và Tài chính]]
 - [[Radar — Tăng trưởng Doanh thu Cloud AI và Các Hợp đồng Hạ tầng Đỉnh cao (chi tiết)]]
 - [[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính]]

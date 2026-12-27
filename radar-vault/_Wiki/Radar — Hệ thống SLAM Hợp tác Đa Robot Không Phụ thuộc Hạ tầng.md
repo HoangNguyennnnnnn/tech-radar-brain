@@ -12,7 +12,7 @@ aliases:
 - 3D Reconstruction Priors
 - P2P Bandwidth
 - Vision Foundation Models
-updated: '2026-12-18'
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -36,5 +36,6 @@ source_count: 1
 - [[2026-12-18_radar_Coop3rSLAM_Infrastructure-less|Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors]] · [link](https://arxiv.org/abs/2612.25705) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — HyViGS-SLAM- Hệ thống SLAM kết hợp định vị cổ điển và Foundation Model]]
 - [[Radar — Bộ kiểm thử CoVL-Bench cho xe tự lái hợp tác]]
 - [[Radar — Định vị Xe Tự hành Trong Môi trường Mất Tín hiệu Định vị Vệ tinh]]

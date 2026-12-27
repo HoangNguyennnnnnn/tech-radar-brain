@@ -11,7 +11,7 @@ aliases:
 - FlashMem
 - Intelligent Memory Fabric
 - KV Cache
-updated: '2026-12-13'
+updated: '2026-12-27'
 status: draft
 source_count: 3
 ---
@@ -36,5 +36,6 @@ source_count: 3
 - [[2026-12-09_radar_Accelerating_Streaming_Data_fo|Accelerating Streaming Data for AI with an Intelligent Memory Fabric]] · [link](https://arxiv.org/abs/2612.11762) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Hạ tầng tối ưu bộ nhớ và quản trị cho hệ thống LLM]]
 - [[Radar — Hạ tầng Triển khai và Giám sát Sức khỏe GPU trên Đám mây]]
 - [[Radar — Hạ tầng Triển khai và Giám sát Sức khỏe GPU trên Đám mây (chi tiết)]]

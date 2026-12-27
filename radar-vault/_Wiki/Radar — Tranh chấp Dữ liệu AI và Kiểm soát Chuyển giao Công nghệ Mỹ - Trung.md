@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Google
 - Mercor
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-15'
+updated: '2026-12-27'
 ---
 
 # Tranh chấp Dữ liệu AI và Kiểm soát Chuyển giao Công nghệ Mỹ - Trung
@@ -43,6 +43,7 @@ updated: '2026-12-15'
 - [[2026-12-15_radar_Mercor_denies_selling_reasonin|Mercor denies selling reasoning traces of frontier US models to Chinese labs]] · [link](https://digestai.news/story/mercor-denies-selling-reasoning-traces-of-frontier-us-models-to-chines?utm_source=rss) · 📅 Sat, 12 Dec 2026 06:35:01 GMT
 
 ## Liên quan
+- [[Radar — Trung Quốc đẩy nhanh khung pháp lý về dữ liệu huấn luyện AI]]
 - [[Radar — Tranh cãi chính sách kiểm soát mô hình AI nguồn mở tại Mỹ]]
 - [[Radar — Rủi ro Tập trung trong Chuỗi Cung ứng Dữ liệu AI]]
 - [[Radar — Tranh Chấp Chuỗi Cung Ứng Chip AI, Kiểm Soát Xuất Khẩu và Thiếu Hụt Lao Động]]

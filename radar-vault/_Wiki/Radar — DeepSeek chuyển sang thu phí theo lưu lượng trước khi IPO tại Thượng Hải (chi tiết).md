@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-12-23'
+updated: '2026-12-27'
 ---
 
 # DeepSeek chuyển sang thu phí theo lưu lượng trước khi IPO tại Thượng Hải — Chi tiết
@@ -26,4 +26,5 @@ Theo báo cáo từ South China Morning Post, startup AI DeepSeek đang chuẩn 
 - [[2026-12-22_radar_DeepSeek_plans_usage-based_fee|DeepSeek plans usage-based fees ahead of Shanghai IPO]] · [link](https://www.aiaffairs.com/markets/deepseek-usage-fees-shanghai-ipo/) · 📅 Mon, 21 Dec 2026 17:25:57 +0000
 
 ## Liên quan
+- [[Radar — DeepSeek Search API bổ sung tính năng tìm kiếm bằng hình ảnh]]
 - [[Radar — Fireworks AI ra mắt hạ tầng suy luận Flex và Spot chi phí thấp]]

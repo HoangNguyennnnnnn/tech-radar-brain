@@ -1,5 +1,4 @@
 ---
-type: note
 source_count: 20
 status: draft
 tags:
@@ -7,6 +6,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
+type: note
 updated: '2026-12-20'
 ---
 
@@ -16,7 +16,7 @@ updated: '2026-12-20'
 
 ## Tổng hợp đầy đủ
 
-14 bài arXiv về agent và mô hình ngôn ngữ trong y khoa.
+14 bài arXiv về agent và mô hình ngôn ngữ trong [[Radar — Rủi ro LLM Y tế từ bỏ tư vấn an toàn trước áp lực của bệnh nhân|y khoa]].
 
 - Tham vấn đa agent LLM trong hỏi đáp y khoa làm tăng mức đồng thuận, nhưng lại làm đồng thuận kém tin cậy khi dùng làm tín hiệu chuyển ca cho bác sĩ. [[2026-12-01_radar_Multi-agent_LLM_consultation_i|nguồn]]
 - Hệ agent tự động diễn giải [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|siêu âm]] tim dựa trên bằng chứng — mỗi ca gồm hơn trăm video, việc đọc đòi hỏi nhiều năm kinh nghiệm. [[2026-12-01_radar_An_agentic_system_for_automate|nguồn]]

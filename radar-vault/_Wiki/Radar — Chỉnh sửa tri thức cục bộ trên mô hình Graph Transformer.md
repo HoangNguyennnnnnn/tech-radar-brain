@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Knowledge Editing
 - Graph Transformers
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-12'
+updated: '2026-12-27'
 ---
 
 # Chỉnh sửa tri thức cục bộ trên mô hình Graph Transformer
@@ -36,4 +36,5 @@ updated: '2026-12-12'
 - [[2026-12-10_radar_Locating_and_Editing_Factual_A|Locating and Editing Factual Associations in Graph Transformers]] · [link](https://arxiv.org/abs/2612.14774) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — CODE- Chỉnh sửa tri thức nhân quả thông qua tự chắt lọc On-Policy]]
 - [[Radar — Khung GMM-RAG truy xuất đa phương thức kết hợp Đồ thị tri thức]]

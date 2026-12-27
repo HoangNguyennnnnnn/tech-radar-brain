@@ -12,7 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-12-17'
+updated: '2026-12-27'
 ---
 
 # Công nghệ tạo mã nguồn và thực thi lập trình tự chứng thực của LLM
@@ -33,5 +33,6 @@ updated: '2026-12-17'
 - [[2026-12-15_radar_Programmatic_Inference_Compili|Programmatic Inference: Compiling Requests into Self-Verifying Programs]] · [link](https://huggingface.co/blog/ibm-research/programmatic-inference) · 📅 Mon, 14 Dec 2026 21:49:44 GMT
 
 ## Liên quan
+- [[Radar — Hạ tầng tối ưu bộ nhớ và quản trị cho hệ thống LLM]]
 - [[Radar — Hệ thống Benchmark Đánh giá AI Agent Chuyên biệt]]
 - [[Radar — Hiệu chỉnh độ tin cậy mô hình suy luận bằng LD-SFT]]

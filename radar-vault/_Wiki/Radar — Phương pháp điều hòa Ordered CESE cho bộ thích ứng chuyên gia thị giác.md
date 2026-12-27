@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["Ordered CESE", "Sparse Visual Expert Adapters", "ViT-B/16", "CIFAR-100-C", "Routing Regularization"]
-updated: 2026-12-12
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- Ordered CESE
+- Sparse Visual Expert Adapters
+- ViT-B/16
+- CIFAR-100-C
+- Routing Regularization
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -25,3 +34,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-10_radar_Perturbation-Prior_Routing_Reg|Perturbation-Prior Routing Regularization for Sparse Visual Expert Adapters]] · [link](https://arxiv.org/abs/2612.14334) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Giữ hiệu chỉnh bộ phát hiện trong video tín hiệu thấp]]

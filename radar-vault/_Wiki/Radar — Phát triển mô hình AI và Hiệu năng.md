@@ -16,7 +16,7 @@ aliases:
 - Cost of Intelligence
 - Microsoft Copilot
 - Muse Ember 1.1
-updated: '2026-12-26'
+updated: '2026-12-27'
 status: draft
 source_count: 18
 ---
@@ -57,6 +57,7 @@ source_count: 18
 - [[2026-12-22_radar_DeepSeek_takes_OpenRouters_top|DeepSeek takes OpenRouter’s top three weekly spots]] · [link](https://www.aiaffairs.com/technology/deepseek-openrouter-top-three-weekly-models/) · 📅 Mon, 21 Dec 2026 09:20:54 +0000
 
 ## Liên quan
+- [[Radar — Cập nhật hạ tầng và phần cứng công nghệ AI]]
 - [[Radar — Cập nhật Thị trường và Biến động Chi phí Mô hình AI]]
 - [[Radar — Hệ sinh thái sản phẩm và tranh cãi bảo mật của Anthropic (Claude)]]
 - [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]

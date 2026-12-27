@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-12-18
+updated: '2026-12-27'
 ---
 
 # Hệ thống SLAM Hợp tác Đa Robot Không Phụ thuộc Hạ tầng — Chi tiết
@@ -23,3 +23,6 @@ Hệ thống [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, 
 
 ## Nguồn (1)
 - [[2026-12-18_radar_Coop3rSLAM_Infrastructure-less|Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors]] · [link](https://arxiv.org/abs/2612.25705) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — HyViGS-SLAM- Hệ thống SLAM kết hợp định vị cổ điển và Foundation Model]]

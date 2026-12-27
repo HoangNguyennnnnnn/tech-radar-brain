@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Item Response Theory
 - Simplicity Paradox
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-07-20'
+updated: '2026-12-27'
 ---
 
 # Đánh giá, Benchmark và Đo lường Năng lực LLM/MLLM
@@ -46,6 +46,7 @@ updated: '2026-07-20'
 - [[2026-07-18_radar_AI_vs_Human_Expert_Reasoning_A|AI vs Human Expert Reasoning: Assessing Agreements in Building Typology Predictions based on Street View Imagery]] · [link](https://arxiv.org/abs/2607.14756) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Kiểm chứng và độ tin cậy của AI]]
 - [[Radar — Hệ thống Gợi ý và Giảm thiểu Định kiến trong Học máy (chi tiết)]]
 - [[Radar — Các tiến bộ kỹ thuật, tối ưu hóa hệ thống và thuật toán AI mới (chi tiết)]]
 - [[Radar — Nghiên cứu học thuật & Kỹ thuật tối ưu hóa AI (chi tiết)]]

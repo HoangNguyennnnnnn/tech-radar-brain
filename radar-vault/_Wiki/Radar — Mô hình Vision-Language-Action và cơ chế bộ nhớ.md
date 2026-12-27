@@ -12,7 +12,7 @@ aliases:
 - BRIDGE
 - RoboMemo
 - Physical-Action Distillation
-updated: '2026-12-12'
+updated: '2026-12-27'
 status: draft
 source_count: 5
 ---
@@ -41,6 +41,7 @@ source_count: 5
 - [[2026-12-10_radar_RoboMemo_Semantic-Guided_Onlin|RoboMemo: Semantic-Guided Online Memory for Long-Horizon Vision-Language-Action Policies]] · [link](https://arxiv.org/abs/2612.14388) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Hạn chế suy luận và tính thiếu gắn kết hành động của mô hình VLA]]
 - [[Radar — Khung GeoAct giải mã hành động hình học cho mô hình VLA (chi tiết)]]
 - [[Radar — Khung điều khiển camera ViewLA cho mô hình Vision-Language-Action (chi tiết)]]
 - [[Radar — Robot thao tác và lập kế hoạch vật lý dựa trên mô hình VLA (chi tiết)]]

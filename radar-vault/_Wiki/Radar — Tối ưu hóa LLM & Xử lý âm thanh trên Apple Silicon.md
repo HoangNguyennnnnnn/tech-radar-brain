@@ -12,7 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-12-07'
+updated: '2026-12-27'
 ---
 
 # Tối ưu hóa LLM & Xử lý âm thanh trên Apple Silicon
@@ -37,6 +37,7 @@ updated: '2026-12-07'
 - [[2026-08-17_radar_AlexsJonesllmfit|AlexsJones/llmfit]] · [link](https://github.com/AlexsJones/llmfit)
 
 ## Liên quan
+- [[Radar — So sánh hiệu năng LLM cục bộ trên máy Mac tiêu dùng với AI đám mây]]
 - [[Radar — Sự phát triển của các mô hình AI chạy cục bộ]]
 - [[Radar — Hạ tầng tối ưu hóa hiệu năng và Suy luận mô hình lớn (LLM)]]
 - [[Radar — Hạ tầng phần cứng và Chạy AI cục bộ]]

@@ -10,7 +10,7 @@ aliases:
 - Meta AI Glasses
 - New York Data Center Act
 - AI Oversight
-updated: '2026-12-26'
+updated: '2026-12-27'
 status: draft
 source_count: 5
 ---
@@ -39,6 +39,7 @@ _(chưa tổng hợp — xem nguồn bên dưới)_
 - [[2026-12-25_radar_New_York_extends_data_centre_b|New York extends data centre ban through 2027]] · [link](https://www.aiaffairs.com/government/new-york-data-center-moratorium-2027/) · 📅 Thu, 24 Dec 2026 20:50:56 +0000
 
 ## Liên quan
+- [[Radar — Quy định và hạ tầng cho Trung tâm dữ liệu AI tại New York]]
 - [[Radar — Chính sách công nghệ, đời sống số và kỹ thuật hệ thống]]
 - [[Radar — Tranh Chấp Pháp Lý Về Bản Quyền, Quyền Sớm Trẻ Em và AI Trong Giáo Dục]]
 - [[Radar — Quy định và chính sách AI]]

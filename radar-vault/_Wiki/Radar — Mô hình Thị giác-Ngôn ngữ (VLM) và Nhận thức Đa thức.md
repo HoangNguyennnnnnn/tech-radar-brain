@@ -16,7 +16,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-23'
+updated: '2026-12-27'
 ---
 
 # Mô hình Thị giác-Ngôn ngữ (VLM) và Nhận thức Đa thức
@@ -50,6 +50,7 @@ updated: '2026-12-23'
 - [[2026-12-17_radar_AnoCalib_Unified_Anomaly-aware|AnoCalib: Unified Anomaly-aware Feature Calibration for Zero-shot Industrial Anomaly Detection]] · [link](https://arxiv.org/abs/2612.23687) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Theo dõi trạng thái thị giác VSTAT]]
 - [[Radar — Biểu diễn và giải mã tri thức đa phương tiện Vision-Language]]
 - [[Radar — Sinh ảnh trực tiếp và sửa lỗi trực quan trong mô hình thị giác-ngôn ngữ (VLM)]]
 - [[Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI]]

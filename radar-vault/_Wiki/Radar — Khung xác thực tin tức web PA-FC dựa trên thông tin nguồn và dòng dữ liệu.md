@@ -11,7 +11,7 @@ aliases:
 - Web Fact Verification
 - Source Conditioning
 - RAG Accuracy
-updated: '2026-12-15'
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -35,6 +35,7 @@ source_count: 1
 - [[2026-12-15_radar_Relevance_Is_Not_Admissibility|Relevance Is Not Admissibility: When Does Source Conditioning Help Web Fact Verification?]] · [link](https://arxiv.org/abs/2612.17649) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Bộ dữ liệu MGFake phục vụ phát hiện tin giả do LLM tạo]]
 - [[Radar — Hiệu chỉnh độ tin cậy mô hình suy luận bằng LD-SFT]]
 - [[Radar — Thiên vị Thông tin trong Hệ thống RAG]]
 - [[Radar — Xác thực phát biểu toàn diện với Proof-Carrying Claims (PCC)]]

@@ -15,7 +15,7 @@ aliases:
 - trộn ngôn ngữ
 - Bielik
 - VALIGN
-updated: '2026-12-22'
+updated: '2026-12-27'
 status: draft
 source_count: 15
 ---
@@ -54,6 +54,7 @@ source_count: 15
 - [[2026-11-21_radar_Think_Multilingual_Not_Harder_|Think Multilingual, Not Harder: A Framework for Analyzing and Teaching Code-Switched Reasoning]] · [link](https://arxiv.org/abs/2604.15490) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Rủi ro mất an toàn và tính hợp lệ khi can thiệp LLM đa ngôn ngữ]]
 - [[Radar — Hạn chế của LLM trong dịch thuật tin nhắn cảnh báo khẩn cấp]]
 - [[Radar — Đánh giá LLM trên ngôn ngữ ít tài nguyên và ứng dụng chuyên biệt]]
 - [[Radar — Sự suy giảm không đồng đều các năng lực ngôn ngữ khi lượng hóa LLM]]

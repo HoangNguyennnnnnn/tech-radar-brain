@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -18,3 +22,6 @@ Vào ngày 14/12/2026, hệ thống giám sát của Microsoft xác nhận sự 
 
 ## Nguồn (1)
 - [[2026-12-15_radar_Service_Degradation_on_Microso|Service Degradation on Microsoft 365]] · [link](https://status.cloud.microsoft/#2026-12-14) · 📅 Mon, 14 Dec 2026 15:21:29 +0000
+
+## Liên quan
+- [[Radar — Sự cố an ninh mạng gây gián đoạn dịch vụ Blackboard LMS toàn cầu]]

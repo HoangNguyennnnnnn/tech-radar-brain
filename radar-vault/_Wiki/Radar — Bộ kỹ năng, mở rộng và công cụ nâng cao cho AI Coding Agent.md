@@ -10,44 +10,42 @@ aliases:
 - Claude-BugHunter
 - PR-Agent
 - Expo Skills
-source_count: 9
+source_count: 17
 status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/xu-hướng
+- radar-kind/thông-tin
 - radar-summary
 type: note
-updated: 2026-12-03
+updated: '2026-12-27'
 ---
 
 # Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent
 
-> 📈 Xu hướng · 9 nguồn · 🗓 🔄 Cập nhật 2026-12-03
+> 📄 Thông tin · 17 nguồn · 🗓 🔄 Cập nhật 2026-12-27
 
 ## Điểm chính
 
-- CC-Switch CLI hỗ trợ chuyển đổi linh hoạt các CLI agent như Claude Code, Codex, Gemini CLI.
-- Claude-BugHunter nạp 83 kỹ năng bảo mật và 681 mẫu lỗ hổng cho Claude Code phục vụ [[Radar — Nền tảng red-teaming DecodingTrust-Lab đánh giá rủi ro AI Agent|red-teaming]].
-- Claude Code Game Studios biến một phiên AI thành studio [[Radar — Coding agent làm game và AI chơi thử game|phát triển game]] với 49 agent chuyên biệt.
-- mini-swe-agent đạt trên 74% điểm số SWE-bench verified chỉ với khoảng 100 dòng mã Python.
-- Microsoft ra mắt Skill Recorder tự động ghi lại thao tác màn hình để tạo thành AI Skill cho Copilot.
-- Các bộ kỹ năng (skills) và agent tối giản giúp nâng cao hiệu suất làm việc cho lập trình viên.
-- mini-swe-agent chỉ bao gồm khoảng 100 dòng mã Python nhưng đạt điểm số >74% trên benchmark SWE-bench verified.
-- CC-Switch CLI hỗ trợ quản lý và chuyển đổi nhanh giữa nhiều dòng lệnh AI như Claude Code, Codex, Gemini CLI từ một giao diện TUI.
-- Tích hợp kỹ năng chuyên biệt cho bảo mật ([[Radar — An Ninh AI, Bảo Mật Mạng & Tuân Thủ Xuất Bản Ứng Dụng|Claude-BugHunter]]), đánh giá mã nguồn ([[Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình|PR-Agent]]), phát triển ứng dụng di động (Expo Skills) và quản lý dự án.
-- [[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống|obsidian-second-brain]] (Crew) tạo bộ nhớ dai dẳng dùng chung giữa các agent (Claude Code, Codex, Cursor, Grok Bot) dưới dạng các tệp [[Radar — Công cụ Năng suất và Quản lý tri thức cá nhân|Markdown]] trong [[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent|Obsidian]].
-- mini-swe-agent cô đọng logic [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI coding agent]] vào khoảng 100 dòng mã Python nhưng đạt điểm số >74% trên [[Radar — Đánh giá hiệu năng và Bảo mật cho AI Agent doanh nghiệp|benchmark]] SWE-bench verified.
-- CC-Switch CLI hỗ trợ quản lý và chuyển đổi qua lại giữa nhiều môi trường AI CLI (Claude Code, Codex, Gemini, OpenCode...).
-- Claude Code Game Studios biến một phiên làm việc Claude Code thành studio game với 49 agent chuyên biệt và 74 kỹ năng phân cấp theo cấu trúc công ty.
-- PR Agent là công cụ mã nguồn mở kiểm duyệt mã nguồn (PR reviewer) tự động tích hợp với GitHub, GitLab, Bitbucket.
-- Expo Skills cung cấp tri thức chuẩn hóa cho AI agent khi làm việc với dự án Expo và React Native.
+- Các bộ kỹ năng ([[Radar — Tùy chỉnh và Mở rộng Khả năng AI|skills]]) và plugin mở rộng cho Claude Code cùng các [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI coding agent]] phát triển mạnh mẽ nhằm giải quyết các bài toán chuyên biệt.
+- linkedin-skills cung cấp 12 kỹ năng viết bài, bình luận LinkedIn chuẩn phong cách người thật với cơ chế duyệt trước khi xuất bản.
+- mcp-compat cung cấp CLI và GitHub Action để kiểm thử tính tương thích của gói MCP trên Windows, macOS và Linux.
+- Các kỹ năng giao diện và đồ họa như deslop-ui, cinematic-scroll, conceptual-smooth-rigging và gamedev giúp agent tự tối ưu UI, dựng web cuộn hiệu ứng mượt và chỉnh sửa rigging 3D/game.
+- Simon Willison chia sẻ quy trình tự động hóa phát triển plugin Datasette kết hợp GitHub Actions và Claude Code.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent (chi tiết)|Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent — chi tiết]]
 
-## Nguồn (9)
+## Nguồn (17)
+- [[2026-12-27_radar_sergebulaevlinkedin-skills|sergebulaev/linkedin-skills]] · [link](https://github.com/sergebulaev/linkedin-skills)
+- [[2026-12-27_radar_davynautmcp-compat|davynaut/mcp-compat]] · [link](https://github.com/davynaut/mcp-compat) · 📅 2026-12-25T13:49:27Z
+- [[2026-12-27_radar_Motionsites-AIcinematic-scroll|Motionsites-AI/cinematic-scroll]] · [link](https://github.com/Motionsites-AI/cinematic-scroll) · 📅 2026-12-25T04:56:32Z
+- [[2026-12-27_radar_samyin999busy-clawd|samyin999/busy-clawd]] · [link](https://github.com/samyin999/busy-clawd) · 📅 2026-12-25T17:10:03Z
+- [[2026-12-26_radar_Simon_Willison_details_plugin_|Simon Willison details plugin workflow using GitHub Actions and Claude Code]] · [link](https://digestai.news/story/simon-willison-details-plugin-workflow-using-github-actions-and-claude?utm_source=rss) · 📅 Fri, 25 Dec 2026 11:31:54 GMT
+- [[2026-12-27_radar_gwevansskills|gwevans/skills]] · [link](https://github.com/gwevans/skills) · 📅 2026-12-22T23:08:52Z
+- [[2026-12-27_radar_gokayfemconceptual-smooth-rigg|gokayfem/conceptual-smooth-rigging]] · [link](https://github.com/gokayfem/conceptual-smooth-rigging) · 📅 2026-12-25T21:45:04Z
+- [[2026-12-27_radar_Serion89gamedev|Serion89/gamedev]] · [link](https://github.com/Serion89/gamedev) · 📅 2026-12-25T10:42:43Z
 - [[2026-11-21_radar_elementalsoulsClaude-BugHunter|elementalsouls/Claude-BugHunter]] · [link](https://github.com/elementalsouls/Claude-BugHunter)
 - [[2026-11-21_radar_SaladDaycc-switch-cli|SaladDay/cc-switch-cli]] · [link](https://github.com/SaladDay/cc-switch-cli)
 - [[2026-11-21_radar_SWE-agentmini-swe-agent|SWE-agent/mini-swe-agent]] · [link](https://github.com/SWE-agent/mini-swe-agent)
@@ -59,6 +57,6 @@ updated: 2026-12-03
 - [[2026-10-28_radar_eugeniughelburobsidian-second-|eugeniughelbur/obsidian-second-brain]] · [link](https://github.com/eugeniughelbur/obsidian-second-brain)
 
 ## Liên quan
-- [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer]]
-- [[Radar — Khung công tác và Điều phối Multi-Agent cho Lập trình & Hệ thống]]
-- [[Radar — Các công cụ tiện ích và Bảo mật]]
+- [[Radar — Tiện ích mở rộng & Giao diện quản lý cho Claude Code và Codex]]
+- [[Radar — Hướng dẫn thực hành và quản lý Claude Code]]
+- [[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent]]

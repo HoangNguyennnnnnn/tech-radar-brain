@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-23
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-27'
 status: draft
 source_count: 3
 ---
@@ -22,3 +26,6 @@ Tại Nhật Bản, chính phủ đã công bố kế hoạch phát triển "AI 
 - [[2026-12-23_radar_DIFC_sets_2028_certification_d|DIFC sets 2028 certification deadline for AI systems]] · [link](https://www.aiaffairs.com/government/difc-ai-data-protection-certification-deadline-2028/) · 📅 Tue, 22 Dec 2026 22:40:56 +0000
 - [[2026-12-22_radar_IEEE_Spectrum_names_top_6_tech|IEEE Spectrum names top 6 tech policy stories of 2026]] · [link](https://digestai.news/story/ieee-spectrum-names-top-6-tech-policy-stories-of-2026?utm_source=rss) · 📅 Mon, 21 Dec 2026 16:00:02 GMT
 - [[2026-12-23_radar_Japan_plans_physical_AI_for_Fu|Japan plans physical AI for Fukushima decommissioning]] · [link](https://digestai.news/story/japan-plans-physical-ai-for-fukushima-decommissioning?utm_source=rss) · 📅 Tue, 22 Dec 2026 17:13:05 GMT
+
+## Liên quan
+- [[Radar — Trung Quốc đẩy nhanh khung pháp lý về dữ liệu huấn luyện AI]]

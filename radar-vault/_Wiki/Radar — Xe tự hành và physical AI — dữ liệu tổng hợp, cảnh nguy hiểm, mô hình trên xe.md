@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - xe tự hành
 - physical AI
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-10'
+updated: '2026-12-27'
 ---
 
 # Xe tự hành và physical AI — dữ liệu tổng hợp, cảnh nguy hiểm, mô hình trên xe
@@ -59,4 +59,5 @@ updated: '2026-12-10'
 - [[2026-11-21_radar_Running_AV_Reasoning_Models_Wi|Running AV Reasoning Models Within Onboard Compute and Latency Limits]] · [link](https://developer.nvidia.com/blog/running-av-reasoning-models-within-onboard-compute-and-latency-limits/) · 📅 2026-11-16T16:47:18Z
 
 ## Liên quan
+- [[Radar — Thử nghiệm thực tế rủi ro va chạm của VLA Alpamayo 2 Edge trong điều hướng robot]]
 - [[Radar — Mô phỏng vật lý và thiết kế công nghiệp bằng AI]]

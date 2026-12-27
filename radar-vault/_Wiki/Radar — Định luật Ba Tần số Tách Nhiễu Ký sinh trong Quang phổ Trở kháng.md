@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["Impedance Spectroscopy", "Positive Relaxation Ports", "Divided Difference", "Battery Dynamics", "Non-convex Optimization"]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- Impedance Spectroscopy
+- Positive Relaxation Ports
+- Divided Difference
+- Battery Dynamics
+- Non-convex Optimization
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -24,3 +33,7 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-15_radar_Parasitic-Free_Three-Frequency|Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports]] · [link](https://arxiv.org/abs/2612.17425) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Mô hình nền tảng điện từ học 3D cho mô phỏng trường và tham số S]]
+- [[Radar — Mở rộng lý thuyết Form Closure cho vật thể biến dạng]]

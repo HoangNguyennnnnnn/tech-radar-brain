@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-updated: '2026-12-10'
+updated: '2026-12-27'
 ---
 
 # Hạ tầng công nghệ AI và tác động đến môi trường, kinh tế — Chi tiết
@@ -27,4 +27,5 @@ updated: '2026-12-10'
 - [[2026-07-14_radar_IBMs_mainframe_sales_get_mugge|IBM's mainframe sales get mugged by AI hardware panic, stock sheds more than a quarter of its value]] · [link](https://www.theregister.com/on-prem/2026/07/14/ibms-mainframe-sales-get-mugged-by-ai-hardware-panic-stock-sheds-more-than-a-quarter-of-its-value/5271230) · 📅 Tue, 14 Jul 2026 16:16:36 +0200
 
 ## Liên quan
+- [[Radar — Quy định và hạ tầng cho Trung tâm dữ liệu AI tại New York]]
 - [[Radar — Hạ tầng và Áp lực Năng lượng của Trung tâm Dữ liệu AI]]

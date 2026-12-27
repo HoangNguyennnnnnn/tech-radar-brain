@@ -10,7 +10,7 @@ aliases:
 - Robot Code Policies
 - LIBERO Benchmark
 - Policy Patching
-updated: '2026-12-18'
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -35,4 +35,5 @@ source_count: 1
 - [[2026-12-17_radar_SCALPEL_a_SCoped_Action-Level_|SCALPEL: a SCoped Action-Level Patching and Evaluation Loop for Robot Code Policies]] · [link](https://arxiv.org/abs/2612.23648) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — CODE- Chỉnh sửa tri thức nhân quả thông qua tự chắt lọc On-Policy]]
 - [[Radar — Suy luận đặc tả phần mềm ẩn bằng phương pháp Neuro-symbolic]]

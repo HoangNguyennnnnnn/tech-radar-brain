@@ -27,7 +27,7 @@ updated: '2026-09-27'
 - AI đang được áp dụng sâu vào các quy trình phân tích tài chính, quản lý danh mục đầu tư và đưa ra quyết định giao dịch tự động.
 - Anthropic phát hành "Claude for Financial Services" cung cấp các agent và skill mẫu cho ngân hàng đầu tư, nghiên cứu cổ phiếu và quản lý tài sản.
 - Dự án PanWatch (Đình Bản Hiệp) tích hợp khung quyết định đa Agent của TradingAgents để phân tích cổ phiếu thời gian thực và đưa ra khuyến nghị.
-- Các hệ thống hoạt động theo mô hình "con người phê duyệt" (human-in-the-loop) để đảm bảo tuân thủ pháp lý và [[Radar — An ninh mạng, Quản trị rủi ro & Bảo mật thông tin|quản trị rủi ro]].
+- Các hệ thống hoạt động theo mô hình "con người phê duyệt" ([[Radar — COMPASS- Khung Agent tư vấn học tập bảo mật quyền riêng tư|human-in-the-loop]]) để đảm bảo tuân thủ pháp lý và [[Radar — An ninh mạng, Quản trị rủi ro & Bảo mật thông tin|quản trị rủi ro]].
 
 ## Chi tiết
 

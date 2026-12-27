@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-12-15'
+updated: '2026-12-27'
 ---
 
 # Định tuyến tối ưu hóa trong tinh chỉnh mô hình ngôn ngữ lớn
@@ -36,6 +36,7 @@ updated: '2026-12-15'
 - [[2026-12-04_radar_Beyond_LoRA_vs_Full_Fine-Tunin|Beyond LoRA vs. Full Fine-Tuning: Gradient-Guided Optimizer Routing for LLM Adaptation]] · [link](https://arxiv.org/abs/2605.07111) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Phân tích hiệu năng và hạn chế của các phương pháp sinh tham số LoRA]]
 - [[Radar — Định tuyến LLM bằng kích hoạt chuyên gia nội bộ MoER]]
 - [[Radar — Đột phá trong kỹ thuật Fine-Tuning, Merging và Chỉnh sửa Trọng số Mô hình]]
 - [[Radar — Tăng tốc và tối ưu hóa kiến trúc Transformer và Diffusion Language Models]]

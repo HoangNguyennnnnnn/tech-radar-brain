@@ -12,7 +12,7 @@ aliases:
 - AIS Prior
 - Lloyd's-Mirror Interference
 - Cepstral Analysis
-updated: '2026-12-18'
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -36,4 +36,5 @@ source_count: 1
 - [[2026-12-18_radar_Single-Hydrophone_Multi-Vessel|Single-Hydrophone Multi-Vessel TDOA Estimation Using AIS-Derived Information under Lloyd's-Mirror Interference]] · [link](https://arxiv.org/abs/2612.26188) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Giữ hiệu chỉnh bộ phát hiện trong video tín hiệu thấp]]
 - [[Radar — Suy giảm Độ Chính xác Dự báo Đại dương của AI Khi Xảy ra Thời tiết Cực đoan]]

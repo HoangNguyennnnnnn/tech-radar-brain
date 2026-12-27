@@ -12,7 +12,7 @@ aliases:
 - Linear Recurrence
 - Softmax Attention
 - KV-Cache Evictions
-updated: '2026-12-23'
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -37,6 +37,7 @@ source_count: 1
 - [[2026-12-23_radar_ReSink_Why_Retaining_Recurrent|ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM]] · [link](https://arxiv.org/abs/2612.32186) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Điều hướng khái niệm qua trạng thái lặp Hybrid Steering trong LLM]]
 - [[Radar — Tăng tốc suy luận và quản lý KV Cache cho mô hình ngôn ngữ lớn (chi tiết)]]
 - [[Radar — Cơ chế Async Attention tăng tốc giải mã LLM ngữ cảnh dài]]
 - [[Radar — Tăng tốc suy luận và quản lý KV Cache cho mô hình ngôn ngữ lớn]]

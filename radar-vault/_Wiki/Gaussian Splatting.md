@@ -8,7 +8,7 @@ status: draft
 tags:
 - type/concept
 - concept-stub
-updated: '2026-12-17'
+updated: '2026-12-27'
 summary: Kỹ thuật tái tạo 3D chất lượng cao và render thời gian thực từ hình ảnh 2D
   bằng cách sử dụng các Gaussian 3D.
 ---
@@ -22,5 +22,7 @@ summary: Kỹ thuật tái tạo 3D chất lượng cao và render thời gian t
 *(Stub tự-sinh — khái niệm nổi trong tin radar, nối tới bộ não chính.)*
 
 ## Liên quan
+- [[Radar — GaussianTryOn- Thử đồ ảo bằng 2D Gaussian Splatting]]
+- [[Radar — Restoration Splatting cho tái tạo 3D môi trường dưới nước]]
 - [[Radar — Thị giác 3D — Gaussian Splatting, tái dựng 4D, vật có khớp, camera]]
 - [[Radar — 4. Đồ họa 3D & Gaussian Splatting]]

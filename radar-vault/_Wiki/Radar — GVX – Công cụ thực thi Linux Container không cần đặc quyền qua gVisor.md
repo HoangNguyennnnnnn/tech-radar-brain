@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - GVX
 - gVisor
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: 2026-12-08
+updated: '2026-12-27'
 ---
 
 # GVX – Công cụ thực thi Linux Container không cần đặc quyền qua gVisor
@@ -34,3 +34,6 @@ updated: 2026-12-08
 
 ## Nguồn (1)
 - [[2026-12-08_radar_Show_HNGVX_-_Unprivileged_Linu|Show HN:GVX - Unprivileged Linux Containers via gVisor (macOS, Windows, Android)]] · [link](https://github.com/gfire-sigs/gvx) · 📅 Sat, 05 Dec 2026 15:20:15 +0000
+
+## Liên quan
+- [[Radar — Lỗ hổng bảo mật nghiêm trọng trên Proxmox VE]]

@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-12
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -18,3 +22,6 @@ Tái tạo cảnh 3D thời gian thực bằng 3D Gaussian Splatting (3DGS) gặ
 
 ## Nguồn (1)
 - [[2026-12-10_radar_HeteroGS_Heterogeneous_GPU-DLA|HeteroGS : Heterogeneous GPU-DLA Acceleration for Real-Time 3D Gaussian Splatting on Edge Devices]] · [link](https://arxiv.org/abs/2612.14477) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — BlitzGS- 3D Gaussian Splatting quy mô thành phố]]

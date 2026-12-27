@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-21
+updated: '2026-12-27'
 ---
 
 # Đồng thiết kế phần cứng kẹp và bộ điều khiển bằng Agent AI — Chi tiết
@@ -22,3 +22,6 @@ Hiệu suất thao tác của robot phụ thuộc vào cả hình học tay kẹ
 
 ## Nguồn (1)
 - [[2026-12-17_radar_AGCCD_Agentic_Gripper_and_Cont|AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing]] · [link](https://arxiv.org/abs/2612.23116) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — AI Agent trong thiết kế cơ khí, công nghiệp và hệ thống kỹ thuật]]

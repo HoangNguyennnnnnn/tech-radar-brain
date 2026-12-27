@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - linear attention
 - Gated DeltaNet
@@ -15,8 +16,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-09'
+updated: '2026-12-27'
 ---
 
 # Kiến trúc mô hình ngôn ngữ — linear attention, bảng n-gram, RoPE, residual
@@ -53,4 +53,5 @@ updated: '2026-12-09'
 - [[2026-11-28_radar_Googles_DeepCrossAttention_ach|Google's DeepCrossAttention achieves comparable model quality up to 3x faster]] · [link](https://research.google/blog/supercharging-transformer-residual-connections/) · 📅 Fri, 27 Nov 2026 23:06:29 +0000
 
 ## Liên quan
+- [[Radar — Mô hình ngôn ngữ khuếch tán liên tục vượt trội hơn GPT trong nhiệm vụ thông minh]]
 - [[Radar — Cơ chế Bộ nhớ và Chuyển giao Đa ngôn ngữ trong Mô hình Ngôn ngữ]]

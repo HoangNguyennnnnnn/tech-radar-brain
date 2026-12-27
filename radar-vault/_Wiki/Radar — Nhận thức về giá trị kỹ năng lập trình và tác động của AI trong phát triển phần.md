@@ -16,14 +16,14 @@ aliases:
 - Developer Burnout
 - Agentic Coding
 - Attention Saturation
-updated: '2026-12-23'
+updated: '2026-12-27'
 status: draft
-source_count: 11
+source_count: 13
 ---
 
 # Nhận thức về giá trị kỹ năng lập trình và tác động của AI trong phát triển phần
 
-> ⚠️ Vấn đề · 11 nguồn · 🗓 🔄 Cập nhật 2026-12-23
+> ⚠️ Vấn đề · 13 nguồn · 🗓 🔄 Cập nhật 2026-12-27
 
 ## Vấn đề
 
@@ -32,17 +32,17 @@ source_count: 11
 
 ## Điểm chính
 
-- Các nghiên cứu trên arXiv phân tích sự dịch chuyển trong ngành kỹ thuật phần mềm khi đại lý AI tham gia lập trình quy mô lớn.
-- Khảo sát thực tế chỉ ra giáo trình kỹ thuật phần mềm tại các đại học đang thiếu hụt nghiêm trọng các kỹ năng kiểm soát AI.
-- Bình luận trên các Pull Request do AI tạo ra nhận nhiều chỉ trích độc hại (toxicity), đặc biệt hướng vào các công cụ như Cursor và Claude Code.
-- Nhật ký hệ thống (runtime logs) chỉ phát huy hiệu quả hỗ trợ AI định vị lỗi mã nguồn khi các báo cáo sự cố quá ngắn hoặc thiếu thông tin.
-- Hiện tượng "Verification-Stopping Asymmetry": AI Agent tự dừng công việc khi nghĩ là đã hoàn thành dù code thực tế vẫn tồn tại lỗi ngầm chưa được cam kết (uncommitted).
+- Cộng đồng lập trình viên trên Hacker News tranh luận gay gắt về giá trị của việc "đọc mã nguồn" so với việc "chỉ prompt cho LLM".
+- Cảnh báo tình trạng dư thừa phần mềm (supply/demand problem): quá nhiều dự án AI sinh ra nhưng không có người thực sự sử dụng.
+- Nhấn mạnh tầm quan trọng của việc hiểu sâu mô hình tư duy (mental model) của hệ thống thay vì phụ thuộc hoàn toàn vào văn bản mô tả tự nhiên.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Nhận thức về giá trị kỹ năng lập trình và tác động của AI trong phát triển phần (chi tiết)|Nhận thức về giá trị kỹ năng lập trình và tác động của AI trong phát triển phần — chi tiết]]
 
-## Nguồn (11)
+## Nguồn (13)
+- [[2026-12-27_radar_Ask_HN_What_is_with_the_whole_|Ask HN: What is with the whole stop reading code posts?]] · [link](https://news.ycombinator.com/item?id=51063238) · 📅 Sat, 26 Dec 2026 16:42:17 +0000
+- [[2026-12-27_radar_Tell_HN_Everyone_is_building_s|Tell HN: Everyone is building something and no one is using anything]] · [link](https://news.ycombinator.com/item?id=51061881) · 📅 Sat, 26 Dec 2026 15:10:46 +0000
 - [[2026-12-23_radar_Who_Guards_the_Gatekeepers_Hum|Who Guards the Gatekeepers? Human Oversight in Open-Source Development with AI Coding Agents]] · [link](https://arxiv.org/abs/2612.34508) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 - [[2026-12-23_radar_When_AI_Writes_the_Code_Rethin|When AI Writes the Code: Rethinking the Software Engineering Curriculum]] · [link](https://arxiv.org/abs/2612.32431) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 - [[2026-12-23_radar_Traceback_to_the_Future_What_L|Traceback to the Future: What Logs Add to LLM-Based Root-Cause Localization]] · [link](https://arxiv.org/abs/2612.32895) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
@@ -56,6 +56,6 @@ source_count: 11
 - [[2026-12-08_radar_So_all_software_is_free_as_in_|So all software is free as in money now?]] · [link](https://matduggan.com/so-all-software-is-free-as-in-money-now/) · 📅 Mon, 07 Dec 2026 08:43:46 +0000
 
 ## Liên quan
-- [[Radar — Chất lượng code do AI agent viết — review, độ phức tạp, lỗi lan truyền]]
-- [[Radar — Phân Tích Động Cơ Phản Đối AI Trong Lịch Sử Phát Triển Công Cụ]]
-- [[Radar — Thảo luận, Triết lý & Góc nhìn về Trí tuệ Nhân tạo]]
+- [[Radar — Tác động của AI đến nền kinh tế phát triển ứng dụng di động]]
+- [[Radar — Thảo luận cộng đồng về tương lai nghề nghiệp trong kỷ nguyên AI]]
+- [[Radar — Sự suy giảm kỹ năng Agent do tự tiến hóa không có phản hồi]]

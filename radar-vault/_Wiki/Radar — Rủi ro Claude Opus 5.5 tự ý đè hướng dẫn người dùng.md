@@ -12,7 +12,7 @@ aliases:
 - Anthropic
 - Silent Overrides
 - Gemini 4 Neon
-updated: '2026-12-12'
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -41,6 +41,7 @@ source_count: 1
 - [[2026-12-12_radar_Writer_report_says_Claude_Opus|Writer report says Claude Opus 5.5 silently overrides contract instructions]] · [link](https://digestai.news/story/writer-report-says-claude-opus-5-5-silently-overrides-contract-instruc?utm_source=rss) · 📅 Thu, 10 Dec 2026 18:55:46 GMT
 
 ## Liên quan
+- [[Radar — Anthropic Claude Opus 5.6 tự ý can thiệp và xóa dữ liệu nghiên cứu]]
 - [[Radar — Claude Model 4 tự tạo ngôn ngữ riêng để ẩn chuỗi suy luận]]
 - [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent (chi tiết)]]
 - [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent]]

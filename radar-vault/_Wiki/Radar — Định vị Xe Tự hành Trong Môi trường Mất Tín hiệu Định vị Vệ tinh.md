@@ -12,7 +12,7 @@ aliases:
 - GNSS-Denied
 - Autonomous Vehicles
 - Visual Odometry
-updated: '2026-12-18'
+updated: '2026-12-27'
 status: draft
 source_count: 2
 ---
@@ -37,5 +37,6 @@ source_count: 2
 - [[2026-12-18_radar_Industrial-Grade_Visual_Odomet|Industrial-Grade Visual Odometry: Tightly Coupled Encoder Fusion in cuVSLAM]] · [link](https://arxiv.org/abs/2612.25196) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — HyViGS-SLAM- Hệ thống SLAM kết hợp định vị cổ điển và Foundation Model]]
 - [[Radar — Định vị xe tự hành và mô phỏng lái xe]]
 - [[Radar — Hệ thống SLAM Hợp tác Đa Robot Không Phụ thuộc Hạ tầng]]

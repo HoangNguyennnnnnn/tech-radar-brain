@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-updated: '2026-12-26'
+updated: '2026-12-27'
 status: draft
 source_count: 10
 ---
@@ -31,4 +31,5 @@ Các vấn đề an toàn đang trở nên đa dạng, từ kỹ thuật (lỗ h
 - [[2026-12-22_radar_Meta_allegedly_seeded_82_tebib|Meta allegedly seeded 82 tebibytes of pirated books via Anna’s Archive]] · [link](https://digestai.news/story/meta-allegedly-seeded-82-tebibytes-of-pirated-books-via-annas-archive?utm_source=rss) · 📅 Mon, 21 Dec 2026 12:57:20 GMT
 
 ## Liên quan
+- [[Radar — Quản trị và an toàn AI]]
 - [[Radar — Quản trị rủi ro và An toàn AI]]

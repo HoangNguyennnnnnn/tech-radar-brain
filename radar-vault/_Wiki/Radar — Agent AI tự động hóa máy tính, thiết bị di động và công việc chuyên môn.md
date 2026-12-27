@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Phone Harness
 - Agent Desktop
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: 2026-12-03
+updated: '2026-12-27'
 ---
 
 # Agent AI tự động hóa máy tính, thiết bị di động và công việc chuyên môn
@@ -57,6 +57,7 @@ updated: 2026-12-03
 - [[2026-10-28_radar_homeassistant-aiha-mcp|homeassistant-ai/ha-mcp]] · [link](https://github.com/homeassistant-ai/ha-mcp)
 
 ## Liên quan
+- [[Radar — Môi trường đa Agent và Đồng nghiệp AI trên Desktop]]
 - [[Radar — Kỹ năng (Skill) & Tự động hóa Thiết bị dành cho AI Agent]]
 - [[Radar — Công cụ điều khiển phần cứng & Robot]]
 - [[Radar — Công cụ hỗ trợ lập trình & Tự động hóa quy trình]]

@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["LatFuse", "Multimodal Fusion", "Boolean Lattice", "Higher-Order Interactions", "Context Dependence"]
-updated: 2026-12-22
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- LatFuse
+- Multimodal Fusion
+- Boolean Lattice
+- Higher-Order Interactions
+- Context Dependence
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -25,3 +34,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-22_radar_Multimodal_Fusion_on_the_Boole|Multimodal Fusion on the Boolean Lattice: From Local Context Dependence to Global Higher-Order Interactions]] · [link](https://arxiv.org/abs/2612.29940) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Latent-R1- Suy luận hỗn hợp hiệu quả với mã ẩn rời rạc]]

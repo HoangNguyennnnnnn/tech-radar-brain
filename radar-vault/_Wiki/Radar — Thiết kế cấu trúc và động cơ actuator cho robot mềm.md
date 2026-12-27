@@ -11,7 +11,7 @@ aliases:
 - Flat Tube Bending
 - Bubble Acoustic Robot
 - DesignAgent
-updated: '2026-12-18'
+updated: '2026-12-27'
 status: draft
 source_count: 4
 ---
@@ -38,4 +38,5 @@ source_count: 4
 - [[2026-12-18_radar_DesignAgent_Efficient_and_Adap|DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design]] · [link](https://arxiv.org/abs/2612.25718) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mở rộng lý thuyết Form Closure cho vật thể biến dạng]]
 - [[Radar — Cảm biến xúc giác và thu thập dữ liệu vật liệu]]

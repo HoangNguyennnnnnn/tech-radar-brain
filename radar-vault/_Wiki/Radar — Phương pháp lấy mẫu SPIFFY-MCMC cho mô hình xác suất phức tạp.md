@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - SPIFFY-MCMC
 - MCMC
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: 2026-12-15
+updated: '2026-12-27'
 ---
 
 # Phương pháp lấy mẫu SPIFFY-MCMC cho mô hình xác suất phức tạp
@@ -34,3 +34,6 @@ updated: 2026-12-15
 
 ## Nguồn (1)
 - [[2026-12-15_radar_SPIFFY-MCMC_Speed-Partitioned_|SPIFFY-MCMC: Speed-Partitioned InFerence with Fidelity laYers for MCMC]] · [link](https://arxiv.org/abs/2612.17898) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Bộ suy luận lại MCMC cho mô hình Discrete Diffusion]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - TraceWitness
 - RubricRobustness
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-17'
+updated: '2026-12-27'
 ---
 
 # Hệ thống Benchmark Đánh giá AI Agent Chuyên biệt
@@ -51,6 +51,7 @@ updated: '2026-12-17'
 - [[2026-12-04_radar_AudioAgentBench_Evaluating_Mul|AudioAgentBench: Evaluating Multi-Turn Voice Agents on Real-World Tasks]] · [link](https://arxiv.org/abs/2612.04598) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — BenchSage- Tự động khởi tạo Benchmark kiểm thử Agent từ yêu cầu tự nhiên]]
 - [[Radar — Công nghệ tạo mã nguồn và thực thi lập trình tự chứng thực của LLM]]
 - [[Radar — Đánh giá Năng lực AI Agent trong Nghiên cứu Thí nghiệm Vật lý]]
 - [[Radar — Kiểm thử Tự động cho Đánh giá Bài báo Khoa học và Sinh Mã nguồn]]

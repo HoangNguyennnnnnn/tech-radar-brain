@@ -11,7 +11,7 @@ aliases:
 - GPU Kernel
 - CoPack-Agents
 - NumericBridge
-updated: '2026-12-26'
+updated: '2026-12-27'
 status: draft
 source_count: 7
 ---
@@ -41,6 +41,7 @@ source_count: 7
 - [[2026-12-26_radar_The_2KB_Token_Attending_Direct|The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache]] · [link](https://arxiv.org/abs/2612.40502) · 📅 2026-12-25T00:00:00.000Z
 
 ## Liên quan
+- [[Radar — Hạ tầng tối ưu bộ nhớ và quản trị cho hệ thống LLM]]
 - [[Radar — Tối ưu hóa suy luận và kiến trúc mô hình]]
 - [[Radar — Tối ưu hóa hiệu năng và Nén mô hình]]
 - [[Radar — Nén bộ nhớ KV-Cache tự động cho mô hình ngôn ngữ lớn]]

@@ -48,7 +48,7 @@ updated: 2026-12-03
 - Sự bùng nổ của các công cụ "Agent Skill" và "MCP Server" giúp AI tương tác sâu hơn với hệ điều hành và [[Radar — Mistral ra mắt AI Agent -Vibe- tối ưu cho mã nguồn quy mô lớn|codebase]].
 - Xu hướng chuyển dịch từ RAG truyền thống sang các hệ thống lập chỉ mục (indexing) cục bộ để tiết kiệm token và tăng độ chính xác.
 - Các công cụ mới tập trung vào việc quản lý bộ nhớ dài hạn cho agent và kiểm thử tự động (auditing) hành vi của AI.
-- Nhiều dự án cung cấp giao diện đồ họa (GUI) để quản lý các agent chạy song song, thay thế cho việc chỉ dùng dòng lệnh.
+- Nhiều dự án cung cấp giao diện đồ họa ([[Radar — Công cụ và Framework phát triển AI|GUI]]) để quản lý các agent chạy song song, thay thế cho việc chỉ dùng dòng lệnh.
 
 ## Chi tiết
 

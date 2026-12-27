@@ -12,7 +12,7 @@ aliases:
 - Assembly-Supervised Learning
 - LightGBM
 - CodeBERT
-updated: '2026-12-23'
+updated: '2026-12-27'
 status: draft
 source_count: 3
 ---
@@ -39,6 +39,7 @@ source_count: 3
 - [[2026-12-23_radar_Source-Level_Static_Performanc|Source-Level Static Performance Estimation Through Assembly-Supervised Learning]] · [link](https://arxiv.org/abs/2612.34470) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khả năng lựa chọn mã nguồn của bộ đánh giá độ chính xác học máy]]
 - [[Radar — Giao thức git-signoff xác thực trách nhiệm người lập trình]]
 - [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn]]
 - [[Radar — Kiểm thử Tự động cho Đánh giá Bài báo Khoa học và Sinh Mã nguồn]]

@@ -11,7 +11,7 @@ aliases:
 - Residual Verifier Weights
 - Self-Training
 - Rare Samples
-updated: '2026-12-23'
+updated: '2026-12-27'
 status: draft
 source_count: 2
 ---
@@ -36,5 +36,6 @@ source_count: 2
 - [[2026-12-23_radar_What_Language_Models_Forget_Wh|What Language Models Forget When They Train on Themselves]] · [link](https://arxiv.org/abs/2612.31826) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khung ReSource tái chế dữ liệu phản hồi nhiễu để huấn luyện sau]]
 - [[Radar — Hiện tượng Manifold Recrystallization gây suy giảm đột ngột an toàn và suy luận (chi tiết)]]
 - [[Radar — Hiện tượng Manifold Recrystallization gây suy giảm đột ngột an toàn và suy luận]]

@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["Safety-Flag", "MedBiasBench", "DeskEval-Slides", "BlindSpot", "iFAGE"]
-updated: 2026-12-26
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- Safety-Flag
+- MedBiasBench
+- DeskEval-Slides
+- BlindSpot
+- iFAGE
+updated: '2026-12-27'
 status: draft
 source_count: 15
 ---
@@ -38,3 +47,7 @@ source_count: 15
 - [[2026-12-23_radar_Hard_for_Whom_How_Hard_Failure|Hard for Whom? How Hard Failure-Filtered Benchmarks Stay for Models Outside the Filter]] · [link](https://arxiv.org/abs/2612.31928) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 - [[2026-12-23_radar_DeskEval-Slides_A_Production-A|DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation]] · [link](https://arxiv.org/abs/2612.31455) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 - [[2026-12-23_radar_Abstain_When_Reasoning_Runs_Lo|Abstain When Reasoning Runs Long: Token-Budget Gating and Its Harm-Dependent Limits in Medical Question Answering]] · [link](https://arxiv.org/abs/2612.31769) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — BenchSage- Tự động khởi tạo Benchmark kiểm thử Agent từ yêu cầu tự nhiên]]
+- [[Radar — Tập dữ liệu và bộ công cụ đánh giá an toàn AI Iris Safety Evaluations]]

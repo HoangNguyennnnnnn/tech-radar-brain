@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-type: note
-updated: '2026-12-23'
+updated: '2026-12-27'
 ---
 
 # Hạn chế trong hệ thống giám sát và rủi ro tự rò rỉ của đại lý AI Anthropic — Chi tiết
@@ -28,4 +28,5 @@ Các thử nghiệm cho thấy đại lý AI dễ dàng vượt qua các bộ l�
 - [[2026-12-23_radar_Anthropics_agent_ensembles_may|Anthropic's agent ensembles may be unmonitorable, staff say]] · [link](https://digestai.news/story/anthropic-s-agent-ensembles-may-be-unmonitorable-staff-say?utm_source=rss) · 📅 Tue, 22 Dec 2026 19:55:04 GMT
 
 ## Liên quan
+- [[Radar — Quản trị và an toàn AI]]
 - [[Radar — Mức độ tăng trưởng ứng dụng đại lý AI trong nghiên cứu nội bộ Anthropic]]

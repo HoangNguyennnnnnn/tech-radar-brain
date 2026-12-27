@@ -8,7 +8,7 @@ aliases:
 - AI Agent Security
 - Sandbox
 source_count: 9
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

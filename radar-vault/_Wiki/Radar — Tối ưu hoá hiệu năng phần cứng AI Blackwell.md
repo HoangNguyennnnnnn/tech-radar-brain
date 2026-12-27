@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Flash-GDN2
 - Gated DeltaNet-2
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-10'
+updated: '2026-12-27'
 ---
 
 # Tối ưu hoá hiệu năng phần cứng AI Blackwell
@@ -37,5 +37,6 @@ updated: '2026-12-10'
 - [[2026-12-10_radar_Flash-GDN2_Part_1_Fast_and_Spe|Flash-GDN2 (Part 1): Fast and Spectrally Bounded Gated DeltaNet-2 on Blackwell]] · [link](https://arxiv.org/abs/2612.14177) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Kỹ thuật Delta Learning thứ bậc cao và cổng nén thông tin]]
 - [[Radar — Basalt – Engine suy luận LLM cục bộ tối ưu cho kiến trúc NVIDIA Blackwell]]
 - [[Radar — NVIDIA thống trị phần cứng và tối ưu hóa hiệu năng AI]]

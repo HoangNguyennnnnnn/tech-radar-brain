@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-12-21
+updated: '2026-12-27'
 ---
 
 # Đánh giá tác động của giao diện đến hiệu năng của Computer-Use Agent — Chi tiết
@@ -22,3 +22,6 @@ Khi một agent thất bại trên máy tính, rất khó phân định lỗi l�
 
 ## Nguồn (1)
 - [[2026-12-17_radar_Beyond_Getting_It_Done_Decoupl|Beyond Getting It Done: Decoupling What Agents Achieve from How They See and Act]] · [link](https://arxiv.org/abs/2612.22981) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Hiệu quả của giao diện CLI so với giao thức MCP cho Agent lập trình]]

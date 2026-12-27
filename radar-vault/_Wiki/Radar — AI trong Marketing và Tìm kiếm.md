@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - AI Overviews
 - Google Search
 - Marketing ROI
 - Perplexity
 - Gemini 4
-updated: '2026-12-19'
-status: draft
 source_count: 11
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-12-19'
 ---
 
 # AI trong Marketing và Tìm kiếm
@@ -22,7 +22,7 @@ source_count: 11
 
 ## Điểm chính
 
-- Google cập nhật Gemini 4 cho Notebook, giảm 93% ảo giác (hallucinations).
+- Google cập nhật [[Radar — Hệ thống AI quản lý chuỗi cung ứng của Google|Gemini 4]] cho Notebook, giảm 93% ảo giác (hallucinations).
 - 60% marketer dự định cắt giảm ngân sách hiện tại để đầu tư vào AI trong năm 2027.
 - Tỷ lệ liên kết ngoài trong AI Overviews của Google biến động mạnh (từ 71% xuống 15%).
 - Perplexity tích hợp điều khiển trình duyệt vào Agent API, cho phép thực hiện các tác vụ phức tạp.

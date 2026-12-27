@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-12-21'
+updated: '2026-12-27'
 ---
 
 # Thiết bị thông minh và Dự án phần cứng cục bộ
@@ -35,6 +35,7 @@ updated: '2026-12-21'
 - [[2026-09-19_radar_arnegiacomofugleramme|arnegiacomo/fugleramme]] · [link](https://github.com/arnegiacomo/fugleramme)
 
 ## Liên quan
+- [[Radar — Biến loa Amazon Echo thành vệ tinh giọng nói Home Assistant nội bộ]]
 - [[Radar — Dự án phần cứng và mạng kết nối mã nguồn mở]]
 - [[Radar — Ứng dụng Local-first và Đời sống (chi tiết)]]
 - [[Radar — Ứng dụng Tiện ích & Tự động hóa Mã nguồn mở (chi tiết)]]

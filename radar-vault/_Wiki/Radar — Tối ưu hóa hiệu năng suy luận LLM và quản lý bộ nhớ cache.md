@@ -11,7 +11,7 @@ aliases:
 - DA-ITS
 - On-Device LLM
 - KV Cache
-updated: '2026-12-20'
+updated: '2026-12-27'
 status: draft
 source_count: 4
 ---
@@ -38,6 +38,7 @@ source_count: 4
 - [[2026-12-19_radar_Contention-Aware_On-Device_LLM|Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression]] · [link](https://arxiv.org/abs/2612.27983) · 📅 Fri, 18 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tối ưu hóa bộ nhớ KV Cache bằng kỹ thuật dự đoán Key trước Query]]
 - [[Radar — Tăng tốc suy luận và quản lý KV Cache cho mô hình ngôn ngữ lớn]]
 - [[Radar — Cơ chế Async Attention tăng tốc giải mã LLM ngữ cảnh dài]]
 - [[Radar — Nén bộ nhớ KV-Cache tự động cho mô hình ngôn ngữ lớn]]

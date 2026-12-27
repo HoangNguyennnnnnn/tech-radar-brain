@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Cognizant", "Gemini CX", "Model-in-a-Box", "Y tế", "MLOps"]
-updated: 2026-12-18
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Cognizant
+- Gemini CX
+- Model-in-a-Box
+- Y tế
+- MLOps
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -24,3 +33,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-18_radar_Cognizant_launches_optimizatio|Cognizant launches optimization service for Gemini CX agents in healthcare]] · [link](https://digestai.news/story/cognizant-launches-optimization-service-for-gemini-cx-agents-in-health?utm_source=rss) · 📅 Wed, 16 Dec 2026 17:25:02 GMT
+
+## Liên quan
+- [[Radar — Gemini DemoLab- Bộ kỹ năng lập trình giao diện cho Agent]]

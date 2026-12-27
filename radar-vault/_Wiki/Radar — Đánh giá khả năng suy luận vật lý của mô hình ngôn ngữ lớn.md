@@ -11,7 +11,7 @@ aliases:
 - Physics Engine
 - RAG
 - Code Execution
-updated: '2026-12-21'
+updated: '2026-12-27'
 status: draft
 source_count: 1
 ---
@@ -35,6 +35,7 @@ source_count: 1
 - [[2026-12-18_radar_Benchmarking_and_Advancing_Phy|Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents]] · [link](https://arxiv.org/abs/2612.25837) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khả năng lựa chọn mã nguồn của bộ đánh giá độ chính xác học máy]]
 - [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái]]
 - [[Radar — Đánh giá năng lực thao tác vật lý của mô hình AI trên các benchmark thực tế]]
 - [[Radar — Hạn chế và sai số tồn tại trong đánh giá và thực thi của LLM]]

@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 4
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-08-31
+updated: '2026-12-28'
 ---
 
 # Mô hình ngôn ngữ lớn & Kỹ thuật tối ưu — Chi tiết
@@ -26,3 +26,6 @@ updated: 2026-08-31
 - [[2026-08-31_radar_p-e-wheretic|p-e-w/heretic]] · [link](https://github.com/p-e-w/heretic)
 - [[2026-08-29_radar_fla-orgflash-linear-attention|fla-org/flash-linear-attention]] · [link](https://github.com/fla-org/flash-linear-attention)
 - [[2026-08-29_radar_MakazhanAlpamysSoup|MakazhanAlpamys/Soup]] · [link](https://github.com/MakazhanAlpamys/Soup)
+
+## Liên quan
+- [[Radar — Kiến trúc và Hiệu năng Mô hình Ngôn ngữ (LLM)]]

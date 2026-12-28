@@ -16,7 +16,7 @@ updated: 2026-12-27
 
 ## Tổng hợp đầy đủ
 
-Các phương pháp thử đồ ảo hiện tại dựa trên uốn cong ảnh (warping) hay sinh nhiễu (diffusion) thường làm nhòe chi tiết hoa văn hoặc tạo vết lỗi ở ranh giới trang phục. [[Radar — GaussianTryOn- Thử đồ ảo bằng 2D Gaussian Splatting|GaussianTryOn]] tận dụng 2D Gaussian Splatting để dựng trang phục lên cơ thể người theo dạng hình học 3D nén. Kỹ thuật này giúp giữ nguyên các họa tiết nhỏ, nếp gấp trang phục và [[Radar — Nhận dạng thị giác — theo dõi bằng SAM 3, đếm vật, nhận dạng người, video|nhận dạng người]] dùng với thời gian suy luận ngắn hơn nhiều so với việc tạo ảnh bằng Diffusion.
+Các phương pháp thử đồ ảo hiện tại dựa trên uốn cong ảnh (warping) hay sinh nhiễu (diffusion) thường làm nhòe chi tiết hoa văn hoặc tạo vết lỗi ở ranh giới trang phục. [[Radar — GaussianTryOn- Thử đồ ảo bằng 2D Gaussian Splatting|GaussianTryOn]] tận dụng [[Radar — GaussianTryOn- Thử đồ ảo bằng 2D Gaussian Splatting|2D Gaussian Splatting]] để dựng trang phục lên cơ thể người theo dạng hình học 3D nén. Kỹ thuật này giúp giữ nguyên các họa tiết nhỏ, nếp gấp trang phục và [[Radar — Nhận dạng thị giác — theo dõi bằng SAM 3, đếm vật, nhận dạng người, video|nhận dạng người]] dùng với thời gian suy luận ngắn hơn nhiều so với việc tạo ảnh bằng Diffusion.
 
 ---
 

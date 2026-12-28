@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - BrainNext
 - BrainVLA
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-26'
+updated: '2026-12-28'
 ---
 
 # Mô hình nền tảng và Nghiên cứu AI
@@ -37,6 +37,7 @@ updated: '2026-12-26'
 - [[2026-12-25_radar_An_EEG_foundation_model_traine|An EEG foundation model trained on 250,000 hours of clinical recordings from a single epilepsy center]] · [link](https://arxiv.org/abs/2612.38557) · 📅 Fri, 25 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Y tế và Sinh học (AI for Health)]]
 - [[Radar — Phân tích Tín hiệu Sinh học, Thị giác-Âm thanh và Nâng cao Chất lượng Ảnh]]
 - [[Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI]]
 - [[Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI (chi tiết)]]

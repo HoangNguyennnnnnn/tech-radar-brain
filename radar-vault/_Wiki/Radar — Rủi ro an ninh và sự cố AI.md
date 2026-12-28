@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-21'
+updated: '2026-12-28'
 ---
 
 # Rủi ro an ninh và sự cố AI
@@ -46,6 +46,7 @@ updated: '2026-12-21'
 - [[2026-12-16_radar_Revelen_AI_verifies_shell_casi|Revelen AI verifies shell casing matches: critics raise concerns]] · [link](https://digestai.news/story/revelen-ai-verifies-shell-casing-matches-critics-raise-concerns?utm_source=rss) · 📅 Mon, 14 Dec 2026 09:25:01 GMT
 
 ## Liên quan
+- [[Radar — Rủi ro an ninh và tranh cãi về AI]]
 - [[Radar — Gia tăng nguy cơ tấn công mạng hỗ trợ bởi AI và phản ứng của Chính phủ Mỹ]]
 - [[Radar — Kiểm chứng, đánh giá và an toàn AI]]
 - [[Radar — Rủi ro và bảo mật trong AI]]

@@ -58,7 +58,7 @@ Câu hỏi của paper: **với ngân sách duyệt có hạn, nên đưa chuyê
 
 - **Chuẩn so sánh ("oracle")**: mô hình chiếm cứ fit trên **toàn bộ nhãn thật**.
 - **4 thước đo đồng thuận với oracle**: độ khớp xác suất chiếm cứ từng điểm; tương quan thứ hạng điểm (Spearman — quan trọng cho chọn khu ưu tiên bảo tồn); tỷ lệ hệ số chiếm cứ có cùng kết luận (+/−/không rõ); tỷ lệ hệ số phát hiện cùng kết luận.
-- **Baseline chính sách**: Random, Max-[[Radar — Các giải pháp bảo vệ LLM trước nguy cơ chắt lọc dữ liệu và đầu độc dữ liệu|score]] (chọn điểm ML cao nhất — cách ngành sinh thái hay dùng), PPU (độ [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]] dự đoán), BALD.
+- **Baseline chính sách**: Random, Max-[[Radar — Các giải pháp bảo vệ LLM trước nguy cơ chắt lọc dữ liệu và đầu độc dữ liệu|score]] (chọn điểm ML cao nhất — cách ngành sinh thái hay dùng), [[Radar — Hạ tầng phần cứng và tối ưu hóa cho AI|PPU]] (độ [[Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa|bất định]] dự đoán), BALD.
 
 ## Kết quả
 

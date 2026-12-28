@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - AI-DLC
 - DeepSWE
@@ -10,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-06'
+updated: '2026-12-28'
 ---
 
 # AI và Tự động hóa Kỹ thuật Phần mềm
@@ -35,6 +35,7 @@ updated: '2026-09-06'
 - [[2026-09-04_radar_datawhalechinahello-agents|datawhalechina/hello-agents]] · [link](https://github.com/datawhalechina/hello-agents)
 
 ## Liên quan
+- [[Radar — AI trong Kỹ thuật phần mềm và Tự động hóa]]
 - [[Radar — Hệ sinh thái AI Agent & Công cụ hỗ trợ lập trình (chi tiết)]]
 - [[Radar — AI và Tự động hóa Lập trình (chi tiết)]]
 - [[Radar — AI và Tự động hóa Lập trình]]

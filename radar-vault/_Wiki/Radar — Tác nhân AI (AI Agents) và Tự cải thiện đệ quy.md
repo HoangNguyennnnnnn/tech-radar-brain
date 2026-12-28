@@ -13,7 +13,7 @@ aliases:
 - Agent-Venus
 - WorldRUA
 - SIMON
-updated: '2026-12-25'
+updated: '2026-12-28'
 status: draft
 source_count: 10
 ---
@@ -47,6 +47,7 @@ source_count: 10
 - [[2026-12-25_radar_RUA-Arena_Benchmarking_Recursi|RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents]] · [link](https://arxiv.org/abs/2612.37516) · 📅 2026-12-23T00:00:00.000Z
 
 ## Liên quan
+- [[Radar — Tác nhân AI (AI Agents) và Tự động hóa quy trình]]
 - [[Radar — Robot học và Điều khiển Embodied AI]]
 - [[Radar — Tự cải tiến Khứ hồi cho Agent AI (Agent RSI)]]
 - [[Radar — Tác nhân AI (AI Agents) và khả năng lập kế hoạch]]

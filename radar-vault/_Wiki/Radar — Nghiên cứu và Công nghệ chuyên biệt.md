@@ -12,7 +12,7 @@ aliases:
 - '#CFG'
 - Prosodic Contrast Sets
 - Antom
-updated: '2026-12-19'
+updated: '2026-12-28'
 status: draft
 source_count: 12
 ---
@@ -48,6 +48,7 @@ source_count: 12
 - [[2026-12-19_radar_Intelligent_but_Unanchored_Ret|Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery]] · [link](https://arxiv.org/abs/2612.27911) · 📅 Fri, 18 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Nghiên cứu và phát triển công nghệ mới]]
 - [[Radar — Nghiên cứu Thị giác máy tính, Xử lý Video & Mô hình Thế giới (Computer Vision, V]]
 - [[Radar — Nghiên cứu AI- Thị giác Máy tính & Xử lý Đa phương thức]]
 - [[Radar — Nghiên cứu học thuật & Kỹ thuật tối ưu hóa AI]]

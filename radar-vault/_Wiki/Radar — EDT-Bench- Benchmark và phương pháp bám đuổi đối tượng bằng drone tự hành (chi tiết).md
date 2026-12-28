@@ -16,7 +16,7 @@ updated: 2026-12-27
 
 ## Tổng hợp đầy đủ
 
-Bám theo một mục tiêu đang di chuyển bằng drone đòi hỏi sự phối hợp nhịp nhàng giữa nhận thức thị giác và điều khiển góc quay để tránh vật cản. [[Radar — EDT-Bench- Benchmark và phương pháp bám đuổi đối tượng bằng drone tự hành|EDT-Bench]] mô phỏng chính xác các tình huống thực tế khó khăn như mục tiêu thay đổi độ cao đột ngột hoặc bị vật cản che khuất lâu. Mô hình EDT đi kèm chứng minh khả năng tận dụng biểu diễn thị giác của SAM2 để giữ drone luôn bám sát mục tiêu một cách mượt mà.
+Bám theo một mục tiêu đang di chuyển bằng drone đòi hỏi sự phối hợp nhịp nhàng giữa nhận thức thị giác và điều khiển góc quay để tránh vật cản. [[Radar — EDT-Bench- Benchmark và phương pháp bám đuổi đối tượng bằng drone tự hành|EDT-Bench]] mô phỏng chính xác các tình huống thực tế khó khăn như mục tiêu thay đổi độ cao đột ngột hoặc bị vật cản che khuất lâu. Mô hình EDT đi kèm chứng minh khả năng tận dụng biểu diễn thị giác của [[Radar — EDT-Bench- Benchmark và phương pháp bám đuổi đối tượng bằng drone tự hành|SAM2]] để giữ drone luôn bám sát mục tiêu một cách mượt mà.
 
 ---
 

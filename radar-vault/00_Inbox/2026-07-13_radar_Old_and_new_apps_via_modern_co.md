@@ -57,34 +57,34 @@ Like Loading...
 
 Recent Comments 
 
-| | Anonymous on AI and the Infinite Beach of… |
+| | Anonymous on Frankenstein; or, What Not To… |
 |---|---|
+| | Tewfik Sari on 254A, Supplemental: Weak solut… |
+| | Eduard on AI and the Infinite Beach of… |
+| | C. Gallardo A. on Frankenstein; or, What Not To… |
+| | xXNikito22Xx on Starting a new journal |
+| | Máté Wierdl on Frankenstein; or, What Not To… |
+| | Anonymous on AI and the Infinite Beach of… |
+| | Anonymous on Frankenstein; or, What Not To… |
+| | Anonymous on AI and the Infinite Beach of… |
 | | Anonymous on AI and the Infinite Beach of… |
 | | uiwork on AI and the Infinite Beach of… |
 | | The Monster on Frankenstein; or, What Not To… |
 | | Anonymous on Starting a new journal |
 | | Anonymous on A motivated explanation of the… |
-| | Bob on Starting a new journal |
-| | Minnesota Medical St… on AI and the Infinite Beach of… |
-| | Anonymous on Starting a new journal |
-| | Anonymous on A motivated explanation of the… |
-| | Andrey Tsvetkov on A digestion of unit distance… |
-| | darkomulej on Frankenstein; or, What Not To… |
-| | Anonymous on AI and the Infinite Beach of… |
-| | Anonymous on AI and the Infinite Beach of… |
-| | Gwennael Moginot on A Severe Misalignment of AI in… | 
+| | Bob on Starting a new journal | 
 
 Top Posts 
-Starting a new journal 
 AI and the Infinite Beach of Mathematics 
-A motivated explanation of the negative solution to the invariant subspace problem 
 Frankenstein; or, What Not To Do When Creating New Gods 
 A Severe Misalignment of AI in Mathematics 
-Career advice 
-Unforced Euler singularity, unforced Navier-Stokes singularity, and the Generalized Riemann Hypothesis 
-What mathematicians should know about the Lean Theorem Prover: questions of reliability and AI 
-G.R.H. Polymath 
+A motivated explanation of the negative solution to the invariant subspace problem 
+Petition to support maths, statistics, and computing at USQ 
 Books 
+What mathematicians should know about the Lean Theorem Prover: questions of reliability and AI 
+It ought to be common knowledge that Donald Trump is not fit for the presidency of the United States of America 
+G.R.H. Polymath 
+Career advice 
 
 Archives 
 December 2026 (10) 

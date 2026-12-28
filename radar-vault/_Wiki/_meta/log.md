@@ -8781,3 +8781,62 @@ orphan=0 broken=0 stale=0
 → nối Radar — Kinh tế AI và Tăng trưởng doanh nghiệp, Radar — Anthropic gia nhập chỉ số Nasdaq 100 và điều chỉnh cấu trúc công ty (chi tiết), Radar — Mức độ tăng trưởng ứng dụng đại lý AI trong nghiên cứu nội bộ Anthropic (chi tiết)
 
 ## [2026-12-27] repair | 6 trang · gỡ 0 file lạ
+
+## [2026-12-28] radar | 19 note
+→ mode=llm · 4 cập nhật · 10 archived · hàng đợi: 240 tin (189 vào chủ đề, 51 bỏ sót) · còn chờ 38
+
+## [2026-12-28] evolve | Radar — Công nghệ Robot và Điều khiển tự hành
+→ nối Radar — Điều hướng và lập bản đồ cho robot dựa trên thị giác - ngôn ngữ (chi tiết), Radar — Điều hướng và điều khiển robot tự hành (chi tiết), Radar — Robot học và Điều khiển Embodiment
+
+## [2026-12-28] evolve | Radar — An toàn và Đạo đức trong AI-Robot
+→ nối Radar — Đề xuất Thẩm định An toàn AI Tiền Trái nghiệm tại Vương quốc Anh, Radar — Rủi ro an ninh và tranh cãi về AI, Radar — Đánh giá an toàn và Jailbreak AI
+
+## [2026-12-28] evolve | Radar — Y tế và Sinh học (AI for Health)
+→ nối Radar — Mô hình nền tảng và Nghiên cứu AI
+
+## [2026-12-28] evolve | Radar — Tối ưu hóa và Học máy (Machine Learning)
+→ nối Radar — Phương pháp tối ưu hóa và suy luận đa phương thức
+
+## [2026-12-28] evolve | Radar — Tác nhân AI (AI Agents) và Tự động hóa quy trình
+→ nối Radar — Tác nhân AI (AI Agents) và Tự cải thiện đệ quy, Radar — Mô hình AI và bộ dữ liệu chuyên biệt cho Y tế, Sinh học và AAC, Radar — Kiến trúc AI Agent dài hạn trong y tế, công nghiệp và viễn thông
+
+## [2026-12-28] evolve | Radar — Kiến trúc và Hiệu năng Mô hình Ngôn ngữ (LLM)
+→ nối Radar — Nâng cấp Kiến trúc Mô hình và Nhúng Thuật toán vào Trọng số Mô hình Ngôn ngữ, Radar — Mô hình ngôn ngữ lớn & Kỹ thuật tối ưu (chi tiết), Radar — Tối ưu hóa suy luận và Hiệu năng mô hình
+
+## [2026-12-28] evolve | Radar — Bảo mật và Quản trị AI
+→ nối Radar — Bảo mật và Kiểm soát AI Agent, Radar — Vấn đề và Rủi ro trong AI, Radar — Quản trị rủi ro và An toàn AI
+
+## [2026-12-28] evolve | Radar — Ứng dụng AI trong Khoa học và Dữ liệu
+→ nối Radar — Ứng dụng AI trong khoa học, tài chính và tính toán lượng tử
+
+## [2026-12-28] evolve | Radar — Đánh giá và Phương pháp luận AI
+→ nối Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa, Radar — Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa (chi tiết), Radar — Phương pháp diễn giải AI — influence function, quy kết, nhân quả (chi tiết)
+
+## [2026-12-28] evolve | Radar — Tối ưu hóa và Kiến trúc mô hình AI
+→ nối Radar — 2. Tối ưu hóa & Hiệu suất mô hình AI, Radar — Tối ưu hóa mô hình và so sánh hiệu năng lập trình AI (chi tiết), Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU (chi tiết)
+
+## [2026-12-28] evolve | Radar — AI trong Kỹ thuật phần mềm và Tự động hóa
+→ nối Radar — AI và Tự động hóa Kỹ thuật Phần mềm (chi tiết), Radar — AI và Tự động hóa Kỹ thuật Phần mềm, Radar — Tự động hóa quy trình kỹ thuật phần mềm doanh nghiệp bằng LLM chuyên biệt
+
+## [2026-12-28] evolve | Radar — AI trong Dự báo và Phân tích dữ liệu thời gian thực
+→ nối Radar — AI trong Chuỗi Thời gian, Tài chính và Dự báo Thời tiết - Địa lý, Radar — Mô hình SIS-NODE Dự báo Dòng Giao thông Theo Thời gian và Không gian
+
+## [2026-12-28] evolve | Radar — Đánh giá, Kiểm soát và An toàn AI
+→ nối Radar — Vấn đề và Rủi ro trong AI, Radar — Bảo mật và Quản trị AI, Radar — Quản trị và Đánh giá AI (AI Governance & Evaluation)
+
+## [2026-12-28] evolve | Radar — Hạn chế AI trong lĩnh vực mật mã học
+→ nối Radar — Các nhà nghiên cứu mật mã phản đối chính sách hạn chế mô hình của OpenAI và, Radar — Các nhà nghiên cứu mật mã phản đối chính sách hạn chế mô hình của OpenAI và (chi tiết), Radar — NSA cân nhắc hạn chế công trình nghiên cứu mật mã học ứng dụng AI
+
+## [2026-12-28] evolve | Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp
+→ nối Radar — Phát triển mô hình AI và Hiệu năng (chi tiết), Radar — Điểm tin tổng hợp The Daily về các mô hình và công cụ AI mới, Radar — Điểm tin tổng hợp The Daily về các mô hình và công cụ AI mới (chi tiết)
+
+## [2026-12-28] evolve | Radar — Hạ tầng phần cứng và tối ưu hóa cho AI
+→ nối Radar — Phần cứng và hạ tầng điện toán cho Physical AI (chi tiết), Radar — Phần cứng và hạ tầng điện toán cho Physical AI, Radar — Hạ tầng phần cứng, chip AI và các vấn đề năng lượng, môi trường
+
+## [2026-12-28] evolve | Radar — Rủi ro an ninh và tranh cãi về AI
+→ nối Radar — Rủi ro an ninh và sự cố AI, Radar — Rủi ro Lừa đảo, Tấn công Trọng số và Vi phạm Quyền Phép Truy cập Web của AI
+
+## [2026-12-28] evolve | Radar — Nghiên cứu và phát triển công nghệ mới
+→ nối Radar — Nghiên cứu và Công nghệ chuyên biệt, Radar — Tin lẻ và Nghiên cứu khác, Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)
+
+## [2026-12-28] repair | 1 trang · gỡ 0 file lạ

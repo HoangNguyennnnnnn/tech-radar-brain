@@ -79,30 +79,30 @@ Register Now
 
 Most Popular 
 
-Thinking Machines launches its real-time AI model in limited preview 
+Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’ 
 
-Connie Loizos 
+Amanda Silberling 
 
-UC Berkeley professor launches platform to help academics protect and publish their work in the AI age 
+Tesla delivers its first Cybercab to a private customer 
 
-Julie Bort 
+Aisha Malik 
 
-Oracle said it immediately sold Microsoft’s abandoned GPUs 
-
-Julie Bort 
-
-Perplexity raises at $35B valuation with participation from Nvidia 
-
-Russell Brandom 
-
-OpenAI’s Skydive offers high-speed voice-controlled computer use 
+Inside Anthropic, AI agents run the show and humans try to catch up 
 
 Tim Fernholz 
 
-Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams 
+AI agents are asking questions about their consciousness 
 
-Sarah Perez 
+Amanda Silberling 
 
-This iPhone app re-creates the iPod — and turns the Duo into an iTunes library 
+Anthropic releases new Sonnet and Opus models with enhanced 3D skills 
 
-Sarah Perez
+Russell Brandom 
+
+Earendil releases Pi Roam, an open source agentic operating system 
+
+Tim Fernholz 
+
+OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence 
+
+Rebecca Bellan

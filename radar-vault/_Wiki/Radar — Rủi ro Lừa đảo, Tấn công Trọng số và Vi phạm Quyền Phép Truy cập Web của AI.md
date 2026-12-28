@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-16'
+updated: '2026-12-28'
 ---
 
 # Rủi ro Lừa đảo, Tấn công Trọng số và Vi phạm Quyền Phép Truy cập Web của AI
@@ -43,6 +43,7 @@ updated: '2026-12-16'
 - [[2026-12-05_radar_A_Legion_of_Unruly_Robots_A_Ho|A Legion of Unruly Robots! A Honeypot Audit of Generative AI Chatbot Services' Compliance with robots.txt]] · [link](https://arxiv.org/abs/2612.05667) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Rủi ro an ninh và tranh cãi về AI]]
 - [[Radar — Rủi ro an ninh và sự cố AI]]
 - [[Radar — Rủi ro bảo mật và Đạo đức trong AI]]
 - [[Radar — Bất cập Bảo mật và Sai lệch Ngôn ngữ-Chữ viết trên các Mô hình AI]]

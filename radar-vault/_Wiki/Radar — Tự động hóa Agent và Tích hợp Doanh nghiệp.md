@@ -1,5 +1,10 @@
 ---
 type: note
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
 aliases:
 - Claude Explore
 - Gemini Team Minis
@@ -11,32 +16,42 @@ aliases:
 - AWS Bedrock
 - Agentic Enterprise
 - OpenAI
-source_count: 29
+updated: '2026-12-28'
 status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
-updated: '2026-12-26'
+source_count: 44
 ---
 
 # Tự động hóa Agent và Tích hợp Doanh nghiệp
 
-> 📄 Thông tin · 29 nguồn · 🗓 🔄 Cập nhật 2026-12-18
+> 📄 Thông tin · 44 nguồn · 🗓 🔄 Cập nhật 2026-12-28
 
 ## Điểm chính
 
-- Anthropic ra mắt tính năng "quick write" (đọc chính tả trực tiếp vào ứng dụng) và mở rộng voice mode cho Claude.
-- Perplexity giới thiệu agent lập trình hỗ trợ đa môi trường; JPMorgan triển khai hơn 25 AI agent cho 11.000 cố vấn tài chính.
-- BlinkAgent giúp tăng tốc độ suy luận VLM trên di động lên 2,2 lần; Meta mở API cho Muse (AI agent cá nhân).
-- NVIDIA giới thiệu các công cụ như Auto-Ontology và OpenShell để quản lý ngữ cảnh [[Radar — Xu hướng đầu tư, kinh doanh và triển khai AI trong doanh nghiệp|kinh doanh]] và bảo mật cho agent.
+- Anthropic ra mắt Claude Sonnet 5.6 và Opus 5.6 với khả năng lập trình và suy luận không gian vượt trội.
+- Xu hướng "AI Skills" (các kỹ năng chuyên biệt cho agent) đang bùng nổ, cho phép agent thực hiện các tác vụ cụ thể như chỉnh sửa video, nghiên cứu gia phả, hoặc thiết kế 3D.
+- Các nền tảng như Lody và Future AGI đang xây dựng hạ tầng để quản lý, kết nối và cải thiện hiệu suất cho các agent đa nhiệm.
+- AI đang được ứng dụng mạnh mẽ trong "vibe printing" (in 3D từ prompt) và tự động hóa quy trình làm việc phức tạp.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp (chi tiết)|Tự động hóa Agent và Tích hợp Doanh nghiệp — chi tiết]]
 
-## Nguồn (29)
+## Nguồn (44)
+- [[2026-12-28_radar_Claude_Sonnet_56_Becomes_the_D|Claude Sonnet 5.6 Becomes the Default Free Model: What More Can Users do with It?]] · [link](https://digestai.news/story/claude-sonnet-5-6-becomes-the-default-free-model-what-more-can-users-d?utm_source=rss) · 📅 Wed, 23 Dec 2026 12:00:00 GMT
+- [[2026-12-28_radar_LodyAILody|LodyAI/Lody]] · [link](https://github.com/LodyAI/Lody)
+- [[2026-12-28_radar_Anthropic_ships_Claude_Opus_56|Anthropic ships Claude Opus 5.6 and Sonnet 5.6 with updated coding benchmark claims]] · [link](https://digestai.news/story/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-with-updated-coding-ben?utm_source=rss) · 📅 Wed, 23 Dec 2026 07:42:00 GMT
+- [[2026-12-28_radar_Zdnet_reviews_popular_AI_tools|Zdnet reviews popular AI tools and experiments of 2026]] · [link](https://digestai.news/story/zdnet-reviews-popular-ai-tools-and-experiments-of-2026?utm_source=rss) · 📅 Fri, 25 Dec 2026 04:00:00 GMT
+- [[2026-12-28_radar_OpenAI_unveils_Ada_model_in_Pr|OpenAI unveils Ada model in Project Voyager and Anthropic restricts Claude 5.6]] · [link](https://digestai.news/story/openai-unveils-ada-model-in-project-voyager-and-anthropic-restricts-cl?utm_source=rss) · 📅 Sun, 27 Dec 2026 02:46:00 GMT
+- [[2026-12-28_radar_AI_tools_enable_vibe_printing_|AI tools enable 'vibe printing' of custom objects at home]] · [link](https://digestai.news/story/ai-tools-enable-vibe-printing-for-home-3d-manufacturing?utm_source=rss) · 📅 Sun, 27 Dec 2026 11:00:00 GMT
+- [[2026-12-28_radar_Creators_build_games_in_hours_|Creators build games in hours with Claude Opus 5.6, Reddit users skeptical]] · [link](https://digestai.news/story/creators-build-games-in-hours-with-claude-opus-5-6-reddit-users-skepti?utm_source=rss) · 📅 Wed, 23 Dec 2026 08:10:00 GMT
+- [[2026-12-28_radar_lusor-ailusor|lusor-ai/lusor]] · [link](https://github.com/lusor-ai/lusor)
+- [[2026-12-28_radar_DenisSergeevitchex-ussr-kinshi|DenisSergeevitch/ex-ussr-kinship-research]] · [link](https://github.com/DenisSergeevitch/ex-ussr-kinship-research)
+- [[2026-12-27_radar_future-agifuture-agi|future-agi/future-agi]] · [link](https://github.com/future-agi/future-agi)
+- [[2026-12-28_radar_lishanglong90koubou-video-edit|lishanglong90/koubou-video-edit]] · [link](https://github.com/lishanglong90/koubou-video-edit) · 📅 2026-12-26T19:41:05Z
+- [[2026-12-28_radar_danielwh2improve|danielwh2/improve]] · [link](https://github.com/danielwh2/improve) · 📅 2026-12-26T01:00:09Z
+- [[2026-12-28_radar_SSS-SunshineQwenDive|SSS-Sunshine/QwenDive]] · [link](https://github.com/SSS-Sunshine/QwenDive) · 📅 2026-12-26T10:37:48Z
+- [[2026-12-28_radar_inclusionAIAgent-Venus-35BA3B_|inclusionAI/Agent-Venus-35BA3B — model image-text-to-text đang nổi trên Hugging Face]] · [link](https://huggingface.co/inclusionAI/Agent-Venus-35BA3B) · 📅 2026-12-22T08:24:24.000Z
+- [[2026-12-28_radar_SiddDevZlaunch-video-skill|SiddDevZ/launch-video-skill]] · [link](https://github.com/SiddDevZ/launch-video-skill) · 📅 2026-12-26T12:53:40Z
 - [[2026-12-18_radar_Anthropic_adds_quick_write_dic|Anthropic adds quick write dictation across desktop apps]] · [link](https://www.aiaffairs.com/technology/anthropic-quick-write-desktop-dictation-voice/) · 📅 Thu, 17 Dec 2026 21:05:55 +0000
 - [[2026-12-18_radar_Anthropic_adds_quick_write_and|Anthropic adds quick write and live translation features to Claude desktop and mobile]] · [link](https://digestai.news/story/anthropic-adds-quick-write-and-live-translation-features-to-claude-des?utm_source=rss) · 📅 Thu, 17 Dec 2026 19:25:02 GMT
 - [[2026-12-18_radar_Perplexity_releases_coding_age|Perplexity releases coding agent for local, remote and cloud use]] · [link](https://digestai.news/story/perplexity-releases-coding-agent-for-local-remote-and-cloud-use?utm_source=rss) · 📅 Thu, 17 Dec 2026 21:20:00 GMT
@@ -68,9 +83,6 @@ updated: '2026-12-26'
 - [[2026-12-10_radar_Agents_That_Wake_Up_How_CUGA_L|Agents That Wake Up: How CUGA Listens, Acts and Reports Back]] · [link](https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up) · 📅 Wed, 09 Dec 2026 17:04:49 GMT
 
 ## Liên quan
-- [[Radar — Phát triển mô hình AI và Hiệu năng]]
-- [[Radar — Tự động hóa quy trình doanh nghiệp bằng AI agent]]
-- [[Radar — Công cụ, Hệ sinh thái và Ứng dụng]]
-- [[Radar — Kỷ nguyên AI Agent & Ứng dụng di động tự trị]]
-- [[Radar — Sự mở rộng của các Agent AI cá nhân trên thiết bị di động Meta Muse và Google]]
-- [[Radar — Các thương vụ thâu tóm và công cụ đánh giá AI Agent mới]]
+- [[Radar — Điểm tin tổng hợp The Daily về các mô hình và công cụ AI mới (chi tiết)]]
+- [[Radar — Điểm tin tổng hợp The Daily về các mô hình và công cụ AI mới]]
+- [[Radar — Phát triển mô hình AI và Hiệu năng (chi tiết)]]

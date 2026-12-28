@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 17
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-type: note
-updated: 2026-12-04
+updated: '2026-12-28'
 ---
 
 # Phương pháp đánh giá AI — LLM-as-judge, mô phỏng người dùng, đánh giá thưa — Chi tiết
@@ -58,3 +58,6 @@ Tin và nghiên cứu về cách [[Radar — Nghiên cứu tối ưu hóa thuậ
 - [[2026-11-21_radar_Fast_Bayesian_Methods_for_Unce|Fast Bayesian Methods for Uncertainty Quantification in Sparse AI Evaluation]] · [link](https://arxiv.org/abs/2611.24159) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-12-01_radar_AutoFA_Towards_Targeted_AI_Imp|AutoFA: Towards Targeted AI Improvement]] · [link](https://huggingface.co/blog/nvidia/autofa) · 📅 Mon, 30 Nov 2026 13:56:10 GMT
 - [[2026-11-24_radar_How_to_build_and_maintain_an_a|How to build and maintain an agentic evaluation]] · [link](https://huggingface.co/blog/agentic-evals) · 📅 Mon, 23 Nov 2026 00:00:00 GMT
+
+## Liên quan
+- [[Radar — Đánh giá và Phương pháp luận AI]]

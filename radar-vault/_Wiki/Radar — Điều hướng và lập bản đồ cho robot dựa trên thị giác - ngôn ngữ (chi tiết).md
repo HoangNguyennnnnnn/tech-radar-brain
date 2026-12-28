@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-12-15
+updated: '2026-12-28'
 ---
 
 # Điều hướng và lập bản đồ cho robot dựa trên thị giác - ngôn ngữ — Chi tiết
@@ -31,3 +31,6 @@ Nghiên cứu về điều hướng dựa trên thị giác và ngôn ngữ (VLN
 - [[2026-12-15_radar_SAFARI_Target-Adaptive_Search_|SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation]] · [link](https://arxiv.org/abs/2612.18237) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 - [[2026-12-15_radar_RPGNav_Reference-Route_Progres|RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation]] · [link](https://arxiv.org/abs/2612.18229) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 - [[2026-12-15_radar_TERN_Training-Free_Interaction|TERN: Training-Free, Interaction-Efficient Reasoning and Execution for Agentic Navigation]] · [link](https://arxiv.org/abs/2612.18284) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Công nghệ Robot và Điều khiển tự hành]]

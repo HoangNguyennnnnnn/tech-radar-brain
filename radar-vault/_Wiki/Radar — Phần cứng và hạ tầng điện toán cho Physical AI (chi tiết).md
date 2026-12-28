@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-12-15'
+updated: '2026-12-28'
 ---
 
 # Phần cứng và hạ tầng điện toán cho Physical AI — Chi tiết
@@ -28,4 +28,5 @@ updated: '2026-12-15'
 - [[2026-12-06_radar_Merry_Making_Play_Build_and_Cr|Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season]] · [link](https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/) · 📅 Mon, 23 Nov 2026 17:00:08 +0000
 
 ## Liên quan
+- [[Radar — Hạ tầng phần cứng và tối ưu hóa cho AI]]
 - [[Radar — Hạ tầng AI quy mô lớn — hiệu năng, chi phí, nhiệt và sự cố phần cứng]]

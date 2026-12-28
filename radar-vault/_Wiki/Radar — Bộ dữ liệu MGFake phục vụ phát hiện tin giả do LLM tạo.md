@@ -25,7 +25,7 @@ updated: '2026-12-27'
 
 - Phát hành MGFake gồm 228,210 bài báo và 111,466 bản diễn đạt lại (paraphrase) được viết bởi 12 LLM đến từ 8 nhà phát triển.
 - Xử lý loại bỏ tới 84% các lời tự thú/tuyên bố hư cấu tự động do LLM tạo ra trong bài báo gốc để đảm bảo tính khách quan cho bộ dữ liệu.
-- Thử nghiệm 5 bộ phát hiện tin giả thu được độ chính xác trung bình 0.96 về tính xác thực (veracity) và AUROC 0.95 về nguồn gốc ([[Radar — Kiểm chứng và độ tin cậy của AI|provenance]]) với Binoculars zero-shot.
+- Thử nghiệm 5 bộ phát hiện tin giả thu được độ chính xác trung bình 0.96 về tính xác thực (veracity) và AUROC 0.95 về nguồn gốc ([[Radar — Kiểm chứng và độ tin cậy của AI|provenance]]) với Binoculars [[Radar — RAD-V2- Phát hiện bất thường 2D-3D không qua huấn luyện|zero-shot]].
 
 ## Chi tiết
 

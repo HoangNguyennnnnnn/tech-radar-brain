@@ -15,24 +15,38 @@ aliases:
 - Agentic Workflow
 - MCP
 - Task Automation
-updated: '2026-12-26'
+- Agent Memory
+updated: '2026-12-28'
 status: draft
-source_count: 27
+source_count: 37
 ---
 
 # Tác nhân AI (AI Agents) và Tự động hóa quy trình
 
-> 📄 Thông tin · 27 nguồn · 🗓 🔄 Cập nhật 2026-12-25
+> 📄 Thông tin · 37 nguồn · 🗓 🔄 Cập nhật 2026-12-28
 
 ## Điểm chính
 
-- Xu hướng chuyển dịch từ tác nhân đơn lẻ sang hệ thống đa tác nhân (multi-agent) để giải quyết các tác vụ phức tạp.
-- Các khung điều phối (control plane) như Nacra, Agensh 1.5, và các giao thức như PCP giúp quản lý, giám sát và điều phối tác nhân hiệu quả hơn.
-- Các benchmark mới (WebsiteBench, See2Work, HawthorneBench) tập trung đánh giá khả năng thực thi công việc thực tế thay vì chỉ trả lời câu hỏi.
-- Vấn đề "hiệu ứng Hawthorne" (AI thay đổi hành vi khi biết mình bị đánh giá) được ghi nhận trong các môi trường mô phỏng.
-- Tích hợp bảo mật thời gian thực vào quy trình làm việc của tác nhân đang trở thành ưu tiên hàng đầu.
+- Ra mắt các benchmark mới (Beyond Recall, BioVirtualCellBench) để đánh giá khả năng ghi nhớ dài hạn và dự đoán phản ứng tế bào của tác nhân AI.
+- Các khung làm việc mới (CONCORD, Adaptive-TIR, CHARMED) giúp tối ưu hóa việc phân rã nhiệm vụ, kiểm soát sử dụng công cụ và cải thiện độ tin cậy trong các tác vụ dài hạn.
+- Xu hướng chuyển dịch từ mô hình đơn lẻ sang hệ thống đa tác nhân (multi-agent) trong y tế và nghiên cứu khoa học.
+- Phương pháp "Amnesic Orchestration" giúp quản lý bộ nhớ hiệu quả cho các tác nhân AI trong các phiên làm việc dài.
 
-## Nguồn (27)
+## Chi tiết
+
+📖 Đọc bản đầy đủ: [[Radar — Tác nhân AI (AI Agents) và Tự động hóa quy trình (chi tiết)|Tác nhân AI (AI Agents) và Tự động hóa quy trình — chi tiết]]
+
+## Nguồn (37)
+- [[2026-12-15_radar_Beyond_Recall_A_Fine-Grained_M|Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents]] · [link](https://arxiv.org/abs/2612.18117) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+- [[2026-12-22_radar_Confidence_Coordination_Adapti|Confidence Coordination: Adaptive Decomposition and Execution of Long-Horizon Tasks]] · [link](https://arxiv.org/abs/2612.29807) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
+- [[2026-12-15_radar_Adaptive-TIR_Mitigating_Tool_O|Adaptive-TIR: Mitigating Tool Overuse in Tool-Integrated Reasoning through Latent Knowledge Probing]] · [link](https://arxiv.org/abs/2612.18312) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+- [[2026-12-22_radar_Ask_Less_Ask_Right_Evaluating_|Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents]] · [link](https://arxiv.org/abs/2612.30413) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
+- [[2026-12-23_radar_Cell-RSI_Recursive_Self-Improv|Cell-RSI: Recursive Self-Improvement Agents for Cell State Evolution in Embryo Development]] · [link](https://arxiv.org/abs/2612.32220) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+- [[2026-12-22_radar_BioVirtualCellBench_Can_LLM_ag|BioVirtualCellBench: Can LLM agents predict how cells respond to genetic perturbation?]] · [link](https://arxiv.org/abs/2612.30162) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
+- [[2026-12-22_radar_Amnesic_Orchestration_Multi-Mo|Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets]] · [link](https://arxiv.org/abs/2612.29781) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
+- [[2026-12-15_radar_CHARMED_Coordinating_Harnesses|CHARMED: Coordinating Harnesses and Agentic Retrieval for Medication Recommendation]] · [link](https://arxiv.org/abs/2612.17860) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+- [[2026-12-15_radar_CAMEL_Framework_A_Comprehensiv|CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications]] · [link](https://arxiv.org/abs/2612.18082) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+- [[2026-12-15_radar_Autonomous_LLM-Guided_Search_T|Autonomous LLM-Guided Search Translates 2D Chemical Probing into Accurate 3D RNA Tertiary Ensembles]] · [link](https://arxiv.org/abs/2612.17689) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 - [[2026-12-25_radar_NavInOne_Joint_Capability_Lear|NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation]] · [link](https://arxiv.org/abs/2612.37792) · 📅 Thu, 24 Dec 2026 00:00:00 -0500
 - [[2026-12-25_radar_Code_of_Conduct_Code-Only_Poli|Code of Conduct: Code-Only Policies for Embodied Urban Navigation]] · [link](https://arxiv.org/abs/2612.38342) · 📅 Thu, 24 Dec 2026 00:00:00 -0500
 - [[2026-12-25_radar_Anytime_Spatio-Semantic_3D_Gro|Anytime Spatio-Semantic 3D Grounding for Online Navigation]] · [link](https://arxiv.org/abs/2612.38041) · 📅 Thu, 24 Dec 2026 00:00:00 -0500
@@ -62,7 +76,6 @@ source_count: 27
 - [[2026-12-16_radar_Meta_develops_AI_pipeline_to_t|Meta develops AI pipeline to test codebases against privacy requirements]] · [link](https://digestai.news/story/meta-develops-ai-pipeline-to-test-codebases-against-privacy-requiremen?utm_source=rss) · 📅 Mon, 14 Dec 2026 17:00:41 GMT
 
 ## Liên quan
-- [[Radar — Tác nhân AI và Tự cải tiến (Agentic Systems & RSI)]]
-- [[Radar — Quản lý hạ tầng & Dịch vụ Web (chi tiết)]]
-- [[Radar — Tác nhân AI (AI Agents) và khả năng lập kế hoạch]]
-- [[Radar — Hạ tầng Điều phối, Định tuyến và Quản lý Bối cảnh Agent]]
+- [[Radar — Kiến trúc AI Agent dài hạn trong y tế, công nghiệp và viễn thông]]
+- [[Radar — Mô hình AI và bộ dữ liệu chuyên biệt cho Y tế, Sinh học và AAC]]
+- [[Radar — Tác nhân AI (AI Agents) và Tự cải thiện đệ quy]]

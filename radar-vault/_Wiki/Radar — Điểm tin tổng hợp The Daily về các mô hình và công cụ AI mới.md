@@ -11,7 +11,7 @@ aliases:
 - GPT-Ada
 - Nvidia NOCA
 - Liquid AI
-updated: '2026-12-23'
+updated: '2026-12-28'
 status: draft
 source_count: 1
 ---
@@ -36,6 +36,7 @@ source_count: 1
 - [[2026-12-22_radar_The_Daily_Tuesday_22_December_|The Daily · Tuesday 22 December 2026 — Anthropic releases Claude Opus 5.6 and Sonnet 5.6]] · [link](https://ai.info/daily/2026-12-22) · 📅 Tue, 22 Dec 2026 00:30:41 GMT
 
 ## Liên quan
+- [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]
 - [[Radar — Công cụ và nền tảng phát triển AI agent]]
 - [[Radar — Phát triển và Phân phối Mô hình Frontier]]
 - [[Radar — Phát triển mô hình AI và Hiệu năng]]

@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Ardia
 - BongoCat
@@ -12,9 +6,15 @@ aliases:
 - Redlib
 - Trilium
 - Jasna
-updated: '2026-10-28'
-status: draft
 source_count: 12
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-10-28'
 ---
 
 # Công cụ cá nhân & Tiện ích Desktop

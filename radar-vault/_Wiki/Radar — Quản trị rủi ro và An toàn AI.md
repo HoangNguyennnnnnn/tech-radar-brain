@@ -12,7 +12,7 @@ aliases:
 - Model 7
 - Cyberattack
 - ZDR
-updated: '2026-12-26'
+updated: '2026-12-28'
 status: draft
 source_count: 5
 ---
@@ -46,6 +46,7 @@ source_count: 5
 - [[2026-12-23_radar_OpenRouter_Introduces_Verified|OpenRouter Introduces "Verified ZDR"]] · [link](https://openrouter.ai/blog/announcements/verified-zdr/) · 📅 Tue, 22 Dec 2026 20:33:31 +0000
 
 ## Liên quan
+- [[Radar — Bảo mật và Quản trị AI]]
 - [[Radar — Rủi ro, An toàn và Tranh cãi AI (chi tiết)]]
 - [[Radar — An toàn, Đạo đức và Rủi ro AI]]
 - [[Radar — Quản trị và an toàn AI]]

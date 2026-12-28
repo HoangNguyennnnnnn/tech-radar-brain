@@ -11,7 +11,7 @@ aliases:
 - Hyperbolic Entailment Cones
 - DNA Barcode
 - FRAAC-v2
-updated: '2026-12-27'
+updated: '2026-12-28'
 status: draft
 source_count: 4
 ---
@@ -38,6 +38,7 @@ source_count: 4
 - [[2026-12-23_radar_FRAAC-v2_An_Open_Speech-Enable|FRAAC-v2: An Open Speech-Enabled French Multimodal LLM and Dataset for Pictogram-Based AAC]] · [link](https://arxiv.org/abs/2612.32197) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tác nhân AI (AI Agents) và Tự động hóa quy trình]]
 - [[Radar — Mô hình tìm kiếm dữ liệu y tế bảo mật của Google DeepMind (chi tiết)]]
 - [[Radar — AI trong Khoa học, Y tế và Đời sống]]
 - [[Radar — Phương pháp trích xuất chứng cứ và tối ưu hóa LLM trong phân tích dữ liệu y tế]]

@@ -16,7 +16,7 @@ updated: 2026-12-27
 
 ## Tổng hợp đầy đủ
 
-Trong thiết kế vi mạch ([[Radar — ChipSeer- Ứng dụng VLM trong phân tích thiết kế vật lý vi mạch|EDA]]), kỹ sư phải liên tục đối chiếu giữa báo cáo thông số và hình ảnh sơ đồ bố trí linh kiện. ChipSeer giúp VLM "nhìn" được ảnh bố trí chip và trả lời các câu hỏi kỹ thuật về mật độ dây, nghẽn đường truyền và thời gian trễ. Kỹ thuật này mở đường cho việc tự động hóa quá trình kiểm tra bố cục vi mạch bằng trí tuệ nhân tạo thị giác.
+Trong thiết kế vi mạch ([[Radar — ChipSeer- Ứng dụng VLM trong phân tích thiết kế vật lý vi mạch|EDA]]), kỹ sư phải liên tục đối chiếu giữa báo cáo thông số và hình ảnh sơ đồ bố trí linh kiện. [[Radar — ChipSeer- Ứng dụng VLM trong phân tích thiết kế vật lý vi mạch|ChipSeer]] giúp VLM "nhìn" được ảnh bố trí chip và trả lời các câu hỏi kỹ thuật về mật độ dây, nghẽn đường truyền và thời gian trễ. Kỹ thuật này mở đường cho việc tự động hóa quá trình kiểm tra bố cục vi mạch bằng trí tuệ nhân tạo thị giác.
 
 ---
 

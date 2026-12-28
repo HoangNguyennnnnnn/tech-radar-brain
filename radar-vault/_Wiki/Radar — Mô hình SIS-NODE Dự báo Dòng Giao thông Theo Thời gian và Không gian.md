@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-23'
+updated: '2026-12-28'
 ---
 
 # Mô hình SIS-NODE Dự báo Dòng Giao thông Theo Thời gian và Không gian
@@ -35,4 +35,5 @@ updated: '2026-12-23'
 - [[2026-12-15_radar_SIS-NODE_A_Physics-Informed_Gr|SIS-NODE: A Physics-Informed Graph Neural ODE for Spatiotemporal Traffic Propagation]] · [link](https://arxiv.org/abs/2612.17647) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — AI trong Dự báo và Phân tích dữ liệu thời gian thực]]
 - [[Radar — Tích hợp ràng buộc vật lý và cấu trúc tri thức vào AI tạo sinh]]

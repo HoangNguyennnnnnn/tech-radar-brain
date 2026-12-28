@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-21
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-28'
 status: draft
 source_count: 3
 ---
@@ -24,3 +28,6 @@ Về mặt kiến trúc, Mistral công bố hai mô hình thuộc Mistral 5 Seri
 - [[2026-12-21_radar_AMD_supports_DeepSeek_V41_Flas|AMD supports DeepSeek V4.1 Flash on Ryzen AI Max PRO 400]] · [link](https://digestai.news/story/amd-supports-deepseek-v4-1-flash-on-ryzen-ai-max-pro-400?utm_source=rss) · 📅 Sun, 20 Dec 2026 12:50:00 GMT
 - [[2026-12-21_radar_Anthropics_Claude_Opus_55_pass|Anthropic's Claude Opus 5.5 passes more security checks than DeepSeek v4.1 flash 1214]] · [link](https://digestai.news/story/anthropic-s-claude-opus-5-5-passes-more-security-checks-than-deepseek?utm_source=rss) · 📅 Sun, 20 Dec 2026 05:00:00 GMT
 - [[2026-12-21_radar_Mistral_5_Architecture_Notes|Mistral 5 Architecture Notes]] · [link](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html) · 📅 Fri, 18 Dec 2026 14:51:24 +0000
+
+## Liên quan
+- [[Radar — Tối ưu hóa và Kiến trúc mô hình AI]]

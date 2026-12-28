@@ -35,7 +35,7 @@ updated: '2026-12-27'
 - Đề xuất khung Agent AI đáng tin cậy phục vụ tối ưu hóa thiết kế máy bay đa ngành (MDO).
 - Giới hạn hành vi agent qua 4 nguyên tắc: phạm vi hẹp, hành động bị ràng buộc nghiêm ngặt, cơ chế xem xét/sửa lỗi và quy trình minh bạch.
 - Tự động hóa toàn bộ chuỗi công việc từ gợi ý văn bản: sửa đổi hình học, tạo lưới, mô phỏng số, tối ưu hóa đến hậu xử lý.
-- Đạt tỷ lệ thành công gần 100% về tính tái lập và độ tin cậy, không bị ảnh hưởng bởi nhà cung cấp hay phiên bản LLM.
+- Đạt tỷ lệ thành công gần 100% về tính [[Radar — Phương pháp học máy — đồ thị, Gaussian process, học chủ động, tái lập phân tích|tái lập]] và độ tin cậy, không bị ảnh hưởng bởi nhà cung cấp hay phiên bản LLM.
 - [[Radar — Giảm chi phí LLM — định tuyến, cascade, System-1 và tối ưu prompt|Chi phí LLM]] cực thấp (chỉ vài cent cho mỗi tác vụ thiết kế).
 
 ## Chi tiết

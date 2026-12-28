@@ -5,8 +5,12 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-aliases: ["Prompt Injection", "MASIF", "FIDES", "Security Oversight"]
-updated: '2026-12-26'
+aliases:
+- Prompt Injection
+- MASIF
+- FIDES
+- Security Oversight
+updated: '2026-12-28'
 status: draft
 source_count: 5
 ---
@@ -40,6 +44,7 @@ source_count: 5
 - [[2026-12-26_radar_What_You_Dont_See_Is_What_You_|What You Don't See Is What You Run: A Security Analysis of Ephemeral Software in AI Coding Agents]] · [link](https://arxiv.org/abs/2612.41217) · 📅 Fri, 25 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Bảo mật và Quản trị AI]]
 - [[Radar — Vấn đề và Rủi ro trong AI]]
 - [[Radar — Prompt injection và tấn công nhắm agent dùng tool]]
 - [[Radar — Khung quản trị và an toàn chính sách cho AI Agent (chi tiết)]]

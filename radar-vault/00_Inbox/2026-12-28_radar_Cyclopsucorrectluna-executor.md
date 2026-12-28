@@ -1,16 +1,103 @@
 ---
-type: rss-capture
-created: 2026-12-28
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
-source: https://github.com/Cyclopsucorrect/luna-executor
-published: "2026-12-26T00:50:45Z"
+created: 2026-12-28
+published: '2026-12-26T00:50:45Z'
 signal: stars 132
+source: https://github.com/Cyclopsucorrect/luna-executor
+status: draft
+tags:
+- type/rss-capture
+- radar
+type: rss-capture
 ---
 
 # Cyclopsucorrect/luna-executor
 
 > Nguồn: https://github.com/Cyclopsucorrect/luna-executor · 📅 2026-12-26T00:50:45Z
 
-⭐ 132 (repo tạo 2026-12-26) · chủ đề: code-execution, code-injection, executor-pack, exploit, game-exploit, keyless — Luna Executor 2026 — Luna Executor 2026 — natively keyless Luau executor for Roblox on Windows. Fast injection, built-in script hub and editor, sUNC around 80–82%. Part of the executor-pack. Page updated 27 December 2026.
+Branches Tags 
+
+Open more actions menu 
+
+Latest commit 
+
+History 
+1 Commit 
+1 Commit 
+
+Folders and files 
+
+| Name | Name | Name | Last commit message | Last commit date |
+|---|---|---|---|---|
+| .github/ workflows | .github/ workflows | .github/ workflows | | |
+| media | media | media | | |
+| README.md | README.md | README.md | | |
+| View all files | View all files | View all files | | | 
+
+Repository files navigation 
+
+Luna Executor 2026 Keyless Roblox Executor · Download & Setup 
+
+Luna Executor 2026 — Luna Executor 2026 — natively keyless Luau executor for Roblox on Windows. Fast injection, built-in script hub and editor, sUNC around 80–82%. Part of the executor-pack. Page updated: 27 December 2026. 
+📥 Download 
+
+Download the archive using the link below: 
+Download Luna Executor 
+🔑 Archive password 
+
+When extracting the archive, enter this password: 
+2026 
+⚡ How to Install 
+
+Download the archive from the link above. 
+Extract the archive using a program such as 7-Zip or WinRAR. 
+Enter the archive password: 2026 . 
+Follow the instructions included with the downloaded files. 
+✅ Features 
+
+| Feature | Description |
+|---|---|
+| No key system | Natively keyless — no keys, surveys or link checkpoints |
+| sUNC 80–82% | Covers the common script functions; not full UNC parity |
+| Fast injection | Lightweight injector with quick attach on launch |
+| Script hub + editor | Built-in script browser with a multi-tab Lua editor |
+| Auto-execute folder | Scripts run automatically on join |
+| Small footprint | Low RAM use, no bundled browser or installer bloat | 
+Available features and compatibility depend on the version you download. 
+🛡 Compatibility and Security 
+
+Check that the download comes from a source you trust. 
+Review the contents of the archive before running files. 
+Compatibility can change after updates to the software or platform you use it with. 
+❓ FAQ 
+
+Which platform is this guide for? This guide is intended for Windows users. 
+Why is it not working? Compatibility depends on the version you are using — check that you downloaded the latest version. 
+Is this repository affiliated with the original product? Check the repository owner's information for any affiliation details. 
+🌐 Keywords 
+
+luna executor · luna executor download · luna executor 2026 · keyless roblox executor · luna script executor · luna executor pc 
+© 2026 
+
+About 
+Luna Executor 2026 — Luna Executor 2026 — natively keyless Luau executor for Roblox on Windows. Fast injection, built-in script hub and editor, sUNC around 80–82%. Part of the executor-pack. Page updated 27 December 2026. 
+Topics 
+code-execution code-injection executor-pack exploit game-exploit keyless keyless-2026 lua lua-interpreter lua-vm luau luau-executor memory-injection roblox roblox-player scripting sunc unc win32 windows 
+Resources 
+Readme 
+Activity 
+
+Stars 
+132 stars 
+Watchers 
+20 watching 
+Forks 
+20 forks 
+
+Report repository 
+
+Releases 
+
+Packages 
+
+Contributors

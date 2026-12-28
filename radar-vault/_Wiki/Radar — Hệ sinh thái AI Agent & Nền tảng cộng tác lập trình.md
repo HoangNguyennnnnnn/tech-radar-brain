@@ -34,7 +34,7 @@ updated: 2026-12-03
 - gstack của Garry Tan (CEO [[Radar — Hệ sinh thái Y Combinator và AI-native|Y Combinator]]) đóng gói 23 công cụ tối ưu hóa cho Claude Code, giúp tăng tốc độ [[Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình|phát triển phần mềm]] vượt trội.
 - [[Radar — Xu hướng Phát triển, Hiệu năng và Ứng dụng Mô hình AI (LLM)|Xu hướng phát triển]] các nền tảng điều phối ([[Radar — Hệ sinh thái Agent & Công cụ hỗ trợ (Frameworks & Orchestration)|orchestration]]) và không gian làm việc ([[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp|workspace]]) cho phép chạy song song nhiều [[AI Agent]] như Claude Code, Codex, Pi.
 - Giải quyết vấn đề "mất trí nhớ" của Agent thông qua cơ chế bộ nhớ chia sẻ (shared memory) và ngữ cảnh đồng nhất trên một thiết bị hoặc hệ thống local-first.
-- Tích hợp sâu với các công cụ quản lý công việc như GitHub, Slack, Linear để tự động hóa quy trình phát triển phần mềm của doanh nghiệp.
+- Tích hợp sâu với các công cụ quản lý công việc như GitHub, Slack, Linear để tự động hóa quy trình [[Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình|phát triển phần mềm]] của doanh nghiệp.
 - GBrain của Garry Tan (CEO [[Radar — Hệ sinh thái Y Combinator và AI-native|Y Combinator]]) cung cấp lớp xử lý tri thức, tổng hợp thông tin tự động cho các Agent như OpenClaw và Hermes.
 
 ## Chi tiết

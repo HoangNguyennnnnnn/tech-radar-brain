@@ -11,7 +11,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-05'
+updated: '2026-12-28'
 ---
 
 # Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)
@@ -49,6 +49,7 @@ updated: '2026-12-05'
 - [[2026-07-16_radar_Proximity_Features_Privacy-Com|Proximity Features: Privacy-Compliant Cold-Start Personalization at Airbnb]] · [link](https://arxiv.org/abs/2607.12246) · 📅 Wed, 15 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Nghiên cứu và phát triển công nghệ mới]]
 - [[Radar — Kỹ thuật Tối ưu Phần cứng GPU, Kiến trúc Mạng Nơ-ron và Fine-Tuning]]
 - [[Radar — Mô hình nền tảng và Tối ưu hóa suy luận LLM]]
 - [[Radar — Nghiên cứu Khoa học máy tính, Tối ưu hóa Thuật toán và Lưu trữ dữ liệu]]

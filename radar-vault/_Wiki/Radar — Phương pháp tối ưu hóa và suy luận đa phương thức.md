@@ -12,7 +12,7 @@ aliases:
 - Bayesian Optimization
 - TabPFN
 - Dynamic Clipping
-updated: '2026-12-23'
+updated: '2026-12-28'
 status: draft
 source_count: 2
 ---
@@ -37,5 +37,6 @@ source_count: 2
 - [[2026-12-10_radar_TIPBO_TabPFN-Informed_Priors_f|TIPBO: TabPFN-Informed Priors for High-Dimensional Bayesian Optimization]] · [link](https://arxiv.org/abs/2612.14220) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tối ưu hóa và Học máy (Machine Learning)]]
 - [[Radar — Phương pháp học tăng cường và tự cải tiến cho Multi-Turn AI Agent]]
 - [[Radar — Học máy và Học tăng cường trong Bài toán Tối ưu]]

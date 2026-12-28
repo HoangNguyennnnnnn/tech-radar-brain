@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-updated: '2026-12-18'
+updated: '2026-12-28'
 ---
 
 # Tối ưu hóa Mô hình AI, Quantization và Kernel GPU — Chi tiết
@@ -35,5 +35,6 @@ Tập trung vào tối ưu hóa chi phí tính toán và tốc độ suy luận 
 - [[2026-10-08_radar_deepseek-aiDeepGEMM|deepseek-ai/DeepGEMM]] · [link](https://github.com/deepseek-ai/DeepGEMM)
 
 ## Liên quan
+- [[Radar — Tối ưu hóa và Kiến trúc mô hình AI]]
 - [[Radar — Mô hình máy tính và năng lực tự chủ chip của DeepSeek]]
 - [[Radar — 2. Tối ưu hóa & Hiệu suất mô hình AI]]

@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["UM66T", "P vs NP", "Unified Scaling Law", "TScert", "Sakana AI"]
-updated: 2026-12-26
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- UM66T
+- P vs NP
+- Unified Scaling Law
+- TScert
+- Sakana AI
+updated: '2026-12-28'
 status: draft
 source_count: 15
 ---
@@ -39,3 +48,6 @@ source_count: 15
 - [[2026-12-26_radar_ASTRA-6D_A_dual-scale_syntheti|ASTRA-6D: A dual-scale synthetic and laboratory dataset for monocular and stereo spacecraft pose estimation]] · [link](https://arxiv.org/abs/2612.40239) · 📅 Fri, 25 Dec 2026 00:00:00 -0500
 - [[2026-12-26_radar_Toward_a_foundation_model_for_|Toward a foundation model for forest point clouds]] · [link](https://arxiv.org/abs/2609.24787) · 📅 Fri, 25 Dec 2026 00:00:00 -0500
 - [[2026-12-25_radar_TASK_Scalable_Task-Aware_Train|TASK: Scalable Task-Aware Training Set Selection with Kernels]] · [link](https://arxiv.org/abs/2612.38090) · 📅 Fri, 25 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Nghiên cứu và phát triển công nghệ mới]]

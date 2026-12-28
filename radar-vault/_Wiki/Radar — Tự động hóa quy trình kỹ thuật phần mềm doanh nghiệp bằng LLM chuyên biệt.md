@@ -1,8 +1,19 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["SAP ABAP", "VeriBRT", "RAVEN", "EPANET-Coder", "R2GSkills", "EDA Synthesis", "Amazon Nova 2 Lite"]
-updated: 2026-12-23
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- SAP ABAP
+- VeriBRT
+- RAVEN
+- EPANET-Coder
+- R2GSkills
+- EDA Synthesis
+- Amazon Nova 2 Lite
+updated: '2026-12-28'
 status: draft
 source_count: 5
 ---
@@ -29,3 +40,6 @@ source_count: 5
 - [[2026-12-23_radar_RAVEN_Repository-Aware_Code_Re|RAVEN: Repository-Aware Code Review via Context Navigation and Reusable Review Knowledge]] · [link](https://arxiv.org/abs/2612.34761) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 - [[2026-12-23_radar_Specializing_Language_Models_f|Specializing Language Models for EPANET Coding through Synthetic Data Generation and Fine-Tuning]] · [link](https://arxiv.org/abs/2612.34530) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 - [[2026-12-23_radar_R2GSkills_Circuit_Dataset_Cons|R2GSkills: Circuit Dataset Construction Harness with Repair Knowledge]] · [link](https://arxiv.org/abs/2612.32188) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — AI trong Kỹ thuật phần mềm và Tự động hóa]]

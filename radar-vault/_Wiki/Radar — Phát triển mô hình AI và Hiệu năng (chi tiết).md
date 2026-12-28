@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-26
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-28'
 status: draft
 source_count: 18
 ---
@@ -52,3 +56,6 @@ source_count: 18
 - [[2026-12-22_radar_SambaNova_SN50_claims_top_air-|SambaNova SN50 claims top air-cooled AI chip status]] · [link](https://digestai.news/story/sambanova-sn50-claims-top-air-cooled-ai-chip-status?utm_source=rss) · 📅 Sun, 20 Dec 2026 20:22:00 GMT
 - [[2026-12-22_radar_Pluralis_runs_DeepSeek_V4_Pro_|Pluralis runs DeepSeek V4 Pro on distributed GPUs, achieves 17.8 tokens per second]] · [link](https://digestai.news/story/pluralis-runs-deepseek-v4-pro-on-distributed-gpus-achieves-17-8-tokens?utm_source=rss) · 📅 Mon, 21 Dec 2026 12:20:00 GMT
 - [[2026-12-22_radar_DeepSeek_takes_OpenRouters_top|DeepSeek takes OpenRouter’s top three weekly spots]] · [link](https://www.aiaffairs.com/technology/deepseek-openrouter-top-three-weekly-models/) · 📅 Mon, 21 Dec 2026 09:20:54 +0000
+
+## Liên quan
+- [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]

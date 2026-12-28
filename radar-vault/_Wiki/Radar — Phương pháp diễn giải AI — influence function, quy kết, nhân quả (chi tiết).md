@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 11
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-12-04
+updated: '2026-12-28'
 ---
 
 # Phương pháp diễn giải AI — influence function, quy kết, nhân quả — Chi tiết
@@ -46,3 +46,6 @@ updated: 2026-12-04
 - [[2026-11-24_radar_Do_Language_Models_Know_Which_|Do Language Models Know Which Words Steer Their Reasoning?]] · [link](https://arxiv.org/abs/2611.27317) · 📅 Mon, 23 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Stability_Bands_for_Feature_At|Stability Bands for Feature Attribution: The Core, the Nucleolus and the Bargaining Set of Explained-Variance Games]] · [link](https://arxiv.org/abs/2611.25238) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_Before_the_Choice_An_Evidentia|Before the Choice: An Evidential Framework for Studying Prospective Representations in Language Models]] · [link](https://arxiv.org/abs/2611.25170) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Đánh giá và Phương pháp luận AI]]

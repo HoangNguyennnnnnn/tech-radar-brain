@@ -100,17 +100,17 @@ This is definitely not a "learn distributed systems in 21 days" post. I recommen
 
 Read more >> 
 
-What I'd do as a College Freshman in 2025 
-- April 10, 2025 
-
-Do Computer Science Absolutely. Still would. Many are spooked by LLMs. Some, like Jensen Huang, argue that "nobody has to learn how to program."   I argue the opposite . And I double down.  Being supported by AI tools is not a substitute for mastery . You can’t borrow skills. You have to earn them.   Computer science builds vital skills : hacking, debugging, abstract thinking, and quick adaptation. These don’t go out of style.   Do STEM. It’s LLM-resistant. LLMs can retrieve and remix information, but do you know what to do with them? Like the dog chasing the car, what now? STEM teaches you that. It teaches you to think, to reason, to act. It gets you from information to wisdom. But only after you've mastered the foundations. We're heading into the age of π-shaped people: depth in two areas, and generalist across . Building depth first, and then ranging is good strategy .   So yes, I would learn the foundations of both CS and AI. And then do AI + X, where X is s... 
-
-Read more >> 
-
 Foundational distributed systems papers 
 - February 27, 2021 
 
 I talked about the importance of reading foundational papers last week. To followup, here is my compilation of foundational papers in the distributed systems area. (I focused on the core distributed systems area, and did not cover networking, security, distributed ledgers, verification work etc. I even left out distributed transactions, I hope to cover them at a later date.)  I classified the papers by subject, and listed them in chronological order. I also listed expository papers and blog posts at the end of each section. Time and State in Distributed Systems Time, Clocks, and the Ordering of Events in a Distributed System. Leslie Lamport, Commn. of the ACM,  1978. Distributed Snapshots: Determining Global States of a Distributed System. K. Mani Chandy Leslie Lamport, ACM Transactions on Computer Systems, 1985. Virtual Time and Global States of Distributed Systems.  Mattern, F. 1988. Practical uses of synchronized clocks in distributed systems. B. Liskov, 1991. Exp... 
+
+Read more >> 
+
+What I'd do as a College Freshman in 2025 
+- April 10, 2025 
+
+Do Computer Science Absolutely. Still would. Many are spooked by LLMs. Some, like Jensen Huang, argue that "nobody has to learn how to program."   I argue the opposite . And I double down.  Being supported by AI tools is not a substitute for mastery . You can’t borrow skills. You have to earn them.   Computer science builds vital skills : hacking, debugging, abstract thinking, and quick adaptation. These don’t go out of style.   Do STEM. It’s LLM-resistant. LLMs can retrieve and remix information, but do you know what to do with them? Like the dog chasing the car, what now? STEM teaches you that. It teaches you to think, to reason, to act. It gets you from information to wisdom. But only after you've mastered the foundations. We're heading into the age of π-shaped people: depth in two areas, and generalist across . Building depth first, and then ranging is good strategy .   So yes, I would learn the foundations of both CS and AI. And then do AI + X, where X is s... 
 
 Read more >> 
 
@@ -121,9 +121,9 @@ Hold your horses, though. I'm not unveiling a new S3-native database. This paper
 
 Read more >> 
 
-Cloudspecs: Cloud Hardware Evolution Through the Looking Glass 
-- January 09, 2026 
+Specular: Push-Button Model Checking of Real-World Systems 
+- December 21, 2026 
 
-This paper (CIDR'26) presents a comprehensive analysis of cloud hardware trends from 2015 to 2025, focusing on AWS and comparing it with other clouds and on-premise hardware. TL;DR: While network bandwidth per dollar improved by one order of magnitude (10x), CPU and DRAM gains (again in performance per dollar terms) have been much more modest. Most surprisingly, NVMe storage performance in the cloud has stagnated since 2016. Check out the NVMe SSD discussion below for data on this anomaly. CPU Trends Multi-core parallelism has skyrocketed in the cloud. Maximum core counts have increased by an order of magnitude over the last decade. The largest AWS instance u7in now boasts 448 cores. However, simply adding cores hasn't translated linearly into value. To measure real evolution, the authors normalized benchmarks (SPECint, TPC-H, TPC-C) by instance cost. SPECint benchmarking shows that cost-performance improved roughly 3x over ten years. A huge chunk of that gain comes from AWS G... 
+Concurrent and distributed systems (today this is almost any software system) fail in subtle ways. Concurrency is tricky and coordination is hard. If you are too strict, you will kill the performance, and if you are too loose, you will have bugs. Moreover, there are faults, network partitions, and partial failures. This means you will have to deal with tons of corner cases. Ordinary tests rarely hit these cases, because tests usually exercise expected paths. Humans are not good at imagining all the ways a system can fail. Just ask Kyle Jepsen . (Hehe, Tim Apple.) Model checking finds these nasty bugs by exploring interleavings, message orderings, and partial failures systematically. But this used to require a lot of expertise, and even with the experts it was prohibitively effort intensive. Writing formal models and invariants for systems like ZooKeeper or Asterinas took months of expert work, and hand-written models quickly drift as code evolves.  But that has changed. Formal ... 
 
 Read more >>

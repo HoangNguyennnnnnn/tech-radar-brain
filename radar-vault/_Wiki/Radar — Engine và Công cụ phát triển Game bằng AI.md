@@ -23,7 +23,7 @@ updated: 2026-12-27
 ## Điểm chính
 
 - Các engine mới cho phép tạo game 3D, 2D Pixel Art và nhân vật hoàn toàn bằng mã nguồn do [[AI Agent]] lập trình.
-- pixelart-studio-engine hỗ trợ AI agent viết game bằng Lua thông qua giao tiếp MCP và đóng gói ứng dụng cho Windows, Linux, Web.
+- pixelart-studio-engine hỗ trợ [[AI Agent]] viết game bằng Lua thông qua giao tiếp MCP và đóng gói ứng dụng cho Windows, Linux, Web.
 - Clay Engine giới thiệu dự án Anime Pilot, tạo nhân vật anime 3D hoàn toàn bằng mã TypeScript mà không cần file mesh/Blender.
 - PixRenderer phát triển mô hình sinh video 5B (dựa trên Wan2.2) dựng hình tham chiếu dạng streaming không dùng VAE.
 - Babylon.js tiếp tục duy trì vị thế là framework [[Radar — Thách thức nguồn lực trong việc chuyển đổi mã nguồn ESLint sang Rust|JavaScript]] render 3D mạnh mẽ cho Web.

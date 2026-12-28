@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Portal
 - EfficientJev
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-19'
+updated: '2026-12-28'
 ---
 
 # Tối ưu hóa suy luận và hiệu năng mô hình
@@ -51,6 +51,7 @@ updated: '2026-12-19'
 - [[2026-12-15_radar_FitKV_Fitting_the_KV_Cache_Bud|FitKV: Fitting the KV Cache Budget to Each Inputfor Long Context Inference]] · [link](https://arxiv.org/abs/2612.17470) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Kiến trúc và Hiệu năng Mô hình Ngôn ngữ (LLM)]]
 - [[Radar — Tối ưu hóa hiệu năng phần cứng và bộ nhớ cho LLM]]
 - [[Radar — Nâng cấp Kiến trúc Mô hình và Nhúng Thuật toán vào Trọng số Mô hình Ngôn ngữ]]
 - [[Radar — Tối ưu hóa và Mô hình AI chuyên biệt]]

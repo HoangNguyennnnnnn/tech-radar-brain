@@ -11,7 +11,7 @@ aliases:
 - PC-ACT
 - TI-MPC
 - CORES
-updated: '2026-12-25'
+updated: '2026-12-28'
 status: draft
 source_count: 12
 ---
@@ -47,6 +47,7 @@ source_count: 12
 - [[2026-12-23_radar_PACEM_A_Policy-Aware_Coverage_|PACEM: A Policy-Aware Coverage Expansion Method for Iterative Self-Augmentation of Humanoid Motion Libraries]] · [link](https://arxiv.org/abs/2612.32191) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Công nghệ Robot và Điều khiển tự hành]]
 - [[Radar — Robot học và Điều khiển Embodied AI]]
 - [[Radar — Thiết bị và giải pháp điều khiển robot chuyên dụng]]
 - [[Radar — Robot hình người (Humanoid) và Loco-manipulation]]

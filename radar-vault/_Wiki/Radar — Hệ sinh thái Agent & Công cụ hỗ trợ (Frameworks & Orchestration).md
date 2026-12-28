@@ -23,7 +23,7 @@ updated: '2026-11-22'
 
 ## Điểm chính
 
-- Xu hướng chuyển dịch sang các framework điều phối agent (Agentic [[Radar — Lỗi ẩn và điểm yếu kiến trúc trong các hệ thống Multi-Agent|Orchestration]]) như AX, Flue, và iii giúp quản lý tác vụ phức tạp.
+- Xu hướng chuyển dịch sang các framework [[Radar — Hệ đa agent — điều phối, quản trị, thông đồng và đánh giá|điều phối agent]] (Agentic [[Radar — Lỗi ẩn và điểm yếu kiến trúc trong các hệ thống Multi-Agent|Orchestration]]) như AX, Flue, và iii giúp quản lý tác vụ phức tạp.
 - Sự bùng nổ của các "Skill" và "Plugin" cho phép agent tương tác sâu với môi trường cục bộ (local) và các dịch vụ chuyên biệt (tài chính, sáng tạo nội dung).
 - Các công cụ như `smolvm` và `agent-desktop` tập trung vào việc cô lập môi trường thực thi và tương tác trực tiếp với giao diện người dùng (UI) thay vì chỉ xử lý văn bản.
 

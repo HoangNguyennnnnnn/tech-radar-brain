@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 14
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
+type: note
 updated: '2026-10-28'
-status: draft
-source_count: 14
 ---
 
 # Công cụ phát triển & Hạ tầng phần mềm — Chi tiết

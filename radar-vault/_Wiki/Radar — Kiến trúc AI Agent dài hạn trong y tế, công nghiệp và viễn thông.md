@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - VENOM
 - MedAgentBench
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: 2026-12-15
+updated: '2026-12-28'
 ---
 
 # Kiến trúc AI Agent dài hạn trong y tế, công nghiệp và viễn thông
@@ -38,3 +38,6 @@ updated: 2026-12-15
 - [[2026-12-15_radar_Policy-Governed_Progressive_Au|Policy-Governed Progressive Autonomy for Vision Agents]] · [link](https://arxiv.org/abs/2612.17843) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 - [[2026-12-15_radar_Ontology-Driven_Agents_for_Ind|Ontology-Driven Agents for Industrial Asset Operations]] · [link](https://arxiv.org/abs/2612.18004) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 - [[2026-12-15_radar_LENS_A_Log-Evidence-Grounded_N|LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces]] · [link](https://arxiv.org/abs/2612.17584) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tác nhân AI (AI Agents) và Tự động hóa quy trình]]

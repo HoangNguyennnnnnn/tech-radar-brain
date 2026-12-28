@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-12
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-12-28'
 status: draft
 source_count: 1
 ---
@@ -20,3 +24,6 @@ Các nhà khoa học khẳng định việc chủ động tìm kiếm và vá l�
 
 ## Nguồn (1)
 - [[2026-12-12_radar_A_Statement_from_Cryptography_|A Statement from Cryptography Researchers]] · [link](https://cryptography-letter.ai) · 📅 Fri, 11 Dec 2026 13:13:34 +0000
+
+## Liên quan
+- [[Radar — Hạn chế AI trong lĩnh vực mật mã học]]

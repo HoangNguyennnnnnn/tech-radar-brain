@@ -12,7 +12,7 @@ aliases:
 - TimeTD
 - StratEdit
 - ZOMoE
-updated: '2026-12-04'
+updated: '2026-12-28'
 status: draft
 source_count: 10
 ---
@@ -41,6 +41,7 @@ source_count: 10
 - [[2026-12-04_radar_Search-Based_Context_Engineeri|Search-Based Context Engineering for AI Agents: Optimizing Token Usage and Task Performance]] · [link](https://arxiv.org/abs/2612.02484) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tối ưu hóa và Kiến trúc mô hình AI]]
 - [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU (chi tiết)]]
 - [[Radar — Tối ưu hóa kiến trúc và tăng tốc suy luận cho mô hình lớn (chi tiết)]]
 - [[Radar — Nghiên cứu Khoa học và Kỹ thuật AI mới (chi tiết)]]

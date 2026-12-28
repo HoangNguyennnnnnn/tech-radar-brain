@@ -1,18 +1,14 @@
 ---
-source_count: 29
-status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-detail
 type: note
-updated: 2026-12-18
+tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
+updated: 2026-12-28
+status: draft
+source_count: 44
 ---
 
 # Tự động hóa Agent và Tích hợp Doanh nghiệp — Chi tiết
 
-> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]] · 29 nguồn · 🗓 2026-12-18
+> 📋 Bản chi tiết · tóm tắt nhanh: [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]] · 44 nguồn · 🗓 2026-12-28
 
 ## Tổng hợp đầy đủ
 
@@ -22,12 +18,15 @@ updated: 2026-12-18
     *   Các ứng dụng [[AI Agent]] trong môi trường doanh nghiệp đang dịch chuyển mạnh mẽ từ mô hình tương tác dạng chat đơn thuần / phản hồi thụ động sang sử dụng hệ thống [[AI Agent]] tự điều hành, chủ động tương tác, chia sẻ quy trình và thực hiện các tác vụ phức tạp.
     *   Năm 2026 đánh dấu sự chuyển dịch sang "Agentic Enterprise" (doanh nghiệp vận hành bằng [[AI Agent]]), nơi các agent không còn chỉ là chatbot mà đã có khả năng điều khiển giao diện phần mềm (như Skydive của OpenAI), tự động hóa quy trình làm việc phức tạp và phối hợp theo nhóm.
     *   Dữ liệu từ OpenAI cho thấy tỷ lệ token đầu ra được tạo bởi các agent ở khách hàng doanh nghiệp đã tăng từ 38% (tháng 5/2026) lên 76% (tháng 11/2026). Tất cả các ngành được theo dõi đều ghi nhận agent chiếm hơn một nửa lượng token đầu ra, dẫn đầu là ngành sản xuất (82%) và tài chính/bảo hiểm (62%).
+    *   Hệ sinh thái AI đang chuyển dịch từ các chatbot đơn thuần sang các "AI Agent" có khả năng thực thi tác vụ thực tế. Cộng đồng phát triển đang tạo ra các "Skill" (kỹ năng) cho agent, cho phép chúng điều khiển máy tính, chỉnh sửa video (như dự án của Li Shanglong), hoặc thực hiện các tác vụ kỹ thuật chuyên sâu.
+    *   Người dùng vẫn phản hồi trái chiều về độ tin cậy và tính "thú vị" của các sản phẩm do AI tạo ra, cho thấy sự cần thiết của việc giám sát và can thiệp từ con người.
 
 *   **Anthropic:** 
     *   Ra mắt trang "Explore" dành cho khách hàng Team và Enterprise, cho phép nhân viên tìm kiếm, sao chép và tùy biến các bảng điều khiển, máy tính hoặc ứng dụng nhỏ (Artifacts) do Claude tạo ra.
     *   Tính đến tháng 10/2026, ghi nhận có tới 43.000 agent hoạt động song song so với 5.300 nhân viên. Thời lượng và độ phức tạp của nhiệm vụ giao cho agent tăng mạnh: tỷ lệ sản lượng dành cho các tác vụ kéo dài trên một tuần làm việc của con người tăng từ 4% (tháng 3) lên 70% (tháng 10).
     *   Giới thiệu chỉ số "Team scaling factor" (từ 0,38 đến 0,91 qua 14 bài kiểm tra), chứng minh tính hiệu quả của mô hình phối hợp đa agent: đội 100 agent đạt 95% điểm số mục tiêu nhanh gấp 10 lần đội 10 agent nhưng chi phí token chỉ tăng 1,14 lần. Khả năng này đã được thử nghiệm thực tế trong thiết kế thuốc chống thể và điều khiển kính hiển vi quan sát sinh học.
     *   Phối hợp cùng Arm phát triển giải pháp MHS (Model Hardware Standard), mở rộng khả năng cho phép các AI agent điều khiển trực tiếp các thiết bị vật lý.
+    *   Dẫn đầu với dòng model 5.6, tập trung mạnh vào khả năng lập trình và suy luận không gian, với chi phí vận hành thấp hơn đáng kể.
 
 *   **[[NVIDIA]]:**
     *   Phát triển các khung làm việc (framework) như OpenShell và NeMo Relay, tập trung vào tính bền vững, khả năng kiểm toán và bảo mật cho các agent vận hành trong môi trường mô phỏng hoặc thực tế.
@@ -41,8 +40,24 @@ updated: 2026-12-18
 *   **Hạ tầng và quản trị:** 
     *   Các nhà cung cấp hạ tầng như AWS đang tập trung vào việc giải quyết vấn đề "chi phí không thể dự đoán" và "[[Radar — Quản trị và an toàn AI|rủi ro]] dữ liệu cũ" thông qua các công cụ quản trị tập trung.
     *   Tăng cường các giải pháp kỹ thuật (như OpenShell, NeMo Relay) nhằm đảm bảo tính bền vững, khả năng kiểm toán và bảo mật cho mô hình agent trong môi trường doanh nghiệp.
+    *   Các nền tảng như Lody (workspace cho agent) và Future AGI (hạ tầng đánh giá và cải thiện agent) cho thấy nhu cầu quản lý vòng đời của agent đang trở nên cấp thiết.
 
-## Nguồn (29)
+## Nguồn (44)
+- [[2026-12-28_radar_Claude_Sonnet_56_Becomes_the_D|Claude Sonnet 5.6 Becomes the Default Free Model: What More Can Users do with It?]] · [link](https://digestai.news/story/claude-sonnet-5-6-becomes-the-default-free-model-what-more-can-users-d?utm_source=rss) · 📅 Wed, 23 Dec 2026 12:00:00 GMT
+- [[2026-12-28_radar_LodyAILody|LodyAI/Lody]] · [link](https://github.com/LodyAI/Lody)
+- [[2026-12-28_radar_Anthropic_ships_Claude_Opus_56|Anthropic ships Claude Opus 5.6 and Sonnet 5.6 with updated coding benchmark claims]] · [link](https://digestai.news/story/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-with-updated-coding-ben?utm_source=rss) · 📅 Wed, 23 Dec 2026 07:42:00 GMT
+- [[2026-12-28_radar_Zdnet_reviews_popular_AI_tools|Zdnet reviews popular AI tools and experiments of 2026]] · [link](https://digestai.news/story/zdnet-reviews-popular-ai-tools-and-experiments-of-2026?utm_source=rss) · 📅 Fri, 25 Dec 2026 04:00:00 GMT
+- [[2026-12-28_radar_OpenAI_unveils_Ada_model_in_Pr|OpenAI unveils Ada model in Project Voyager and Anthropic restricts Claude 5.6]] · [link](https://digestai.news/story/openai-unveils-ada-model-in-project-voyager-and-anthropic-restricts-cl?utm_source=rss) · 📅 Sun, 27 Dec 2026 02:46:00 GMT
+- [[2026-12-28_radar_AI_tools_enable_vibe_printing_|AI tools enable 'vibe printing' of custom objects at home]] · [link](https://digestai.news/story/ai-tools-enable-vibe-printing-for-home-3d-manufacturing?utm_source=rss) · 📅 Sun, 27 Dec 2026 11:00:00 GMT
+- [[2026-12-28_radar_Creators_build_games_in_hours_|Creators build games in hours with Claude Opus 5.6, Reddit users skeptical]] · [link](https://digestai.news/story/creators-build-games-in-hours-with-claude-opus-5-6-reddit-users-skepti?utm_source=rss) · 📅 Wed, 23 Dec 2026 08:10:00 GMT
+- [[2026-12-28_radar_lusor-ailusor|lusor-ai/lusor]] · [link](https://github.com/lusor-ai/lusor)
+- [[2026-12-28_radar_DenisSergeevitchex-ussr-kinshi|DenisSergeevitch/ex-ussr-kinship-research]] · [link](https://github.com/DenisSergeevitch/ex-ussr-kinship-research)
+- [[2026-12-27_radar_future-agifuture-agi|future-agi/future-agi]] · [link](https://github.com/future-agi/future-agi)
+- [[2026-12-28_radar_lishanglong90koubou-video-edit|lishanglong90/koubou-video-edit]] · [link](https://github.com/lishanglong90/koubou-video-edit) · 📅 2026-12-26T19:41:05Z
+- [[2026-12-28_radar_danielwh2improve|danielwh2/improve]] · [link](https://github.com/danielwh2/improve) · 📅 2026-12-26T01:00:09Z
+- [[2026-12-28_radar_SSS-SunshineQwenDive|SSS-Sunshine/QwenDive]] · [link](https://github.com/SSS-Sunshine/QwenDive) · 📅 2026-12-26T10:37:48Z
+- [[2026-12-28_radar_inclusionAIAgent-Venus-35BA3B_|inclusionAI/Agent-Venus-35BA3B — model image-text-to-text đang nổi trên Hugging Face]] · [link](https://huggingface.co/inclusionAI/Agent-Venus-35BA3B) · 📅 2026-12-22T08:24:24.000Z
+- [[2026-12-28_radar_SiddDevZlaunch-video-skill|SiddDevZ/launch-video-skill]] · [link](https://github.com/SiddDevZ/launch-video-skill) · 📅 2026-12-26T12:53:40Z
 - [[2026-12-18_radar_Anthropic_adds_quick_write_dic|Anthropic adds quick write dictation across desktop apps]] · [link](https://www.aiaffairs.com/technology/anthropic-quick-write-desktop-dictation-voice/) · 📅 Thu, 17 Dec 2026 21:05:55 +0000
 - [[2026-12-18_radar_Anthropic_adds_quick_write_and|Anthropic adds quick write and live translation features to Claude desktop and mobile]] · [link](https://digestai.news/story/anthropic-adds-quick-write-and-live-translation-features-to-claude-des?utm_source=rss) · 📅 Thu, 17 Dec 2026 19:25:02 GMT
 - [[2026-12-18_radar_Perplexity_releases_coding_age|Perplexity releases coding agent for local, remote and cloud use]] · [link](https://digestai.news/story/perplexity-releases-coding-agent-for-local-remote-and-cloud-use?utm_source=rss) · 📅 Thu, 17 Dec 2026 21:20:00 GMT

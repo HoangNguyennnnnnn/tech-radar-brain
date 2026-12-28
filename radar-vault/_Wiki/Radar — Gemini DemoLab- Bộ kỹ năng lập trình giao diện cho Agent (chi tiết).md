@@ -16,7 +16,7 @@ updated: 2026-12-27
 
 ## Tổng hợp đầy đủ
 
-[[Radar — Gemini DemoLab- Bộ kỹ năng lập trình giao diện cho Agent|Gemini]] DemoLab cung cấp một thư viện các gói kỹ năng chuẩn hóa để lập trình viên nhúng trực tiếp vào các agent của mình. Thay vì phải viết những prompt dài dòng cố gắng giải thích mọi quy tắc thiết kế hay nghiên cứu, kỹ sư chỉ cần gọi kỹ năng tương ứng để agent tự động thực thi các quy trình chuyên nghiệp từ dựng giao diện web đến nghiên cứu chuyên sâu.
+[[Radar — Gemini DemoLab- Bộ kỹ năng lập trình giao diện cho Agent|Gemini]] [[Radar — Gemini DemoLab- Bộ kỹ năng lập trình giao diện cho Agent|DemoLab]] cung cấp một thư viện các gói kỹ năng chuẩn hóa để lập trình viên nhúng trực tiếp vào các agent của mình. Thay vì phải viết những prompt dài dòng cố gắng giải thích mọi quy tắc thiết kế hay nghiên cứu, kỹ sư chỉ cần gọi kỹ năng tương ứng để agent tự động thực thi các quy trình chuyên nghiệp từ dựng giao diện web đến nghiên cứu chuyên sâu.
 
 ---
 

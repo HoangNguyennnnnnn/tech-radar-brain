@@ -12,7 +12,7 @@ aliases:
 - MARIS-Forecast
 - BTOS AI Adoption
 - Retraining PAAR
-updated: '2026-12-21'
+updated: '2026-12-28'
 status: draft
 source_count: 6
 ---
@@ -43,6 +43,7 @@ source_count: 6
 - [[2026-12-17_radar_A_multi-region_AIS_dataset_wit|A multi-region AIS dataset with temporally aligned maritime context for vessel trajectory forecasting]] · [link](https://arxiv.org/abs/2612.23444) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — AI trong Dự báo và Phân tích dữ liệu thời gian thực]]
 - [[Radar — Dự báo biến đổi băng hà bằng AI (chi tiết)]]
 - [[Radar — Dự báo biến đổi băng hà bằng AI]]
 - [[Radar — Ứng dụng AI và Mô hình Nền tảng trong Dự báo Chuỗi Thời gian và Hệ thống Mạng]]

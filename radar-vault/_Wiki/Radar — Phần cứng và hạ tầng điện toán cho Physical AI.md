@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - NVIDIA Vera Rubin
 - AWS EC2 P7
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-07'
+updated: '2026-12-28'
 ---
 
 # Phần cứng và hạ tầng điện toán cho Physical AI
@@ -42,6 +42,7 @@ updated: '2026-12-07'
 - [[2026-12-06_radar_Merry_Making_Play_Build_and_Cr|Merry Making: Play, Build and Create With NVIDIA Technologies This Holiday Season]] · [link](https://blogs.nvidia.com/blog/nvidia-technologies-holidays-2026/) · 📅 Mon, 23 Nov 2026 17:00:08 +0000
 
 ## Liên quan
+- [[Radar — Hạ tầng phần cứng và tối ưu hóa cho AI]]
 - [[Radar — Nền tảng kiểm thử an toàn và mô phỏng cho Physical AI]]
 - [[Radar — Phần cứng & Kiến trúc hạ tầng tối ưu cho AI Agent]]
 - [[Radar — Hệ sinh thái Phần cứng & Tính toán hiệu năng cao của NVIDIA]]

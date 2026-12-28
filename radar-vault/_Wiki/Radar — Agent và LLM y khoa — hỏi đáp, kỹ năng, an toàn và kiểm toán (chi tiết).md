@@ -18,7 +18,7 @@ updated: '2026-12-20'
 
 14 bài arXiv về agent và mô hình ngôn ngữ trong [[Radar — Rủi ro LLM Y tế từ bỏ tư vấn an toàn trước áp lực của bệnh nhân|y khoa]].
 
-- Tham vấn đa agent LLM trong hỏi đáp y khoa làm tăng mức đồng thuận, nhưng lại làm đồng thuận kém tin cậy khi dùng làm tín hiệu chuyển ca cho bác sĩ. [[2026-12-01_radar_Multi-agent_LLM_consultation_i|nguồn]]
+- Tham vấn đa agent LLM trong hỏi đáp [[Radar — Rủi ro LLM Y tế từ bỏ tư vấn an toàn trước áp lực của bệnh nhân|y khoa]] làm tăng mức đồng thuận, nhưng lại làm đồng thuận kém tin cậy khi dùng làm tín hiệu chuyển ca cho bác sĩ. [[2026-12-01_radar_Multi-agent_LLM_consultation_i|nguồn]]
 - Hệ agent tự động diễn giải [[Radar — AI đọc ảnh CT, MRI, siêu âm — tổn thương nhỏ, ca cấp cứu, tái tạo ảnh|siêu âm]] tim dựa trên bằng chứng — mỗi ca gồm hơn trăm video, việc đọc đòi hỏi nhiều năm kinh nghiệm. [[2026-12-01_radar_An_agentic_system_for_automate|nguồn]]
 - Giảm ảo giác trong hỏi đáp y khoa theo hướng dẫn tim mạch ESC: các pipeline kiểm–sửa thường coi kết luận của bộ kiểm là đúng — giả định hiếm được kiểm tra; bài đánh giá lại và tối ưu khâu truy xuất. [[2026-11-28_radar_Mitigating_Hallucinations_in_M|nguồn]]
 - MedSkill-E²: đánh giá và [[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|tiến hoá]] kỹ năng cho agent y khoa — agent có skill ghi rõ quy trình vẫn không áp dụng đúng khi tự chạy ('có skill mà dùng không tới'). [[2026-11-28_radar_MedSkill-E2_Evaluating_and_Evo|nguồn]]

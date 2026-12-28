@@ -16,7 +16,7 @@ updated: 2026-12-27
 
 ## Tổng hợp đầy đủ
 
-Cực hạn về tiêu thụ điện năng tại các trung tâm dữ liệu đang thúc đẩy sự trở lại của chip AI tương tự (Analog AI). Bằng cách tính toán trực tiếp ngay trên ô nhớ thay vì di chuyển dữ liệu giữa RAM và CPU/GPU, các chip như [[Radar — Chip AI tương tự tối ưu hóa năng lượng cho suy luận LLM|Vanguard]] hay EN100 giúp giảm hàng chục lần điện năng tiêu thụ cho các tác vụ suy luận LLM, mở ra hướng đi mới cho hạ tầng AI xanh.
+Cực hạn về tiêu thụ điện năng tại các trung tâm dữ liệu đang thúc đẩy sự trở lại của chip AI tương tự (Analog AI). Bằng cách tính toán trực tiếp ngay trên ô nhớ thay vì di chuyển dữ liệu giữa RAM và CPU/GPU, các chip như [[Radar — Chip AI tương tự tối ưu hóa năng lượng cho suy luận LLM|Vanguard]] hay EN100 giúp giảm hàng chục lần điện năng tiêu thụ cho các tác vụ [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|suy luận LLM]], mở ra hướng đi mới cho hạ tầng AI xanh.
 
 ---
 

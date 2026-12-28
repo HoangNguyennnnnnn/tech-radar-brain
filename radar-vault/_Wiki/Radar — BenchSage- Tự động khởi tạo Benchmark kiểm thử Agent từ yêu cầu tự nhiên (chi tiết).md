@@ -16,7 +16,7 @@ updated: 2026-12-27
 
 ## Tổng hợp đầy đủ
 
-Đánh giá AI Agent trong môi trường thực tế rất tốn kém nếu làm thủ công. [[Radar — BenchSage- Tự động khởi tạo Benchmark kiểm thử Agent từ yêu cầu tự nhiên|BenchSage]] tự động hóa quy trình này bằng cách tạo ra các môi trường kiểm thử thực thi được. Phương pháp này giúp phát hiện chính xác các lỗi ẩn của agent: trong lập trình, agent thường dừng lại ngay khi qua bài test cơ bản nhưng làm hỏng ranh giới (edge cases); trong khoa học, agent chạy code không lỗi nhưng âm thầm bỏ qua bước làm sạch dữ liệu.
+[[Radar — Khóa Học Đánh Giá Hệ Thống AI Do Google và Kaggle Tổ Chức|Đánh giá AI Agent]] trong môi trường thực tế rất tốn kém nếu làm thủ công. [[Radar — BenchSage- Tự động khởi tạo Benchmark kiểm thử Agent từ yêu cầu tự nhiên|BenchSage]] tự động hóa quy trình này bằng cách tạo ra các môi trường kiểm thử thực thi được. Phương pháp này giúp phát hiện chính xác các lỗi ẩn của agent: trong lập trình, agent thường dừng lại ngay khi qua bài test cơ bản nhưng làm hỏng ranh giới (edge cases); trong khoa học, agent chạy code không lỗi nhưng âm thầm bỏ qua bước làm sạch dữ liệu.
 
 ---
 

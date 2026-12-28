@@ -16,7 +16,7 @@ updated: '2026-12-27'
 
 ## Tổng hợp đầy đủ
 
-Các mô hình AI thay thế mô phỏng động lực học chất lưu (CFD) hiện tại thường bị lặp lại trên một hình học cố định và dễ bị bão hòa. [[Radar — AeroZoo- Bộ dữ liệu benchmark khí động học cho Mô hình nền tảng CFD|AeroZoo]] đặt ra tiêu chuẩn khắt khe cho các mô hình nền tảng khí động học: phải dự đoán chính xác trường dòng chảy trong vài giây cho một vật thể hoàn toàn mới đặt trong một không gian mới. Bộ dữ liệu này giúp đánh giá chính xác khả năng ứng dụng AI vào thiết kế xe cộ và khí tài hàng không.
+Các mô hình AI thay thế mô phỏng động lực học chất lưu (CFD) hiện tại thường bị lặp lại trên một hình học cố định và dễ bị bão hòa. [[Radar — AeroZoo- Bộ dữ liệu benchmark khí động học cho Mô hình nền tảng CFD|AeroZoo]] đặt ra tiêu chuẩn khắt khe cho các [[Radar — Chuỗi thời gian và luồng dữ liệu — mô hình nền, drift, autoscaling|mô hình nền]] tảng khí động học: phải dự đoán chính xác trường dòng chảy trong vài giây cho một vật thể hoàn toàn mới đặt trong một không gian mới. Bộ dữ liệu này giúp đánh giá chính xác khả năng ứng dụng AI vào thiết kế xe cộ và khí tài hàng không.
 
 ---
 

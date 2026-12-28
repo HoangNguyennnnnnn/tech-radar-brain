@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-21
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-28'
 status: draft
 source_count: 9
 ---
@@ -24,3 +28,6 @@ Lĩnh vực robot chứng kiến sự bùng nổ của các giải pháp chuyên
 - [[2026-12-16_radar_ORTHOBASE_Learning_Base-Pose_S|ORTHOBASE: Learning Base-Pose Sequences for Multi-Object Mobile Manipulation from Top-Down Orthographic Scene Projections]] · [link](https://arxiv.org/abs/2612.20144) · 📅 Tue, 15 Dec 2026 00:00:00 -0500
 - [[2026-12-21_radar_Show_HN_Tiny_Camera_with_Lidar|Show HN: Tiny Camera with Lidar and SLAM for drones and robots]] · [link](https://mightycamera.com/pro) · 📅 Thu, 17 Dec 2026 17:41:40 +0000
 - [[2026-12-16_radar_Tactile_sensors_on_Fin-Ray_fin|Tactile sensors on Fin-Ray fingers for high-speed, high-accuracy robotic assembly]] · [link](https://arxiv.org/abs/2612.19742) · 📅 Tue, 15 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Công nghệ Robot và Điều khiển tự hành]]

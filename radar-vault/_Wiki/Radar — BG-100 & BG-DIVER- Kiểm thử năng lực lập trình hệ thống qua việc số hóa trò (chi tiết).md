@@ -16,7 +16,7 @@ updated: 2026-12-27
 
 ## Tổng hợp đầy đủ
 
-Các benchmark lập trình hiện tại chủ yếu tập trung vào các đoạn mã ngắn hoặc sửa lỗi repository nhỏ, chưa đo lường được khả năng xây dựng toàn bộ một hệ thống phần mềm phức tạp duy trì trạng thái dài hạn. [[Radar — BG-100 & BG-DIVER- Kiểm thử năng lực lập trình hệ thống qua việc số hóa trò|BG-100]] cùng công cụ BG-DIVER giải quyết bài toán này bằng cách bắt [[AI Agent]] phải lập trình chính xác toàn bộ logic tương tác luật chơi phức tạp của các board game, mở ra chuẩn kiểm thử mới cho các AI Software Engineer.
+Các benchmark lập trình hiện tại chủ yếu tập trung vào các đoạn mã ngắn hoặc sửa lỗi repository nhỏ, chưa đo lường được khả năng xây dựng toàn bộ một hệ thống phần mềm phức tạp duy trì trạng thái dài hạn. [[Radar — BG-100 & BG-DIVER- Kiểm thử năng lực lập trình hệ thống qua việc số hóa trò|BG-100]] cùng công cụ [[Radar — BG-100 & BG-DIVER- Kiểm thử năng lực lập trình hệ thống qua việc số hóa trò|BG-DIVER]] giải quyết bài toán này bằng cách bắt [[AI Agent]] phải lập trình chính xác toàn bộ logic tương tác luật chơi phức tạp của các board game, mở ra chuẩn kiểm thử mới cho các AI Software Engineer.
 
 ---
 

@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-09-06'
+updated: '2026-12-28'
 ---
 
 # AI và Tự động hóa Kỹ thuật Phần mềm — Chi tiết
@@ -28,4 +28,5 @@ updated: '2026-09-06'
 - [[2026-09-04_radar_datawhalechinahello-agents|datawhalechina/hello-agents]] · [link](https://github.com/datawhalechina/hello-agents)
 
 ## Liên quan
+- [[Radar — AI trong Kỹ thuật phần mềm và Tự động hóa]]
 - [[Radar — AI và Tự động hóa Lập trình]]

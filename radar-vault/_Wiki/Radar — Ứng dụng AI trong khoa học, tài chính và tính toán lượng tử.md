@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["RetroGraft", "ReWARD", "QRNG vs PRNG", "Proof-carrying testing", "ATSG"]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- RetroGraft
+- ReWARD
+- QRNG vs PRNG
+- Proof-carrying testing
+- ATSG
+updated: '2026-12-28'
 status: draft
 source_count: 5
 ---
@@ -29,3 +38,6 @@ source_count: 5
 - [[2026-12-15_radar_Quantum_vs_Pseudo-Random_Numbe|Quantum vs. Pseudo-Random Number Generation in Randomized Machine Learning Algorithms: A Controlled Empirical Study]] · [link](https://arxiv.org/abs/2612.17564) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 - [[2026-12-15_radar_Proof-carrying_hypothesis_test|Proof-carrying hypothesis testing: certified statistical inference by AI]] · [link](https://arxiv.org/abs/2612.17446) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 - [[2026-12-15_radar_LLMs_as_Automated_Trading_Stra|LLMs as Automated Trading Strategy Generators]] · [link](https://arxiv.org/abs/2612.17405) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Ứng dụng AI trong Khoa học và Dữ liệu]]

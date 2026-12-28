@@ -16,7 +16,7 @@ updated: 2026-12-27
 
 ## Tổng hợp đầy đủ
 
-[[Radar — Colab CLI- Công cụ dòng lệnh điều khiển Google Colab cho Agent|Colab CLI]] mang trải nghiệm đám mây Colab về terminal cá nhân và biến nó thành hạ tầng tính toán hoàn hảo cho các agent AI. Các agent lập trình giờ đây có thể tự động gọi Colab CLI để thuê các GPU đắt tiền (như H100 hay A100), chạy các tác vụ huấn luyện nặng rồi tự động dọn dẹp môi trường để tối ưu chi phí mà không cần con người thao tác trên trình duyệt.
+[[Radar — Colab CLI- Công cụ dòng lệnh điều khiển Google Colab cho Agent|Colab CLI]] mang trải nghiệm đám mây Colab về terminal cá nhân và biến nó thành hạ tầng tính toán hoàn hảo cho các agent AI. Các agent lập trình giờ đây có thể tự động gọi [[Radar — Colab CLI- Công cụ dòng lệnh điều khiển Google Colab cho Agent|Colab CLI]] để thuê các GPU đắt tiền (như H100 hay A100), chạy các tác vụ huấn luyện nặng rồi tự động dọn dẹp môi trường để tối ưu chi phí mà không cần con người thao tác trên trình duyệt.
 
 ---
 

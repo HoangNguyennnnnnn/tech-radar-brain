@@ -32,7 +32,7 @@ updated: 2026-09-19
 - Google ra mắt loạt mô hình Gemini mới (3.6 Flash, 3.5 Flash-Lite, 3.5 Flash Cyber) tối ưu cho [[AI Agent]], nhưng chưa có bản Pro.
 - poolside ra mắt Laguna S 2.1 (118B [[Radar — Nghiên cứu & Huấn luyện mô hình nền tảng (Foundation Models)|MoE]]) tối ưu cho tác vụ lập trình dài hạn.
 - Moonshot AI (Trung Quốc) ra mắt mô hình mã nguồn mở [[Radar — Công nghệ Giọng nói, Hình ảnh và Video AI|Kimi K3]] đạt hiệu suất tiệm cận các mô hình thương mại hàng đầu của Mỹ.
-- GPT-5.6 Sol của OpenAI giải quyết bài toán tối ưu hóa lồi (convex [[Radar — Thử thách FrontierOR- Agent AI tự thiết kế thuật toán tối ưu hóa vận hành|optimization]]) tồn tại suốt 30 năm chỉ bằng một prompt.
+- [[Radar — Kiểm toán độc lập cơ chế truy vấn web trên API của các LLM lớn|GPT-5.6]] Sol của OpenAI giải quyết bài toán tối ưu hóa lồi (convex [[Radar — Thử thách FrontierOR- Agent AI tự thiết kế thuật toán tối ưu hóa vận hành|optimization]]) tồn tại suốt 30 năm chỉ bằng một prompt.
 - [[Radar — Tiến bộ Kỹ thuật, Tối ưu hóa và Mã nguồn mở trong AI|Claude Fable 5]] thể hiện sức mạnh vượt trội trên bài toán tối ưu hóa NP-hard (KIRO) so với [[Radar — Kiểm toán độc lập cơ chế truy vấn web trên API của các LLM lớn|GPT-5.6]] Sol.
 - Sự trỗi dậy của AI [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]] khiến phố Wall lo ngại, kéo chỉ số Nasdaq giảm 1% và gây bán tháo cổ phiếu chip như [[NVIDIA]].
 - Chủ tịch [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]] Tập Cận Bình kêu gọi xây dựng hệ thống ứng phó khẩn cấp và giám sát công nghệ để đảm bảo AI luôn nằm trong tầm kiểm soát của con người.

@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["Jailbreak", "Embodied Agents", "Safety", "CoEnv", "SafeEnvBench"]
-updated: 2026-12-22
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+aliases:
+- Jailbreak
+- Embodied Agents
+- Safety
+- CoEnv
+- SafeEnvBench
+updated: '2026-12-28'
 status: draft
 source_count: 2
 ---
@@ -29,3 +38,6 @@ source_count: 2
 ## Nguồn (2)
 - [[2026-12-22_radar_Hidden_in_Plain_Pieces_Jailbre|Hidden in Plain Pieces: Jailbreaking LVLM-based Embodied Agents via Compositional Environment Injection]] · [link](https://arxiv.org/abs/2612.29963) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
 - [[2026-12-22_radar_Failure_Has_a_Footprint_Rethin|Failure Has a Footprint: Rethinking Sidewalk Robot Failure in Public Space]] · [link](https://arxiv.org/abs/2612.29962) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — An toàn và Đạo đức trong AI-Robot]]

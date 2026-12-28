@@ -16,7 +16,7 @@ updated: 2026-12-27
 
 ## Tổng hợp đầy đủ
 
-Báo cáo kiến trúc từ MarkTechPost phác thảo sự dịch chuyển sâu sắc của ngành AI trong năm 2026: [[AI Agent]] trở thành lực lượng lao động lập trình chính, các mô hình mở chiếm lĩnh về lưu lượng xử lý nhờ chi phí rẻ, trong khi hạ tầng kiểm soát ([[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]]) trở thành yếu tố quyết định hiệu năng của AI agent thay vì chỉ phụ thuộc vào kích thước mô hình.
+Báo cáo kiến trúc từ MarkTechPost phác thảo sự dịch chuyển sâu sắc của ngành AI trong năm 2026: [[AI Agent]] trở thành lực lượng lao động lập trình chính, các [[Radar — Tranh luận kiểm soát AI — mô hình mở, minh bạch của lab, quyền của con người|mô hình mở]] chiếm lĩnh về lưu lượng xử lý nhờ chi phí rẻ, trong khi hạ tầng kiểm soát ([[Radar — Agent tự cải thiện — tiến hoá harness và thiết kế agent tự động|harness]]) trở thành yếu tố quyết định hiệu năng của [[AI Agent]] thay vì chỉ phụ thuộc vào kích thước mô hình.
 
 ---
 

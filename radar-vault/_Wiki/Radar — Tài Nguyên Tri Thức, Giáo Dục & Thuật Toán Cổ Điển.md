@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/nghiên-cứu
-- radar-summary
 aliases:
 - Ziwei Doushu
 - Marble Skill Taxonomy
 - LLM Course
 - Maxime Labonne
-updated: '2026-10-28'
-status: draft
 source_count: 3
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+type: note
+updated: '2026-10-28'
 ---
 
 # Tài Nguyên Tri Thức, Giáo Dục & Thuật Toán Cổ Điển

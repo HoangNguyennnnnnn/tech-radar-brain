@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-30
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.43564
+published: "Tue, 29 Dec 2026 00:00:00 -0500"
+---
+
+# FastLoop: Accelerating Inference of Looped Language Models
+
+> Nguồn: https://arxiv.org/abs/2612.43564 · 📅 Tue, 29 Dec 2026 00:00:00 -0500
+
+arXiv:2612.43564v1 Announce Type: new 
+Abstract: Looped language models reuse a block of layers several times per token, which lets a small model match the accuracy of larger ones with a smaller GPU memory footprint. Standard inference, however, runs a token's loops one after another, keeps a separate key-value cache for every loop and processes the prompt at full depth. We present FastLoop, a training-free inference library for looped models, with a CUDA engine and ports to llama.cpp and MLX. FastLoop runs the loops of consecutive tokens in parallel, keeps per-loop caches only for recent tokens and prefills the prompt with a single loop. The parallel decoder is exact: in exact arithmetic, it provably emits the same tokens as sequential decoding, for greedy decoding and top-p sampling alike. The two cache shortcuts are approximations, so we evaluate them on downstream tasks. On Dory1.0-4B, FastLoop decodes more than twice as fast as four-loop decoding at close to one-loop memory, with no significant accuracy loss on reasoning, instruction-following, long-context and agentic benchmarks. With FastLoop, Dory needs about as much memory as Qwen3.5-4B and matches Qwen3.5-9B on AIME 2025 and SWE-bench Verified. The parallel decoder also speeds up Ouro and Huginn. Code: https://github.com/David-Berghaus/fastloop

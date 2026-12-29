@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2026-12-30
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.45387
+published: "2026-12-29T00:00:00.000Z"
+signal: hf 32
+---
+
+# Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation
+
+> Nguồn: https://arxiv.org/abs/2612.45387 · 📅 2026-12-29T00:00:00.000Z
+
+👍 32 (Hugging Face Daily Papers) · code: https://github.com/y-y-sheng/Look-Ahead-Together-Act-Locally — Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, Act Locally. Our method separates coordination from control through a shared predictive Brain and individual Action Experts. Given all robots' observations and a language instruction, the Brain learns a shared prediction of the collaborative future through alignment with future multi-view 3D features, and derives corresponding guidance for each Action Expert. The frozen Brain then guides independently adapted single-robot policies, enabling coordinated action while preserving their modularity. Experiments on RoboFactory and bimanual tasks in RoboTwin 2.0 demonstrate 86.8% and 73.5% average success rates, respectively, consistently outperforming decentralized and centralized baselines while preserving a modular interface that enables individual experts to be replaced without retraining the Brain or other controllers.

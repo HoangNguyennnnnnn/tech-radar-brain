@@ -1,0 +1,71 @@
+---
+type: rss-capture
+created: 2026-12-30
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://github.com/Duskriver/dsh-opencode-go
+---
+
+# Duskriver/dsh-opencode-go
+
+> Nguồn: https://github.com/Duskriver/dsh-opencode-go
+
+opencode-go订阅用户最佳DSH插件 
+
+dsh-opencode-go 
+English | 简体中文 
+Installation · Features · What’s improved 
+Use OpenCode Go models in DeepSeek Harness (DSH) . Check your quota and switch accounts while chatting, or review usage and spending by model. 
+Installation 
+You'll need DSH 0.3.x (starting with 0.3.0-rc.1) or DSH 0.4.x (starting with 0.4.0-alpha.1), and an OpenCode Go API key . 
+Download dsh-opencode-go-0.7.15.tgz . Leave it compressed. 
+In DSH Desktop, DSH Web or DS Bot, open Plugins → Add plugin and enter the full local path to the package. Select Install → Enable now , then fully restart the app or dsh web . 
+Go to Settings → OpenCode Go → General , select Add account , and enter an account name and your API key. 
+In a conversation, select a model under DSH OpenCode Go . The quota indicator should appear beside the composer. 
+Upgrading? Remove the old version from the plugin list before installing the new package. Your saved accounts and settings carry over. Existing profiles with accounts keep smart routing. Uncheck any accounts you want to exclude. 
+Watch the installation walkthrough 
+Install on mobile with DSH Go Open Plugins → Add plugin → Local path , select the downloaded package, install and enable it, then restart the engine when prompted. Tap the quota bar above the composer to manage accounts and models. 
+The native panels require a recent DSH Go app and a local engine. For SSH or relay hosts, use the web interface. The native mobile panel shows your API key as you type, so enter it in private. 
+Install from the command line for Web or Headless For DSH installed via npm, use Node.js 24.22.3 or later in the 24.x series, or 26.13.1 or later. DSH Desktop includes its own runtime. 
+From the download directory, run the command for your profile. 
+dsh plugin --profile web add ./dsh-opencode-go-0.7.15.tgz
+dsh plugin --profile headless add ./dsh-opencode-go-0.7.15.tgz For Headless, follow the account and default model example . If your old profile only sets apiKeyEnv , add an accounts entry as shown. 
+Control whether new models are enabled automatically Settings → OpenCode Go → Models → Automatically enable new models is on by default. Turn it off to review future additions before enabling them. Before each change, the plugin refreshes the catalog and preserves the settings of all models currently listed, including those hidden by a search or filter. If the refresh fails, the switch stays in its previous position. 
+Suppose model B appears while automatic enablement is off. If B is still listed when you turn it back on, B stays disabled. If B has been removed by then, it counts as a new model when it returns. Any manual choice you made for B still applies. 
+The plugin records existing model IDs separately. Only manual choices go into modelVisibility . If the provider later deprecates a model, it disappears from the picker unless you explicitly enabled it. 
+Show only selected models in a new deployment 
+For a new profile, turn off automatic enablement in cordis.patch.yml and list the models to show. Replace the example ID with the model IDs you want to enable. 
+- id: opencode-go
+config:
+autoEnableNewModels: false
+knownModelIds: []
+modelVisibility:
+deepseek-v4.1-flash: true An empty knownModelIds list keeps no models enabled by default. To preserve an existing selection, turn off the switch in the UI instead. These settings control the conversation picker only. They do not block direct requests by model ID. 
+Features 
+Model context and default reasoning effort 
+In Settings → OpenCode Go → Models , select a model to configure per-model preferences: 
+Default reasoning effort ( Overview tab) sets a persistent default level for models that support reasoning effort, exposed natively through DSH's model metadata ( defaultEffort ). Leave it on Provider default to follow upstream behavior; you can still override effort per conversation in chat. 
+Effective context ( Custom budget tab) tightens the working context window reported to DSH for its local context meter and auto-compaction baseline in K units (accepts shorthand like 200 , 200K , 0.5M , or quick presets) without capping the upstream model's real capacity. Leave it empty to use the catalog value. Auto-compaction trigger ratios and headroom remain managed by DSH's own compaction settings rather than edited cross-plugin. This release does not include max-output overrides or per-model proxy routing, and the DSH Go native panel does not yet expose these inputs. 
+The model list's Filter & sort menu lets Customized (custom effective context or default reasoning effort) stack with New (7d) and Deprecated , and with All / On / Off and search. Counts update with the current search and other active conditions. 
+When the Models page opens, the detail pane starts on Overview , showing capabilities (including default reasoning effort), pricing, and a summary of the current budget. Switch to Custom budget to edit the effective context window. Model preferences live in the Preferences popover in the header, and unsaved budget drafts survive tab switches. 
+Enable Sidebar entry in Settings → OpenCode Go → Appearance → Sidebar to open the console from the sidebar. 
+
+Check your quota . Click the indicator beside the composer to see usage and reset times for your 5-hour, weekly and monthly limits. 
+Manage up to 20 accounts in Settings → OpenCode Go → General → Account management . Both modes remember their selections. Changing modes leaves requests already sent running. Single account is the default when adding your first account. All chats and subagents use only the selected account. Switching in the composer affects all chats. After removing the selected account, choose another to resume. 
+Smart routing distributes new chats and agents across checked accounts. Existing chats keep their account when possible. Paid models prefer accounts with plan allowance left. The plugin can try another account on rate limits, exhausted quota or key failures when safe to retry. Switching in the composer affects only that chat. 
+After reaching the plan limit , both modes still send requests to the gateway. With Use balance enabled in Console and enough credit, paid requests draw from your balance. Otherwise, the gateway may decline them. Free models remain available. 
+
+Track usage and spending . The inline bar below the composer aggregates task-wide Go usage across the main session, subagents, Agent Teams, and context compaction, showing peak-multiplier surcharges, coverage gaps, and in-popover branch drill-down. In Usage , compare official requests, tokens, cache hit rate and spending for today or the last 7, 30 or 90 days without switching your chat’s account. 
+Choose models and default reasoning effort . Compare prices, context windows and output limits. Hide models you rarely use, set a persistent per-model default reasoning effort in model details (handled natively by DSH), and adjust effort in chat whenever needed. 
+Customize the display . The interface follows your DSH theme. Choose from five composer quota styles. In Appearance → Customize , drag sidebar modules to reorder them, switch between three quota layouts, or keep just the quota bars. You can also float the card and move it around the window. 
+What's improved 
+Chats with more images . Large images resize automatically. When a conversation has too many images, the plugin prioritizes recent ones and keeps your original attachments and chat history intact. Resend an older image if the model needs to see it again. 
+Less uploading in long chats . Supported models can continue with just the new content. If a connection drops and the plugin can't tell whether the last request ran, it stops automatic retries to reduce the risk of duplicate charges. 
+Clearer system instructions . Headings and instructions added during a conversation now keep their paragraph breaks. 
+Building from source 
+For development, use the Node.js version in .nvmrc and run npm ci in the repository root. It installs the versions recorded in package-lock.json and compiles the plugin automatically. Run npm run check:dist to verify the build. 
+Further reading 
+Context budget and replay usage : how max_tokens is estimated and clamped from replayed usage, the post-pruning 400001 failure analysis, and long-session troubleshooting ( 简体中文 ). 
+Model budgets and per-model proxy: requirements and design assessment (简体中文) : background, full design options, risks and open questions for issues #195 and #194. 
+Releases · Report an issue · MIT license

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Conversational Memory
 - Reranker
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: 2026-12-22
+updated: '2026-12-29'
 ---
 
 # Hạn chế của mô hình Reranker trong giải quyết xung đột bộ nhớ hội thoại
@@ -40,3 +40,6 @@ updated: 2026-12-22
 
 ## Nguồn (1)
 - [[2026-12-22_radar_When_Does_Reranking_Resolve_Co|When Does Reranking Resolve Conflicts in Conversational Memory?]] · [link](https://arxiv.org/abs/2612.30091) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Ảnh hưởng của thay đổi ngữ cảnh huấn luyện đến khả năng ghi nhớ sự kiện cá nhân]]

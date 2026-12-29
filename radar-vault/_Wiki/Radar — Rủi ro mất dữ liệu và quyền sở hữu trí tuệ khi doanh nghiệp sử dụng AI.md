@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Rủi ro mất dữ liệu
 source_count: 4
@@ -8,8 +9,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-07-19'
+updated: '2026-12-29'
 ---
 
 # Rủi ro mất dữ liệu và quyền sở hữu trí tuệ khi doanh nghiệp sử dụng AI
@@ -34,6 +34,7 @@ updated: '2026-07-19'
 - [[2026-07-13_radar_AI_needs_a_home_not_a_hotel|AI needs a home, not a hotel]] · [link](https://www.theregister.com/ai-and-ml/2026/07/13/ai-needs-a-home-not-a-hotel/5270167) · 📅 Mon, 13 Jul 2026 10:00:00 +0200
 
 ## Liên quan
+- [[Radar — Quan điểm của Satya Nadella về ảnh hưởng thực tế và rủi ro an ninh từ AI Agent]]
 - [[Radar — Tài chính, Đầu tư và Tác động Xã hội của AI]]
 - [[Radar — Xu hướng Tối ưu hóa & Thu nhỏ Mô hình AI]]
 - [[Radar — Ứng dụng AI trong Doanh nghiệp và Đời sống (chi tiết)]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - lỗ hổng
 - kernel Linux
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-18'
+updated: '2026-12-29'
 ---
 
 # Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point
@@ -57,6 +57,7 @@ updated: '2026-12-18'
 - [[2026-11-23_radar_GLiNet_Security_Notice_2026-11|GL.iNet Security Notice 2026-11-20]] · [link](https://www.gl-inet.com/en-us/blogs/blog/glinet-security-notice-2026-11-20) · 📅 Sun, 22 Nov 2026 23:06:37 +0000
 
 ## Liên quan
+- [[Radar — Sự cố Bảo mật và Khai thác Lỗ hổng Hạ tầng]]
 - [[Radar — Lỗ hổng thực thi lệnh từ xa nghiêm trọng CVE-2026-128988 trong PHP]]
 - [[Radar — Sự cố rò rỉ dữ liệu sao lưu tại Redis]]
 - [[Radar — Sự cố Bảo mật và Lỗ hổng Phần mềm Nghiêm trọng]]

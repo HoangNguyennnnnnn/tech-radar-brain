@@ -57,34 +57,34 @@ Like Loading...
 
 Recent Comments 
 
-| | Anonymous on Frankenstein; or, What Not To… |
+| | khaledalek on 275A, Notes 4: The central lim… |
 |---|---|
-| | Tewfik Sari on 254A, Supplemental: Weak solut… |
-| | Eduard on AI and the Infinite Beach of… |
-| | C. Gallardo A. on Frankenstein; or, What Not To… |
-| | xXNikito22Xx on Starting a new journal |
-| | Máté Wierdl on Frankenstein; or, What Not To… |
-| | Anonymous on AI and the Infinite Beach of… |
+| | Childhood’s End, par… on A Severe Misalignment of AI in… |
+| | Hsun on AI and the Infinite Beach of… |
+| | Stephen Loftus-Merce… on A motivated explanation of the… |
+| | Stephen Loftus-Merce… on A motivated explanation of the… |
+| | Stephen Loftus-Merce… on A motivated explanation of the… |
+| | DV38 on My CSS |
+| | twinheterodox on Frankenstein; or, What Not To… |
 | | Anonymous on Frankenstein; or, What Not To… |
-| | Anonymous on AI and the Infinite Beach of… |
-| | Anonymous on AI and the Infinite Beach of… |
-| | uiwork on AI and the Infinite Beach of… |
-| | The Monster on Frankenstein; or, What Not To… |
-| | Anonymous on Starting a new journal |
-| | Anonymous on A motivated explanation of the… |
-| | Bob on Starting a new journal | 
+| | ikozyrev on A motivated explanation of the… |
+| | Anonymous on Frankenstein; or, What Not To… |
+| | Anonymous on More posts, repositories,… |
+| | Anonymous on Frankenstein; or, What Not To… |
+| | Tewfik Sari on 254A, Supplemental: Weak solut… |
+| | Eduard on AI and the Infinite Beach of… | 
 
 Top Posts 
-AI and the Infinite Beach of Mathematics 
-Frankenstein; or, What Not To Do When Creating New Gods 
-A Severe Misalignment of AI in Mathematics 
 A motivated explanation of the negative solution to the invariant subspace problem 
+Frankenstein; or, What Not To Do When Creating New Gods 
+AI and the Infinite Beach of Mathematics 
+A Severe Misalignment of AI in Mathematics 
+SAIR's Open Math Model initiative 
 Petition to support maths, statistics, and computing at USQ 
-Books 
+Career advice 
 What mathematicians should know about the Lean Theorem Prover: questions of reliability and AI 
 It ought to be common knowledge that Donald Trump is not fit for the presidency of the United States of America 
-G.R.H. Polymath 
-Career advice 
+Mathematics has changed. Let's act like it 
 
 Archives 
 December 2026 (10) 

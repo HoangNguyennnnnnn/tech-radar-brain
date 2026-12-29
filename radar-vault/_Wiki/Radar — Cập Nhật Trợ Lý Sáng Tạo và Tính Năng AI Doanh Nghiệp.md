@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Canva Cora
 - Nano Banana 3
 - Google DeepMind
 - Google Sheets Canvas
 - Thiết kế AI
-updated: '2026-12-09'
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-12-09'
 ---
 
 # Cập Nhật Trợ Lý Sáng Tạo và Tính Năng AI Doanh Nghiệp
@@ -26,7 +26,7 @@ source_count: 4
 - Mô hình mới của Cora giúp Canva cắt giảm tới 90% chi phí vận hành các công cụ AI so với phương pháp cũ.
 - Google DeepMind giới thiệu mô hình hình ảnh Nano Banana 3 cho phép tách lớp, cô lập vật thể và chỉnh sửa chi tiết mà không ảnh hưởng toàn cảnh.
 - Nano Banana 3 hỗ trợ tạo ảnh độ phân giải gốc 1K/2K, nâng cấp lên 8K, tích hợp qua API với giá 0,034 USD/ảnh.
-- Google mở rộng tính năng Sheets Canvas (biến dữ liệu bảng tính thành ứng dụng nhỏ tương tác) sang 28 ngôn ngữ mới.
+- Google mở rộng tính năng Sheets [[Radar — Tính năng lập kế hoạch cá nhân trên Google Search và AI Mode|Canvas]] (biến dữ liệu bảng tính thành ứng dụng nhỏ tương tác) sang 28 ngôn ngữ mới.
 
 ## Chi tiết
 

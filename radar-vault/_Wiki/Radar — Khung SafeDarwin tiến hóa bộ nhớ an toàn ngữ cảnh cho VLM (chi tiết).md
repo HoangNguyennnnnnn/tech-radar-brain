@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-22
+updated: '2026-12-29'
 ---
 
 # Khung SafeDarwin tiến hóa bộ nhớ an toàn ngữ cảnh cho VLM — Chi tiết
@@ -22,3 +22,6 @@ Khi trang bị bộ nhớ tự suy ngẫm để AI tránh các câu hỏi độc
 
 ## Nguồn (1)
 - [[2026-12-22_radar_SafeDarwin_Anchored_Evolution_|SafeDarwin: Anchored Evolution of Context-Conditioned Safety Memory for Vision-Language Models]] · [link](https://arxiv.org/abs/2612.29966) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Khung giải mã DARL cho nhiệm vụ chuyển đổi tài liệu sang định dạng Markup]]

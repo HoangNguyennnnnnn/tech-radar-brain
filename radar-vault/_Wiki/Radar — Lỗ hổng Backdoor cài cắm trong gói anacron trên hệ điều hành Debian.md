@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Debian
 - Anacron
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: 2026-12-25
+updated: '2026-12-29'
 ---
 
 # Lỗ hổng Backdoor cài cắm trong gói anacron trên hệ điều hành Debian
@@ -37,3 +37,6 @@ updated: 2026-12-25
 
 ## Nguồn (1)
 - [[2026-12-25_radar_Backdoor_in_upstream_anacron_s|Backdoor in upstream anacron since Dec 2025]] · [link](https://www.openwall.com/lists/oss-security/2026/12/24/12) · 📅 Thu, 24 Dec 2026 19:48:05 +0000
+
+## Liên quan
+- [[Radar — Sự cố Bảo mật và Khai thác Lỗ hổng Hạ tầng]]

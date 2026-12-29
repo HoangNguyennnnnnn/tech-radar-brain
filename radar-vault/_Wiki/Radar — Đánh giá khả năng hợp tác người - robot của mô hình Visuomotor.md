@@ -11,7 +11,7 @@ aliases:
 - Diffusion Policy
 - Collaboration Failures
 - Failure Taxonomy
-updated: '2026-12-21'
+updated: '2026-12-29'
 status: draft
 source_count: 1
 ---
@@ -35,4 +35,5 @@ source_count: 1
 - [[2026-12-16_radar_Human-Robot_Collaboration_Perf|Human-Robot Collaboration Performance and Failure Taxonomy in Generative Visuomotor Models]] · [link](https://arxiv.org/abs/2612.19197) · 📅 Tue, 15 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tương tác Phối hợp Người và Robot]]
 - [[Radar — Rô-bốt xã hội và tương tác vật lý]]

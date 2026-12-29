@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Phone Harness
 - Agent Desktop
@@ -18,6 +17,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-12-27'
 ---
 
@@ -37,7 +37,7 @@ updated: '2026-12-27'
 - Skill Recorder của Microsoft ghi lại thao tác màn hình của người dùng và chuyển đổi thành quy trình Skill/Automation tái sử dụng cho các Copilot Autopilot.
 - Phát triển các công cụ cho phép [[AI Agent]] tương tác trực tiếp với giao diện máy tính và điện thoại thông minh.
 - Phone Harness hỗ trợ [[AI Agent]] điều khiển điện thoại thật (iOS/Android) qua thao tác cuộn, chạm, gõ phím mà không cần bẻ khóa hay cài phần mềm trên điện thoại.
-- agent-desktop cung cấp giao diện CLI/C trên macOS, Windows và Linux giúp agent đọc cấu trúc cây hỗ trợ truy cập (accessibility tree) của OS để thao tác ứng dụng.
+- agent-desktop cung cấp giao diện CLI/C trên macOS, Windows và Linux giúp agent đọc cấu trúc cây hỗ trợ truy cập ([[Radar — Agent AI và Tự động hoá Quy trình Công việc|accessibility tree]]) của OS để thao tác ứng dụng.
 - Skill Recorder của Microsoft ghi lại hành động của người dùng trên màn hình và tự động chuyển thành quy trình Skill/Automation tái sử dụng cho agent.
 - Khung điều khiển thiết bị thực không cần bẻ khóa (jailbreak) hay cài app trên điện thoại (Phone Harness).
 - Công cụ CLI chuyển đổi giao diện hệ điều hành máy tính thành dạng Accessibility Tree định dạng [[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động|JSON]] cho agent tương tác trực tiếp (agent-desktop).

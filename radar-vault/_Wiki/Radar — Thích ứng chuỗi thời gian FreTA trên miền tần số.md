@@ -11,7 +11,7 @@ aliases:
 - Time Series Forecasting
 - Global Spectral Shaping
 - Spectral Cross-Variate Mixer
-updated: '2026-12-22'
+updated: '2026-12-29'
 status: draft
 source_count: 1
 ---
@@ -35,5 +35,6 @@ source_count: 1
 - [[2026-12-15_radar_Spectral_Test-Time_Adaptation_|Spectral Test-Time Adaptation for Multivariate Time Series Forecasting]] · [link](https://arxiv.org/abs/2612.18035) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Thuật toán Dự báo Xác suất và Phát hiện Bất thường Chuỗi Thời gian]]
 - [[Radar — Cơ chế tương tác giữa các mục tiêu trong Test-Time Training (TTT)]]
 - [[Radar — Khung R^2-Transfer dự báo chuỗi không gian - thời gian liên thành phố]]

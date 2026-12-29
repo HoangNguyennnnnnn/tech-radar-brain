@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 2
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-12-12'
+updated: '2026-12-29'
 ---
 
 # Nền tảng Amazon Bedrock Claude Managed Agents — Chi tiết
@@ -27,4 +27,5 @@ Thực tế triển khai được chứng minh qua Jamf – công ty quản lý 
 - [[2026-12-12_radar_Jamf_builds_AI_assistant_on_Am|Jamf builds AI assistant on Amazon Bedrock AgentCore]] · [link](https://digestai.news/story/jamf-builds-ai-assistant-on-amazon-bedrock-agentcore?utm_source=rss) · 📅 Thu, 10 Dec 2026 22:29:27 GMT
 
 ## Liên quan
+- [[Radar — Dịch vụ Bedrock Managed Agents cho OpenAI trên AWS]]
 - [[Radar — Phát triển và Quản trị AI Agent]]

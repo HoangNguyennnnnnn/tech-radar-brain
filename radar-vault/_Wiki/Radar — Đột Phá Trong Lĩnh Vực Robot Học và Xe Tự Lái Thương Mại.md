@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - AMD Robotec.ai
 - Burro Grande
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-12-09'
+updated: '2026-12-29'
 ---
 
 # Đột Phá Trong Lĩnh Vực Robot Học và Xe Tự Lái Thương Mại
@@ -40,6 +40,7 @@ updated: '2026-12-09'
 - [[2026-12-09_radar_Kawasaki_Is_Testing_a_Robot_Do|Kawasaki Is Testing a Robot Dog That Can Chat With Care Home Residents]] · [link](https://www.theneuron.ai/robotics-insider/kawasaki-home-leo-ai-robot-dog-eldercare/) · 📅 2026-12-07T17:30:00.000Z
 
 ## Liên quan
+- [[Radar — Thương mại hóa và đầu tư robot trong kho vận logistics]]
 - [[Radar — Xe tự hành và Mô phỏng Giao thông thông minh (chi tiết)]]
 - [[Radar — Xe tự hành & Robot học (Autonomous Vehicles & Robotics)]]
 - [[Radar — Robot thông minh và Công nghệ xe tự hành]]

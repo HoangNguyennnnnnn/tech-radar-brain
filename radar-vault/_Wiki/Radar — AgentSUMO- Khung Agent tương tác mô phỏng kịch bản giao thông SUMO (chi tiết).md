@@ -16,7 +16,7 @@ updated: 2026-12-27
 
 ## Tổng hợp đầy đủ
 
-[[Radar — AgentSUMO- Khung Agent tương tác mô phỏng kịch bản giao thông SUMO|AgentSUMO]] giúp xóa bỏ rào cản kỹ thuật của phần mềm mô phỏng giao thông phức tạp SUMO. Thay vì bắt người dùng phải cấu hình thủ công hoặc để AI tự đoán thông số, [[Radar — AgentSUMO- Khung Agent tương tác mô phỏng kịch bản giao thông SUMO|AgentSUMO]] đóng vai trò một chuyên gia tư vấn giao thông: chủ động hội thoại làm rõ mục tiêu chính sách, thực thi mô phỏng, và trực quan hóa kết quả so sánh trên bản đồ không gian cho các nhà quản lý đô thị.
+[[Radar — AgentSUMO- Khung Agent tương tác mô phỏng kịch bản giao thông SUMO|AgentSUMO]] giúp xóa bỏ rào cản kỹ thuật của phần mềm mô phỏng [[Radar — Nghiên cứu AI- Ứng dụng Khoa học, Năng lượng & Giao thông|giao thông]] phức tạp SUMO. Thay vì bắt người dùng phải cấu hình thủ công hoặc để AI tự đoán thông số, [[Radar — AgentSUMO- Khung Agent tương tác mô phỏng kịch bản giao thông SUMO|AgentSUMO]] đóng vai trò một chuyên gia tư vấn giao thông: chủ động hội thoại làm rõ mục tiêu chính sách, thực thi mô phỏng, và trực quan hóa kết quả so sánh trên bản đồ không gian cho các nhà quản lý đô thị.
 
 ---
 

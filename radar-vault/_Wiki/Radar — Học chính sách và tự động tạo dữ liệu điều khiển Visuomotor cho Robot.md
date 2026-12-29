@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - CodeMotion
 - Ego-LAM
@@ -12,9 +6,15 @@ aliases:
 - Canonical Pretraining
 - Open-Ended Capability Expansion
 - DAPR
-updated: '2026-12-27'
-status: draft
 source_count: 6
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-12-27'
 ---
 
 # Học chính sách và tự động tạo dữ liệu điều khiển Visuomotor cho Robot
@@ -27,7 +27,7 @@ source_count: 6
 - Ego-LAM căn chỉnh hành động tiềm ẩn từ video góc nhìn người (egocentric) vào từ vựng hành động thực thi của robot, cải thiện độ tái tạo tới 27 lần.
 - MXI-RoboICL đạt điểm số 75.93 trên 34 nhiệm vụ RoboDojo one-shot nhờ kết hợp thông số hình học tư thế robot vào ngữ cảnh VLM.
 - Pretraining quan sát chuẩn hóa (Canonical Observation) đưa tính biến đổi góc nhìn camera về khung xoay SO(3) chuẩn, đạt 78% thành công trên LIBERO-Goal ở góc nhìn chưa từng thấy.
-- Khung DAPR suy luận mật độ vật thể thời gian thực từ lịch sử tương tác để điều chỉnh chính sách loco-manipulation toàn thân cho robot hình người.
+- Khung DAPR suy luận mật độ vật thể thời gian thực từ lịch sử tương tác để điều chỉnh chính sách [[Radar — Robot hình người (Humanoid) và Loco-manipulation|loco-manipulation]] toàn thân cho robot hình người.
 
 ## Chi tiết
 

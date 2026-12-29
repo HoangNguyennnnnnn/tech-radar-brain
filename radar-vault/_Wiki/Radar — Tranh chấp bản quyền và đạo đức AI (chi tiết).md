@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 5
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-type: note
-updated: 2026-12-13
+updated: '2026-12-29'
 ---
 
 # Tranh chấp bản quyền và đạo đức AI — Chi tiết
@@ -24,3 +24,6 @@ Vấn đề [[Radar — Tranh chấp bản quyền và đạo đức AI|bản qu
 - [[2026-12-13_radar_UK_court_rules_Stable_Diffusio|UK court rules Stable Diffusion weights not a copyright violation]] · [link](https://digestai.news/story/uk-court-rules-stable-diffusion-weights-not-a-copyright-violation?utm_source=rss) · 📅 Thu, 10 Dec 2026 19:01:31 GMT
 - [[2026-12-13_radar_Time_names_Anthropic_CEO_Dario|Time names Anthropic CEO Dario Amodei 2026 Person of the Year]] · [link](https://digestai.news/story/time-names-anthropic-ceo-dario-amodei-2026-person-of-the-year?utm_source=rss) · 📅 Thu, 10 Dec 2026 17:32:13 GMT
 - [[2026-12-13_radar_PostHog_says_attacker_stole_32|PostHog says attacker stole 329 AI keys and 321 customer emails]] · [link](https://digestai.news/story/posthog-says-attacker-stole-329-ai-keys-and-321-customer-emails?utm_source=rss) · 📅 Fri, 11 Dec 2026 22:46:00 GMT
+
+## Liên quan
+- [[Radar — Tranh cãi và Cáo buộc Vi phạm Bản quyền đối với Anthropic]]

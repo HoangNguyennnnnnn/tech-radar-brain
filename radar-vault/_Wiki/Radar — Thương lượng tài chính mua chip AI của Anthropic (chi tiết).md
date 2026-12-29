@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-12-17'
+updated: '2026-12-29'
 status: draft
 source_count: 1
 ---
@@ -26,4 +26,5 @@ Thương vụ diễn ra tiếp nối loạt thỏa thuận tài chính phức t�
 - [[2026-12-17_radar_Anthropic_seeks_about_17_billi|Anthropic seeks about $17 billion in loans to buy Nvidia chips]] · [link](https://www.aiaffairs.com/markets/anthropic-17-billion-nvidia-chip-financing-talks/) · 📅 Wed, 16 Dec 2026 17:30:55 +0000
 
 ## Liên quan
+- [[Radar — Anthropic định giá vượt SpaceX và hợp tác hạ tầng tính toán]]
 - [[Radar — Phân tích đầu tư dài hạn giữa Nvidia và Anthropic]]

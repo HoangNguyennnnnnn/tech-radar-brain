@@ -16,7 +16,7 @@ updated: 2026-12-28
 
 ## Tổng hợp đầy đủ
 
-Các nghiên cứu nhấn mạnh sự cần thiết của việc [[Radar — Quy định pháp lý và chính sách ứng dụng AI tại các quốc gia|quản trị AI]] dựa trên môi trường thực tế (environment-aware). Việc sử dụng các ngôn ngữ ủy quyền như Cedar giúp chuyển đổi các chính sách quản trị trừu tượng thành các ràng buộc kỹ thuật. Đồng thời, các nỗ lực như AI Harm Map cung cấp cái nhìn tổng thể về tác động xã hội của AI. Đối với các [[Radar — Tranh cãi chính sách kiểm soát mô hình AI nguồn mở tại Mỹ|mô hình nguồn mở]], các kỹ thuật phòng thủ như zero-cost weight-space perturbation được đề xuất để ngăn chặn các hành vi độc hại tiềm ẩn.
+Các nghiên cứu nhấn mạnh sự cần thiết của việc [[Radar — Quy định pháp lý và chính sách ứng dụng AI tại các quốc gia|quản trị AI]] dựa trên môi trường thực tế (environment-aware). Việc sử dụng các ngôn ngữ ủy quyền như Cedar giúp chuyển đổi các chính sách quản trị trừu tượng thành các ràng buộc kỹ thuật. Đồng thời, các nỗ lực như [[Radar — Bảo mật và Quản trị AI|AI Harm Map]] cung cấp cái nhìn tổng thể về tác động xã hội của AI. Đối với các [[Radar — Tranh cãi chính sách kiểm soát mô hình AI nguồn mở tại Mỹ|mô hình nguồn mở]], các kỹ thuật phòng thủ như zero-cost weight-space perturbation được đề xuất để ngăn chặn các hành vi độc hại tiềm ẩn.
 
 ## Nguồn (7)
 - [[2026-12-28_radar_Tester_compares_Prompt_injecti|Tester compares Prompt injection detectors on customer support emails]] · [link](https://digestai.news/story/tester-compares-prompt-injection-detectors-on-customer-support-emails?utm_source=rss) · 📅 Sun, 27 Dec 2026 12:24:00 GMT

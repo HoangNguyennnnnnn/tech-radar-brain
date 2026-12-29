@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-updated: '2026-12-23'
+updated: '2026-12-29'
 ---
 
 # Phát triển và Quản trị AI Agent
@@ -44,6 +44,7 @@ updated: '2026-12-23'
 - [[2026-12-12_radar_Amazon_IVS_enables_lowlatency_|Amazon IVS enables low‑latency WebRTC voice agents with Nova 2.5 Sonic]] · [link](https://digestai.news/story/amazon-ivs-enables-lowlatency-webrtc-voice-agents-with-nova-2-5-sonic?utm_source=rss) · 📅 Thu, 10 Dec 2026 21:29:28 GMT
 
 ## Liên quan
+- [[Radar — Dịch vụ Bedrock Managed Agents cho OpenAI trên AWS]]
 - [[Radar — Công cụ chuyển đổi bộ đánh giá sang Amazon Bedrock AgentCore]]
 - [[Radar — Nền tảng Amazon Bedrock Claude Managed Agents (chi tiết)]]
 - [[Radar — Nền tảng Amazon Bedrock Claude Managed Agents]]

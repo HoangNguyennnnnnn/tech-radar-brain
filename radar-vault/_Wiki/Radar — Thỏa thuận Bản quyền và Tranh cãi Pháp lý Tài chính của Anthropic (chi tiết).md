@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-updated: '2026-12-13'
+updated: '2026-12-29'
 status: draft
 source_count: 4
 ---
@@ -39,4 +39,5 @@ Dưới đây là bản ghi chú công nghệ đã được tích hợp đầy �
 - [[2026-12-09_radar_Five_US_officials_ask_Nasdaq_a|Five US officials ask Nasdaq and FTSE Russell to delay Anthropic’s index entry]] · [link](https://www.aiaffairs.com/government/state-officials-ask-index-providers-delay-anthropic-entry/) · 📅 Tue, 08 Dec 2026 13:20:55 +0000
 
 ## Liên quan
+- [[Radar — Tranh cãi và Cáo buộc Vi phạm Bản quyền đối với Anthropic]]
 - [[Radar — Tranh chấp bản quyền và đạo đức AI]]

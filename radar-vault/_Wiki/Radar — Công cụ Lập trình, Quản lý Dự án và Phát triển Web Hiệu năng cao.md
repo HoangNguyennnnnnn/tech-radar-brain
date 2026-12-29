@@ -30,7 +30,7 @@ updated: '2026-09-01'
 - TypePHP giới thiệu trình [[Radar — Trình biên dịch AOT và ngôn ngữ lập trình xác minh mới từ Bun và Anthropic|biên dịch AOT]] gốc cho [[Radar — Công cụ Phát triển Phần mềm, CMS và Hệ thống|PHP]], dịch mã nguồn PHP sang C++ rồi sang [[Radar — Năng lực mới của LLM — mã máy, code golf, FPGA, minh hoạ bằng code|mã máy]] trực tiếp để tối ưu hiệu năng.
 - [[Radar — Công cụ hiệu năng cao bằng ngôn ngữ Rust|Harper]] cung cấp công cụ kiểm tra ngữ pháp tiếng Anh ngoại tuyến, bảo mật và siêu nhanh viết bằng Rust với dung lượng bộ nhớ cực nhỏ.
 - Apache Iggy là nền tảng truyền phát tin nhắn (message streaming) siêu hiệu quả viết bằng Rust, tận dụng kiến trúc thread-per-core và io_uring.
-- Tailcat (từ Tailscale) cho phép thiết lập kết nối giống netcat qua mặt phẳng dữ liệu của Tailscale mà không cần tài khoản hay quyền root.
+- Tailcat (từ Tailscale) cho phép thiết lập kết nối giống netcat qua mặt phẳng dữ liệu của [[Radar — Ứng dụng quản lý và điều khiển máy tính Orbit cho iOS|Tailscale]] mà không cần tài khoản hay quyền root.
 
 ## Chi tiết
 

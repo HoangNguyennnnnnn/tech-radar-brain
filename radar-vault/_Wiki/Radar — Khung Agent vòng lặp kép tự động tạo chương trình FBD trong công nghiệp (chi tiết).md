@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-27
-status: draft
 source_count: 1
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-27
 ---
 
 # Khung Agent vòng lặp kép tự động tạo chương trình FBD trong công nghiệp — Chi tiết
@@ -12,7 +16,7 @@ source_count: 1
 
 ## Tổng hợp đầy đủ
 
-Khác với ngôn ngữ dạng văn bản Structured Text (ST), ngôn ngữ FBD dùng trong tự động hóa công nghiệp là đồ thị luồng dữ liệu (dataflow graph), chỉ cần 1 liên kết hỏng là toàn bộ sơ đồ không thể nạp vào PLC. Khung Agent vòng lặp kép giải quyết bài toán này bằng cách kết hợp kiểm tra cấu trúc đồ thị ở vòng trong và tự động chạy thử nghiệm thực tế trên phần mềm CODESYS ở vòng ngoài để sửa lỗi tự động.
+Khác với ngôn ngữ dạng văn bản Structured Text (ST), ngôn ngữ [[Radar — Khung Agent vòng lặp kép tự động tạo chương trình FBD trong công nghiệp|FBD]] dùng trong tự động hóa công nghiệp là đồ thị luồng dữ liệu (dataflow graph), chỉ cần 1 liên kết hỏng là toàn bộ sơ đồ không thể nạp vào PLC. Khung Agent vòng lặp kép giải quyết bài toán này bằng cách kết hợp kiểm tra cấu trúc đồ thị ở vòng trong và tự động chạy thử nghiệm thực tế trên phần mềm CODESYS ở vòng ngoài để sửa lỗi tự động.
 
 ---
 

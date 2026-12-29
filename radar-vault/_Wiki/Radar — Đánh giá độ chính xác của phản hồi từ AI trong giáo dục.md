@@ -10,7 +10,7 @@ aliases:
 - ICAP Framework
 - Cognitive Demand
 - PERSUADE 2.0
-updated: '2026-12-18'
+updated: '2026-12-29'
 status: draft
 source_count: 1
 ---
@@ -34,4 +34,5 @@ source_count: 1
 - [[2026-12-17_radar_Where_Coders_Disagree_Locating|Where Coders Disagree: Locating the Active--Constructive Boundary in the Requested Cognitive Demand of AI Writing Feedback]] · [link](https://arxiv.org/abs/2612.23360) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khảo sát cách sinh viên lập trình tương tác và sử dụng Generative AI]]
 - [[Radar — AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh]]

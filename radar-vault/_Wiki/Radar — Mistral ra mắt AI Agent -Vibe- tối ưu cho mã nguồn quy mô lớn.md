@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Mistral AI
 - Mistral Vibe
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: 2026-12-06
+updated: '2026-12-29'
 ---
 
 # Mistral ra mắt AI Agent "Vibe" tối ưu cho mã nguồn quy mô lớn
@@ -32,3 +32,6 @@ updated: 2026-12-06
 
 ## Nguồn (1)
 - [[2026-12-06_radar_Mistral_Vibe_The_coding_agent_|Mistral Vibe: The coding agent for chonky codebases]] · [link](https://mistral.ai/products/vibe/) · 📅 Sat, 05 Dec 2026 15:38:36 +0000
+
+## Liên quan
+- [[Radar — Sự cố bảo mật sandbox Vibe của Mistral AI]]

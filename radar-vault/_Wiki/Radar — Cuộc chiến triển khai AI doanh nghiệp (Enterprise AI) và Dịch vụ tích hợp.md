@@ -9,7 +9,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-12-23'
+updated: '2026-12-29'
 ---
 
 # Cuộc chiến triển khai AI doanh nghiệp (Enterprise AI) và Dịch vụ tích hợp
@@ -36,6 +36,7 @@ updated: '2026-12-23'
 - [[2026-07-16_radar_Anthropic_Blackstone_bet_the_n|Anthropic, Blackstone bet the next trillion-dollar AI business is implementation, not just models]] · [link](https://techcrunch.com/2026/07/15/anthropic-blackstone-bet-the-next-trillion-dollar-ai-business-is-implementation-not-models/) · 📅 Wed, 15 Jul 2026 13:10:47 +0000
 
 ## Liên quan
+- [[Radar — Chiến lược tích hợp đa mô hình trong Microsoft Copilot]]
 - [[Radar — Tự động hóa quy trình doanh nghiệp bằng AI agent]]
 - [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]
 - [[Radar — Xu hướng mã nguồn mở và tự chủ AI của doanh nghiệp]]

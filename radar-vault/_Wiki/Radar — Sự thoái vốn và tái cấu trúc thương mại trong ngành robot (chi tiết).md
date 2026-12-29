@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 3
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-12-07
+updated: '2026-12-29'
 ---
 
 # Sự thoái vốn và tái cấu trúc thương mại trong ngành robot — Chi tiết
@@ -24,3 +24,6 @@ Thị trường robot đang trải qua đợt tái cấu trúc tài chính mạn
 - [[2026-12-06_radar_Enchanted_Tools_enters_liquida|Enchanted Tools enters liquidation, seeks buyer]] · [link](https://www.therobotreport.com/enchanted-tools-enters-liquidation-seeks-buyer/) · 📅 Wed, 02 Dec 2026 17:34:07 +0000
 - [[2026-12-06_radar_RealSense_left_one_big_company|RealSense left one big company. Why is it joining another?]] · [link](https://www.therobotreport.com/realsense-left-one-big-company-why-is-it-joining-another/) · 📅 Wed, 02 Dec 2026 13:00:33 +0000
 - [[2026-12-06_radar_Top_10_robotics_stories_of_Nov|Top 10 robotics stories of November 2026]] · [link](https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/) · 📅 Tue, 01 Dec 2026 19:59:21 +0000
+
+## Liên quan
+- [[Radar — Thương mại hóa và đầu tư robot trong kho vận logistics]]

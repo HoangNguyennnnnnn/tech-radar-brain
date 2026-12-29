@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-12-18
+updated: '2026-12-29'
 ---
 
 # Suy luận đặc tả phần mềm ẩn bằng phương pháp Neuro-symbolic — Chi tiết
@@ -24,3 +24,6 @@ Hệ thống kết hợp phân tích chương trình bằng ký hiệu (symbolic
 
 ## Nguồn (1)
 - [[2026-12-18_radar_Learning_Latent_Specifications|Learning Latent Specifications from Structural Peers]] · [link](https://arxiv.org/abs/2612.25449) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Sự mới nổi của ngôn ngữ biểu tượng sơ khai từ nhận thức thông qua đối xứng nội]]

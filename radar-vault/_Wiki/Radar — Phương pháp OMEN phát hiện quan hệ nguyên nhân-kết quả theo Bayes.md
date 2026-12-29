@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["OMEN", "Causal Discovery", "Bayesian DAG", "Meta-Learning", "Exact Likelihood"]
-updated: 2026-12-27
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- OMEN
+- Causal Discovery
+- Bayesian DAG
+- Meta-Learning
+- Exact Likelihood
+updated: '2026-12-29'
 status: draft
 source_count: 1
 ---
@@ -25,3 +34,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-23_radar_OMEN_An_Order-Modular_Approach|OMEN: An Order-Modular Approach to Meta-Learned Bayesian Causal Discovery]] · [link](https://arxiv.org/abs/2612.31767) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Đặc trưng hóa trừu tượng nguyên nhân tạo dựng thông qua hợp thành can thiệp]]

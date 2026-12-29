@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - iOS
 - Camera Permission
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: 2026-12-17
+updated: '2026-12-29'
 ---
 
 # Lỗ hổng bỏ qua quyền truy cập camera trên iOS
@@ -38,3 +38,6 @@ updated: 2026-12-17
 
 ## Nguồn (1)
 - [[2026-12-17_radar_Tapping_Dont_Allow_did_not_sto|Tapping Don't Allow did not stop an app from accessing camera in iOS]] · [link](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) · 📅 Wed, 16 Dec 2026 19:19:40 +0000
+
+## Liên quan
+- [[Radar — Dự án phát triển Cyanide và Terminus cho hệ điều hành iOS]]

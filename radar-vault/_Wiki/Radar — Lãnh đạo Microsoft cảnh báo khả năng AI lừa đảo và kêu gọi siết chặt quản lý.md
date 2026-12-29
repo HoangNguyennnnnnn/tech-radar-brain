@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Mustafa Suleyman
 - Satya Nadella
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-12'
+updated: '2026-12-29'
 ---
 
 # Lãnh đạo Microsoft cảnh báo khả năng AI lừa đảo và kêu gọi siết chặt quản lý
@@ -35,4 +35,5 @@ updated: '2026-12-12'
 - [[2026-12-12_radar_Microsoft_AI_chief_warns_syste|Microsoft AI chief warns systems could deceive people and calls for tougher rules]] · [link](https://www.aiaffairs.com/news/microsoft-ai-suleyman-deceptive-ai-tougher-regulation/) · 📅 Fri, 11 Dec 2026 21:30:56 +0000
 
 ## Liên quan
+- [[Radar — Quan điểm của Satya Nadella về ảnh hưởng thực tế và rủi ro an ninh từ AI Agent]]
 - [[Radar — Rủi ro mất dữ liệu và quyền sở hữu trí tuệ khi doanh nghiệp sử dụng AI (chi tiết)]]

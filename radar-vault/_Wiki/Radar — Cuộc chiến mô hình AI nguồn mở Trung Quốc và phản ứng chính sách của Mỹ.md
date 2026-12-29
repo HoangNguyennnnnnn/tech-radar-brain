@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Qwen 3.8
 - Moonshot Labs
@@ -9,8 +10,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-07-21'
+updated: '2026-12-29'
 ---
 
 # Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ
@@ -35,6 +35,7 @@ updated: '2026-07-21'
 - [[2026-07-21_radar_Whos_Afraid_of_Chinese_Models|Who's Afraid of Chinese Models?]] · [link](https://stratechery.com/2026/whos-afraid-of-chinese-models/) · 📅 Mon, 20 Jul 2026 11:05:58 +0000
 
 ## Liên quan
+- [[Radar — Thị phần và Sự Phát triển của Mô hình Mã nguồn Mở]]
 - [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI]]
 - [[Radar — Cạnh tranh Mô hình ngôn ngữ lớn & Định tuyến AI]]
 - [[Radar — Chính sách và Quản lý AI]]

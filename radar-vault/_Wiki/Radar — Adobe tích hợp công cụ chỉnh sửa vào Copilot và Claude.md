@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Adobe", "Photoshop", "Microsoft Copilot", "Claude", "Copilot Cowork"]
-updated: 2026-12-12
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Adobe
+- Photoshop
+- Microsoft Copilot
+- Claude
+- Copilot Cowork
+updated: '2026-12-29'
 status: draft
 source_count: 1
 ---
@@ -23,3 +32,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-12_radar_Adobe_Brings_Photoshop_Tools_t|Adobe Brings Photoshop Tools to Copilot Cowork and Expands Photo Editing in Claude]] · [link](https://www.theneuron.ai/news/adobe-brings-photoshop-tools-to-copilot-cowork-and-expands-photo-editing-in-claude/) · 📅 2026-12-10T16:00:00.000Z
+
+## Liên quan
+- [[Radar — Chiến lược tích hợp đa mô hình trong Microsoft Copilot]]

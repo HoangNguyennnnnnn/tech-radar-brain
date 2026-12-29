@@ -10,7 +10,7 @@ aliases:
 - Judgment Gap
 - Code Review
 - Student Education
-updated: '2026-12-17'
+updated: '2026-12-29'
 status: draft
 source_count: 1
 ---
@@ -39,6 +39,7 @@ source_count: 1
 - [[2026-12-17_radar_AI_gaps_in_marketing_talent_ho|AI gaps in marketing talent: how to close the judgment gap]] · [link](https://digestai.news/story/ai-gaps-in-marketing-talent-how-to-close-the-judgment-gap?utm_source=rss) · 📅 Wed, 16 Dec 2026 13:33:00 GMT
 
 ## Liên quan
+- [[Radar — Khảo sát cách sinh viên lập trình tương tác và sử dụng Generative AI]]
 - [[Radar — Xu hướng tối ưu hóa quy trình làm Marketing trong kỷ nguyên AI]]
 - [[Radar — Bất bình đẳng nguy cơ báo nhầm của công cụ phát hiện văn bản AI]]
 - [[Radar — AI trong Marketing và Tìm kiếm (chi tiết)]]

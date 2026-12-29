@@ -1,8 +1,20 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["khoa học xã hội tính toán", "mô phỏng khảo sát", "mạng xã hội", "Big Five", "Ottoman", "bản sao số", "Jev Digital Twin", "Wikipedia đa ngôn ngữ"]
-updated: 2026-12-04
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- khoa học xã hội tính toán
+- mô phỏng khảo sát
+- mạng xã hội
+- Big Five
+- Ottoman
+- bản sao số
+- Jev Digital Twin
+- Wikipedia đa ngôn ngữ
+updated: '2026-12-29'
 status: draft
 source_count: 12
 ---
@@ -37,3 +49,6 @@ source_count: 12
 - [[2026-11-21_radar_Quantifying_Cultural-Psycholog|Quantifying Cultural-Psychological Constructs in Four Centuries of Ottoman Court Registers]] · [link](https://arxiv.org/abs/2611.24981) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_PsyWorld_Profile-Conditioned_W|PsyWorld: Profile-Conditioned World Modeling for Human Behavior Prediction]] · [link](https://arxiv.org/abs/2611.24999) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 - [[2026-11-21_radar_FACET_-_Facet_Aware_Contrastiv|FACET - Facet Aware Contrastive Embeddings for Traits- Big Five Estimation from Life Narratives]] · [link](https://arxiv.org/abs/2611.23560) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Khảo sát hành vi nghiên cứu của con người và bài học cho nhà khoa học AI tự chủ]]

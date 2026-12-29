@@ -12,7 +12,7 @@ aliases:
 - SHAPE
 - Embodied Agents
 - Humanoid Control
-updated: '2026-12-21'
+updated: '2026-12-29'
 status: draft
 source_count: 4
 ---
@@ -39,4 +39,5 @@ source_count: 4
 - [[2026-12-16_radar_SHAPE_Scaling_Collaborative_Pl|SHAPE: Scaling Collaborative Planning in LLM-Powered Heterogeneous Multi-Robot Systems]] · [link](https://arxiv.org/abs/2612.19615) · 📅 Tue, 15 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Agent AI và Tự động hoá Quy trình Công việc]]
 - [[Radar — Agent robot di động và định hướng trong môi trường không gian]]

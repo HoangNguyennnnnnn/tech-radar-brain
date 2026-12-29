@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - RLVR
 - reward model
@@ -17,6 +16,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
+type: note
 updated: '2026-12-20'
 ---
 
@@ -31,7 +31,7 @@ updated: '2026-12-20'
 - Bài khó và văn bản dài: sinh vết suy luận thay thế đa dạng (DART) [[2026-11-28_radar_Diverse_Alternative_Reasoning_|nguồn]]; giám sát quá trình tầm ngắn cho văn bản dài [[2026-11-24_radar_Breaking_the_Long_Horizon_Shor|nguồn]]; học tóm tắt để kéo dài suy luận [[2026-11-27_radar_Self-Improving_Long-Horizon_Re|nguồn]].
 - Hiệu quả và đa phương thức: suy luận bằng ít token hơn [[2026-11-24_radar_Reasoning_in_Fewer_Tokens_Conc|nguồn]]; ngẫu nhiên động cho suy luận tiềm ẩn (DLaR) [[2026-11-28_radar_DLaR_Dynamic_Stochasticity_Con|nguồn]]; gán tín dụng thị giác (ViCARD) [[2026-11-27_radar_ViCARD_Visual_Credit_Assignmen|nguồn]]; phân bổ giám sát thị giác (VisAlloc) [[2026-11-21_radar_VisAlloc_Allocating_Visual_Sup|nguồn]].
 - Bất ổn khi RL trên MoE: chẩn đoán chính xác từng bit sự lệch huấn luyện–suy luận ở 3 họ mô hình [[2026-12-03_radar_Beyond_Routing_Flips_Asymmetri|nguồn]]; chuyển siêu tham số RL từ [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|mô hình nhỏ]] sang lớn [[2026-12-03_radar_Hyperparameter_Transfer_For_Re|nguồn]].
-- [[Radar — Căn chỉnh và an toàn mô hình — giám sát, reward hacking, chuẩn mực văn hoá|DPO]] và suy luận toán: tách tác động của thuật toán và dữ liệu ưu tiên trên Llama-3.2-3B [[2026-12-03_radar_When_Does_Preference_Optimizat|nguồn]]; nhắc tự kiểm tra ở bước dễ sai dựa trên kinh nghiệm sửa lỗi [[2026-12-03_radar_Guide_as_You_Go_Experience-Dri|nguồn]].
+- [[Radar — Căn chỉnh và an toàn mô hình — giám sát, reward hacking, chuẩn mực văn hoá|DPO]] và suy luận toán: tách tác động của thuật toán và dữ liệu ưu tiên trên [[Radar — Dấu vết ngầm mang ý nghĩa thuộc tính trong mô hình ngôn ngữ lớn|Llama-3.2]]-3B [[2026-12-03_radar_When_Does_Preference_Optimizat|nguồn]]; nhắc tự kiểm tra ở bước dễ sai dựa trên kinh nghiệm sửa lỗi [[2026-12-03_radar_Guide_as_You_Go_Experience-Dri|nguồn]].
 
 ## Chi tiết
 

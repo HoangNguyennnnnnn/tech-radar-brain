@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - thinking-orbs
 - json-render
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-12-07'
 ---
 
@@ -23,7 +23,7 @@ updated: '2026-12-07'
 
 ## Điểm chính
 
-- Dự án "thinking-orbs" cung cấp các hiệu ứng vòng tròn động biểu thị trạng thái suy nghĩ của [[AI Agent]] trên giao diện 2D canvas.
+- Dự án "thinking-orbs" cung cấp các hiệu ứng vòng tròn động biểu thị trạng thái suy nghĩ của [[AI Agent]] trên giao diện 2D [[Radar — Tính năng lập kế hoạch cá nhân trên Google Search và AI Mode|canvas]].
 - [[Radar — Bảo mật mã nguồn và An ninh mạng bằng AI|Vercel]] Labs phát triển [[Radar — Lõi Học máy & Xử lý Tài liệu|json-render]], khung công việc [[Radar — Mô hình AI Tạo sinh và Chỉ thị Hệ thống|Generative UI]] giúp tạo giao diện động từ prompt một cách an toàn và có kiểm soát.
 
 ## Chi tiết

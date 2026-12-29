@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Netflix
 - Ben Affleck
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-07-20'
+updated: '2026-12-29'
 ---
 
 # AI trong Điện ảnh, Nghệ thuật và Giải trí
@@ -39,6 +39,7 @@ updated: '2026-07-20'
 - [[2026-07-18_radar_ITGPT_A_Transformer_Based_Arch|ITGPT: A Transformer Based Architecture for the Generation of Dance Dance Revolution and In the Groove Charts]] · [link](https://arxiv.org/abs/2607.14148) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Sự bùng nổ của nội dung giải trí và thế giới tương tác tạo bởi AI năm 2026]]
 - [[Radar — AI trong Sáng tạo, Bản quyền và Kinh tế (chi tiết)]]
 - [[Radar — Ứng dụng AI và tự động hóa trong công nghiệp, vận tải và tài chính]]
 - [[Radar — Tài chính, Đầu tư và Tác động Xã hội của AI]]

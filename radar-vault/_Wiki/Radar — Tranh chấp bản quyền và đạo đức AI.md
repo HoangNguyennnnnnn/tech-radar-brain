@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Anthropic
 - bản quyền
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-15'
+updated: '2026-12-29'
 ---
 
 # Tranh chấp bản quyền và đạo đức AI
@@ -43,6 +43,7 @@ updated: '2026-12-15'
 - [[2026-12-13_radar_PostHog_says_attacker_stole_32|PostHog says attacker stole 329 AI keys and 321 customer emails]] · [link](https://digestai.news/story/posthog-says-attacker-stole-329-ai-keys-and-321-customer-emails?utm_source=rss) · 📅 Fri, 11 Dec 2026 22:46:00 GMT
 
 ## Liên quan
+- [[Radar — Tranh cãi và Cáo buộc Vi phạm Bản quyền đối với Anthropic]]
 - [[Radar — Anthropic hoãn huấn luyện mô hình mới và nâng mức rủi ro tự động hóa R&D AI]]
 - [[Radar — Tranh cãi về cam kết an toàn và tính minh bạch truyền thông của Anthropic]]
 - [[Radar — Thỏa thuận Bản quyền và Tranh cãi Pháp lý Tài chính của Anthropic]]

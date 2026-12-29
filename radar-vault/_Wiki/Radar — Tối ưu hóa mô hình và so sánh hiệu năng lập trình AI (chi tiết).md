@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-updated: '2026-12-28'
+updated: '2026-12-29'
 status: draft
 source_count: 3
 ---
@@ -30,4 +30,5 @@ Về mặt kiến trúc, Mistral công bố hai mô hình thuộc Mistral 5 Seri
 - [[2026-12-21_radar_Mistral_5_Architecture_Notes|Mistral 5 Architecture Notes]] · [link](https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html) · 📅 Fri, 18 Dec 2026 14:51:24 +0000
 
 ## Liên quan
+- [[Radar — Kết quả đánh giá mô hình mã nguồn DeepSeek V4.1 Flash]]
 - [[Radar — Tối ưu hóa và Kiến trúc mô hình AI]]

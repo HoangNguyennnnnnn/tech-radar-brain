@@ -11,7 +11,7 @@ aliases:
 - Scientific Literature
 - Target Selection
 - AI Readiness
-updated: '2026-12-21'
+updated: '2026-12-29'
 status: draft
 source_count: 1
 ---
@@ -35,6 +35,7 @@ source_count: 1
 - [[2026-12-17_radar_Finding_scientific_opportuniti|Finding scientific opportunities for artificial intelligence]] · [link](https://arxiv.org/abs/2612.23625) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khảo sát hành vi nghiên cứu của con người và bài học cho nhà khoa học AI tự chủ]]
 - [[Radar — AI tạo kết quả khoa học — protein, hành tinh lùn, thuật toán lượng tử, vật liệu (chi tiết)]]
 - [[Radar — Các nghiên cứu khoa học nổi bật về AI (arXiv) (chi tiết)]]
 - [[Radar — AI Agent Nghiên cứu Khoa học và Quản trị Tri thức (chi tiết)]]

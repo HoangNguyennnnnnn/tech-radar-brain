@@ -11,7 +11,7 @@ aliases:
 - Activation Interventions
 - In-Context Learning
 - Model Biases
-updated: '2026-12-27'
+updated: '2026-12-29'
 status: draft
 source_count: 1
 ---
@@ -35,6 +35,7 @@ source_count: 1
 - [[2026-12-15_radar_Reasoning_and_learning_about_i|Reasoning and learning about injected concepts in language models]] · [link](https://arxiv.org/abs/2612.17471) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Ảnh hưởng của thay đổi ngữ cảnh huấn luyện đến khả năng ghi nhớ sự kiện cá nhân]]
 - [[Radar — Điều hướng khái niệm qua trạng thái lặp Hybrid Steering trong LLM]]
 - [[Radar — Tiêu chuẩn hóa đánh giá và cải tiến quy trình tinh chỉnh học tăng cường cho LLM]]
 - [[Radar — Định tuyến LLM bằng kích hoạt chuyên gia nội bộ MoER]]

@@ -11,7 +11,7 @@ aliases:
 - AI4S
 - Open-ended Discovery
 - Biomedicine
-updated: '2026-12-12'
+updated: '2026-12-29'
 status: draft
 source_count: 1
 ---
@@ -35,4 +35,5 @@ source_count: 1
 - [[2026-12-10_radar_Towards_Autonomous_Scientific_|Towards Autonomous Scientific Intelligence]] · [link](https://arxiv.org/abs/2612.14331) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khảo sát hành vi nghiên cứu của con người và bài học cho nhà khoa học AI tự chủ]]
 - [[Radar — Chuẩn dữ liệu khoa học Agent-ready và nguyên tắc PACT]]

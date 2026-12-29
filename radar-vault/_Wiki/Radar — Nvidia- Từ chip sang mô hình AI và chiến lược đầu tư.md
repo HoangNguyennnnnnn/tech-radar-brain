@@ -5,8 +5,12 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-aliases: ["Jensen Huang", "Nemotron", "Blackwell", "Export Controls"]
-updated: '2026-12-25'
+aliases:
+- Jensen Huang
+- Nemotron
+- Blackwell
+- Export Controls
+updated: '2026-12-29'
 status: draft
 source_count: 6
 ---
@@ -31,6 +35,7 @@ source_count: 6
 - [[2026-12-25_radar_Smugglers_describe_scrap_route|Smugglers describe scrap route for Nvidia servers into China]] · [link](https://www.aiaffairs.com/government/nvidia-servers-scrap-route-china-smuggling/) · 📅 Fri, 25 Dec 2026 01:55:57 +0000
 
 ## Liên quan
+- [[Radar — Tải trọng tài chính và mô hình kinh doanh Token Factory trong hạ tầng AI]]
 - [[Radar — Khung tối ưu chi phí trợ lý bán lẻ NVIDIA Nemotron (chi tiết)]]
 - [[Radar — Công bố 72 Bộ Dữ liệu Huấn luyện Mở Nemotron của Nvidia]]
 - [[Radar — Giới hạn Tăng trưởng Mô hình và Báo cáo Tài chính NVIDIA (chi tiết)]]

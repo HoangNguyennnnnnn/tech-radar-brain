@@ -11,7 +11,7 @@ aliases:
 - Broadcom
 - Export Control
 - HBM
-updated: '2026-12-26'
+updated: '2026-12-29'
 status: draft
 source_count: 5
 ---
@@ -39,6 +39,7 @@ source_count: 5
 - [[2026-12-25_radar_Trump_says_he_will_sign_Congre|Trump says he will sign Congress’s AI chip export bill]] · [link](https://www.aiaffairs.com/government/trump-sign-ai-chip-export-control-bill/) · 📅 Thu, 24 Dec 2026 20:30:56 +0000
 
 ## Liên quan
+- [[Radar — Siết chặt xuất khẩu chip AI sang Trung Quốc]]
 - [[Radar — Hạ tầng dữ liệu và phần cứng AI]]
 - [[Radar — Chuỗi cung ứng chip AI toàn cầu và thế giằng co công nghệ]]
 - [[Radar — Tranh Chấp Chuỗi Cung Ứng Chip AI, Kiểm Soát Xuất Khẩu và Thiếu Hụt Lao Động (chi tiết)]]

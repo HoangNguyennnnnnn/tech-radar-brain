@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Echo Dot
 - Home Assistant
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-27'
+updated: '2026-12-29'
 ---
 
 # Biến loa Amazon Echo thành vệ tinh giọng nói Home Assistant nội bộ
@@ -37,6 +37,7 @@ updated: '2026-12-27'
 - [[2026-12-27_radar_Gamer92000echo-dot-assist|Gamer92000/echo-dot-assist]] · [link](https://github.com/Gamer92000/echo-dot-assist)
 
 ## Liên quan
+- [[Radar — Trợ lý giọng nói AI phần cứng DaaCoo trên ESP32]]
 - [[Radar — Thiết bị thông minh và Dự án phần cứng cục bộ]]
 - [[Radar — Thiết bị thông minh và Dự án phần cứng cục bộ (chi tiết)]]
 - [[Radar — Ứng dụng Tiện ích & Tự động hóa Mã nguồn mở (chi tiết)]]

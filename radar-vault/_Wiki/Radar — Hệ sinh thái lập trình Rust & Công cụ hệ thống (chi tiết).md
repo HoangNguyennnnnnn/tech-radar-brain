@@ -36,7 +36,7 @@ updated: 2026-09-19
   - `apache/opendal`: Lớp truy cập dữ liệu mở (Open Data Access Layer) cung cấp phương thức hợp nhất để truy cập object storage, file storage, cloud SaaS, cơ sở dữ liệu và các dịch vụ key-value cho nhiều ngôn ngữ lập trình với chi phí vận hành tối thiểu (zero-cost core).
   - `iroh`: Thư viện kết nối mạng dựa trên giao thức QUIC và NAT Traversal, cho phép thiết lập kết nối trực tiếp giữa các thiết bị bằng khóa công khai (public key) thay vì địa chỉ IP, tự động tối ưu hóa đường truyền và vượt tường lửa (hole-punching).
 - **Công cụ giám sát và dịch vụ**:
-  - `sniffnet`: Ứng dụng giám sát lưu lượng mạng đa nền tảng với giao diện trực quan, hỗ trợ lọc lưu lượng, xem thống kê thời gian thực và xuất báo cáo PCAP.
+  - `sniffnet`: Ứng dụng giám sát lưu lượng mạng đa nền tảng với giao diện trực quan, hỗ trợ lọc lưu lượng, xem thống kê thời gian thực và xuất báo cáo [[Radar — Nền tảng phân tích tệp PCAP trực tiếp PacketTriage|PCAP]].
   - `martin`: Máy chủ bản đồ vector viết bằng Rust, có khả năng tạo tile trực tiếp từ cơ sở dữ liệu PostGIS, tệp GeoJSON, PMTiles và MBTiles với tốc độ cực nhanh, tối ưu hóa cho lưu lượng truy cập lớn.
   - `ratatui`: Thư viện Rust chuyên dùng để xây dựng giao diện người dùng trong terminal (TUI), hỗ trợ tạo các ứng dụng dòng lệnh tương tác và dashboard trực quan.
   - `rustdesk`: Ứng dụng điều khiển máy tính từ xa mã nguồn mở viết bằng Rust, hỗ trợ tự lưu trữ (self-hosting) để đảm bảo an toàn dữ liệu, thay thế cho [[Radar — Chuỗi lỗ hổng thực thi mã từ xa nguy cơ tối đa (CVSS 10.0) trên TeamViewer|TeamViewer]].

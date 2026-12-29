@@ -1,8 +1,16 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["TypeScript 7.1", "Content Mapper API", "Lập trình viên", "Compiler plugin"]
-updated: 2026-12-21
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- TypeScript 7.1
+- Content Mapper API
+- Lập trình viên
+- Compiler plugin
+updated: '2026-12-29'
 status: draft
 source_count: 1
 ---
@@ -23,3 +31,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-21_radar_TypeScripts_new_Content_Mapper|TypeScript's new Content Mapper API is a big deal]] · [link](https://colinhacks.com/essays/typescript-content-mappers) · 📅 Sun, 20 Dec 2026 07:48:49 +0000
+
+## Liên quan
+- [[Radar — Thư viện tương tác cơ sở dữ liệu TypeORM]]

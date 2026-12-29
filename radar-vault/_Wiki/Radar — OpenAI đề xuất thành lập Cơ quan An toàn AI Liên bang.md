@@ -14,7 +14,7 @@ aliases:
 - Federal AI Agency
 - Safety Case
 - Tim Sweeney
-updated: '2026-12-25'
+updated: '2026-12-29'
 status: draft
 source_count: 3
 ---
@@ -40,6 +40,7 @@ source_count: 3
 - [[2026-12-17_radar_OpenAI_pitches_federal_agency_|OpenAI pitches federal agency to Congress, Trump]] · [link](https://digestai.news/story/openai-pitches-federal-agency-to-congress-trump?utm_source=rss) · 📅 Tue, 15 Dec 2026 12:25:00 GMT
 
 ## Liên quan
+- [[Radar — Bang Mỹ kiện OpenAI, Anthropic và Meta về an toàn AI]]
 - [[Radar — Đề xuất thành lập Viện An toàn AI độc lập do doanh nghiệp tài trợ tại Mỹ (chi tiết)]]
 - [[Radar — OpenAI áp dụng cơ chế Control Room giám sát quá trình suy luận nghiên cứu (chi tiết)]]
 - [[Radar — Đề xuất thành lập cơ quan quản lý và tiêu chuẩn an toàn cho AI thế hệ mới]]

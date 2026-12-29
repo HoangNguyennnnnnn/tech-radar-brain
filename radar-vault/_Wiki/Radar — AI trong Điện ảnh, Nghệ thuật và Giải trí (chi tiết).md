@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 4
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-07-20
+updated: '2026-12-29'
 ---
 
 # AI trong Điện ảnh, Nghệ thuật và Giải trí — Chi tiết
@@ -27,3 +27,6 @@ updated: 2026-07-20
 - [[2026-07-20_radar_Odyssey_director_Christopher_N|‘Odyssey’ director Christopher Nolan calls AI an obvious ‘Trojan horse’]] · [link](https://techcrunch.com/2026/07/19/odyssey-director-christopher-nolan-calls-ai-an-obvious-trojan-horse/) · 📅 Sun, 19 Jul 2026 14:52:08 +0000
 - [[2026-07-18_radar_Man_Machine_and_Masterpiece_Ar|Man, Machine, and Masterpiece: Artistic Ownership in the AI Era]] · [link](https://arxiv.org/abs/2607.15027) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
 - [[2026-07-18_radar_ITGPT_A_Transformer_Based_Arch|ITGPT: A Transformer Based Architecture for the Generation of Dance Dance Revolution and In the Groove Charts]] · [link](https://arxiv.org/abs/2607.14148) · 📅 Sat, 18 Jul 2026 00:00:00 -0400
+
+## Liên quan
+- [[Radar — Sự bùng nổ của nội dung giải trí và thế giới tương tác tạo bởi AI năm 2026]]

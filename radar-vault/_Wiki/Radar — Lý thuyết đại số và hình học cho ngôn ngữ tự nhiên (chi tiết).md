@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-15
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-29'
 status: draft
 source_count: 1
 ---
@@ -18,3 +22,6 @@ Nghiên cứu xuất phát từ giả thuyết rằng khả năng nhận biết 
 
 ## Nguồn (1)
 - [[2026-12-15_radar_What_Is_Language_An_Algebraic_|What Is Language? An Algebraic Approach to Its Geometry]] · [link](https://arxiv.org/abs/2612.17492) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Sự mới nổi của ngôn ngữ biểu tượng sơ khai từ nhận thức thông qua đối xứng nội]]

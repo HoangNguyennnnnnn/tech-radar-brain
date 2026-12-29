@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Enchanted Tools
 - Cognex
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-12-07'
+updated: '2026-12-29'
 ---
 
 # Sự thoái vốn và tái cấu trúc thương mại trong ngành robot
@@ -38,6 +38,7 @@ updated: '2026-12-07'
 - [[2026-12-06_radar_Top_10_robotics_stories_of_Nov|Top 10 robotics stories of November 2026]] · [link](https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/) · 📅 Tue, 01 Dec 2026 19:59:21 +0000
 
 ## Liên quan
+- [[Radar — Thương mại hóa và đầu tư robot trong kho vận logistics]]
 - [[Radar — Xe tự hành & Robot học (Autonomous Vehicles & Robotics)]]
 - [[Radar — Robot nhân hình và làn sóng đổ vốn từ thị trường tài chính (chi tiết)]]
 - [[Radar — Robot nhân hình và làn sóng đổ vốn từ thị trường tài chính]]

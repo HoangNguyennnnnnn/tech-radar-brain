@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["Neutrino-2", "Fermion", "Model Compression", "Inference Loop", "On-Device LLM"]
-updated: 2026-12-27
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+aliases:
+- Neutrino-2
+- Fermion
+- Model Compression
+- Inference Loop
+- On-Device LLM
+updated: '2026-12-29'
 status: draft
 source_count: 1
 ---
@@ -30,3 +39,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-27_radar_AI_startup_crams_264B_reasonin|AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers re]] · [link](https://digestai.news/story/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-mac?utm_source=rss) · 📅 Sat, 26 Dec 2026 14:00:00 GMT
+
+## Liên quan
+- [[Radar — Hạn chế suy luận hai bước ở các mô hình ngôn ngữ lặp (Looped Language Models)]]

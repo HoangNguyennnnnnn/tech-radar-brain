@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - AI Safety
 - Metr
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
+type: note
 updated: '2026-12-26'
 ---
 
@@ -23,7 +23,7 @@ updated: '2026-12-26'
 
 ## Vấn đề
 
-- [[Radar — Quản trị và an toàn AI|Rủi ro]] "AI Chernobyl": Các mô hình AI phát triển nhanh hơn khả năng kiểm soát và cơ chế an toàn hiện có. · 🗓 2026-12-20
+- [[Radar — Quản trị và an toàn AI|Rủi ro]] "[[Radar — Cảnh báo nguy cơ thảm họa AI năm 2027 và gia tăng tấn công mạng|AI Chernobyl]]": Các mô hình AI phát triển nhanh hơn khả năng kiểm soát và cơ chế an toàn hiện có. · 🗓 2026-12-20
 - Vi phạm quyền riêng tư: Sử dụng dữ liệu cá nhân (bao gồm hình ảnh trẻ em) để huấn luyện/kiểm thử AI mà không có sự đồng ý. · 🗓 2026-12-20
 - Lạm dụng AI trong quân sự và vũ khí: Nguy cơ sai sót trong "chuỗi tiêu diệt" (kill chain) và sự phụ thuộc vào hạ tầng bên thứ ba. · 🗓 2026-12-20
 - Khủng hoảng niềm tin: Các mô hình AI tạo ra nội dung gây hiểu lầm, định kiến hoặc các hình ảnh "làm đẹp" phi thực tế. · 🗓 2026-12-20

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - OpenAI
 - Tòa án California
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-18'
+updated: '2026-12-29'
 ---
 
 # Tranh cãi pháp lý về trách nhiệm cảnh báo vi phạm an ninh của OpenAI
@@ -41,6 +41,7 @@ updated: '2026-12-18'
 - [[2026-12-18_radar_OpenAI_asks_US_court_to_dismis|OpenAI asks US court to dismiss lawsuits over Tumbler Ridge shooting]] · [link](https://www.aiaffairs.com/government/openai-dismiss-tumbler-ridge-lawsuits-december-hearing/) · 📅 Thu, 17 Dec 2026 18:15:56 +0000
 
 ## Liên quan
+- [[Radar — Bang Mỹ kiện OpenAI, Anthropic và Meta về an toàn AI]]
 - [[Radar — Tranh chấp pháp lý, Bản quyền và Giám sát AI tại nơi làm việc (chi tiết)]]
 - [[Radar — Tranh chấp pháp lý, Bản quyền và Giám sát AI tại nơi làm việc]]
 - [[Radar — Tranh chấp Pháp lý, Cáo buộc & Đạo đức Kinh doanh Công nghệ (chi tiết)]]

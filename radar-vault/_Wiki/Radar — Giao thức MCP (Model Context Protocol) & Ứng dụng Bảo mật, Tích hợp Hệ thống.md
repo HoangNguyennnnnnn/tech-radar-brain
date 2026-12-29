@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Model Context Protocol
 - MCP Server
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-10-17'
+updated: '2026-12-29'
 ---
 
 # Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống
@@ -49,6 +49,7 @@ updated: '2026-10-17'
 - [[2026-09-09_radar_mukul975cve-mcp-server|mukul975/cve-mcp-server]] · [link](https://github.com/mukul975/cve-mcp-server)
 
 ## Liên quan
+- [[Radar — Tiêu chuẩn Giao tiếp Protocol và Nền tảng So sánh Mô hình]]
 - [[Radar — Tự động hóa Thiết bị Di động & Hệ điều hành bằng MCP]]
 - [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent]]
 - [[Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent]]

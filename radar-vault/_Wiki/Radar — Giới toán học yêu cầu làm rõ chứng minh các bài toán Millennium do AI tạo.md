@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Millennium Prize
 - OpenAI
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-23'
+updated: '2026-12-29'
 ---
 
 # Giới toán học yêu cầu làm rõ chứng minh các bài toán Millennium do AI tạo
@@ -40,6 +40,7 @@ updated: '2026-12-23'
 - [[2026-12-23_radar_Mathematicians_ask_OpenAI_and_|Mathematicians ask OpenAI and Anthropic to explain claimed Millennium Prize solutions]] · [link](https://digestai.news/story/opinion-frontier-ai-labs-must-follow-the-norms-of-science?utm_source=rss) · 📅 Tue, 22 Dec 2026 00:00:00 GMT
 
 ## Liên quan
+- [[Radar — Báo cáo công bố chứng minh bài toán toán học Birch & Swinnerton-Dyer của OpenAI]]
 - [[Radar — Giải pháp toán học cho Giả thuyết Beal bằng mô hình AI của OpenAI]]
 - [[Radar — AI Tự chủ Khám phá Tri thức Khoa học ngoài Yêu cầu]]
 - [[Radar — Giải pháp toán học cho Giả thuyết Beal bằng mô hình AI của OpenAI (chi tiết)]]

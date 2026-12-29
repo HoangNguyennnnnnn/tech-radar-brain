@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-12
+updated: '2026-12-29'
 ---
 
 # Reflection AI hoàn thành tiền huấn luyện mô hình Beam 2 với 839 tỷ tham số — Chi tiết
@@ -24,3 +24,6 @@ Về mặt kỹ thuật, [[Radar — Reflection AI hoàn thành tiền huấn lu
 
 ## Nguồn (1)
 - [[2026-12-10_radar_Reflection_AI_completes_pretra|Reflection AI completes pretraining for 839B-parameter Beam 2]] · [link](https://digestai.news/story/reflection-ai-completes-pretraining-for-839b-parameter-beam-2?utm_source=rss) · 📅 Mon, 07 Dec 2026 21:05:02 GMT
+
+## Liên quan
+- [[Radar — Reflection AI ra mắt thông số và tối ưu hóa hạ tầng cho Beam 1.0]]

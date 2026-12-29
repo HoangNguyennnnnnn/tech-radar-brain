@@ -36,7 +36,7 @@ updated: 2026-12-04
 
 - Chẩn đoán chính xác từng bit sự lệch giữa huấn luyện và suy luận gây bất ổn khi RL trên 3 họ mô hình MoE (định tuyến lật, BF16, PPO clipping) [[2026-12-03_radar_Beyond_Routing_Flips_Asymmetri|nguồn]]
 - Siêu tham số chọn trên [[Radar — Ứng dụng LLM theo ngành — IoT, nhà thông minh, logistics, công nghiệp|mô hình nhỏ]] có chuyển sang mô hình rộng, sâu hơn khi hậu huấn luyện RL được không, để bớt chi phí dò [[2026-12-03_radar_Hyperparameter_Transfer_For_Re|nguồn]]
-- Thí nghiệm có kiểm soát trên Llama-3.2-3B-Instruct ([[Radar — Thích ứng mô hình LLaMA 3.2 cho tiếng Serbia và Hỏi-Đáp|QLoRA]] 4-bit) tách tác động của thuật toán DPO và của dữ liệu ưu tiên lên suy luận toán [[2026-12-03_radar_When_Does_Preference_Optimizat|nguồn]]
+- Thí nghiệm có kiểm soát trên [[Radar — Dấu vết ngầm mang ý nghĩa thuộc tính trong mô hình ngôn ngữ lớn|Llama-3.2]]-3B-Instruct ([[Radar — Thích ứng mô hình LLaMA 3.2 cho tiếng Serbia và Hỏi-Đáp|QLoRA]] 4-bit) tách tác động của thuật toán DPO và của dữ liệu ưu tiên lên suy luận toán [[2026-12-03_radar_When_Does_Preference_Optimizat|nguồn]]
 - Dùng kinh nghiệm sửa lỗi trước đây để nhận ra bước dễ sai và nhắc mô hình tự kiểm tra khi giải toán nhiều bước, chặn lỗi lan dây chuyền [[2026-12-03_radar_Guide_as_You_Go_Experience-Dri|nguồn]]
 
 ## Nguồn (16)

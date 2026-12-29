@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 4
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-12-15
+updated: '2026-12-29'
 ---
 
 # Phối hợp đa robot và lập kế hoạch di chuyển — Chi tiết
@@ -29,3 +29,6 @@ Lập kế hoạch di chuyển và phối hợp đa robot đạt được nhữn
 - [[2026-12-15_radar_On_Action-Component_Subset_Rat|On Action-Component Subset Ratios in PPO for Factored Action Spaces]] · [link](https://arxiv.org/abs/2612.17781) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 - [[2026-12-15_radar_NetVLA_Networked_Vision-Langua|NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation]] · [link](https://arxiv.org/abs/2612.17748) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 - [[2026-12-15_radar_Mapless_Asynchronous_Coordinat|Mapless Asynchronous Coordination of Heterogeneous Robot Teams via Multi-Agent Reinforcement Learning]] · [link](https://arxiv.org/abs/2612.17761) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Quy hoạch và Tối ưu Thao tác cho Robot]]

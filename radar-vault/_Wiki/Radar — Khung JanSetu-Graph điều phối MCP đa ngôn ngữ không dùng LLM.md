@@ -1,8 +1,19 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["JanSetu-Graph", "Samyama-Graph", "Model Context Protocol", "MCP", "Zero-LLM", "Property Graph", "Rust"]
-updated: 2026-12-22
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- JanSetu-Graph
+- Samyama-Graph
+- Model Context Protocol
+- MCP
+- Zero-LLM
+- Property Graph
+- Rust
+updated: '2026-12-29'
 status: draft
 source_count: 1
 ---
@@ -25,3 +36,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-22_radar_Zero-LLM_Cross-Lingual_Graph-C|Zero-LLM Cross-Lingual Graph-Constrained MCP Dispatch: Non-Bijective Statutory Chaining, Split-Conformal Abstention, and the Linear-Readout Expressivity Dichotomy]] · [link](https://arxiv.org/abs/2612.29724) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tiêu chuẩn Giao tiếp Protocol và Nền tảng So sánh Mô hình]]

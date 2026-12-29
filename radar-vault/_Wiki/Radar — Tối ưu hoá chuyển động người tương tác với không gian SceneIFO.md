@@ -1,8 +1,16 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["SceneIFO", "Human-Scene Interaction", "Interaction-Feedback Optimization", "Motion Generation"]
-updated: 2026-12-21
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- SceneIFO
+- Human-Scene Interaction
+- Interaction-Feedback Optimization
+- Motion Generation
+updated: '2026-12-29'
 status: draft
 source_count: 1
 ---
@@ -23,3 +31,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-17_radar_Beyond_Plausible_Motion_Intera|Beyond Plausible Motion: Interaction-Feedback Optimization for Scene-Aware Human Motion Generation]] · [link](https://arxiv.org/abs/2612.23561) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Hệ thống MiroHOI tái tạo tương tác người - vật thể phục vụ học máy robot đa]]

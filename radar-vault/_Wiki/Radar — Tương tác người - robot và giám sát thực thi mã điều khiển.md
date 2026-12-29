@@ -11,7 +11,7 @@ aliases:
 - Motion Predictability
 - LLM2RBTP
 - Fast Monitor Slow Agent
-updated: '2026-12-27'
+updated: '2026-12-29'
 status: draft
 source_count: 4
 ---
@@ -38,6 +38,7 @@ source_count: 4
 - [[2026-12-18_radar_Fast_Monitor_Slow_Agent_Learni|Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via Dynamically Stratified GRPO]] · [link](https://arxiv.org/abs/2612.26338) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Giám sát Nội cảm và Đo lường Nhiệm vụ Robot]]
 - [[Radar — Học chính sách và tự động tạo dữ liệu điều khiển Visuomotor cho Robot]]
 - [[Radar — Hạn chế Kiến trúc Xử lý Tách rời trên Robot Xã hội]]
 - [[Radar — Điều khiển chuyển động và tự điều chỉnh cho Robot hình người]]

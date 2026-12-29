@@ -16,7 +16,7 @@ updated: 2026-12-27
 
 ## Tổng hợp đầy đủ
 
-Các mô hình AI tiếng Anh phổ thông thường thất bại tại Indonesia do giới hạn ngữ cảnh, thiếu khả năng xử lý chuyển mã địa phương (code-switching) và vi phạm Luật Bảo vệ Dữ liệu Cá nhân ([[Radar — Hệ sinh thái AI chủ quyền tiếng Indonesia NusaStack và NusaBench 1.0|UU PDP]]). [[Radar — Hệ sinh thái AI chủ quyền tiếng Indonesia NusaStack và NusaBench 1.0|NusaStack]] v2.4 được phát triển như một bộ giải pháp AI chủ quyền toàn diện, vận hành dạng siêu nhẹ (Zero-PyTorch, chạy trực tiếp qua GGUF/ONNX).
+Các mô hình AI tiếng Anh phổ thông thường thất bại tại Indonesia do giới hạn ngữ cảnh, thiếu khả năng xử lý chuyển mã địa phương (code-switching) và vi phạm Luật Bảo vệ Dữ liệu Cá nhân ([[Radar — Hệ sinh thái AI chủ quyền tiếng Indonesia NusaStack và NusaBench 1.0|UU PDP]]). [[Radar — Hệ sinh thái AI chủ quyền tiếng Indonesia NusaStack và NusaBench 1.0|NusaStack]] v2.4 được phát triển như một bộ giải pháp AI chủ quyền toàn diện, vận hành dạng siêu nhẹ ([[Radar — Hệ sinh thái AI chủ quyền tiếng Indonesia NusaStack và NusaBench 1.0|Zero-PyTorch]], chạy trực tiếp qua GGUF/ONNX).
 
 Hệ sinh thái này bao gồm các mô hình chuyên biệt 8B (NusaEdu, NusaHukum, NusaMed, NusaFin, NusaCode, NusaAgri), mô hình nhận diện giọng nói/địa phương (NusaDialek-4B), bộ truy xuất Matryoshka 8K (NusaRAG) và công cụ bảo mật TamengNusa giúp tự động loại bỏ các thông tin định danh quốc gia. NusaBench 1.0 đi kèm cung cấp chuẩn đánh giá không rò rỉ cho các ứng dụng thực tế từ tuyến y tế ban đầu đến các dịch vụ GovTech.
 

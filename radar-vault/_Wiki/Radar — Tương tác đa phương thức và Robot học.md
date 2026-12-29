@@ -11,7 +11,7 @@ aliases:
 - SeeMo
 - MoWorld-1.5
 - SAEarth
-updated: '2026-12-19'
+updated: '2026-12-29'
 status: draft
 source_count: 9
 ---
@@ -40,4 +40,6 @@ source_count: 9
 - [[2026-12-19_radar_MoWorld-15_A_Reconstruction-Na|MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds]] · [link](https://arxiv.org/abs/2612.27264) · 📅 Fri, 18 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Giám sát Nội cảm và Đo lường Nhiệm vụ Robot]]
+- [[Radar — Quy hoạch và Tối ưu Thao tác cho Robot]]
 - [[Radar — Điều khiển di chuyển robot bốn chân vượt địa hình]]

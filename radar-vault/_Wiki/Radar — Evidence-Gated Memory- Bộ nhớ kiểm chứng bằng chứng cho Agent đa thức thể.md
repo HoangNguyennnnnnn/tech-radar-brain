@@ -11,7 +11,7 @@ aliases:
 - Multimodal Agents
 - Self-Improving Agents
 - ADAS-MM
-updated: '2026-12-27'
+updated: '2026-12-29'
 status: draft
 source_count: 1
 ---
@@ -36,4 +36,5 @@ source_count: 1
 - [[2026-12-23_radar_Lucky_Runs_or_Real_Lessons_Evi|Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents]] · [link](https://arxiv.org/abs/2612.32088) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Cơ chế kiểm soát bộ nhớ ADMIT cho AI Agent hỏi đáp tài liệu]]
 - [[Radar — Kiến trúc Bộ nhớ và Quản lý Ngữ cảnh cho AI Agent]]

@@ -8840,3 +8840,164 @@ orphan=0 broken=0 stale=0
 → nối Radar — Nghiên cứu và Công nghệ chuyên biệt, Radar — Tin lẻ và Nghiên cứu khác, Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)
 
 ## [2026-12-28] repair | 1 trang · gỡ 0 file lạ
+
+## [2026-12-29] radar | 104 note
+→ mode=llm · 7 cập nhật · 0 archived · hàng đợi: 155 tin (155 vào chủ đề, 0 bỏ sót) · còn chờ 0
+
+## [2026-12-29] evolve | Radar — Sự cố bảo mật sandbox Vibe của Mistral AI
+→ nối Radar — Mistral ra mắt AI Agent -Vibe- tối ưu cho mã nguồn quy mô lớn
+
+## [2026-12-29] evolve | Radar — Bang Mỹ kiện OpenAI, Anthropic và Meta về an toàn AI
+→ nối Radar — Vụ kiện từ 4 bang Mỹ chống lại các tập đoàn AI về rủi ro nguy hiểm cực độ, Radar — Tranh cãi pháp lý về trách nhiệm cảnh báo vi phạm an ninh của OpenAI, Radar — OpenAI đề xuất thành lập Cơ quan An toàn AI Liên bang
+
+## [2026-12-29] evolve | Radar — Siết chặt xuất khẩu chip AI sang Trung Quốc
+→ nối Radar — Phần cứng, Chip và Hạ tầng AI, Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo, Radar — Giới hạn Kiểm soát Xuất khẩu Chip Mỹ đối với Trung tâm Dữ liệu Đông Nam Á
+
+## [2026-12-29] evolve | Radar — Trung Quốc trình Thường vụ Quốc hội dự thảo Luật AI
+→ nối Radar — Trung Quốc đẩy nhanh khung pháp lý về dữ liệu huấn luyện AI (chi tiết), Radar — Trung Quốc đẩy nhanh khung pháp lý về dữ liệu huấn luyện AI, Radar — Khung Đạo luật Quyền AI (AI Bill of Rights) của Hạ viện Mỹ (chi tiết)
+
+## [2026-12-29] evolve | Radar — Thị phần và Sự Phát triển của Mô hình Mã nguồn Mở
+→ nối Radar — Cuộc chiến mô hình AI nguồn mở Trung Quốc và phản ứng chính sách của Mỹ, Radar — Mô hình AI nguồn mở và Xu hướng tối ưu hóa phần cứng cũ
+
+## [2026-12-29] evolve | Radar — Dịch vụ Bedrock Managed Agents cho OpenAI trên AWS
+→ nối Radar — Nền tảng Amazon Bedrock Claude Managed Agents, Radar — Nền tảng Amazon Bedrock Claude Managed Agents (chi tiết), Radar — Phát triển và Quản trị AI Agent
+
+## [2026-12-29] evolve | Radar — Tải trọng tài chính và mô hình kinh doanh Token Factory trong hạ tầng AI
+→ nối Radar — Nvidia- Từ chip sang mô hình AI và chiến lược đầu tư, Radar — Rủi ro Tài chính Neocloud và Hạ Dự báo Doanh thu của Nvidia, Radar — Rủi ro Tài chính Neocloud và Hạ Dự báo Doanh thu của Nvidia (chi tiết)
+
+## [2026-12-29] evolve | Radar — Anthropic định giá vượt SpaceX và hợp tác hạ tầng tính toán
+→ nối Radar — Anthropic gia nhập chỉ số Nasdaq 100 và điều chỉnh cấu trúc công ty, Radar — Thương lượng tài chính mua chip AI của Anthropic (chi tiết), Radar — Thương lượng tài chính mua chip AI của Anthropic
+
+## [2026-12-29] evolve | Radar — Chiến lược tích hợp đa mô hình trong Microsoft Copilot
+→ nối Radar — Cuộc chiến triển khai AI doanh nghiệp (Enterprise AI) và Dịch vụ tích hợp, Radar — Adobe tích hợp công cụ chỉnh sửa vào Copilot và Claude
+
+## [2026-12-29] evolve | Radar — Kết quả đánh giá mô hình mã nguồn DeepSeek V4.1 Flash
+→ nối Radar — Tối ưu hóa mô hình và so sánh hiệu năng lập trình AI (chi tiết), Radar — Góc nhìn của kỹ sư DeepSeek về cuộc đua phát triển AI, Radar — Fireworks AI ra mắt hạ tầng suy luận Flex và Spot chi phí thấp (chi tiết)
+
+## [2026-12-29] evolve | Radar — Mở rộng Hạ tầng GPU AI tại Ấn Độ của Nvidia và L&T
+→ nối Radar — HCLTech thành lập trung tâm thử nghiệm AMD AI Factory Hub tại Ấn Độ (chi tiết)
+
+## [2026-12-29] evolve | Radar — Reflection AI ra mắt thông số và tối ưu hóa hạ tầng cho Beam 1.0
+→ nối Radar — Reflection AI hoàn thành tiền huấn luyện mô hình Beam 2 với 839 tỷ tham số, Radar — Reflection AI hoàn thành tiền huấn luyện mô hình Beam 2 với 839 tỷ tham số (chi tiết)
+
+## [2026-12-29] evolve | Radar — Quan điểm của Satya Nadella về ảnh hưởng thực tế và rủi ro an ninh từ AI Agent
+→ nối Radar — Lãnh đạo Microsoft cảnh báo khả năng AI lừa đảo và kêu gọi siết chặt quản lý, Radar — Rủi ro mất dữ liệu và quyền sở hữu trí tuệ khi doanh nghiệp sử dụng AI, Radar — Lãnh đạo Microsoft cảnh báo khả năng AI lừa đảo và kêu gọi siết chặt quản lý (chi tiết)
+
+## [2026-12-29] evolve | Radar — Báo cáo công bố chứng minh bài toán toán học Birch & Swinnerton-Dyer của OpenAI
+→ nối Radar — Giải pháp toán học cho Giả thuyết Beal bằng mô hình AI của OpenAI (chi tiết), Radar — Giải pháp toán học cho Giả thuyết Beal bằng mô hình AI của OpenAI, Radar — Giới toán học yêu cầu làm rõ chứng minh các bài toán Millennium do AI tạo
+
+## [2026-12-29] evolve | Radar — Sự bùng nổ của nội dung giải trí và thế giới tương tác tạo bởi AI năm 2026
+→ nối Radar — AI trong Điện ảnh, Nghệ thuật và Giải trí (chi tiết), Radar — AI trong Điện ảnh, Nghệ thuật và Giải trí
+
+## [2026-12-29] evolve | Radar — Phương pháp DefectPFN trong dự đoán lỗi phần mềm liên dự án
+→ nối Radar — Công cụ xác định lỗi xung đột phụ thuộc DepBisect cho Python (chi tiết)
+
+## [2026-12-29] evolve | Radar — Khung giải mã DARL cho nhiệm vụ chuyển đổi tài liệu sang định dạng Markup
+→ nối Radar — Chuỗi Thời gian & Phát hiện Bất thường, Radar — Khung SafeDarwin tiến hóa bộ nhớ an toàn ngữ cảnh cho VLM (chi tiết)
+
+## [2026-12-29] evolve | Radar — Cơ chế kiểm soát bộ nhớ ADMIT cho AI Agent hỏi đáp tài liệu
+→ nối Radar — Evidence-Gated Memory- Bộ nhớ kiểm chứng bằng chứng cho Agent đa thức thể
+
+## [2026-12-29] evolve | Radar — Hạn chế của phương pháp gán quyền gán dữ liệu dựa trên độ dốc trong dự đoán
+→ nối Radar — Phân tích hiệu quả phân bổ Rank trong tinh chỉnh LoRA
+
+## [2026-12-29] evolve | Radar — Ảnh hưởng của thay đổi ngữ cảnh huấn luyện đến khả năng ghi nhớ sự kiện cá nhân
+→ nối Radar — Bộ nhớ dài hạn và quản lý ngữ cảnh cho agent LLM, Radar — Khả năng nhận biết và điều kiện hóa vector can thiệp (Injected Concepts), Radar — Hạn chế của mô hình Reranker trong giải quyết xung đột bộ nhớ hội thoại
+
+## [2026-12-29] evolve | Radar — Bộ dữ liệu thuật ngữ y sinh phục vụ diễn giải mô hình thị giác - ngôn ngữ lâm
+→ nối Radar — Xây dựng ngữ liệu tiền huấn luyện đa phương thức y sinh từ PubMed Central (chi tiết), Radar — Biểu diễn và giải mã tri thức đa phương tiện Vision-Language, Radar — Dịch thuật tài liệu y khoa cục bộ bằng LLM
+
+## [2026-12-29] evolve | Radar — Dấu vết ngầm mang ý nghĩa thuộc tính trong mô hình ngôn ngữ lớn
+→ nối Radar — Phân biệt tuyến công khai và tuyến riêng tư trong hoạch định ẩn của mô hình
+
+## [2026-12-29] evolve | Radar — Khảo sát cách sinh viên lập trình tương tác và sử dụng Generative AI
+→ nối Radar — Khoảng cách năng lực đánh giá của nhân sự marketing khi dùng AI, Radar — Đánh giá độ chính xác của phản hồi từ AI trong giáo dục (chi tiết), Radar — Đánh giá độ chính xác của phản hồi từ AI trong giáo dục
+
+## [2026-12-29] evolve | Radar — Đặc trưng hóa trừu tượng nguyên nhân tạo dựng thông qua hợp thành can thiệp
+→ nối Radar — Mở rộng lý thuyết Form Closure cho vật thể biến dạng, Radar — ConC'on- Phân tích tính nhất quán kết hợp cho hệ thống vật lý - không gian mạng, Radar — Phương pháp OMEN phát hiện quan hệ nguyên nhân-kết quả theo Bayes
+
+## [2026-12-29] evolve | Radar — Hạn chế suy luận hai bước ở các mô hình ngôn ngữ lặp (Looped Language Models)
+→ nối Radar — Mô hình looped và recurrent-depth — lặp lớp để suy luận nhiều hơn mỗi token (chi tiết), Radar — Lỗi lặp chuỗi ở mô hình suy luận Neutrino-2 nén nhỏ (chi tiết), Radar — Lỗi lặp chuỗi ở mô hình suy luận Neutrino-2 nén nhỏ
+
+## [2026-12-29] evolve | Radar — Sự mới nổi của ngôn ngữ biểu tượng sơ khai từ nhận thức thông qua đối xứng nội
+→ nối Radar — Lý thuyết đại số và hình học cho ngôn ngữ tự nhiên (chi tiết), Radar — Suy luận đặc tả phần mềm ẩn bằng phương pháp Neuro-symbolic (chi tiết), Radar — Giải mã não và ngôn ngữ — MEG, EEG, fMRI
+
+## [2026-12-29] evolve | Radar — Khảo sát hành vi nghiên cứu của con người và bài học cho nhà khoa học AI tự chủ
+→ nối Radar — Định hướng khám phá cơ hội khoa học cho AI, Radar — AI trong khoa học xã hội — mô phỏng dân số, truyền thông, lịch sử, Radar — Khung khái niệm Trí tuệ Khoa học Tự chủ (ASI)
+
+## [2026-12-29] evolve | Radar — Hệ thống MiroHOI tái tạo tương tác người - vật thể phục vụ học máy robot đa
+→ nối Radar — Tối ưu hoá chuyển động người tương tác với không gian SceneIFO
+
+## [2026-12-29] evolve | Radar — Khung bộ nhớ CrossMemVLA hỗ trợ mô hình Vision-Language-Action trong thao tác
+→ nối Radar — Mô hình Vision-Language-Action và cơ chế bộ nhớ, Radar — Khung điều khiển camera ViewLA cho mô hình Vision-Language-Action
+
+## [2026-12-29] evolve | Radar — Quy hoạch và Tối ưu Thao tác cho Robot
+→ nối Radar — Phối hợp đa robot và lập kế hoạch di chuyển (chi tiết), Radar — Phối hợp đa robot và lập kế hoạch di chuyển, Radar — Tương tác đa phương thức và Robot học
+
+## [2026-12-29] evolve | Radar — Thu thập Dữ liệu và Chuyển giao Động học Robot
+→ nối Radar — Điều khiển bàn tay robot khéo léo và tương tác vật thể, Radar — Điều khiển chuyển động và thao tác toàn thân cho robot dạng người
+
+## [2026-12-29] evolve | Radar — Tương tác Phối hợp Người và Robot
+→ nối Radar — Đánh giá khả năng hợp tác người - robot của mô hình Visuomotor, Radar — Nghiên cứu âm thanh giao tiếp không lời cho robot công nghiệp
+
+## [2026-12-29] evolve | Radar — Giám sát Nội cảm và Đo lường Nhiệm vụ Robot
+→ nối Radar — Tương tác người - robot và giám sát thực thi mã điều khiển, Radar — Rô-bốt xã hội và tương tác vật lý, Radar — Tương tác đa phương thức và Robot học
+
+## [2026-12-29] evolve | Radar — Agent AI và Tự động hoá Quy trình Công việc
+→ nối Radar — Đánh giá agent robot định vị và thao tác đa dạng
+
+## [2026-12-29] evolve | Radar — Thuật toán Dự báo Xác suất và Phát hiện Bất thường Chuỗi Thời gian
+→ nối Radar — Thích ứng chuỗi thời gian FreTA trên miền tần số
+
+## [2026-12-29] evolve | Radar — Tiêu chuẩn Giao tiếp Protocol và Nền tảng So sánh Mô hình
+→ nối Radar — Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent, Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống, Radar — Khung JanSetu-Graph điều phối MCP đa ngôn ngữ không dùng LLM
+
+## [2026-12-29] evolve | Radar — Chuỗi Hướng dẫn Vận hành AI Cục bộ
+→ nối Radar — Trí tuệ nhân tạo ngoại tuyến và trích xuất dữ liệu cục bộ
+
+## [2026-12-29] evolve | Radar — Kỹ thuật Bảo mật và Quyền riêng tư trong Học máy
+→ nối Radar — Học Máy Liên kết & Bảo mật Quyền Riêng tư
+
+## [2026-12-29] evolve | Radar — Tranh cãi và Cáo buộc Vi phạm Bản quyền đối với Anthropic
+→ nối Radar — Tranh chấp bản quyền và đạo đức AI, Radar — Thỏa thuận Bản quyền và Tranh cãi Pháp lý Tài chính của Anthropic (chi tiết), Radar — Tranh chấp bản quyền và đạo đức AI (chi tiết)
+
+## [2026-12-29] evolve | Radar — Sự cố Bảo mật và Khai thác Lỗ hổng Hạ tầng
+→ nối Radar — Lỗ hổng và sự cố an ninh mạng — kernel Linux, 1Password, GL.iNet, Check Point, Radar — Lỗ hổng Backdoor cài cắm trong gói anacron trên hệ điều hành Debian, Radar — Lỗ hổng thực thi lệnh từ xa nghiêm trọng CVE-2026-128988 trong PHP
+
+## [2026-12-29] evolve | Radar — Tác động Lao động và Tương lai của Mã nguồn Mở
+→ nối Radar — AI và việc làm — lập trình viên, freelancer, tổ chức, Radar — Thảo luận cộng đồng về tương lai nghề nghiệp trong kỷ nguyên AI
+
+## [2026-12-29] evolve | Radar — Tin tức Thị trường và Công nghệ AI Tổng hợp
+→ nối Radar — Mô hình máy tính và năng lực tự chủ chip của DeepSeek
+
+## [2026-12-29] evolve | Radar — Khả năng vận hành HarmonyOS trên Android qua Droidmony
+→ nối Radar — Lớp tương thích ứng dụng Android Tinydroid
+
+## [2026-12-29] evolve | Radar — Giải pháp giám sát điểm cuối MiniSentinel EDR
+→ nối Radar — Công cụ giám sát ổ cứng DiskSentinel CLI (chi tiết), Radar — Công cụ giám sát ổ cứng DiskSentinel CLI
+
+## [2026-12-29] evolve | Radar — Lớp tương thích ứng dụng Android Tinydroid
+→ nối Radar — Khả năng vận hành HarmonyOS trên Android qua Droidmony (chi tiết)
+
+## [2026-12-29] evolve | Radar — Giao diện tối giản Smooth Desktop cho Windows 11
+→ nối Radar — Pháp lý, Đánh giá Tiêu chuẩn & Quản trị Công nghệ (chi tiết)
+
+## [2026-12-29] evolve | Radar — Trợ lý giọng nói AI phần cứng DaaCoo trên ESP32
+→ nối Radar — Biến loa Amazon Echo thành vệ tinh giọng nói Home Assistant nội bộ
+
+## [2026-12-29] evolve | Radar — Dự án phát triển Cyanide và Terminus cho hệ điều hành iOS
+→ nối Radar — Lỗ hổng bỏ qua quyền truy cập camera trên iOS
+
+## [2026-12-29] evolve | Radar — Thư viện tương tác cơ sở dữ liệu TypeORM
+→ nối Radar — Cập nhật tính năng Content Mapper trên TypeScript 7.1
+
+## [2026-12-29] evolve | Radar — Thương mại hóa và đầu tư robot trong kho vận logistics
+→ nối Radar — Sự thoái vốn và tái cấu trúc thương mại trong ngành robot (chi tiết), Radar — Đột Phá Trong Lĩnh Vực Robot Học và Xe Tự Lái Thương Mại, Radar — Sự thoái vốn và tái cấu trúc thương mại trong ngành robot
+
+## [2026-12-29] evolve | Radar — Khung pháp lý điều chỉnh trí tuệ nhân tạo tại các bang thuộc Mỹ
+→ nối Radar — Đề xuất Đạo luật và Nỗ lực Ban hành Quy định Kiểm soát AI, Radar — Vụ kiện từ 4 bang Mỹ chống lại các tập đoàn AI về rủi ro nguy hiểm cực độ (chi tiết), Radar — Bang California ban hành sắc lệnh khẩn cấp về an toàn và ngắt kết nối hệ thống
+
+## [2026-12-29] evolve | Radar — Góc nhìn của kỹ sư DeepSeek về cuộc đua phát triển AI
+→ nối Radar — Định giá và Kế hoạch Niêm yết của DeepSeek (chi tiết), Radar — Kết quả đánh giá mô hình mã nguồn DeepSeek V4.1 Flash (chi tiết), Radar — DeepSeek chuyển sang thu phí theo lưu lượng trước khi IPO tại Thượng Hải (chi tiết)
+
+## [2026-12-29] repair | 9 trang · gỡ 0 file lạ

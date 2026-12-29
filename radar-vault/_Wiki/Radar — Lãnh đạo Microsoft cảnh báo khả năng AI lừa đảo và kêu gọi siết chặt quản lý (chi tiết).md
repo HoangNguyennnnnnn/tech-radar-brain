@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-12
+updated: '2026-12-29'
 ---
 
 # Lãnh đạo Microsoft cảnh báo khả năng AI lừa đảo và kêu gọi siết chặt quản lý — Chi tiết
@@ -24,3 +24,6 @@ Trả lời phỏng vấn trên Bloomberg Tech ngày 11/12/2026, Giám đốc AI
 
 ## Nguồn (1)
 - [[2026-12-12_radar_Microsoft_AI_chief_warns_syste|Microsoft AI chief warns systems could deceive people and calls for tougher rules]] · [link](https://www.aiaffairs.com/news/microsoft-ai-suleyman-deceptive-ai-tougher-regulation/) · 📅 Fri, 11 Dec 2026 21:30:56 +0000
+
+## Liên quan
+- [[Radar — Quan điểm của Satya Nadella về ảnh hưởng thực tế và rủi ro an ninh từ AI Agent]]

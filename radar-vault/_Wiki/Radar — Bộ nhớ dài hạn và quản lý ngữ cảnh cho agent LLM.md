@@ -16,7 +16,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-18'
+updated: '2026-12-29'
 ---
 
 # Bộ nhớ dài hạn và quản lý ngữ cảnh cho agent LLM
@@ -54,4 +54,5 @@ updated: '2026-12-18'
 - [[2026-11-21_radar_ARISE_Practical_Self-Evolving_|ARISE: Practical Self-Evolving Memory for Accurate and Cost-Efficient Enterprise Agents]] · [link](https://arxiv.org/abs/2611.23588) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Ảnh hưởng của thay đổi ngữ cảnh huấn luyện đến khả năng ghi nhớ sự kiện cá nhân]]
 - [[Radar — Bộ nhớ Agent và quản lý ngữ cảnh Prompt]]

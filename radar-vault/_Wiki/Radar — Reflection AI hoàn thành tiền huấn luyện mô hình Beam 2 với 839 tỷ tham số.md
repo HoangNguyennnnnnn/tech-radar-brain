@@ -11,7 +11,7 @@ aliases:
 - GB300
 - MuonH
 - Mixture-of-Experts
-updated: '2026-12-23'
+updated: '2026-12-29'
 status: draft
 source_count: 1
 ---
@@ -35,4 +35,5 @@ source_count: 1
 - [[2026-12-10_radar_Reflection_AI_completes_pretra|Reflection AI completes pretraining for 839B-parameter Beam 2]] · [link](https://digestai.news/story/reflection-ai-completes-pretraining-for-839b-parameter-beam-2?utm_source=rss) · 📅 Mon, 07 Dec 2026 21:05:02 GMT
 
 ## Liên quan
+- [[Radar — Reflection AI ra mắt thông số và tối ưu hóa hạ tầng cho Beam 1.0]]
 - [[Radar — Xu hướng thị trường và Benchmark]]

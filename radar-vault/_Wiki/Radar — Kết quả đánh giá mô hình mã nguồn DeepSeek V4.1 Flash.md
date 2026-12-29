@@ -10,30 +10,35 @@ aliases:
 - Requesty Coding Benchmark
 - Claude Sonnet 5.5
 - GPT-6 Astra
-updated: '2026-12-23'
+- DeepSeek-V4.1-Flash
+- Agent Arena Index
+- Open-Weight Model
+- Pareto Frontier
+updated: '2026-12-29'
 status: draft
-source_count: 1
+source_count: 2
 ---
 
 # Kết quả đánh giá mô hình mã nguồn DeepSeek V4.1 Flash
 
-> 📄 Thông tin · 1 nguồn · 🗓 🆕 Mới 2026-12-17
+> 📄 Thông tin · 2 nguồn · 🗓 🔄 Cập nhật 2026-12-29
 
 ## Điểm chính
 
-- DeepSeek V4.1 Flash 1214 giải thành công 113/129 bài toán lập trình trên bảng xếp hạng Requesty Coding Benchmark.
-- Mô hình đồng hạng 4 cùng với các mô hình hàng đầu bao gồm Claude Sonnet 5.5 và GPT-6 Astra.
-- Chi phí chạy toàn bộ bài kiểm tra cho V4.1 Flash chỉ mất 14,86 USD (trung bình 0,115 USD cho mỗi tác vụ).
-- Chi phí vận hành thấp hơn đáng kể so với các dòng mô hình lớn như Claude Opus 5.5 và Gemini 4 Carbon.
+- DeepSeek-V4.1-Flash vươn lên vị trí thứ 2 trên bảng xếp hạng Agent Arena Index với 1.154 điểm.
+- Mô hình duy nhất thuộc nhóm mã nguồn mở (open-weight) nằm trên đường biên Pareto (Pareto frontier) của chỉ số.
+- Chi phí xử lý trung vị tăng nhẹ từ 0,15 USD lên 0,16 USD cho mỗi tác vụ.
+- Đánh giá dựa trên quy trình làm việc thực tế của agent qua hàng nghìn phiên làm việc đa bước.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Kết quả đánh giá mô hình mã nguồn DeepSeek V4.1 Flash (chi tiết)|Kết quả đánh giá mô hình mã nguồn DeepSeek V4.1 Flash — chi tiết]]
 
-## Nguồn (1)
+## Nguồn (2)
+- [[2026-12-29_radar_DeepSeek-V41-Flash_ranks_secon|DeepSeek-V4.1-Flash ranks second on Arena’s Agent Arena Index]] · [link](https://digestai.news/story/deepseek-v4-1-flash-ranks-second-on-arenas-agent-arena-index?utm_source=rss) · 📅 Mon, 28 Dec 2026 09:43:00 GMT
 - [[2026-12-17_radar_New_DeepSeek_Flash_beats_Sonne|New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark]] · [link](https://digestai.news/story/new-deepseek-flash-beats-sonnet-5-5-and-gpt-6-astra-on-our-coding-benc?utm_source=rss) · 📅 Wed, 16 Dec 2026 16:53:55 GMT
 
 ## Liên quan
-- [[Radar — Fireworks AI ra mắt hạ tầng suy luận Flex và Spot chi phí thấp]]
-- [[Radar — Phát triển mô hình AI và Hiệu năng]]
-- [[Radar — Tối ưu hóa mô hình và so sánh hiệu năng lập trình AI]]
+- [[Radar — Fireworks AI ra mắt hạ tầng suy luận Flex và Spot chi phí thấp (chi tiết)]]
+- [[Radar — Góc nhìn của kỹ sư DeepSeek về cuộc đua phát triển AI]]
+- [[Radar — Tối ưu hóa mô hình và so sánh hiệu năng lập trình AI (chi tiết)]]

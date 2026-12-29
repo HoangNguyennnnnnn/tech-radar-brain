@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - DeepSeek
 - Huawei
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-18'
+updated: '2026-12-29'
 ---
 
 # Mô hình máy tính và năng lực tự chủ chip của DeepSeek
@@ -35,6 +35,7 @@ updated: '2026-12-18'
 - [[2026-12-16_radar_DeepSeek_Still_Uses_Nvidia_Chi|DeepSeek Still Uses Nvidia Chips. What Does That Mean for China's AI Ambitions?]] · [link](https://www.theneuron.ai/news/deepseek-ai-model-nvidia-huawei-chips/) · 📅 2026-12-15T08:02:47.741Z
 
 ## Liên quan
+- [[Radar — Tin tức Thị trường và Công nghệ AI Tổng hợp]]
 - [[Radar — Tối ưu hóa Mô hình AI, Quantization và Kernel GPU (chi tiết)]]
 - [[Radar — Định giá và Kế hoạch Niêm yết của DeepSeek]]
 - [[Radar — Định giá và Kế hoạch Niêm yết của DeepSeek (chi tiết)]]

@@ -31,7 +31,7 @@ updated: '2026-12-28'
 - Google cập nhật chính sách cấm sử dụng Gemini (Carbon, Neon) để phá vỡ hoặc làm suy yếu các hệ thống mật mã tiêu chuẩn.
 - Động thái này đưa Google vào nhóm cùng với Anthropic và OpenAI trong việc thiết lập các rào cản an toàn cho AI.
 - Các hoạt động nghiên cứu [[Radar — Các nhà nghiên cứu mật mã phản đối chính sách hạn chế mô hình của OpenAI và|mật mã học]] mang tính phòng thủ, học thuật và chuyển đổi sang mã hóa hậu lượng tử vẫn được phép thực hiện.
-- Các hạn chế bao gồm cả việc ngăn chặn AI làm suy yếu các giả định toán học nền tảng của mật mã học.
+- Các hạn chế bao gồm cả việc ngăn chặn AI làm suy yếu các giả định toán học nền tảng của [[Radar — Các nhà nghiên cứu mật mã phản đối chính sách hạn chế mô hình của OpenAI và|mật mã học]].
 
 ## Chi tiết
 

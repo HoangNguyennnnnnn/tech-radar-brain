@@ -11,7 +11,7 @@ aliases:
 - Dynamic LoRA
 - Uniform Rank
 - Parameter Budget
-updated: '2026-12-27'
+updated: '2026-12-29'
 status: draft
 source_count: 1
 ---
@@ -35,6 +35,7 @@ source_count: 1
 - [[2026-12-15_radar_LoRA_Rank_Allocation_from_a_Se|LoRA Rank Allocation from a Searched Mixture of Three Layer Signals Gives No Gain over Uniform Rank: A Controlled Study]] · [link](https://arxiv.org/abs/2612.18087) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Hạn chế của phương pháp gán quyền gán dữ liệu dựa trên độ dốc trong dự đoán]]
 - [[Radar — Phân tích hiệu năng và hạn chế của các phương pháp sinh tham số LoRA]]
 - [[Radar — Tăng tốc suy luận LLM với phương pháp suy đoán nội tại SoloSpec]]
 - [[Radar — Hiện tượng Manifold Recrystallization gây suy giảm đột ngột an toàn và suy luận]]

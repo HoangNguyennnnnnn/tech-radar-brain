@@ -11,7 +11,7 @@ aliases:
 - MACMAT
 - PPO
 - Multi-Robot Coordination
-updated: '2026-12-15'
+updated: '2026-12-29'
 status: draft
 source_count: 4
 ---
@@ -38,4 +38,5 @@ source_count: 4
 - [[2026-12-15_radar_Mapless_Asynchronous_Coordinat|Mapless Asynchronous Coordination of Heterogeneous Robot Teams via Multi-Agent Reinforcement Learning]] · [link](https://arxiv.org/abs/2612.17761) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Quy hoạch và Tối ưu Thao tác cho Robot]]
 - [[Radar — Mô phỏng vật lý và chuyển giao Sim-to-Real cho robot]]

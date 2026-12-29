@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-summary]
-aliases: ["Oregon State University", "SHARE Lab", "UR5e", "Robot Communication", "Sound Profile", "Acoustic Social Cues"]
-updated: 2026-12-08
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-summary
+aliases:
+- Oregon State University
+- SHARE Lab
+- UR5e
+- Robot Communication
+- Sound Profile
+- Acoustic Social Cues
+updated: '2026-12-29'
 status: draft
 source_count: 1
 ---
@@ -23,3 +33,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-08_radar_The_Ups_and_Downs_of_Robot_Sou|The Ups and Downs of Robot Sounds]] · [link](https://spectrum.ieee.org/robot-sounds) · 📅 Sat, 05 Dec 2026 14:00:01 +0000
+
+## Liên quan
+- [[Radar — Tương tác Phối hợp Người và Robot]]

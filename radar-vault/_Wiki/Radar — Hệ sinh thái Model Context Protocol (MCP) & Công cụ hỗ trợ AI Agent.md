@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Model Context Protocol
 - MCP
@@ -17,8 +18,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: 2026-12-03
+updated: '2026-12-29'
 ---
 
 # Hệ sinh thái Model Context Protocol (MCP) & Công cụ hỗ trợ AI Agent
@@ -78,6 +78,7 @@ updated: 2026-12-03
 - [[2026-09-08_radar_ahujasidblender-mcp|ahujasid/blender-mcp]] · [link](https://github.com/ahujasid/blender-mcp)
 
 ## Liên quan
+- [[Radar — Tiêu chuẩn Giao tiếp Protocol và Nền tảng So sánh Mô hình]]
 - [[Radar — Giao thức MCP (Model Context Protocol) & Ứng dụng Bảo mật, Tích hợp Hệ thống]]
 - [[Radar — Quản lý Cơ sở dữ liệu tích hợp AI và Giao thức MCP (AI-powered Databases &]]
 - [[Radar — Hệ sinh thái AI Agent & MCP (Model Context Protocol)]]

@@ -25,7 +25,7 @@ updated: '2026-10-10'
 
 - **Rust chiếm ưu thế**: Hàng loạt công cụ hệ thống (Rūsternetes, OpenLogi, ast-grep, Nushell) được viết lại bằng Rust để tăng độ an toàn và tốc độ.
 - **Quản lý tài nguyên**: Các dự án như Nx (monorepo), Prisma (ORM), và Immich (quản lý ảnh) tập trung vào việc tối ưu hóa quy trình làm việc cho nhà phát triển.
-- **Công cụ chuyên biệt**: Các dự án như [[Radar — Công nghệ Tạo hình 3D, Video & Đồ họa|GeoLibre]] (GIS), OpenReel ([[Radar — Quản lý nội dung & Tự động hóa truyền thông|video editor]]), và [[Radar — Công cụ Chuyên biệt- Tài chính, An ninh mạng & Quản lý Tài sản|Seerr]] (media manager) cho thấy xu hướng đưa các ứng dụng phức tạp lên trình duyệt (browser-based) nhờ [[Radar — Công cụ lập trình & Quản lý dự án thế hệ mới|WebGPU]].
+- **Công cụ chuyên biệt**: Các dự án như [[Radar — Công nghệ Tạo hình 3D, Video & Đồ họa|GeoLibre]] (GIS), OpenReel ([[Radar — Quản lý nội dung & Tự động hóa truyền thông|video editor]]), và [[Radar — Công cụ Chuyên biệt- Tài chính, An ninh mạng & Quản lý Tài sản|Seerr]] (media manager) cho thấy xu hướng đưa các ứng dụng phức tạp lên trình duyệt ([[Radar — Nền tảng phân tích tệp PCAP trực tiếp PacketTriage|browser-based]]) nhờ [[Radar — Công cụ lập trình & Quản lý dự án thế hệ mới|WebGPU]].
 
 ## Chi tiết
 

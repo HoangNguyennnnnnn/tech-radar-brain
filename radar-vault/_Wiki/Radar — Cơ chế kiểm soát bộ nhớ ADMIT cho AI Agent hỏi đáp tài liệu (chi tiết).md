@@ -16,7 +16,7 @@ updated: 2026-12-29
 
 ## Tổng hợp đầy đủ
 
-Trong các tác vụ hỏi đáp tài liệu ([[Radar — Cơ chế kiểm soát bộ nhớ ADMIT cho AI Agent hỏi đáp tài liệu|Document QA]]), các AI agent thường có thói quen đưa các câu trả lời trung gian chưa được xác minh vào bộ nhớ tái sử dụng, dẫn đến sai sót dây chuyền ở các bước sau. Nghiên cứu (arXiv:2612.18217v1) giới thiệu ADMIT – khung kiểm soát nhập bộ nhớ dựa trên bằng chứng (ECMA) giúp tách biệt câu trả lời đầu ra tạm thời với bộ nhớ có thể tái sử dụng.
+Trong các tác vụ hỏi đáp tài liệu ([[Radar — Cơ chế kiểm soát bộ nhớ ADMIT cho AI Agent hỏi đáp tài liệu|Document QA]]), các [[AI Agent]] thường có thói quen đưa các câu trả lời trung gian chưa được xác minh vào bộ nhớ tái sử dụng, dẫn đến sai sót dây chuyền ở các bước sau. Nghiên cứu (arXiv:2612.18217v1) giới thiệu ADMIT – khung kiểm soát nhập bộ nhớ dựa trên bằng chứng (ECMA) giúp tách biệt câu trả lời đầu ra tạm thời với bộ nhớ có thể tái sử dụng.
 
 ADMIT kiểm tra xem từng giá trị đề xuất có xuất hiện trong đoạn văn bản người đọc nhìn thấy hay không và chỉ cho phép tối đa một lần đọc lại. Nếu giá trị không qua được kiểm tra sau khi đọc lại, nó sẽ bị chặn khỏi bộ nhớ tái sử dụng. Kết quả thử nghiệm trên 18 đường ống truy xuất và 5 tập dữ liệu cho thấy ADMIT xóa bỏ hoàn toàn hiện tượng nhiễm từ vựng (từ 13,67% xuống 0%), đồng thời tăng điểm số trung bình thêm 3,50 điểm phần trăm so với chính sách lưu trữ tự do.
 

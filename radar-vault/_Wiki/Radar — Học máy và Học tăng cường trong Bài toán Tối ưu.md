@@ -9,7 +9,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-12'
+updated: '2026-12-30'
 ---
 
 # Học máy và Học tăng cường trong Bài toán Tối ưu
@@ -36,6 +36,7 @@ updated: '2026-12-12'
 - [[2026-07-02_radar_Contextual_Slate_GLM_Bandits_w|Contextual Slate GLM Bandits with Limited Adaptivity]] · [link](https://arxiv.org/abs/2606.31449) · 📅 Wed, 01 Jul 2026 00:00:00 -0400
 
 ## Liên quan
+- [[Radar — Nghiên cứu và Phương pháp luận]]
 - [[Radar — Phương pháp tối ưu hóa và suy luận đa phương thức]]
 - [[Radar — Nghiên cứu và Phát triển AI (Kỹ thuật)]]
 - [[Radar — Hệ thống Gợi ý và Giảm thiểu Định kiến trong Học máy]]

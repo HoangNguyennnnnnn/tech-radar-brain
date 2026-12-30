@@ -11,7 +11,7 @@ aliases:
 - NVMe
 - SSD
 - Windows
-updated: '2026-12-29'
+updated: '2026-12-30'
 status: draft
 source_count: 1
 ---
@@ -36,4 +36,5 @@ source_count: 1
 - [[2026-12-29_radar_kathaleenprahmDisk-sentinel-cl|kathaleenprahm/Disk-sentinel-cli]] · [link](https://github.com/kathaleenprahm/Disk-sentinel-cli) · 📅 2026-12-28T16:03:49Z
 
 ## Liên quan
+- [[Radar — Bộ công cụ bảo mật hệ thống Windows PrivEscAuditor và ClipboardCryptoGuard]]
 - [[Radar — Giải pháp giám sát điểm cuối MiniSentinel EDR]]

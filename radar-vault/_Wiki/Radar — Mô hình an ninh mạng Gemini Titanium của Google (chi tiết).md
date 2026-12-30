@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 7
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-12-18'
+updated: '2026-12-30'
 ---
 
 # Mô hình an ninh mạng Gemini Titanium của Google — Chi tiết
@@ -36,4 +36,5 @@ updated: '2026-12-18'
 - [[2026-12-17_radar_Gemini_Titanium|Gemini Titanium]] · [link](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/) · 📅 Wed, 16 Dec 2026 16:03:28 +0000
 
 ## Liên quan
+- [[Radar — Sự cố rò rỉ mã nguồn mô hình Gemini 4 của Google]]
 - [[Radar — Quỹ hỗ trợ xác minh giả thuyết khoa học của Google.org]]

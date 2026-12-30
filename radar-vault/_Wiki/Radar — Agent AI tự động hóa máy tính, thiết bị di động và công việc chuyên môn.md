@@ -40,7 +40,7 @@ updated: '2026-12-27'
 - agent-desktop cung cấp giao diện CLI/C trên macOS, Windows và Linux giúp agent đọc cấu trúc cây hỗ trợ truy cập ([[Radar — Agent AI và Tự động hoá Quy trình Công việc|accessibility tree]]) của OS để thao tác ứng dụng.
 - Skill Recorder của Microsoft ghi lại hành động của người dùng trên màn hình và tự động chuyển thành quy trình Skill/Automation tái sử dụng cho agent.
 - Khung điều khiển thiết bị thực không cần bẻ khóa (jailbreak) hay cài app trên điện thoại (Phone Harness).
-- Công cụ CLI chuyển đổi giao diện hệ điều hành máy tính thành dạng Accessibility Tree định dạng [[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động|JSON]] cho agent tương tác trực tiếp (agent-desktop).
+- Công cụ CLI chuyển đổi giao diện hệ điều hành máy tính thành dạng [[Radar — Agent AI và Tự động hoá Quy trình Công việc|Accessibility Tree]] định dạng [[Radar — Công cụ Xử lý Dữ liệu, Trích xuất và Giao dịch Tự động|JSON]] cho agent tương tác trực tiếp (agent-desktop).
 - Ứng dụng ghi lại thao tác màn hình để tự động chuyển thành quy trình/kỹ năng (Skill) cho AI (Skill Recorder).
 - Hỗ trợ đa nền tảng gồm [[Radar — Công Cụ Tối Ưu Hệ Điều Hành, Mạng & Tối Ưu Máy Tính|macOS]], [[Radar — Hệ điều hành & Tương tác người dùng|Windows]], Linux, [[Radar — Giải pháp Ký Tài liệu Mở & Kiểm tra Tuân thủ Cửa hàng Ứng dụng|iOS]] và [[Radar — Trợ lý AI Instinct mở rộng trên Ứng dụng Nhắn tin|Android]].
 

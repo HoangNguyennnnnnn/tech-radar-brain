@@ -1,5 +1,8 @@
 ---
-aliases: ["Not-Just-X", "Claude Plugin", "Anti-slop"]
+aliases:
+- Not-Just-X
+- Claude Plugin
+- Anti-slop
 source_count: 1
 status: draft
 tags:
@@ -18,7 +21,7 @@ updated: 2026-12-29
 ## Điểm chính
 
 - Not-Just-X là tiện ích mở rộng (plugin) dành cho Claude nhằm loại bỏ nội dung rác (anti-slop).
-- Dự án cấu trúc hệ thống gồm agent, bộ công cụ (tools), kỹ năng (skills) và khung đánh giá (evals).
+- Dự án cấu trúc hệ thống gồm agent, bộ công cụ (tools), kỹ năng ([[Radar — Tùy chỉnh và Mở rộng Khả năng AI|skills]]) và khung đánh giá (evals).
 - Hỗ trợ tài liệu [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] gồm tiếng Anh, Tây Ban Nha, Indonesia, Mã Lai, Nhật và Trung.
 - Tích hợp các công cụ thử nghiệm (experiments) và kiểm thử tự động.
 

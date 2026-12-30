@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-18
+updated: '2026-12-30'
 ---
 
 # Mô hình sở hữu và kiểm soát máy chủ AI tại nước ngoài của Nvidia — Chi tiết
@@ -24,3 +24,6 @@ Nvidia đang đàm phán một đề xuất thương mại mới với các nhà
 
 ## Nguồn (1)
 - [[2026-12-18_radar_Nvidia_proposes_to_own_oversea|Nvidia proposes to own overseas AI servers and share rental revenue]] · [link](https://www.aiaffairs.com/corporate/nvidia-overseas-server-revenue-sharing-cloud-providers/) · 📅 Thu, 17 Dec 2026 21:25:55 +0000
+
+## Liên quan
+- [[Radar — Nvidia- Từ chip sang mô hình AI và chiến lược đầu tư]]

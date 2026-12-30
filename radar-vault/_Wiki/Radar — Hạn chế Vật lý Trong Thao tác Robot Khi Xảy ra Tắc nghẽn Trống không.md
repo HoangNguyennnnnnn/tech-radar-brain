@@ -12,7 +12,7 @@ aliases:
 - Robotic Arm
 - Computer-Use Agents
 - VLA Models
-updated: '2026-12-18'
+updated: '2026-12-30'
 status: draft
 source_count: 1
 ---
@@ -41,6 +41,7 @@ source_count: 1
 - [[2026-12-18_radar_Where_Does_Cluttered_Manipulat|Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++]] · [link](https://arxiv.org/abs/2612.25782) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tối ưu hóa suy luận thời gian thực 60 Hz cho mô hình robot pi_0.5]]
 - [[Radar — Lỗ hổng an ninh mạng Action-in-Transit trong điều khiển robot từ xa]]
 - [[Radar — Robot thao tác và lập kế hoạch vật lý dựa trên mô hình VLA]]
 - [[Radar — Hạn chế Kiến trúc Xử lý Tách rời trên Robot Xã hội]]

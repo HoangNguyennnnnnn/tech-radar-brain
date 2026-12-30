@@ -11,7 +11,7 @@ aliases:
 - ReTime
 - GCSL
 - Positional Debias
-updated: '2026-12-28'
+updated: '2026-12-30'
 status: draft
 source_count: 15
 ---
@@ -49,4 +49,5 @@ source_count: 15
 - [[2026-12-23_radar_Same_Objective_Different_Momen|Same Objective, Different Moments: Residual-Guided Temporal Resampling for VLA Continuation]] · [link](https://arxiv.org/abs/2612.32184) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Nghiên cứu và Phương pháp luận]]
 - [[Radar — Phương pháp tối ưu hóa và suy luận đa phương thức]]

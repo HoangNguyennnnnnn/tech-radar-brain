@@ -11,7 +11,7 @@ aliases:
 - Trajectory Optimization
 - Lunar Flyby
 - Discrete Flow Matching
-updated: '2026-12-27'
+updated: '2026-12-30'
 status: draft
 source_count: 2
 ---
@@ -35,6 +35,7 @@ source_count: 2
 - [[2026-12-04_radar_Flow_Matching-Based_Surrogate_|Flow Matching-Based Surrogate Model for Solar-Perturbed Lunar Flyby Tours]] · [link](https://arxiv.org/abs/2612.03631) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình robot nền tảng DM1-Flash cho thao tác khéo léo]]
 - [[Radar — Bộ suy luận lại MCMC cho mô hình Discrete Diffusion]]
 - [[Radar — Mô hình Sinh Khuếch tán và Tối ưu hoá Sampling]]
 - [[Radar — Tối ưu hóa Bayes đa độ chính xác SA-MFBO cho bài toán số chiều cao]]

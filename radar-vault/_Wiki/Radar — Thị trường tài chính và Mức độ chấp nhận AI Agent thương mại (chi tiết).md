@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-12-27
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+updated: '2026-12-30'
 status: draft
 source_count: 2
 ---
@@ -19,3 +23,6 @@ Hoạt động thương mại và giá trị vốn hóa của các công ty AI h
 ## Nguồn (2)
 - [[2026-12-27_radar_Anthropic_stock_hits_15705_as_|Anthropic stock hits $157.05 as short interest reaches 19.45% of float]] · [link](https://digestai.news/story/anthropic-stock-rises-91-7-in-a-month-to-157-05?utm_source=rss) · 📅 Fri, 25 Dec 2026 06:10:00 GMT
 - [[2026-12-27_radar_Metas_Muse_AI_agent_reaches_92|Meta's Muse AI agent reaches 9.2 million daily users]] · [link](https://digestai.news/story/meta-s-muse-ai-agent-reaches-9-2-million-daily-users?utm_source=rss) · 📅 Sat, 26 Dec 2026 04:59:00 GMT
+
+## Liên quan
+- [[Radar — Anthropic gia nhập chỉ số Nasdaq 100 và điều chỉnh cấu trúc công ty]]

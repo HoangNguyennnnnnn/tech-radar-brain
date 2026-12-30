@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-type: note
-updated: 2026-11-01
+updated: '2026-12-30'
 ---
 
 # Công cụ Chỉnh sửa Video/Audio Lossless — Chi tiết
@@ -20,3 +20,6 @@ updated: 2026-11-01
 
 ## Nguồn (1)
 - [[2026-10-22_radar_mifilossless-cut|mifi/lossless-cut]] · [link](https://github.com/mifi/lossless-cut)
+
+## Liên quan
+- [[Radar — Trình biên tập video mã nguồn mở CanCut cho Windows và Android]]

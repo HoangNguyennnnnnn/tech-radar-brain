@@ -12,7 +12,7 @@ aliases:
 - Deepfake
 - Mật mã gia đình
 - Giả mạo giọng nói
-updated: '2026-12-21'
+updated: '2026-12-30'
 status: draft
 source_count: 2
 ---
@@ -37,4 +37,5 @@ source_count: 2
 - [[2026-12-21_radar_Families_should_adopt_a_safe_w|Families should adopt a safe word to protect against AI scams, experts say]] · [link](https://digestai.news/story/families-should-adopt-a-safe-word-to-protect-against-ai-scams-experts?utm_source=rss) · 📅 Sun, 20 Dec 2026 07:00:03 GMT
 
 ## Liên quan
+- [[Radar — Thách thức trong việc thực thi đóng dấu mờ và quản lý mô hình AI tại California]]
 - [[Radar — Google nâng cấp công cụ kiểm định SynthID và phát hành dịch vụ Verify AI]]

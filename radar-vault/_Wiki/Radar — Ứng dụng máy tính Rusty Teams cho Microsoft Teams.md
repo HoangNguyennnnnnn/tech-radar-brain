@@ -1,8 +1,16 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Rusty Teams", "Microsoft Teams", "Rust", "Desktop Client"]
-updated: 2026-12-17
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Rusty Teams
+- Microsoft Teams
+- Rust
+- Desktop Client
+updated: '2026-12-30'
 status: draft
 source_count: 1
 ---
@@ -25,3 +33,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-17_radar_danieldaeschlerusty-teams|danieldaeschle/rusty-teams]] · [link](https://github.com/danieldaeschle/rusty-teams)
+
+## Liên quan
+- [[Radar — Các phần mềm ứng dụng desktop mã nguồn mở phát triển bằng ngôn ngữ Rust]]

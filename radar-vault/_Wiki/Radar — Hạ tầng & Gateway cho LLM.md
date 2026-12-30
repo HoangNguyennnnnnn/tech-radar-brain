@@ -35,7 +35,7 @@ updated: 2026-12-03
 - ZLUDA tiếp tục duy trì khả năng chạy các tác vụ CUDA của [[NVIDIA]] trên phần cứng GPU AMD.
 - Các công cụ dòng lệnh (CLI) giúp chuẩn hóa thao tác lập trình AI qua nhiều backend mô hình khác nhau.
 - Xuất hiện các Gateway tập trung hỗ trợ định tuyến, kiểm soát ngân sách và tương thích API OpenAI/Anthropic.
-- Tối ưu hóa hạ tầng suy luận (inference) bằng Rust và gRPC để tận dụng tối đa GPU/CPU.
+- Tối ưu hóa hạ tầng suy luận ([[Radar — Chip AI Jalapeño của OpenAI|inference]]) bằng Rust và gRPC để tận dụng tối đa GPU/CPU.
 - Microsoft cập nhật BitNet với các mô hình [[Radar — Nghiên cứu RAG và truy xuất — mâu thuẫn tri thức, embedding, reranker|Embedding]] 1-bit và engine [[Radar — AI giọng nói — nhận dạng đa ngôn ngữ, đánh giá thực thể, agent giọng nói|ASR]] chạy cực nhanh trên CPU.
 
 ## Chi tiết

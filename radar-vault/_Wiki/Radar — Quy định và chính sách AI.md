@@ -11,7 +11,7 @@ aliases:
 - KOMCA
 - Data Center
 - AI Regulation
-updated: '2026-12-27'
+updated: '2026-12-30'
 status: draft
 source_count: 6
 ---
@@ -42,6 +42,7 @@ source_count: 6
 - [[2026-12-25_radar_KOMCA_to_register_human_parts_|KOMCA to register human parts of AI-assisted songs]] · [link](https://www.aiaffairs.com/government/komca-ai-assisted-songs-human-royalties-january-2027/) · 📅 Thu, 24 Dec 2026 13:40:55 +0000
 
 ## Liên quan
+- [[Radar — Thách thức trong việc thực thi đóng dấu mờ và quản lý mô hình AI tại California]]
 - [[Radar — Trung Quốc đẩy nhanh khung pháp lý về dữ liệu huấn luyện AI]]
 - [[Radar — Quy định, Đạo đức và Tác động xã hội]]
 - [[Radar — Tranh Chấp Pháp Lý Về Bản Quyền, Quyền Sớm Trẻ Em và AI Trong Giáo Dục]]

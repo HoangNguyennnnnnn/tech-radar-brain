@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-updated: '2026-12-29'
+updated: '2026-12-30'
 ---
 
 # Đề xuất Đạo luật và Nỗ lực Ban hành Quy định Kiểm soát AI
@@ -41,6 +41,7 @@ updated: '2026-12-29'
 - [[2026-12-09_radar_Nature_calls_for_binding_inter|Nature calls for binding international AI safety rules in 2027]] · [link](https://digestai.news/story/nature-calls-for-binding-international-ai-safety-rules-in-2027?utm_source=rss) · 📅 Tue, 08 Dec 2026 00:00:00 GMT
 
 ## Liên quan
+- [[Radar — Phiên điều trần an toàn AI của Hạ viện Mỹ với lãnh đạo các tập đoàn công nghệ]]
 - [[Radar — Khung pháp lý điều chỉnh trí tuệ nhân tạo tại các bang thuộc Mỹ]]
 - [[Radar — OpenAI đề xuất thành lập Cơ quan An toàn AI Liên bang]]
 - [[Radar — Khung Đạo luật Quyền AI (AI Bill of Rights) của Hạ viện Mỹ]]

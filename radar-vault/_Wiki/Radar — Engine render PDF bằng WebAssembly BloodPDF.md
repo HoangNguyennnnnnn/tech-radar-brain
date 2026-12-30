@@ -13,7 +13,7 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: 2026-12-29
+updated: '2026-12-30'
 ---
 
 # Engine render PDF bằng WebAssembly BloodPDF
@@ -25,7 +25,7 @@ updated: 2026-12-29
 - BloodPDF (v1.2.3) là engine chuyển đổi HTML5/CSS3 Paged Media sang định dạng PDF 1.7 thuần mã Blood.
 - Hoạt động hoàn toàn trên WebAssembly (Wasm) không yêu cầu host imports, không phụ thuộc C và không có khối mã unsafe.
 - Cung cấp tính năng xem trước PDF 1.7 tức thì và chỉnh sửa trực tiếp trên trình duyệt.
-- Tích hợp sẵn 13 mẫu bản in sản xuất bao gồm hóa đơn SaaS, báo cáo tài chính, tài liệu đa ngôn ngữ UTF-8 và văn bản [[Radar — LLM và agent trong thiết kế, kiểm chứng phần cứng|RTL]] (Ả Rập/Ba Tư).
+- Tích hợp sẵn 13 mẫu bản in sản xuất bao gồm hóa đơn SaaS, báo cáo tài chính, tài liệu [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ|đa ngôn ngữ]] UTF-8 và văn bản [[Radar — LLM và agent trong thiết kế, kiểm chứng phần cứng|RTL]] (Ả Rập/Ba Tư).
 - Thử nghiệm tải cao với tài liệu dài 50 đến 100 trang.
 
 ## Chi tiết
@@ -34,3 +34,6 @@ updated: 2026-12-29
 
 ## Nguồn (1)
 - [[2026-12-29_radar_ilyasakinbloodpdf|ilyasakin/bloodpdf]] · [link](https://github.com/ilyasakin/bloodpdf) · 📅 2026-12-28T00:48:47Z
+
+## Liên quan
+- [[Radar — Các ứng dụng giao diện và công cụ phần mềm viết bằng ngôn ngữ lập trình Blood]]

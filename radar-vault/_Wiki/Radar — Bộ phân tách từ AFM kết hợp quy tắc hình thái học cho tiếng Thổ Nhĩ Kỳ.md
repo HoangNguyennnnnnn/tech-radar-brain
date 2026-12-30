@@ -1,8 +1,16 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["AFM Tokenizer", "Turkish NLP", "Morphological Tokenization", "Subword Learning"]
-updated: 2026-12-27
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- AFM Tokenizer
+- Turkish NLP
+- Morphological Tokenization
+- Subword Learning
+updated: '2026-12-30'
 status: draft
 source_count: 1
 ---
@@ -24,3 +32,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-23_radar_An_Optimized_Tokenization_Meth|An Optimized Tokenization Method for Turkish Based on Frequency and Morphological Rules]] · [link](https://arxiv.org/abs/2612.32311) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Mô hình MoganOCR-TR và bộ đánh giá OCR tiếng Thổ Nhĩ Kỳ TurkishOCR-Bench]]

@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-07
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-12-30'
 status: draft
 source_count: 1
 ---
@@ -18,3 +22,6 @@ Theo phản ánh từ cộng đồng phát triển trên nền tảng X (tài kh
 
 ## Nguồn (1)
 - [[2026-12-07_radar_Claude_now_burns_your_own_toke|Claude now burns your own tokens preparing bug reports for Anthropic]] · [link](https://twitter.com/game00dev/status/2129709935953076495) · 📅 Sun, 06 Dec 2026 22:53:09 +0000
+
+## Liên quan
+- [[Radar — Ghi nhận về việc Claude tự động kiểm tra máy tính cá nhân]]

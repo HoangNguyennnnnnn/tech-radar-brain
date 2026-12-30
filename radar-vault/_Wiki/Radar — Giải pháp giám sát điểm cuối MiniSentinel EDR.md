@@ -1,5 +1,10 @@
 ---
-aliases: ["MiniSentinel EDR", "Cybersecurity", "Windows", "MITRE ATT&CK"]
+type: note
+aliases:
+- MiniSentinel EDR
+- Cybersecurity
+- Windows
+- MITRE ATT&CK
 source_count: 1
 status: draft
 tags:
@@ -7,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-29'
+updated: '2026-12-30'
 ---
 
 # Giải pháp giám sát điểm cuối MiniSentinel EDR
@@ -31,5 +35,6 @@ updated: '2026-12-29'
 - [[2026-12-29_radar_kathaleenprahmSentinel-edr-lit|kathaleenprahm/Sentinel-edr-lite]] · [link](https://github.com/kathaleenprahm/Sentinel-edr-lite) · 📅 2026-12-28T16:19:21Z
 
 ## Liên quan
+- [[Radar — Bộ công cụ bảo mật hệ thống Windows PrivEscAuditor và ClipboardCryptoGuard]]
 - [[Radar — Công cụ giám sát ổ cứng DiskSentinel CLI]]
 - [[Radar — Công cụ giám sát ổ cứng DiskSentinel CLI (chi tiết)]]

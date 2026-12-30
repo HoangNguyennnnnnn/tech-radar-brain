@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-27
+updated: '2026-12-30'
 ---
 
 # BlitzGS: 3D Gaussian Splatting quy mô thành phố — Chi tiết
@@ -22,3 +22,6 @@ Huấn luyện cảnh 3D cỡ đại như thành phố tốn nhiều tài nguyê
 
 ## Nguồn (1)
 - [[2026-12-26_radar_BlitzGS_City-Scale_Gaussian_Sp|BlitzGS: City-Scale Gaussian Splatting at Lightning Speed]] · [link](https://arxiv.org/abs/2605.13794) · 📅 Fri, 25 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Thuật toán FlashSfM tái dựng 3D siêu nhanh cho 3D Gaussian Splatting]]

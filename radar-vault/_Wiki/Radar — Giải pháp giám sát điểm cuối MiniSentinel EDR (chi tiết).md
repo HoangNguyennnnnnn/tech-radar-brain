@@ -18,7 +18,7 @@ updated: 2026-12-29
 
 [[Radar — Giải pháp giám sát điểm cuối MiniSentinel EDR|MiniSentinel EDR]] v1.0.0 (tài khoản kathaleenprahm) là công cụ an ninh mạng dạng tác tử (agent) giúp phát hiện và phản ứng sự cố trên điểm cuối Windows. Phần mềm sử dụng dữ liệu WMI/CIM native của Windows để theo dõi quá trình khởi tạo tiến trình và tham số dòng lệnh theo chu kỳ 1.5 giây. 
 
-Hệ thống tập trung phát hiện các kỹ thuật tấn công phổ biến gồm: tập lệnh PowerShell bị xáo trộn hoặc mã hóa Base64, các công cụ hệ thống bị lợi dụng (LOLBins như `mshta.exe` hoặc `certutil -urlcache`), cùng các hành động chuẩn bị mã hóa của ransomware như gọi lệnh `vssadmin delete shadows`. Khi kích hoạt cờ `--kill`, phần mềm sẽ chuyển sang chế độ Active Containment và ngay lập tức chấm dứt tiến trình vi phạm khi phát hiện hành vi nguy hiểm.
+Hệ thống tập trung phát hiện các kỹ thuật tấn công phổ biến gồm: tập lệnh PowerShell bị xáo trộn hoặc mã hóa Base64, các công cụ hệ thống bị lợi dụng (LOLBins như `mshta.exe` hoặc `certutil -urlcache`), cùng các hành động chuẩn bị mã hóa của [[Ransomware]] như gọi lệnh `vssadmin delete shadows`. Khi kích hoạt cờ `--kill`, phần mềm sẽ chuyển sang chế độ Active Containment và ngay lập tức chấm dứt tiến trình vi phạm khi phát hiện hành vi nguy hiểm.
 
 ---
 

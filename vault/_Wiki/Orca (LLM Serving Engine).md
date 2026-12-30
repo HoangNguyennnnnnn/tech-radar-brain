@@ -7,7 +7,7 @@ sources:
 updated: '2026-12-06'
 status: draft
 source_count: 1
-aliases: ["Orca Serving Engine", "Orca LLM Serving Engine", "Orca"]
+aliases: ["Orca Serving Engine", "Orca LLM Serving Engine"]
 summary: "Orca là hệ thống LLM serving quản lý bộ nhớ đệm KV Cache dựa trên chiến lược dự trữ không gian theo lũy thừa của 2 hoặc tối đa."
 ---
 

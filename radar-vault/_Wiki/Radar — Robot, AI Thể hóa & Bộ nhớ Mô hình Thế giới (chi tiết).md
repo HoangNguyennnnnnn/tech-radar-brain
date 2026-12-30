@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-26
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-30'
 status: draft
 source_count: 35
 ---
@@ -71,3 +75,6 @@ source_count: 35
 - [[2026-12-04_radar_DuAG_Dual-Path_Hopfield_Attent|DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies]] · [link](https://arxiv.org/abs/2612.03855) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_DUNE_Keeping_Derived_Memories_|DUNE: Keeping Derived Memories Consistent with Changing Facts]] · [link](https://arxiv.org/abs/2612.03740) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_CALICO_Why_Planning_Agents_Bec|CALICO: Why Planning Agents Become Overconfident When Composing Heterogeneous World Models]] · [link](https://arxiv.org/abs/2612.03945) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Robot học và Điều khiển Embodied AI]]

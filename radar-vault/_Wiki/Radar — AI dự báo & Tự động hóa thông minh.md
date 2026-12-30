@@ -26,7 +26,7 @@ updated: '2026-08-25'
 - Các engine dự báo dựa trên swarm intelligence (trí tuệ bầy đàn) như MiroFish cho phép mô phỏng các kịch bản tương lai.
 - Xu hướng xây dựng "bộ não cá nhân" (OpenHuman, OpenViking) giúp AI ghi nhớ và quản lý ngữ cảnh cuộc sống/công việc của người dùng.
 - Các công cụ tự động hóa workflow (n8n) và kết nối internet cho agent (Agent Reach) giúp AI thực hiện các tác vụ thực tế phức tạp.
-- FastVideo tập trung vào việc tăng tốc tạo video bằng AI thông qua các framework inference tối ưu.
+- FastVideo tập trung vào việc tăng tốc tạo video bằng AI thông qua các framework [[Radar — Chip AI Jalapeño của OpenAI|inference]] tối ưu.
 
 ## Chi tiết
 

@@ -11,7 +11,7 @@ aliases:
 - Agentic Shopping
 - AI Valuation
 - Daily Active Users
-updated: '2026-12-27'
+updated: '2026-12-30'
 status: draft
 source_count: 2
 ---
@@ -35,6 +35,7 @@ source_count: 2
 - [[2026-12-27_radar_Metas_Muse_AI_agent_reaches_92|Meta's Muse AI agent reaches 9.2 million daily users]] · [link](https://digestai.news/story/meta-s-muse-ai-agent-reaches-9-2-million-daily-users?utm_source=rss) · 📅 Sat, 26 Dec 2026 04:59:00 GMT
 
 ## Liên quan
+- [[Radar — Anthropic gia nhập chỉ số Nasdaq 100 và điều chỉnh cấu trúc công ty]]
 - [[Radar — Mức độ tăng trưởng ứng dụng đại lý AI trong nghiên cứu nội bộ Anthropic (chi tiết)]]
 - [[Radar — Anthropic gia nhập chỉ số Nasdaq 100 và điều chỉnh cấu trúc công ty (chi tiết)]]
 - [[Radar — Kinh tế AI và Tăng trưởng doanh nghiệp]]

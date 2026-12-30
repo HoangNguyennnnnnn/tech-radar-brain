@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - FEAL
 - Human Attention Operating System
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-18'
+updated: '2026-12-30'
 ---
 
 # Tương tác Người - AI: Nhận thức tâm lý, quản lý sự chú ý và đa phương thức
@@ -38,5 +38,6 @@ updated: '2026-12-18'
 - [[2026-12-18_radar_People_selectively_humanize_AI|People selectively humanize AI speakers during speech comprehension]] · [link](https://arxiv.org/abs/2612.25820) · 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tương tác giọng nói và Đa phương thức (Voice & Multimodal)]]
 - [[Radar — Giao diện não - máy tính và mô hình sinh học]]
 - [[Radar — Phân tích hành vi và chú ý người dùng văn hoá]]

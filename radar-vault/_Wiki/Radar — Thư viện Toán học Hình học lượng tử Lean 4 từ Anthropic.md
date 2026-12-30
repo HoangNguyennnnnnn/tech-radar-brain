@@ -12,7 +12,7 @@ aliases:
 - Claude Opus
 - Quantum Topology
 - AI Proofs
-updated: '2026-12-27'
+updated: '2026-12-30'
 status: draft
 source_count: 1
 ---
@@ -37,6 +37,7 @@ source_count: 1
 - [[2026-12-27_radar_Anthropic_releases_AI-built_qu|Anthropic releases AI-built quantum topology library in Lean]] · [link](https://digestai.news/story/anthropic-drops-222-cryptography-notes-many-with-flawed-lean-proofs?utm_source=rss) · 📅 Wed, 23 Dec 2026 12:58:14 GMT
 
 ## Liên quan
+- [[Radar — Khảo sát nghiên cứu chứng minh Chương trình Langlands bằng AI ẩn danh]]
 - [[Radar — Kiểm chứng định lý toán học bằng Lean và Claude Code (chi tiết)]]
 - [[Radar — AI và toán học — chứng minh Lean, hình thức hoá và các tuyên bố kết quả mới]]
 - [[Radar — Kiểm chứng định lý toán học bằng Lean và Claude Code]]

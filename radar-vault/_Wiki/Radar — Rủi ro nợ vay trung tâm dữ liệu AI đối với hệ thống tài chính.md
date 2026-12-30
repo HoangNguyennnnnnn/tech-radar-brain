@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Federal Reserve
 - Michelle Bowman
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-17'
+updated: '2026-12-30'
 ---
 
 # Rủi ro nợ vay trung tâm dữ liệu AI đối với hệ thống tài chính
@@ -38,5 +38,6 @@ updated: '2026-12-17'
 - [[2026-12-17_radar_Bowman_warns_AI_data-centre_de|Bowman warns AI data-centre debt could threaten the financial system]] · [link](https://www.aiaffairs.com/markets/bowman-ai-data-centre-financing-financial-stability/) · 📅 Wed, 16 Dec 2026 19:35:54 +0000
 
 ## Liên quan
+- [[Radar — Rủi ro trách nhiệm pháp lý và giám sát AI tự chủ trong ngành ngân hàng Ấn Độ]]
 - [[Radar — Trễ hạn công suất trung tâm dữ liệu của Meta]]
 - [[Radar — Hạ tầng và Áp lực Năng lượng của Trung tâm Dữ liệu AI]]

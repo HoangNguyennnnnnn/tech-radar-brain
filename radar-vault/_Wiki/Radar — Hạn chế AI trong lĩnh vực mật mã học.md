@@ -13,7 +13,7 @@ tags:
 - radar-kind/vấn-đề
 - radar-summary
 type: note
-updated: '2026-12-28'
+updated: '2026-12-30'
 ---
 
 # Hạn chế AI trong lĩnh vực mật mã học
@@ -31,7 +31,7 @@ updated: '2026-12-28'
 - Google cập nhật chính sách cấm sử dụng Gemini (Carbon, Neon) để phá vỡ hoặc làm suy yếu các hệ thống mật mã tiêu chuẩn.
 - Động thái này đưa Google vào nhóm cùng với Anthropic và OpenAI trong việc thiết lập các rào cản an toàn cho AI.
 - Các hoạt động nghiên cứu [[Radar — Các nhà nghiên cứu mật mã phản đối chính sách hạn chế mô hình của OpenAI và|mật mã học]] mang tính phòng thủ, học thuật và chuyển đổi sang mã hóa hậu lượng tử vẫn được phép thực hiện.
-- Các hạn chế bao gồm cả việc ngăn chặn AI làm suy yếu các giả định toán học nền tảng của [[Radar — Các nhà nghiên cứu mật mã phản đối chính sách hạn chế mô hình của OpenAI và|mật mã học]].
+- Các hạn chế bao gồm cả việc ngăn chặn AI làm suy yếu các giả định [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI|toán học]] nền tảng của [[Radar — Các nhà nghiên cứu mật mã phản đối chính sách hạn chế mô hình của OpenAI và|mật mã học]].
 
 ## Chi tiết
 
@@ -43,6 +43,7 @@ updated: '2026-12-28'
 - [[2026-12-28_radar_Google_restricts_cryptanalysis|Google restricts cryptanalysis on Gemini Carbon and Neon]] · [link](https://www.aiaffairs.com/technology/google-gemini-carbon-neon-cryptanalysis-safeguards/) · 📅 Sun, 27 Dec 2026 18:30:56 +0000
 
 ## Liên quan
+- [[Radar — Sự cố rò rỉ mã nguồn mô hình Gemini 4 của Google]]
 - [[Radar — NSA cân nhắc hạn chế công trình nghiên cứu mật mã học ứng dụng AI]]
 - [[Radar — Các nhà nghiên cứu mật mã phản đối chính sách hạn chế mô hình của OpenAI và (chi tiết)]]
 - [[Radar — Các nhà nghiên cứu mật mã phản đối chính sách hạn chế mô hình của OpenAI và]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Identify-Then-Generate
 - ITG
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: 2026-12-27
+updated: '2026-12-30'
 ---
 
 # Học tăng cường ITG trong tạo văn bản cá nhân hóa
@@ -33,3 +33,6 @@ updated: 2026-12-27
 
 ## Nguồn (1)
 - [[2026-12-23_radar_Identify_Then_Generate_Curricu|Identify Then Generate: Curriculum Reinforcement Learning with Preference Utility Gain for Personalized Text Generation]] · [link](https://arxiv.org/abs/2612.31934) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Nghiên cứu và Phương pháp luận]]

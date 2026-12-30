@@ -5,8 +5,13 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-aliases: ["Vera Rubin 200", "Jensen Huang", "Cloud Provider", "Xuất khẩu chip", "GPU"]
-updated: '2026-12-18'
+aliases:
+- Vera Rubin 200
+- Jensen Huang
+- Cloud Provider
+- Xuất khẩu chip
+- GPU
+updated: '2026-12-30'
 status: draft
 source_count: 1
 ---
@@ -30,6 +35,7 @@ source_count: 1
 - [[2026-12-18_radar_Nvidia_proposes_to_own_oversea|Nvidia proposes to own overseas AI servers and share rental revenue]] · [link](https://www.aiaffairs.com/corporate/nvidia-overseas-server-revenue-sharing-cloud-providers/) · 📅 Thu, 17 Dec 2026 21:25:55 +0000
 
 ## Liên quan
+- [[Radar — Nvidia- Từ chip sang mô hình AI và chiến lược đầu tư]]
 - [[Radar — Hệ sinh thái Phần cứng & Tính toán hiệu năng cao của NVIDIA]]
 - [[Radar — Phần cứng & Kiến trúc hạ tầng tối ưu cho AI Agent]]
 - [[Radar — Hạ tầng dữ liệu và phần cứng AI]]

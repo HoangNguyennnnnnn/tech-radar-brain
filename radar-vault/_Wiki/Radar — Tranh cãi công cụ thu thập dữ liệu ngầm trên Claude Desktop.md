@@ -1,8 +1,19 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-summary]
-aliases: ["Anthropic", "Claude Desktop", "Spyware", "Addy Osmani", "Umber Finch", "LiteLoaderCC", "Privacy Audit"]
-updated: 2026-12-29
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
+aliases:
+- Anthropic
+- Claude Desktop
+- Spyware
+- Addy Osmani
+- Umber Finch
+- LiteLoaderCC
+- Privacy Audit
+updated: '2026-12-30'
 status: draft
 source_count: 4
 ---
@@ -33,3 +44,6 @@ source_count: 4
 - [[2026-12-29_radar_Anthropic_disables_hidden_Clau|Anthropic disables hidden Claude Desktop device inspection tool after privacy backlash]] · [link](https://digestai.news/story/anthropic-confirms-claude-desktop-device-inspection-test-has-been-turn?utm_source=rss) · 📅 Mon, 28 Dec 2026 09:59:49 GMT
 - [[2026-12-29_radar_Anthropic_engineer_confirms_pu|Anthropic engineer confirms putting a trojan in Claude Desktop]] · [link](https://twitter.com/addyosmani/status/2137276318526148657) · 📅 Mon, 28 Dec 2026 02:32:15 +0000
 - [[2026-12-29_radar_Anthropics_bad_week_ends_with_|Anthropic’s bad week ends with a spyware controversy]] · [link](https://www.theneuron.ai/news/anthropics-bad-week-ends-with-a-spyware-controversy/) · 📅 2026-12-28T15:30:32.828Z
+
+## Liên quan
+- [[Radar — Ghi nhận về việc Claude tự động kiểm tra máy tính cá nhân]]

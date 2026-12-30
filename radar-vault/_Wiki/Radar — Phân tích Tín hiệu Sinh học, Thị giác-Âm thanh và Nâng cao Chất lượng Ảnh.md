@@ -15,7 +15,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-26'
+updated: '2026-12-30'
 ---
 
 # Phân tích Tín hiệu Sinh học, Thị giác-Âm thanh và Nâng cao Chất lượng Ảnh
@@ -46,6 +46,7 @@ updated: '2026-12-26'
 - [[2026-12-17_radar_TerraZoom-RAE_Arbitrary-Scale_|TerraZoom-RAE: Arbitrary-Scale Super-Resolution of Sentinel-2 Imagery with Representation Autoencoders]] · [link](https://arxiv.org/abs/2612.23633) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Bộ đánh giá EMBER cho giải mã tín hiệu não EEG đa mô thức]]
 - [[Radar — Mô hình nền tảng và Nghiên cứu AI]]
 - [[Radar — Mô hình Thị giác-Ngôn ngữ (VLM) và Nhận thức Đa thức]]
 - [[Radar — Viễn thám, nông nghiệp và hệ sinh thái — dữ liệu và mô hình]]

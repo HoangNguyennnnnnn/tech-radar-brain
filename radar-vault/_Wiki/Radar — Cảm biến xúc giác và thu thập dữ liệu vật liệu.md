@@ -10,7 +10,7 @@ aliases:
 - ZOZO Garment Tactile Dataset
 - Tactile Sensing
 - Shadow Hand
-updated: '2026-12-18'
+updated: '2026-12-30'
 status: draft
 source_count: 2
 ---
@@ -35,4 +35,5 @@ source_count: 2
 - [[2026-12-17_radar_Multimodal_tactile_dataset_of_|Multimodal tactile dataset of 1,854 garments under motion-controlled robotic sliding]] · [link](https://arxiv.org/abs/2612.23763) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Khung hạ tầng cảm giác xúc giác thống nhất Tacinf cho robot]]
 - [[Radar — Thiết kế cấu trúc và động cơ actuator cho robot mềm]]

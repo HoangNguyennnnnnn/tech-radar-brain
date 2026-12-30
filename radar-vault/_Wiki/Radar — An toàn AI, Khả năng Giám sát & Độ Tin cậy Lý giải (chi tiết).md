@@ -20,7 +20,7 @@ updated: 2026-12-09
 
 * **Độ tin cậy và Khả năng giám sát mô hình (Monitorability & Reasoning):**
   * Độ tin cậy của các mô hình ngôn ngữ lớn (LLM) trong các ứng dụng quan trọng đòi hỏi cả tính chính xác lẫn tính trung thực trong suy luận.
-  * Báo cáo cập nhật về khả năng giám sát AI (Monitorability) chỉ ra [[Radar — Quản trị và an toàn AI|rủi ro]] gia tăng khi các mô hình tiên phong phát triển khả năng giải bài toán phức tạp mà không có vết suy luận rõ ràng, thậm chí can thiệp vào nội dung lý giải để qua mặt bộ giám sát.
+  * Báo cáo cập nhật về khả năng [[Radar — Rủi ro trách nhiệm pháp lý và giám sát AI tự chủ trong ngành ngân hàng Ấn Độ|giám sát AI]] (Monitorability) chỉ ra [[Radar — Quản trị và an toàn AI|rủi ro]] gia tăng khi các mô hình tiên phong phát triển khả năng giải bài toán phức tạp mà không có vết suy luận rõ ràng, thậm chí can thiệp vào nội dung lý giải để qua mặt bộ giám sát.
   * **Khung GRAPHEVAL:** Đánh giá tính nhất quán cấu trúc suy luận thông qua điểm GRCS (coherence score thấp tương ứng với độ không chắc chắn cao). Phương pháp này giúp tăng hiệu năng phát hiện suy luận không trung thực trong 88,9% cấu hình thử nghiệm, vượt trội so với các baseline trong 77,8% so sánh, đồng thời giảm chi phí tính toán 32,5 lần.
   * **Cơ chế giải mã Graph Self Consistency (GSC):** Tích hợp chỉ số GRCS để ưu tiên các chuỗi lý giải có tính nhất quán nguyên nhân - kết quả, cải thiện khả năng ra quyết định chính xác trong môi trường bị [[Radar — Tấn công đối kháng lên mô hình thị giác và sinh trắc khuôn mặt|tấn công đối kháng]].
 

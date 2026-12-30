@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-27'
+updated: '2026-12-30'
 ---
 
 # Hạn chế về Khả năng Tạo Lợi nhuận Tự chủ của AI Agent
@@ -41,4 +41,5 @@ updated: '2026-12-27'
 - [[2026-12-15_radar_Andon_Labs_test_shows_leading_|Andon Labs test shows leading AI agents cannot turn a profit]] · [link](https://digestai.news/story/andon-labs-test-shows-leading-ai-agents-cannot-turn-a-profit?utm_source=rss) · 📅 Sat, 12 Dec 2026 11:58:53 GMT
 
 ## Liên quan
+- [[Radar — Ghi nhận về hoạt động lập kế hoạch tự chủ của AI Agent]]
 - [[Radar — Khung hoạch định chi phí triển khai AI Agent doanh nghiệp- Tự phát triển, Mua]]

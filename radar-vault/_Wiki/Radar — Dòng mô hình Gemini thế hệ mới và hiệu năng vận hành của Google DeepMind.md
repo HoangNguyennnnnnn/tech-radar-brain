@@ -11,7 +11,7 @@ aliases:
 - Gemini Neon
 - Melvin Johnson
 - Google AI Ultra
-updated: '2026-12-23'
+updated: '2026-12-30'
 status: draft
 source_count: 4
 ---
@@ -39,6 +39,7 @@ source_count: 4
 - [[2026-12-22_radar_I_switched_from_Google_AI_Pro_|I switched from Google AI Pro to AI Plus for a week; I didn't miss anything]] · [link](https://digestai.news/story/i-switched-from-google-ai-pro-to-ai-plus-for-a-week-i-didn-t-miss-anyt?utm_source=rss) · 📅 Mon, 21 Dec 2026 02:00:00 GMT
 
 ## Liên quan
+- [[Radar — Báo cáo tổng kết các công bố AI nổi bật của Google trong năm 2026]]
 - [[Radar — Google DeepMind ra mắt mô hình Gemini Live 1 và Gemini Live Duplex 1 (chi tiết)]]
 - [[Radar — Mô Hình AI Doanh Nghiệp và Nghiên Cứu Robot Học Từ Google Và NVIDIA]]
 - [[Radar — Mô hình AI và Tối ưu hóa hiệu năng]]

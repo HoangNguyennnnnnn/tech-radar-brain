@@ -27,7 +27,7 @@ updated: '2026-10-15'
 - **SGLang (8)**: Framework phục vụ hiệu năng cao cho LLM.
 - **Miles (19)**: Framework reinforcement learning cho [[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|post-training]] LLM.
 - **[[Radar — Ứng dụng AI trong Đời sống, Giáo dục và Dịch thuật|NotebookLM]] (41)**: API cho Google [[Radar — Nền tảng và Công cụ Phát triển AI Agent|Gemini]] Notebook, cho phép truy cập LLM programmatically.
-- **SIE (56)**: Máy chủ inference cho các mô hình AI, bao gồm LLM.
+- **SIE (56)**: Máy chủ [[Radar — Chip AI Jalapeño của OpenAI|inference]] cho các mô hình AI, bao gồm LLM.
 
 ## Chi tiết
 

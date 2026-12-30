@@ -11,7 +11,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-10'
+updated: '2026-12-30'
 ---
 
 # Các vụ bê bối tài chính, lừa đảo và lỗ hổng bảo mật ngân hàng
@@ -34,6 +34,7 @@ updated: '2026-12-10'
 - [[2026-07-05_radar_Confidential_computings_core_t|Confidential computing's core trust mechanism is broken. The fix may not exist]] · [link](https://www.theregister.com/security/2026/07/04/confidential-computings-core-trust-mechanism-is-broken-the-fix-may-not-exist/5266056) · 📅 Sat, 04 Jul 2026 12:03:00 +0200
 
 ## Liên quan
+- [[Radar — Rủi ro trách nhiệm pháp lý và giám sát AI tự chủ trong ngành ngân hàng Ấn Độ]]
 - [[Radar — Chuỗi Tấn công Mạng do AI Hỗ trợ vào Hạ tầng Công và Doanh nghiệp]]
 - [[Radar — Thuế nhập khẩu mới của EU và rào cản đối với linh kiện giá rẻ (chi tiết)]]
 - [[Radar — Chính sách và Quản lý AI]]

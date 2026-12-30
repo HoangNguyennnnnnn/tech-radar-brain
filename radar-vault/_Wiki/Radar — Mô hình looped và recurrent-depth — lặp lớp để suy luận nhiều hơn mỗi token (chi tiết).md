@@ -7,7 +7,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
-updated: '2026-12-29'
+updated: '2026-12-30'
 ---
 
 # Mô hình looped và recurrent-depth — lặp lớp để suy luận nhiều hơn mỗi token — Chi tiết
@@ -42,6 +42,7 @@ Hai mô hình thương mại và ba bài arXiv trong cùng tháng về kiến tr
 - [[2026-11-21_radar_Inkling_2_Mini|Inkling 2 Mini]] · [link](https://thinkingmachines.ai/news/inkling-2-mini/) · 📅 Fri, 20 Nov 2026 20:12:19 +0000
 
 ## Liên quan
+- [[Radar — Hiệu năng và Tối ưu hóa mô hình (Inference & Optimization)]]
 - [[Radar — Hạn chế suy luận hai bước ở các mô hình ngôn ngữ lặp (Looped Language Models)]]
 - [[Radar — Nâng cấp Kiến trúc Mô hình và Nhúng Thuật toán vào Trọng số Mô hình Ngôn ngữ]]
 - [[Radar — Tăng tốc và tối ưu hóa kiến trúc Transformer và Diffusion Language Models]]

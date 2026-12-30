@@ -12,7 +12,7 @@ aliases:
 - AlienLab
 - LiveGeneBench
 - Trait-space Monitoring
-updated: '2026-12-25'
+updated: '2026-12-30'
 status: draft
 source_count: 7
 ---
@@ -49,6 +49,7 @@ source_count: 7
 - [[2026-12-25_radar_Trait-space_Monitoring_for_Eme|Trait-space Monitoring for Emergent Misalignment During Supervised Finetuning]] · [link](https://arxiv.org/abs/2606.07631) · 📅 Fri, 25 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — An toàn, Bảo mật và Đánh giá AI]]
 - [[Radar — Hạn chế và sai số tồn tại trong đánh giá và thực thi của LLM]]
 - [[Radar — Kiểm chứng và độ tin cậy của AI]]
 - [[Radar — Bất cập Bảo mật và Sai lệch Ngôn ngữ-Chữ viết trên các Mô hình AI]]

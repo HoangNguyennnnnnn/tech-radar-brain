@@ -16,7 +16,7 @@ updated: 2026-12-27
 
 ## Tổng hợp đầy đủ
 
-Điều khiển bàn tay robot nhiều ngón thực hiện các thao tác khéo léo (dexterous manipulation) là một bài toán cực khó do động lực học tiếp xúc phức tạp. [[Radar — EvoDex- Agent tự tiến hóa cho các thao tác tay robot khéo léo|EvoDex]] giải quyết bài toán này bằng cách cho phép agent tự chẩn đoán khoảng trống năng lực, tự thiết lập bài tập luyện tập trong [[Radar — Agent tìm kiếm và deep research — huấn luyện, đánh giá, đa phương thức|môi trường mô phỏng]] vật lý và tích lũy kỹ năng qua tương tác, giúp các mô hình AI nhỏ cũng có thể điều khiển robot thuần thục.
+Điều khiển bàn tay robot nhiều ngón thực hiện các [[Radar — Mô hình robot nền tảng DM1-Flash cho thao tác khéo léo|thao tác khéo léo]] (dexterous manipulation) là một bài toán cực khó do động lực học tiếp xúc phức tạp. [[Radar — EvoDex- Agent tự tiến hóa cho các thao tác tay robot khéo léo|EvoDex]] giải quyết bài toán này bằng cách cho phép agent tự chẩn đoán khoảng trống năng lực, tự thiết lập bài tập luyện tập trong [[Radar — Agent tìm kiếm và deep research — huấn luyện, đánh giá, đa phương thức|môi trường mô phỏng]] vật lý và tích lũy kỹ năng qua tương tác, giúp các mô hình AI nhỏ cũng có thể điều khiển robot thuần thục.
 
 ---
 

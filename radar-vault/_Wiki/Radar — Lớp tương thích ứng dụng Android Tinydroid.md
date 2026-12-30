@@ -11,7 +11,7 @@ aliases:
 - Rust
 - Compatibility Layer
 - APK
-updated: '2026-12-29'
+updated: '2026-12-30'
 status: draft
 source_count: 2
 ---
@@ -37,5 +37,6 @@ source_count: 2
 - [[2026-12-29_radar_zhineatinydroid|zhinea/tinydroid]] · [link](https://github.com/zhinea/tinydroid) · 📅 2026-12-28T04:20:34Z
 
 ## Liên quan
+- [[Radar — Giải pháp vận hành hệ điều hành desktop trên Android không cần Root]]
 - [[Radar — Khả năng vận hành HarmonyOS trên Android qua Droidmony (chi tiết)]]
 - [[Radar — Khả năng vận hành HarmonyOS trên Android qua Droidmony]]

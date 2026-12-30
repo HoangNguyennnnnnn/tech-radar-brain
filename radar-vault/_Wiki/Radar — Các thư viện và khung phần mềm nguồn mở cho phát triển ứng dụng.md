@@ -1,8 +1,19 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Serde", "Jitsi Meet", "Wagtail", "Konva.js", "Ionic Framework", "Fiber", "Ardia Browser"]
-updated: 2026-12-17
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Serde
+- Jitsi Meet
+- Wagtail
+- Konva.js
+- Ionic Framework
+- Fiber
+- Ardia Browser
+updated: '2026-12-30'
 status: draft
 source_count: 7
 ---
@@ -33,3 +44,6 @@ source_count: 7
 - [[2026-12-17_radar_ionic-teamionic-framework|ionic-team/ionic-framework]] · [link](https://github.com/ionic-team/ionic-framework)
 - [[2026-12-17_radar_gofiberfiber|gofiber/fiber]] · [link](https://github.com/gofiber/fiber)
 - [[2026-12-17_radar_ardia-browserardia|ardia-browser/ardia]] · [link](https://github.com/ardia-browser/ardia)
+
+## Liên quan
+- [[Radar — Các phần mềm ứng dụng desktop mã nguồn mở phát triển bằng ngôn ngữ Rust]]

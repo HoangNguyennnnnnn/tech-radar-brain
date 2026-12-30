@@ -13,7 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-27'
+updated: '2026-12-30'
 ---
 
 # Kiểm chứng định lý toán học bằng Lean và Claude Code
@@ -36,6 +36,7 @@ updated: '2026-12-27'
 - [[2026-12-17_radar_AlpögeAnonClaude_Lean_proofs_v|Alpöge–Anon–Claude Lean proofs verify 62 further theorems, checks pass]] · [link](https://digestai.news/story/alpogeanonclaude-lean-proofs-verify-62-further-theorems-checks-pass?utm_source=rss) · 📅 Wed, 16 Dec 2026 19:15:05 GMT
 
 ## Liên quan
+- [[Radar — Khảo sát nghiên cứu chứng minh Chương trình Langlands bằng AI ẩn danh]]
 - [[Radar — Thư viện Toán học Hình học lượng tử Lean 4 từ Anthropic]]
 - [[Radar — Kiểm chứng tính Turing Complete của Transformer chú ý tuyến tính bằng Lean 4]]
 - [[Radar — Kiểm chứng chính xác mã máy giao thức Signal bằng AI]]

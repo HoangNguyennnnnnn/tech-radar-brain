@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - AI Overviews
 - Google Search
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-12-19'
+updated: '2026-12-30'
 ---
 
 # AI trong Marketing và Tìm kiếm
@@ -45,6 +45,7 @@ updated: '2026-12-19'
 - [[2026-12-13_radar_Perplexity_adds_Chromium_brows|Perplexity adds Chromium browser control to its Agent API]] · [link](https://digestai.news/story/perplexity-adds-chromium-browser-control-to-its-agent-api?utm_source=rss) · 📅 Thu, 10 Dec 2026 19:10:02 GMT
 
 ## Liên quan
+- [[Radar — Báo cáo tổng kết các công bố AI nổi bật của Google trong năm 2026]]
 - [[Radar — Mô hình AI và Tối ưu hóa hiệu năng]]
 - [[Radar — Phân tích SEO và quảng cáo dựa trên AI]]
 - [[Radar — Mô Hình AI Doanh Nghiệp và Nghiên Cứu Robot Học Từ Google Và NVIDIA]]

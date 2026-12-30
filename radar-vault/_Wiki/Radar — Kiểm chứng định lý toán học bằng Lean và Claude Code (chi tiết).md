@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-updated: '2026-12-27'
+updated: '2026-12-30'
 status: draft
 source_count: 2
 ---
@@ -27,5 +27,6 @@ Nghiên cứu thể hiện bước tiến lớn của AI trong việc hỗ trợ
 - [[2026-12-17_radar_AlpögeAnonClaude_Lean_proofs_v|Alpöge–Anon–Claude Lean proofs verify 62 further theorems, checks pass]] · [link](https://digestai.news/story/alpogeanonclaude-lean-proofs-verify-62-further-theorems-checks-pass?utm_source=rss) · 📅 Wed, 16 Dec 2026 19:15:05 GMT
 
 ## Liên quan
+- [[Radar — Khảo sát nghiên cứu chứng minh Chương trình Langlands bằng AI ẩn danh]]
 - [[Radar — Thư viện Toán học Hình học lượng tử Lean 4 từ Anthropic]]
 - [[Radar — Kiểm chứng chính xác mã máy giao thức Signal bằng AI]]

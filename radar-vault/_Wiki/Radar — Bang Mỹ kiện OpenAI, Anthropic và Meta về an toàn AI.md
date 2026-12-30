@@ -12,7 +12,7 @@ aliases:
 - AI Safety
 - Dario Amodei
 - Legal Lawsuit
-updated: '2026-12-29'
+updated: '2026-12-30'
 status: draft
 source_count: 1
 ---
@@ -41,6 +41,7 @@ source_count: 1
 - [[2026-12-29_radar_State_AGs_sue_OpenAI_Anthropic|State AGs sue OpenAI, Anthropic over AI safety, citing researcher declarations]] · [link](https://digestai.news/story/four-states-sue-openai-anthropic-over-ai-safety-claims?utm_source=rss) · 📅 Mon, 28 Dec 2026 10:13:00 GMT
 
 ## Liên quan
+- [[Radar — Phiên điều trần an toàn AI của Hạ viện Mỹ với lãnh đạo các tập đoàn công nghệ]]
 - [[Radar — OpenAI đề xuất thành lập Cơ quan An toàn AI Liên bang]]
 - [[Radar — Tranh cãi pháp lý về trách nhiệm cảnh báo vi phạm an ninh của OpenAI]]
 - [[Radar — Vụ kiện từ 4 bang Mỹ chống lại các tập đoàn AI về rủi ro nguy hiểm cực độ]]

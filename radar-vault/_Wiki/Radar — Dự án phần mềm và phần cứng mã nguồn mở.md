@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Rust
 - Metal
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-12-26'
 ---
 
@@ -26,7 +26,7 @@ updated: '2026-12-26'
 - Xu hướng sử dụng Rust để xây dựng các ứng dụng native hiệu suất cao (OpenIDEA, Madify, EffectCraft, Inferrax).
 - Dự án "Hackintosh 2.0": Chạy macOS 27 trên phần cứng Arm (Ampere Altra, Raspberry Pi 5) bằng driver Metal tùy chỉnh.
 - Nhiều công cụ AI-native mới: Skyfall (agent điều khiển máy tính local), OpenTick (thay thế TradingView), Webxtract (trích xuất dữ liệu HTML).
-- [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|Ngôn ngữ lập trình]] mới "Blood" được giới thiệu cho phát triển ứng dụng native trên iOS/Android.
+- [[Radar — Ngôn ngữ lập trình mới — Truss cho agent, Type-C, và Advent of Code 2026|Ngôn ngữ lập trình]] mới "[[Radar — Tác nhân AI và Tự động hóa phần mềm (Coding Agents)|Blood]]" được giới thiệu cho phát triển ứng dụng native trên iOS/Android.
 
 ## Nguồn (15)
 - [[2026-12-25_radar_Developer_uses_GPT-63_Astra_so|Developer uses GPT-6.3 Astra software to extract audio from record photos]] · [link](https://digestai.news/story/developer-uses-gpt-6-3-astra-software-to-extract-audio-from-record-pho?utm_source=rss) · 📅 Thu, 24 Dec 2026 16:00:00 GMT

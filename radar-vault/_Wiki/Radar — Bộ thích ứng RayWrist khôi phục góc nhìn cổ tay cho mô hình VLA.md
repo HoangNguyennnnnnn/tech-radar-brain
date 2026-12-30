@@ -12,7 +12,7 @@ aliases:
 - Robot Geometry
 - LIBERO
 - RoboTwin
-updated: '2026-12-21'
+updated: '2026-12-30'
 status: draft
 source_count: 1
 ---
@@ -36,6 +36,7 @@ source_count: 1
 - [[2026-12-10_radar_RayWrist_Geometry-Guided_Wrist|RayWrist: Geometry-Guided Wrist-Token Completion for Frozen Vision-Language-Action Models]] · [link](https://arxiv.org/abs/2612.14342) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tối ưu hóa suy luận thời gian thực 60 Hz cho mô hình robot pi_0.5]]
 - [[Radar — Mô hình Vision-Language-Action và chiến lược thao tác robot]]
 - [[Radar — Kỹ thuật điều khiển, thao tác an toàn và quản lý bộ nhớ cho robot]]
 - [[Radar — Khung điều khiển camera ViewLA cho mô hình Vision-Language-Action (chi tiết)]]

@@ -16,7 +16,7 @@ updated: 2026-12-29
 
 ## Tổng hợp đầy đủ
 
-Dự án [[Radar — Bộ công cụ Not-Just-X cho Claude Agent|Not-Just-X]] (tài khoản farrashaykar) được thiết kế dưới dạng một plugin dành cho hệ thống Claude với định hướng loại bỏ các đoạn văn bản rác hoặc câu lệnh không tối ưu (anti-slop). Cấu trúc kho lưu trữ chứa thư mục `.claude-plugin`, tích hợp sẵn các tác vụ tác tử (`agents`), bộ kỹ năng (`skills/not-just-x`), công cụ bổ trợ (`tools`) và môi trường thử nghiệm (`experiments`). Để đảm bảo chất lượng phản hồi, dự án trang bị hệ thống đánh giá (`evals`) và các bài kiểm thử (`tests`). Dự án phát hành tài liệu hướng dẫn bằng nhiều ngôn ngữ khác nhau bao gồm tiếng Tây Ban Nha, Indonesia, Mã Lai, Nhật Bản và Trung Quốc.
+Dự án [[Radar — Bộ công cụ Not-Just-X cho Claude Agent|Not-Just-X]] (tài khoản farrashaykar) được thiết kế dưới dạng một plugin dành cho hệ thống Claude với định hướng loại bỏ các đoạn văn bản rác hoặc câu lệnh không tối ưu ([[Radar — Bộ công cụ Not-Just-X cho Claude Agent|anti-slop]]). Cấu trúc kho lưu trữ chứa thư mục `.claude-plugin`, tích hợp sẵn các tác vụ tác tử (`agents`), bộ kỹ năng (`skills/not-just-x`), công cụ bổ trợ (`tools`) và môi trường thử nghiệm (`experiments`). Để đảm bảo chất lượng phản hồi, dự án trang bị hệ thống đánh giá (`evals`) và các bài kiểm thử (`tests`). Dự án phát hành tài liệu hướng dẫn bằng nhiều ngôn ngữ khác nhau bao gồm tiếng Tây Ban Nha, Indonesia, Mã Lai, Nhật Bản và Trung Quốc.
 
 ---
 

@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-29
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-30'
 status: draft
 source_count: 2
 ---
@@ -21,3 +25,6 @@ Giải pháp này cho phép thực thi trực tiếp các tệp ứng dụng And
 ## Nguồn (2)
 - [[2026-12-29_radar_sgelastinydroid|sgelas/tinydroid]] · [link](https://github.com/sgelas/tinydroid) · 📅 2026-12-28T08:03:50Z
 - [[2026-12-29_radar_zhineatinydroid|zhinea/tinydroid]] · [link](https://github.com/zhinea/tinydroid) · 📅 2026-12-28T04:20:34Z
+
+## Liên quan
+- [[Radar — Giải pháp vận hành hệ điều hành desktop trên Android không cần Root]]

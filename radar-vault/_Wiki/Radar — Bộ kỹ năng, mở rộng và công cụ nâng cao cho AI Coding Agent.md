@@ -31,7 +31,7 @@ updated: '2026-12-27'
 - linkedin-skills cung cấp 12 kỹ năng viết bài, bình luận LinkedIn chuẩn phong cách người thật với cơ chế duyệt trước khi xuất bản.
 - mcp-compat cung cấp CLI và GitHub Action để kiểm thử tính tương thích của gói MCP trên Windows, macOS và Linux.
 - Các kỹ năng giao diện và đồ họa như deslop-ui, cinematic-scroll, conceptual-smooth-rigging và gamedev giúp agent tự tối ưu UI, dựng web cuộn hiệu ứng mượt và chỉnh sửa rigging 3D/game.
-- Simon Willison chia sẻ quy trình tự động hóa phát triển plugin Datasette kết hợp GitHub Actions và Claude Code.
+- Simon Willison chia sẻ quy trình tự động hóa phát triển plugin [[Radar — Bài viết tổng kết dự án Datasette Advent Calendar 2026|Datasette]] kết hợp GitHub Actions và Claude Code.
 
 ## Chi tiết
 

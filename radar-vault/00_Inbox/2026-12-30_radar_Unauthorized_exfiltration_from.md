@@ -1,11 +1,13 @@
 ---
-type: rss-capture
-created: 2026-12-30
-tags: [type/rss-capture, radar]
-status: draft
 confidence: low
+created: 2026-12-30
+published: Tue, 29 Dec 2026 14:00:00 +0000
 source: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/
-published: "Tue, 29 Dec 2026 14:00:00 +0000"
+status: draft
+tags:
+- type/rss-capture
+- radar
+type: rss-capture
 ---
 
 # Unauthorized exfiltration from a testing environment

@@ -11,7 +11,7 @@ aliases:
 - Android
 - Arm64
 - Kotlin
-updated: '2026-12-29'
+updated: '2026-12-30'
 status: draft
 source_count: 1
 ---
@@ -35,4 +35,5 @@ source_count: 1
 - [[2026-12-29_radar_NarYukiDroidmony|NarYuki/Droidmony]] · [link](https://github.com/NarYuki/Droidmony) · 📅 2026-12-28T08:05:24Z
 
 ## Liên quan
+- [[Radar — Giải pháp vận hành hệ điều hành desktop trên Android không cần Root]]
 - [[Radar — Lớp tương thích ứng dụng Android Tinydroid]]

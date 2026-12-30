@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-27
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-12-30'
 status: draft
 source_count: 1
 ---
@@ -20,3 +24,6 @@ Trong thử nghiệm với tiêu chí không va chạm 0.60m, hệ thống mô-�
 
 ## Nguồn (1)
 - [[2026-12-23_radar_Can_NVIDIA_Alpamayo2-Edge-Robo|Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation]] · [link](https://arxiv.org/abs/2612.31680) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tối ưu hóa suy luận thời gian thực 60 Hz cho mô hình robot pi_0.5]]

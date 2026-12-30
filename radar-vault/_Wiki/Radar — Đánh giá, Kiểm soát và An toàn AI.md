@@ -11,7 +11,7 @@ aliases:
 - AICC Bench
 - DPO
 - COFAT
-updated: '2026-12-28'
+updated: '2026-12-30'
 status: draft
 source_count: 15
 ---
@@ -56,6 +56,7 @@ source_count: 15
 - [[2026-12-23_radar_Hidden_sub-type_failures_in_co|Hidden sub-type failures in conformal intrusion detection: Sub-type-max conformal triage with per-attack coverage guarantees for IoT networks]] · [link](https://arxiv.org/abs/2612.31686) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — An toàn, Bảo mật và Đánh giá AI]]
 - [[Radar — Quản trị và Đánh giá AI (AI Governance & Evaluation)]]
 - [[Radar — Bảo mật và Quản trị AI]]
 - [[Radar — Vấn đề và Rủi ro trong AI]]

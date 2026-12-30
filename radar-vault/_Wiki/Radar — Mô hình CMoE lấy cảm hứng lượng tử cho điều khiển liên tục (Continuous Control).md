@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["CMoE", "Mixture-of-Experts", "Quantum-Inspired", "Continuous Control", "Spectral Routing", "Soft Actor-Critic"]
-updated: 2026-12-22
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- CMoE
+- Mixture-of-Experts
+- Quantum-Inspired
+- Continuous Control
+- Spectral Routing
+- Soft Actor-Critic
+updated: '2026-12-30'
 status: draft
 source_count: 1
 ---
@@ -25,3 +35,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-22_radar_Quantum-Inspired_Contrastive_M|Quantum-Inspired Contrastive Mixture-of-Experts for Continuous Control]] · [link](https://arxiv.org/abs/2612.29460) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Khung kiến trúc MoEAD cho xe tự lái end-to-end dựa trên mô hình khuếch tán]]

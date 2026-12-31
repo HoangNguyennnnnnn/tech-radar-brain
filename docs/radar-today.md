@@ -1,14 +1,14 @@
 ---
 type: report
-created: 2026-12-31
+created: 2027-01-01
 tags: [type/report, report/news]
 status: draft
 confidence: low
 ---
 
-# Bản tin công nghệ — 2026-12-31
+# Bản tin công nghệ — 2027-01-01
 
-> Khung giờ: **2026-12-31 00:00 → 2026-12-31 08:41** (Tokyo) · lọc theo giờ đăng `published` · 16 tin (Repo 7 · Model và bản phát hành 3 · Kỹ thuật 5 · Khác 1) · xếp theo điểm chất lượng · 0 LLM
+> Khung giờ: **2027-01-01 00:00 → 2027-01-01 08:41** (Tokyo) · lọc theo giờ đăng `published` · 17 tin (Repo 7 · Model và bản phát hành 4 · Kỹ thuật 4 · Khác 2) · xếp theo điểm chất lượng · 0 LLM
 
 > [!tldr] Bức tranh chung
 > <điền: 2–3 câu — chủ đề nào nổi nhất trong khung giờ này>
@@ -16,16 +16,16 @@ confidence: low
 ## 🔥 Điểm nóng
 | # | Tin | Có gì mới | Vì sao quan trọng | Tác động | Nguồn | Ngày |
 |:--:|---|---|---|:--:|---|:--:|
-| 1 | DeadInternetStudios/wet-pixels · [[2026-12-31_radar_DeadInternetStudioswet-pixels]] | Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot. | <điền> · tín hiệu: ⭐ 1769 | 🔴 | [github.com](https://github.com/DeadInternetStudios/wet-pixels) | 12-31 02:21 |
-| 2 | xraymemory/shrooms.md · [[2026-12-31_radar_xraymemoryshroomsmd]] | Your agents have a SOUL.MD - now let those souls shine by engaging their own biocomputer | <điền> · tín hiệu: ⭐ 378 | 🟡 | [github.com](https://github.com/xraymemory/shrooms.md) | 12-31 00:46 |
-| 3 | MatthewPDingle/GTOpen · [[2026-12-31_radar_MatthewPDingleGTOpen]] | GTOpen — open-source GTO poker solver: heads-up postflop CFR (CPU/CUDA), multiway Preflop Lab with limps & any sizings, player profiling & max-exploitation. Rust + zero-install web UI. | <điền> | 🟢 | [github.com](https://github.com/MatthewPDingle/GTOpen) | (ngày nạp) |
-| 4 | herdrdev/herdr-app · [[2026-12-31_radar_herdrdevherdr-app]] | Herdr is a desktop app for terminals and coding agents. Keep work in spaces, see which agents need you, and leave terminals running when you close the window. | <điền> | 🟢 | [github.com](https://github.com/herdrdev/herdr-app) | (ngày nạp) |
-| 5 | physicsdolphin/nv-uefi-unlocker · [[2026-12-31_radar_physicsdolphinnv-uefi-unlocker]] | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payl… | <điền> | 🟢 | [github.com](https://github.com/physicsdolphin/nv-uefi-unlocker) | (ngày nạp) |
-| 6 | Google Cloud Open-Sources SpannerCG code graph for coding agents · [[2026-12-31_radar_Google_Cloud_Open-Sources_Span]] | Google Cloud open‑sourced SpannerCG, a code‑graph tool for AI coding agents. | <điền> | 🟢 | [digestai.news](https://digestai.news/story/google-cloud-open-sources-spannercg-code-graph-for-coding-agents?utm_source=rss) | 12-31 03:15 |
-| 7 | Shrooms.md adds psychedelic prompts to Claude agents · [[2026-12-31_radar_Shroomsmd_adds_psychedelic_pro]] | Shrooms.md is an open-source tool for Claude agents that uses psychedelic-themed prompts. | <điền> | 🟢 | [digestai.news](https://digestai.news/story/shrooms-md-adds-psychedelic-prompts-to-claude-agents?utm_source=rss) | 12-31 01:34 |
-| 8 | How AI Agents are Transforming Healthcare \| Dhruv Parthasarathy, Commure · [[2026-12-31_radar_How_AI_Agents_are_Transforming]] | Commure ’s AI agents now write and send 70% of insurance appeals. And when an agent calls an insurance company, the voice on the other end might be another AI agent. We sat down with Dhruv Parthasarathy, Commure’s cofou… | <điền> | 🟢 | [latent.space](https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/) | 12-31 07:45 |
-| 9 | Senpex cuts logistics query times to under 60 seconds with Amazon Bedrock AgentCore · [[2026-12-31_radar_Senpex_cuts_logistics_query_ti]] | Senpex built a logistics MCP server using Amazon Bedrock AgentCore and FastMCP in Python. | <điền> | 🟢 | [digestai.news](https://digestai.news/story/senpex-cuts-logistics-query-times-to-under-60-seconds-with-amazon-bedr?utm_source=rss) | 12-31 04:26 |
-| 10 | Guide explains how transformer LLMs predict the next token · [[2026-12-31_radar_Guide_explains_how_transformer]] | Bigram models use a fixed probability table for each token pair, leading to limited context. | <điền> | 🟢 | [digestai.news](https://digestai.news/story/guide-explains-how-transformer-llms-predict-the-next-token?utm_source=rss) | 12-31 01:38 |
+| 1 | River-1-Base: 2.66T-parameter open-weight model · [[2027-01-01_radar_River-1-Base_266T-parameter_op]] | Today we are releasing River-1-Base , a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50× sparsity) with a native 1M-token context . Built end-to-end by a team of 4 in ~… | <điền> · tín hiệu: HN 441 điểm | 🔴 | [river.ai](https://river.ai/river-1-base) | 01-01 03:35 |
+| 2 | ChatGPT Desktop uploads local code with training and analytics off · [[2027-01-01_radar_ChatGPT_Desktop_uploads_local_]] | Picture a careful developer working inside a proprietary Git repository. Before opening ChatGPT Desktop, you turn off every privacy control available: you disable all model-training permissions in your account settings,… | <điền> · tín hiệu: HN 1250 điểm | 🔴 | [mooth.ai](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) | 01-01 00:01 |
+| 3 | Claude Sift Beacon Evidence · [[2027-01-01_radar_Claude_Sift_Beacon_Evidence]] | https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... | <điền> · tín hiệu: HN 566 điểm | 🟡 | [github.com](https://github.com/DavidBellamy/claude-sift-beacon-evidence) | 01-01 01:22 |
+| 4 | Opus 5.6 refuses to engage in jokes about Anthropic or Dario · [[2027-01-01_radar_Opus_56_refuses_to_engage_in_j]] |  | <điền> · tín hiệu: HN 249 điểm | 🟡 | [twitter.com](https://twitter.com/thdxr/status/2138493207973376212) | 01-01 06:12 |
+| 5 | Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review) · [[2027-01-01_radar_Creating_Luck_and_Latent_Space]] | I spent a year tweeting about JavaScript, TypeScript and React. Crickets. | <điền> · tín hiệu: +1 nguồn | 🟢 | [latent.space](https://latent.space/p/2026-recap/) | 01-01 06:37 |
+| 6 | Clementine5555/GTA-6-PC · [[2027-01-01_radar_Clementine5555GTA-6-PC]] | VODKA is an unofficial, open-source Direct3D 12 compatibility layer that runs your own Xbox Series build of GTA VI on Windows 10/11 with native mouse & keyboard. Last update 01.01.2027 | <điền> · tín hiệu: ⭐ 224 | 🟢 | [github.com](https://github.com/Clementine5555/GTA-6-PC) | 01-01 06:49 |
+| 7 | River AI Says Four-Person Team Built River-1-Base in Roughly 60 Days · [[2027-01-01_radar_River_AI_Says_Four-Person_Team]] | Four-person team built it in ~60 days on 2,304 NVIDIA GB300 GPUs at ~$7.5M estimated cost | <điền> · tín hiệu: +1 nguồn | 🟢 | [digestai.news](https://digestai.news/story/river-ai-releases-river-1-base-an-open-weight-model-with-2-66t-total-a?utm_source=rss) | 01-01 03:54 |
+| 8 | Grok 5 and River-1-Base · [[2027-01-01_radar_Grok_5_and_River-1-Base]] | It's the last day of 2026 and two separate labs are rushing out one last model. | <điền> | 🟢 | [simonwillison.net](https://simonwillison.net/2026/Dec/31/grok-5-river-1/) | 01-01 08:33 |
+| 9 | SpaceX launches Grok 5 beta for Ultra subscribers and invited testers · [[2027-01-01_radar_SpaceX_launches_Grok_5_beta_fo]] | SpaceX released Grok 5 in beta for invited testers and Ultra subscribers paying $200 monthly on web or $259.99 on iOS. | <điền> · tín hiệu: +1 nguồn | 🟢 | [digestai.news](https://digestai.news/story/spacex-launches-grok-5-beta-for-ultra-subscribers-and-invited-testers?utm_source=rss) | 01-01 06:20 |
+| 10 | River AI opens 2.7-trillion-parameter model to firms · [[2027-01-01_radar_River_AI_opens_27-trillion-par]] | River AI released River-1-Base on 31 December with open weights and 2.7 trillion total parameters, Crypto Briefing reported. Its licence allows commercial use and fine-tuning without restrictions. | <điền> | 🟢 | [aiaffairs.com](https://www.aiaffairs.com/technology/river-ai-river-1-base-open-weights/) | 01-01 06:10 |
 
 > Tác động: 🔴 lớn · 🟡 vừa · 🟢 nhỏ — máy gợi ý theo điểm (nguồn gốc, loại tin, 👍/⭐/điểm HN, số nguồn cùng đưa); đọc tin rồi sửa lại.
 
@@ -44,44 +44,49 @@ confidence: low
 ### 🧰 Repo (7)
 | Điểm | Tin | Ý chính | Tín hiệu | Nguồn | Giờ đăng | Tin thô |
 |--:|---|---|---|---|:--:|---|
-| 7.6 | DeadInternetStudios/wet-pixels | Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot. | ⭐ 1769 | [github.com](https://github.com/DeadInternetStudios/wet-pixels) | 12-31 02:21 | [[2026-12-31_radar_DeadInternetStudioswet-pixels]] |
-| 6.2 | xraymemory/shrooms.md | Your agents have a SOUL.MD - now let those souls shine by engaging their own biocomputer | ⭐ 378 | [github.com](https://github.com/xraymemory/shrooms.md) | 12-31 00:46 | [[2026-12-31_radar_xraymemoryshroomsmd]] |
-| 5.0 | MatthewPDingle/GTOpen | GTOpen — open-source GTO poker solver: heads-up postflop CFR (CPU/CUDA), multiway Preflop Lab with limps & any sizings, player profiling & max-exploitation. Rust + zero-install web UI. |  | [github.com](https://github.com/MatthewPDingle/GTOpen) | (ngày nạp) | [[2026-12-31_radar_MatthewPDingleGTOpen]] |
-| 5.0 | herdrdev/herdr-app | Herdr is a desktop app for terminals and coding agents. Keep work in spaces, see which agents need you, and leave terminals running when you close the window. |  | [github.com](https://github.com/herdrdev/herdr-app) | (ngày nạp) | [[2026-12-31_radar_herdrdevherdr-app]] |
-| 5.0 | physicsdolphin/nv-uefi-unlocker | UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payl… |  | [github.com](https://github.com/physicsdolphin/nv-uefi-unlocker) | (ngày nạp) | [[2026-12-31_radar_physicsdolphinnv-uefi-unlocker]] |
-| 5.0 | shinyobjectz/raea | Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows. |  | [github.com](https://github.com/shinyobjectz/raea) | (ngày nạp) | [[2026-12-31_radar_shinyobjectzraea]] |
-| 3.8 | codeforreal1/compressO | Convert any video/image/audio into a tiny size. 100% free & open-source. Available for Mac, Windows & Linux. |  | [github.com](https://github.com/codeforreal1/compressO) | (ngày nạp) | [[2026-12-31_radar_codeforreal1compressO]] |
+| 6.4 | Claude Sift Beacon Evidence | https://x.com/DavidRBellamy/status/2138458339247833340 Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain : https://www.tomshardware.com/tech-industry/cyber-security/cl... | HN 566 điểm | [github.com](https://github.com/DavidBellamy/claude-sift-beacon-evidence) | 01-01 01:22 | [[2027-01-01_radar_Claude_Sift_Beacon_Evidence]] |
+| 5.2 | Clementine5555/GTA-6-PC | VODKA is an unofficial, open-source Direct3D 12 compatibility layer that runs your own Xbox Series build of GTA VI on Windows 10/11 with native mouse & keyboard. Last update 01.01.2027 | ⭐ 224 | [github.com](https://github.com/Clementine5555/GTA-6-PC) | 01-01 06:49 | [[2027-01-01_radar_Clementine5555GTA-6-PC]] |
+| 4.2 | flyhero/antumi | 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。\| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate. |  | [github.com](https://github.com/flyhero/antumi) | (ngày nạp) | [[2027-01-01_radar_flyheroantumi]] |
+| 4.2 | huanfeng/WindInput | 跨平台 — 同一套核心引擎，支持 Windows 10/11（x64 与 ARM64）、macOS 12+ 与 Linux（Fcitx5）； 另有 Android 版 |  | [github.com](https://github.com/huanfeng/WindInput) | (ngày nạp) | [[2027-01-01_radar_huanfengWindInput]] |
+| 4.2 | thtbee/nectarlink | Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account. |  | [github.com](https://github.com/thtbee/nectarlink) | (ngày nạp) | [[2027-01-01_radar_thtbeenectarlink]] |
+| 3.4 | tradermonty/claude-trading-skills | Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development. |  | [github.com](https://github.com/tradermonty/claude-trading-skills) | (ngày nạp) | [[2027-01-01_radar_tradermontyclaude-trading-skil]] |
+| 3.0 | rdev/liquid-glass-react | Edges and highlights take on the underlying light like Apple's does |  | [github.com](https://github.com/rdev/liquid-glass-react) | (ngày nạp) | [[2027-01-01_radar_rdevliquid-glass-react]] |
 
-### 🚀 Model và bản phát hành (3)
+### 🚀 Model và bản phát hành (4)
 | Điểm | Tin | Ý chính | Tín hiệu | Nguồn | Giờ đăng | Tin thô |
 |--:|---|---|---|---|:--:|---|
-| 4.5 | Google Cloud Open-Sources SpannerCG code graph for coding agents | Google Cloud open‑sourced SpannerCG, a code‑graph tool for AI coding agents. |  | [digestai.news](https://digestai.news/story/google-cloud-open-sources-spannercg-code-graph-for-coding-agents?utm_source=rss) | 12-31 03:15 | [[2026-12-31_radar_Google_Cloud_Open-Sources_Span]] |
-| 4.5 | Shrooms.md adds psychedelic prompts to Claude agents | Shrooms.md is an open-source tool for Claude agents that uses psychedelic-themed prompts. |  | [digestai.news](https://digestai.news/story/shrooms-md-adds-psychedelic-prompts-to-claude-agents?utm_source=rss) | 12-31 01:34 | [[2026-12-31_radar_Shroomsmd_adds_psychedelic_pro]] |
-| 3.4 | Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI | Anyware Robotics pairs foundation models with Instinct memory and Pixmo robots to turn 90% AI demos into reliable 99.9% industrial labor. |  | [therobotreport.com](https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/) | 12-31 06:19 | [[2026-12-31_radar_Why_demos_dont_ship_Inside_Any]] |
+| 8.8 | River-1-Base: 2.66T-parameter open-weight model | Today we are releasing River-1-Base , a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50× sparsity) with a native 1M-token context . Built end-to-end by a team of 4 in ~… | HN 441 điểm | [river.ai](https://river.ai/river-1-base) | 01-01 03:35 | [[2027-01-01_radar_River-1-Base_266T-parameter_op]] |
+| 6.3 | Opus 5.6 refuses to engage in jokes about Anthropic or Dario |  | HN 249 điểm | [twitter.com](https://twitter.com/thdxr/status/2138493207973376212) | 01-01 06:12 | [[2027-01-01_radar_Opus_56_refuses_to_engage_in_j]] |
+| 4.7 | SpaceX launches Grok 5 beta for Ultra subscribers and invited testers | SpaceX released Grok 5 in beta for invited testers and Ultra subscribers paying $200 monthly on web or $259.99 on iOS. | +1 nguồn | [digestai.news](https://digestai.news/story/spacex-launches-grok-5-beta-for-ultra-subscribers-and-invited-testers?utm_source=rss) | 01-01 06:20 | [[2027-01-01_radar_SpaceX_launches_Grok_5_beta_fo]] |
+| 4.5 | River AI opens 2.7-trillion-parameter model to firms | River AI released River-1-Base on 31 December with open weights and 2.7 trillion total parameters, Crypto Briefing reported. Its licence allows commercial use and fine-tuning without restrictions. |  | [aiaffairs.com](https://www.aiaffairs.com/technology/river-ai-river-1-base-open-weights/) | 01-01 06:10 | [[2027-01-01_radar_River_AI_opens_27-trillion-par]] |
 
-### 🔧 Kỹ thuật (5)
+### 🔧 Kỹ thuật (4)
 | Điểm | Tin | Ý chính | Tín hiệu | Nguồn | Giờ đăng | Tin thô |
 |--:|---|---|---|---|:--:|---|
-| 4.3 | How AI Agents are Transforming Healthcare \| Dhruv Parthasarathy, Commure | Commure ’s AI agents now write and send 70% of insurance appeals. And when an agent calls an insurance company, the voice on the other end might be another AI agent. We sat down with Dhruv Parthasarathy, Commure’s cofou… |  | [latent.space](https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/) | 12-31 07:45 | [[2026-12-31_radar_How_AI_Agents_are_Transforming]] |
-| 4.0 | Senpex cuts logistics query times to under 60 seconds with Amazon Bedrock AgentCore | Senpex built a logistics MCP server using Amazon Bedrock AgentCore and FastMCP in Python. |  | [digestai.news](https://digestai.news/story/senpex-cuts-logistics-query-times-to-under-60-seconds-with-amazon-bedr?utm_source=rss) | 12-31 04:26 | [[2026-12-31_radar_Senpex_cuts_logistics_query_ti]] |
-| 4.0 | Guide explains how transformer LLMs predict the next token | Bigram models use a fixed probability table for each token pair, leading to limited context. |  | [digestai.news](https://digestai.news/story/guide-explains-how-transformer-llms-predict-the-next-token?utm_source=rss) | 12-31 01:38 | [[2026-12-31_radar_Guide_explains_how_transformer]] |
-| 3.6 | Anthropic foils break-in attempts amid Gemini code theft | Anthropic foiled attempts to break into its systems around the time of Google’s Gemini code theft, a source told Reuters on 30 December. Anthropic found no impact on its source code, customer or employee data, models or… |  | [aiaffairs.com](https://www.aiaffairs.com/news/anthropic-break-in-attempts-google-gemini-code-theft/) | 12-31 05:51 | [[2026-12-31_radar_Anthropic_foils_break-in_attem]] |
-| 3.2 | Fireworks AI offers serverless access to Kimi K3.2 Flash with 1M-token context | Fireworks AI deploys Kimi K3.2 Flash serverless with 1M-token context and tool calling |  | [digestai.news](https://digestai.news/story/fireworks-ai-offers-serverless-access-to-kimi-k3-2-flash-with-1m-token?utm_source=rss) | 12-31 05:36 | [[2026-12-31_radar_Fireworks_AI_offers_serverless]] |
+| 8.1 | ChatGPT Desktop uploads local code with training and analytics off | Picture a careful developer working inside a proprietary Git repository. Before opening ChatGPT Desktop, you turn off every privacy control available: you disable all model-training permissions in your account settings,… | HN 1250 điểm | [mooth.ai](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) | 01-01 00:01 | [[2027-01-01_radar_ChatGPT_Desktop_uploads_local_]] |
+| 5.3 | Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review) | I spent a year tweeting about JavaScript, TypeScript and React. Crickets. | +1 nguồn | [latent.space](https://latent.space/p/2026-recap/) | 01-01 06:37 | [[2027-01-01_radar_Creating_Luck_and_Latent_Space]] |
+| 5.0 | River AI Says Four-Person Team Built River-1-Base in Roughly 60 Days | Four-person team built it in ~60 days on 2,304 NVIDIA GB300 GPUs at ~$7.5M estimated cost | +1 nguồn | [digestai.news](https://digestai.news/story/river-ai-releases-river-1-base-an-open-weight-model-with-2-66t-total-a?utm_source=rss) | 01-01 03:54 | [[2027-01-01_radar_River_AI_Says_Four-Person_Team]] |
+| 4.7 | Grok 5 and River-1-Base | It's the last day of 2026 and two separate labs are rushing out one last model. |  | [simonwillison.net](https://simonwillison.net/2026/Dec/31/grok-5-river-1/) | 01-01 08:33 | [[2027-01-01_radar_Grok_5_and_River-1-Base]] |
 
-### 📰 Khác (1)
+### 📰 Khác (2)
 | Điểm | Tin | Ý chính | Tín hiệu | Nguồn | Giờ đăng | Tin thô |
 |--:|---|---|---|---|:--:|---|
-| 1.0 | I Made 21 AI Predictions for 2026. Here’s My Report Card | I gave myself seven A’s and two F’s on my 2026 AI predictions. The one that stings most is Perplexity. |  | [theneuron.ai](https://www.theneuron.ai/news/i-made-21-ai-predictions-for-2026-heres-my-report-card/) | 12-31 01:37 | [[2026-12-31_radar_I_Made_21_AI_Predictions_for_2]] |
+| 1.5 | Is your organization ready for robots? | The Robot Report Podcast · Is your organization ready for robots? |  | [therobotreport.com](https://www.therobotreport.com/is-your-organization-ready-for-robots/) | 01-01 06:14 | [[2027-01-01_radar_Is_your_organization_ready_for]] |
+| 1.4 | My 14 AI Predictions for 2027 (Including a Few I May Regret) | I’ve already burned through a billion tokens in a day. A trillion is my long shot for late 2027. But a good bit of what I think happens next comes from watching a handful of coworkers figure out what to do with AI. |  | [theneuron.ai](https://www.theneuron.ai/news/ai-predictions-2027/) | 01-01 00:00 | [[2027-01-01_radar_My_14_AI_Predictions_for_2027_]] |
 
 ## 📚 Nguồn đã dùng
 | Nguồn | Số tin trong khung giờ |
 |---|--:|
 | github.com | 7 |
-| digestai.news | 5 |
+| digestai.news | 2 |
 | aiaffairs.com | 1 |
 | latent.space | 1 |
+| mooth.ai | 1 |
+| river.ai | 1 |
+| simonwillison.net | 1 |
 | theneuron.ai | 1 |
 | therobotreport.com | 1 |
+| twitter.com | 1 |
 
 ## 🔗 Liên quan
 - [[Bảng tin nổi cộm]]

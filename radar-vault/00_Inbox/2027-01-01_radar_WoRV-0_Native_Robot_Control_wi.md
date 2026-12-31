@@ -1,0 +1,16 @@
+---
+type: rss-capture
+created: 2027-01-01
+tags: [type/rss-capture, radar]
+status: draft
+confidence: low
+source: https://arxiv.org/abs/2612.47164
+published: "2026-12-31T00:00:00.000Z"
+signal: hf 107
+---
+
+# WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations
+
+> Nguồn: https://arxiv.org/abs/2612.47164 · 📅 2026-12-31T00:00:00.000Z
+
+👍 107 (Hugging Face Daily Papers) · code: https://github.com/worv-ai/WoRV-0 — Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert observes, remembers and decides throughout each demonstration. After just 401 H200 GPU-hours of supervised robot training on 26K simulated demonstrations, a single checkpoint achieves 93.1% success on RoboMME, scores 33.8 on the Mind2Act World Clean validation split and reaches 71.5% success on LIBERO-PRO. WoRV-0 uses about 1/82 of the robot training GPU-hours and 1/84 of the model time per LIBERO-PRO episode reported for PEAR. Our model weights, code, and data are available at https://worv-ai.github.io/worv-0

@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["MemRetain", "Silent Forgetting", "Longitudinal Protocol", "Variance-Prioritized Replay", "Memory Builder", "GRPO"]
-updated: 2026-12-22
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- MemRetain
+- Silent Forgetting
+- Longitudinal Protocol
+- Variance-Prioritized Replay
+- Memory Builder
+- GRPO
+updated: '2026-12-31'
 status: draft
 source_count: 1
 ---
@@ -25,3 +35,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-22_radar_MemRetain_Combating_Silent_For|MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay]] · [link](https://arxiv.org/abs/2612.30181) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Kiến trúc bộ nhớ lai tự chủ MemGist cho LLM]]

@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["CCCL", "CUDA Core Compute Libraries", "FP64 Emulation", "Precision Analysis", "Float-Float", "Double-Double"]
-updated: 2026-12-18
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- CCCL
+- CUDA Core Compute Libraries
+- FP64 Emulation
+- Precision Analysis
+- Float-Float
+- Double-Double
+updated: '2026-12-31'
 status: draft
 source_count: 1
 ---
@@ -24,3 +34,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-18_radar_Flexible_Floating_Point_Precis|Flexible Floating Point Precision and Analysis in CCCL]] · [link](https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/) · 📅 2026-12-17T17:39:35Z
+
+## Liên quan
+- [[Radar — Công cụ biên dịch GPU và giải mã ngược mã nguồn]]

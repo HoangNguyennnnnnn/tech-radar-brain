@@ -11,7 +11,7 @@ aliases:
 - KV Cache
 - Long-Context LLM
 - Gemma 4 31B
-updated: '2026-12-27'
+updated: '2026-12-31'
 status: draft
 source_count: 1
 ---
@@ -35,6 +35,7 @@ source_count: 1
 - [[2026-12-27_radar_Keys_Before_Queries_Predicting|Keys Before Queries: Predicting Key Importance for Long-Context LLM Inference]] · [link](https://arxiv.org/abs/2612.40067) · 📅 Sat, 26 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tối ưu hóa hiệu năng huấn luyện và phục vụ mô hình Transformer và Agent]]
 - [[Radar — Tối ưu hoá Suy luận và Giải mã Dự đoán (Speculative Decoding)]]
 - [[Radar — Tối ưu hóa hiệu năng suy luận LLM và quản lý bộ nhớ cache]]
 - [[Radar — Cơ chế Async Attention tăng tốc giải mã LLM ngữ cảnh dài]]

@@ -1,5 +1,4 @@
 ---
-type: note
 source_count: 14
 status: draft
 tags:
@@ -7,6 +6,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-12-21'
 ---
 
@@ -16,7 +16,7 @@ updated: '2026-12-21'
 
 ## Tổng hợp đầy đủ
 
-Cuộc đua hạ tầng AI đang tiêu tốn nguồn lực khổng lồ. Các công ty như [[Radar — Hạ tầng AI và Cuộc đua chip bán dẫn|Oracle]] đang đầu tư mạnh mẽ vào [[Radar — Hạ tầng dữ liệu và phần cứng AI|trung tâm dữ liệu]], trong khi các nhà sản xuất chip như Nvidia đối mặt với các lệnh kiểm soát xuất khẩu phức tạp. Tại [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]], dù nỗ lực tự chủ với các hãng như Hygon và SMIC, khoảng cách công nghệ với TSMC vẫn đang nới rộng. Thị trường cũng bắt đầu lo ngại về "bong bóng" tài chính khi các khoản vay dựa trên giá trị chip AI tăng vọt.
+Cuộc đua [[Radar — Phân tích tài chính và hạ tầng cạnh tranh giữa Anthropic và Alphabet|hạ tầng AI]] đang tiêu tốn nguồn lực khổng lồ. Các công ty như [[Radar — Hạ tầng AI và Cuộc đua chip bán dẫn|Oracle]] đang đầu tư mạnh mẽ vào [[Radar — Hạ tầng dữ liệu và phần cứng AI|trung tâm dữ liệu]], trong khi các nhà sản xuất chip như Nvidia đối mặt với các lệnh kiểm soát xuất khẩu phức tạp. Tại [[Radar — Nvidia — điều tra của SEC, chip lậu sang Trung Quốc và biến động lãnh đạo|Trung Quốc]], dù nỗ lực tự chủ với các hãng như Hygon và SMIC, khoảng cách công nghệ với TSMC vẫn đang nới rộng. Thị trường cũng bắt đầu lo ngại về "bong bóng" tài chính khi các khoản vay dựa trên giá trị chip AI tăng vọt.
 
 ## Nguồn (14)
 - [[2026-12-16_radar_Study_finds_surge_in_NOx_emiss|Study finds surge in NOx emissions from SpaceXSI AI data center]] · [link](https://digestai.news/story/study-finds-surge-in-nox-emissions-from-spacexsi-ai-data-center?utm_source=rss) · 📅 Wed, 09 Dec 2026 07:55:01 GMT

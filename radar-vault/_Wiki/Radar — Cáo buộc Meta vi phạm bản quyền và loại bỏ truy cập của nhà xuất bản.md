@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Meta
 - Entrepreneur Media
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-25'
+updated: '2026-12-31'
 ---
 
 # Cáo buộc Meta vi phạm bản quyền và loại bỏ truy cập của nhà xuất bản
@@ -42,6 +42,7 @@ updated: '2026-12-25'
 - [[2026-12-25_radar_The_Daily_Friday_25_December_2|The Daily · Friday 25 December 2026 — Thinking Machines releases research checkpoint after sandbox bypasses]] · [link](https://ai.info/daily/2026-12-25) · 📅 Fri, 25 Dec 2026 00:31:19 GMT
 
 ## Liên quan
+- [[Radar — Phát ngôn gây tranh cãi của Giám đốc AI Meta]]
 - [[Radar — Chấm dứt Thỏa thuận Bảo mật NDAs cho Trung tâm Dữ liệu]]
 - [[Radar — Kiểm soát Pháp lý & Phản ứng của Dư luận đối với Meta]]
 - [[Radar — Các điều tra cạnh tranh và tranh chấp pháp lý trong ngành AI]]

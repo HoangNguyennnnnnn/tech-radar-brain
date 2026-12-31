@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 2
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-12-18'
+updated: '2026-12-31'
 ---
 
 # Quản lý Pháp lý và Giám sát AI Chatbot tại Anh và Châu Âu — Chi tiết
@@ -27,4 +27,5 @@ Tại Anh (bài 59), chính phủ đề xuất bổ sung mảng "dịch vụ AI"
 - [[2026-12-09_radar_UK_proposes_bringing_standalon|UK proposes bringing standalone AI chatbots under online safety law]] · [link](https://www.aiaffairs.com/government/uk-standalone-ai-chatbots-online-safety-act-consultation/) · 📅 Tue, 08 Dec 2026 13:40:56 +0000
 
 ## Liên quan
+- [[Radar — Giải pháp AI Gateway quản lý và bảo mật truy cập mô hình và công cụ]]
 - [[Radar — Rủi ro tạm khóa tài khoản đám mây bất ngờ khi sử dụng AI API]]

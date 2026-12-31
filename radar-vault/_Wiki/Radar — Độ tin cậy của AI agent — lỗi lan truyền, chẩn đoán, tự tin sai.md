@@ -18,7 +18,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-updated: '2026-12-19'
+updated: '2026-12-31'
 ---
 
 # Độ tin cậy của AI agent — lỗi lan truyền, chẩn đoán, tự tin sai
@@ -67,6 +67,7 @@ updated: '2026-12-19'
 - [[2026-11-21_radar_Agent_Meltdowns_The_Road_to_He|Agent Meltdowns: The Road to Hell Is Paved with Helpful Agents]] · [link](https://arxiv.org/abs/2605.19149) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Đánh giá, Kiểm thử và Độ tin cậy của AI]]
 - [[Radar — Kiểm chứng và độ tin cậy của AI]]
 - [[Radar — Lỗi Nhận thức và Sự Cố Đáng Tin Cậy của AI Agent]]
 - [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent]]

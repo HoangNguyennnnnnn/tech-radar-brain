@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - IoT Gateway Security
 - Energy-Aware Detection
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-04'
+updated: '2026-12-31'
 ---
 
 # Bảo mật Edge, Giám sát OOD & Dịch chuyển Cảm biến
@@ -36,5 +36,6 @@ updated: '2026-12-04'
 - [[2026-12-04_radar_ES-Suite_A_Multi-Task_Benchmar|ES-Suite: A Multi-Task Benchmark and Measurement Study of Environment-Sensor Shifts]] · [link](https://arxiv.org/abs/2612.03112) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Phát hiện xâm nhập mạng bằng tập hợp LLM với ENS-LLM-IDS]]
 - [[Radar — Học Máy Liên kết & Bảo mật Quyền Riêng tư]]
 - [[Radar — Nghiên cứu Lý thuyết Mô hình AI và Khoa học Hành vi]]

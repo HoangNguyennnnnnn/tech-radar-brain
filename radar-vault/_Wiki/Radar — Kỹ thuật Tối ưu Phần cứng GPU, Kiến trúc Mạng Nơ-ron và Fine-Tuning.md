@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - NVIDIA NIM
 - Tensor Flop Utilization
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-05'
+updated: '2026-12-31'
 ---
 
 # Kỹ thuật Tối ưu Phần cứng GPU, Kiến trúc Mạng Nơ-ron và Fine-Tuning
@@ -45,4 +45,5 @@ updated: '2026-12-05'
 - [[2026-12-05_radar_PTMO_Enable_Neural_Network_for|PTMO: Enable Neural Network for Elastic Matryoshka Inference at Low-Cost]] · [link](https://arxiv.org/abs/2612.05351) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tối ưu hóa hiệu năng và Hạ tầng AI]]
 - [[Radar — Các nghiên cứu và đột phá kỹ thuật mới (AI, Đồ họa, Hệ thống)]]

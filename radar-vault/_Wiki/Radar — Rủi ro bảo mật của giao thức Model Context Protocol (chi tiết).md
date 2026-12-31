@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-23
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2026-12-31'
 status: draft
 source_count: 4
 ---
@@ -23,3 +27,6 @@ Cùng thời điểm, cộng đồng SEO phát hiện Google đang âm thầm th
 - [[2026-12-23_radar_Amazon_partners_with_Instinct_|Amazon partners with Instinct for AI shopping recommendations]] · [link](https://digestai.news/story/instinct-partners-with-amazon-to-include-listings-in-product-recommend?utm_source=rss) · 📅 Mon, 21 Dec 2026 14:00:00 GMT
 - [[2026-12-23_radar_Google_Search_Console_MCP_spot|Google Search Console MCP spotted, provides click data via undocumented endpoint]] · [link](https://digestai.news/story/google-search-console-mcp-spotted-provides-click-data-via-undocumented?utm_source=rss) · 📅 Tue, 22 Dec 2026 18:40:00 GMT
 - [[2026-12-23_radar_Zapier_outlines_6_MCP_security|Zapier outlines 6 MCP security risks and mitigation strategies]] · [link](https://digestai.news/story/zapier-outlines-6-mcp-security-risks-and-mitigation-strategies?utm_source=rss) · 📅 Tue, 22 Dec 2026 00:00:00 GMT
+
+## Liên quan
+- [[Radar — Phát hiện lỗ hổng bảo mật trên MCP Server với MCP-TRIDENT]]

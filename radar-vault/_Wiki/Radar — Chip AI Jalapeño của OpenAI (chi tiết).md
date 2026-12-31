@@ -29,10 +29,10 @@ updated: 2026-12-30
 * **Mục tiêu & Lộ trình phát triển:**
   * Kết quả này đánh dấu bước tiến quan trọng trong nỗ lực tự chủ phần cứng của OpenAI, giúp tối ưu hóa chi phí vận hành cho hạ tầng điện toán khổng lồ phục vụ các tác vụ Agent AI phức tạp trong tương lai.
   * Giám đốc Tài chính Sarah Friar nhấn mạnh chương trình chip là trọng tâm đầu tư năm 2027 của OpenAI, hướng tới xuất hàng quy mô lớn vào cuối năm 2027 và mở rộng sản xuất trong năm 2028.
-  * Theo báo cáo từ Financial Times, OpenAI đang cân nhắc thương mại hóa chip Jalapeño bằng cách bán cho các đơn vị bên ngoài.
+  * Theo báo cáo từ Financial Times, OpenAI đang cân nhắc thương mại hóa chip [[Radar — Chip AI Jalapeño của OpenAI|Jalapeño]] bằng cách bán cho các đơn vị bên ngoài.
 
 * **Bối cảnh thị trường với NVIDIA:**
-  * Dù Jalapeño thể hiện sức mạnh vượt trội ở mảng suy luận (inference), NVIDIA vẫn nắm ưu thế áp đảo ở mảng huấn luyện (training) và hiện là nhà đầu tư lớn của OpenAI.
+  * Dù Jalapeño thể hiện sức mạnh vượt trội ở mảng suy luận (inference), [[NVIDIA]] vẫn nắm ưu thế áp đảo ở mảng huấn luyện (training) và hiện là nhà đầu tư lớn của OpenAI.
 
 ## Nguồn (2)
 - [[2026-12-30_radar_OpenAI_may_sell_its_Jalapeno_c|OpenAI may sell its Jalapeno chip to rivals, report says]] · [link](https://digestai.news/story/openai-may-sell-its-jalapeno-chip-to-rivals-report-says?utm_source=rss) · 📅 Tue, 29 Dec 2026 07:08:00 GMT

@@ -23,7 +23,7 @@ updated: '2026-12-27'
 ## Điểm chính
 
 - Giới thiệu EvoDex - khung agent tự tiến hóa kết hợp tinh chỉnh trong tác vụ và phát triển năng lực xuyên tác vụ cho tay robot nhiều ngón.
-- Sử dụng suy luận tiếp xúc (contact-grounded reasoning) và tưởng tượng hành động dựa trên vật lý để lập kế hoạch [[Radar — Mô hình robot nền tảng DM1-Flash cho thao tác khéo léo|thao tác khéo léo]].
+- Sử dụng suy luận tiếp xúc (contact-grounded [[Radar — Superintelligence 1- Mô hình suy luận siêu nhỏ 72.9 triệu tham số|reasoning]]) và tưởng tượng hành động dựa trên vật lý để lập kế hoạch [[Radar — Mô hình robot nền tảng DM1-Flash cho thao tác khéo léo|thao tác khéo léo]].
 - Đạt tỷ lệ thành công 81.8% trên tập DexJoCo (Rand-Full).
 - Mô hình chi phí thấp DeepSeek-V4.1-Flash đạt 65.5% (tăng 38.2 điểm phần trăm so với Agent cơ sở sau 16 vòng khám phá).
 - Thử nghiệm thực tế: Đạt tỷ lệ thành công 78.3% trên 3 tác vụ điều khiển tay robot thực tế.

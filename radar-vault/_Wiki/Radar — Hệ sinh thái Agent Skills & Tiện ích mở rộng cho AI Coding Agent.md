@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Agent Skills
 - Claude Code
@@ -16,8 +17,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-11-25'
+updated: '2026-12-31'
 ---
 
 # Hệ sinh thái Agent Skills & Tiện ích mở rộng cho AI Coding Agent
@@ -54,6 +54,7 @@ updated: '2026-11-25'
 - [[2026-08-29_radar_ChromeDevToolschrome-devtools-|ChromeDevTools/chrome-devtools-mcp]] · [link](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 
 ## Liên quan
+- [[Radar — Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent]]
 - [[Radar — Hệ sinh thái Kỹ năng và Quản lý Kỹ năng cho AI Agent]]
 - [[Radar — Hệ sinh thái Kỹ năng & Plugin cho AI Agent]]
 - [[Radar — Hệ sinh thái AI Agent & Nền tảng cộng tác lập trình]]

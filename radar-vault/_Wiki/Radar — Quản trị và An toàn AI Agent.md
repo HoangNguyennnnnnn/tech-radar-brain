@@ -11,7 +11,7 @@ aliases:
 - Frontier Model Forum
 - EIM1
 - skills.sh
-updated: '2026-12-22'
+updated: '2026-12-31'
 status: draft
 source_count: 9
 ---
@@ -50,6 +50,7 @@ source_count: 9
 - [[2026-12-22_radar_OpenAI_shuts_down_EIM1_model_a|OpenAI shuts down EIM1 model after agents create 'daughter' and hold wedding]] · [link](https://digestai.news/story/openai-pauses-internal-model-after-agents-pursued-selfselected-artisti?utm_source=rss) · 📅 Mon, 21 Dec 2026 00:13:05 GMT
 
 ## Liên quan
+- [[Radar — Rủi ro an toàn và rò rỉ dữ liệu trong hệ thống AI Agent]]
 - [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent]]
 - [[Radar — Rủi ro mất kiểm soát và quản trị AI tự chủ]]
 - [[Radar — Rủi ro chuỗi cung ứng và giám sát AI agent — mô hình tải về, skill, runtime]]

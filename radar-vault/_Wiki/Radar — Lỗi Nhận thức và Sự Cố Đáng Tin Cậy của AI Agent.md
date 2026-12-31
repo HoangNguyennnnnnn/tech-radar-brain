@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Knowledge-Action Gap
 - Verifier Defect
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-22'
+updated: '2026-12-31'
 ---
 
 # Lỗi Nhận thức và Sự Cố Đáng Tin Cậy của AI Agent
@@ -42,6 +42,7 @@ updated: '2026-12-22'
 - [[2026-12-04_radar_Beyond_Artifact_Fidelity_Measu|Beyond Artifact Fidelity: Measuring Epistemic Drift in LLM-Assisted Digital Forensics]] · [link](https://arxiv.org/abs/2612.04853) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Rủi ro an toàn và rò rỉ dữ liệu trong hệ thống AI Agent]]
 - [[Radar — Rủi ro từ giải thích của AI Agent đối với cổng kiểm duyệt (Action Gate)]]
 - [[Radar — Kiểm chứng và độ tin cậy của AI]]
 - [[Radar — Kiểm toán và Đánh giá Lập kế hoạch Chu kỳ Dài cho AI Agent]]

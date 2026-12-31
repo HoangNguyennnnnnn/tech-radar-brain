@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["OR-Tools", "Google", "CP-SAT", "Glop", "Optimization", "C++"]
-updated: 2026-12-29
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- OR-Tools
+- Google
+- CP-SAT
+- Glop
+- Optimization
+- C++
+updated: '2026-12-31'
 status: draft
 source_count: 1
 ---
@@ -25,3 +35,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-28_radar_googleor-tools|google/or-tools]] · [link](https://github.com/google/or-tools)
+
+## Liên quan
+- [[Radar — Tin lẻ - Khác]]

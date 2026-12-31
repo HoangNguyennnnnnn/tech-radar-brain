@@ -1,8 +1,16 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Tencent", "Cloud Storage", "DeepSeek", "OpenClaw"]
-updated: 2026-12-29
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Tencent
+- Cloud Storage
+- DeepSeek
+- OpenClaw
+updated: '2026-12-31'
 status: draft
 source_count: 1
 ---
@@ -24,3 +32,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-29_radar_Tencent_begins_testing_AI_agen|Tencent begins testing AI agent cloud storage with DeepSeek and OpenClaw]] · [link](https://digestai.news/story/tencent-begins-testing-ai-agent-cloud-storage-with-deepseek-and-opencl?utm_source=rss) · 📅 Mon, 28 Dec 2026 00:09:00 GMT
+
+## Liên quan
+- [[Radar — Giải pháp AI Gateway quản lý và bảo mật truy cập mô hình và công cụ]]

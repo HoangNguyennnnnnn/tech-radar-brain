@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 10
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-09-14'
+updated: '2026-12-31'
 ---
 
 # Kỹ năng và Công cụ Tích hợp cho AI Agent — Chi tiết
@@ -45,4 +45,5 @@ updated: '2026-09-14'
 - [[2026-09-01_radar_taoufik123-collabclaude-watch|taoufik123-collab/claude-watch]] · [link](https://github.com/taoufik123-collab/claude-watch)
 
 ## Liên quan
+- [[Radar — Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent]]
 - [[Radar — Công cụ Nghiên cứu & Học thuật hỗ trợ bởi AI]]

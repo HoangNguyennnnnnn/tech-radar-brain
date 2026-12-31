@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 13
 status: archived
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: '2026-09-07'
+updated: '2026-12-31'
 ---
 
 # Agent Skills và Công cụ Phát triển AI — Chi tiết
@@ -46,4 +46,5 @@ updated: '2026-09-07'
 - [[2026-09-04_radar_browseros-aiBrowserOS|browseros-ai/BrowserOS]] · [link](https://github.com/browseros-ai/BrowserOS)
 
 ## Liên quan
+- [[Radar — Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent]]
 - [[Radar — Thư viện Kỹ năng (Agent Skills) và Tối ưu hóa cho AI Agent]]

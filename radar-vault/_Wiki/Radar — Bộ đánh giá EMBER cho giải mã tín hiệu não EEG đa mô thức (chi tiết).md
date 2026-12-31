@@ -18,7 +18,7 @@ updated: 2026-12-30
 
 Lĩnh vực giải mã tín hiệu điện não đồ (EEG) sang các dạng dữ liệu đa mô thức (hình ảnh, video, văn bản) lâu nay gặp khó khăn do thiếu quy tắc đánh giá nhất quán và chịu ảnh hưởng quá lớn bởi các generative prior. [[Radar — Bộ đánh giá EMBER cho giải mã tín hiệu não EEG đa mô thức|EMBER]] ra đời như một khung benchmark chuẩn hóa nhằm đánh giá khả năng chuyển giao biểu diễn của các mô hình EEG.
 
-EMBER tập hợp 468 giờ dữ liệu ghi EEG từ 11 tập dữ liệu mở, chia thành 6 nhiệm vụ truy xuất và tái tạo. Hệ thống thực hiện so sánh 16 kiến trúc mô hình và 3 mô hình nền tảng sóng não thông qua một bộ chuyển đổi tuyến tính dùng chung (shared linear adapter) và bộ tạo đóng nén (frozen generators). Việc đưa vào các nhóm đối chứng chuẩn giúp EMBER phân tách rõ ràng năng lực biểu diễn thực sự của tín hiệu EEG so với năng lực tự sinh của các mô hình generative.
+[[Radar — Bộ đánh giá EMBER cho giải mã tín hiệu não EEG đa mô thức|EMBER]] tập hợp 468 giờ dữ liệu ghi EEG từ 11 tập dữ liệu mở, chia thành 6 nhiệm vụ truy xuất và tái tạo. Hệ thống thực hiện so sánh 16 kiến trúc mô hình và 3 mô hình nền tảng sóng não thông qua một bộ chuyển đổi tuyến tính dùng chung (shared linear adapter) và bộ tạo đóng nén (frozen generators). Việc đưa vào các nhóm đối chứng chuẩn giúp EMBER phân tách rõ ràng năng lực biểu diễn thực sự của tín hiệu EEG so với năng lực tự sinh của các mô hình generative.
 
 ---
 

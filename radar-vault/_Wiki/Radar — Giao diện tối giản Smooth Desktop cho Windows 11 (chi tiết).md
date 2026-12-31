@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-29
+updated: '2026-12-31'
 ---
 
 # Giao diện tối giản Smooth Desktop cho Windows 11 — Chi tiết
@@ -22,3 +22,6 @@ updated: 2026-12-29
 
 ## Nguồn (1)
 - [[2026-12-29_radar_laropingsmooth-desktop|laroping/smooth-desktop]] · [link](https://github.com/laroping/smooth-desktop) · 📅 2026-12-28T08:20:57Z
+
+## Liên quan
+- [[Radar — Phần mềm tiện ích giao diện và giải trí trên hệ điều hành]]

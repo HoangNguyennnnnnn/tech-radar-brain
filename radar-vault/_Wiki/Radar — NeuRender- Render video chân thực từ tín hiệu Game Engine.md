@@ -11,7 +11,7 @@ aliases:
 - Game Engine
 - G-buffer
 - Real-Time Rendering
-updated: '2026-12-27'
+updated: '2026-12-31'
 status: draft
 source_count: 1
 ---
@@ -36,5 +36,6 @@ source_count: 1
 - [[2026-12-23_radar_NeuRender_Photorealistic_Gener|NeuRender: Photorealistic Generative Rendering from Engine Signals]] · [link](https://arxiv.org/abs/2612.31579) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình và engine tạo video, đồ họa 3D]]
 - [[Radar — RetakeBench- Đánh giá chuyển hướng camera trong video 4D]]
 - [[Radar — Sinh video, chuyển động và nội dung 3D]]

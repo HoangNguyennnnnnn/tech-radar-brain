@@ -11,7 +11,7 @@ aliases:
 - Rust
 - UI Compositor
 - Desktop Shell
-updated: '2026-12-29'
+updated: '2026-12-31'
 status: draft
 source_count: 1
 ---
@@ -36,4 +36,5 @@ source_count: 1
 - [[2026-12-29_radar_laropingsmooth-desktop|laroping/smooth-desktop]] · [link](https://github.com/laroping/smooth-desktop) · 📅 2026-12-28T08:20:57Z
 
 ## Liên quan
+- [[Radar — Phần mềm tiện ích giao diện và giải trí trên hệ điều hành]]
 - [[Radar — Pháp lý, Đánh giá Tiêu chuẩn & Quản trị Công nghệ (chi tiết)]]

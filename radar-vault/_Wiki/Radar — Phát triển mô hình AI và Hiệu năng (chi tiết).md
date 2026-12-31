@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-updated: '2026-12-28'
+updated: '2026-12-31'
 status: draft
 source_count: 18
 ---
@@ -58,4 +58,5 @@ source_count: 18
 - [[2026-12-22_radar_DeepSeek_takes_OpenRouters_top|DeepSeek takes OpenRouter’s top three weekly spots]] · [link](https://www.aiaffairs.com/technology/deepseek-openrouter-top-three-weekly-models/) · 📅 Mon, 21 Dec 2026 09:20:54 +0000
 
 ## Liên quan
+- [[Radar — Phân tích tài chính và hạ tầng cạnh tranh giữa Anthropic và Alphabet]]
 - [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]

@@ -11,7 +11,7 @@ aliases:
 - Volumetric Clouds
 - Animation Tools
 - Web Graphics
-updated: '2026-12-17'
+updated: '2026-12-31'
 status: draft
 source_count: 2
 ---
@@ -36,4 +36,5 @@ source_count: 2
 - [[2026-12-17_radar_Volumetric_clouds_in_WebGL_2_r|Volumetric clouds in WebGL 2, rendered in real time in the browser]] · [link](https://cloud-lab-lovis.vercel.app) · 📅 Wed, 16 Dec 2026 10:14:21 +0000
 
 ## Liên quan
+- [[Radar — Trình thiết kế đồ họa và mô phỏng trên trình duyệt]]
 - [[Radar — Công cụ Trực quan hóa Dữ liệu & Đồ họa Web Mức cao]]

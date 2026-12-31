@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["FoRSE", "Video-LLM", "Temporal Hallucination", "Qwen2.5-VL", "LLaVA-OneVision"]
-updated: 2026-12-27
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- FoRSE
+- Video-LLM
+- Temporal Hallucination
+- Qwen2.5-VL
+- LLaVA-OneVision
+updated: '2026-12-31'
 status: draft
 source_count: 1
 ---
@@ -24,3 +33,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-23_radar_FoRSE_Foreground-Guided_Residu|FoRSE: Foreground-Guided Residual Spatiotemporal Enhancement for Mitigating Temporal Hallucinations in Video-LLMs]] · [link](https://arxiv.org/abs/2612.32055) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Tăng tốc suy luận video đa thức với FasterOmni]]

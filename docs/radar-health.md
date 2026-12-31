@@ -1,8 +1,8 @@
-# Radar — sức khoẻ (2026-12-30, 0 LLM)
+# Radar — sức khoẻ (2026-12-31, 0 LLM)
 
 | Bất biến | Trạng thái | Chi tiết |
 |---|:--:|---|
-| Phủ tin mới | ⚠️ | 2 tin còn chờ trong 14 ngày |
+| Phủ tin mới | ⚠️ | 5 tin còn chờ trong 14 ngày |
 | Không gom lặp | ⚠️ | 4 tin mới (≤14 ngày) bị ≥3 trang trích |
 | Không trùng chủ đề | ✅ | 0 cặp chung nguồn (Jaccard ≥ 0.5) |
 | Nhãn ⚠️ có thật | ✅ | 0 trang ⚠️ thiếu mục Vấn đề |
@@ -12,12 +12,12 @@
 
 | Nguồn | Tin | Đã tổng hợp | LLM bỏ qua | Còn chờ | Phủ |
 |---|--:|--:|--:|--:|--:|
-| arXiv | 1448 | 1429 | 18 | 1 | 100% |
-| GitHub | 272 | 262 | 9 | 1 | 100% |
-| Tin (HN/blog) | 954 | 936 | 18 | 0 | 100% |
+| arXiv | 1408 | 1390 | 16 | 2 | 100% |
+| GitHub | 298 | 288 | 9 | 1 | 100% |
+| Tin (HN/blog) | 901 | 883 | 16 | 2 | 100% |
 
 - Quá hạn chưa tổng hợp (rơi khỏi cửa sổ trong 30 ngày qua): 32
-- Trang tóm tắt đang hoạt động: 1554
+- Trang tóm tắt đang hoạt động: 1588
 - Tin CŨ bị trích ở ≥3 trang (di chứng lỗi chọn tin trước, giảm dần): 179
 - Cặp chủ đề chung nguồn chờ gộp/phán (bỏ cặp đã phán KHÁC): 0
 - Trang ⚠️ chưa có mục Vấn đề (chờ `radar rekind`): 0

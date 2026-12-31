@@ -12,7 +12,7 @@ aliases:
 - Gemini 4 Carbon
 - Rò rỉ mã nguồn
 - An ninh mạng
-updated: '2026-12-30'
+updated: '2026-12-31'
 status: draft
 source_count: 3
 ---
@@ -44,6 +44,7 @@ source_count: 3
 - [[2026-12-30_radar_Google_says_Gemini_4_code_stol|Google says Gemini 4 code stolen in cloud test breach]] · [link](https://www.aiaffairs.com/news/google-gemini-4-code-cloud-testing-breach/) · 📅 Tue, 29 Dec 2026 15:10:57 +0000
 
 ## Liên quan
+- [[Radar — Sự cố tấn công mạng và đánh cắp mã nguồn tại Google và Anthropic]]
 - [[Radar — Báo cáo tổng kết các công bố AI nổi bật của Google trong năm 2026]]
 - [[Radar — Mô hình an ninh mạng Gemini Titanium của Google (chi tiết)]]
 - [[Radar — Hạn chế AI trong lĩnh vực mật mã học]]

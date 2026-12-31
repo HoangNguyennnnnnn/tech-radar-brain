@@ -11,7 +11,7 @@ aliases:
 - Cross-Embodiment Robot Learning
 - Motion Reconstruction
 - VLA
-updated: '2026-12-29'
+updated: '2026-12-31'
 status: draft
 source_count: 1
 ---
@@ -35,4 +35,5 @@ source_count: 1
 - [[2026-12-23_radar_MiroHOI_From_Multi-View_Human-|MiroHOI: From Multi-View Human-Object Interaction to Cross-Embodiment Robot Learning]] · [link](https://arxiv.org/abs/2612.32280) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Robot hình người và Điều khiển vận động]]
 - [[Radar — Tối ưu hoá chuyển động người tương tác với không gian SceneIFO]]

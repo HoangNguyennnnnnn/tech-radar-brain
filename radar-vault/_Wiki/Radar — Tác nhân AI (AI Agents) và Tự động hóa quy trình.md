@@ -16,27 +16,40 @@ aliases:
 - MCP
 - Task Automation
 - Agent Memory
-updated: '2026-12-28'
+updated: '2026-12-31'
 status: draft
-source_count: 37
+source_count: 50
 ---
 
 # Tác nhân AI (AI Agents) và Tự động hóa quy trình
 
-> 📄 Thông tin · 37 nguồn · 🗓 🔄 Cập nhật 2026-12-28
+> 📄 Thông tin · 50 nguồn · 🗓 🔄 Cập nhật 2026-12-31
 
 ## Điểm chính
 
-- Ra mắt các benchmark mới (Beyond Recall, BioVirtualCellBench) để đánh giá khả năng ghi nhớ dài hạn và dự đoán phản ứng tế bào của tác nhân AI.
-- Các khung làm việc mới (CONCORD, Adaptive-TIR, CHARMED) giúp tối ưu hóa việc phân rã nhiệm vụ, kiểm soát sử dụng công cụ và cải thiện độ tin cậy trong các tác vụ dài hạn.
-- Xu hướng chuyển dịch từ mô hình đơn lẻ sang hệ thống đa tác nhân (multi-agent) trong y tế và nghiên cứu khoa học.
-- Phương pháp "Amnesic Orchestration" giúp quản lý bộ nhớ hiệu quả cho các tác nhân AI trong các phiên làm việc dài.
+- Anyware Robotics tập trung thu hẹp khoảng cách từ demo 90% lên 99.9% độ tin cậy công nghiệp.
+- GenPHRI và ORPilot cải thiện khả năng mô phỏng và xác thực giải pháp cho tác nhân.
+- Ruler-SI và FocalRL tối ưu hóa việc đánh giá và phân bổ tín dụng cho các tác nhân học tăng cường dài hạn.
+- Các công cụ như Instant-RUA giúp giảm độ trễ bằng cách tái sử dụng kỹ năng thay vì lập kế hoạch từ đầu.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Tác nhân AI (AI Agents) và Tự động hóa quy trình (chi tiết)|Tác nhân AI (AI Agents) và Tự động hóa quy trình — chi tiết]]
 
-## Nguồn (37)
+## Nguồn (50)
+- [[2026-12-31_radar_Why_demos_dont_ship_Inside_Any|Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI]] · [link](https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/) · 📅 Wed, 30 Dec 2026 21:19:04 +0000
+- [[2026-12-31_radar_Agentic_Interactive_Real-to-Si|Agentic Interactive Real-to-Sim for Robotic Manipulation]] · [link](https://arxiv.org/abs/2612.45572) · 📅 Wed, 30 Dec 2026 00:00:00 -0500
+- [[2026-12-31_radar_When_Agents_Can_Rewrite_Model_|When Agents Can Rewrite Model Weights]] · [link](https://arxiv.org/abs/2612.44245) · 📅 2026-12-30T00:00:00.000Z
+- [[2026-12-31_radar_Ruler-SI_Noise-Calibrated_Adap|Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement]] · [link](https://arxiv.org/abs/2612.43788) · 📅 2026-12-30T00:00:00.000Z
+- [[2026-12-31_radar_Focal_Credit_Assignment_for_Ul|Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning]] · [link](https://arxiv.org/abs/2612.37570) · 📅 2026-12-30T00:00:00.000Z
+- [[2026-12-31_radar_Real_Returns_Misleading_Lesson|Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents]] · [link](https://arxiv.org/abs/2612.45911) · 📅 Wed, 30 Dec 2026 00:00:00 -0500
+- [[2026-12-31_radar_PATH_Policy_Learning_for_Audio|PATH: Policy Learning for Audio-Grounded Tool Use in Hop-Aware Agentic Retrieval-Augmented Spoken Question Answering]] · [link](https://arxiv.org/abs/2612.46021) · 📅 Wed, 30 Dec 2026 00:00:00 -0500
+- [[2026-12-31_radar_ORPilot_02_Improving_Modeling_|ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation]] · [link](https://arxiv.org/abs/2612.45556) · 📅 Wed, 30 Dec 2026 00:00:00 -0500
+- [[2026-12-31_radar_Instant-RUA_Less_Reasoning_thr|Instant-RUA: Less Reasoning through Skill and Program Reuse]] · [link](https://arxiv.org/abs/2612.46283) · 📅 Wed, 30 Dec 2026 00:00:00 -0500
+- [[2026-12-31_radar_Tell_Only_What_You_Know_An_Emp|Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls]] · [link](https://arxiv.org/abs/2612.46686) · 📅 Wed, 30 Dec 2026 00:00:00 -0500
+- [[2026-12-31_radar_Helpful_to_the_User_Harmless_t|Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict]] · [link](https://arxiv.org/abs/2612.39754) · 📅 2026-12-30T00:00:00.000Z
+- [[2026-12-31_radar_Senpex_cuts_logistics_query_ti|Senpex cuts logistics query times to under 60 seconds with Amazon Bedrock AgentCore]] · [link](https://digestai.news/story/senpex-cuts-logistics-query-times-to-under-60-seconds-with-amazon-bedr?utm_source=rss) · 📅 Wed, 30 Dec 2026 19:26:23 GMT
+- [[2026-12-31_radar_The_Cost_of_Incomplete_Schemas|The Cost of Incomplete Schemas: Write-Time Reconciliation in LLM-Agent Memory Systems]] · [link](https://arxiv.org/abs/2612.46553) · 📅 Wed, 30 Dec 2026 00:00:00 -0500
 - [[2026-12-15_radar_Beyond_Recall_A_Fine-Grained_M|Beyond Recall: A Fine-Grained Multimodal Benchmark for Agent Memory across Images, Videos, and Documents]] · [link](https://arxiv.org/abs/2612.18117) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 - [[2026-12-22_radar_Confidence_Coordination_Adapti|Confidence Coordination: Adaptive Decomposition and Execution of Long-Horizon Tasks]] · [link](https://arxiv.org/abs/2612.29807) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
 - [[2026-12-15_radar_Adaptive-TIR_Mitigating_Tool_O|Adaptive-TIR: Mitigating Tool Overuse in Tool-Integrated Reasoning through Latent Knowledge Probing]] · [link](https://arxiv.org/abs/2612.18312) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
@@ -76,6 +89,6 @@ source_count: 37
 - [[2026-12-16_radar_Meta_develops_AI_pipeline_to_t|Meta develops AI pipeline to test codebases against privacy requirements]] · [link](https://digestai.news/story/meta-develops-ai-pipeline-to-test-codebases-against-privacy-requiremen?utm_source=rss) · 📅 Mon, 14 Dec 2026 17:00:41 GMT
 
 ## Liên quan
-- [[Radar — Kiến trúc AI Agent dài hạn trong y tế, công nghiệp và viễn thông]]
-- [[Radar — Mô hình AI và bộ dữ liệu chuyên biệt cho Y tế, Sinh học và AAC]]
-- [[Radar — Tác nhân AI (AI Agents) và Tự cải thiện đệ quy]]
+- [[Radar — Trí tuệ Nhân tạo Tương tác, Robot và Hệ thống Multi-Agent]]
+- [[Radar — AI trong Kỹ thuật phần mềm và Tự động hóa]]
+- [[Radar — Giả lập môi trường và đánh giá an toàn xe tự hành]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - GPUI Kit
 - egui
@@ -10,8 +11,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-09-06'
+updated: '2026-12-31'
 ---
 
 # Phát triển Giao diện Người dùng và Ứng dụng Desktop
@@ -35,6 +35,7 @@ updated: '2026-09-06'
 - [[2026-09-04_radar_emilkegui|emilk/egui]] · [link](https://github.com/emilk/egui)
 
 ## Liên quan
+- [[Radar — Phần mềm tiện ích giao diện và giải trí trên hệ điều hành]]
 - [[Radar — Công cụ phát triển & Tiện ích hệ thống (Rust-based)]]
 - [[Radar — Thư viện Lập trình, Giao diện và Công cụ Phát triển (Frontend & DevTools)]]
 - [[Radar — Thư viện Lập trình, Giao diện và Công cụ Phát triển (Frontend & DevTools) (chi tiết)]]

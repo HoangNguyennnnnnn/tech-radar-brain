@@ -12,7 +12,7 @@ aliases:
 - Transfuse
 - Native App
 - Cross-platform
-updated: '2026-12-30'
+updated: '2026-12-31'
 status: draft
 source_count: 3
 ---
@@ -38,4 +38,5 @@ source_count: 3
 - [[2026-12-30_radar_s-kristransfuse|s-kris/transfuse]] · [link](https://github.com/s-kris/transfuse) · 📅 2026-12-29T10:14:30Z
 
 ## Liên quan
+- [[Radar — Trình thiết kế đồ họa và mô phỏng trên trình duyệt]]
 - [[Radar — Engine render PDF bằng WebAssembly BloodPDF]]

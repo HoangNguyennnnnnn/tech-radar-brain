@@ -1,5 +1,10 @@
 ---
-aliases: ["AVLecSumm", "Video-LLM", "Tóm tắt video", "Benchmark"]
+type: note
+aliases:
+- AVLecSumm
+- Video-LLM
+- Tóm tắt video
+- Benchmark
 source_count: 1
 status: draft
 tags:
@@ -7,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-27'
+updated: '2026-12-31'
 ---
 
 # Hạn chế của Video-LLM trong tóm tắt bài giảng
@@ -31,4 +35,5 @@ updated: '2026-12-27'
 - [[2026-12-27_radar_Do_Video-LLMs_Write_Good_Lectu|Do Video-LLMs Write Good Lecture Summaries? Measuring What They Keep of Speech and Screen]] · [link](https://arxiv.org/abs/2612.40574) · 📅 Sat, 26 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tăng tốc suy luận video đa thức với FasterOmni]]
 - [[Radar — Hạn chế về ảo giác và xung đột tri thức ở mô hình Video-LLM]]

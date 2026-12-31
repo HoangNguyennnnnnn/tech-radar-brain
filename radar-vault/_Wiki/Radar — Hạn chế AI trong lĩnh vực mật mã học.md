@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Google
 - Gemini
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-30'
+updated: '2026-12-31'
 ---
 
 # Hạn chế AI trong lĩnh vực mật mã học
@@ -43,6 +43,7 @@ updated: '2026-12-30'
 - [[2026-12-28_radar_Google_restricts_cryptanalysis|Google restricts cryptanalysis on Gemini Carbon and Neon]] · [link](https://www.aiaffairs.com/technology/google-gemini-carbon-neon-cryptanalysis-safeguards/) · 📅 Sun, 27 Dec 2026 18:30:56 +0000
 
 ## Liên quan
+- [[Radar — Sự cố tấn công mạng và đánh cắp mã nguồn tại Google và Anthropic]]
 - [[Radar — Sự cố rò rỉ mã nguồn mô hình Gemini 4 của Google]]
 - [[Radar — NSA cân nhắc hạn chế công trình nghiên cứu mật mã học ứng dụng AI]]
 - [[Radar — Các nhà nghiên cứu mật mã phản đối chính sách hạn chế mô hình của OpenAI và (chi tiết)]]

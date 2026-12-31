@@ -9102,3 +9102,92 @@ orphan=0 broken=0 stale=0
 → nối Radar — Thị trường tài chính và Mức độ chấp nhận AI Agent thương mại (chi tiết), Radar — Anthropic định giá vượt SpaceX và hợp tác hạ tầng tính toán (chi tiết), Radar — Thị trường tài chính và Mức độ chấp nhận AI Agent thương mại
 
 ## [2026-12-30] repair | 7 trang · gỡ 0 file lạ
+
+## [2026-12-31] radar | 36 note
+→ mode=llm · 2 cập nhật · 0 archived · hàng đợi: 113 tin (108 vào chủ đề, 5 bỏ sót) · còn chờ 0
+
+## [2026-12-31] evolve | Radar — Robot hình người và Điều khiển vận động
+→ nối Radar — Hệ thống MiroHOI tái tạo tương tác người - vật thể phục vụ học máy robot đa
+
+## [2026-12-31] evolve | Radar — Tối ưu hóa hiệu năng và Hạ tầng AI
+→ nối Radar — Tối ưu hóa Hiệu năng và Tài nguyên AI, Radar — Tăng tốc GPU cho tính toán khoa học, kỹ thuật và tài chính, Radar — Kỹ thuật Tối ưu Phần cứng GPU, Kiến trúc Mạng Nơ-ron và Fine-Tuning
+
+## [2026-12-31] evolve | Radar — Tác nhân AI (AI Agents) và Tự động hóa quy trình
+→ nối Radar — Giả lập môi trường và đánh giá an toàn xe tự hành, Radar — AI trong Kỹ thuật phần mềm và Tự động hóa, Radar — Trí tuệ Nhân tạo Tương tác, Robot và Hệ thống Multi-Agent
+
+## [2026-12-31] evolve | Radar — Đánh giá, Kiểm thử và Độ tin cậy của AI
+→ nối Radar — Vấn đề và Rủi ro trong AI, Radar — Độ tin cậy của AI agent — lỗi lan truyền, chẩn đoán, tự tin sai, Radar — An toàn AI, Khả năng Giám sát & Độ Tin cậy Lý giải
+
+## [2026-12-31] evolve | Radar — Tổng hợp Video, Hình ảnh và 3D
+→ nối Radar — Tổng hợp và Xử lý dữ liệu đa phương thức
+
+## [2026-12-31] evolve | Radar — Tin lẻ - Khác
+→ nối Radar — Bộ công cụ giải bài toán tối ưu Google OR-Tools
+
+## [2026-12-31] evolve | Radar — Tranh chấp việc SpaceX huấn luyện Grok bằng dữ liệu của Claude
+→ nối Radar — Anthropic định giá vượt SpaceX và hợp tác hạ tầng tính toán, Radar — Vụ kiện x.AI liên quan đến Hình ảnh Nhạy cảm từ Grok
+
+## [2026-12-31] evolve | Radar — Sự cố tấn công mạng và đánh cắp mã nguồn tại Google và Anthropic
+→ nối Radar — Sự cố rò rỉ mã nguồn mô hình Gemini 4 của Google, Radar — Sự cố rò rỉ mã nguồn mô hình Gemini 4 của Google (chi tiết), Radar — Hạn chế AI trong lĩnh vực mật mã học
+
+## [2026-12-31] evolve | Radar — Phát ngôn gây tranh cãi của Giám đốc AI Meta
+→ nối Radar — Cáo buộc Meta vi phạm bản quyền và loại bỏ truy cập của nhà xuất bản
+
+## [2026-12-31] evolve | Radar — Rủi ro an toàn và rò rỉ dữ liệu trong hệ thống AI Agent
+→ nối Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent, Radar — Lỗi Nhận thức và Sự Cố Đáng Tin Cậy của AI Agent, Radar — Quản trị và An toàn AI Agent
+
+## [2026-12-31] evolve | Radar — Phát hiện lỗ hổng bảo mật trên MCP Server với MCP-TRIDENT
+→ nối Radar — Rủi ro bảo mật của giao thức Model Context Protocol (chi tiết), Radar — Thực trạng chuyển đổi và hỗ trợ giao thức MCP v2
+
+## [2026-12-31] evolve | Radar — Tối ưu hóa hiệu năng huấn luyện và phục vụ mô hình Transformer và Agent
+→ nối Radar — Tối ưu hóa bộ nhớ KV Cache bằng kỹ thuật dự đoán Key trước Query
+
+## [2026-12-31] evolve | Radar — Giải pháp AI Gateway quản lý và bảo mật truy cập mô hình và công cụ
+→ nối Radar — Tencent thử nghiệm dịch vụ lưu trữ đám mây dành riêng cho AI Agent, Radar — Quản lý Pháp lý và Giám sát AI Chatbot tại Anh và Châu Âu (chi tiết)
+
+## [2026-12-31] evolve | Radar — Mô hình tương tác âm thanh và giọng nói song công
+→ nối Radar — Tương tác giọng nói và Đa phương thức (Voice & Multimodal), Radar — Tương tác giọng nói và Đa phương thức (Voice & Multimodal) (chi tiết), Radar — Công nghệ Full-Duplex và Tương tác giọng nói
+
+## [2026-12-31] evolve | Radar — Phát hiện xâm nhập mạng bằng tập hợp LLM với ENS-LLM-IDS
+→ nối Radar — Bảo mật Edge, Giám sát OOD & Dịch chuyển Cảm biến, Radar — Ứng dụng LSTM-Autoencoder trong phát hiện gian lận thẻ tín dụng (chi tiết), Radar — Ứng dụng LSTM-Autoencoder trong phát hiện gian lận thẻ tín dụng
+
+## [2026-12-31] evolve | Radar — Kiến trúc bộ nhớ lai tự chủ MemGist cho LLM
+→ nối Radar — Khung MemRetain chống quên thầm lặng trong bộ nhớ dài hạn của LLM (chi tiết), Radar — Khung MemRetain chống quên thầm lặng trong bộ nhớ dài hạn của LLM
+
+## [2026-12-31] evolve | Radar — Mô hình và engine tạo video, đồ họa 3D
+→ nối Radar — Mô hình Đa phương thức cho Âm thanh, Video và 3D, Radar — Mô hình Đa phương thức cho Âm thanh, Video và 3D (chi tiết), Radar — NeuRender- Render video chân thực từ tín hiệu Game Engine
+
+## [2026-12-31] evolve | Radar — Mô hình và công cụ xử lý âm thanh
+→ nối Radar — Mô hình Đa phương thức cho Âm thanh, Video và 3D
+
+## [2026-12-31] evolve | Radar — Tăng tốc suy luận video đa thức với FasterOmni
+→ nối Radar — Hạn chế của Video-LLM trong tóm tắt bài giảng, Radar — Kỹ thuật FoRSE giảm ảo giác thời gian ở Video-LLM
+
+## [2026-12-31] evolve | Radar — Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent
+→ nối Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent (chi tiết), Radar — Hệ sinh thái Agent Skills & Tiện ích mở rộng cho AI Coding Agent, Radar — Agent Skills và Công cụ Phát triển AI (chi tiết)
+
+## [2026-12-31] evolve | Radar — Thử nghiệm điều khiển xe thực tế bằng GPT-6 Astra
+→ nối Radar — Đánh giá năng lực sáng tạo hài hước của GPT-6.2 Astra so với con người (chi tiết), Radar — Đánh giá năng lực sáng tạo hài hước của GPT-6.2 Astra so với con người
+
+## [2026-12-31] evolve | Radar — Phân tích tài chính và hạ tầng cạnh tranh giữa Anthropic và Alphabet
+→ nối Radar — Phát triển mô hình AI và Hiệu năng (chi tiết), Radar — Phân tích đầu tư dài hạn giữa Nvidia và Anthropic (chi tiết), Radar — Phân tích đầu tư dài hạn giữa Nvidia và Anthropic
+
+## [2026-12-31] evolve | Radar — Triển khai mô hình Kimi K3.2 Flash serverless trên Fireworks AI
+→ nối Radar — Fireworks AI ra mắt hạ tầng suy luận Flex và Spot chi phí thấp (chi tiết), Radar — Fireworks AI ra mắt hạ tầng suy luận Flex và Spot chi phí thấp
+
+## [2026-12-31] evolve | Radar — Quy định bảo vệ nhân viên tổng đài trước cuộc gọi từ AI Agent tại Hàn Quốc
+→ nối Radar — Phong trào Phổ cập và Thi đấu AI Toàn dân tại Hàn Quốc
+
+## [2026-12-31] evolve | Radar — Trình thiết kế đồ họa và mô phỏng trên trình duyệt
+→ nối Radar — Các ứng dụng giao diện và công cụ phần mềm viết bằng ngôn ngữ lập trình Blood, Radar — Các công cụ lập trình đồ họa và hoạt hình nguồn mở, Radar — Các ứng dụng giao diện và công cụ phần mềm viết bằng ngôn ngữ lập trình Blood (chi tiết)
+
+## [2026-12-31] evolve | Radar — Công cụ biên dịch GPU và giải mã ngược mã nguồn
+→ nối Radar — Thư viện Giả lập Độ chính xác Số thực Dấu chấm động CCCL, Radar — Trình thực thi AMDA chạy CUDA trên GPU AMD không cần ROCm
+
+## [2026-12-31] evolve | Radar — Phần mềm tiện ích giao diện và giải trí trên hệ điều hành
+→ nối Radar — Giao diện tối giản Smooth Desktop cho Windows 11, Radar — Phát triển Giao diện Người dùng và Ứng dụng Desktop, Radar — Giao diện tối giản Smooth Desktop cho Windows 11 (chi tiết)
+
+## [2026-12-31] evolve | Radar — Giả lập và thiết kế phần cứng bằng AI Agent
+→ nối Radar — Dự án Phần cứng DIY và Tái sử dụng Thiết bị Cũ (chi tiết), Radar — Kỹ thuật & Phát triển phần cứng, Radar — Dự án Phần cứng DIY và Tái sử dụng Thiết bị Cũ
+
+## [2026-12-31] repair | 2 trang · gỡ 0 file lạ

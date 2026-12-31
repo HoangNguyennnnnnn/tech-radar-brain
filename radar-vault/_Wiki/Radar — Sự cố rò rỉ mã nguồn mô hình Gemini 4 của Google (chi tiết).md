@@ -5,7 +5,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-updated: '2026-12-30'
+updated: '2026-12-31'
 status: draft
 source_count: 3
 ---
@@ -28,4 +28,5 @@ Alphabet (công ty mẹ của Google) đã gửi báo cáo lên SEC để công 
 - [[2026-12-30_radar_Google_says_Gemini_4_code_stol|Google says Gemini 4 code stolen in cloud test breach]] · [link](https://www.aiaffairs.com/news/google-gemini-4-code-cloud-testing-breach/) · 📅 Tue, 29 Dec 2026 15:10:57 +0000
 
 ## Liên quan
+- [[Radar — Sự cố tấn công mạng và đánh cắp mã nguồn tại Google và Anthropic]]
 - [[Radar — Báo cáo tổng kết các công bố AI nổi bật của Google trong năm 2026]]

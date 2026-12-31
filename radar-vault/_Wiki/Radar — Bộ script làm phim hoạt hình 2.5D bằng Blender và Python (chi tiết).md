@@ -18,7 +18,7 @@ updated: 2026-12-30
 
 Một bộ công cụ làm phim [[Radar — Bộ script làm phim hoạt hình 2.5D bằng Blender và Python|hoạt hình 2.5D]] độc đáo vừa được chi sẻ công khai tới cộng đồng lập trình và đồ họa Việt Nam. Khung làm phim này giải bài toán tạo hình bằng cách kết hợp nhân vật là các tấm ảnh 2D phẳng đặt trong một môi trường không gian 3D hoàn chỉnh có hiệu ứng chiếu sáng, bóng đổ và góc máy quay di động.
 
-Điểm đặc biệt là toàn bộ cảnh quay được khởi tạo tự động 100% thông qua các đoạn script Python (nằm trong thư mục `2.5D_scripts`). Người dùng không cần kiến thức dựng hình 3D phức tạp trên Blender mà vẫn có thể tạo ra các video chất lượng. Bộ công cụ hoàn toàn miễn phí và phụ thuộc vào các phần mềm nguồn mở như Blender 5.x, Python và [[Radar — Công cụ Chỉnh sửa Video-Audio Lossless|FFmpeg]].
+Điểm đặc biệt là toàn bộ cảnh quay được khởi tạo tự động 100% thông qua các đoạn script Python (nằm trong thư mục `2.5D_scripts`). Người dùng không cần kiến thức dựng hình 3D phức tạp trên Blender mà vẫn có thể tạo ra các video chất lượng. Bộ công cụ hoàn toàn miễn phí và phụ thuộc vào các phần mềm nguồn mở như [[Radar — Bộ script làm phim hoạt hình 2.5D bằng Blender và Python|Blender 5.x]], Python và [[Radar — Công cụ Chỉnh sửa Video-Audio Lossless|FFmpeg]].
 
 ---
 

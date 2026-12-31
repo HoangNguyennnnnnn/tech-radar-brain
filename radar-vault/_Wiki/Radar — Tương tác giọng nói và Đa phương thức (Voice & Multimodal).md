@@ -10,7 +10,7 @@ aliases:
 - Chronicle
 - Deepgram
 - StyleSlot
-updated: '2026-12-30'
+updated: '2026-12-31'
 status: draft
 source_count: 5
 ---
@@ -37,6 +37,7 @@ source_count: 5
 - [[2026-12-30_radar_StyleSlot_Temporal_Slot_Separa|StyleSlot: Temporal Slot Separation and Scheduled Anti-CFG Distillation for Style Transfer]] · [link](https://arxiv.org/abs/2612.41771) · 📅 Tue, 29 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình tương tác âm thanh và giọng nói song công]]
 - [[Radar — Tương tác Người - AI- Nhận thức tâm lý, quản lý sự chú ý và đa phương thức]]
 - [[Radar — Kiểm soát Phản hồi Cảm xúc và Giọng nói bằng Tự chưng cất Thời điểm Kiểm thử (chi tiết)]]
 - [[Radar — Công nghệ Full-Duplex và Tương tác giọng nói (chi tiết)]]

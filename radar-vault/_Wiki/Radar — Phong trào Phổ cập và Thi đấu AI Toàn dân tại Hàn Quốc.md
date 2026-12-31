@@ -16,7 +16,7 @@ aliases:
 - ChatGPT
 - Hàn Quốc
 - Bae Kyung-hoon
-updated: '2026-12-18'
+updated: '2026-12-31'
 status: draft
 source_count: 3
 ---
@@ -42,4 +42,5 @@ source_count: 3
 - [[2026-12-15_radar_South_Koreas_public_AI_competi|South Korea’s public AI competition drew more than 5 million people]] · [link](https://www.aiaffairs.com/government/south-korea-ai-competition-five-million-participants/) · 📅 Mon, 14 Dec 2026 15:45:56 +0000
 
 ## Liên quan
+- [[Radar — Quy định bảo vệ nhân viên tổng đài trước cuộc gọi từ AI Agent tại Hàn Quốc]]
 - [[Radar — Chính sách công nghệ, Đầu tư bán dẫn và Quy định quốc tế]]

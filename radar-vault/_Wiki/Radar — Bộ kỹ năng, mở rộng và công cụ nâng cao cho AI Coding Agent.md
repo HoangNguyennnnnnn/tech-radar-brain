@@ -10,7 +10,7 @@ aliases:
 - Claude-BugHunter
 - PR-Agent
 - Expo Skills
-source_count: 17
+source_count: 23
 status: draft
 tags:
 - type/radar
@@ -18,26 +18,32 @@ tags:
 - radar-kind/thông-tin
 - radar-summary
 type: note
-updated: '2026-12-27'
+updated: '2026-12-31'
 ---
 
 # Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent
 
-> 📄 Thông tin · 17 nguồn · 🗓 🔄 Cập nhật 2026-12-27
+> 📄 Thông tin · 23 nguồn · 🗓 🔄 Cập nhật 2026-12-31
 
 ## Điểm chính
 
-- Các bộ kỹ năng ([[Radar — Tùy chỉnh và Mở rộng Khả năng AI|skills]]) và plugin mở rộng cho Claude Code cùng các [[Radar — Công cụ lập trình AI, Tiện ích mở rộng & Chợ Plugin|AI coding agent]] phát triển mạnh mẽ nhằm giải quyết các bài toán chuyên biệt.
-- linkedin-skills cung cấp 12 kỹ năng viết bài, bình luận LinkedIn chuẩn phong cách người thật với cơ chế duyệt trước khi xuất bản.
-- mcp-compat cung cấp CLI và GitHub Action để kiểm thử tính tương thích của gói MCP trên Windows, macOS và Linux.
-- Các kỹ năng giao diện và đồ họa như deslop-ui, cinematic-scroll, conceptual-smooth-rigging và gamedev giúp agent tự tối ưu UI, dựng web cuộn hiệu ứng mượt và chỉnh sửa rigging 3D/game.
-- Simon Willison chia sẻ quy trình tự động hóa phát triển plugin [[Radar — Bài viết tổng kết dự án Datasette Advent Calendar 2026|Datasette]] kết hợp GitHub Actions và Claude Code.
+- **game-mechanics-skill (Bài 35)**: Tích hợp 20 cơ chế thiết kế game vào Claude Code để tư vấn tăng tính hấp dẫn cho trò chơi.
+- **data-broker-opt-out-skill (Bài 36)**: Giúp Claude Desktop tìm kiếm và gửi yêu cầu xóa thông tin cá nhân khỏi các trang môi giới dữ liệu.
+- **unslop-ui (Bài 43)**: Bộ 50 quy tắc kiểm tra giúp [[AI Agent]] phát hiện và sửa các lỗi thiết kế giao diện mang vết tích AI.
+- **elemental-agent-skills (Bài 45)**: Thu gọn [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|hệ thống agent]] về 3 kỹ năng cốt lõi: thiết kế nguyên tắc, mục tiêu dự án và nghiên cứu thực nghiệm.
+- **Anime Character AI Guide (Bài 29)** & **shrooms.md (Bài 37)**: Hướng dẫn agent dựng hình 3D anime và file cấu hình mở rộng bối cảnh tư duy cho agent.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent (chi tiết)|Bộ kỹ năng, mở rộng và công cụ nâng cao cho AI Coding Agent — chi tiết]]
 
-## Nguồn (17)
+## Nguồn (23)
+- [[2026-12-31_radar_toyxyzAnime-Character-AI-Guide|toyxyz/Anime-Character-AI-Guide]] · [link](https://github.com/toyxyz/Anime-Character-AI-Guide) · 📅 2026-12-30T08:02:13Z
+- [[2026-12-31_radar_luisMDevgame-mechanics-skill|luisMDev/game-mechanics-skill]] · [link](https://github.com/luisMDev/game-mechanics-skill) · 📅 2026-12-30T01:21:27Z
+- [[2026-12-31_radar_ghostayamedata-broker-opt-out-|ghostayame/data-broker-opt-out-skill]] · [link](https://github.com/ghostayame/data-broker-opt-out-skill) · 📅 2026-12-29T23:06:48Z
+- [[2026-12-31_radar_xraymemoryshroomsmd|xraymemory/shrooms.md]] · [link](https://github.com/xraymemory/shrooms.md) · 📅 2026-12-30T15:46:02Z
+- [[2026-12-31_radar_unaunslop-ui|una/unslop-ui]] · [link](https://github.com/una/unslop-ui) · 📅 2026-12-29T16:27:21Z
+- [[2026-12-31_radar_frankchu91elemental-agent-skil|frankchu91/elemental-agent-skills]] · [link](https://github.com/frankchu91/elemental-agent-skills) · 📅 2026-12-29T00:56:22Z
 - [[2026-12-27_radar_sergebulaevlinkedin-skills|sergebulaev/linkedin-skills]] · [link](https://github.com/sergebulaev/linkedin-skills)
 - [[2026-12-27_radar_davynautmcp-compat|davynaut/mcp-compat]] · [link](https://github.com/davynaut/mcp-compat) · 📅 2026-12-25T13:49:27Z
 - [[2026-12-27_radar_Motionsites-AIcinematic-scroll|Motionsites-AI/cinematic-scroll]] · [link](https://github.com/Motionsites-AI/cinematic-scroll) · 📅 2026-12-25T04:56:32Z
@@ -57,6 +63,6 @@ updated: '2026-12-27'
 - [[2026-10-28_radar_eugeniughelburobsidian-second-|eugeniughelbur/obsidian-second-brain]] · [link](https://github.com/eugeniughelbur/obsidian-second-brain)
 
 ## Liên quan
-- [[Radar — Tiện ích mở rộng & Giao diện quản lý cho Claude Code và Codex]]
-- [[Radar — Hướng dẫn thực hành và quản lý Claude Code]]
-- [[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent]]
+- [[Radar — Agent Skills và Công cụ Phát triển AI (chi tiết)]]
+- [[Radar — Hệ sinh thái Agent Skills & Tiện ích mở rộng cho AI Coding Agent]]
+- [[Radar — Kỹ năng và Công cụ Tích hợp cho AI Agent (chi tiết)]]

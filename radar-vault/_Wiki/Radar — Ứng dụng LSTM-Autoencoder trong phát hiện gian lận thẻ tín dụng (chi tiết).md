@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-12-17
+updated: '2026-12-31'
 ---
 
 # Ứng dụng LSTM-Autoencoder trong phát hiện gian lận thẻ tín dụng — Chi tiết
@@ -24,3 +24,6 @@ Kết quả thử nghiệm trên tập dữ liệu thẻ tín dụng công khai 
 
 ## Nguồn (1)
 - [[2026-12-17_radar_Unsupervised_LSTM-Autoencoder_|Unsupervised LSTM-Autoencoder for Credit Card Fraud Screening under a Fixed Review Budget]] · [link](https://arxiv.org/abs/2612.23676) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Phát hiện xâm nhập mạng bằng tập hợp LLM với ENS-LLM-IDS]]

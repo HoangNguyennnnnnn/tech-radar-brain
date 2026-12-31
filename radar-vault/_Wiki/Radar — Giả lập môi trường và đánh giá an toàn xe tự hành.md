@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - Agent-Centric Flow
 - Neural CBF
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-type: note
-updated: '2026-12-22'
+updated: '2026-12-31'
 ---
 
 # Giả lập môi trường và đánh giá an toàn xe tự hành
@@ -39,6 +39,7 @@ updated: '2026-12-22'
 - [[2026-12-17_radar_Argonaut_Evidence-Aware_Multim|Argonaut: Evidence-Aware Multimodal Scenario Mining for Autonomous Driving]] · [link](https://arxiv.org/abs/2612.23374) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tác nhân AI (AI Agents) và Tự động hóa quy trình]]
 - [[Radar — Điều hướng và Tác nhân tự hành (Navigation & Agents)]]
 - [[Radar — Mô hình dự báo và điều khiển xe tự hành]]
 - [[Radar — Mô hình AI Tự lái và Lập bản đồ Xe tự hành]]

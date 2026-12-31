@@ -16,7 +16,7 @@ updated: '2026-12-29'
 
 ## Tổng hợp đầy đủ
 
-[[Radar — Công cụ giám sát ổ cứng DiskSentinel CLI|DiskSentinel CLI]] v1.0.0 (tài khoản kathaleenprahm) cung cấp giải pháp giám sát phần cứng lưu trữ dành cho các máy trạm Windows. Công cụ trực tiếp truy vấn giao diện Windows Storage Management APIs để thu thập chỉ số telemetry [[Radar — Công cụ giám sát ổ cứng DiskSentinel CLI|S.M.A.R.T]] từ các ổ cứng vật lý. Phần mềm hiển thị chi tiết nhiệt độ, tỷ lệ tuổi thọ còn lại của SSD NVMe và các lỗi đọc không sửa được nhằm đưa ra cảnh báo sớm trước khi ổ cứng hỏng hoàn toàn. Hệ thống cho phép người dùng cấu hình ngưỡng nhiệt độ tối đa (mặc định 55°C) và tự động gắn nhãn cảnh báo đối với các SSD có mức độ tiêu hao linh kiện vượt ngưỡng an toàn (dưới 15% dung lượng ghi còn lại).
+[[Radar — Công cụ giám sát ổ cứng DiskSentinel CLI|DiskSentinel CLI]] v1.0.0 (tài khoản kathaleenprahm) cung cấp giải pháp giám sát phần cứng lưu trữ dành cho các máy trạm Windows. Công cụ trực tiếp truy vấn giao diện Windows Storage Management APIs để thu thập chỉ số telemetry [[Radar — Công cụ giám sát ổ cứng DiskSentinel CLI|S.M.A.R.T]] từ các ổ cứng vật lý. Phần mềm hiển thị chi tiết nhiệt độ, tỷ lệ tuổi thọ còn lại của [[Radar — Công cụ giám sát ổ cứng DiskSentinel CLI|SSD]] NVMe và các lỗi đọc không sửa được nhằm đưa ra cảnh báo sớm trước khi ổ cứng hỏng hoàn toàn. Hệ thống cho phép người dùng cấu hình ngưỡng nhiệt độ tối đa (mặc định 55°C) và tự động gắn nhãn cảnh báo đối với các SSD có mức độ tiêu hao linh kiện vượt ngưỡng an toàn (dưới 15% dung lượng ghi còn lại).
 
 ---
 

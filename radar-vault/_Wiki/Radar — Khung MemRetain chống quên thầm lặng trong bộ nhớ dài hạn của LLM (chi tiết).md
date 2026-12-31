@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-22
+updated: '2026-12-31'
 ---
 
 # Khung MemRetain chống quên thầm lặng trong bộ nhớ dài hạn của LLM — Chi tiết
@@ -22,3 +22,6 @@ Khi huấn luyện AI xây dựng bộ nhớ dài hạn qua nhiều phiên hội
 
 ## Nguồn (1)
 - [[2026-12-22_radar_MemRetain_Combating_Silent_For|MemRetain: Combating Silent Forgetting in Long-Term Memory Construction via Variance-Prioritized Retention Replay]] · [link](https://arxiv.org/abs/2612.30181) · 📅 Mon, 21 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Kiến trúc bộ nhớ lai tự chủ MemGist cho LLM]]

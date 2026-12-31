@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-30
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2026-12-31'
 status: draft
 source_count: 3
 ---
@@ -24,3 +28,6 @@ Ngôn ngữ lập trình mới "Blood" đang thể hiện tiềm năng lớn tro
 - [[2026-12-30_radar_anomalycoswitchblade|anomalyco/switchblade]] · [link](https://github.com/anomalyco/switchblade) · 📅 2026-12-28T21:47:40Z
 - [[2026-12-30_radar_R44VC0RPbleed|R44VC0RP/bleed]] · [link](https://github.com/R44VC0RP/bleed) · 📅 2026-12-29T14:47:44Z
 - [[2026-12-30_radar_s-kristransfuse|s-kris/transfuse]] · [link](https://github.com/s-kris/transfuse) · 📅 2026-12-29T10:14:30Z
+
+## Liên quan
+- [[Radar — Trình thiết kế đồ họa và mô phỏng trên trình duyệt]]

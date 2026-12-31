@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/nghiên-cứu, radar-detail]
-updated: 2026-12-30
+tags:
+- type/radar
+- domain/tech
+- radar-kind/nghiên-cứu
+- radar-detail
+updated: '2026-12-31'
 status: draft
 source_count: 1
 ---
@@ -25,3 +29,6 @@ Nghiên cứu cũng ghi nhận tỷ lệ thắng của các mô hình OpenAI qua
 
 ## Nguồn (1)
 - [[2026-12-30_radar_GPT-62_Astra_loses_74_of_match|GPT-6.2 Astra loses 74% of matchups against human captions in new study]] · [link](https://digestai.news/story/gpt-6-2-astra-loses-74-of-matchups-against-human-captions-in-new-study?utm_source=rss) · 📅 Sun, 27 Dec 2026 15:09:44 GMT
+
+## Liên quan
+- [[Radar — Thử nghiệm điều khiển xe thực tế bằng GPT-6 Astra]]

@@ -10,7 +10,7 @@ aliases:
 - LiveAct
 - Manushya-7B
 - Bud WaaV
-updated: '2026-12-30'
+updated: '2026-12-31'
 status: draft
 source_count: 4
 ---
@@ -36,6 +36,7 @@ source_count: 4
 - [[2026-12-23_radar_LiveAct_A_Lightweight_Agentic_|LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework]] · [link](https://arxiv.org/abs/2612.32383) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình tương tác âm thanh và giọng nói song công]]
 - [[Radar — Mô hình hội thoại song công tiếng Nga OMNIVIA]]
 - [[Radar — Ra mắt mô hình giọng nói GPT-Live-1.2 tích hợp video thời gian thực]]
 - [[Radar — Google DeepMind ra mắt mô hình Gemini Live 1 và Gemini Live Duplex 1]]

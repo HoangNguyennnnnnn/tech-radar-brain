@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - DeepGEMM
 - Velxio
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-10-14'
+updated: '2026-12-31'
 ---
 
 # Kỹ thuật & Phát triển phần cứng
@@ -41,6 +41,7 @@ updated: '2026-10-14'
 - [[2026-10-07_radar_M-Abozaidesp32-c3-adblock|M-Abozaid/esp32-c3-adblock]] · [link](https://github.com/M-Abozaid/esp32-c3-adblock)
 
 ## Liên quan
+- [[Radar — Giả lập và thiết kế phần cứng bằng AI Agent]]
 - [[Radar — Phát triển & Tối ưu hóa mô hình AI]]
 - [[Radar — Phát triển Phần mềm, Phần cứng truyền thống và An ninh mạng (chi tiết)]]
 - [[Radar — Giả lập Phần cứng, Đồ họa và Kỹ thuật Ngược]]

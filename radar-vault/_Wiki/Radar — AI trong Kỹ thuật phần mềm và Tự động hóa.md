@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - NSCG
 - ReCon
@@ -13,8 +14,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: '2026-12-28'
+updated: '2026-12-31'
 ---
 
 # AI trong Kỹ thuật phần mềm và Tự động hóa
@@ -43,6 +43,7 @@ updated: '2026-12-28'
 - [[2026-12-23_radar_Varia_Multi-Dimensional_and_Pa|Varia: Multi-Dimensional and Pass-Targeted Differential Testing of Machine Learning Compilers]] · [link](https://arxiv.org/abs/2612.32772) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Tác nhân AI (AI Agents) và Tự động hóa quy trình]]
 - [[Radar — Tự động hóa quy trình kỹ thuật phần mềm doanh nghiệp bằng LLM chuyên biệt]]
 - [[Radar — AI và Tự động hóa Kỹ thuật Phần mềm]]
 - [[Radar — AI và Tự động hóa Kỹ thuật Phần mềm (chi tiết)]]

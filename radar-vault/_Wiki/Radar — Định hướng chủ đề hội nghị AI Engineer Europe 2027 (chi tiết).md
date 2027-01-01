@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-12-31
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+updated: '2027-01-01'
 status: draft
 source_count: 1
 ---
@@ -21,3 +25,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-31_radar_AINews_AI_Engineer_Europe_the_|[AINews] AI Engineer Europe: the Major Themes of 2027]] · [link](https://latent.space/p/ainews-gemini-4-breach/) · 📅 Wed, 30 Dec 2026 10:40:07 GMT
+
+## Liên quan
+- [[Radar — Dự Báo Xu Hướng Phát Triển AI Đến Năm 2027]]

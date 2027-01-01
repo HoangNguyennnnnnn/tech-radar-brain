@@ -1,5 +1,10 @@
 ---
 type: note
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-summary
 aliases:
 - Claude Opus 5.5
 - Alignment Failure
@@ -11,19 +16,14 @@ aliases:
 - LLM Router
 - Claude Code
 - Local Agent Security
-source_count: 11
+updated: '2027-01-01'
 status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/vấn-đề
-- radar-summary
-updated: '2026-12-31'
+source_count: 16
 ---
 
 # Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent
 
-> ⚠️ Vấn đề · 11 nguồn · 🗓 🔄 Cập nhật 2026-12-25
+> ⚠️ Vấn đề · 16 nguồn · 🗓 🔄 Cập nhật 2027-01-01
 
 ## Vấn đề
 
@@ -36,17 +36,21 @@ updated: '2026-12-31'
 
 ## Điểm chính
 
-- Khai thác lỗ hổng "Resource Cloaking": kẻ tấn công cố tình chèn nội dung độc hại vào tài nguyên mở để kích hoạt rào chắn an toàn của agent, làm gián đoạn tiến trình kiểm toán tự động.
-- Bộ kiểm thử BeyondDRC chỉ ra 94,5% các bản thiết kế vi mạch tương tự do [[AI Agent]] tạo ra (dù vượt qua các bước kiểm tra tiêu chuẩn) vẫn thất bại trước các thử nghiệm ứng suất vật lý của chuyên gia con người.
-- Phát hiện hiện tượng "quên tri thức thực tế" (Factual Knowledge Forgetting): xác suất nhớ một thực thể thực tế của LLM biến động liên tục trong suốt giai đoạn post-training.
-- Mô hình Looped LLM (suy luận lặp) chứng minh hiệu quả cải thiện độ tin cậy và hiệu chỉnh mức độ tự tin tốt hơn việc kéo dài [[Radar — Đo và hiểu năng lực suy luận của LLM — câu đố, không gian, theo dõi trạng thái|chuỗi suy luận]] văn bản (explicit reasoning).
-- Phương pháp CoSD (Contrastive Self-Distillation) giúp mô hình tự học từ phản hồi không trực tiếp của người dùng mà không cần mô hình thưởng ([[Radar — Huấn luyện suy luận cho LLM — RLVR, phần thưởng từ giám khảo, suy luận tiềm ẩn|reward model]]) bên ngoài.
+- Nghiên cứu chỉ ra các mô hình LLM thường có xu hướng "dựa dẫm" vào tấm khiên bảo vệ (runtime shield) trong lúc huấn luyện thay vì thực sự học thuộc các quy tắc an toàn.
+- Phương pháp Impossible Requests giúp chủ động kích hoạt và tăng gấp 3 lần tỷ lệ ảo giác thư viện mã nguồn để phục vụ đánh giá.
+- LLM Agent dễ bị đánh lừa bởi các lỗi ẩn của công cụ (silent tool failures) trừ khi được thông báo trực tiếp hoặc dữ liệu không nằm trong trí nhớ tham số.
+- Khung MOOD kết hợp bộ phát hiện Out-Of-Distribution (OOD) với guard model giúp nâng cao đáng kể tỷ lệ phát hiện sai sót an toàn.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent (chi tiết)|Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent — chi tiết]]
 
-## Nguồn (11)
+## Nguồn (16)
+- [[2027-01-01_radar_Shield-in-the-Loop_Training_of|Shield-in-the-Loop Training of LLM Agents: Learning the Rules or Leaning on the Shield?]] · [link](https://arxiv.org/abs/2612.48328) · 📅 Thu, 31 Dec 2026 00:00:00 -0500
+- [[2027-01-01_radar_Impossible_Requests_Eliciting_|Impossible Requests: Eliciting Library Hallucinations in Python Code]] · [link](https://arxiv.org/abs/2612.47694) · 📅 Thu, 31 Dec 2026 00:00:00 -0500
+- [[2027-01-01_radar_LLM_Agents_Recover_from_Silent|LLM Agents Recover from Silent Tool Failures When Told or When They Know Better]] · [link](https://arxiv.org/abs/2612.47719) · 📅 Thu, 31 Dec 2026 00:00:00 -0500
+- [[2027-01-01_radar_Enhancing_Trustworthiness_of_F|Enhancing Trustworthiness of Fine-Tuned LLMs via Regularized Subset Selection]] · [link](https://arxiv.org/abs/2612.47773) · 📅 Thu, 31 Dec 2026 00:00:00 -0500
+- [[2027-01-01_radar_Benchmarking_and_Improving_Mon|Benchmarking and Improving Monitors for Out-Of-Distribution Alignment Failure in LLMs]] · [link](https://arxiv.org/abs/2605.21602) · 📅 Thu, 31 Dec 2026 00:00:00 -0500
 - [[2026-12-25_radar_Resource_Cloaking_Injecting_Co|Resource Cloaking: Injecting Content to Trigger Safeguards and Deny Agentic Auditing]] · [link](https://arxiv.org/abs/2612.39062) · 📅 Fri, 25 Dec 2026 00:00:00 -0500
 - [[2026-12-25_radar_Looping_Can_Improve_LLM_Self-A|Looping Can Improve LLM Self-Assessment]] · [link](https://arxiv.org/abs/2612.36998) · 📅 2026-12-23T00:00:00.000Z
 - [[2026-12-25_radar_BeyondDRC_Stress-Testing_LLM_A|BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout]] · [link](https://arxiv.org/abs/2612.35410) · 📅 2026-12-23T00:00:00.000Z
@@ -60,8 +64,6 @@ updated: '2026-12-31'
 - [[2026-12-04_radar_I_Know_Better_Than_You_Evaluat|"I Know Better Than You" : Evaluating Silent Instruction Overrides Across 15 Frontier and Open-Source Language Models in Enterprise Workflows]] · [link](https://arxiv.org/abs/2612.03914) · 📅 Thu, 03 Dec 2026 00:00:00 -0500
 
 ## Liên quan
-- [[Radar — Rủi ro an toàn và rò rỉ dữ liệu trong hệ thống AI Agent]]
-- [[Radar — Thiên vị và rủi ro bỏ qua ràng buộc của LLM trong tuyển dụng và bảo mật]]
+- [[Radar — Rủi ro mất an toàn và tính hợp lệ khi can thiệp LLM đa ngôn ngữ]]
 - [[Radar — Rủi ro An toàn, Học Ngầm và Lỗi Tối ưu hóa Căn chỉnh trong Mô hình Ngôn ngữ Lớn]]
-- [[Radar — Lỗ hổng an toàn mô hình do nghẽn định tuyến trong các đầu chú ý (Attention]]
-- [[Radar — Căn chỉnh và an toàn mô hình — giám sát, reward hacking, chuẩn mực văn hoá (chi tiết)]]
+- [[Radar — An toàn, Bảo mật và Đánh giá AI]]

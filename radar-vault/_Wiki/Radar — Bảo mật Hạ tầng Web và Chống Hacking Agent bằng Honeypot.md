@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Google Chrome
 - PQC
@@ -14,6 +13,7 @@ tags:
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-12-05'
 ---
 
@@ -25,7 +25,7 @@ updated: '2026-12-05'
 
 - Google Chrome thông báo ngừng tin tưởng các chứng chỉ CA sử dụng khóa ECDSA P-256 từ ngày 15/03/2027.
 - Chrome thúc đẩy chuyển đổi sang Mật mã Hậu Kỳ Lượng tử (PQC) và giao thức lai ML-KEM.
-- Công cụ ArtexPot giới thiệu phương pháp dùng Honeypot đánh bật ngược (hack back) các [[AI Agent]] tấn công mạng.
+- Công cụ ArtexPot giới thiệu phương pháp dùng [[Radar — Bẫy Mạng Trapman Đối phó với AI Attack Agent|Honeypot]] đánh bật ngược (hack back) các [[AI Agent]] tấn công mạng.
 - ArtexPot dụ agent tự thực thi [[Radar — An ninh mạng- Sự cố Rò rỉ, Mã độc & Tội phạm Công nghệ|mã độc]] trong container của chính nó mà không cần sử dụng Prompt Injection.
 
 ## Chi tiết

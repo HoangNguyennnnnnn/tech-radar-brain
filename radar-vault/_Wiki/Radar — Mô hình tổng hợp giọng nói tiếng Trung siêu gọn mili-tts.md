@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["mili-tts", "Mandarin Speech Synthesis", "Rust", "GGUF", "Text-to-Speech"]
-updated: 2026-12-30
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- mili-tts
+- Mandarin Speech Synthesis
+- Rust
+- GGUF
+- Text-to-Speech
+updated: '2027-01-01'
 status: draft
 source_count: 1
 ---
@@ -25,3 +34,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-30_radar_kevinzhowmili-tts|kevinzhow/mili-tts]] · [link](https://github.com/kevinzhow/mili-tts) · 📅 2026-12-28T07:32:55Z
+
+## Liên quan
+- [[Radar — Mô hình Xử lý Giọng nói và Đa phương thức Thời gian thực]]

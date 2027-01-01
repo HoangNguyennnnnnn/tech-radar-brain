@@ -11,7 +11,7 @@ aliases:
 - Open Source
 - Pydantic AI
 source_count: 73
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech

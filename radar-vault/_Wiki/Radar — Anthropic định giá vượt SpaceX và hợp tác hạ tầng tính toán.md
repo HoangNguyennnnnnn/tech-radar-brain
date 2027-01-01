@@ -11,7 +11,7 @@ aliases:
 - Elon Musk
 - Grok
 - Compute Lease
-updated: '2026-12-31'
+updated: '2027-01-01'
 status: draft
 source_count: 1
 ---
@@ -35,6 +35,7 @@ source_count: 1
 - [[2026-12-29_radar_Anthropic_briefly_passes_Space|Anthropic briefly passes SpaceX in market value as Elon Musk discusses AI age gap]] · [link](https://digestai.news/story/anthropic-briefly-passes-spacex-in-market-value-as-elon-musk-discusses?utm_source=rss) · 📅 Fri, 25 Dec 2026 20:54:00 GMT
 
 ## Liên quan
+- [[Radar — Thế hệ Mô hình Grok 5 của SpaceX]]
 - [[Radar — Tranh chấp việc SpaceX huấn luyện Grok bằng dữ liệu của Claude]]
 - [[Radar — Thương lượng tài chính mua chip AI của Anthropic]]
 - [[Radar — Thương lượng tài chính mua chip AI của Anthropic (chi tiết)]]

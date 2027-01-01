@@ -16,7 +16,7 @@ aliases:
 - Looped Language Models
 - Recurrent Depth
 - Safety Alignment
-updated: '2026-12-27'
+updated: '2027-01-01'
 status: draft
 source_count: 7
 ---
@@ -52,6 +52,7 @@ source_count: 7
 - [[2026-12-17_radar_Subliminal_Learning_Leaves_Tra|Subliminal Learning Leaves Traceable Representations in MNIST Autoencoders]] · [link](https://arxiv.org/abs/2612.23168) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent]]
 - [[Radar — Thiên vị và rủi ro bỏ qua ràng buộc của LLM trong tuyển dụng và bảo mật]]
 - [[Radar — Rủi ro rò rỉ dữ liệu trong Machine Unlearning]]
 - [[Radar — An toàn, Bảo mật và Quản trị trong Ứng dụng Mô hình Ngôn ngữ]]

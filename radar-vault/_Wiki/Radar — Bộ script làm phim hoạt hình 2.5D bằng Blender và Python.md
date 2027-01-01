@@ -11,7 +11,7 @@ aliases:
 - Python Automation
 - Hoạt hình 2.5D
 - Lộc nhật ký sinh tồn
-updated: '2026-12-30'
+updated: '2027-01-01'
 status: draft
 source_count: 1
 ---
@@ -35,5 +35,6 @@ source_count: 1
 - [[2026-12-30_radar_nocmtriosmith-h1hoat-hinh-25d-|nocmtriosmith-h1/hoat-hinh-2.5d-blender]] · [link](https://github.com/nocmtriosmith-h1/hoat-hinh-2.5d-blender) · 📅 2026-12-28T15:15:03Z
 
 ## Liên quan
+- [[Radar — Mô phỏng Vật lý và Dựng Hình 3D Chuyên sâu]]
 - [[Radar — Thư viện mô phỏng vật lý chuyển động tự nhiên NatuPy trong Python]]
 - [[Radar — Thư viện mô phỏng vật lý chuyển động tự nhiên NatuPy trong Python (chi tiết)]]

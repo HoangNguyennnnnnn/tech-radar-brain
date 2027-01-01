@@ -11,7 +11,7 @@ aliases:
 - Rattle
 - Hallucination
 - Pretraining
-updated: '2026-12-20'
+updated: '2027-01-01'
 status: draft
 source_count: 9
 ---
@@ -44,6 +44,7 @@ source_count: 9
 - [[2026-12-20_radar_Tsinghua_researcher_says_he_us|Tsinghua researcher says he used GPT-6.3 Astra to attack encryption]] · [link](https://digestai.news/story/tsinghua-mathematician-kaiyi-zhang-used-gpt-6-3-astra-to-craft-ellipti?utm_source=rss) · 📅 Thu, 17 Dec 2026 11:15:04 GMT
 
 ## Liên quan
+- [[Radar — Sự Cố Tụy Giảm Chất Lượng Suy Luận Trên Các Mô Hình AI Thương Mại]]
 - [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI]]
 - [[Radar — Bản tin Tổng hợp An ninh Mạng, Doanh thu và Nghiên cứu AI]]
 - [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI (chi tiết)]]

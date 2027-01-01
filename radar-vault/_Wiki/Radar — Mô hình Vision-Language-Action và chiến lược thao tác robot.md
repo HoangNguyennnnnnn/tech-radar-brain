@@ -16,7 +16,7 @@ aliases:
 - SceneFields
 - JEPA
 - Qwen
-updated: '2026-12-27'
+updated: '2027-01-01'
 status: draft
 source_count: 34
 ---
@@ -75,6 +75,7 @@ source_count: 34
 - [[2026-12-17_radar_Strike_and_Release_Proximity-G|Strike and Release: Proximity-Guided Transient-Contact Control for Robotic Percussion]] · [link](https://arxiv.org/abs/2612.24042) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Điều khiển Robot và Mô phỏng Hành động trong Robot Học]]
 - [[Radar — Hạn chế suy luận và tính thiếu gắn kết hành động của mô hình VLA]]
 - [[Radar — Học máy đa động lực và lập kế hoạch không gian ẩn trong Robot học sâu]]
 - [[Radar — Phương pháp RoLT điều khiển robot bằng văn bản không cần kiến trúc VLA chuyên]]

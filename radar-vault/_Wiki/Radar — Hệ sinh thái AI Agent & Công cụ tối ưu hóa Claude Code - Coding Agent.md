@@ -10,33 +10,38 @@ aliases:
 - CodexHost
 - Monid-ai
 - Don't Be Michael
-source_count: 22
+source_count: 27
 status: draft
 tags:
 - type/radar
 - domain/tech
-- radar-kind/thông-tin
+- radar-kind/xu-hướng
 - radar-summary
 type: note
-updated: '2026-12-10'
+updated: 2027-01-01
 ---
 
 # Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code / Coding Agent
 
-> 📄 Thông tin · 22 nguồn · 🗓 🔄 Cập nhật 2026-12-10
+> 📈 Xu hướng · 27 nguồn · 🗓 🔄 Cập nhật 2027-01-01
 
 ## Điểm chính
 
-- GitHub ra mắt Copilot CLI đưa trợ lý lập trình agentic trực tiếp vào terminal, hỗ trợ giao thức MCP.
-- Codex (GPT-6.2 Sol) vượt qua Claude Code, Antigravity và Copilot trong thử nghiệm tái cấu trúc mã nguồn phức tạp trên dự án Sampler.
-- Xuất hiện các giao diện điều phối đa Agent (Multi-agent harnesses) như CodexHost, Don't Be Michael và hệ điều hành Olo Linux.
-- Monid-ai đóng vai trò cổng kết nối (OpenRouter) cho hơn 2.000 công cụ dành cho [[AI Agent]].
+- Codex CLI ghi nhận chi phí trung bình thấp nhất ($0,94 cho mỗi tác vụ hoàn thành) trong bài đánh giá 15 agent harness.
+- Xu hướng sử dụng Claude Skills bùng nổ, cho phép đóng gói hướng dẫn và tri thức chuyên ngành vào thư mục tự động nạp.
+- Antumi ra mắt công cụ quản lý workbench mã nguồn mở cho phép chạy song song Claude Code, Codex và 22 agent lập trình khác.
+- Lựa chọn mô hình quyết định đến 92,8% sự biến động chi phí thực thi của các [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|hệ thống agent]].
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code - Coding Agent (chi tiết)|Hệ sinh thái AI Agent & Công cụ tối ưu hóa Claude Code / Coding Agent — chi tiết]]
 
-## Nguồn (22)
+## Nguồn (27)
+- [[2027-01-01_radar_Codex_CLI_tops_cost_per_solved|Codex CLI tops cost per solved task in agent harness comparison]] · [link](https://digestai.news/story/codex-cli-tops-cost-per-solved-task-in-agent-harness-comparison?utm_source=rss) · 📅 Wed, 30 Dec 2026 22:40:23 GMT
+- [[2027-01-01_radar_KDnuggets_readers_favored_Clau|KDnuggets readers favored Claude Code and Python guides in 2026]] · [link](https://digestai.news/story/kdnuggets-readers-favored-claude-code-and-python-guides-in-2026?utm_source=rss) · 📅 Thu, 31 Dec 2026 13:00:00 GMT
+- [[2027-01-01_radar_flyheroantumi|flyhero/antumi]] · [link](https://github.com/flyhero/antumi)
+- [[2027-01-01_radar_tradermontyclaude-trading-skil|tradermonty/claude-trading-skills]] · [link](https://github.com/tradermonty/claude-trading-skills)
+- [[2027-01-01_radar_yasirnooriunslop-dashboard|yasirnoori/unslop-dashboard]] · [link](https://github.com/yasirnoori/unslop-dashboard) · 📅 2026-12-31T07:01:02Z
 - [[2026-12-10_radar_monid-aimonid|monid-ai/monid]] · [link](https://github.com/monid-ai/monid)
 - [[2026-12-10_radar_githubcopilot-cli|github/copilot-cli]] · [link](https://github.com/github/copilot-cli)
 - [[2026-12-10_radar_agentvivekkumardontbemichael|agentvivekkumar/dontbemichael]] · [link](https://github.com/agentvivekkumar/dontbemichael)
@@ -59,8 +64,3 @@ updated: '2026-12-10'
 - [[2026-08-22_radar_Alishahryar1free-claude-code|Alishahryar1/free-claude-code]] · [link](https://github.com/Alishahryar1/free-claude-code)
 - [[2026-08-22_radar_MadsLorentzenai-job-search|MadsLorentzen/ai-job-search]] · [link](https://github.com/MadsLorentzen/ai-job-search)
 - [[2026-08-21_radar_rtk-airtk|rtk-ai/rtk]] · [link](https://github.com/rtk-ai/rtk)
-
-## Liên quan
-- [[Radar — Tự động hóa Agent và Tích hợp Doanh nghiệp]]
-- [[Radar — Trợ lý lập trình AI (AI Coding Agents) & Công cụ hỗ trợ Developer]]
-- [[Radar — Công cụ Lập trình AI và Coding Agents]]

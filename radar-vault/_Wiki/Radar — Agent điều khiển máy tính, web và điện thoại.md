@@ -26,7 +26,7 @@ updated: 2026-12-04
 
 ## Điểm chính
 
-- Mô hình mới: Ai2 MolmoWeb 2 — agent web thị giác mở huấn luyện bằng RL, công bố cả dữ liệu và mã [[2026-12-02_radar_Introducing_MolmoWeb_2_Advanci|nguồn]]; [[NVIDIA]] hướng dẫn post-train [[Radar — Khung tối ưu chi phí trợ lý bán lẻ NVIDIA Nemotron|Nemotron 3.5 Super VL]] thành computer-use agent chuyên biệt [[2026-12-01_radar_Post-Train_NVIDIA_Nemotron_35_|nguồn]].
+- Mô hình mới: Ai2 MolmoWeb 2 — agent web thị giác mở huấn luyện bằng RL, công bố cả dữ liệu và mã [[2026-12-02_radar_Introducing_MolmoWeb_2_Advanci|nguồn]]; [[NVIDIA]] hướng dẫn post-train [[Radar — Khung tối ưu chi phí trợ lý bán lẻ NVIDIA Nemotron|Nemotron 3.5 Super VL]] thành [[Radar — Agent Điều khiển Máy tính Thời gian Thực|computer-use agent]] chuyên biệt [[2026-12-01_radar_Post-Train_NVIDIA_Nemotron_35_|nguồn]].
 - Giao diện đổi trong lúc agent suy nghĩ: mô hình 4 'đồng hồ' giải thích vì sao chọn đúng hành động vẫn thất bại [[2026-11-27_radar_One_Step_Four_Clocks_How_GUI_A|nguồn]].
 - Nhanh và rẻ hơn: mô hình nhỏ nháp từng bước, biết khi nào tin bản nháp (Vanguard) [[2026-11-21_radar_Vanguard_Knowing_When_to_Trust|nguồn]]; giới hạn của [[Radar — Khung TTS-Route điều hướng tính toán Test-Time Scaling thích ứng theo truy vấn|test-time scaling]] trong [[Radar — Công cụ và Framework phát triển AI|GUI]] grounding [[2026-11-21_radar_ScaleDiag_Diagnosing_the_Limit|nguồn]]; can thiệp theo ứng viên cho agent chạy cục bộ (CANDID) [[2026-11-21_radar_CANDID_Candidate-Driven_Interv|nguồn]].
 - Môi trường huấn luyện: PhoneWorld dựng môi trường điện thoại kiểm chứng được từ quỹ đạo app thật [[2026-11-21_radar_PhoneWorld_From_Real-App_Traje|nguồn]].

@@ -1,4 +1,5 @@
 ---
+type: concept
 aliases:
 - Transformer Architecture
 source_count: 0
@@ -9,8 +10,7 @@ summary: Họ kiến trúc mạng nơ-ron dựa trên multi-head attention — n
 tags:
 - type/concept
 - concept-stub
-type: concept
-updated: '2026-07-23'
+updated: '2027-01-01'
 ---
 
 # Kiến trúc Transformer
@@ -20,3 +20,6 @@ updated: '2026-07-23'
 > 📖 Trang đầy đủ trong **bộ não cá nhân**: [Transformer (deep learning)](obsidian://open?vault=vault&file=_Wiki/Transformer%20%28deep%20learning%29.md)
 
 *(Stub tự-sinh — khái niệm nổi trong tin radar, nối tới bộ não chính.)*
+
+## Liên quan
+- [[Radar — Nguyên Lý Hoạt Động Của Kiến Trúc Transformer LLM]]

@@ -30,7 +30,7 @@ updated: '2026-12-31'
 - **game-mechanics-skill (Bài 35)**: Tích hợp 20 cơ chế thiết kế game vào Claude Code để tư vấn tăng tính hấp dẫn cho trò chơi.
 - **data-broker-opt-out-skill (Bài 36)**: Giúp Claude Desktop tìm kiếm và gửi yêu cầu xóa thông tin cá nhân khỏi các trang môi giới dữ liệu.
 - **unslop-ui (Bài 43)**: Bộ 50 quy tắc kiểm tra giúp [[AI Agent]] phát hiện và sửa các lỗi thiết kế giao diện mang vết tích AI.
-- **elemental-agent-skills (Bài 45)**: Thu gọn [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|hệ thống agent]] về 3 kỹ năng cốt lõi: thiết kế nguyên tắc, mục tiêu dự án và nghiên cứu thực nghiệm.
+- **elemental-agent-[[Radar — Tùy chỉnh và Mở rộng Khả năng AI|skills]] (Bài 45)**: Thu gọn [[Radar — Nghiên cứu AI- Hệ thống Agent, lập kế hoạch và chất lượng mã nguồn|hệ thống agent]] về 3 kỹ năng cốt lõi: thiết kế nguyên tắc, mục tiêu dự án và nghiên cứu thực nghiệm.
 - **Anime Character AI Guide (Bài 29)** & **shrooms.md (Bài 37)**: Hướng dẫn agent dựng hình 3D anime và file cấu hình mở rộng bối cảnh tư duy cho agent.
 
 ## Chi tiết

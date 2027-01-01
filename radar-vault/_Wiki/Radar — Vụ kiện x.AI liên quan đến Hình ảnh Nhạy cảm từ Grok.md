@@ -11,7 +11,7 @@ aliases:
 - Spicy Mode
 - Hình ảnh nhạy cảm
 - Vụ kiện tập trung
-updated: '2026-12-31'
+updated: '2027-01-01'
 status: draft
 source_count: 1
 ---
@@ -39,5 +39,6 @@ source_count: 1
 - [[2026-12-15_radar_US_panel_moves_Grok_sexual-ima|US panel moves Grok sexual-image lawsuits to Arkansas court]] · [link](https://www.aiaffairs.com/government/us-judicial-panel-grok-image-lawsuits-arkansas/) · 📅 Mon, 14 Dec 2026 19:55:57 +0000
 
 ## Liên quan
+- [[Radar — Thế hệ Mô hình Grok 5 của SpaceX]]
 - [[Radar — Tranh chấp việc SpaceX huấn luyện Grok bằng dữ liệu của Claude]]
 - [[Radar — Lạm dụng AI trong tạo ảnh nhạy cảm và chiến dịch chiêu mộ quân sự]]

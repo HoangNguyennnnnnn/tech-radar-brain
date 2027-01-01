@@ -9191,3 +9191,77 @@ orphan=0 broken=0 stale=0
 → nối Radar — Dự án Phần cứng DIY và Tái sử dụng Thiết bị Cũ (chi tiết), Radar — Kỹ thuật & Phát triển phần cứng, Radar — Dự án Phần cứng DIY và Tái sử dụng Thiết bị Cũ
 
 ## [2026-12-31] repair | 2 trang · gỡ 0 file lạ
+
+## [2027-01-01] radar | 33 note
+→ mode=llm · 3 cập nhật · 31 archived · hàng đợi: 99 tin (99 vào chủ đề, 0 bỏ sót) · còn chờ 0
+
+## [2027-01-01] evolve | Radar — Điều khiển Robot và Mô phỏng Hành động trong Robot Học
+→ nối Radar — Mô hình Vision-Language-Action và chiến lược thao tác robot, Radar — Robot thao tác và lập kế hoạch vật lý dựa trên mô hình VLA, Radar — Kỹ thuật điều khiển, thao tác an toàn và quản lý bộ nhớ cho robot
+
+## [2027-01-01] evolve | Radar — Agent Điều khiển Máy tính Thời gian Thực
+→ nối Radar — Agent Tự động hóa Giao diện Desktop và Di động (chi tiết), Radar — Trình điều khiển máy tính tốc độ cao BUA Dive phát triển bằng Rust
+
+## [2027-01-01] evolve | Radar — Hạ tầng và Giao thức cho AI Agent Engineering
+→ nối Radar — Tác nhân AI (AI Agents) và Tự động hóa quy trình, Radar — Giao thức Chuẩn hóa Tìm kiếm Dữ liệu Mở cho AI Agent, Radar — Giao thức Chuẩn hóa Tìm kiếm Dữ liệu Mở cho AI Agent (chi tiết)
+
+## [2027-01-01] evolve | Radar — Mô hình và Benchmark Hiểu Đa phương thức Âm thanh - Hình ảnh
+→ nối Radar — Tổng hợp và Xử lý dữ liệu đa phương thức
+
+## [2027-01-01] evolve | Radar — Mô hình Sinh, Mã hoá và Chỉnh sửa Hình ảnh-Video
+→ nối Radar — Tổng hợp và Xử lý dữ liệu đa phương thức, Radar — Thị giác Máy tính, Xử lý Video và Tái tạo Hình ảnh, Radar — Khôi phục ảnh và video — all-in-one, siêu phân giải, phơi sáng, thiếu sáng
+
+## [2027-01-01] evolve | Radar — Mô phỏng Vật lý và Dựng Hình 3D Chuyên sâu
+→ nối Radar — Mô phỏng vật lý và thiết kế công nghiệp bằng AI, Radar — Bộ script làm phim hoạt hình 2.5D bằng Blender và Python (chi tiết), Radar — Bộ script làm phim hoạt hình 2.5D bằng Blender và Python
+
+## [2027-01-01] evolve | Radar — Xu hướng và Sự Phát triển của Hệ sinh thái Mô hình Mở
+→ nối Radar — Mô hình mã nguồn mở Ling-3.3-Flash của Ant Group, Radar — Mô hình mã nguồn mở Ling-3.3-Flash của Ant Group (chi tiết)
+
+## [2027-01-01] evolve | Radar — Sự Cố Tụy Giảm Chất Lượng Suy Luận Trên Các Mô Hình AI Thương Mại
+→ nối Radar — Niềm tin vào mô hình AI và tác hại trong đời sống, Radar — Phát triển và Kiểm soát Mô hình AI, Radar — Ứng Dụng AI Chuyên Biệt Trong Sửa Mã Lượng Tử và Phôi Phục Âm Thanh
+
+## [2027-01-01] evolve | Radar — An Ninh Thuật Toán Mã Hoá, Quyền Riêng Tư và Thu Thập Vân Tay Thiết Bị
+→ nối Radar — Mật mã hậu lượng tử — khuyến nghị chuyển gấp, kết quả mật mã lưới của Anthropic
+
+## [2027-01-01] evolve | Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent
+→ nối Radar — An toàn, Bảo mật và Đánh giá AI, Radar — Rủi ro An toàn, Học Ngầm và Lỗi Tối ưu hóa Căn chỉnh trong Mô hình Ngôn ngữ Lớn, Radar — Rủi ro mất an toàn và tính hợp lệ khi can thiệp LLM đa ngôn ngữ
+
+## [2027-01-01] evolve | Radar — Ứng Dụng AI Chuyên Biệt Trong Sửa Mã Lượng Tử và Phôi Phục Âm Thanh
+→ nối Radar — Điện toán lượng tử — giải mã sửa lỗi, tích hợp QPU vào siêu máy tính (chi tiết), Radar — Điện toán lượng tử — giải mã sửa lỗi, tích hợp QPU vào siêu máy tính
+
+## [2027-01-01] evolve | Radar — Công Cụ Lập Trình, UI và Tiện Ích Hệ Thống
+→ nối Radar — Các ứng dụng giao diện và công cụ phần mềm viết bằng ngôn ngữ lập trình Blood, Radar — Các ứng dụng giao diện và công cụ phần mềm viết bằng ngôn ngữ lập trình Blood (chi tiết), Radar — Giải pháp vận hành hệ điều hành desktop trên Android không cần Root
+
+## [2027-01-01] evolve | Radar — Nguyên Lý Hoạt Động Của Kiến Trúc Transformer LLM
+→ nối Radar — Kiến trúc Transformer và Tối ưu hoá Suy luận LLM (chi tiết), Kiến trúc Transformer, Radar — Bộ công cụ giáo dục Transformer-in-Paper và The Next Word Lab
+
+## [2027-01-01] evolve | Radar — Dự Báo Xu Hướng Phát Triển AI Đến Năm 2027
+→ nối Radar — Cảnh báo nguy cơ thảm họa AI năm 2027 và gia tăng tấn công mạng (chi tiết), Radar — Định hướng chủ đề hội nghị AI Engineer Europe 2027 (chi tiết), Radar — Đánh giá kết quả dự đoán thị trường AI năm 2026
+
+## [2027-01-01] evolve | Radar — Mô hình Nền tảng Siêu thưa Trọng số Mở River-1-Base
+→ nối Radar — Reflection AI ra mắt thông số và tối ưu hóa hạ tầng cho Beam 1.0
+
+## [2027-01-01] evolve | Radar — Thế hệ Mô hình Grok 5 của SpaceX
+→ nối Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ, Radar — Anthropic định giá vượt SpaceX và hợp tác hạ tầng tính toán, Radar — Vụ kiện x.AI liên quan đến Hình ảnh Nhạy cảm từ Grok
+
+## [2027-01-01] evolve | Radar — Bước Tiến AI Giải quyết Các Bài toán Thiên niên kỷ
+→ nối Radar — Giới toán học yêu cầu làm rõ chứng minh các bài toán Millennium do AI tạo, Radar — Giới toán học yêu cầu làm rõ chứng minh các bài toán Millennium do AI tạo (chi tiết), Radar — Nghiên cứu và Ứng dụng khoa học
+
+## [2027-01-01] evolve | Radar — Tranh cãi công cụ thu thập dữ liệu ngầm trên Claude Desktop
+→ nối Radar — An Ninh Thuật Toán Mã Hoá, Quyền Riêng Tư và Thu Thập Vân Tay Thiết Bị
+
+## [2027-01-01] evolve | Radar — Mô hình Xử lý Giọng nói và Đa phương thức Thời gian thực
+→ nối Radar — Mô hình tổng hợp giọng nói tiếng Trung siêu gọn mili-tts (chi tiết), Radar — Mô hình tổng hợp giọng nói tiếng Trung siêu gọn mili-tts, Radar — Telegram ra mắt mô hình nhận dạng giọng nói ngoại tuyến TinyASR (chi tiết)
+
+## [2027-01-01] evolve | Radar — Agent Tự động hóa Giao diện Desktop và Di động
+→ nối Radar — Agent Điều khiển Máy tính Thời gian Thực
+
+## [2027-01-01] evolve | Radar — Giao thức Chuẩn hóa Tìm kiếm Dữ liệu Mở cho AI Agent
+→ nối Radar — Hạ tầng và Giao thức cho AI Agent Engineering (chi tiết)
+
+## [2027-01-01] evolve | Radar — Card Đồ họa Moore Threads S180 Cho Tải Tác AI
+→ nối Radar — Cụm phần cứng GPU MTT S6000 và hệ thống MTT C256 của Moore Threads, Radar — Cụm phần cứng GPU MTT S6000 và hệ thống MTT C256 của Moore Threads (chi tiết)
+
+## [2027-01-01] evolve | Radar — Các Dự án Mã nguồn Mở và Công cụ Máy tính Cục bộ
+→ nối Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình
+
+## [2027-01-01] repair | 1 trang · gỡ 0 file lạ

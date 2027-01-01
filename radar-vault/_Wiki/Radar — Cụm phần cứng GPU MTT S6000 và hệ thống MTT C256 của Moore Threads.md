@@ -1,8 +1,18 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["Moore Threads", "MTT S6000", "MTT C256", "GPU Trung Quốc", "Kimi K3.1 Pro", "Blackwell NVL72"]
-updated: 2026-12-30
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- Moore Threads
+- MTT S6000
+- MTT C256
+- GPU Trung Quốc
+- Kimi K3.1 Pro
+- Blackwell NVL72
+updated: '2027-01-01'
 status: draft
 source_count: 1
 ---
@@ -25,3 +35,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-30_radar_Moore_Threads_unveils_256-chip|Moore Threads unveils 256-chip Nvidia rival for AI training]] · [link](https://www.aiaffairs.com/technology/moore-threads-256-chip-ai-training-supernode/) · 📅 Tue, 29 Dec 2026 13:55:56 +0000
+
+## Liên quan
+- [[Radar — Card Đồ họa Moore Threads S180 Cho Tải Tác AI]]

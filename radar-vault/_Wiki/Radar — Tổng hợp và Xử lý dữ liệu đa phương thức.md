@@ -13,7 +13,7 @@ aliases:
 - Human-Venus
 - Video-CER
 - RwR
-updated: '2026-12-31'
+updated: '2027-01-01'
 status: draft
 source_count: 15
 ---
@@ -52,6 +52,8 @@ source_count: 15
 - [[2026-12-25_radar_RwR_Reconstructing_High-Resolu|RwR: Reconstructing High-Resolution Features without Reconstruction Loss]] · [link](https://arxiv.org/abs/2612.36271) · 📅 2026-12-23T00:00:00.000Z
 
 ## Liên quan
+- [[Radar — Mô hình Sinh, Mã hoá và Chỉnh sửa Hình ảnh-Video]]
+- [[Radar — Mô hình và Benchmark Hiểu Đa phương thức Âm thanh - Hình ảnh]]
 - [[Radar — Tổng hợp Video, Hình ảnh và 3D]]
 - [[Radar — Mô hình Đa phương thức (MLLM) & Đọc hiểu Hình ảnh Chuyên sâu]]
 - [[Radar — Trí tuệ không gian, Giám sát toàn cầu & Quản lý truyền thông]]

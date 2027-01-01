@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-11-01
-status: draft
 source_count: 1
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-11-01
 ---
 
 # Phần mềm Chiêm tinh Mã nguồn mở — Chi tiết

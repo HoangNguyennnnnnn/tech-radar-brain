@@ -11,7 +11,7 @@ aliases:
 - SafeNudge
 - Multilingual Safety
 - Response Validity
-updated: '2026-12-27'
+updated: '2027-01-01'
 status: draft
 source_count: 1
 ---
@@ -40,6 +40,7 @@ source_count: 1
 - [[2026-12-23_radar_Beyond_Safety_Scores_Safety_Ga|Beyond Safety Scores: Safety Gains Can Hide Language and Validity Losses]] · [link](https://arxiv.org/abs/2612.32717) · 📅 Tue, 22 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent]]
 - [[Radar — Lỗ hổng an toàn mô hình do nghẽn định tuyến trong các đầu chú ý (Attention]]
 - [[Radar — Độ Tin cậy Hạn chế của LLM-as-a-Judge Trong Đánh giá Chiến lược Hội thoại]]
 - [[Radar — LLM đa ngôn ngữ — ngôn ngữ ít tài nguyên, dịch máy, an toàn xuyên ngôn ngữ]]

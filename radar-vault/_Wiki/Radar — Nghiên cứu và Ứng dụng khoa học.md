@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - NeurIPS
 - AlphaProof
@@ -11,8 +12,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-type: note
-updated: '2026-12-16'
+updated: '2027-01-01'
 ---
 
 # Nghiên cứu và Ứng dụng khoa học
@@ -38,5 +38,6 @@ updated: '2026-12-16'
 - [[2026-12-16_radar_Ascertain_raises_24M_to_expand|Ascertain raises $24M to expand its healthcare administrative AI platform]] · [link](https://digestai.news/story/ascertain-raises-24m-to-expand-its-healthcare-administrative-ai-platfo?utm_source=rss) · 📅 Thu, 10 Dec 2026 13:00:00 GMT
 
 ## Liên quan
+- [[Radar — Bước Tiến AI Giải quyết Các Bài toán Thiên niên kỷ]]
 - [[Radar — Nghiên cứu toán học thuần túy về giả thuyết abc]]
 - [[Radar — AI Tự chủ Khám phá Tri thức Khoa học ngoài Yêu cầu]]

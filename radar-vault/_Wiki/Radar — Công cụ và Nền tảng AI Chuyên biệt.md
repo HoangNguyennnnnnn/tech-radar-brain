@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - Game AI
 - Compression
 - Astrology Software
 - Video Editing
-updated: '2026-11-01'
-status: draft
 source_count: 4
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-11-01'
 ---
 
 # Công cụ và Nền tảng AI Chuyên biệt

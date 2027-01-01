@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-27
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2027-01-01'
 status: draft
 source_count: 1
 ---
@@ -18,3 +22,6 @@ Ling-3.3-flash là mô hình mã nguồn mở mạnh mẽ hướng tới các t�
 
 ## Nguồn (1)
 - [[2026-12-27_radar_Ant_Group_releases_Ling-33-Fla|Ant Group releases Ling-3.3-Flash under MIT license for agentic tasks]] · [link](https://digestai.news/story/ant-group-releases-ling-3-3-flash-under-mit-license-for-agentic-tasks?utm_source=rss) · 📅 Sat, 26 Dec 2026 08:19:03 GMT
+
+## Liên quan
+- [[Radar — Xu hướng và Sự Phát triển của Hệ sinh thái Mô hình Mở]]

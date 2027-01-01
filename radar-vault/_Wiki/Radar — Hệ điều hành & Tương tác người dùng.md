@@ -1,17 +1,17 @@
 ---
-type: note
+aliases:
+- Windows
+- Sideloading
+- Desktop UI
+source_count: 4
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-aliases:
-- Windows
-- Sideloading
-- Desktop UI
+type: note
 updated: '2026-11-01'
-status: draft
-source_count: 4
 ---
 
 # Hệ điều hành & Tương tác người dùng

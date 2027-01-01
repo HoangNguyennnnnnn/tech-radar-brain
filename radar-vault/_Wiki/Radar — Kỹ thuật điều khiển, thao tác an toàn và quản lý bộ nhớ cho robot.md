@@ -12,7 +12,7 @@ aliases:
 - SuperDynamics
 - ThermoWeaver
 - EXPLORE
-updated: '2026-12-17'
+updated: '2027-01-01'
 status: draft
 source_count: 9
 ---
@@ -45,6 +45,7 @@ source_count: 9
 - [[2026-12-09_radar_Visuo-Functional_Semantic_Anch|Visuo-Functional Semantic Anchors for Cross-Category Grasp Region Transfer between Construction Hand Tools]] · [link](https://arxiv.org/abs/2612.12425) · 📅 Wed, 09 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Điều khiển Robot và Mô phỏng Hành động trong Robot Học]]
 - [[Radar — Mô hình Vision-Language-Action và chiến lược thao tác robot]]
 - [[Radar — Robot điều khiển và Điều hướng tự hành]]
 - [[Radar — Giám sát, lọc an toàn và tự cải thiện chính sách robot]]

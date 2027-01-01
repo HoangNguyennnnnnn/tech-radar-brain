@@ -1,17 +1,17 @@
 ---
-type: note
+aliases:
+- Analytics Platform
+- Project Management
+- Issue Tracking
+source_count: 2
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-aliases:
-- Analytics Platform
-- Project Management
-- Issue Tracking
+type: note
 updated: '2026-11-01'
-status: draft
-source_count: 2
 ---
 
 # Hệ thống Quản lý và Phân tích Dữ liệu

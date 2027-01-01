@@ -19,7 +19,7 @@ Fine-tune video and image models at scale with NVIDIA NeMo Automodel and 🤗 Di
 Community Article Published
 July 17, 2026 
 
-Upvote 80 
+Upvote 81 
 
 Pranav Prashant Thombre pthombre 
 
@@ -220,7 +220,7 @@ More from this author
 
 From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano 
 
-68 
+72 
 December 21, 2026 
 
 Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters 
@@ -235,7 +235,7 @@ Tap or paste here to upload images
 
 · Sign up or log in to comment 
 
-Upvote 80 
+Upvote 81 
 
 Models mentioned in this article 6 
 

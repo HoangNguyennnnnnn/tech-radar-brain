@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-30
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2027-01-01'
 status: draft
 source_count: 1
 ---
@@ -20,3 +24,6 @@ TinyASR được viết trên nền tảng Rust và biên dịch sang WebAssembl
 
 ## Nguồn (1)
 - [[2026-12-30_radar_Telegram_releases_TinyASR_a_34|Telegram releases TinyASR, a 34 MB offline speech model]] · [link](https://digestai.news/story/telegram-releases-tinyasr-a-34-mb-offline-speech-model?utm_source=rss) · 📅 Tue, 29 Dec 2026 22:26:25 GMT
+
+## Liên quan
+- [[Radar — Mô hình Xử lý Giọng nói và Đa phương thức Thời gian thực]]

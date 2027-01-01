@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-30
-status: draft
 source_count: 10
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+type: note
+updated: 2026-12-30
 ---
 
 # Hiệu năng và Tối ưu hóa mô hình (Inference & Optimization) — Chi tiết
@@ -12,7 +16,7 @@ source_count: 10
 
 ## Tổng hợp đầy đủ
 
-Sự đổi mới trong kiến trúc mô hình (looped Transformers) và kỹ thuật tối ưu hóa cấp thấp (kernel optimization) đang giúp các mô hình nhỏ (dưới 4GB) đạt hiệu suất ngang ngửa các mô hình lớn hơn nhiều lần. Các dự án như Kanon tập trung vào việc tự động hóa tối ưu hóa kernel cho NPU, trong khi FastLoop giải quyết bài toán suy luận song song cho các mô hình looped. Điều này cho phép triển khai các mô hình thông minh trên thiết bị có tài nguyên hạn chế mà không làm giảm độ chính xác.
+Sự đổi mới trong kiến trúc mô hình ([[Radar — Kiến trúc Transformer Đệ quy và Tối ưu hóa Suy luận|looped Transformers]]) và kỹ thuật tối ưu hóa cấp thấp (kernel optimization) đang giúp các mô hình nhỏ (dưới 4GB) đạt hiệu suất ngang ngửa các mô hình lớn hơn nhiều lần. Các dự án như Kanon tập trung vào việc tự động hóa tối ưu hóa kernel cho NPU, trong khi FastLoop giải quyết bài toán suy luận song song cho các mô hình looped. Điều này cho phép triển khai các mô hình thông minh trên thiết bị có tài nguyên hạn chế mà không làm giảm độ chính xác.
 
 ## Nguồn (10)
 - [[2026-12-30_radar_ReDAPT_Recurrent_Depth_Adaptat|ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models]] · [link](https://arxiv.org/abs/2612.44397) · 📅 2026-12-29T00:00:00.000Z

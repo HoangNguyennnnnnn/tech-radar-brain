@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Agentgateway
 - Mastra
@@ -8,12 +7,13 @@ aliases:
 - Link CLI
 - Traycer
 source_count: 8
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
+type: note
 updated: '2026-11-01'
 ---
 

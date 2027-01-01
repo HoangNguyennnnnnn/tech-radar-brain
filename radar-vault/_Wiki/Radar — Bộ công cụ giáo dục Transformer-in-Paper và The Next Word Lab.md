@@ -12,7 +12,7 @@ aliases:
 - Open-Source Education
 - SmolLM2
 - LoRA
-updated: '2026-12-18'
+updated: '2027-01-01'
 status: draft
 source_count: 1
 ---
@@ -36,4 +36,5 @@ source_count: 1
 - [[2026-12-15_radar_Transformer-in-Paper_and_The_N|Transformer-in-Paper and The Next Word Lab: An open hands-on resource for language-model literacy]] · [link](https://arxiv.org/abs/2612.17593) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Nguyên Lý Hoạt Động Của Kiến Trúc Transformer LLM]]
 - [[Radar — AI trong giáo dục — chấm bài, sinh đề, mô phỏng học sinh]]

@@ -72,13 +72,6 @@ In middle school I could not get through long passages no matter how hard I trie
 
 Read more >> 
 
-The Man from the Future: Why Johnny Can't Stop Abstracting 
-- October 26, 2026 
-
-I have come to suspect that to most people thinking is painful. Some of us are addicted to thinking. Some of us find it a necessity. Johnny enjoyed it. I even have the suspicion that he enjoyed almost nothing else. -- Edward Teller, eulogizing John von Neumann I listened to Ananyo Bhattacharya's " The Man from the Future: The Visionary Life of John von Neumann " in my car during the many commute hours Bay Area traffic afforded me. I thought I should share the Johnny phenomena here. I knew about von Neumann being a very influential mathematician/scientist/engineer but the full list still left me bedazzled. In his 53 years of life (1903-1957), von Neumann seeded so many fields. Every time there was an important discovery in physics, mathematics or computation, John von Neumann was there. Set theory and the foundations of mathematics. The mathematical formulation of quantum mechanics. Operator algebras (still called von Neumann algebras). Ergodic theory. Game theory. Expect... 
-
-Read more >> 
-
 The Two Abstractions of System Design: Hide or Reduce 
 - May 08, 2026 
 
@@ -90,6 +83,13 @@ The Agentic Self: Parallels Between AI and Self-Improvement
 - January 02, 2026 
 
 2025 was the year of the agent. The goalposts for AGI shifted; we stopped asking AI to merely "talk" and demanded that it "act". As an outsider looking at the architecture of these new agents and agentic system, I noticed something strange. The engineering tricks used to make AI smarter felt oddly familiar. They read less like computer science and more like … self-help advice . The secret to agentic intelligence seems to lie in three very human habits: writing things down, talking to yourself, and pretending to be someone else. They are almost too simple. The Unreasonable Effectiveness of Writing One of the most profound pieces of advice I ever read as a PhD student came from Prof. Manuel Blum, a Turing Award winner. In his essay "Advice to a Beginning Graduate Student", he wrote: "Without writing, you are reduced to a finite automaton. With writing you have the extraordinary power of a Turing machine." If you try to hold a complex argument enti... 
+
+Read more >> 
+
+The Man from the Future: Why Johnny Can't Stop Abstracting 
+- October 26, 2026 
+
+I have come to suspect that to most people thinking is painful. Some of us are addicted to thinking. Some of us find it a necessity. Johnny enjoyed it. I even have the suspicion that he enjoyed almost nothing else. -- Edward Teller, eulogizing John von Neumann I listened to Ananyo Bhattacharya's " The Man from the Future: The Visionary Life of John von Neumann " in my car during the many commute hours Bay Area traffic afforded me. I thought I should share the Johnny phenomena here. I knew about von Neumann being a very influential mathematician/scientist/engineer but the full list still left me bedazzled. In his 53 years of life (1903-1957), von Neumann seeded so many fields. Every time there was an important discovery in physics, mathematics or computation, John von Neumann was there. Set theory and the foundations of mathematics. The mathematical formulation of quantum mechanics. Operator algebras (still called von Neumann algebras). Ergodic theory. Game theory. Expect... 
 
 Read more >> 
 
@@ -107,10 +107,10 @@ I talked about the importance of reading foundational papers last week. To follo
 
 Read more >> 
 
-What I'd do as a College Freshman in 2025 
-- April 10, 2025 
+Specular: Push-Button Model Checking of Real-World Systems 
+- December 21, 2026 
 
-Do Computer Science Absolutely. Still would. Many are spooked by LLMs. Some, like Jensen Huang, argue that "nobody has to learn how to program."   I argue the opposite . And I double down.  Being supported by AI tools is not a substitute for mastery . You can’t borrow skills. You have to earn them.   Computer science builds vital skills : hacking, debugging, abstract thinking, and quick adaptation. These don’t go out of style.   Do STEM. It’s LLM-resistant. LLMs can retrieve and remix information, but do you know what to do with them? Like the dog chasing the car, what now? STEM teaches you that. It teaches you to think, to reason, to act. It gets you from information to wisdom. But only after you've mastered the foundations. We're heading into the age of π-shaped people: depth in two areas, and generalist across . Building depth first, and then ranging is good strategy .   So yes, I would learn the foundations of both CS and AI. And then do AI + X, where X is s... 
+Concurrent and distributed systems (today this is almost any software system) fail in subtle ways. Concurrency is tricky and coordination is hard. If you are too strict, you will kill the performance, and if you are too loose, you will have bugs. Moreover, there are faults, network partitions, and partial failures. This means you will have to deal with tons of corner cases. Ordinary tests rarely hit these cases, because tests usually exercise expected paths. Humans are not good at imagining all the ways a system can fail. Just ask Kyle Jepsen . (Hehe, Tim Apple.) Model checking finds these nasty bugs by exploring interleavings, message orderings, and partial failures systematically. But this used to require a lot of expertise, and even with the experts it was prohibitively effort intensive. Writing formal models and invariants for systems like ZooKeeper or Asterinas took months of expert work, and hand-written models quickly drift as code evolves.  But that has changed. Formal ... 
 
 Read more >> 
 
@@ -121,9 +121,9 @@ Hold your horses, though. I'm not unveiling a new S3-native database. This paper
 
 Read more >> 
 
-Specular: Push-Button Model Checking of Real-World Systems 
-- December 21, 2026 
+What I'd do as a College Freshman in 2025 
+- April 10, 2025 
 
-Concurrent and distributed systems (today this is almost any software system) fail in subtle ways. Concurrency is tricky and coordination is hard. If you are too strict, you will kill the performance, and if you are too loose, you will have bugs. Moreover, there are faults, network partitions, and partial failures. This means you will have to deal with tons of corner cases. Ordinary tests rarely hit these cases, because tests usually exercise expected paths. Humans are not good at imagining all the ways a system can fail. Just ask Kyle Jepsen . (Hehe, Tim Apple.) Model checking finds these nasty bugs by exploring interleavings, message orderings, and partial failures systematically. But this used to require a lot of expertise, and even with the experts it was prohibitively effort intensive. Writing formal models and invariants for systems like ZooKeeper or Asterinas took months of expert work, and hand-written models quickly drift as code evolves.  But that has changed. Formal ... 
+Do Computer Science Absolutely. Still would. Many are spooked by LLMs. Some, like Jensen Huang, argue that "nobody has to learn how to program."   I argue the opposite . And I double down.  Being supported by AI tools is not a substitute for mastery . You can’t borrow skills. You have to earn them.   Computer science builds vital skills : hacking, debugging, abstract thinking, and quick adaptation. These don’t go out of style.   Do STEM. It’s LLM-resistant. LLMs can retrieve and remix information, but do you know what to do with them? Like the dog chasing the car, what now? STEM teaches you that. It teaches you to think, to reason, to act. It gets you from information to wisdom. But only after you've mastered the foundations. We're heading into the age of π-shaped people: depth in two areas, and generalist across . Building depth first, and then ranging is good strategy .   So yes, I would learn the foundations of both CS and AI. And then do AI + X, where X is s... 
 
 Read more >>

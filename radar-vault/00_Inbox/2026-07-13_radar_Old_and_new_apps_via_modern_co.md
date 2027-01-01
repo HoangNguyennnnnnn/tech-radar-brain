@@ -57,33 +57,33 @@ Like Loading...
 
 Recent Comments 
 
-| | twinheterodox on Frankenstein; or, What Not To… |
+| | Adrian Fellhauer on Frankenstein; or, What Not To… |
 |---|---|
-| | Anonymous on Frankenstein; or, What Not To… |
-| | Anonymous on Frankenstein; or, What Not To… |
-| | Tewfik Sari on 254A, Supplemental: Weak solut… |
-| | Eduard on AI and the Infinite Beach of… |
-| | C. Gallardo A. on Frankenstein; or, What Not To… |
-| | xXNikito22Xx on Starting a new journal |
-| | Máté Wierdl on Frankenstein; or, What Not To… |
-| | Anonymous on AI and the Infinite Beach of… |
-| | Anonymous on Frankenstein; or, What Not To… |
-| | Anonymous on AI and the Infinite Beach of… |
-| | Anonymous on AI and the Infinite Beach of… |
-| | uiwork on AI and the Infinite Beach of… |
-| | The Monster on Frankenstein; or, What Not To… |
-| | Anonymous on Starting a new journal | 
+| | Anonymous on A motivated explanation of the… |
+| | twinheterodox on AI and the Infinite Beach of… |
+| | Máté Wierdl on AI and the Infinite Beach of… |
+| | ael deyr on A motivated explanation of the… |
+| | ael deyr on A motivated explanation of the… |
+| | Anonymous on Open question: The parity prob… |
+| | Máté Wierdl on AI and the Infinite Beach of… |
+| | khaledalek on 275A, Notes 4: The central lim… |
+| | Childhood’s End, par… on A Severe Misalignment of AI in… |
+| | Hsun on AI and the Infinite Beach of… |
+| | Stephen Loftus-Merce… on A motivated explanation of the… |
+| | Stephen Loftus-Merce… on A motivated explanation of the… |
+| | Stephen Loftus-Merce… on A motivated explanation of the… |
+| | DV38 on My CSS | 
 
 Top Posts 
 AI and the Infinite Beach of Mathematics 
 Frankenstein; or, What Not To Do When Creating New Gods 
-A Severe Misalignment of AI in Mathematics 
 A motivated explanation of the negative solution to the invariant subspace problem 
-Petition to support maths, statistics, and computing at USQ 
-SAIR's Open Math Model initiative 
-Books 
-It ought to be common knowledge that Donald Trump is not fit for the presidency of the United States of America 
+A Severe Misalignment of AI in Mathematics 
 What mathematicians should know about the Lean Theorem Prover: questions of reliability and AI 
+G.R.H. Polymath 
+Petition to support maths, statistics, and computing at USQ 
+It ought to be common knowledge that Donald Trump is not fit for the presidency of the United States of America 
+Books 
 Career advice 
 
 Archives 

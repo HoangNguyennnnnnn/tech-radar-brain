@@ -60,11 +60,11 @@ Nvidia CEO Jensen Huang and Microsoft CEO Satya Nadella both shared the letter o
 Elon Musk , who runs an AI business under his rocket company SpaceX , also applified the letter on social media, writing that it has his "full support" in a post on X . SpaceX did not officially sign the letter. 
 
 Read more CNBC tech news 
-From chocolate to chips: Micron's $100B buildout plan aims to revive part of Rust Belt 
-OpenAI shuts down experimental model after agents create an AI ‘daughter,’ organize a wedding 
-Anthropic to block Claude from being used to pretrain new AI models 
-Nvidia customer Megaspeed could face further action in Singapore 
-How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI 
+AI is accelerating cyberattacks — experts warn of even more damage in 2027 
+Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says 
+Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker 
+Claude Desktop privacy backlash tests Anthropic’s safety pitch 
+From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026 
 
 OpenAI and Anthropic did not sign the letter. Both companies, which are each valued at nearly $1 trillion, are gearing up for potentially massive initial public offerings that could land as soon as this year. Anthropic confidentially filed its prospectus with the Securities and Exchange Commission in June, and OpenAI followed suit days later. 
 Greg Brockman, OpenAI's president, said Thursday that the company believes in broad access, and that he has not been involved in any conversations with the Trump administration about potentially banning Chinese open-weight models in the U.S. 
@@ -91,15 +91,15 @@ The Exchange
 
 Choose CNBC as your preferred source on Google and never miss a moment from the most trusted name in business news. 
 
+What to know before giving personal AI agents access to your data or money 
+
+Rachel Curry 
+
 AI enters its voice era as OpenAI, Anthropic and Meta vie to win users 
 
 Ashley Capoot 
 
 OpenAI eyes retail investors in new job posting ahead of expected IPO 
-
-Ashley Capoot 
-
-OpenAI's Altman, Brockman try to shape DC's AI regulation push 
 
 Ashley Capoot 
 

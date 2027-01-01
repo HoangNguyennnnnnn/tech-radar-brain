@@ -12,7 +12,7 @@ aliases:
 - Arch Linux ARM64
 - Windows 10 Mobile
 - Non-Root
-updated: '2026-12-30'
+updated: '2027-01-01'
 status: draft
 source_count: 2
 ---
@@ -37,6 +37,7 @@ source_count: 2
 - [[2026-12-30_radar_ecooxainixbox|ecooxai/nixbox]] · [link](https://github.com/ecooxai/nixbox) · 📅 2026-12-28T19:35:35Z
 
 ## Liên quan
+- [[Radar — Công Cụ Lập Trình, UI và Tiện Ích Hệ Thống]]
 - [[Radar — Khả năng vận hành HarmonyOS trên Android qua Droidmony]]
 - [[Radar — Lớp tương thích ứng dụng Android Tinydroid]]
 - [[Radar — Lớp tương thích ứng dụng Android Tinydroid (chi tiết)]]

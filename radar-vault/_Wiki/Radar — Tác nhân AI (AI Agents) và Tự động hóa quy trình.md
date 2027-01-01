@@ -16,7 +16,7 @@ aliases:
 - MCP
 - Task Automation
 - Agent Memory
-updated: '2026-12-31'
+updated: '2027-01-01'
 status: draft
 source_count: 50
 ---
@@ -89,6 +89,7 @@ source_count: 50
 - [[2026-12-16_radar_Meta_develops_AI_pipeline_to_t|Meta develops AI pipeline to test codebases against privacy requirements]] · [link](https://digestai.news/story/meta-develops-ai-pipeline-to-test-codebases-against-privacy-requiremen?utm_source=rss) · 📅 Mon, 14 Dec 2026 17:00:41 GMT
 
 ## Liên quan
+- [[Radar — Hạ tầng và Giao thức cho AI Agent Engineering]]
 - [[Radar — Trí tuệ Nhân tạo Tương tác, Robot và Hệ thống Multi-Agent]]
 - [[Radar — AI trong Kỹ thuật phần mềm và Tự động hóa]]
 - [[Radar — Giả lập môi trường và đánh giá an toàn xe tự hành]]

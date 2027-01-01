@@ -13,7 +13,7 @@ aliases:
 - camera SPAD
 - tô màu video
 - VAE
-updated: '2026-12-04'
+updated: '2027-01-01'
 status: draft
 source_count: 9
 ---
@@ -45,4 +45,5 @@ source_count: 9
 - [[2026-11-21_radar_Rethinking_Exposure_Correction|Rethinking Exposure Correction for Spatially Non-uniform Degradation]] · [link](https://arxiv.org/abs/2604.04136) · 📅 Fri, 20 Nov 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô hình Sinh, Mã hoá và Chỉnh sửa Hình ảnh-Video]]
 - [[Radar — Mô hình Sinh Ảnh-Video Dựa trên Diffusion & Autoregressive]]

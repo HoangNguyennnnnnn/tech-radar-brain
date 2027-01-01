@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
-type: note
-updated: 2026-12-30
+updated: '2027-01-01'
 ---
 
 # Bộ script làm phim hoạt hình 2.5D bằng Blender và Python — Chi tiết
@@ -24,3 +24,6 @@ Một bộ công cụ làm phim [[Radar — Bộ script làm phim hoạt hình 2
 
 ## Nguồn (1)
 - [[2026-12-30_radar_nocmtriosmith-h1hoat-hinh-25d-|nocmtriosmith-h1/hoat-hinh-2.5d-blender]] · [link](https://github.com/nocmtriosmith-h1/hoat-hinh-2.5d-blender) · 📅 2026-12-28T15:15:03Z
+
+## Liên quan
+- [[Radar — Mô phỏng Vật lý và Dựng Hình 3D Chuyên sâu]]

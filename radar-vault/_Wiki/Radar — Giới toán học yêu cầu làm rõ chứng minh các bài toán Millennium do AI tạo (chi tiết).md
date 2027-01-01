@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/vấn-đề, radar-detail]
-updated: 2026-12-23
+tags:
+- type/radar
+- domain/tech
+- radar-kind/vấn-đề
+- radar-detail
+updated: '2027-01-01'
 status: draft
 source_count: 1
 ---
@@ -20,3 +24,6 @@ Giáo sư Deniz Genlik (Đại học Illinois) đã công khai mời Sam Altman 
 
 ## Nguồn (1)
 - [[2026-12-23_radar_Mathematicians_ask_OpenAI_and_|Mathematicians ask OpenAI and Anthropic to explain claimed Millennium Prize solutions]] · [link](https://digestai.news/story/opinion-frontier-ai-labs-must-follow-the-norms-of-science?utm_source=rss) · 📅 Tue, 22 Dec 2026 00:00:00 GMT
+
+## Liên quan
+- [[Radar — Bước Tiến AI Giải quyết Các Bài toán Thiên niên kỷ]]

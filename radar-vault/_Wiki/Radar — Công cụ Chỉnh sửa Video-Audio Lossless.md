@@ -1,18 +1,18 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - Video Editing
 - Audio Editing
 - Lossless
 - FFmpeg
-updated: '2026-11-01'
-status: draft
 source_count: 1
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-11-01'
 ---
 
 # Công cụ Chỉnh sửa Video/Audio Lossless

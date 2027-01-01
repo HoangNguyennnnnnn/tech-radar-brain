@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/xu-hướng
-- radar-summary
 aliases:
 - AI Sales Agent
 - AI Design
@@ -12,9 +6,15 @@ aliases:
 - AI Office
 - Project Management
 - Content Creation
-updated: '2026-11-01'
-status: draft
 source_count: 10
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-summary
+type: note
+updated: '2026-11-01'
 ---
 
 # AI Hỗ trợ Công việc Chuyên môn

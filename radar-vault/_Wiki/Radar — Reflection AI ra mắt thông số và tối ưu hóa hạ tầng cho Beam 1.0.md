@@ -11,7 +11,7 @@ aliases:
 - NVFP4
 - FP8
 - Nvidia B300
-updated: '2026-12-29'
+updated: '2027-01-01'
 status: draft
 source_count: 1
 ---
@@ -35,5 +35,6 @@ source_count: 1
 - [[2026-12-29_radar_Reflection_AI_details_Beam_10_|Reflection AI details Beam 1.0 inference gains and serving trade‑offs]] · [link](https://digestai.news/story/reflection-ai-details-beam-1-0-inference-gains-and-serving-tradeoffs?utm_source=rss) · 📅 Mon, 28 Dec 2026 17:42:05 GMT
 
 ## Liên quan
+- [[Radar — Mô hình Nền tảng Siêu thưa Trọng số Mở River-1-Base]]
 - [[Radar — Reflection AI hoàn thành tiền huấn luyện mô hình Beam 2 với 839 tỷ tham số (chi tiết)]]
 - [[Radar — Reflection AI hoàn thành tiền huấn luyện mô hình Beam 2 với 839 tỷ tham số]]

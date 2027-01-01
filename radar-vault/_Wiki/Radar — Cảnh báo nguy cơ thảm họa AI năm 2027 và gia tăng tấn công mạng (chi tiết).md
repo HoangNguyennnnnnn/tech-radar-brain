@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 1
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-detail
-type: note
-updated: 2026-12-29
+updated: '2027-01-01'
 ---
 
 # Cảnh báo nguy cơ thảm họa AI năm 2027 và gia tăng tấn công mạng — Chi tiết
@@ -24,3 +24,6 @@ Song song với cảnh báo lý thuyết, các cuộc tấn công mạng thực 
 
 ## Nguồn (1)
 - [[2026-12-29_radar_Geoffrey_Hinton_says_AI_could_|Geoffrey Hinton says AI could face its Chernobyl moment in 2027]] · [link](https://digestai.news/story/geoffrey-hinton-says-ai-could-face-its-chernobyl-moment-in-2027?utm_source=rss) · 📅 Sun, 27 Dec 2026 08:54:00 GMT
+
+## Liên quan
+- [[Radar — Dự Báo Xu Hướng Phát Triển AI Đến Năm 2027]]

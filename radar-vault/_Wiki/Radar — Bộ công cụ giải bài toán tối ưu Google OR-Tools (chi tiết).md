@@ -18,7 +18,7 @@ updated: 2026-12-29
 
 Google Optimization Tools ([[Radar — Bộ công cụ giải bài toán tối ưu Google OR-Tools|OR-Tools]]) là bộ thư viện phần mềm do Google phát triển nhằm xử lý các bài toán tối ưu hóa quy mô lớn trong vận tải và logistics. Bộ công cụ bao gồm hai bộ giải ràng buộc tiên tiến CP* và [[Radar — Bộ công cụ giải bài toán tối ưu Google OR-Tools|CP-SAT]], hai bộ giải tuyến tính tốc độ cao [[Radar — Bộ công cụ giải bài toán tối ưu Google OR-Tools|Glop]] và PDLP, cùng giao diện MathOpt cho phép liên kết linh hoạt với nhiều bộ giải thương mại khác. 
 
-OR-Tools tích hợp sẵn các thuật toán tối ưu cho bài toán định tuyến xe (Vehicle Routing Problem - VRP), bài toán người du lịch (Traveling Salesman Problem - TSP), các thuật toán đồ thị (luồng chi phí tối thiểu, luồng cực đại) và bài toán xếp thùng (bin packing). Mặc dù lõi hệ thống được viết bằng C++ để đạt hiệu năng tối đa, Google cung cấp đầy đủ API tương thích cho lập trình viên sử dụng Python, Java và C#.
+[[Radar — Bộ công cụ giải bài toán tối ưu Google OR-Tools|OR-Tools]] tích hợp sẵn các thuật toán tối ưu cho bài toán định tuyến xe (Vehicle Routing Problem - VRP), bài toán người du lịch (Traveling Salesman Problem - TSP), các thuật toán đồ thị (luồng chi phí tối thiểu, luồng cực đại) và bài toán xếp thùng (bin packing). Mặc dù lõi hệ thống được viết bằng C++ để đạt hiệu năng tối đa, Google cung cấp đầy đủ API tương thích cho lập trình viên sử dụng Python, Java và C#.
 
 ---
 

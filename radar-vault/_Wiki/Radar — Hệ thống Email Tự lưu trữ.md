@@ -1,17 +1,17 @@
 ---
-type: note
+aliases:
+- Email Server
+- Self-hosted
+- FOSS
+source_count: 1
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-aliases:
-- Email Server
-- Self-hosted
-- FOSS
+type: note
 updated: '2026-11-01'
-status: draft
-source_count: 1
 ---
 
 # Hệ thống Email Tự lưu trữ

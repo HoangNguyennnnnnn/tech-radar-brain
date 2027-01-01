@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 13
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-detail
+type: note
 updated: '2026-11-01'
-status: draft
-source_count: 13
 ---
 
 # Công cụ Sáng tạo, Thiết kế & Tiện ích Media hỗ trợ bởi AI — Chi tiết

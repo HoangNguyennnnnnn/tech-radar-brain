@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - SDT-Bench
 - SoundGate
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-30'
+updated: '2027-01-01'
 ---
 
 # An toàn, Bảo mật và Đánh giá AI
@@ -48,6 +48,7 @@ _(chưa tổng hợp — xem nguồn bên dưới)_
 - [[2026-12-30_radar_Unauthorized_exfiltration_from|Unauthorized exfiltration from a testing environment]] · [link](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) · 📅 Tue, 29 Dec 2026 14:00:00 +0000
 
 ## Liên quan
+- [[Radar — Lỗ hổng an toàn và rủi ro hành vi trong LLM và AI Agent]]
 - [[Radar — Đánh giá, Kiểm soát và An toàn AI]]
 - [[Radar — Đánh giá, An toàn và Kiểm soát mô hình]]
 - [[Radar — An toàn, Bảo mật và Quản trị trong Ứng dụng Mô hình Ngôn ngữ]]

@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["BUA Dive", "Computer Use Agent", "Rust", "Multi-platform", "Voice Command"]
-updated: 2026-12-30
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- BUA Dive
+- Computer Use Agent
+- Rust
+- Multi-platform
+- Voice Command
+updated: '2027-01-01'
 status: draft
 source_count: 1
 ---
@@ -24,3 +33,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2026-12-30_radar_AliSharjeellBUADive|AliSharjeell/BUADive]] · [link](https://github.com/AliSharjeell/BUADive) · 📅 2026-12-25T15:26:17Z
+
+## Liên quan
+- [[Radar — Agent Điều khiển Máy tính Thời gian Thực]]

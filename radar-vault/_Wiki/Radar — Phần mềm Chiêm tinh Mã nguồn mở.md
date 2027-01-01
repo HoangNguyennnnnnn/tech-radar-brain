@@ -1,17 +1,17 @@
 ---
-type: note
+aliases:
+- Astrology
+- Ziwei Doushu
+- Open Source Engine
+source_count: 1
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-summary
-aliases:
-- Astrology
-- Ziwei Doushu
-- Open Source Engine
+type: note
 updated: '2026-11-01'
-status: draft
-source_count: 1
 ---
 
 # Phần mềm Chiêm tinh Mã nguồn mở

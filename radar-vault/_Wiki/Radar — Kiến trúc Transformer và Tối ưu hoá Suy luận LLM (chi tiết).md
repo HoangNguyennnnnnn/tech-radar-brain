@@ -1,4 +1,5 @@
 ---
+type: note
 source_count: 6
 status: draft
 tags:
@@ -6,8 +7,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-detail
-type: note
-updated: 2026-12-21
+updated: '2027-01-01'
 ---
 
 # Kiến trúc Transformer và Tối ưu hoá Suy luận LLM — Chi tiết
@@ -33,3 +33,6 @@ Về mặt lý thuyết kiến trúc, nghiên cứu "A Gated MLP Is a Mixture of
 - [[2026-12-17_radar_Decoupling_Sequence_Reading_fr|Decoupling Sequence Reading from Target-Selective Latent Recurrence via Asymmetric Two-Sweep Modelin]] · [link](https://arxiv.org/abs/2612.23081) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 - [[2026-12-17_radar_B-PAC_Training_Ten_Million_Log|B-PAC: Training Ten Million Logic Gates Without Real Numbers]] · [link](https://arxiv.org/abs/2612.23184) · 📅 Wed, 16 Dec 2026 00:00:00 -0500
 - [[2026-12-16_radar_Light_the_Corners_Slot-Memorie|Light the Corners: Slot-Memories Control Information Highways over Loops]] · [link](https://arxiv.org/abs/2612.19736) · 📅 Tue, 15 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Nguyên Lý Hoạt Động Của Kiến Trúc Transformer LLM]]

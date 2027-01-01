@@ -11,7 +11,7 @@ aliases:
 - Crash Simulation
 - Evolutionary Algorithm
 - Komorebi Design
-updated: '2026-12-10'
+updated: '2027-01-01'
 status: draft
 source_count: 2
 ---
@@ -35,6 +35,7 @@ source_count: 2
 - [[2026-12-10_radar_DeFormer_Deformation_Transform|DeFormer: Deformation Transformers with Contact-Aware Local Corrections for Full-Vehicle Crash Simulation]] · [link](https://arxiv.org/abs/2612.13879) · 📅 Thu, 10 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Mô phỏng Vật lý và Dựng Hình 3D Chuyên sâu]]
 - [[Radar — Dự báo thời gian và mô phỏng đám đông]]
 - [[Radar — Xe tự hành và physical AI — dữ liệu tổng hợp, cảnh nguy hiểm, mô hình trên xe]]
 - [[Radar — AI cho thiết kế kỹ thuật — điện tử công suất, máy thuỷ lực, vật liệu in]]

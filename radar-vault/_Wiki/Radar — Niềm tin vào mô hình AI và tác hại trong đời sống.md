@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - chất lượng mô hình
 - OpenAI
@@ -12,8 +13,7 @@ tags:
 - domain/tech
 - radar-kind/vấn-đề
 - radar-summary
-type: note
-updated: '2026-12-12'
+updated: '2027-01-01'
 ---
 
 # Niềm tin vào mô hình AI và tác hại trong đời sống
@@ -44,4 +44,5 @@ updated: '2026-12-12'
 - [[2026-11-26_radar_The_New_York_Times_warns_photo|The New York Times warns photographers not to update Photoshop over AI features]] · [link](https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features) · 📅 Wed, 25 Nov 2026 21:18:02 +0000
 
 ## Liên quan
+- [[Radar — Sự Cố Tụy Giảm Chất Lượng Suy Luận Trên Các Mô Hình AI Thương Mại]]
 - [[Radar — Mô hình đa phương thức GPT-6.3 Astra từ OpenAI]]

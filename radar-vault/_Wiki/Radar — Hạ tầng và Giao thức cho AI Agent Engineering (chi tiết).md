@@ -16,7 +16,7 @@ updated: '2027-01-01'
 
 ## Tổng hợp đầy đủ
 
-[[Radar — Hệ sinh thái Công cụ và Hạ tầng Mã nguồn Mở cho DevOps và Kubernetes|Hệ sinh thái công cụ]] dành cho AI Agent đang hình thành các chuẩn giao tiếp và khung quản lý công việc mới. Hugging Face ra mắt chuẩn ARD 1.0 cùng Banyan — dịch vụ chỉ mục hơn 125.000 biến dữ liệu công cộng (từ SEC, World Bank, Eurostat). Thay vì sao chép dữ liệu, Banyan mô tả nguồn theo định dạng OKF/JSON-LD, cho phép agent truy vấn chỉ số trực tiếp từ nhà xuất bản thông qua client MCP, giúp giảm 65% thời gian chờ và 50% chi phí suy luận.
+[[Radar — Hệ sinh thái Công cụ và Hạ tầng Mã nguồn Mở cho DevOps và Kubernetes|Hệ sinh thái công cụ]] dành cho AI Agent đang hình thành các chuẩn giao tiếp và khung quản lý công việc mới. [[Hugging Face]] ra mắt chuẩn ARD 1.0 cùng Banyan — dịch vụ chỉ mục hơn 125.000 biến dữ liệu công cộng (từ SEC, World Bank, Eurostat). Thay vì sao chép dữ liệu, Banyan mô tả nguồn theo định dạng OKF/JSON-LD, cho phép agent truy vấn chỉ số trực tiếp từ nhà xuất bản thông qua client MCP, giúp giảm 65% thời gian chờ và 50% chi phí suy luận.
 
 Ở khía cạnh điều phối công việc, Humanize 2 (hmz) đưa các thủ tục Python xác định và các agent CLI vào cùng một đồ thị gọi (call graph), cho phép kiểm soát tài nguyên, ngân sách và xử lý lỗi chính xác. Trong lĩnh vực kỹ thuật tri thức, Semantic-Agent cung cấp 64 công cụ và máy chủ MCP tích hợp với các công cụ như Claude Code để xây dựng ontology. Đối với quy trình phát triển phần mềm, Chorus Review giải quyết nút thắt kiểm duyệt mã nguồn bằng cách tổng hợp yêu cầu kỹ thuật, kiến trúc, preview trực tiếp và mã nguồn lên cùng một giao diện đánh giá chung.
 

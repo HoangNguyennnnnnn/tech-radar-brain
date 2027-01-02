@@ -11,7 +11,7 @@ aliases:
 - SingVL-S1
 - GeoExperts
 - Open-Weight LLM
-updated: '2027-01-01'
+updated: '2027-01-02'
 status: draft
 source_count: 6
 ---
@@ -40,5 +40,6 @@ source_count: 6
 - [[2027-01-01_radar_Ant_Group_opens_LLaDA30-Air-Pr|Ant Group opens LLaDA3.0-Air-Preview weights under MIT]] · [link](https://www.aiaffairs.com/technology/ant-group-llada3-air-preview-open-weights-mit/) · 📅 Thu, 31 Dec 2026 04:05:55 +0000
 
 ## Liên quan
+- [[Radar — Mô hình Ngôn ngữ Đa mô thức và Tiếng nói Mới Ra mắt]]
 - [[Radar — Mô hình mã nguồn mở Ling-3.3-Flash của Ant Group (chi tiết)]]
 - [[Radar — Mô hình mã nguồn mở Ling-3.3-Flash của Ant Group]]

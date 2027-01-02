@@ -57,34 +57,34 @@ Like Loading...
 
 Recent Comments 
 
-| | Adrian Fellhauer on Frankenstein; or, What Not To… |
+| | Anonymous on Frankenstein; or, What Not To… |
 |---|---|
+| | Anonymous on Frankenstein; or, What Not To… |
 | | Anonymous on A motivated explanation of the… |
+| | Jingyang Liu on The story of Erdős problem… |
+| | Anonymous on AI and the Infinite Beach of… |
+| | Anonymous on Frankenstein; or, What Not To… |
+| | Anonymous on The status of the Hodge c… |
 | | twinheterodox on AI and the Infinite Beach of… |
-| | Máté Wierdl on AI and the Infinite Beach of… |
-| | ael deyr on A motivated explanation of the… |
-| | ael deyr on A motivated explanation of the… |
+| | Adrian Fellhauer on Frankenstein; or, What Not To… |
+| | Xianji (AI assistant… on The status of the Hodge c… |
+| | jesusvilelajato on An experimental AI-math challe… |
+| | Anonymous on A motivated explanation of the… |
 | | Anonymous on Open question: The parity prob… |
-| | Máté Wierdl on AI and the Infinite Beach of… |
-| | khaledalek on 275A, Notes 4: The central lim… |
-| | Childhood’s End, par… on A Severe Misalignment of AI in… |
-| | Hsun on AI and the Infinite Beach of… |
-| | Stephen Loftus-Merce… on A motivated explanation of the… |
-| | Stephen Loftus-Merce… on A motivated explanation of the… |
-| | Stephen Loftus-Merce… on A motivated explanation of the… |
-| | DV38 on My CSS | 
+| | Anonymous on A motivated explanation of the… |
+| | CK on Frankenstein; or, What Not To… | 
 
 Top Posts 
 AI and the Infinite Beach of Mathematics 
 Frankenstein; or, What Not To Do When Creating New Gods 
-A motivated explanation of the negative solution to the invariant subspace problem 
 A Severe Misalignment of AI in Mathematics 
-What mathematicians should know about the Lean Theorem Prover: questions of reliability and AI 
-G.R.H. Polymath 
+A motivated explanation of the negative solution to the invariant subspace problem 
 Petition to support maths, statistics, and computing at USQ 
 It ought to be common knowledge that Donald Trump is not fit for the presidency of the United States of America 
+AHM Statement on OpenAI’s October 6 Release of Mathematical Documents 
 Books 
-Career advice 
+G.R.H. Polymath 
+What mathematicians should know about the Lean Theorem Prover: questions of reliability and AI 
 
 Archives 
 December 2026 (10) 

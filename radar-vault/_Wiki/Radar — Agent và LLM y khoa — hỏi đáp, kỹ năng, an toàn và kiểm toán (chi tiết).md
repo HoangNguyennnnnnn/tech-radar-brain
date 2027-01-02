@@ -31,7 +31,7 @@ updated: '2026-12-20'
 - No-Harm-Jury: khung đánh giá tự động tác hại của câu trả lời y tế do AI viết theo 7 chiều, dùng 'bồi thẩm đoàn' 5 mô hình ngôn ngữ độc lập. [[2026-11-21_radar_No-Harm-Jury_A_Jury-Based_Mult|nguồn]]
 - MedPsy: mô hình ngôn ngữ y khoa nhỏ đạt mức tiên tiến để triển khai [[Radar — Riêng tư trong AI — unlearning, rò rỉ của agent, suy luận trên dữ liệu mã hoá|riêng tư]] trên thiết bị biên. [[2026-11-21_radar_MedPsy_State-of-the-Art_Small_|nguồn]]
 - Hỗ trợ lâm sàng [[Radar — Công bằng, thiên kiến và kiểm duyệt nội dung bằng AI|kiểm toán]] được bằng decision agent — agent văn bản tự do đạt độ chính xác chẩn đoán ngang bác sĩ, nhưng lập luận viết ra không luôn phản ánh yếu tố thật sự quyết định. [[2026-11-21_radar_Auditable_Clinical_Support_wit|nguồn]]
-- Mô hình quyết định 'System 1' cho câu hỏi trắc nghiệm y khoa trên LLM đóng băng: một lượt, hai đầu nhỏ huấn luyện đặt câu hỏi và phương án vào cùng không gian. [[2026-11-21_radar_A_System_1_Decision_Model_for_|nguồn]]
+- Mô hình quyết định 'System 1' cho câu hỏi trắc nghiệm [[Radar — Rủi ro LLM Y tế từ bỏ tư vấn an toàn trước áp lực của bệnh nhân|y khoa]] trên LLM đóng băng: một lượt, hai đầu nhỏ huấn luyện đặt câu hỏi và phương án vào cùng không gian. [[2026-11-21_radar_A_System_1_Decision_Model_for_|nguồn]]
 
 **🔄 Bổ sung 2026-12-04:**
 6 bài arXiv (3/12) về agent và [[Radar — Agent và LLM y khoa — hỏi đáp, kỹ năng, an toàn và kiểm toán|LLM y khoa]]: benchmark sát thực tế, quy trình lâm sàng, huấn luyện và độ chính xác số liệu.

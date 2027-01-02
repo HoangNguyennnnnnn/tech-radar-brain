@@ -13,7 +13,7 @@ aliases:
 - Google
 - Meta
 - Elon Musk
-updated: '2026-12-30'
+updated: '2027-01-02'
 status: draft
 source_count: 2
 ---
@@ -39,6 +39,7 @@ source_count: 2
 - [[2026-12-30_radar_House_committee_says_AI_leader|House committee says AI leaders agreed to testify on safety Feb. 9]] · [link](https://digestai.news/story/house-committee-says-ai-leaders-agreed-to-testify-on-safety-feb-9?utm_source=rss) · 📅 Tue, 29 Dec 2026 15:15:01 GMT
 
 ## Liên quan
+- [[Radar — Chính sách Quản lý An toàn và Bản quyền AI tại Mỹ]]
 - [[Radar — Bang Mỹ kiện OpenAI, Anthropic và Meta về an toàn AI]]
 - [[Radar — Đề xuất Đạo luật và Nỗ lực Ban hành Quy định Kiểm soát AI]]
 - [[Radar — Vụ kiện từ 4 bang Mỹ chống lại các tập đoàn AI về rủi ro nguy hiểm cực độ]]

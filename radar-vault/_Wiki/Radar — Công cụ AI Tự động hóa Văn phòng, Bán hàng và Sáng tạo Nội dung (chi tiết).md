@@ -1,9 +1,13 @@
 ---
-type: note
-tags: [type/radar, domain/tech, radar-kind/xu-hướng, radar-detail]
-updated: 2026-11-02
-status: draft
 source_count: 3
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/xu-hướng
+- radar-detail
+type: note
+updated: 2026-11-02
 ---
 
 # Công cụ AI Tự động hóa Văn phòng, Bán hàng và Sáng tạo Nội dung — Chi tiết

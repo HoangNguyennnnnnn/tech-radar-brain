@@ -14,7 +14,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-23'
+updated: '2027-01-02'
 ---
 
 # Huấn luyện robot trong môi trường mô phỏng và chuyển giao Sim-to-Real
@@ -44,6 +44,7 @@ updated: '2026-12-23'
 - [[2026-12-15_radar_ReCaP_Resumable_Code_as_Policy|ReCaP: Resumable Code as Policy with On-Demand LLM Recovery]] · [link](https://arxiv.org/abs/2612.17848) · 📅 Mon, 14 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Đào tạo và Tối ưu hóa AI Agent trong Điều khiển Robot]]
 - [[Radar — Học máy đa động lực và lập kế hoạch không gian ẩn trong Robot học sâu]]
 - [[Radar — Mô hình thế giới và học chính sách ẩn cho robot]]
 - [[Radar — Mô phỏng và chuyển giao Sim-to-Real cho robot di chuyển]]

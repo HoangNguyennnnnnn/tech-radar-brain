@@ -1,19 +1,19 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Humanize 2
 - ARD 1.0
 - Banyan
 - Semantic-Agent
 - Chorus Review
-updated: '2027-01-01'
-status: draft
 source_count: 4
+status: draft
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2027-01-01'
 ---
 
 # Hạ tầng và Giao thức cho AI Agent Engineering
@@ -22,7 +22,7 @@ source_count: 4
 
 ## Điểm chính
 
-- Hugging Face chuẩn hoá giao thức khám phá dữ liệu cho agent với ARD 1.0 và công cụ Banyan.
+- [[Hugging Face]] chuẩn hoá giao thức khám phá dữ liệu cho agent với ARD 1.0 và công cụ Banyan.
 - Humanize 2 (hmz) lập trình hóa quy trình agentic dưới dạng code Python có kiểm soát cứng (hard control).
 - Semantic-Agent cung cấp khung làm việc cho kỹ thuật ontology hỗ trợ giao thức MCP.
 - Chorus Review tạo ra bề mặt kiểm duyệt đa phương thức dành cho kỹ thuật phần mềm sử dụng agent.

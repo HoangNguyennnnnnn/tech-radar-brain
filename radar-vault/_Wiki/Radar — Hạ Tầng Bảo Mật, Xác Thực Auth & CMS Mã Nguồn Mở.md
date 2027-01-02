@@ -1,10 +1,4 @@
 ---
-type: note
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
 aliases:
 - Logto
 - Mailu
@@ -12,9 +6,15 @@ aliases:
 - EmDash
 - LibreChat
 - LiteBox
-updated: '2026-11-02'
-status: draft
 source_count: 6
+status: archived
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+type: note
+updated: '2026-11-02'
 ---
 
 # Hạ Tầng Bảo Mật, Xác Thực Auth & CMS Mã Nguồn Mở

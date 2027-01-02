@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2026-12-30
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2027-01-02'
 status: draft
 source_count: 1
 ---
@@ -20,3 +24,6 @@ Mô hình áp dụng kỹ thuật dồn kênh theo thời gian OmniAgent-Flow, c
 
 ## Nguồn (1)
 - [[2026-12-30_radar_openbmbMiniCPM-o-5_5_model_any|openbmb/MiniCPM-o-5_5 — model any-to-any đang nổi trên Hugging Face]] · [link](https://huggingface.co/openbmb/MiniCPM-o-5_5) · 📅 2026-12-28T07:14:29.000Z
+
+## Liên quan
+- [[Radar — Mô hình Ngôn ngữ Đa mô thức và Tiếng nói Mới Ra mắt]]

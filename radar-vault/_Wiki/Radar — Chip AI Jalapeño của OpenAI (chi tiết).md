@@ -32,7 +32,7 @@ updated: 2026-12-30
   * Theo báo cáo từ Financial Times, OpenAI đang cân nhắc thương mại hóa chip [[Radar — Chip AI Jalapeño của OpenAI|Jalapeño]] bằng cách bán cho các đơn vị bên ngoài.
 
 * **Bối cảnh thị trường với [[NVIDIA]]:**
-  * Dù [[Radar — Chip AI Jalapeño của OpenAI|Jalapeño]] thể hiện sức mạnh vượt trội ở mảng suy luận (inference), [[NVIDIA]] vẫn nắm ưu thế áp đảo ở mảng huấn luyện (training) và hiện là nhà đầu tư lớn của OpenAI.
+  * Dù [[Radar — Chip AI Jalapeño của OpenAI|Jalapeño]] thể hiện sức mạnh vượt trội ở mảng suy luận ([[Radar — Chip AI Jalapeño của OpenAI|inference]]), [[NVIDIA]] vẫn nắm ưu thế áp đảo ở mảng huấn luyện (training) và hiện là nhà đầu tư lớn của OpenAI.
 
 ## Nguồn (2)
 - [[2026-12-30_radar_OpenAI_may_sell_its_Jalapeno_c|OpenAI may sell its Jalapeno chip to rivals, report says]] · [link](https://digestai.news/story/openai-may-sell-its-jalapeno-chip-to-rivals-report-says?utm_source=rss) · 📅 Tue, 29 Dec 2026 07:08:00 GMT

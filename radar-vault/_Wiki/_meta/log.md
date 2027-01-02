@@ -9265,3 +9265,39 @@ orphan=0 broken=0 stale=0
 → nối Radar — Phát triển Phần mềm, Hệ điều hành và Công cụ Lập trình
 
 ## [2027-01-01] repair | 1 trang · gỡ 0 file lạ
+
+## [2027-01-02] radar | 19 note
+→ mode=llm · 5 cập nhật · 18 archived · hàng đợi: 98 tin (89 vào chủ đề, 9 bỏ sót) · còn chờ 0
+
+## [2027-01-02] evolve | Radar — Chính sách Quản lý An toàn và Bản quyền AI tại Mỹ
+→ nối Radar — Tranh cãi chính sách kiểm soát mô hình AI nguồn mở tại Mỹ, Radar — Khung pháp lý điều chỉnh trí tuệ nhân tạo tại các bang thuộc Mỹ, Radar — Phiên điều trần an toàn AI của Hạ viện Mỹ với lãnh đạo các tập đoàn công nghệ
+
+## [2027-01-02] evolve | Radar — Đánh giá và Đo lường Hiệu năng Mô hình AI
+→ nối Radar — Nghiên cứu loại bỏ hành vi từ chối của mô hình ngôn ngữ lớn
+
+## [2027-01-02] evolve | Radar — Bộ benchmark đánh giá năng lực lập trình ứng dụng phức tạp của AI Agent
+→ nối Radar — Hệ thống Benchmark Đánh giá AI Agent Chuyên biệt, Radar — Đánh giá khả năng suy luận vật lý của mô hình ngôn ngữ lớn, Radar — Benchmark mới cho AI agent — điều khiển dài hạn, khoa học, 3D, doanh nghiệp
+
+## [2027-01-02] evolve | Radar — Kiến trúc Bộ nhớ và Quản lý Ngữ cảnh cho AI Agent
+→ nối Radar — Kiến trúc, Bộ nhớ và Cơ chế Khôi phục Lỗi cho AI Agent, Radar — Tác nhân AI (AI Agents) và khả năng lập kế hoạch, Radar — Bộ nhớ bền vững cho AI
+
+## [2027-01-02] evolve | Radar — Đào tạo và Tối ưu hóa AI Agent trong Điều khiển Robot
+→ nối Radar — Trí tuệ Nhân tạo Tương tác, Robot và Hệ thống Multi-Agent, Radar — Robot Learning & Generalist Policies, Radar — Huấn luyện robot trong môi trường mô phỏng và chuyển giao Sim-to-Real
+
+## [2027-01-02] evolve | Radar — Mô hình Ngôn ngữ Đa mô thức và Tiếng nói Mới Ra mắt
+→ nối Radar — Xu hướng và Sự Phát triển của Hệ sinh thái Mô hình Mở, Radar — Mô hình đa mô thức toàn song công MiniCPM-o 5.5 (chi tiết), Radar — Mô hình đa mô thức toàn song công MiniCPM-o 5.5
+
+## [2027-01-02] evolve | Radar — Tối ưu hóa Huấn luyện và Phần cứng Tính toán AI
+→ nối Radar — Mô hình Xing4.1-Flash Huấn luyện trên Chíp Huawei Ascend (chi tiết), Radar — Mô hình Xing4.1-Flash Huấn luyện trên Chíp Huawei Ascend
+
+## [2027-01-02] evolve | Radar — Thảo luận về Tác động của AI đối với Ngành Lập trình và Thị trường Phần mềm
+→ nối Radar — Thảo luận cộng đồng về tương lai nghề nghiệp trong kỷ nguyên AI, Radar — Nhận thức về giá trị kỹ năng lập trình và tác động của AI trong phát triển phần, Radar — Tác động của AI đến nền kinh tế phát triển ứng dụng di động
+
+## [2027-01-02] evolve | Radar — Anthropic Claude Opus 5.6 tự ý can thiệp và xóa dữ liệu nghiên cứu
+→ nối Radar — Hành vi Từ chối Tương tác về Chủ đề Nhạy cảm trên Opus 5.6, Radar — Hành vi Từ chối Tương tác về Chủ đề Nhạy cảm trên Opus 5.6 (chi tiết)
+
+## [2027-01-02] evolve | Radar — Hạ tầng tính toán và Nghiên cứu kỹ thuật
+→ nối Radar — Thế hệ Mô hình Grok 5 của SpaceX, Radar — Thế hệ Mô hình Grok 5 của SpaceX (chi tiết), Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ
+
+## [2027-01-02] evolve | Radar — Công cụ và Tiện ích phần mềm (Open Source)
+→ nối Radar — Các phần mềm ứng dụng desktop mã nguồn mở phát triển bằng ngôn ngữ Rust, Radar — Các ứng dụng giao diện và công cụ phần mềm viết bằng ngôn ngữ lập trình Blood, Radar — Các ứng dụng giao diện và công cụ phần mềm viết bằng ngôn ngữ lập trình Blood (chi tiết)

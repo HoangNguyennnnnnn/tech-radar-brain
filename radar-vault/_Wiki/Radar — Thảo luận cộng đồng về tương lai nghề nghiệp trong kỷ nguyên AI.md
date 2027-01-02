@@ -15,7 +15,7 @@ aliases:
 - Vibe Coding
 - Network Effects
 - Data Edge
-updated: '2026-12-29'
+updated: '2027-01-02'
 status: draft
 source_count: 2
 ---
@@ -46,6 +46,7 @@ source_count: 2
 - [[2026-12-21_radar_Ask_HN_Future_of_AI|Ask HN: Future of AI?]] · [link](https://news.ycombinator.com/item?id=50977135) · 📅 Sun, 20 Dec 2026 14:12:38 +0000
 
 ## Liên quan
+- [[Radar — Thảo luận về Tác động của AI đối với Ngành Lập trình và Thị trường Phần mềm]]
 - [[Radar — Tác động Lao động và Tương lai của Mã nguồn Mở]]
 - [[Radar — Tác động của AI đến nền kinh tế phát triển ứng dụng di động]]
 - [[Radar — Nhận thức về giá trị kỹ năng lập trình và tác động của AI trong phát triển phần]]

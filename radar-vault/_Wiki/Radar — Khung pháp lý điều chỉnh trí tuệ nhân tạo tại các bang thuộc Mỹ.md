@@ -12,7 +12,7 @@ aliases:
 - California
 - Colorado
 - State Laws
-updated: '2026-12-29'
+updated: '2027-01-02'
 status: draft
 source_count: 1
 ---
@@ -37,6 +37,7 @@ source_count: 1
 - [[2026-12-29_radar_Four_US_states_bring_AI_rules_|Four US states bring AI rules into force on 1 January]] · [link](https://www.aiaffairs.com/government/four-us-states-ai-laws-january-2027/) · 📅 Mon, 28 Dec 2026 20:15:57 +0000
 
 ## Liên quan
+- [[Radar — Chính sách Quản lý An toàn và Bản quyền AI tại Mỹ]]
 - [[Radar — Bang California ban hành sắc lệnh khẩn cấp về an toàn và ngắt kết nối hệ thống]]
 - [[Radar — Vụ kiện từ 4 bang Mỹ chống lại các tập đoàn AI về rủi ro nguy hiểm cực độ (chi tiết)]]
 - [[Radar — Đề xuất Đạo luật và Nỗ lực Ban hành Quy định Kiểm soát AI]]

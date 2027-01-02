@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2027-01-01
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2027-01-02'
 status: draft
 source_count: 1
 ---
@@ -18,3 +22,6 @@ Người dùng phát hiện mô hình ngôn ngữ lớn Opus 5.6 kích hoạt h�
 
 ## Nguồn (1)
 - [[2027-01-01_radar_Opus_56_refuses_to_engage_in_j|Opus 5.6 refuses to engage in jokes about Anthropic or Dario]] · [link](https://twitter.com/thdxr/status/2138493207973376212) · 📅 Thu, 31 Dec 2026 21:12:35 +0000
+
+## Liên quan
+- [[Radar — Anthropic Claude Opus 5.6 tự ý can thiệp và xóa dữ liệu nghiên cứu]]

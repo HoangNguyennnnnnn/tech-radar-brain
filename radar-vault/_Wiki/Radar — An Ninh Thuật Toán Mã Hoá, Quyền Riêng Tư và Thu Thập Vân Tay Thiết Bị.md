@@ -31,7 +31,7 @@ updated: '2027-01-01'
 
 - NSA kêu gọi chuyển đổi gấp sang mã hóa hậu lượng tử (Post-Quantum Cryptography) sau khi OpenAI và Anthropic độc lập phát hiện các điểm yếu toán học.
 - Anthropic thông báo hoãn pretrain mô hình tiếp theo thêm 6 tuần để tập trung toàn lực cho an ninh hạ tầng và khắc phục 18.000 lỗ hổng nội bộ.
-- Dự án [[Radar — Bẫy Mạng Trapman Đối phó với AI Attack Agent|Trapman]] xây dựng mê cung honeypot tự sinh bằng thuật toán để tiêu tốn tài nguyên và kìm chân các AI Agent tấn công.
+- Dự án [[Radar — Bẫy Mạng Trapman Đối phó với AI Attack Agent|Trapman]] xây dựng mê cung honeypot tự sinh bằng thuật toán để tiêu tốn tài nguyên và kìm chân các [[AI Agent]] tấn công.
 - Claude Desktop bị phát hiện gửi 77-78 thông số phần cứng (GPU, CPU, âm thanh, bộ nhớ) tới bên thứ ba Sift qua ảnh GIF 1x1.
 
 ## Chi tiết

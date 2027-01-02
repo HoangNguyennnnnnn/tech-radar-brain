@@ -1,8 +1,17 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-summary]
-aliases: ["China Telecom", "Xing4.1-Flash", "Ascend 910C", "MindSpore", "MoE"]
-updated: 2027-01-01
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
+aliases:
+- China Telecom
+- Xing4.1-Flash
+- Ascend 910C
+- MindSpore
+- MoE
+updated: '2027-01-02'
 status: draft
 source_count: 1
 ---
@@ -24,3 +33,6 @@ source_count: 1
 
 ## Nguồn (1)
 - [[2027-01-01_radar_Developers_get_China_Telecoms_|Developers get China Telecom’s 285B Ascend-trained model]] · [link](https://www.aiaffairs.com/technology/china-telecom-xing4-1-flash-285b-ascend-open-weights/) · 📅 Thu, 31 Dec 2026 09:20:59 +0000
+
+## Liên quan
+- [[Radar — Tối ưu hóa Huấn luyện và Phần cứng Tính toán AI]]

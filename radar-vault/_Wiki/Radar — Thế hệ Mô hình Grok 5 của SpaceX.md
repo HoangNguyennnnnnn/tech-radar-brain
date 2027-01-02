@@ -11,7 +11,7 @@ aliases:
 - Looped Transformer
 - Artificial Analysis
 - Elon Musk
-updated: '2027-01-01'
+updated: '2027-01-02'
 status: draft
 source_count: 3
 ---
@@ -37,6 +37,7 @@ source_count: 3
 - [[2027-01-01_radar_Did_Claude_teach_Grok_to_code_|😺 Did Claude teach Grok to code? Here’s what Musk says]] · [link](https://www.theneuron.ai/newsletter/did-claude-teach-grok-to-code-here-s-what-musk-says/) · 📅 2026-12-31T10:00:40.221Z
 
 ## Liên quan
+- [[Radar — Hạ tầng tính toán và Nghiên cứu kỹ thuật]]
 - [[Radar — Vụ kiện x.AI liên quan đến Hình ảnh Nhạy cảm từ Grok]]
 - [[Radar — Anthropic định giá vượt SpaceX và hợp tác hạ tầng tính toán]]
 - [[Radar — Xu hướng tối ưu chi phí và mô hình AI tự chủ của các ông lớn công nghệ]]

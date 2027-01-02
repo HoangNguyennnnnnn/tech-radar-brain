@@ -16,7 +16,7 @@ aliases:
 - Developer Burnout
 - Agentic Coding
 - Attention Saturation
-updated: '2026-12-27'
+updated: '2027-01-02'
 status: draft
 source_count: 13
 ---
@@ -56,6 +56,7 @@ source_count: 13
 - [[2026-12-08_radar_So_all_software_is_free_as_in_|So all software is free as in money now?]] · [link](https://matduggan.com/so-all-software-is-free-as-in-money-now/) · 📅 Mon, 07 Dec 2026 08:43:46 +0000
 
 ## Liên quan
+- [[Radar — Thảo luận về Tác động của AI đối với Ngành Lập trình và Thị trường Phần mềm]]
 - [[Radar — Tác động của AI đến nền kinh tế phát triển ứng dụng di động]]
 - [[Radar — Thảo luận cộng đồng về tương lai nghề nghiệp trong kỷ nguyên AI]]
 - [[Radar — Sự suy giảm kỹ năng Agent do tự tiến hóa không có phản hồi]]

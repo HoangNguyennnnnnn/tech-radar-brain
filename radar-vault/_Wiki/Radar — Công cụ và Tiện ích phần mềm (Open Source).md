@@ -1,4 +1,10 @@
 ---
+type: note
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-summary
 aliases:
 - Rust
 - Tauri
@@ -6,32 +12,47 @@ aliases:
 - Nightjar
 - Better Auth
 - sccache
-source_count: 15
+- Blood
+- OpenScanner
+- ValEngine
+- GridCraft
+updated: '2027-01-02'
 status: draft
-tags:
-- type/radar
-- domain/tech
-- radar-kind/thông-tin
-- radar-summary
-type: note
-updated: '2026-12-26'
+source_count: 30
 ---
 
 # Công cụ và Tiện ích phần mềm (Open Source)
 
-> 📄 Thông tin · 15 nguồn · 🗓 🆕 Mới 2026-12-26
+> 📄 Thông tin · 30 nguồn · 🗓 🔄 Cập nhật 2027-01-02
 
 ## Điểm chính
 
-- Sự trỗi dậy của các ứng dụng viết bằng Rust: OpenIDEA (IDE), RustyRAR (quản lý file), Smooth (shell Windows 11), Honeydew (studio âm nhạc).
-- Các công cụ tối ưu hóa hiệu năng: sccache (compiler cache), Inferrax (LLM engine cho Apple Silicon).
-- Các dự án cộng đồng: OpenIHU (ứng dụng cho xe Volvo), 3uFPSync (công cụ iOS), [[Radar — Bộ công cụ UI và Authentication cho Web hiện đại|Better Auth]] (framework xác thực).
+- Xu hướng sử dụng Rust: Nhiều công cụ (ToysRust, GridCraft, Coffee, Firecracker-macos) được viết lại bằng Rust để tối ưu bộ nhớ và hiệu suất.
+- Công cụ chuyên biệt: Các ứng dụng như OpenScanner (quét tài liệu), ValEngine (luyện tập Valorant), và Tesla USB Autoinstall cho thấy sự đa dạng của các tiện ích mã nguồn mở.
+- Ngôn ngữ "Blood": Xuất hiện một số dự án (BloodDesk, BloodyTube, Blood-sound) sử dụng ngôn ngữ/framework "Blood" để xây dựng các ứng dụng hiệu năng cao.
+- Sự kiện: Travis CI thông báo ngừng hoạt động vào tháng 7/2027.
+- Prank/Bảo mật: Segfuck là công cụ gây lỗi cho các trình dịch ngược (Ghidra/IDA) bằng cách thêm chuỗi lệnh nhảy (jump) phức tạp.
 
 ## Chi tiết
 
 📖 Đọc bản đầy đủ: [[Radar — Công cụ và Tiện ích phần mềm (Open Source) (chi tiết)|Công cụ và Tiện ích phần mềm (Open Source) — chi tiết]]
 
-## Nguồn (15)
+## Nguồn (30)
+- [[2027-01-02_radar_Show_HN_OoOpsie_Out-of-order_p|Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer]] · [link](https://ooopsie.dev/) · 📅 Fri, 01 Jan 2027 13:29:19 +0000
+- [[2027-01-02_radar_Tell_HN_Travis_CI_shutting_dow|Tell HN: Travis CI shutting down by July 2027]] · [link](https://news.ycombinator.com/item?id=51150413) · 📅 Fri, 01 Jan 2027 18:48:35 +0000
+- [[2027-01-02_radar_iagoesteevezztoysRust|iagoesteevezz/toysRust]] · [link](https://github.com/iagoesteevezz/toysRust) · 📅 2026-12-27T13:01:40Z
+- [[2027-01-02_radar_achimalasuperdream|achimala/superdream]] · [link](https://github.com/achimala/superdream) · 📅 2027-01-01T05:02:37Z
+- [[2027-01-02_radar_Dafenxz0blooddesk|Dafenxz0/blooddesk]] · [link](https://github.com/Dafenxz0/blooddesk) · 📅 2026-12-26T23:14:01Z
+- [[2027-01-02_radar_harshabuddalabloodytube|harshabuddala/bloodytube]] · [link](https://github.com/harshabuddala/bloodytube) · 📅 2026-12-31T06:25:34Z
+- [[2027-01-02_radar_7shdcd77cb-ship-itawesome-free|7shdcd77cb-ship-it/awesome-free-ai-apis]] · [link](https://github.com/7shdcd77cb-ship-it/awesome-free-ai-apis) · 📅 2027-01-01T09:25:23Z
+- [[2027-01-02_radar_wenfengwangpaddock|wenfengwang/paddock]] · [link](https://github.com/wenfengwang/paddock) · 📅 2027-01-01T01:43:15Z
+- [[2027-01-02_radar_TumenetsSchemaTerapy-Education|Tumenets/SchemaTerapy-Education]] · [link](https://github.com/Tumenets/SchemaTerapy-Education) · 📅 2027-01-01T16:43:44Z
+- [[2027-01-02_radar_chayanforyouOpenScanner|chayanforyou/OpenScanner]] · [link](https://github.com/chayanforyou/OpenScanner) · 📅 2026-12-31T10:15:46Z
+- [[2027-01-02_radar_potetogrok-5-aaa-experiments|poteto/grok-5-aaa-experiments]] · [link](https://github.com/poteto/grok-5-aaa-experiments) · 📅 2027-01-01T08:13:46Z
+- [[2027-01-02_radar_heartypicketsolana-rust-arbitr|heartypicket/solana-rust-arbitrage-bot]] · [link](https://github.com/heartypicket/solana-rust-arbitrage-bot) · 📅 2026-12-31T05:02:57Z
+- [[2027-01-02_radar_hyp3rclawcrayon-humans|hyp3rclaw/crayon-humans]] · [link](https://github.com/hyp3rclaw/crayon-humans) · 📅 2027-01-01T03:15:14Z
+- [[2027-01-02_radar_di404lvdou-tts|di404/lvdou-tts]] · [link](https://github.com/di404/lvdou-tts) · 📅 2026-12-31T07:13:12Z
+- [[2027-01-02_radar_koalabrezoValEngine|koalabrezo/ValEngine]] · [link](https://github.com/koalabrezo/ValEngine) · 📅 2027-01-01T03:20:58Z
 - [[2026-12-26_radar_x119OpenIHU|x119/OpenIHU]] · [link](https://github.com/x119/OpenIHU)
 - [[2026-12-26_radar_Symbolia-Assurancehybrid-cls-v|Symbolia-Assurance/hybrid-cls-v2]] · [link](https://github.com/Symbolia-Assurance/hybrid-cls-v2) · 📅 2026-12-25T01:54:16Z
 - [[2026-12-26_radar_fursoneksmooth|fursonek/smooth]] · [link](https://github.com/fursonek/smooth) · 📅 2026-12-24T22:29:12Z
@@ -49,6 +70,6 @@ updated: '2026-12-26'
 - [[2026-12-25_radar_erfanzarinferrax|erfanzar/inferrax]] · [link](https://github.com/erfanzar/inferrax) · 📅 2026-12-22T23:17:36Z
 
 ## Liên quan
-- [[Radar — Tối ưu hóa kiến trúc ứng dụng OpenCode với ngôn ngữ Rust]]
-- [[Radar — Dự án phần mềm và phần cứng mã nguồn mở]]
-- [[Radar — Công cụ phát triển & Tiện ích hệ thống]]
+- [[Radar — Các ứng dụng giao diện và công cụ phần mềm viết bằng ngôn ngữ lập trình Blood (chi tiết)]]
+- [[Radar — Các ứng dụng giao diện và công cụ phần mềm viết bằng ngôn ngữ lập trình Blood]]
+- [[Radar — Các phần mềm ứng dụng desktop mã nguồn mở phát triển bằng ngôn ngữ Rust]]

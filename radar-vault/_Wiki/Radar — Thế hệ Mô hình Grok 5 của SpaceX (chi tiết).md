@@ -1,7 +1,11 @@
 ---
 type: note
-tags: [type/radar, domain/tech, radar-kind/thông-tin, radar-detail]
-updated: 2027-01-01
+tags:
+- type/radar
+- domain/tech
+- radar-kind/thông-tin
+- radar-detail
+updated: '2027-01-02'
 status: draft
 source_count: 3
 ---
@@ -22,3 +26,6 @@ Grok 5 đạt điểm số 60 trên Artificial Analysis, tăng 25 điểm so v�
 - [[2027-01-01_radar_Grok_5_and_River-1-Base|Grok 5 and River-1-Base]] · [link](https://simonwillison.net/2026/Dec/31/grok-5-river-1/) · 📅 2026-12-31T23:33:36+00:00
 - [[2027-01-01_radar_SpaceX_launches_Grok_5_beta_fo|SpaceX launches Grok 5 beta for Ultra subscribers and invited testers]] · [link](https://digestai.news/story/spacex-launches-grok-5-beta-for-ultra-subscribers-and-invited-testers?utm_source=rss) · 📅 Thu, 31 Dec 2026 21:20:01 GMT
 - [[2027-01-01_radar_Did_Claude_teach_Grok_to_code_|😺 Did Claude teach Grok to code? Here’s what Musk says]] · [link](https://www.theneuron.ai/newsletter/did-claude-teach-grok-to-code-here-s-what-musk-says/) · 📅 2026-12-31T10:00:40.221Z
+
+## Liên quan
+- [[Radar — Hạ tầng tính toán và Nghiên cứu kỹ thuật]]

@@ -1,4 +1,5 @@
 ---
+type: note
 aliases:
 - TagOut
 - TURF
@@ -14,8 +15,7 @@ tags:
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
-type: note
-updated: 2026-12-04
+updated: '2027-01-02'
 ---
 
 # Kiến trúc, Bộ nhớ và Cơ chế Khôi phục Lỗi cho AI Agent
@@ -44,3 +44,6 @@ updated: 2026-12-04
 - [[2026-12-04_radar_LongMemOS_Zero-LLM-Write_Deter|LongMemOS: Zero-LLM-Write Deterministic Long-Term Memory for Enterprise AI Agents]] · [link](https://arxiv.org/abs/2612.04831) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_EDGAR_Experience-_and_Graph-Gu|EDGAR: Experience- and Graph-Guided Recovery for Agentic Reasoning]] · [link](https://arxiv.org/abs/2612.05065) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
 - [[2026-12-04_radar_Causal_Claim-to-Trust_Graph_Ca|Causal Claim-to-Trust Graph: Calibrating Long-Horizon Trust from Claim-Level Failure Provenance]] · [link](https://arxiv.org/abs/2612.04824) · 📅 Fri, 04 Dec 2026 00:00:00 -0500
+
+## Liên quan
+- [[Radar — Kiến trúc Bộ nhớ và Quản lý Ngữ cảnh cho AI Agent]]

@@ -1,13 +1,13 @@
 ---
-type: note
+source_count: 4
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/xu-hướng
 - radar-detail
+type: note
 updated: '2026-11-02'
-status: draft
-source_count: 4
 ---
 
 # Trải nghiệm Người dùng và Giao diện — Chi tiết

@@ -12,7 +12,7 @@ tags:
 - domain/tech
 - radar-kind/nghiên-cứu
 - radar-summary
-updated: '2026-12-23'
+updated: '2027-01-02'
 ---
 
 # Nghiên cứu loại bỏ hành vi từ chối của mô hình ngôn ngữ lớn
@@ -33,6 +33,7 @@ updated: '2026-12-23'
 - [[2026-08-22_radar_elder-pliniusOBLITERATUS|elder-plinius/OBLITERATUS]] · [link](https://github.com/elder-plinius/OBLITERATUS)
 
 ## Liên quan
+- [[Radar — Đánh giá và Đo lường Hiệu năng Mô hình AI]]
 - [[Radar — Can thiệp và dự báo hành vi trên mô hình ngôn ngữ đóng băng]]
 - [[Radar — Nghiên cứu khoa học và giải mã mô hình ngôn ngữ lớn (LLM)]]
 - [[Radar — Tối ưu hóa Phần cứng và Chạy Mô hình Ngôn ngữ Lớn Cục bộ]]

@@ -16,7 +16,7 @@ updated: 2026-12-31
 
 ## Tổng hợp đầy đủ
 
-[[Radar — Giải pháp AI Gateway quản lý và bảo mật truy cập mô hình và công cụ|Tencent Cloud]] công bố phiên bản AI Gateway mới cho phép doanh nghiệp điều hướng và lưu kho toàn bộ cuộc gọi AI. Hệ thống tách biệt API ứng dụng và mô hình kết nối, mã hóa khóa truy cập qua dịch vụ KMS, đồng thời theo dõi chi phí và độ trễ theo từng đội nhóm. MCP Gateway của Tencent có khả năng tự động chuyển đổi tài liệu [[Radar — Giải pháp AI Gateway quản lý và bảo mật truy cập mô hình và công cụ|OpenAPI]] hiện có thành công cụ cho AI Agent mà không cần sửa code. Cùng lúc, Kong phát hành AI Gateway 2.2 bổ sung tính năng kiểm soát truy cập cho các công cụ chuẩn MCP.
+[[Radar — Giải pháp AI Gateway quản lý và bảo mật truy cập mô hình và công cụ|Tencent Cloud]] công bố phiên bản AI Gateway mới cho phép doanh nghiệp điều hướng và lưu kho toàn bộ cuộc gọi AI. Hệ thống tách biệt API ứng dụng và mô hình kết nối, mã hóa khóa truy cập qua dịch vụ KMS, đồng thời theo dõi chi phí và độ trễ theo từng đội nhóm. MCP Gateway của Tencent có khả năng tự động chuyển đổi tài liệu [[Radar — Giải pháp AI Gateway quản lý và bảo mật truy cập mô hình và công cụ|OpenAPI]] hiện có thành công cụ cho [[AI Agent]] mà không cần sửa code. Cùng lúc, [[Radar — Giải pháp AI Gateway quản lý và bảo mật truy cập mô hình và công cụ|Kong]] phát hành AI Gateway 2.2 bổ sung tính năng kiểm soát truy cập cho các công cụ chuẩn MCP.
 
 ---
 

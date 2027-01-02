@@ -1,5 +1,4 @@
 ---
-type: note
 aliases:
 - Supermemory
 - Notesnook
@@ -7,12 +6,13 @@ aliases:
 - MarkItDown
 - E2EE
 source_count: 4
-status: draft
+status: archived
 tags:
 - type/radar
 - domain/tech
 - radar-kind/thông-tin
 - radar-summary
+type: note
 updated: '2026-11-02'
 ---
 

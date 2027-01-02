@@ -13,7 +13,7 @@ aliases:
 - Rust
 - egui
 - Clean-room implementation
-updated: '2026-12-30'
+updated: '2027-01-02'
 status: draft
 source_count: 5
 ---
@@ -41,5 +41,6 @@ source_count: 5
 - [[2026-12-30_radar_LootJunkieAzzaNVForever|LootJunkieAzza/NVForever]] · [link](https://github.com/LootJunkieAzza/NVForever)
 
 ## Liên quan
+- [[Radar — Công cụ và Tiện ích phần mềm (Open Source)]]
 - [[Radar — Các thư viện và khung phần mềm nguồn mở cho phát triển ứng dụng]]
 - [[Radar — Ứng dụng máy tính Rusty Teams cho Microsoft Teams]]

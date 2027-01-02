@@ -23,8 +23,8 @@ updated: '2027-01-01'
 ## Điểm chính
 
 - Công bố chuẩn Agentic Resource Discovery (ARD) 1.0 và định dạng Open Knowledge Format (OKF).
-- Ra mắt dịch vụ Banyan bao phủ hơn 125.000 biến [[Radar — AI cho cộng đồng — sơ tán cháy rừng và hỗ trợ an ninh lương thực|dữ liệu công]] cộng từ SEC, World Bank, Eurostat và US Census.
-- Điểm truy cập MCP hosted trên Hugging Face cho phép [[Radar — Agent tìm kiếm và deep research — huấn luyện, đánh giá, đa phương thức|agent tìm kiếm]] dữ liệu trực tiếp mà không cần API key.
+- Ra mắt dịch vụ [[Radar — Hạ tầng và Giao thức cho AI Agent Engineering|Banyan]] bao phủ hơn 125.000 biến [[Radar — AI cho cộng đồng — sơ tán cháy rừng và hỗ trợ an ninh lương thực|dữ liệu công]] cộng từ SEC, World Bank, Eurostat và US Census.
+- Điểm truy cập MCP hosted trên [[Hugging Face]] cho phép [[Radar — Agent tìm kiếm và deep research — huấn luyện, đánh giá, đa phương thức|agent tìm kiếm]] dữ liệu trực tiếp mà không cần API key.
 
 ## Chi tiết
 

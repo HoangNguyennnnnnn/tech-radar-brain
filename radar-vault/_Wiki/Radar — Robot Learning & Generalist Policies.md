@@ -12,7 +12,7 @@ aliases:
 - SOFT-VLA
 - ContrastFlow
 - PVD
-updated: '2026-12-27'
+updated: '2027-01-02'
 status: draft
 source_count: 7
 ---
@@ -42,6 +42,7 @@ source_count: 7
 - [[2026-12-19_radar_Outcome_or_Process_Rethinking_|Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies]] · [link](https://arxiv.org/abs/2612.27871) · 📅 Fri, 18 Dec 2026 00:00:00 -0500
 
 ## Liên quan
+- [[Radar — Đào tạo và Tối ưu hóa AI Agent trong Điều khiển Robot]]
 - [[Radar — Học chính sách và tự động tạo dữ liệu điều khiển Visuomotor cho Robot]]
 - [[Radar — Robot điều khiển và Điều hướng tự hành]]
 - [[Radar — Trí tuệ Nhân tạo Tương tác, Robot và Hệ thống Multi-Agent]]
